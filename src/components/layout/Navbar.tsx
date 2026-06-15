@@ -1,0 +1,417 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import {
+  Sparkles,
+  Menu,
+  X,
+  Heart,
+  BookHeart,
+  Quote,
+  CalendarHeart,
+  Gift,
+  Plane,
+  Diamond,
+  Gamepad2,
+  ChevronRight,
+  GraduationCap,
+  Infinity,
+  Stars,
+  MapPin,
+  Frown,
+  Smile,
+  Sun,
+  Trees,
+  Home,
+  Candy,
+  Snowflake,
+  Umbrella,
+  Ship,
+  Gem,
+  Users,
+  Sparkle,
+  Calculator,
+  Swords,
+  CircleUser,
+  UserPlus,
+  Sunrise,
+  HeartHandshake,
+  Mountain,
+  Castle,
+  Crown,
+  Moon,
+  AlertTriangle,
+  CheckCircle,
+  TriangleAlert,
+} from "lucide-react";
+import Image from "next/image";
+
+// ── Sub-menu definitions ──────────────────────────────────────────
+interface SubItem {
+  label: string;
+  href: string;
+  icon: React.ReactNode;
+}
+
+interface NavSection {
+  label: string;
+  href: string;
+  icon: React.ReactNode;
+  subs: SubItem[];
+}
+
+const NAV_SECTIONS: NavSection[] = [
+  {
+    label: "Home",
+    href: "/",
+    icon: <Home className="w-[18px] h-[18px]" />,
+    subs: [],
+  },
+  {
+    label: "Love Stories",
+    href: "/love-stories",
+    icon: <BookHeart className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "College Love", href: "/love-stories/college-love-stories", icon: <GraduationCap className="w-[15px] h-[15px]" /> },
+      { label: "Soulmate Stories", href: "/love-stories/soulmate-stories", icon: <Infinity className="w-[15px] h-[15px]" /> },
+      { label: "Proposal Stories", href: "/love-stories/proposal-stories", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance", href: "/love-stories/long-distance-love-stories", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Emotional", href: "/love-stories/emotional-love-stories", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Heartbreak", href: "/love-stories/heartbreak-stories", icon: <Frown className="w-[15px] h-[15px]" /> },
+      { label: "Real Love", href: "/love-stories/real-love-stories", icon: <Smile className="w-[15px] h-[15px]" /> },
+      { label: "Romantic", href: "/love-stories/romantic-love-stories", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Love Quotes",
+    href: "/quotes",
+    icon: <Quote className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "Anniversary", href: "/quotes/anniversary-quotes", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Cute Love", href: "/quotes/cute-love-quotes", icon: <Candy className="w-[15px] h-[15px]" /> },
+      { label: "Heart Touching", href: "/quotes/heart-touching-love-quotes", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Good Morning", href: "/quotes/good-morning-love-quotes", icon: <Sunrise className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance", href: "/quotes/long-distance-love-quotes", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Love Proposal", href: "/quotes/love-proposal-quotes", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Marriage", href: "/quotes/marriage-quotes", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Sad Love", href: "/quotes/sad-love-quotes", icon: <Frown className="w-[15px] h-[15px]" /> },
+      { label: "Friendship", href: "/quotes/friendship-love-quotes", icon: <Users className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Date Ideas",
+    href: "/date-ideas",
+    icon: <CalendarHeart className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "Romantic", href: "/date-ideas/romantic-date-ideas", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Cheap", href: "/date-ideas/cheap-date-ideas", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Cute", href: "/date-ideas/cute-date-ideas", icon: <Candy className="w-[15px] h-[15px]" /> },
+      { label: "Outdoor", href: "/date-ideas/outdoor-date-ideas", icon: <Trees className="w-[15px] h-[15px]" /> },
+      { label: "Indoor", href: "/date-ideas/indoor-date-ideas", icon: <Home className="w-[15px] h-[15px]" /> },
+      { label: "Luxury", href: "/date-ideas/luxury-date-ideas", icon: <Crown className="w-[15px] h-[15px]" /> },
+      { label: "Summer", href: "/date-ideas/summer-date-ideas", icon: <Sun className="w-[15px] h-[15px]" /> },
+      { label: "Winter", href: "/date-ideas/winter-date-ideas", icon: <Snowflake className="w-[15px] h-[15px]" /> },
+      { label: "Beach", href: "/date-ideas/beach-date-ideas", icon: <Umbrella className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Gifts",
+    href: "/gifts",
+    icon: <Gift className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "For Girlfriend", href: "/gifts/gifts-for-girlfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "For Boyfriend", href: "/gifts/gifts-for-boyfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "For Wife", href: "/gifts/gifts-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
+      { label: "For Husband", href: "/gifts/gifts-for-husband", icon: <UserPlus className="w-[15px] h-[15px]" /> },
+      { label: "Anniversary", href: "/gifts/anniversary-gifts", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Valentine's Day", href: "/gifts/valentines-day-gifts", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Wedding Gifts", href: "/gifts/wedding-gifts", icon: <Castle className="w-[15px] h-[15px]" /> },
+      { label: "Luxury", href: "/gifts/luxury-romantic-gifts", icon: <Crown className="w-[15px] h-[15px]" /> },
+      { label: "Proposal Gifts", href: "/gifts/proposal-gifts", icon: <Diamond className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Travel",
+    href: "/travel",
+    icon: <Plane className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "Romantic Destinations", href: "/travel/romantic-destinations", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Honeymoon", href: "/travel/honeymoon-destinations", icon: <Ship className="w-[15px] h-[15px]" /> },
+      { label: "Proposal Destinations", href: "/travel/proposal-destinations", icon: <Diamond className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Proposal Ideas",
+    href: "/proposal-ideas",
+    icon: <Diamond className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "Romantic", href: "/proposal-ideas/romantic-proposals", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Adventure", href: "/proposal-ideas/adventure-proposals", icon: <Mountain className="w-[15px] h-[15px]" /> },
+      { label: "Beach", href: "/proposal-ideas/beach-proposals", icon: <Umbrella className="w-[15px] h-[15px]" /> },
+      { label: "Destination", href: "/proposal-ideas/destination-proposals", icon: <Plane className="w-[15px] h-[15px]" /> },
+      { label: "Surprise", href: "/proposal-ideas/surprise-proposals", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Love Games",
+    href: "/love-games",
+    icon: <Gamepad2 className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "Couple Quiz", href: "/love-games/couple-quiz", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Love Calculator", href: "/love-games/love-calculator", icon: <Calculator className="w-[15px] h-[15px]" /> },
+      { label: "Love Challenge", href: "/love-games/love-challenge", icon: <Swords className="w-[15px] h-[15px]" /> },
+      { label: "Zodiac Compatibility", href: "/love-tools/zodiac-compatibility-calculator", icon: <Moon className="w-[15px] h-[15px]" /> },
+      { label: "Soulmate Calculator", href: "/love-tools/soulmate-calculator", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      { label: "Relationship Test", href: "/love-tools/relationship-compatibility-test", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Love Language Quiz", href: "/love-tools/love-language-quiz", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Green Flag Test", href: "/love-tools/green-flag-test", icon: <CheckCircle className="w-[15px] h-[15px]" /> },
+      { label: "Red Flag Test", href: "/love-tools/red-flag-test", icon: <AlertTriangle className="w-[15px] h-[15px]" /> },
+      { label: "Toxic Relationship Test", href: "/love-tools/toxic-relationship-test", icon: <TriangleAlert className="w-[15px] h-[15px]" /> },
+    ],
+  },
+];
+
+export default function Navbar() {
+  const [open, setOpen] = useState(false);
+  const [expandedSections, setExpandedSections] = useState<Set<string>>(new Set());
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setOpen(false);
+      }
+    };
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
+  const toggleSection = (label: string) => {
+    setExpandedSections((prev) => {
+      const next = new Set(prev);
+      if (next.has(label)) {
+        next.delete(label);
+      } else {
+        next.add(label);
+      }
+      return next;
+    });
+  };
+
+  return (
+    <>
+      <header className="sticky top-0 z-50 w-full px-3 sm:px-5 lg:px-8 pt-3 sm:pt-5">
+        <div className="w-full h-[68px] sm:h-[86px] lg:h-[96px] bg-white/90 backdrop-blur-3xl border-[#ff2f7b]/15 rounded-[26px] lg:rounded-[36px] px-3 sm:px-6 lg:px-6 xl:px-9 flex items-center justify-between shadow-[0_20px_60px_rgba(15,23,42,0.08)] supports-[backdrop-filter]:bg-white/85">
+          {/* LEFT SIDE */}
+          <div className="flex items-center gap-2 sm:gap-3">
+            {/* LOGO */}
+            <Link
+              href="/"
+              className="flex items-center gap-2 sm:gap-3 min-w-0"
+            >
+              <Image
+                src="/Favicon.png"
+                alt="LoveVerse"
+                width={70}
+                height={70}
+                priority
+                className="w-[52px] h-[52px] sm:w-[72px] sm:h-[72px] lg:w-[86px] lg:h-[86px] object-contain shrink-0"
+              />
+              <div className="leading-none min-w-0 flex flex-col">
+                <h1 className="text-[16px] sm:text-[27px] lg:text-[34px] font-black tracking-[-0.06em] text-[#09122C] truncate leading-none">
+                  LoveVerse
+                </h1>
+                <p className="flex items-center gap-1 text-[#ff2f7b] font-semibold text-[6px] xs:text-[7px] sm:text-[11px] lg:text-[12px] mt-[3px] whitespace-nowrap leading-none">
+                  <Sparkles size={9} className="shrink-0 sm:w-[12px] sm:h-[12px] text-[#ff2f7b]" />
+                  <span className="truncate">Curated Love Experiences</span>
+                </p>
+              </div>
+            </Link>
+          </div>
+
+          <div className="ml-0 z-[10002]">
+            <button
+              type="button"
+              aria-label={open ? "Close menu" : "Open menu"}
+              onClick={() => setOpen((prev) => !prev)}
+              className="relative z-[10001] w-12 h-12 rounded-full border border-[#ff2f7b]/20 bg-white/5 flex items-center justify-center hover:bg-[#ff2f7b]/10 transition-colors duration-200"
+            >
+              {open ? (
+                <X className="w-5 h-5 text-[#ff2f7b] transition-transform duration-200" />
+              ) : (
+                <Menu className="w-5 h-5 text-[#09122C] transition-transform duration-200" />
+              )}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* ── MOBILE SIDEBAR ──────────────────────────────────────────── */}
+      <div
+        className={`fixed inset-0 z-[9999] transition-all duration-500 ${
+          open
+            ? "opacity-100 pointer-events-auto"
+            : "opacity-0 pointer-events-none"
+        }`}
+      >
+        {/* BACKDROP */}
+        <div
+          onClick={() => setOpen(false)}
+          className={`absolute inset-0 bg-black/50 backdrop-blur-sm transition-opacity duration-500 z-0 ${
+            open ? "opacity-100" : "opacity-0"
+          }`}
+        />
+
+        {/* SIDEBAR */}
+        <div
+          className={`fixed top-0 left-0 z-[10000] h-screen w-[84%] max-w-[340px] md:w-[340px] bg-gradient-to-b from-white via-[#faf7f2] to-[#f7f4ef] backdrop-blur-2xl border-r border-[#ff2f7b]/15 shadow-[0_25px_70px_rgba(0,0,0,0.16)] flex flex-col transform transition-all duration-500 ease-[cubic-bezier(0.32,0.94,0.6,1)] ${
+            open
+              ? "translate-x-0 opacity-100"
+              : "-translate-x-full opacity-0"
+          }`}
+        >
+          <div className="flex flex-col h-full overflow-y-auto px-5 pt-5 pb-8 scrollbar-thin">
+            {/* ── TOP HEADER ── */}
+            <div className="flex items-center justify-between mb-6 px-1 pt-1">
+              <div className="flex items-center gap-3">
+                <Image
+                  src="/Favicon.png"
+                  alt="LoveVerse"
+                  width={70}
+                  height={70}
+                  className="w-[40px] h-[40px] sm:w-[56px] sm:h-[56px] lg:w-[66px] lg:h-[66px] object-contain shrink-0"
+                />
+                <div>
+                  <h2 className="text-[22px] font-black text-[#09122C] leading-none tracking-tight">
+                    LoveVerse
+                  </h2>
+                  <p className="text-[#ff2f7b] text-[10px] font-semibold mt-1.5 flex items-center gap-1">
+                    <Sparkles size={10} className="text-[#ff2f7b]" />
+                    Curated Love
+                  </p>
+                </div>
+              </div>
+              <button
+                onClick={() => setOpen(false)}
+                className="w-9 h-9 rounded-full border border-[#ff2f7b]/20 flex items-center justify-center hover:bg-[#ff2f7b]/10 transition-colors"
+              >
+                <X size={18} className="text-[#ff2f7b]" />
+              </button>
+            </div>
+
+            {/* ── NAVIGATION WITH SUB-MENUS ── */}
+            <div className="flex flex-col gap-1 mt-2">
+              {NAV_SECTIONS.map((section) => {
+                const isExpanded = expandedSections.has(section.label);
+                const hasSubs = section.subs.length > 0;
+
+                return (
+                  <div key={section.label} className="group">
+                    {/* Main nav item */}
+                    <div className="flex items-center">
+                      <Link
+                        href={section.href}
+                        onClick={() => {
+                          if (!hasSubs) setOpen(false);
+                        }}
+                        className="flex-1 flex items-center gap-3.5 px-3 py-3.5 rounded-xl text-[15px] font-semibold text-[#09122C]/80 hover:text-[#09122C] hover:bg-[#ff2f7b]/8 transition-all duration-200"
+                      >
+                        <span className="flex items-center justify-center w-[20px] text-[#ff2f7b]">
+                          {section.icon}
+                        </span>
+                        <span>{section.label}</span>
+                      </Link>
+
+                      {/* Expand / collapse toggle for sections with subs */}
+                      {hasSubs && (
+                        <button
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            toggleSection(section.label);
+                          }}
+                          className="flex items-center justify-center w-10 h-10 mr-1 rounded-xl text-[#ff2f7b]/60 hover:text-[#ff2f7b] hover:bg-[#ff2f7b]/8 transition-all duration-200"
+                          aria-label={isExpanded ? `Collapse ${section.label}` : `Expand ${section.label}`}
+                        >
+                          <ChevronRight
+                            className={`w-[18px] h-[18px] transition-transform duration-300 ${
+                              isExpanded ? "rotate-90" : ""
+                            }`}
+                          />
+                        </button>
+                      )}
+                    </div>
+
+                    {/* Sub-menu */}
+                    {hasSubs && (
+                      <div
+                        className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                          isExpanded ? "max-h-[600px] opacity-100" : "max-h-0 opacity-0"
+                        }`}
+                      >
+                        <div className="ml-9 pl-2 border-l-2 border-[#ff2f7b]/20 mt-1 mb-1.5 space-y-0.5">
+                          {section.subs.map((sub) => (
+                            <Link
+                              key={sub.href}
+                              href={sub.href}
+                              onClick={() => setOpen(false)}
+                              className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-[13px] font-medium text-[#09122C]/60 hover:text-[#09122C] hover:bg-[#ff2f7b]/8 transition-all duration-200"
+                            >
+                              <span className="flex items-center justify-center w-[16px] text-[#ff2f7b]/70 shrink-0">
+                                {sub.icon}
+                              </span>
+                              <span>{sub.label}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+
+            {/* ── DIVIDER ── */}
+            <div className="mt-6 mb-4 border-t border-[#ff2f7b]/15" />
+
+         {/*  buttons 
+            <div className="flex flex-col gap-3">
+              <Link
+                href="/login"
+                onClick={() => setOpen(false)}
+                className="w-full h-[54px] rounded-[18px] border border-[#ff2f7b]/25 bg-white/80 shadow-[0_6px_18px_rgba(15,23,42,0.04)] flex items-center justify-center gap-2 text-[#09122C] font-bold text-[16px] transition-all duration-300 hover:border-[#ff2f7b]/40 hover:bg-[#faf7f2]"
+              >
+                <CircleUser className="w-[18px] h-[18px] text-[#ff2f7b]" />
+                Sign In
+              </Link>
+              <Link
+                href="/register"
+                onClick={() => setOpen(false)}
+                className="w-full h-[56px] rounded-[18px] bg-gradient-to-r from-[#ff2f7b] to-[#e8286e] text-white flex items-center justify-center gap-2 font-black text-[16px] shadow-[0_14px_30px_rgba(255,47,123,0.35)] active:scale-[0.98] transition hover:from-[#e8286e] hover:to-[#d1225f]"
+              >
+                <Sparkle className="w-[18px] h-[18px]" />
+                Join LoveVerse
+              </Link>
+            </div> 
+            */}
+            {/* ── FOOTER ── */}
+            <div className="mt-auto pt-6 mt-8 border-t border-[#ff2f7b]/10">
+              <div className="px-1">
+                <p className="text-[10px] text-[#9CA3AF] font-medium">
+                  © LoveVerse — Curated with <Heart className="inline w-[10px] h-[10px] text-rose-400" />
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}

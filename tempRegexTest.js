@@ -1,0 +1,11 @@
+const fs = require('fs');
+const t = fs.readFileSync('./src/data/proposalIdeas.ts', 'utf8');
+const start = t.indexOf('slug: "garden-proposal-setup"');
+const block = t.slice(start, t.indexOf('atmosphere:', start) + 10);
+const contentPattern = /content:\n\s*(?:`[\s\S]*?`|"[\s\S]*?")\s*,?\n\n\s*story:/;
+const storyPattern = /story:\n\s*(?:`[\s\S]*?`|"[\s\S]*?")\s*,?\n\n\s*atmosphere:/;
+console.log('block', JSON.stringify(block));
+console.log('content match', contentPattern.test(block));
+console.log('story match', storyPattern.test(block));
+console.log('content match exec', contentPattern.exec(block) ? contentPattern.exec(block)[0].length : 'none');
+console.log('story match exec', storyPattern.exec(block) ? storyPattern.exec(block)[0].length : 'none');

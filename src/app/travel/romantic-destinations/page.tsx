@@ -1,0 +1,80 @@
+import TravelCategoryPage from "@/components/travel/TravelCategoryPage";
+
+import {
+  romanticDestinations,
+} from "@/data/travel/romanticDestinations";
+
+export const metadata = {
+  title:
+    "Romantic Destinations For Couples | Best Romantic Places In The World | LoveVerse",
+
+  description:
+    "Discover the world's most romantic destinations for couples. Explore Paris, Santorini, Venice, Bali, Kyoto, Kashmir, Ooty, Udaipur and other unforgettable places for love, proposals, anniversaries and romantic getaways.",
+
+  keywords: [
+    "romantic destinations",
+    "best romantic destinations",
+    "romantic places for couples",
+    "couple travel destinations",
+    "romantic vacation spots",
+    "romantic travel ideas",
+    "places for couples",
+    "best places for couples",
+    "romantic getaways",
+    "romantic cities",
+  ],
+
+  openGraph: {
+    title:
+      "Romantic Destinations For Couples | LoveVerse",
+
+    description:
+      "Explore breathtaking romantic destinations, luxury escapes, coastal retreats and unforgettable journeys designed for couples.",
+
+    images: [
+      {
+        url: "/travel/romantic-destinations-cover.jpg",
+        width: 1200,
+        height: 630,
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+
+    title:
+      "Romantic Destinations For Couples | LoveVerse",
+
+    description:
+      "Discover the world's most romantic destinations and unforgettable experiences for couples.",
+
+    images: [
+      "/travel/romantic-destinations-cover.jpg",
+    ],
+  },
+
+  alternates: {
+    canonical:
+      "/travel/romantic-destinations",
+  },
+};
+
+export default function Page() {
+  return (
+    <TravelCategoryPage
+      title="Romantic Destinations"
+
+      description="
+      Discover the world's most romantic destinations,
+      from iconic cities like Paris and Venice to
+      breathtaking islands, luxury resorts, mountain
+      escapes and unforgettable journeys designed for
+      couples, proposals, anniversaries and lifelong
+      memories.
+      "
+
+      destinations={romanticDestinations}
+    />
+  );
+}

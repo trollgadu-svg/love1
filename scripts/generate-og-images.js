@@ -1,0 +1,131 @@
+/**
+ * LoveVerse OG Image Generator
+ * Generates premium 1200x630 Open Graph images for all pages
+ * Luxury dark navy brand with fuchsia/pink/gold gradients
+ */
+
+const sharp = require('sharp');
+const path = require('path');
+const fs = require('fs');
+
+const OUTPUT_DIR = path.join(__dirname, '..', 'public', 'og');
+
+if (!fs.existsSync(OUTPUT_DIR)) {
+  fs.mkdirSync(OUTPUT_DIR, { recursive: true });
+}
+
+const IMAGES = [
+  { filename: 'loveverse-og.jpg', title: 'LoveVerse', subtitle: 'Where Love Stories Begin', colors: ['#0B0D2B','#1A0A2E','#2D0842'], icon: '\u221E' },
+  { filename: 'home-og.jpg', title: 'Welcome to LoveVerse', subtitle: 'Create Unforgettable Romantic Moments', colors: ['#0B0D2B','#1A0A2E','#2D0842'], icon: '\u2764' },
+  { filename: 'about-og.jpg', title: 'About LoveVerse', subtitle: 'Every Love Story Deserves to Be Remembered', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u2726' },
+  { filename: 'contact-og.jpg', title: 'Contact LoveVerse', subtitle: "We'd Love to Hear From You", colors: ['#0B0D2B','#14102E','#1A0A2E'], icon: '\u2709' },
+  { filename: 'love-calculator.jpg', title: 'Love Calculator', subtitle: 'Discover Your Love Compatibility Score', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2665' },
+  { filename: 'zodiac-compatibility.jpg', title: 'Zodiac Compatibility', subtitle: 'Find Your Perfect Astrological Match', colors: ['#0B0D2B','#0F142E','#201A3A'], icon: '\u2661' },
+  { filename: 'soulmate-calculator.jpg', title: 'Soulmate Calculator', subtitle: 'Calculate Your Soulmate Connection', colors: ['#0B0D2B','#1A0A2E','#2E0A30'], icon: '\u221E' },
+  { filename: 'relationship-compatibility-test.jpg', title: 'Relationship Compatibility', subtitle: 'Test Your Relationship Strength', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u2661' },
+  { filename: 'name-compatibility-calculator.jpg', title: 'Name Compatibility', subtitle: 'See How Your Names Match in Love', colors: ['#0B0D2B','#1A0528','#2D0842'], icon: '\u2665' },
+  { filename: 'love-quotes.jpg', title: 'Love Quotes', subtitle: 'Beautiful Words for Every Romantic Moment', colors: ['#0B0D2B','#1A0A2E','#2D0842'], icon: '\u201C' },
+  { filename: 'anniversary-quotes.jpg', title: 'Anniversary Quotes', subtitle: 'Celebrate Your Love Journey Together', colors: ['#0B0D2B','#14102E','#2E1525'], icon: '\u201C' },
+  { filename: 'romantic-quotes.jpg', title: 'Romantic Love Quotes', subtitle: 'Heartfelt Words to Make Hearts Flutter', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u201C' },
+  { filename: 'wedding-quotes.jpg', title: 'Wedding Quotes', subtitle: 'Beautiful Vows and Wedding Day Wishes', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u201C' },
+  { filename: 'relationship-quotes.jpg', title: 'Relationship Quotes', subtitle: 'Wisdom for Every Stage of Love', colors: ['#0B0D2B','#1A0A2E','#2E1525'], icon: '\u201C' },
+  { filename: 'proposal-ideas.jpg', title: 'Proposal Ideas', subtitle: 'The Most Romantic Ways to Pop the Question', colors: ['#0B0D2B','#1A0528','#2D0842'], icon: '\uD83D\uDC8D' },
+  { filename: 'romantic-proposals.jpg', title: 'Romantic Proposals', subtitle: 'Heartfelt and Dreamy Proposal Inspirations', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\uD83D\uDC8D' },
+  { filename: 'beach-proposals.jpg', title: 'Beach Proposals', subtitle: 'Say Yes by the Shore with Sunset Magic', colors: ['#0B0D2B','#0F1A2E','#1A2A35'], icon: '\uD83D\uDC8D' },
+  { filename: 'rooftop-proposals.jpg', title: 'Rooftop Proposals', subtitle: 'Under the Stars with City Lights Below', colors: ['#0B0D2B','#1A0528','#2D0842'], icon: '\uD83D\uDC8D' },
+  { filename: 'romantic-destinations.jpg', title: 'Romantic Destinations', subtitle: 'Dream Getaways for Two Hearts in Love', colors: ['#0B0D2B','#0F142E','#1A2A35'], icon: '\u2708' },
+  { filename: 'honeymoon-destinations.jpg', title: 'Honeymoon Destinations', subtitle: 'The Most Magical Honeymoon Escapes', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u2708' },
+  { filename: 'proposal-destinations.jpg', title: 'Proposal Destinations', subtitle: 'The Worlds Best Places to Propose', colors: ['#0B0D2B','#1A0A2E','#2E1525'], icon: '\u2708' },
+  { filename: 'green-flag-test.jpg', title: 'Green Flag Test', subtitle: 'Discover Healthy Relationship Signs', colors: ['#0B0D2B','#052D1A','#0A3A28'], icon: '\u2714' },
+  { filename: 'red-flag-test.jpg', title: 'Red Flag Test', subtitle: 'Check Relationship Warning Signs', colors: ['#0B0D2B','#2D0808','#3A0A0A'], icon: '\u26A0' },
+  { filename: 'toxic-relationship-test.jpg', title: 'Toxic Relationship Test', subtitle: 'Is Your Relationship Healthy or Toxic?', colors: ['#0B0D2B','#2D0808','#3A0A0A'], icon: '\u26A0' },
+  { filename: 'communication-category.jpg', title: 'Communication', subtitle: 'Strengthen Your Bond Through Better Talk', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u2661' },
+  { filename: 'dating-category.jpg', title: 'Dating', subtitle: 'Make Every Date Unforgettable', colors: ['#0B0D2B','#1A0A2E','#3A0A35'], icon: '\u2665' },
+  { filename: 'marriage-category.jpg', title: 'Marriage', subtitle: 'Build a Lifetime of Love and Happiness', colors: ['#0B0D2B','#1A0528','#2D0842'], icon: '\u221E' },
+  { filename: 'anniversary-category.jpg', title: 'Anniversary', subtitle: 'Celebrate Every Milestone of Your Love', colors: ['#0B0D2B','#14102E','#2E1525'], icon: '\u2726' }
+];
+
+function escapeXml(s) {
+  if (typeof s !== 'string') return '';
+  return s.replace(/&/g, '&')
+          .replace(/</g, '<')
+          .replace(/>/g, '>')
+          .replace(/"/g, '"')
+          .replace(/'/g, "'");
+}
+
+async function generateOGImage(config) {
+  const { filename, title, subtitle, colors, icon } = config;
+  const w = 1200, h = 630;
+  const titleEsc = escapeXml(title);
+  const subEsc = escapeXml(subtitle);
+
+  const svg = `<svg width="${w}" height="${h}" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="${colors[0]}"/>
+      <stop offset="50%" stop-color="${colors[1]}"/>
+      <stop offset="100%" stop-color="${colors[2]}"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF0080"/>
+      <stop offset="50%" stop-color="#FF69B4"/>
+      <stop offset="100%" stop-color="#FFD700"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF0080" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FF69B4" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE55C"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="60" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="${w}" height="${h}" fill="url(#bg)"/>
+  <circle cx="120" cy="120" r="250" fill="url(#glowGrad)" filter="url(#softGlow)"/>
+  <circle cx="1080" cy="500" r="200" fill="#FF0080" opacity="0.12" filter="url(#softGlow)"/>
+  <circle cx="600" cy="315" r="180" fill="#FF69B4" opacity="0.08" filter="url(#softGlow)"/>
+  <rect x="0" y="0" width="${w}" height="4" fill="url(#accent)"/>
+  <line x1="0" y1="626" x2="1200" y2="626" stroke="url(#accent)" stroke-width="2" opacity="0.5"/>
+  <path d="M40 40 L80 40 M40 40 L40 80" stroke="#FF0080" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M1160 40 L1120 40 M1160 40 L1160 80" stroke="#FF0080" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M40 590 L80 590 M40 590 L40 550" stroke="#FF0080" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M1160 590 L1120 590 M1160 590 L1160 550" stroke="#FF0080" stroke-width="2" fill="none" opacity="0.6"/>
+  <text x="1140" y="36" font-family="Georgia,serif" font-size="14" fill="#FF69B4" opacity="0.5" text-anchor="end" letter-spacing="4">LOVEVERSE</text>
+  <text x="600" y="200" font-family="Georgia,serif" font-size="64" fill="url(#accent)" text-anchor="middle" opacity="0.9" filter="url(#glow)">${icon}</text>
+  <text x="600" y="320" font-family="Georgia,'Playfair Display',serif" font-size="52" fill="url(#titleGrad)" text-anchor="middle" font-weight="bold" letter-spacing="2">${titleEsc}</text>
+  <line x1="480" y1="355" x2="720" y2="355" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <text x="600" y="405" font-family="'Helvetica Neue',Arial,sans-serif" font-size="22" fill="#E8D5F5" text-anchor="middle" font-weight="300" letter-spacing="1" opacity="0.9">${subEsc}</text>
+  <rect x="540" y="560" width="120" height="1" fill="#FF69B4" opacity="0.4"/>
+  <text x="600" y="580" font-family="Georgia,serif" font-size="13" fill="#FF69B4" text-anchor="middle" letter-spacing="6" opacity="0.7">LOVEVERSE</text>
+</svg>`;
+
+  try {
+    await sharp(Buffer.from(svg))
+      .resize(w, h)
+      .jpeg({ quality: 95, progressive: true })
+      .toFile(path.join(OUTPUT_DIR, filename));
+    console.log('  OK: ' + filename);
+  } catch (err) {
+    console.log('  FAIL: ' + filename + ' - ' + err.message);
+  }
+}
+
+async function main() {
+  console.log('LoveVerse OG Image Generator\n');
+  console.log('Output: ' + OUTPUT_DIR + '\n');
+  for (const c of IMAGES) {
+    await generateOGImage(c);
+  }
+  console.log('\nDone. ' + IMAGES.length + ' images generated.\n');
+}
+
+main().catch(e => { console.error(e); process.exit(1); });
