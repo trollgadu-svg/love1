@@ -885,7 +885,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- QUIZ SECTION ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-7xl mx-auto">
             <GlassCard className="p-6 sm:p-10" glowColor="from-emerald-500/10 via-teal-500/5 to-amber-500/5">
               {results && showScoreCard ? (
                 /* ---------- RESULTS ---------- */

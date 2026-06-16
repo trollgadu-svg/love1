@@ -6,6 +6,7 @@ import HomeSurprises from "@/components/landing/HomeSurprises";
 import ProposalIdeasHomeSection from "@/components/landing/ProposalIdeasHomeSection";
 import QuotesPreviewSection from "@/components/landing/QuotesPreviewSection";
 import GameHero from "@/components/landing/GameHero";
+import RelationshipToolsSection from "@/components/landing/RelationshipToolsSection";
 import SurpriseMomentsSection from "@/components/landing/SurpriseMomentsSection";
 import FinalCTASection from "@/components/landing/FinalCTASection";
 import Footer from "@/components/landing/Footer";
@@ -35,6 +36,9 @@ export default function HomePage() {
         <SurpriseMomentsSection />
         <SectionDivider />
 
+         <RelationshipToolsSection />
+        <SectionDivider />
+
        <LoveStoriesSection/>
        <SectionDivider />
 
@@ -46,6 +50,8 @@ export default function HomePage() {
 
        <TravelShowcase/>
         <SectionDivider/>
+       
+
         <GameHero />
         <SectionDivider />
 

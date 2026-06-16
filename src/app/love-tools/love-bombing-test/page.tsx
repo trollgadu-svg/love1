@@ -925,7 +925,7 @@ export default function LoveBombingTestPage() {
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
           <div className="max-w-7xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
-              <div className="max-w-3xl mx-auto text-center">
+              <div className="max-w-7xl mx-auto text-center">
                 <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-pink-600 to-amber-500 flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
                   <Heart className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
                 </div>
@@ -935,12 +935,12 @@ export default function LoveBombingTestPage() {
                     Love Bombing?
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] leading-relaxed max-w-2xl mx-auto font-medium mb-4">
+                <p className="text-white/50 text-[15px] sm:text-[17px] leading-relaxed max-w-7xl mx-auto font-medium mb-4">
                   Love bombing is a pattern of excessive attention,
                   affection, gifts, and emotional intensity designed
                   to create rapid attachment and dependency.
                 </p>
-                <p className="text-white/40 text-[14px] sm:text-[15px] leading-relaxed max-w-2xl mx-auto font-medium">
+                <p className="text-white/40 text-[14px] sm:text-[15px] leading-relaxed max-w-7xl mx-auto font-medium">
                   Not all intense romance is unhealthy.
                   This assessment helps identify potential warning signs.
                 </p>
@@ -956,7 +956,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- QUIZ SECTION ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-7xl mx-auto">
             <GlassCard className="p-6 sm:p-10" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 /* ---------- RESULTS ---------- */

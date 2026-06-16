@@ -89,10 +89,10 @@ count: "700+ Quotes",
 
 export default function QuotesPreviewSection() {
   return (
-    <section className="relative overflow-hidden mt-16 sm:mt-24 lg:mt-32 py-16 sm:py-24 lg:py-32 bg-[linear-gradient(180deg,#fff7fa_0%,#fffdfd_50%,#fff7fa_100%)]">
+    <section className="relative overflow-hidden mt-10 sm:mt-24 lg:mt-32 py-12 sm:py-24 lg:py-32 bg-[linear-gradient(180deg,#fff7fa_0%,#fffdfd_50%,#fff7fa_100%)]">
 
       {/* BACKGROUND */}
-     
+      
       <div className="absolute top-0 left-[-120px] h-[400px] w-[400px] rounded-full bg-pink-200/20 blur-[120px]" />
       <div className="absolute bottom-0 right-[-120px] h-[400px] w-[400px] rounded-full bg-rose-200/20 blur-[120px]" />
 
@@ -101,13 +101,13 @@ export default function QuotesPreviewSection() {
         {/* HEADER */}
         <div className="text-center max-w-[1200px] mx-auto">
 
-          <div className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-3 rounded-full bg-white border border-pink-100 shadow-sm text-pink-600 text-[10px] sm:text-xs font-black tracking-[0.18em] uppercase">
+          <div className="inline-flex items-center gap-2 px-3 sm:px-5 py-1.5 sm:py-3 rounded-full bg-white border border-pink-100 shadow-sm text-pink-600 text-[9px] sm:text-xs font-black tracking-[0.18em] uppercase">
 
             Romantic Quote Collections
 
           </div>
 
-          <h2 className="mt-6 text-[28px] sm:text-[48px] lg:text-[64px] xl:text-[76px] leading-[0.92] tracking-[-0.05em] font-black text-[#09122C]">
+          <h2 className="mt-4 text-[22px] sm:text-[48px] lg:text-[64px] xl:text-[76px] leading-[0.95] sm:leading-[0.92] tracking-[-0.04em] sm:tracking-[-0.05em] font-black text-[#09122C]">
 
             Beautiful Words
 
@@ -118,15 +118,16 @@ export default function QuotesPreviewSection() {
           </h2>
 
          <p className="
-mt-5
+mt-3
 max-w-[320px]
 sm:max-w-[1400px]
 mx-auto
 text-[#5d6472]
-text-[15px]
+text-[12px]
 sm:text-[18px]
 lg:text-[21px]
-leading-[1.7]
+leading-[1.5]
+sm:leading-[1.7]
 text-center
 ">
   Explore romantic quotes, heartfelt messages and beautiful love words for every relationship.
@@ -134,12 +135,12 @@ text-center
 
           <Link
             href="/quotes"
-            className="mt-8 sm:mt-10 mx-auto inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-full bg-[#09122C] px-6 sm:px-8 py-4 sm:py-5 text-white text-sm sm:text-base font-black tracking-[0.08em] uppercase shadow-[0_16px_40px_rgba(9,18,44,0.18)] transition-all duration-500 hover:bg-pink-600"
+            className="mt-5 sm:mt-10 mx-auto inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-full bg-[#09122C] px-5 sm:px-8 py-3 sm:py-5 text-white text-[11px] sm:text-base font-black tracking-[0.08em] uppercase shadow-[0_16px_40px_rgba(9,18,44,0.18)] transition-all duration-500 hover:bg-pink-600"
           >
             Explore All Quotes
 
             <ArrowRight
-              className="w-4 h-5 sm:w-5"
+              className="w-3 h-4 sm:w-5"
               strokeWidth={2.5}
             />
           </Link>
@@ -147,19 +148,19 @@ text-center
         </div>
 {/* BROWSE BY EMOTION */}
 
-<div className="mt-16 sm:mt-24">
+<div className="mt-10 sm:mt-24">
 
-  <h3 className="text-center text-[24px] sm:text-[34px] font-black text-[#09122C]">
+  <h3 className="text-center text-[18px] sm:text-[34px] font-black text-[#09122C]">
     Browse By Emotion
   </h3>
 
-  <p className="mt-3 text-center text-[#6b7280] max-w-[320px]
-sm:max-w-[650px] mx-auto text-sm sm:text-base">
+  <p className="mt-2 text-center text-[#6b7280] max-w-[320px]
+sm:max-w-[650px] mx-auto text-[11px] sm:text-base">
     Discover beautiful quotes for every relationship moment and feeling.
   </p>
 
-  <div className="mt-8 sm:mt-10 grid grid-cols-2
-lg:grid-cols-3 gap-3 sm:gap-4">
+  <div className="mt-6 sm:mt-10 grid grid-cols-2
+lg:grid-cols-3 gap-2 sm:gap-4">
 
 {quoteCategories.map((category) => {
   const Icon = category.icon;
@@ -170,11 +171,11 @@ lg:grid-cols-3 gap-3 sm:gap-4">
       href={category.href}
      className={`
 group
-rounded-[20px] sm:rounded-[24px]
+rounded-[16px] sm:rounded-[24px]
 border
 border-pink-100
 p-3 sm:p-5
-min-h-[110px] sm:min-h-[170px]
+min-h-[90px] sm:min-h-[170px]
 shadow-sm
 transition-all
 duration-500
@@ -196,21 +197,21 @@ ${
 }
 `}
     >
-      <div className="w-8 h-8 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-pink-50 flex items-center justify-center">
-        <Icon className="w-4 h-4 sm:w-6 sm:h-6 text-pink-600" />
+      <div className="w-7 h-7 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-pink-50 flex items-center justify-center">
+        <Icon className="w-3.5 h-3.5 sm:w-6 sm:h-6 text-pink-600" />
       </div>
 
-      <h4 className="mt-2 sm:mt-3 text-[#09122C] text-sm sm:text-lg font-black">
+      <h4 className="mt-1.5 sm:mt-3 text-[#09122C] text-[11px] sm:text-lg font-black">
         {category.title}
       </h4>
 
-      <p className="mt-1 text-[10px] sm:text-sm text-[#6b7280]">
+      <p className="mt-0.5 text-[8px] sm:text-sm text-[#6b7280]">
         {category.count}
       </p>
 
-      <div className="mt-1 sm:mt-2 flex items-center gap-2 text-pink-600 font-bold text-[10px] sm:text-sm">
+      <div className="mt-1 sm:mt-2 flex items-center gap-1 text-pink-600 font-bold text-[8px] sm:text-sm">
         Explore
-        <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
+        <ArrowRight className="w-2 h-2 sm:w-4 sm:h-4" />
       </div>
     </Link>
   );
@@ -220,15 +221,15 @@ ${
 
 </div>
 
-<div className="mt-14 sm:mt-20">
+<div className="mt-10 sm:mt-20">
 
-  <div className="text-center mb-10 sm:mb-12">
+  <div className="text-center mb-6 sm:mb-12">
 <h3
   className="
-  text-[22px] sm:text-[40px]
+  text-[18px] sm:text-[40px]
   font-black
   leading-none
-  tracking-[-0.04em]
+  tracking-[-0.03em] sm:tracking-[-0.04em]
   text-[#09122C]
   "
 >
@@ -237,10 +238,10 @@ ${
 
     <p
   className="
-  mt-2
+  mt-1 sm:mt-2
   max-w-[280px] sm:max-w-[1400px]
   mx-auto
-  text-[14px] sm:text-base
+  text-[11px] sm:text-base
   text-[#6b7280]
   text-center
   "
@@ -252,14 +253,14 @@ ${
 
   <div className="grid grid-cols-1
 sm:grid-cols-2
-lg:grid-cols-3 gap-4 sm:gap-5">
+lg:grid-cols-3 gap-3 sm:gap-5">
 
 {featuredQuotes.map((item, index) => (
   <Link
     key={item.title}
     href={item.href}
     className={`
-rounded-[20px] sm:rounded-[24px]
+rounded-[16px] sm:rounded-[24px]
 border
 border-pink-100
 p-4 sm:p-6 lg:p-8
@@ -280,11 +281,11 @@ ${
   >
     {
   index === 0 ? (
-    <Heart className="w-8 h-8 sm:w-10 sm:h-10 text-pink-500 mb-3 sm:mb-4" />
+    <Heart className="w-6 h-6 sm:w-10 sm:h-10 text-pink-500 mb-2 sm:mb-4" />
   ) : index === 1 ? (
-    <Sunrise className="w-8 h-8 sm:w-10 sm:h-10 text-orange-500 mb-3 sm:mb-4" />
+    <Sunrise className="w-6 h-6 sm:w-10 sm:h-10 text-orange-500 mb-2 sm:mb-4" />
   ) : (
-    <Plane className="w-8 h-8 sm:w-10 sm:h-10 text-violet-500 mb-3 sm:mb-4" />
+    <Plane className="w-6 h-6 sm:w-10 sm:h-10 text-violet-500 mb-2 sm:mb-4" />
   )
 }
    <div className={`
@@ -302,13 +303,13 @@ text-white
       {item.tag}
     </div>
 
-    <h4 className="mt-4 sm:mt-5 text-[18px] sm:text-[28px] leading-tight font-black text-[#09122C]">
+    <h4 className="mt-3 sm:mt-5 text-[15px] sm:text-[28px] leading-tight font-black text-[#09122C]">
       {item.title}
     </h4>
 
    <p className="
-mt-2
-text-[13px] sm:text-base
+mt-1 sm:mt-2
+text-[11px] sm:text-base
 text-[#6b7280]
 leading-relaxed
 line-clamp-2
@@ -316,9 +317,9 @@ line-clamp-2
       &ldquo;{item.quote}&rdquo;
     </p>
 
-    <div className="mt-4 sm:mt-6 flex items-center gap-2 text-pink-600 font-bold text-sm sm:text-base">
+    <div className="mt-3 sm:mt-6 flex items-center gap-2 text-pink-600 font-bold text-[11px] sm:text-base">
       Explore Collection
-      <ArrowRight className="w-4 h-4" />
+      <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
     </div>
   </Link>
 ))}

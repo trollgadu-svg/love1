@@ -196,7 +196,6 @@ export const gamePages = [
   "/love-games",
   "/love-games/love-calculator",
   "/love-games/couple-quiz",
-  "/love-games/love-challenge",
   "/love-tools/zodiac-compatibility-calculator",
   "/love-tools/soulmate-calculator",
   "/love-tools/relationship-compatibility-test",
