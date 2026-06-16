@@ -599,11 +599,11 @@ function CircularMeter({ percentage, color = "#f472b6", size = 200, strokeWidth 
         />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
-        <span className="text-[36px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-white via-pink-200 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(217,70,239,0.3)]">
+        <span className="text-[28px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-white via-pink-200 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(217,70,239,0.3)]">
           {displayPct}%
         </span>
         {label && (
-          <span className="text-white/60 text-[10px] font-bold uppercase tracking-wider mt-1">{label}</span>
+          <span className="text-white/60 text-[8px] sm:text-[10px] font-bold uppercase tracking-wider mt-0.5 sm:mt-1">{label}</span>
         )}
       </div>
     </div>
@@ -622,7 +622,7 @@ function GlassCard({
 }) {
   return (
     <div
-      className={`relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}
+      className={`relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}
     >
       <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
         <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" />
@@ -646,15 +646,15 @@ function AnimatedBar({ label, value, color, icon }: { label: string; value: numb
   const barColor = value <= 25 ? "#34d399" : value <= 50 ? "#fbbf24" : value <= 75 ? "#f97316" : "#f87171";
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-1.5 sm:space-y-2">
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <span className="text-lg">{icon}</span>
-          <span className="text-white/60 text-sm font-medium">{label}</span>
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <span className="text-base sm:text-lg">{icon}</span>
+          <span className="text-white/60 text-xs sm:text-sm font-medium">{label}</span>
         </div>
-        <span className="text-white font-black text-sm">{value}%</span>
+        <span className="text-white font-black text-xs sm:text-sm">{value}%</span>
       </div>
-      <div className="w-full h-4 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+      <div className="w-full h-3 sm:h-4 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
         <div
           className="h-full rounded-full transition-all duration-[1500ms] ease-out"
           style={{
@@ -835,45 +835,45 @@ export default function LoveBombingTestPage() {
       <main className="relative overflow-hidden min-h-screen text-white" style={{ background: "radial-gradient(circle at top,#0a1628 0%,#111827 35%,#020617 100%)" }}>
         {/* ---------- FLOATING STARS BG ---------- */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <FloatingElement icon={<Star className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
-          <FloatingElement icon={<Sparkles className="w-5 h-5 text-white/10" />} className="top-[10%] right-[6%] animate-float-slow-delay" />
-          <FloatingElement icon={<Heart className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[18%] left-[15%] animate-float-slow" />
-          <FloatingElement icon={<Gem className="w-4 h-4 text-fuchsia-300/20" />} className="top-[25%] left-[12%] animate-float-slow" />
-          <FloatingElement icon={<Diamond className="w-4 h-4 text-amber-300/20 fill-amber-300/20" />} className="top-[35%] right-[3%] animate-float-slow-delay" />
-          <FloatingElement icon={<Crown className="w-4 h-4 text-amber-300/20" />} className="top-[42%] left-[5%] animate-float-slow" />
-          <FloatingElement icon={<Star className="w-5 h-5 text-white/10 fill-white/10" />} className="top-[50%] left-[2%] animate-float-slow" />
-          <FloatingElement icon={<AlertTriangle className="w-4 h-4 text-white/10" />} className="top-[55%] right-[10%] animate-float-slow-delay" />
-          <FloatingElement icon={<Sparkles className="w-4 h-4 text-white/10" />} className="top-[65%] left-[20%] animate-float-slow" />
-          <FloatingElement icon={<Diamond className="w-5 h-5 text-amber-300/20 fill-amber-300/20" />} className="top-[70%] left-[8%] animate-float-slow" />
-          <FloatingElement icon={<Gem className="w-4 h-4 text-fuchsia-300/20" />} className="top-[80%] right-[4%] animate-float-slow-delay" />
-          <FloatingElement icon={<Star className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[90%] left-[15%] animate-float-slow" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
+          <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-5 sm:h-5 text-white/10" />} className="top-[10%] right-[6%] animate-float-slow-delay hidden sm:block" />
+          <FloatingElement icon={<Heart className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[18%] left-[15%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-300/20" />} className="top-[25%] left-[12%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-4 sm:h-4 text-amber-300/20 fill-amber-300/20" />} className="top-[35%] right-[3%] animate-float-slow-delay hidden sm:block" />
+          <FloatingElement icon={<Crown className="w-3 h-3 sm:w-4 sm:h-4 text-amber-300/20" />} className="top-[42%] left-[5%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-5 sm:h-5 text-white/10 fill-white/10" />} className="top-[50%] left-[2%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<AlertTriangle className="w-3 h-3 sm:w-4 sm:h-4 text-white/10" />} className="top-[55%] right-[10%] animate-float-slow-delay hidden md:block" />
+          <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-white/10" />} className="top-[65%] left-[20%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-5 sm:h-5 text-amber-300/20 fill-amber-300/20" />} className="top-[70%] left-[8%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-300/20" />} className="top-[80%] right-[4%] animate-float-slow-delay hidden md:block" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[90%] left-[15%] animate-float-slow hidden sm:block" />
         </div>
 
         {/* ---------- GRADIENT BLOBS ---------- */}
-        <div className="absolute top-[-10%] left-[-5%] w-[600px] h-[600px] bg-rose-500/8 blur-[180px] rounded-full animate-pulse-slow pointer-events-none" />
-        <div className="absolute bottom-[-10%] right-[-5%] w-[600px] h-[600px] bg-purple-500/8 blur-[180px] rounded-full animate-pulse-slow-delay pointer-events-none" />
-        <div className="absolute top-[30%] left-[35%] w-[500px] h-[500px] bg-amber-500/5 blur-[150px] rounded-full animate-pulse-slow pointer-events-none" />
+        <div className="absolute top-[-10%] left-[-5%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-rose-500/8 blur-[120px] sm:blur-[180px] rounded-full animate-pulse-slow pointer-events-none" />
+        <div className="absolute bottom-[-10%] right-[-5%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-purple-500/8 blur-[120px] sm:blur-[180px] rounded-full animate-pulse-slow-delay pointer-events-none" />
+        <div className="absolute top-[30%] left-[35%] w-[250px] sm:w-[500px] h-[250px] sm:h-[500px] bg-amber-500/5 blur-[100px] sm:blur-[150px] rounded-full animate-pulse-slow pointer-events-none" />
 
         {/* ---------- HERO SECTION ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pt-8 sm:pt-16 lg:pt-24 pb-4">
+        <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
           <div className="max-w-7xl mx-auto text-center">
             {/* BADGE */}
-            <div className="mb-6 sm:mb-8">
-              <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-rose-300 text-xs sm:text-sm font-black tracking-[0.2em] uppercase">
-                <Diamond className="w-3 h-3 fill-rose-300/50" />
+            <div className="mb-4 sm:mb-8">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-rose-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
+                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-rose-300/50" />
                 Relationship Psychology Assessment
               </div>
             </div>
 
             {/* TITLE */}
-            <div className="mb-6 sm:mb-10">
-              <h1 className="text-[42px] sm:text-[80px] lg:text-[100px] xl:text-[130px] font-black tracking-[-0.08em] leading-[0.9]">
+            <div className="mb-4 sm:mb-10">
+              <h1 className="text-[28px] xs:text-[32px] sm:text-[60px] lg:text-[80px] xl:text-[100px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
                 Are You Being
-                <span className="block bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent mt-2">
+                <span className="block bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent mt-1 sm:mt-2">
                   Love Bombed?
                 </span>
               </h1>
-              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Discover whether intense affection,
                 rapid relationship progression,
                 or emotional pressure may indicate
@@ -882,37 +882,37 @@ export default function LoveBombingTestPage() {
             </div>
 
             {/* PREMIUM HERO CARD - GLASSMORPHISM */}
-            <div className="max-w-sm mx-auto mb-8 sm:mb-12">
-              <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
+            <div className="max-w-[1400px] xs:max-w-[1400px] sm:max-w-sm mx-auto mb-6 sm:mb-12">
+              <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-4 sm:p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
                 <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                   <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/25 via-white/10 to-transparent" />
                 </div>
                 {/* Pink Glow */}
-                <div className="absolute top-[-40%] left-[-20%] w-[200px] h-[200px] bg-rose-500/20 blur-[80px] rounded-full pointer-events-none" />
+                <div className="absolute top-[-40%] left-[-20%] w-[120px] sm:w-[200px] h-[120px] sm:h-[200px] bg-rose-500/20 blur-[50px] sm:blur-[80px] rounded-full pointer-events-none" />
                 {/* Gold Glow */}
-                <div className="absolute bottom-[-30%] right-[-20%] w-[180px] h-[180px] bg-amber-500/15 blur-[80px] rounded-full pointer-events-none" />
+                <div className="absolute bottom-[-30%] right-[-20%] w-[100px] sm:w-[180px] h-[100px] sm:h-[180px] bg-amber-500/15 blur-[50px] sm:blur-[80px] rounded-full pointer-events-none" />
                 <div className="relative z-[2]">
-                  <p className="text-white/40 text-[10px] font-black tracking-[0.3em] uppercase mb-6">
+                  <p className="text-white/40 text-[8px] sm:text-[10px] font-black tracking-[0.2em] sm:tracking-[0.3em] uppercase mb-3 sm:mb-6">
                     ━━━━━━━━━━━━━━━━━━━
                   </p>
 
-                  <div className="text-amber-300/60 text-[10px] font-black tracking-[0.3em] uppercase mb-3">
+                  <div className="text-amber-300/60 text-[8px] sm:text-[10px] font-black tracking-[0.2em] sm:tracking-[0.3em] uppercase mb-2 sm:mb-3">
                     Love Bombing Risk
                   </div>
 
-                  <p className="text-[56px] sm:text-[68px] leading-none font-black bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(217,70,239,0.3)]">
+                  <p className="text-[32px] xs:text-[40px] sm:text-[68px] leading-none font-black bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(217,70,239,0.3)]">
                     82%
                   </p>
 
-                  <p className="text-lg leading-none font-black text-orange-400 mt-3 mb-2">
+                  <p className="text-sm sm:text-lg leading-none font-black text-orange-400 mt-1.5 sm:mt-3 mb-1 sm:mb-2">
                     Moderate Risk
                   </p>
 
-                  <p className="text-white/40 text-sm font-medium mb-6">
+                  <p className="text-white/40 text-[10px] sm:text-sm font-medium mb-3 sm:mb-6">
                     Potential Love Bombing Patterns
                   </p>
 
-                  <p className="text-white/40 text-[10px] font-black tracking-[0.3em] uppercase">
+                  <p className="text-white/40 text-[8px] sm:text-[10px] font-black tracking-[0.2em] sm:tracking-[0.3em] uppercase">
                     ━━━━━━━━━━━━━━━━━━━
                   </p>
                 </div>
@@ -922,32 +922,32 @@ export default function LoveBombingTestPage() {
         </section>
 
         {/* ---------- INTRO CARD: What Is Love Bombing ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="max-w-7xl mx-auto text-center">
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-pink-600 to-amber-500 flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
-                  <Heart className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
+                <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-pink-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
+                  <Heart className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                 </div>
-                <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-6">
+                <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-4 sm:mb-6">
                   What Is{" "}
                   <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">
                     Love Bombing?
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] leading-relaxed max-w-7xl mx-auto font-medium mb-4">
+                <p className="text-white/50 text-[13px] sm:text-[17px] leading-relaxed max-w-7xl mx-auto font-medium mb-3 sm:mb-4 px-2 sm:px-0">
                   Love bombing is a pattern of excessive attention,
                   affection, gifts, and emotional intensity designed
                   to create rapid attachment and dependency.
                 </p>
-                <p className="text-white/40 text-[14px] sm:text-[15px] leading-relaxed max-w-7xl mx-auto font-medium">
+                <p className="text-white/40 text-[13px] sm:text-[15px] leading-relaxed max-w-7xl mx-auto font-medium px-2 sm:px-0">
                   Not all intense romance is unhealthy.
                   This assessment helps identify potential warning signs.
                 </p>
-                <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-white/40 text-xs font-bold uppercase tracking-wider">
-                  <span className="inline-flex items-center gap-2"><span className="text-rose-300">◇</span> 25 Questions</span>
-                  <span className="inline-flex items-center gap-2"><span className="text-amber-300">◇</span> 7 Categories</span>
-                  <span className="inline-flex items-center gap-2"><span className="text-fuchsia-300">◇</span> 3 Minutes</span>
+                <div className="mt-5 sm:mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-white/40 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
+                  <span className="inline-flex items-center gap-1.5 sm:gap-2"><span className="text-rose-300">◇</span> 25 Questions</span>
+                  <span className="inline-flex items-center gap-1.5 sm:gap-2"><span className="text-amber-300">◇</span> 7 Categories</span>
+                  <span className="inline-flex items-center gap-1.5 sm:gap-2"><span className="text-fuchsia-300">◇</span> 3 Minutes</span>
                 </div>
               </div>
             </GlassCard>
@@ -955,31 +955,31 @@ export default function LoveBombingTestPage() {
         </section>
 
         {/* ---------- QUIZ SECTION ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-6 sm:p-10" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
+            <GlassCard className="p-4 sm:p-10" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 /* ---------- RESULTS ---------- */
-                <div ref={resultRef} className="space-y-10">
+                <div ref={resultRef} className="space-y-6 sm:space-y-10">
                   {/* MAIN SCORE */}
                   <div className="text-center">
-                    <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-xs font-black uppercase tracking-[0.18em] mb-6">
-                      <Heart className="w-4 h-4" />
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
+                      <Heart className="w-3 h-3 sm:w-4 sm:h-4" />
                       Your Love Bombing Risk Score
                     </div>
-                    <div className="mb-4">
+                    <div className="mb-3 sm:mb-4 scale-[0.85] sm:scale-100 origin-top">
                       <CircularMeter
                         percentage={results.percentage}
                         color="#f472b6"
-                        size={200}
+                        size={160}
                       />
                     </div>
-                    <div className="inline-flex items-center gap-3 px-6 py-3 rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.01] border border-white/[0.08] backdrop-blur-xl mb-4">
-                      <h3 className="text-[24px] sm:text-[32px] leading-none font-black bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">
+                    <div className="inline-flex items-center gap-2 sm:gap-3 px-3 py-2 sm:px-6 sm:py-3 rounded-xl sm:rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.01] border border-white/[0.08] backdrop-blur-xl mb-3 sm:mb-4">
+                      <h3 className="text-[18px] sm:text-[32px] leading-none font-black bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">
                         {riskInfo?.label}
                       </h3>
                     </div>
-                    <p className="inline-flex items-center gap-2 px-4 py-2 rounded-full font-bold text-sm mb-4"
+                    <p className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full font-bold text-[11px] sm:text-sm mb-2 sm:mb-4"
                       style={{
                         backgroundColor: results.riskLevel === "healthy" || results.riskLevel === "mostlyHealthy" ? "rgba(52,211,153,0.1)" : "rgba(248,113,113,0.1)",
                         border: `1px solid ${results.riskLevel === "healthy" || results.riskLevel === "mostlyHealthy" ? "rgba(52,211,153,0.2)" : "rgba(248,113,113,0.2)"}`,
@@ -987,26 +987,26 @@ export default function LoveBombingTestPage() {
                       }}
                     >
                       {results.riskLevel === "healthy" || results.riskLevel === "mostlyHealthy" ? (
-                        <CheckCircle className="w-4 h-4" />
+                        <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" />
                       ) : (
-                        <AlertTriangle className="w-4 h-4" />
+                        <AlertTriangle className="w-3 h-3 sm:w-4 sm:h-4" />
                       )}
                       {riskInfo?.subtitle || ""}
                     </p>
-                    <p className="text-white/60 text-sm leading-relaxed max-w-md mx-auto font-medium mt-2">
+                    <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-md mx-auto font-medium mt-1 sm:mt-2 px-2 sm:px-0">
                       {riskInfo?.description}
                     </p>
                   </div>
 
                   {/* RELATIONSHIP HEALTH SUMMARY */}
-                  <GlassCard className="p-6 sm:p-8" glowColor="from-amber-500/8 via-rose-500/5 to-transparent">
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <BookHeart className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-8" glowColor="from-amber-500/8 via-rose-500/5 to-transparent">
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <BookHeart className="w-3 h-3 sm:w-4 sm:h-4" />
                         Relationship Health Summary
                       </div>
                     </div>
-                    <p className="text-white/50 text-sm leading-relaxed max-w-lg mx-auto text-center font-medium">
+                    <p className="text-white/50 text-[12px] sm:text-sm leading-relaxed max-w-7xl mx-auto text-center font-medium px-2 sm:px-0">
                       Your results suggest that some relationship
                       patterns may be progressing unusually quickly.
                       {results.percentage >= 50 && (
@@ -1023,13 +1023,13 @@ export default function LoveBombingTestPage() {
 
                   {/* BREAKDOWN CARDS */}
                   <div>
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <Target className="w-4 h-4" />
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <Target className="w-3 h-3 sm:w-4 sm:h-4" />
                         Category Breakdown
                       </div>
                     </div>
-                    <div className="space-y-4">
+                    <div className="space-y-3 sm:space-y-4">
                       {CATEGORIES.map((cat) => (
                         <AnimatedBar
                           key={cat.id}
@@ -1043,24 +1043,24 @@ export default function LoveBombingTestPage() {
                   </div>
 
                   {/* GREEN FLAGS */}
-                  <GlassCard className="p-6 sm:p-8" glowColor="from-emerald-500/10 via-transparent to-transparent">
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <CheckCircle className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-8" glowColor="from-emerald-500/10 via-transparent to-transparent">
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" />
                         Green Flags
                       </div>
                     </div>
-                    <div className="grid sm:grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3">
                       {results.greenFlags.map((flag, i) => (
-                        <div key={i} className="flex items-center gap-3 px-4 py-3 rounded-xl bg-emerald-500/5 border border-emerald-500/10">
-                          <span className="w-6 h-6 rounded-full bg-emerald-500/20 flex items-center justify-center shrink-0">
-                            <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />
+                        <div key={i} className="flex items-center gap-2 sm:gap-3 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl bg-emerald-500/5 border border-emerald-500/10">
+                          <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-emerald-500/20 flex items-center justify-center shrink-0">
+                            <CheckCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-emerald-400" />
                           </span>
-                          <span className="text-white/70 text-sm font-medium">{flag}</span>
+                          <span className="text-white/70 text-xs sm:text-sm font-medium">{flag}</span>
                         </div>
                       ))}
                       {results.greenFlags.length === 0 && (
-                        <p className="text-white/40 text-sm col-span-2 text-center py-4">
+                        <p className="text-white/40 text-xs sm:text-sm col-span-1 sm:col-span-2 text-center py-3 sm:py-4">
                           No significant green flags identified. Consider focusing on building healthy patterns.
                         </p>
                       )}
@@ -1068,24 +1068,24 @@ export default function LoveBombingTestPage() {
                   </GlassCard>
 
                   {/* POTENTIAL WARNING SIGNS */}
-                  <GlassCard className="p-6 sm:p-8" glowColor="from-rose-500/10 via-transparent to-transparent">
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <AlertTriangle className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-8" glowColor="from-rose-500/10 via-transparent to-transparent">
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <AlertTriangle className="w-3 h-3 sm:w-4 sm:h-4" />
                         Potential Warning Signs
                       </div>
                     </div>
-                    <div className="grid sm:grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3">
                       {results.redFlags.map((flag, i) => (
-                        <div key={i} className="flex items-center gap-3 px-4 py-3 rounded-xl bg-rose-500/5 border border-rose-500/10">
-                          <span className="w-6 h-6 rounded-full bg-rose-500/20 flex items-center justify-center shrink-0">
-                            <AlertTriangle className="w-3.5 h-3.5 text-rose-400" />
+                        <div key={i} className="flex items-center gap-2 sm:gap-3 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl bg-rose-500/5 border border-rose-500/10">
+                          <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-rose-500/20 flex items-center justify-center shrink-0">
+                            <AlertTriangle className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-rose-400" />
                           </span>
-                          <span className="text-white/70 text-sm font-medium">{flag}</span>
+                          <span className="text-white/70 text-xs sm:text-sm font-medium">{flag}</span>
                         </div>
                       ))}
                       {results.redFlags.length === 0 && (
-                        <p className="text-white/40 text-sm col-span-2 text-center py-4">
+                        <p className="text-white/40 text-xs sm:text-sm col-span-1 sm:col-span-2 text-center py-3 sm:py-4">
                           No significant warning signs detected. Your relationship shows healthy patterns.
                         </p>
                       )}
@@ -1093,39 +1093,39 @@ export default function LoveBombingTestPage() {
                   </GlassCard>
 
                   {/* PERSONALIZED ADVICE */}
-                  <GlassCard className="p-6 sm:p-10" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <BookHeart className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <BookHeart className="w-3 h-3 sm:w-4 sm:h-4" />
                         Personalized Advice
                       </div>
                     </div>
-                    <div className="grid sm:grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-4">
                       {results.advice.map((tip, i) => (
-                        <div key={i} className="flex items-start gap-3 px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
-                          <span className="w-6 h-6 rounded-full bg-gradient-to-br from-rose-500 to-amber-400 flex items-center justify-center text-xs text-white font-black shrink-0 mt-0.5">
+                        <div key={i} className="flex items-start gap-2 sm:gap-3 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
+                          <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-gradient-to-br from-rose-500 to-amber-400 flex items-center justify-center text-[10px] sm:text-xs text-white font-black shrink-0 mt-0.5">
                             {i + 1}
                           </span>
-                          <span className="text-white/60 text-sm font-medium">{tip}</span>
+                          <span className="text-white/60 text-xs sm:text-sm font-medium">{tip}</span>
                         </div>
                       ))}
                     </div>
                   </GlassCard>
 
                   {/* ---------- LOVE BOMBING VS GENUINE LOVE ---------- */}
-                  <GlassCard className="p-6 sm:p-10" glowColor="from-amber-500/10 via-rose-500/5 to-transparent">
-                    <div className="text-center mb-8">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <Heart className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/10 via-rose-500/5 to-transparent">
+                    <div className="text-center mb-4 sm:mb-8">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <Heart className="w-3 h-3 sm:w-4 sm:h-4" />
                         Love Bombing vs Genuine Love
                       </div>
                     </div>
-                    <div className="overflow-x-auto rounded-2xl border border-white/[0.06]">
-                      <table className="w-full text-left text-sm">
+                    <div className="overflow-x-auto rounded-xl sm:rounded-2xl border border-white/[0.06]">
+                      <table className="w-full text-left text-[11px] sm:text-sm">
                         <thead>
                           <tr className="border-b border-white/[0.06]">
-                            <th className="p-4 sm:p-5 font-black text-rose-300 bg-rose-500/5">Love Bombing ⚠️</th>
-                            <th className="p-4 sm:p-5 font-black text-emerald-300 bg-emerald-500/5">Genuine Love ✅</th>
+                            <th className="p-2 sm:p-5 font-black text-rose-300 bg-rose-500/5">Love Bombing ⚠️</th>
+                            <th className="p-2 sm:p-5 font-black text-emerald-300 bg-emerald-500/5">Genuine Love ✅</th>
                           </tr>
                         </thead>
                         <tbody>
@@ -1142,8 +1142,8 @@ export default function LoveBombingTestPage() {
                             { bomb: "Creates confusion", love: "Creates clarity" },
                           ].map((row, i) => (
                             <tr key={i} className={`border-b border-white/[0.04] ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
-                              <td className="p-4 sm:p-5 text-rose-400/80 font-medium">{row.bomb}</td>
-                              <td className="p-4 sm:p-5 text-emerald-300/80 font-medium">{row.love}</td>
+                              <td className="p-2 sm:p-5 text-rose-400/80 font-medium">{row.bomb}</td>
+                              <td className="p-2 sm:p-5 text-emerald-300/80 font-medium">{row.love}</td>
                             </tr>
                           ))}
                         </tbody>
@@ -1152,20 +1152,20 @@ export default function LoveBombingTestPage() {
                   </GlassCard>
 
                   {/* ---------- RELATIONSHIP HEALTH METER ---------- */}
-                  <GlassCard className="p-6 sm:p-10" glowColor="from-rose-500/8 via-amber-500/5 to-transparent">
-                    <div className="text-center mb-8">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <Shield className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-10" glowColor="from-rose-500/8 via-amber-500/5 to-transparent">
+                    <div className="text-center mb-4 sm:mb-8">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <Shield className="w-3 h-3 sm:w-4 sm:h-4" />
                         Relationship Health Meter
                       </div>
                     </div>
-                    <div className="space-y-5">
+                    <div className="space-y-4 sm:space-y-5">
                       <div>
                         <div className="flex items-center justify-between mb-1">
-                          <span className="text-white/60 text-xs font-bold uppercase tracking-wider">Relationship Pace</span>
-                          <span className="text-white font-black text-xs">{results.categoryPercentages.relationshipSpeed}%</span>
+                          <span className="text-white/60 text-[10px] sm:text-xs font-bold uppercase tracking-wider">Relationship Pace</span>
+                          <span className="text-white font-black text-[10px] sm:text-xs">{results.categoryPercentages.relationshipSpeed}%</span>
                         </div>
-                        <div className="w-full h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+                        <div className="w-full h-2.5 sm:h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
                           <div className="h-full rounded-full transition-all duration-[1500ms] ease-out" style={{
                             width: `${results.categoryPercentages.relationshipSpeed}%`,
                             background: `linear-gradient(90deg, ${results.categoryPercentages.relationshipSpeed <= 25 ? "#34d399" : results.categoryPercentages.relationshipSpeed <= 50 ? "#fbbf24" : "#f87171"}, ${results.categoryPercentages.relationshipSpeed <= 50 ? "#34d399" : "#f87171"})`,
@@ -1175,10 +1175,10 @@ export default function LoveBombingTestPage() {
                       </div>
                       <div>
                         <div className="flex items-center justify-between mb-1">
-                          <span className="text-white/60 text-xs font-bold uppercase tracking-wider">Boundaries</span>
-                          <span className="text-white font-black text-xs">{results.categoryPercentages.boundaries}%</span>
+                          <span className="text-white/60 text-[10px] sm:text-xs font-bold uppercase tracking-wider">Boundaries</span>
+                          <span className="text-white font-black text-[10px] sm:text-xs">{results.categoryPercentages.boundaries}%</span>
                         </div>
-                        <div className="w-full h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+                        <div className="w-full h-2.5 sm:h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
                           <div className="h-full rounded-full transition-all duration-[1500ms] ease-out" style={{
                             width: `${100 - results.categoryPercentages.boundaries}%`,
                             background: `linear-gradient(90deg, ${(100 - results.categoryPercentages.boundaries) <= 25 ? "#34d399" : (100 - results.categoryPercentages.boundaries) <= 50 ? "#fbbf24" : "#f87171"}, ${(100 - results.categoryPercentages.boundaries) <= 50 ? "#34d399" : "#f87171"})`,
@@ -1188,10 +1188,10 @@ export default function LoveBombingTestPage() {
                       </div>
                       <div>
                         <div className="flex items-center justify-between mb-1">
-                          <span className="text-white/60 text-xs font-bold uppercase tracking-wider">Trust</span>
-                          <span className="text-white font-black text-xs">{100 - Math.min(results.categoryPercentages.control, 100)}%</span>
+                          <span className="text-white/60 text-[10px] sm:text-xs font-bold uppercase tracking-wider">Trust</span>
+                          <span className="text-white font-black text-[10px] sm:text-xs">{100 - Math.min(results.categoryPercentages.control, 100)}%</span>
                         </div>
-                        <div className="w-full h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+                        <div className="w-full h-2.5 sm:h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
                           <div className="h-full rounded-full transition-all duration-[1500ms] ease-out" style={{
                             width: `${100 - Math.min(results.categoryPercentages.control, 100)}%`,
                             background: `linear-gradient(90deg, ${(100 - results.categoryPercentages.control) <= 25 ? "#34d399" : (100 - results.categoryPercentages.control) <= 50 ? "#fbbf24" : "#f87171"}, ${(100 - results.categoryPercentages.control) <= 50 ? "#34d399" : "#f87171"})`,
@@ -1201,10 +1201,10 @@ export default function LoveBombingTestPage() {
                       </div>
                       <div>
                         <div className="flex items-center justify-between mb-1">
-                          <span className="text-white/60 text-xs font-bold uppercase tracking-wider">Independence</span>
-                          <span className="text-white font-black text-xs">{100 - Math.min(results.categoryPercentages.dependency, 100)}%</span>
+                          <span className="text-white/60 text-[10px] sm:text-xs font-bold uppercase tracking-wider">Independence</span>
+                          <span className="text-white font-black text-[10px] sm:text-xs">{100 - Math.min(results.categoryPercentages.dependency, 100)}%</span>
                         </div>
-                        <div className="w-full h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+                        <div className="w-full h-2.5 sm:h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
                           <div className="h-full rounded-full transition-all duration-[1500ms] ease-out" style={{
                             width: `${100 - Math.min(results.categoryPercentages.dependency, 100)}%`,
                             background: `linear-gradient(90deg, ${(100 - results.categoryPercentages.dependency) <= 25 ? "#34d399" : (100 - results.categoryPercentages.dependency) <= 50 ? "#fbbf24" : "#f87171"}, ${(100 - results.categoryPercentages.dependency) <= 50 ? "#34d399" : "#f87171"})`,
@@ -1214,10 +1214,10 @@ export default function LoveBombingTestPage() {
                       </div>
                       <div>
                         <div className="flex items-center justify-between mb-1">
-                          <span className="text-white/60 text-xs font-bold uppercase tracking-wider">Respect</span>
-                          <span className="text-white font-black text-xs">{results.categoryPercentages.boundaries}%</span>
+                          <span className="text-white/60 text-[10px] sm:text-xs font-bold uppercase tracking-wider">Respect</span>
+                          <span className="text-white font-black text-[10px] sm:text-xs">{results.categoryPercentages.boundaries}%</span>
                         </div>
-                        <div className="w-full h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+                        <div className="w-full h-2.5 sm:h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
                           <div className="h-full rounded-full transition-all duration-[1500ms] ease-out" style={{
                             width: `${results.categoryPercentages.boundaries}%`,
                             background: `linear-gradient(90deg, ${results.categoryPercentages.boundaries >= 60 ? "#34d399" : results.categoryPercentages.boundaries >= 40 ? "#fbbf24" : "#f87171"}, ${results.categoryPercentages.boundaries >= 40 ? "#34d399" : "#f87171"})`,
@@ -1229,46 +1229,46 @@ export default function LoveBombingTestPage() {
                   </GlassCard>
 
                   {/* ACTION BUTTONS */}
-                  <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+                  <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
                     <button
                       onClick={shareResult}
-                      className="inline-flex items-center justify-center gap-3 px-10 h-[56px] rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white font-black tracking-[0.08em] uppercase hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(217,70,239,0.2)]"
+                      className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(217,70,239,0.2)]"
                     >
                       {copied ? (
                         <>
-                          <Sparkles className="w-4 h-4" />
+                          <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                           Copied!
                         </>
                       ) : (
                         <>
-                          <Share2 className="w-4 h-4" />
+                          <Share2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                           Share Result
                         </>
                       )}
                     </button>
                     <button
                       onClick={resetQuiz}
-                      className="inline-flex items-center justify-center gap-3 px-10 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300 w-full sm:w-auto"
+                      className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300 w-full sm:w-auto"
                     >
-                      <RefreshCw className="w-4 h-4" />
+                      <RefreshCw className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                       Take Test Again
                     </button>
                   </div>
 
                   {/* ---------- SHARE CARD ---------- */}
-                  <GlassCard className="p-8 sm:p-12 text-center" glowColor="from-amber-500/15 via-rose-500/10 to-fuchsia-500/5">
-                    <p className="text-amber-300 text-xs sm:text-sm font-black tracking-[0.25em] uppercase mb-6">
-                      <Diamond className="inline-block w-4 h-4 fill-amber-300 mr-1" />
+                  <GlassCard className="p-5 sm:p-12 text-center" glowColor="from-amber-500/15 via-rose-500/10 to-fuchsia-500/5">
+                    <p className="text-amber-300 text-[10px] sm:text-sm font-black tracking-[0.18em] sm:tracking-[0.25em] uppercase mb-3 sm:mb-6">
+                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-amber-300 mr-0.5 sm:mr-1" />
                       LOVEVERSE
-                      <Diamond className="inline-block w-4 h-4 fill-amber-300 ml-1" />
+                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-amber-300 ml-0.5 sm:ml-1" />
                     </p>
-                    <p className="text-white/40 text-xs font-medium tracking-[0.2em] uppercase mb-3">
+                    <p className="text-white/40 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-2 sm:mb-3">
                       Love Bombing Test
                     </p>
-                    <p className="text-[48px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent mb-4">
+                    <p className="text-[32px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent mb-2 sm:mb-4">
                       {results.percentage}%
                     </p>
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border font-bold text-sm mb-4"
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full border font-bold text-[11px] sm:text-sm mb-2 sm:mb-4"
                       style={{
                         backgroundColor: results.riskLevel === "healthy" || results.riskLevel === "mostlyHealthy" ? "rgba(52,211,153,0.1)" : "rgba(248,113,113,0.1)",
                         borderColor: results.riskLevel === "healthy" || results.riskLevel === "mostlyHealthy" ? "rgba(52,211,153,0.2)" : "rgba(248,113,113,0.2)",
@@ -1277,54 +1277,54 @@ export default function LoveBombingTestPage() {
                     >
                       {riskInfo?.subtitle || ""}
                     </div>
-                    <p className="text-white/25 text-xs font-mono tracking-[0.2em] uppercase">
+                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">
                       Relationship Psychology Assessment
                     </p>
-                    <p className="text-white/20 text-xs font-mono tracking-[0.2em] uppercase mt-1">
+                    <p className="text-white/20 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase mt-0.5 sm:mt-1">
                       myloveverse.com
                     </p>
                   </GlassCard>
                 </div>
               ) : showIntro ? (
                 /* ---------- INTRO ---------- */
-                <div className="text-center space-y-8">
-                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
-                    <Heart className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
+                <div className="text-center space-y-5 sm:space-y-8">
+                  <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
+                    <Heart className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                   </div>
                   <div>
-                    <h2 className="text-[24px] sm:text-[32px] font-black mb-4">
+                    <h2 className="text-[20px] sm:text-[32px] font-black mb-3 sm:mb-4">
                       Love{" "}
                       <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">
                         Bombing Test
                       </span>
                     </h2>
-                    <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-lg mx-auto">
+                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">
                       Answer 25 questions across 7 categories to assess
                       your relationship patterns. Identify potential
                       love bombing behaviors and get personalized insights.
                     </p>
                   </div>
-                  <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 sm:gap-3 max-w-lg mx-auto">
+                  <div className="grid grid-cols-4 gap-1.5 sm:gap-3 max-w-7xl mx-auto">
                     {CATEGORIES.map((cat) => (
                       <div
                         key={cat.id}
-                        className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-3 text-center hover:bg-white/[0.06] transition-all duration-300"
+                        className="rounded-xl sm:rounded-2xl bg-white/[0.03] border border-white/[0.06] p-2 sm:p-3 text-center hover:bg-white/[0.06] transition-all duration-300"
                       >
-                        <span className="text-2xl block mb-1">{cat.icon}</span>
-                        <span className="text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">
+                        <span className="text-lg sm:text-2xl block mb-0.5 sm:mb-1">{cat.icon}</span>
+                        <span className="text-[6px] xs:text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">
                           {cat.label}
                         </span>
                       </div>
                     ))}
                   </div>
-                  <div className="text-white/40 text-xs font-medium">
+                  <div className="text-white/40 text-[11px] sm:text-xs font-medium">
                     25 questions · 7 categories · 3 minutes
                   </div>
                   <button
                     onClick={() => setShowIntro(false)}
-                    className="inline-flex items-center justify-center gap-3 px-10 h-[60px] rounded-full bg-gradient-to-r from-rose-600 to-amber-500 text-white font-black tracking-[0.08em] uppercase text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-8 sm:px-10 h-[50px] sm:h-[60px] rounded-full bg-gradient-to-r from-rose-600 to-amber-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]"
                   >
-                    <Zap className="w-5 h-5" />
+                    <Zap className="w-4 h-4 sm:w-5 sm:h-5" />
                     Start The Test
                   </button>
                 </div>
@@ -1332,23 +1332,23 @@ export default function LoveBombingTestPage() {
                 /* ---------- QUESTIONS ---------- */
                 <div>
                   {/* PROGRESS */}
-                  <div className="mb-6">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-white/40 text-xs font-bold uppercase tracking-wider">
+                  <div className="mb-4 sm:mb-6">
+                    <div className="flex items-center justify-between mb-1.5 sm:mb-2">
+                      <span className="text-white/40 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
                         Question {currentQuestion + 1} of {QUESTIONS.length}
                       </span>
-                      <span className="text-white/40 text-xs font-bold">
+                      <span className="text-white/40 text-[10px] sm:text-xs font-bold">
                         {getQuestionsAnswered()}/{QUESTIONS.length}
                       </span>
                     </div>
                     {/* Category indicator */}
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="text-sm">{currentCategory?.icon}</span>
-                      <span className="text-white/30 text-xs font-bold uppercase tracking-wider">
+                    <div className="flex items-center gap-1.5 sm:gap-2 mb-1.5 sm:mb-2">
+                      <span className="text-sm sm:text-base">{currentCategory?.icon}</span>
+                      <span className="text-white/30 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
                         {currentCategory?.label}
                       </span>
                     </div>
-                    <div className="w-full h-2 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+                    <div className="w-full h-1.5 sm:h-2 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
                       <div
                         className="h-full rounded-full transition-all duration-500 ease-out bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500"
                         style={{ width: `${progressPercent}%` }}
@@ -1357,14 +1357,14 @@ export default function LoveBombingTestPage() {
                   </div>
 
                   {/* QUESTION */}
-                  <div className="mb-6">
-                    <h3 className="text-[18px] sm:text-[22px] font-black leading-tight text-center">
+                  <div className="mb-4 sm:mb-6">
+                    <h3 className="text-[16px] sm:text-[22px] font-black leading-tight text-center px-2 sm:px-0">
                       {QUESTIONS[currentQuestion].text}
                     </h3>
                     {QUESTIONS[currentQuestion].isRedFlag && (
-                      <div className="flex items-center justify-center gap-1.5 mt-3">
-                        <AlertTriangle className="w-3.5 h-3.5 text-rose-400/60" />
-                        <span className="text-rose-400/60 text-xs font-bold uppercase tracking-wider">
+                      <div className="flex items-center justify-center gap-1.5 mt-2 sm:mt-3">
+                        <AlertTriangle className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-rose-400/60" />
+                        <span className="text-rose-400/60 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
                           Love bombing indicator
                         </span>
                       </div>
@@ -1372,21 +1372,21 @@ export default function LoveBombingTestPage() {
                   </div>
 
                   {/* OPTIONS */}
-                  <div className="space-y-3">
+                  <div className="space-y-2 sm:space-y-3">
                     {QUESTIONS[currentQuestion].options.map((opt, idx) => (
                       <button
                         key={idx}
                         onClick={() => handleAnswer(opt.score)}
-                        className="w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.08] hover:border-white/[0.15] active:scale-[0.98] group"
+                        className="w-full text-left p-3 sm:p-5 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.08] hover:border-white/[0.15] active:scale-[0.98] group"
                       >
-                        <div className="flex items-center gap-4">
-                          <div className="w-8 h-8 rounded-full bg-white/[0.05] border border-white/[0.08] flex items-center justify-center shrink-0 group-hover:border-rose-400/30 group-hover:bg-rose-500/10 transition-all duration-300">
-                            <span className="text-sm font-bold text-white/40 group-hover:text-rose-300 transition-colors duration-300">
+                        <div className="flex items-center gap-3 sm:gap-4">
+                          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/[0.05] border border-white/[0.08] flex items-center justify-center shrink-0 group-hover:border-rose-400/30 group-hover:bg-rose-500/10 transition-all duration-300">
+                            <span className="text-xs sm:text-sm font-bold text-white/40 group-hover:text-rose-300 transition-colors duration-300">
                               {idx + 1}
                             </span>
                           </div>
                           <div>
-                            <span className="block text-base sm:text-lg font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-amber-200 group-hover:to-rose-300 transition-all duration-300">
+                            <span className="block text-[14px] sm:text-lg font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-amber-200 group-hover:to-rose-300 transition-all duration-300">
                               {opt.text}
                             </span>
                           </div>
@@ -1396,18 +1396,18 @@ export default function LoveBombingTestPage() {
                   </div>
 
                   {/* NAVIGATION */}
-                  <div className="flex items-center justify-between mt-8 sm:mt-10">
+                  <div className="flex items-center justify-between mt-6 sm:mt-10">
                     <button
                       onClick={handleBack}
                       disabled={currentQuestion === 0}
-                      className="px-6 h-[52px] rounded-full border border-white/[0.12] text-white/50 font-bold uppercase tracking-[0.08em] text-xs disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white/[0.04] hover:text-white/80 transition-all duration-300"
+                      className="px-4 sm:px-6 h-[42px] sm:h-[52px] rounded-full border border-white/[0.12] text-white/50 font-bold uppercase tracking-[0.06em] sm:tracking-[0.08em] text-[10px] sm:text-xs disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white/[0.04] hover:text-white/80 transition-all duration-300"
                     >
                       Back
                     </button>
-                    <span className="text-white/20 text-xs font-medium">
+                    <span className="text-white/20 text-[11px] sm:text-xs font-medium">
                       {currentQuestion + 1} / {QUESTIONS.length}
                     </span>
-                    <div className="w-[88px]" /> {/* Spacer for alignment */}
+                    <div className="w-[60px] sm:w-[88px]" /> {/* Spacer for alignment */}
                   </div>
                 </div>
               )}
@@ -1416,41 +1416,29 @@ export default function LoveBombingTestPage() {
         </section>
 
         {/* ---------- SEO: What Is Love Bombing (long) ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 What Is Love Bombing?
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Love bombing is a psychological manipulation tactic characterized by the excessive and overwhelming display of affection, attention, gifts, and emotional intensity, typically in the early stages of a romantic relationship. The term was popularized by clinical psychologist Dr. Dale Archer, who described it as a pattern of "intense attention, praise, and flattery" designed to create rapid emotional attachment and dependency in the recipient. While the behaviors associated with love bombing may initially feel flattering and romantic, they often serve as a gateway to more controlling and manipulative behaviors.
-                </p>
-                <p>
-                  <strong>Origins and Psychology.</strong> The concept of love bombing has roots in attachment theory and the study of narcissistic personality disorder. Psychologists have observed that individuals with narcissistic tendencies often employ love bombing as a strategy to quickly secure admiration, control, and emotional supply from a new partner. The tactic exploits the human brain's reward system—the intense affection triggers the release of dopamine, oxytocin, and other feel-good neurotransmitters, creating a powerful emotional bond that can be difficult to break. This biochemical reaction is similar to addiction, making love bombing particularly effective at creating dependency.
-                </p>
-                <p>
-                  <strong>Love Bombing in Modern Dating.</strong> In the age of dating apps and social media, love bombing has become increasingly prevalent and easier to execute. The digital landscape allows partners to flood each other with constant messages, compliments, and declarations of love from the very beginning of a relationship. Social media provides opportunities for public displays of affection that can accelerate attachment. The speed and intensity of modern dating, combined with the anonymity and reduced accountability of online interactions, create fertile ground for love bombing behaviors to flourish. Recognizing these patterns in digital dating contexts is essential for protecting yourself from emotional manipulation.
-                </p>
-                <p>
-                  <strong>Key Characteristics.</strong> Love bombing typically involves several key characteristics: rapid progression of the relationship (moving from casual dating to serious commitment in weeks or even days); excessive compliments and idealization (being told you're "perfect," "the one," or their "soulmate" very early); constant and overwhelming communication (texting, calling, wanting to spend every moment together); lavish gifts and grand gestures that create a sense of obligation; pressure for exclusivity and commitment before truly knowing each other; isolation from friends and family as the partner demands more and more of your time and attention; and intense emotional swings that leave you feeling both exhilarated and confused.
-                </p>
-                <p>
-                  <strong>Narcissistic Love Bombing.</strong> Love bombing is strongly associated with narcissistic personality disorder (NPD), though not everyone who engages in love bombing has NPD. In narcissistic love bombing, the excessive affection is not about genuine love but about securing a source of "narcissistic supply"—admiration, validation, and control. The narcissist idealizes their partner in the beginning, projecting onto them an image of perfection. Once the partner is emotionally invested, the idealization typically shifts to devaluation, where the narcissist begins to criticize, control, and devalue the same person they once placed on a pedestal. Understanding this cycle is crucial for recognizing narcissistic abuse patterns.
-                </p>
-                <p>
-                  <strong>The Love Bombing Cycle.</strong> Love bombing is often the first phase of a predictable cycle in manipulative relationships. The cycle begins with idealization—intense affection, admiration, and attention. This is followed by devaluation—criticism, withdrawal, control, and emotional manipulation. The final phase is discard or intermittent reinforcement, where the manipulator alternates between affection and withdrawal to maintain control and confusion. This cycle creates a trauma bond, a powerful emotional attachment that forms as a result of intermittent reinforcement. Breaking free from this cycle requires awareness, support, and often professional help.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>Love bombing is a psychological manipulation tactic characterized by the excessive and overwhelming display of affection, attention, gifts, and emotional intensity, typically in the early stages of a romantic relationship. The term was popularized by clinical psychologist Dr. Dale Archer, who described it as a pattern of "intense attention, praise, and flattery" designed to create rapid emotional attachment and dependency in the recipient. While the behaviors associated with love bombing may initially feel flattering and romantic, they often serve as a gateway to more controlling and manipulative behaviors.</p>
+                <p><strong>Origins and Psychology.</strong> The concept of love bombing has roots in attachment theory and the study of narcissistic personality disorder. Psychologists have observed that individuals with narcissistic tendencies often employ love bombing as a strategy to quickly secure admiration, control, and emotional supply from a new partner. The tactic exploits the human brain's reward system—the intense affection triggers the release of dopamine, oxytocin, and other feel-good neurotransmitters, creating a powerful emotional bond that can be difficult to break. This biochemical reaction is similar to addiction, making love bombing particularly effective at creating dependency.</p>
+                <p><strong>Love Bombing in Modern Dating.</strong> In the age of dating apps and social media, love bombing has become increasingly prevalent and easier to execute. The digital landscape allows partners to flood each other with constant messages, compliments, and declarations of love from the very beginning of a relationship. Social media provides opportunities for public displays of affection that can accelerate attachment. The speed and intensity of modern dating, combined with the anonymity and reduced accountability of online interactions, create fertile ground for love bombing behaviors to flourish. Recognizing these patterns in digital dating contexts is essential for protecting yourself from emotional manipulation.</p>
+                <p><strong>Key Characteristics.</strong> Love bombing typically involves several key characteristics: rapid progression of the relationship (moving from casual dating to serious commitment in weeks or even days); excessive compliments and idealization (being told you're "perfect," "the one," or their "soulmate" very early); constant and overwhelming communication (texting, calling, wanting to spend every moment together); lavish gifts and grand gestures that create a sense of obligation; pressure for exclusivity and commitment before truly knowing each other; isolation from friends and family as the partner demands more and more of your time and attention; and intense emotional swings that leave you feeling both exhilarated and confused.</p>
+                <p><strong>Narcissistic Love Bombing.</strong> Love bombing is strongly associated with narcissistic personality disorder (NPD), though not everyone who engages in love bombing has NPD. In narcissistic love bombing, the excessive affection is not about genuine love but about securing a source of "narcissistic supply"—admiration, validation, and control. The narcissist idealizes their partner in the beginning, projecting onto them an image of perfection. Once the partner is emotionally invested, the idealization typically shifts to devaluation, where the narcissist begins to criticize, control, and devalue the same person they once placed on a pedestal. Understanding this cycle is crucial for recognizing narcissistic abuse patterns.</p>
+                <p><strong>The Love Bombing Cycle.</strong> Love bombing is often the first phase of a predictable cycle in manipulative relationships. The cycle begins with idealization—intense affection, admiration, and attention. This is followed by devaluation—criticism, withdrawal, control, and emotional manipulation. The final phase is discard or intermittent reinforcement, where the manipulator alternates between affection and withdrawal to maintain control and confusion. This cycle creates a trauma bond, a powerful emotional attachment that forms as a result of intermittent reinforcement. Breaking free from this cycle requires awareness, support, and often professional help.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- SEO: Signs Of Love Bombing ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Signs Of Love Bombing
               </h2>
 
@@ -1462,12 +1450,12 @@ export default function LoveBombingTestPage() {
                 { title: "Isolation From Friends and Family", desc: "Isolation is a hallmark of love bombing and emotional manipulation. The love bomber gradually distances you from your support network by monopolizing your time, criticizing your friends and family, creating conflicts around your relationships with others, or making you feel guilty for wanting to spend time away from them. Over time, you may find yourself increasingly alone, dependent solely on your partner for emotional support. This isolation makes it harder to recognize unhealthy patterns and easier for the love bomber to maintain control." },
                 { title: "Emotional Dependency", desc: "Love bombers work quickly to create emotional dependency in their partners. They may claim they 'can't live without you,' that you're the only person who understands them, or that their happiness depends entirely on you. These statements create a heavy burden of responsibility for your partner's emotional wellbeing. You may find yourself walking on eggshells, managing their feelings, and sacrificing your own needs to keep them happy. Healthy love supports emotional independence—it doesn't demand that you be responsible for your partner's entire emotional world." },
               ].map((item, i) => (
-                <div key={i} className="mb-8 last:mb-0">
-                  <h3 className="text-[18px] sm:text-[22px] leading-tight tracking-[-0.5px] font-black mb-3 flex items-center gap-3">
-                    <span className="text-2xl text-rose-400">⚠</span>
+                <div key={i} className="mb-4 sm:mb-8 last:mb-0">
+                  <h3 className="text-[16px] sm:text-[22px] leading-tight tracking-[-0.3px] sm:tracking-[-0.5px] font-black mb-2 sm:mb-3 flex items-center gap-2 sm:gap-3">
+                    <span className="text-lg sm:text-2xl text-rose-400">⚠</span>
                     {item.title}
                   </h3>
-                  <p className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9]">
+                  <p className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9]">
                     {item.desc}
                   </p>
                 </div>
@@ -1477,22 +1465,22 @@ export default function LoveBombingTestPage() {
         </section>
 
         {/* ---------- SEO: Love Bombing vs Genuine Love ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3 sm:mb-6">
                 Love Bombing vs Genuine Love
               </h2>
-              <p className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] mb-8">
-                Understanding the difference between love bombing and genuine romantic love is essential for protecting your emotional health. While both can involve strong feelings and romantic gestures, the underlying intentions, patterns, and outcomes are fundamentally different. Below is a comprehensive comparison to help you distinguish between the two.
+              <p className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] mb-4 sm:mb-8">
+                Understanding the difference between love bombing and genuine romantic love is essential for protecting your emotional health. Below is a comprehensive comparison to help you distinguish between the two.
               </p>
 
-              <div className="overflow-x-auto rounded-2xl border border-white/[0.06]">
-                <table className="w-full text-left text-sm">
+              <div className="overflow-x-auto rounded-xl sm:rounded-2xl border border-white/[0.06]">
+                <table className="w-full text-left text-[11px] sm:text-sm">
                   <thead>
                     <tr className="border-b border-white/[0.06]">
-                      <th className="p-4 sm:p-5 font-black text-rose-300 bg-rose-500/5">Love Bombing ⚠️</th>
-                      <th className="p-4 sm:p-5 font-black text-emerald-300 bg-emerald-500/5">Genuine Love ✅</th>
+                      <th className="p-2 sm:p-5 font-black text-rose-300 bg-rose-500/5">Love Bombing ⚠️</th>
+                      <th className="p-2 sm:p-5 font-black text-emerald-300 bg-emerald-500/5">Genuine Love ✅</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -1512,8 +1500,8 @@ export default function LoveBombingTestPage() {
                       { bomb: "Designed to fill their emotional needs", love: "Shared mutual care and respect" },
                     ].map((row, i) => (
                       <tr key={i} className={`border-b border-white/[0.04] ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
-                        <td className="p-4 sm:p-5 text-rose-400/80 font-medium">{row.bomb}</td>
-                        <td className="p-4 sm:p-5 text-emerald-300/80 font-medium">{row.love}</td>
+                        <td className="p-2 sm:p-5 text-rose-400/80 font-medium">{row.bomb}</td>
+                        <td className="p-2 sm:p-5 text-emerald-300/80 font-medium">{row.love}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -1524,205 +1512,139 @@ export default function LoveBombingTestPage() {
         </section>
 
         {/* ---------- SEO: Why People Love Bomb ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Why People Love Bomb
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  <strong>Insecurity and Low Self-Esteem.</strong> Some individuals use love bombing as a way to secure validation and boost their own self-worth. By overwhelming a partner with affection and attention, they seek constant reassurance that they are loved, valued, and wanted. The partner's positive response temporarily alleviates their deep-seated insecurity. However, this external validation is unsustainable—the love bomber needs increasing amounts of attention and affirmation to maintain their self-esteem, leading to escalating demands on their partner. When the partner inevitably cannot meet these unrealistic needs, the love bomber may become resentful, withdrawn, or controlling.
-                </p>
-                <p>
-                  <strong>Attachment Styles.</strong> Attachment theory provides valuable insight into why people engage in love bombing. Individuals with anxious attachment styles may use intense affection as a strategy to quickly secure commitment and prevent abandonment. Their fear of being alone or rejected drives them to accelerate relationship progression. On the other end, individuals with avoidant attachment may use love bombing to rapidly hook a partner, then withdraw when the relationship becomes too close—creating the push-pull dynamic characteristic of love bombing cycles. Understanding your own and your partner's attachment styles can help you recognize and address these patterns.
-                </p>
-                <p>
-                  <strong>Manipulation and Control.</strong> For some, love bombing is a deliberate manipulation tactic used to gain control over another person. This is particularly common in individuals with narcissistic, antisocial, or borderline personality traits. The love bomber intentionally creates emotional dependency so that their partner becomes easier to control, isolate, and exploit. These individuals often lack genuine empathy and view relationships as power dynamics rather than partnerships. Their love bombing is calculated—a means to an end. Recognizing the intentional nature of this manipulation is crucial for breaking free from it.
-                </p>
-                <p>
-                  <strong>Need for Validation.</strong> Some people love bomb because they have an insatiable need for external validation. The intensity of the pursuit and the partner's positive response provides a temporary sense of worth and significance. However, this validation is addictive and short-lived. Once the partner is secured, the high fades, and the love bomber may begin seeking new sources of validation—leading to the devaluation phase. This pattern is common in narcissistic individuals who require constant admiration to maintain their self-image. The partner is valued not as a person, but as a source of narcissistic supply.
-                </p>
-                <p>
-                  <strong>Learned Behavior.</strong> Love bombing can also be a learned behavior from past relationships or family dynamics. Someone who grew up in an environment where love was conditional, intense, or chaotic may replicate these patterns in their adult relationships. They may genuinely believe that extreme displays of affection are normal or necessary for love. They may not be consciously trying to manipulate—they may simply lack the skills for healthy, gradual relationship-building. In these cases, education, self-awareness, and therapy can help individuals learn healthier relationship patterns.
-                </p>
-                <p>
-                  <strong>Unresolved Trauma.</strong> Unresolved trauma can drive love bombing behaviors. Individuals who have experienced abandonment, betrayal, or emotional neglect may use intense affection to prevent perceived threats of abandonment. Their love bombing is driven by fear rather than genuine love. The rapid attachment serves as a protective mechanism—by securing commitment quickly, they attempt to prevent the pain of potential loss. However, this strategy backfires, as the intense pressure often drives partners away or creates the very abandonment they fear. Healing from trauma is essential for developing secure, healthy relationship patterns.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p><strong>Insecurity and Low Self-Esteem.</strong> Some individuals use love bombing as a way to secure validation and boost their own self-worth. By overwhelming a partner with affection and attention, they seek constant reassurance that they are loved, valued, and wanted. The partner's positive response temporarily alleviates their deep-seated insecurity. However, this external validation is unsustainable—the love bomber needs increasing amounts of attention and affirmation to maintain their self-esteem, leading to escalating demands on their partner.</p>
+                <p><strong>Attachment Styles.</strong> Attachment theory provides valuable insight into why people engage in love bombing. Individuals with anxious attachment styles may use intense affection as a strategy to quickly secure commitment and prevent abandonment. Their fear of being alone or rejected drives them to accelerate relationship progression. On the other end, individuals with avoidant attachment may use love bombing to rapidly hook a partner, then withdraw when the relationship becomes too close—creating the push-pull dynamic characteristic of love bombing cycles.</p>
+                <p><strong>Manipulation and Control.</strong> For some, love bombing is a deliberate manipulation tactic used to gain control over another person. This is particularly common in individuals with narcissistic, antisocial, or borderline personality traits. The love bomber intentionally creates emotional dependency so that their partner becomes easier to control, isolate, and exploit. These individuals often lack genuine empathy and view relationships as power dynamics rather than partnerships.</p>
+                <p><strong>Need for Validation.</strong> Some people love bomb because they have an insatiable need for external validation. The intensity of the pursuit and the partner's positive response provides a temporary sense of worth and significance. However, this validation is addictive and short-lived. Once the partner is secured, the high fades, and the love bomber may begin seeking new sources of validation—leading to the devaluation phase.</p>
+                <p><strong>Learned Behavior.</strong> Love bombing can also be a learned behavior from past relationships or family dynamics. Someone who grew up in an environment where love was conditional, intense, or chaotic may replicate these patterns in their adult relationships. They may genuinely believe that extreme displays of affection are normal or necessary for love.</p>
+                <p><strong>Unresolved Trauma.</strong> Unresolved trauma can drive love bombing behaviors. Individuals who have experienced abandonment, betrayal, or emotional neglect may use intense affection to prevent perceived threats of abandonment. Their love bombing is driven by fear rather than genuine love. The rapid attachment serves as a protective mechanism—by securing commitment quickly, they attempt to prevent the pain of potential loss.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- SEO: Can Love Bombing Be Unintentional ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Can Love Bombing Be Unintentional?
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Yes, love bombing can be unintentional in certain circumstances. While the term is often associated with deliberate manipulation, some individuals engage in love bombing behaviors without conscious intent to control or exploit. Understanding the distinction between intentional and unintentional love bombing is important for evaluating relationship dynamics and determining appropriate responses.
-                </p>
-                <p>
-                  <strong>Personality and Temperament.</strong> Some people are naturally effusive, enthusiastic, and intense in their emotional expressions. They may shower a new partner with affection because that is simply how they express interest and excitement. These individuals may not be trying to manipulate—they may genuinely feel overwhelming emotions that they express openly. However, even unintentional love bombing can create problems in a relationship. The intensity can overwhelm a partner, create unrealistic expectations, and establish patterns that are difficult to maintain long-term. The key is to recognize the impact of these behaviors, regardless of intent.
-                </p>
-                <p>
-                  <strong>Lack of Relationship Experience.</strong> People with limited relationship experience may not understand healthy relationship pacing. They may believe that intense, immediate affection is how love is supposed to begin—influenced by romantic movies, social media, or cultural narratives about "love at first sight." Without experience to guide them, they may unknowingly replicate love bombing patterns. In these cases, honest communication and education about healthy relationships can help both partners establish more balanced dynamics. A partner who is open to feedback and willing to adjust their behavior is unlikely to have malicious intent.
-                </p>
-                <p>
-                  <strong>Cultural and Family Influences.</strong> Cultural background and family dynamics can shape what people consider normal in romantic relationships. In some cultures, rapid commitment, intense public displays of affection, and family involvement from the very beginning are accepted norms. What appears as love bombing in one cultural context may be considered normal courtship in another. Understanding cultural context is important when evaluating relationship behaviors. However, even culturally influenced behaviors can become problematic if they don't align with both partners' needs and boundaries.
-                </p>
-                <p>
-                  <strong>Intent vs. Impact.</strong> Whether love bombing is intentional or unintentional, the impact on the recipient can be similar. Unintentional love bombing can still create pressure, overwhelm, and difficulty maintaining boundaries. The recipient may feel guilty for not matching the intensity, confused by the rapid pace, or worried about hurting their partner's feelings by asking for space. Recognizing the impact of these behaviors—regardless of intent—is crucial for maintaining your emotional well-being. Communication about your needs and boundaries is important in both intentional and unintentional cases.
-                </p>
-                <p>
-                  <strong>How to Respond to Unintentional Love Bombing.</strong> If you believe your partner's love bombing is unintentional, honest and compassionate communication is key. Express appreciation for their affection while explaining your need for a slower pace and more balanced connection. Pay attention to how they respond—a partner who respects your boundaries and adjusts their behavior is demonstrating genuine care. A partner who becomes defensive, dismissive, or escalates the intensity may have less innocent intentions. Trust your instincts and observe actions over words.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>Yes, love bombing can be unintentional in certain circumstances. While the term is often associated with deliberate manipulation, some individuals engage in love bombing behaviors without conscious intent to control or exploit. Understanding the distinction between intentional and unintentional love bombing is important for evaluating relationship dynamics and determining appropriate responses.</p>
+                <p><strong>Personality and Temperament.</strong> Some people are naturally effusive, enthusiastic, and intense in their emotional expressions. They may shower a new partner with affection because that is simply how they express interest and excitement. These individuals may not be trying to manipulate—they may genuinely feel overwhelming emotions that they express openly. However, even unintentional love bombing can create problems in a relationship.</p>
+                <p><strong>Lack of Relationship Experience.</strong> People with limited relationship experience may not understand healthy relationship pacing. They may believe that intense, immediate affection is how love is supposed to begin—influenced by romantic movies, social media, or cultural narratives about "love at first sight." Without experience to guide them, they may unknowingly replicate love bombing patterns.</p>
+                <p><strong>Cultural and Family Influences.</strong> Cultural background and family dynamics can shape what people consider normal in romantic relationships. In some cultures, rapid commitment, intense public displays of affection, and family involvement from the very beginning are accepted norms. Understanding cultural context is important when evaluating relationship behaviors.</p>
+                <p><strong>Intent vs. Impact.</strong> Whether love bombing is intentional or unintentional, the impact on the recipient can be similar. Unintentional love bombing can still create pressure, overwhelm, and difficulty maintaining boundaries. The recipient may feel guilty for not matching the intensity, confused by the rapid pace, or worried about hurting their partner's feelings by asking for space.</p>
+                <p><strong>How to Respond to Unintentional Love Bombing.</strong> If you believe your partner's love bombing is unintentional, honest and compassionate communication is key. Express appreciation for their affection while explaining your need for a slower pace and more balanced connection. Pay attention to how they respond—a partner who respects your boundaries and adjusts their behavior is demonstrating genuine care.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- SEO: What Happens After Love Bombing ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-rose-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-rose-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 What Happens After Love Bombing?
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  The aftermath of love bombing is often confusing, painful, and destabilizing. Understanding what typically happens after the love bombing phase is essential for recognizing patterns and protecting yourself from further harm. While experiences vary, there are common trajectories that love bombing relationships follow.
-                </p>
-                <p>
-                  <strong>Devaluation.</strong> The most common phase following love bombing is devaluation. The intense affection that characterized the beginning of the relationship gradually or suddenly shifts to criticism, withdrawal, and emotional distance. The same qualities that were once praised—your independence, your friendships, your personality—may become targets of criticism. You may feel like you're walking on eggshells, trying to recapture the initial romance. This devaluation is deeply confusing because you remember how wonderful things were. The contrast between the idealization and devaluation phases creates cognitive dissonance that makes it hard to trust your own judgment.
-                </p>
-                <p>
-                  <strong>Emotional Withdrawal and Abandonment.</strong> After establishing emotional dependency, the love bomber may withdraw affection as a form of control. They become distant, cold, or unavailable, leaving you confused and desperate to restore the connection. This withdrawal can manifest as the silent treatment, reduced communication, canceled plans, or emotional unavailability. The withdrawal triggers anxiety and insecurity because you've become accustomed to constant attention and validation. You may find yourself chasing their approval, sacrificing your own needs in an attempt to return to the initial intensity.
-                </p>
-                <p>
-                  <strong>Emotional Confusion and Self-Doubt.</strong> One of the most damaging effects of love bombing is the deep emotional confusion it creates. You may find yourself questioning your own perceptions, judgment, and reality. You wonder: "Was it all a lie?" "Did I do something wrong?" "Am I too sensitive?" This confusion is a natural response to the dramatic shift from idealization to devaluation. The love bomber may gaslight you by denying the intensity of the early stage or claiming you misread their intentions. This erodes your trust in yourself and makes you more dependent on your partner's version of reality.
-                </p>
-                <p>
-                  <strong>Relationship Imbalance.</strong> After love bombing, relationships often settle into a fundamentally imbalanced dynamic. One partner has significantly more power, while the other is emotionally invested and desperate for approval. The love bomber may set the terms of the relationship—when you see each other, how you communicate, what you can and cannot do. Your needs, boundaries, and preferences become secondary to their demands. This imbalance is not a healthy partnership; it's a power dynamic that benefits one person at the expense of the other's emotional well-being.
-                </p>
-                <p>
-                  <strong>The Cycle of Intermittent Reinforcement.</strong> In some cases, the love bombing doesn't completely end—it reappears intermittently. The love bomber may alternate between affection and withdrawal, creating a cycle of intermittent reinforcement. This pattern is particularly damaging because it creates a trauma bond—a powerful emotional attachment formed through cycles of reward and punishment. The intermittent affection gives you hope that the early magic can return, keeping you invested in the relationship even when it's mostly painful. Breaking this cycle requires recognizing the pattern and making a conscious decision to prioritize your well-being.
-                </p>
-                <p>
-                  <strong>Healing and Recovery.</strong> Recovery from love bombing is possible, but it takes time and intentional effort. The first step is recognizing what happened and understanding that it was not your fault. The love bombing was about the other person's need for control, not about your worth or lovability. Rebuilding self-trust, reconnecting with your own judgment, and re-establishing relationships with friends and family are important parts of the healing process. Professional support from a therapist who understands manipulation and trauma can be invaluable. With time and support, you can heal, learn to trust yourself again, and build healthier relationships in the future.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>The aftermath of love bombing is often confusing, painful, and destabilizing. Understanding what typically happens after the love bombing phase is essential for recognizing patterns and protecting yourself from further harm.</p>
+                <p><strong>Devaluation.</strong> The most common phase following love bombing is devaluation. The intense affection that characterized the beginning of the relationship gradually or suddenly shifts to criticism, withdrawal, and emotional distance. The same qualities that were once praised—your independence, your friendships, your personality—may become targets of criticism. You may feel like you're walking on eggshells, trying to recapture the initial romance.</p>
+                <p><strong>Emotional Withdrawal and Abandonment.</strong> After establishing emotional dependency, the love bomber may withdraw affection as a form of control. They become distant, cold, or unavailable, leaving you confused and desperate to restore the connection. This withdrawal can manifest as the silent treatment, reduced communication, canceled plans, or emotional unavailability.</p>
+                <p><strong>Emotional Confusion and Self-Doubt.</strong> One of the most damaging effects of love bombing is the deep emotional confusion it creates. You may find yourself questioning your own perceptions, judgment, and reality. You wonder: "Was it all a lie?" "Did I do something wrong?" "Am I too sensitive?" This confusion is a natural response to the dramatic shift from idealization to devaluation.</p>
+                <p><strong>Relationship Imbalance.</strong> After love bombing, relationships often settle into a fundamentally imbalanced dynamic. One partner has significantly more power, while the other is emotionally invested and desperate for approval. The love bomber may set the terms of the relationship—when you see each other, how you communicate, what you can and cannot do.</p>
+                <p><strong>The Cycle of Intermittent Reinforcement.</strong> In some cases, the love bombing doesn't completely end—it reappears intermittently. The love bomber may alternate between affection and withdrawal, creating a cycle of intermittent reinforcement. This pattern is particularly damaging because it creates a trauma bond.</p>
+                <p><strong>Healing and Recovery.</strong> Recovery from love bombing is possible, but it takes time and intentional effort. The first step is recognizing what happened and understanding that it was not your fault. Rebuilding self-trust, reconnecting with your own judgment, and re-establishing relationships with friends and family are important parts of the healing process.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- SEO: How To Respond To Love Bombing ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 How To Respond To Love Bombing
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  If you recognize signs of love bombing in your relationship, taking action is important for protecting your emotional well-being. Here are practical steps you can take to respond to love bombing, whether it's happening now or you're recovering from a past experience.
-                </p>
-                <p>
-                  <strong>1. Slow Down the Relationship.</strong> Take a deliberate step back from the intensity of the relationship. Resist pressure for rapid commitment, daily communication, or constant togetherness. Give yourself time and space to evaluate the relationship objectively. A healthy partner will respect your need for a slower pace. A love bomber may react with increased intensity, guilt-tripping, or withdrawal—pay close attention to their response. Your willingness to slow down is a powerful test of the relationship's foundation.
-                </p>
-                <p>
-                  <strong>2. Set and Maintain Clear Boundaries.</strong> Boundaries are essential for protecting yourself from love bombing. Communicate your limits clearly—how often you're available to communicate, what kind of gifts you're comfortable accepting, how quickly you want the relationship to progress. Be prepared to enforce these boundaries consistently. A partner who respects your boundaries is showing genuine care. A partner who pushes against them is demonstrating control tendencies. Your boundaries are not negotiable.
-                </p>
-                <p>
-                  <strong>3. Maintain Your Support Network.</strong> Love bombing often involves isolation from friends and family. Actively maintain and strengthen your relationships outside of the romantic partnership. Spend time with friends, stay connected with family, and nurture your independent interests. A healthy partner will support these connections. Isolation is a red flag that should never be ignored. Your support network provides perspective, validation, and protection against manipulation.
-                </p>
-                <p>
-                  <strong>4. Trust Your Instincts.</strong> If something feels off, trust that feeling. Your intuition is a powerful guide in evaluating relationship health. Pay attention to how you feel after interacting with your partner—do you feel energized, peaceful, and secure, or anxious, confused, and drained? Your emotional state is valuable data. Don't dismiss your concerns as overreacting or being too sensitive. Your feelings are valid and deserve attention.
-                </p>
-                <p>
-                  <strong>5. Seek Outside Perspective.</strong> Talk to trusted friends, family members, or a therapist about your concerns. People who care about you and are not emotionally invested in the relationship can often see patterns you might miss. External perspective is invaluable for recognizing manipulation and making informed decisions. A therapist who specializes in relationship dynamics or emotional abuse can provide professional guidance and support. You don't have to navigate this alone.
-                </p>
-                <p>
-                  <strong>6. Be Prepared to Walk Away.</strong> The most important response to love bombing is willingness to leave if the pattern continues or escalates. Your safety, well-being, and emotional health must come first. No intensity of affection, no amount of gifts, and no promises of future happiness justify staying in a relationship that is harmful. If your partner cannot respect your boundaries, slow down, and build a healthy relationship, you have every right to leave. Leaving is not failure—it's self-protection.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>If you recognize signs of love bombing in your relationship, taking action is important for protecting your emotional well-being. Here are practical steps you can take to respond to love bombing, whether it's happening now or you're recovering from a past experience.</p>
+                <p><strong>1. Slow Down the Relationship.</strong> Take a deliberate step back from the intensity of the relationship. Resist pressure for rapid commitment, daily communication, or constant togetherness. Give yourself time and space to evaluate the relationship objectively. A healthy partner will respect your need for a slower pace.</p>
+                <p><strong>2. Set and Maintain Clear Boundaries.</strong> Boundaries are essential for protecting yourself from love bombing. Communicate your limits clearly—how often you're available to communicate, what kind of gifts you're comfortable accepting, how quickly you want the relationship to progress. Be prepared to enforce these boundaries consistently.</p>
+                <p><strong>3. Maintain Your Support Network.</strong> Love bombing often involves isolation from friends and family. Actively maintain and strengthen your relationships outside of the romantic partnership. Spend time with friends, stay connected with family, and nurture your independent interests.</p>
+                <p><strong>4. Trust Your Instincts.</strong> If something feels off, trust that feeling. Your intuition is a powerful guide in evaluating relationship health. Pay attention to how you feel after interacting with your partner—do you feel energized, peaceful, and secure, or anxious, confused, and drained?</p>
+                <p><strong>5. Seek Outside Perspective.</strong> Talk to trusted friends, family members, or a therapist about your concerns. People who care about you and are not emotionally invested in the relationship can often see patterns you might miss. External perspective is invaluable for recognizing manipulation.</p>
+                <p><strong>6. Be Prepared to Walk Away.</strong> The most important response to love bombing is willingness to leave if the pattern continues or escalates. Your safety, well-being, and emotional health must come first. Leaving is not failure—it's self-protection.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- SEO: Healthy Relationship Signs ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Healthy Relationship Signs
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Recognizing the signs of a healthy relationship is just as important as recognizing warning signs. Healthy relationships provide a foundation of safety, respect, trust, and mutual growth. While no relationship is perfect, these signs indicate a strong foundation that can weather challenges and grow stronger over time.
-                </p>
-                <p>
-                  <strong>Balanced and Natural Pace.</strong> Healthy relationships develop at a natural, mutually comfortable pace. Both partners feel good about the speed of progression. There's no pressure to commit, move in together, get married, or define the relationship before both partners are ready. The relationship deepens gradually as trust builds and genuine connection develops. You have time to really get to know each other—flaws, quirks, and all—before making significant commitments. This natural pace allows the relationship to build on a solid foundation of genuine understanding rather than intense chemistry alone.
-                </p>
-                <p>
-                  <strong>Respect for Boundaries.</strong> In a healthy relationship, boundaries are respected without question. You can say no to anything—a date, a request, physical intimacy, or sharing personal information—without fear of punishment, guilt, or withdrawal. Your partner listens when you express your limits and adjusts their behavior accordingly. They don't push, manipulate, or test your boundaries. They understand that boundaries are not rejection but essential guidelines for a respectful partnership. Boundary respect is a non-negotiable foundation of healthy love.
-                </p>
-                <p>
-                  <strong>Trust and Security.</strong> Trust is the default in a healthy relationship. You don't feel the need to check your partner's phone, monitor their social media, or question their whereabouts. Your partner is consistent, reliable, and transparent. They tell you the truth even when it's difficult. You feel secure in the relationship, confident in your partner's commitment, and free from constant anxiety about the relationship's status. Trust creates the safety that allows true intimacy to flourish.
-                </p>
-                <p>
-                  <strong>Emotional Safety.</strong> Healthy relationships provide emotional safety—you can express your true feelings, thoughts, and concerns without fear of ridicule, dismissal, or punishment. Your partner listens to understand, not to judge or counter. They validate your emotions even when they don't fully understand them. You don't have to walk on eggshells or carefully curate what you share. Emotional safety allows both partners to be fully themselves, creating the conditions for genuine intimacy and connection.
-                </p>
-                <p>
-                  <strong>Independence and Interdependence.</strong> Healthy relationships balance independence and connection. Both partners maintain their own identities, friendships, hobbies, and goals while building a life together. You have time apart without guilt, separate interests that you pursue, and friends who are yours alone. Your partner celebrates your independence rather than resenting it. At the same time, you genuinely enjoy each other's company and build shared experiences. This balance of independence and togetherness is the hallmark of secure, mature love.
-                </p>
-                <p>
-                  <strong>Consistent and Stable Affection.</strong> In healthy relationships, affection is consistent and stable—not intense one day and cold the next. Your partner's love doesn't fluctuate based on your compliance or their mood. You can count on them to be warm, caring, and present. Affection is freely given without strings attached. You don't have to earn love through specific behaviors or worry about it being withdrawn. This consistency creates a secure foundation that allows both partners to relax into the relationship and grow together.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>Recognizing the signs of a healthy relationship is just as important as recognizing warning signs. Healthy relationships provide a foundation of safety, respect, trust, and mutual growth.</p>
+                <p><strong>Balanced and Natural Pace.</strong> Healthy relationships develop at a natural, mutually comfortable pace. Both partners feel good about the speed of progression. There's no pressure to commit, move in together, or define the relationship before both partners are ready.</p>
+                <p><strong>Respect for Boundaries.</strong> In a healthy relationship, boundaries are respected without question. You can say no to anything without fear of punishment, guilt, or withdrawal. Your partner listens when you express your limits and adjusts their behavior accordingly.</p>
+                <p><strong>Trust and Security.</strong> Trust is the default in a healthy relationship. You don't feel the need to check your partner's phone or monitor their activities. Your partner is consistent, reliable, and transparent. You feel secure in the relationship.</p>
+                <p><strong>Emotional Safety.</strong> Healthy relationships provide emotional safety—you can express your true feelings, thoughts, and concerns without fear of ridicule, dismissal, or punishment. Your partner listens to understand, not to judge.</p>
+                <p><strong>Independence and Interdependence.</strong> Healthy relationships balance independence and connection. Both partners maintain their own identities, friendships, hobbies, and goals while building a life together. Your partner celebrates your independence rather than resenting it.</p>
+                <p><strong>Consistent and Stable Affection.</strong> In healthy relationships, affection is consistent and stable—not intense one day and cold the next. Your partner's love doesn't fluctuate based on your compliance or their mood. You don't have to earn love through specific behaviors.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- FAQ ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
-              <div className="text-center mb-10">
-                <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
+              <div className="text-center mb-6 sm:mb-10">
+                <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                   Frequently Asked{" "}
                   <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">
                     Questions
                   </span>
                 </h2>
               </div>
-              <div className="space-y-3">
+              <div className="space-y-2 sm:space-y-3">
                 {FAQ_DATA.map((faq, i) => (
                   <div
                     key={i}
-                    className="rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] overflow-hidden transition-all duration-300"
+                    className="rounded-xl sm:rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] overflow-hidden transition-all duration-300"
                   >
                     <button
                       onClick={() =>
                         setOpenFaq(openFaq === i ? null : i)
                       }
-                      className="w-full flex items-center justify-between p-4 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
+                      className="w-full flex items-center justify-between p-3 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
                     >
-                      <span className="text-sm sm:text-base font-bold pr-4">
+                      <span className="text-[13px] sm:text-base font-bold pr-3 sm:pr-4">
                         {faq.q}
                       </span>
                       <ChevronDown
-                        className={`w-5 h-5 text-amber-400 shrink-0 transition-transform duration-300 ${
+                        className={`w-4 h-4 sm:w-5 sm:h-5 text-amber-400 shrink-0 transition-transform duration-300 ${
                           openFaq === i ? "rotate-180" : ""
                         }`}
                       />
                     </button>
                     {openFaq === i && (
-                      <div className="px-4 sm:px-6 pb-4 sm:pb-6">
-                        <p className="text-white/50 text-sm leading-relaxed">
+                      <div className="px-3 sm:px-6 pb-3 sm:pb-6">
+                        <p className="text-white/50 text-[12px] sm:text-sm leading-relaxed">
                           {faq.a}
                         </p>
                       </div>
@@ -1735,82 +1657,82 @@ export default function LoveBombingTestPage() {
         </section>
 
         {/* ---------- RELATED TOOLS ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-8 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
+            <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
               </div>
               <div className="absolute inset-0 bg-gradient-to-br from-amber-500/5 via-transparent to-rose-500/5" />
               <div className="relative z-[1]">
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
-                  <Sparkles className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
+                <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
+                  <Sparkles className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                 </div>
-                <h2 className="text-[28px] sm:text-[48px] leading-[1.1] tracking-[-2px] font-black mb-4">
+                <h2 className="text-[24px] sm:text-[48px] leading-[1.1] tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                   Explore More{" "}
                   <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Discover more relationship tools to assess your connection, identify patterns, and build healthier partnerships.
                 </p>
-                <div className="flex flex-wrap items-center justify-center gap-4">
+                <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
                   <a
                     href="/love-tools/red-flag-test"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.08em] uppercase shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:scale-[1.03] transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:scale-[1.03] transition-all duration-300"
                   >
-                    <AlertTriangle className="w-4 h-4" />
+                    <AlertTriangle className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                     Red Flag Test
                   </a>
                   <a
                     href="/love-tools/love-language-quiz"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Heart className="w-4 h-4" />
-                    Love Language Quiz
+                    <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Love Language
                   </a>
                   <a
                     href="/love-tools/relationship-compatibility-test"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Sparkles className="w-4 h-4" />
-                    Relationship Compatibility
+                    <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Compatibility
                   </a>
                   <a
                     href="/love-tools/soulmate-calculator"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Star className="w-4 h-4" />
-                    Soulmate Calculator
-                  </a>
-                  <a
-                    href="/love-games/love-calculator"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
-                  >
-                    <Heart className="w-4 h-4" />
-                    Love Calculator
-                  </a>
-                  <a
-                    href="/love-games/couple-quiz"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
-                  >
-                    <Heart className="w-4 h-4" />
-                    Couple Quiz
+                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Soulmate Calc
                   </a>
                   <a
                     href="/love-tools/zodiac-compatibility-calculator"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Gem className="w-4 h-4" />
-                    Zodiac Compatibility
+                    <Gem className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Zodiac
+                  </a>
+                  <a
+                    href="/love-games/love-calculator"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                  >
+                    <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Love Calc
+                  </a>
+                  <a
+                    href="/love-games/couple-quiz"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                  >
+                    <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Couple Quiz
                   </a>
                   <a
                     href="/quotes/relationship-quotes"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <BookHeart className="w-4 h-4" />
-                    Relationship Quotes
+                    <BookHeart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Quotes
                   </a>
                 </div>
               </div>

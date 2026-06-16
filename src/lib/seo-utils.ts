@@ -103,10 +103,26 @@ export const OG_IMAGE_MAP: Record<string, string> = {
   "date-ideas-hyderabad": "/og/date-ideas-hyderabad.jpg",
   "date-ideas-goa": "/og/date-ideas-goa.jpg",
 
+  // Attachment Style
+  "attachment-style-test": "/og/attachment-style-test.jpg",
+  "attachment-style": "/og/attachment-style-test.jpg",
+  "secure": "/og/attachment-style-test.jpg",
+  "anxious": "/og/attachment-style-test.jpg",
+  "avoidant": "/og/attachment-style-test.jpg",
+  "fearful-avoidant": "/og/attachment-style-test.jpg",
+
   // Gifts / Games / Stories
   "gifts": "/og/gifts.jpg",
   "love-games": "/og/love-games.jpg",
   "couple-quiz": "/og/couple-quiz.jpg",
+  "would-you-rather-couples": "/og/would-you-rather.jpg",
+  "would-you-rather-couples-funny": "/og/would-you-rather-funny.jpg",
+  "would-you-rather-couples-romantic": "/og/would-you-rather-romantic.jpg",
+  "would-you-rather-couples-deep": "/og/would-you-rather-deep.jpg",
+  "would-you-rather-couples-spicy": "/og/would-you-rather-spicy.jpg",
+  "would-you-rather-couples-long-distance": "/og/would-you-rather-long-distance.jpg",
+  "would-you-rather-couples-married": "/og/would-you-rather-married.jpg",
+  "would-you-rather-new-couples": "/og/would-you-rather-new-couples.jpg",
   "love-stories": "/og/love-stories.jpg",
   "travel": "/og/loveverse-og.jpg",
   "dashboard": "/og/loveverse-og.jpg",

@@ -43,6 +43,7 @@ import {
   AlertTriangle,
   CheckCircle,
   TriangleAlert,
+  Flame,
 } from "lucide-react";
 import Image from "next/image";
 
@@ -51,6 +52,7 @@ interface SubItem {
   label: string;
   href: string;
   icon: React.ReactNode;
+  isGroupHeader?: boolean;
 }
 
 interface NavSection {
@@ -157,16 +159,34 @@ const NAV_SECTIONS: NavSection[] = [
     href: "/love-games",
     icon: <Gamepad2 className="w-[18px] h-[18px]" />,
     subs: [
-      { label: "Couple Quiz", href: "/love-games/couple-quiz", icon: <Stars className="w-[15px] h-[15px]" /> },
+      // Popular
+      { label: "— Popular —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Love Calculator", href: "/love-games/love-calculator", icon: <Calculator className="w-[15px] h-[15px]" /> },
-      { label: "Love Challenge", href: "/love-games/love-challenge", icon: <Swords className="w-[15px] h-[15px]" /> },
-      { label: "Zodiac Compatibility", href: "/love-tools/zodiac-compatibility-calculator", icon: <Moon className="w-[15px] h-[15px]" /> },
       { label: "Soulmate Calculator", href: "/love-tools/soulmate-calculator", icon: <Diamond className="w-[15px] h-[15px]" /> },
-      { label: "Relationship Test", href: "/love-tools/relationship-compatibility-test", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Relationship Compatibility", href: "/love-tools/relationship-compatibility-test", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Zodiac Compatibility", href: "/love-tools/zodiac-compatibility-calculator", icon: <Moon className="w-[15px] h-[15px]" /> },
+      // Couple Games
+      { label: "— Couple Games —", href: "#", icon: <Gamepad2 className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Would You Rather", href: "/would-you-rather-couples", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Edition", href: "/would-you-rather-couples-romantic", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Funny Edition", href: "/would-you-rather-couples-funny", icon: <Smile className="w-[15px] h-[15px]" /> },
+      { label: "Deep Edition", href: "/would-you-rather-couples-deep", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance Edition", href: "/would-you-rather-couples-long-distance", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Married Edition", href: "/would-you-rather-couples-married", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "New Couples Edition", href: "/would-you-rather-new-couples", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Spicy Edition", href: "/would-you-rather-couples-spicy", icon: <Flame className="w-[15px] h-[15px]" /> },
+      // Relationship Tests
+      { label: "— Relationship Tests —", href: "#", icon: <CheckCircle className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Love Language Quiz", href: "/love-tools/love-language-quiz", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Attachment Style Test", href: "/attachment-style-test", icon: <GraduationCap className="w-[15px] h-[15px]" /> },
       { label: "Green Flag Test", href: "/love-tools/green-flag-test", icon: <CheckCircle className="w-[15px] h-[15px]" /> },
-      { label: "Red Flag Test", href: "/love-tools/red-flag-test", icon: <AlertTriangle className="w-[15px] h-[15px]" /> },
+      { label: "Red Flag Test", href: "/love-tools/red-flag-test", icon: <TriangleAlert className="w-[15px] h-[15px]" /> },
+      { label: "Love Bombing Test", href: "/love-tools/love-bombing-test", icon: <AlertTriangle className="w-[15px] h-[15px]" /> },
       { label: "Toxic Relationship Test", href: "/love-tools/toxic-relationship-test", icon: <TriangleAlert className="w-[15px] h-[15px]" /> },
+      // Fun & Challenges
+      { label: "— Fun & Challenges —", href: "#", icon: <Swords className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Couple Quiz", href: "/love-games/couple-quiz", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Love Challenge", href: "/love-games/love-challenge", icon: <Swords className="w-[15px] h-[15px]" /> },
     ],
   },
 ];
@@ -196,6 +216,20 @@ export default function Navbar() {
 
   const toggleSection = (label: string) => {
     setExpandedSections((prev) => {
+      const next = new Set(prev);
+      if (next.has(label)) {
+        next.delete(label);
+      } else {
+        next.add(label);
+      }
+      return next;
+    });
+  };
+
+  const [expandedGroups, setExpandedGroups] = useState<Set<string>>(new Set());
+
+  const toggleGroup = (label: string) => {
+    setExpandedGroups((prev) => {
       const next = new Set(prev);
       if (next.has(label)) {
         next.delete(label);
@@ -357,19 +391,61 @@ export default function Navbar() {
                         }`}
                       >
                         <div className="ml-9 pl-2 border-l-2 border-[#ff2f7b]/20 mt-1 mb-1.5 space-y-0.5">
-                          {section.subs.map((sub) => (
-                            <Link
-                              key={sub.href}
-                              href={sub.href}
-                              onClick={() => setOpen(false)}
-                              className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-[13px] font-medium text-[#09122C]/60 hover:text-[#09122C] hover:bg-[#ff2f7b]/8 transition-all duration-200"
-                            >
-                              <span className="flex items-center justify-center w-[16px] text-[#ff2f7b]/70 shrink-0">
-                                {sub.icon}
-                              </span>
-                              <span>{sub.label}</span>
-                            </Link>
-                          ))}
+                          {(() => {
+                            const items: React.ReactNode[] = [];
+                            let currentGroup = "";
+                            let groupItems: { sub: SubItem; index: number }[] = [];
+                            
+                            const pushGroup = () => {
+                              if (currentGroup && groupItems.length > 0) {
+                                const groupName = currentGroup;
+                                const isGroupOpen = expandedGroups.has(groupName);
+                                items.push(
+                                  <div key={`group-${groupName}`}>
+                                    <button
+                                      onClick={() => toggleGroup(groupName)}
+                                      className="w-full flex items-center gap-2 px-3 py-1.5 text-[11px] font-bold text-[#ff2f7b]/60 uppercase tracking-[0.08em] hover:text-[#ff2f7b] transition-colors"
+                                    >
+                                      <ChevronRight
+                                        className={`w-3 h-3 transition-transform duration-200 ${isGroupOpen ? "rotate-90" : ""}`}
+                                      />
+                                      <span>{groupName}</span>
+                                    </button>
+                                    <div className={`overflow-hidden transition-all duration-200 ${isGroupOpen ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"}`}>
+                                      <div className="space-y-0.5 pl-1">
+                                        {groupItems.map(({ sub, index }) => (
+                                          <Link
+                                            key={sub.href + index}
+                                            href={sub.href}
+                                            onClick={() => setOpen(false)}
+                                            className="flex items-center gap-3 px-3 py-2 rounded-lg text-[13px] font-medium text-[#09122C]/60 hover:text-[#09122C] hover:bg-[#ff2f7b]/8 transition-all duration-200"
+                                          >
+                                            <span className="flex items-center justify-center w-[16px] text-[#ff2f7b]/70 shrink-0">
+                                              {sub.icon}
+                                            </span>
+                                            <span>{sub.label}</span>
+                                          </Link>
+                                        ))}
+                                      </div>
+                                    </div>
+                                  </div>
+                                );
+                              }
+                              groupItems = [];
+                            };
+
+                            section.subs.forEach((sub, idx) => {
+                              if (sub.isGroupHeader) {
+                                pushGroup();
+                                currentGroup = sub.label.replace(/— /g, "").replace(/ —/g, "");
+                              } else {
+                                groupItems.push({ sub, index: idx });
+                              }
+                            });
+                            pushGroup();
+                            
+                            return items;
+                          })()}
                         </div>
                       </div>
                     )}

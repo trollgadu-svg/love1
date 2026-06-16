@@ -384,7 +384,7 @@ return (
             </div>
 
             {/* PREMIUM HERO MOCKUP */}
-            <div className="max-w-sm mx-auto mb-8 sm:mb-12">
+            <div className="max-w-7xl mx-auto mb-8 sm:mb-12">
               <div className="relative overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-xl p-6 text-center shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
                 <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                   <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" />
@@ -429,7 +429,7 @@ return (
                       htmlFor="yourName"
                       className="block mb-2 text-sm font-medium text-white/60"
                     >
-                      Your Name
+                    
                     </label>
                     <input
                       id="yourName"
@@ -438,7 +438,7 @@ return (
                       value={yourName}
                       onChange={(e) => setYourName(e.target.value)}
                       onKeyDown={(e) => e.key === "Enter" && calculateLove()}
-                      className="w-full h-14 sm:h-[72px] rounded-2xl bg-white/[0.04] border border-white/[0.08] px-4 sm:px-6 text-base sm:text-lg text-white placeholder:text-white/30 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_20px_rgba(217,70,239,0.1)] transition-all duration-300 font-medium"
+                      className="w-full h-14 sm:h-[72px] rounded-xl bg-white/[0.04] border border-white/[0.08] px-4 sm:px-6 text-base sm:text-lg text-white placeholder:text-white/30 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_20px_rgba(217,70,239,0.1)] transition-all duration-300 font-medium"
                     />
                   </div>
                   <div>
@@ -446,7 +446,7 @@ return (
                       htmlFor="partnerName"
                       className="block mb-2 text-sm font-medium text-white/60"
                     >
-                      Partner Name
+                    
                     </label>
                     <input
                       id="partnerName"

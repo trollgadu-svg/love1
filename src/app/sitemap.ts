@@ -9,6 +9,7 @@ import {
   giftPages,
   travelPages,
   comparePages,
+  attachmentStylePages,
 } from "@/lib/sitemap-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -94,6 +95,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  const attachmentStyle = attachmentStylePages.map((url: string) => ({
+    url: `${baseUrl}${url}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   const sitemapUrls = [
     ...staticPages,
     ...proposals,
@@ -104,6 +112,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...gifts,
     ...travel,
     ...compares,
+    ...attachmentStyle,
   ];
 
   return Array.from(

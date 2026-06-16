@@ -780,7 +780,7 @@ export default function ToxicRelationshipTestClient() {
               </div>
             </div>
             <div className="mb-6 sm:mb-10">
-              <h1 className="text-[42px] sm:text-[80px] lg:text-[100px] xl:text-[130px] font-black tracking-[-0.08em] leading-[0.9]">
+              <h1 className="text-[36px] sm:text-[70px] lg:text-[80px] xl:text-[100px] font-black tracking-[-0.08em] leading-[0.9]">
                 Is Your Relationship
                 <span className="block bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent mt-2">
                   Healthy Or Toxic?
@@ -792,7 +792,7 @@ export default function ToxicRelationshipTestClient() {
                 and discover ways to build healthier connections.
               </p>
             </div>
-            <div className="max-w-sm mx-auto mb-8 sm:mb-12">
+            <div className="max-w-7xl mx-auto mb-8 sm:mb-12">
               <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
                 <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                   <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/25 via-white/10 to-transparent" />
@@ -814,7 +814,7 @@ export default function ToxicRelationshipTestClient() {
 
         {/* ---------- QUIZ SECTION ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-7xl mx-auto">
             <GlassCard className="p-6 sm:p-10" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 <div ref={resultRef} className="space-y-10">
@@ -838,7 +838,7 @@ export default function ToxicRelationshipTestClient() {
 
                   <GlassCard className="p-6 sm:p-8" glowColor="from-emerald-500/10 via-transparent to-transparent">
                     <div className="text-center mb-6"><div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-black uppercase tracking-[0.18em]"><CheckCircle className="w-4 h-4" />Healthy Signs</div></div>
-                    <div className="grid sm:grid-cols-2 gap-3">
+                    <div className="grid grid-cols-2 gap-3">
                       {results.healthySigns.map((flag, i) => (<div key={i} className="flex items-center gap-3 px-4 py-3 rounded-xl bg-emerald-500/5 border border-emerald-500/10"><span className="w-6 h-6 rounded-full bg-emerald-500/20 flex items-center justify-center shrink-0"><CheckCircle className="w-3.5 h-3.5 text-emerald-400" /></span><span className="text-white/70 text-sm font-medium">{flag}</span></div>))}
                       {results.healthySigns.length === 0 && <p className="text-white/40 text-sm col-span-2 text-center py-4">No significant healthy signs identified. Consider focusing on building positive patterns.</p>}
                     </div>
@@ -846,7 +846,7 @@ export default function ToxicRelationshipTestClient() {
 
                   <GlassCard className="p-6 sm:p-8" glowColor="from-rose-500/10 via-transparent to-transparent">
                     <div className="text-center mb-6"><div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-xs font-black uppercase tracking-[0.18em]"><AlertTriangle className="w-4 h-4" />Warning Signs</div></div>
-                    <div className="grid sm:grid-cols-2 gap-3">
+                    <div className="grid grid-cols-2 gap-3">
                       {results.warningSigns.map((flag, i) => (<div key={i} className="flex items-center gap-3 px-4 py-3 rounded-xl bg-rose-500/5 border border-rose-500/10"><span className="w-6 h-6 rounded-full bg-rose-500/20 flex items-center justify-center shrink-0"><AlertTriangle className="w-3.5 h-3.5 text-rose-400" /></span><span className="text-white/70 text-sm font-medium">{flag}</span></div>))}
                       {results.warningSigns.length === 0 && <p className="text-white/40 text-sm col-span-2 text-center py-4">No significant warning signs detected. Your relationship shows positive patterns.</p>}
                     </div>
@@ -854,7 +854,7 @@ export default function ToxicRelationshipTestClient() {
 
                   <GlassCard className="p-6 sm:p-10" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
                     <div className="text-center mb-6"><div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em]"><Lightbulb className="w-4 h-4" />Personalized Advice</div></div>
-                    <div className="grid sm:grid-cols-2 gap-4">{results.advice.map((tip, i) => (<div key={i} className="flex items-start gap-3 px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06]"><span className="w-6 h-6 rounded-full bg-gradient-to-br from-rose-500 to-amber-400 flex items-center justify-center text-xs text-white font-black shrink-0 mt-0.5">{i + 1}</span><span className="text-white/60 text-sm font-medium">{tip}</span></div>))}</div>
+                    <div className="grid grid-cols-2 gap-4">{results.advice.map((tip, i) => (<div key={i} className="flex items-start gap-3 px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06]"><span className="w-6 h-6 rounded-full bg-gradient-to-br from-rose-500 to-amber-400 flex items-center justify-center text-xs text-white font-black shrink-0 mt-0.5">{i + 1}</span><span className="text-white/60 text-sm font-medium">{tip}</span></div>))}</div>
                   </GlassCard>
 
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -877,9 +877,9 @@ export default function ToxicRelationshipTestClient() {
                   <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(217,70,239,0.3)]"><TriangleAlert className="w-7 h-7 sm:w-9 sm:h-9 text-white" /></div>
                   <div>
                     <h2 className="text-[24px] sm:text-[32px] font-black mb-4">Toxic Relationship <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">Test</span></h2>
-                    <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-lg mx-auto">Answer 25 questions across 7 categories to assess your relationship health. Identify toxic patterns, healthy signs, and get personalized advice for building healthier connections.</p>
+                    <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-7xl mx-auto">Answer 25 questions across 7 categories to assess your relationship health. Identify toxic patterns, healthy signs, and get personalized advice for building healthier connections.</p>
                   </div>
-                  <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 sm:gap-3 max-w-lg mx-auto">{CATEGORIES.map((cat) => (<div key={cat.id} className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-3 text-center hover:bg-white/[0.06] transition-all duration-300"><span className="text-2xl block mb-1">{cat.icon}</span><span className="text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">{cat.label}</span></div>))}</div>
+                  <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 sm:gap-3 max-w-7xl mx-auto">{CATEGORIES.map((cat) => (<div key={cat.id} className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-3 text-center hover:bg-white/[0.06] transition-all duration-300"><span className="text-2xl block mb-1">{cat.icon}</span><span className="text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">{cat.label}</span></div>))}</div>
                   <div className="text-white/40 text-xs font-medium">25 questions · 7 categories · 3-4 minutes</div>
                   <button onClick={() => setShowIntro(false)} className="inline-flex items-center justify-center gap-3 px-10 h-[60px] rounded-full bg-gradient-to-r from-rose-600 to-amber-500 text-white font-black tracking-[0.08em] uppercase text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]"><Zap className="w-5 h-5" />Start The Test</button>
                 </div>

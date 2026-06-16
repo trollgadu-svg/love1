@@ -531,7 +531,7 @@ export default function ZodiacCompatibilityPage() {
                   Compatibility
                 </span>
               </h1>
-              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-3xl mx-auto font-medium mt-4 sm:mt-6">
+              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
                 Discover Your Cosmic Love Match. Calculate sun sign, moon sign, rising sign compatibility, 
                 romance, trust, communication, passion, and marriage potential.
               </p>
@@ -824,7 +824,7 @@ export default function ZodiacCompatibilityPage() {
                 {ZODIAC_SIGNS[result.partner.sun].name} {ZODIAC_SIGNS[result.partner.sun].symbol}
               </p>
             </div>
-            <div className="space-y-4 max-w-2xl mx-auto">
+            <div className="space-y-4 max-w-7xl mx-auto">
               <AnimatedBar value={result.compat.romance} label="Romance" color="from-fuchsia-500 to-pink-500" />
               <AnimatedBar value={result.compat.trust} label="Trust" color="from-emerald-500 to-teal-400" />
               <AnimatedBar value={result.compat.communication} label="Communication" color="from-blue-500 to-cyan-400" />
@@ -935,9 +935,9 @@ export default function ZodiacCompatibilityPage() {
           <GlassCard className="p-8 sm:p-12 text-center">
             <div className="relative">
               <div className="flex items-center justify-center gap-4 mb-6">
-                <div className="h-px flex-1 max-w-[60px] bg-gradient-to-r from-transparent to-amber-500/30" />
+                <div className="h-px flex-1 max-w-[1400px] bg-gradient-to-r from-transparent to-amber-500/30" />
                 <Crown className="w-6 h-6 text-amber-400" />
-                <div className="h-px flex-1 max-w-[60px] bg-gradient-to-l from-transparent to-amber-500/30" />
+                <div className="h-px flex-1 max-w-[1400px] bg-gradient-to-l from-transparent to-amber-500/30" />
               </div>
               <p className="text-amber-300 text-xs font-black tracking-[0.25em] uppercase mb-4">Long-Term Potential</p>
               <h3 className="text-[28px] sm:text-[42px] leading-tight tracking-[-1px] font-black mb-2">
@@ -946,7 +946,7 @@ export default function ZodiacCompatibilityPage() {
               <div className="flex justify-center my-6">
                 <CircularScore value={result.compat.marriage} size={160} />
               </div>
-              <p className="text-white/50 text-sm max-w-lg mx-auto">
+              <p className="text-white/50 text-sm max-w-7xl mx-auto">
                 Based on your zodiac compatibility, your relationship has a{" "}
                 <span className="text-amber-300 font-bold">{result.compat.marriage}%</span> potential for a 
                 lasting, harmonious marriage. Your signs complement each other in ways that build a strong foundation.

@@ -88,6 +88,9 @@ const IMAGES = [
   { filename: 'date-ideas-hyderabad.jpg', title: 'Date Ideas Hyderabad', subtitle: 'Love Blossoms in the City of Pearls', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2726' },
   { filename: 'date-ideas-goa.jpg', title: 'Date Ideas Goa', subtitle: 'Beachside Romance in Paradise', colors: ['#0B0D2B','#0F1A2E','#1A2A35'], icon: '\u2600' },
 
+  // === Attachment Style ===
+  { filename: 'attachment-style-test.jpg', title: 'Attachment Style Test', subtitle: 'Discover Your Relationship Attachment Pattern', colors: ['#0B0D2B','#1A3020','#2D4020'], icon: '\u2665' },
+
   // === Other pages ===
   { filename: 'gifts.jpg', title: 'Love Gifts', subtitle: 'Find the Perfect Gift for Your Special Someone', colors: ['#0B0D2B','#1A0528','#2D0842'], icon: '\u2726' },
   { filename: 'love-games.jpg', title: 'Love Games', subtitle: 'Fun Games for Couples in Love', colors: ['#0B0D2B','#1A0A2E','#3A0A35'], icon: '\u2665' },

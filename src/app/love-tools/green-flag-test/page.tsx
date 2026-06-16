@@ -546,6 +546,8 @@ function CircularMeter({ percentage, color = "#34d399", size = 200, strokeWidth 
 
   const meterColor = percentage >= 75 ? "#34d399" : percentage >= 60 ? "#fbbf24" : percentage >= 40 ? "#f97316" : "#f87171";
 
+  const responsiveSize = typeof window !== 'undefined' && window.innerWidth < 380 ? Math.min(size, 140) : size;
+
   return (
     <div className="relative inline-flex items-center justify-center" style={{ width: size, height: size }}>
       <svg width={size} height={size} className="transform -rotate-90 drop-shadow-[0_0_40px_rgba(52,211,153,0.3)]">
@@ -577,11 +579,11 @@ function CircularMeter({ percentage, color = "#34d399", size = 200, strokeWidth 
         />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
-        <span className="text-[36px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-white via-emerald-200 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(52,211,153,0.3)]">
+        <span className="text-[28px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-white via-emerald-200 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(52,211,153,0.3)]">
           {displayPct}%
         </span>
         {label && (
-          <span className="text-white/60 text-[10px] font-bold uppercase tracking-wider mt-1">{label}</span>
+          <span className="text-white/60 text-[8px] sm:text-[10px] font-bold uppercase tracking-wider mt-0.5 sm:mt-1">{label}</span>
         )}
       </div>
     </div>
@@ -600,7 +602,7 @@ function GlassCard({
 }) {
   return (
     <div
-      className={`relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}
+      className={`relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}
     >
       <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
         <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" />
@@ -624,15 +626,15 @@ function AnimatedBar({ label, value, color, icon }: { label: string; value: numb
   const barColor = value >= 75 ? "#34d399" : value >= 60 ? "#fbbf24" : value >= 40 ? "#f97316" : "#f87171";
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-1.5 sm:space-y-2">
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <span className="text-lg">{icon}</span>
-          <span className="text-white/60 text-sm font-medium">{label}</span>
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <span className="text-base sm:text-lg">{icon}</span>
+          <span className="text-white/60 text-xs sm:text-sm font-medium">{label}</span>
         </div>
-        <span className="text-white font-black text-sm">{value}%</span>
+        <span className="text-white font-black text-xs sm:text-sm">{value}%</span>
       </div>
-      <div className="w-full h-4 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+      <div className="w-full h-3 sm:h-4 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
         <div
           className="h-full rounded-full transition-all duration-[1500ms] ease-out"
           style={{
@@ -798,45 +800,45 @@ export default function GreenFlagTestPage() {
       <main className="relative overflow-hidden min-h-screen text-white bg-[radial-gradient(circle_at_top,#0a1628_0%,#111827_35%,#020617_100%)]">
         {/* ---------- FLOATING ELEMENTS BG ---------- */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <FloatingElement icon={<Star className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
-          <FloatingElement icon={<Sparkles className="w-5 h-5 text-white/10" />} className="top-[10%] right-[6%] animate-float-slow-delay" />
-          <FloatingElement icon={<Heart className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[18%] left-[15%] animate-float-slow" />
-          <FloatingElement icon={<Sun className="w-4 h-4 text-emerald-300/20" />} className="top-[25%] left-[12%] animate-float-slow" />
-          <FloatingElement icon={<Leaf className="w-5 h-5 text-emerald-300/20" />} className="top-[35%] right-[3%] animate-float-slow-delay" />
-          <FloatingElement icon={<Smile className="w-4 h-4 text-amber-300/20" />} className="top-[42%] left-[5%] animate-float-slow" />
-          <FloatingElement icon={<Star className="w-5 h-5 text-white/10 fill-white/10" />} className="top-[50%] left-[2%] animate-float-slow" />
-          <FloatingElement icon={<Diamond className="w-4 h-4 text-emerald-300/20" />} className="top-[55%] right-[10%] animate-float-slow-delay" />
-          <FloatingElement icon={<Sparkles className="w-4 h-4 text-white/10" />} className="top-[65%] left-[20%] animate-float-slow" />
-          <FloatingElement icon={<CheckCircle className="w-5 h-5 text-emerald-300/20" />} className="top-[70%] left-[8%] animate-float-slow" />
-          <FloatingElement icon={<Gem className="w-4 h-4 text-emerald-300/20" />} className="top-[80%] right-[4%] animate-float-slow-delay" />
-          <FloatingElement icon={<Star className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[90%] left-[15%] animate-float-slow" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
+          <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-5 sm:h-5 text-white/10" />} className="top-[10%] right-[6%] animate-float-slow-delay hidden sm:block" />
+          <FloatingElement icon={<Heart className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[18%] left-[15%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Sun className="w-3 h-3 sm:w-4 sm:h-4 text-emerald-300/20" />} className="top-[25%] left-[12%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Leaf className="w-3 h-3 sm:w-5 sm:h-5 text-emerald-300/20" />} className="top-[35%] right-[3%] animate-float-slow-delay hidden sm:block" />
+          <FloatingElement icon={<Smile className="w-3 h-3 sm:w-4 sm:h-4 text-amber-300/20" />} className="top-[42%] left-[5%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-5 sm:h-5 text-white/10 fill-white/10" />} className="top-[50%] left-[2%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-4 sm:h-4 text-emerald-300/20" />} className="top-[55%] right-[10%] animate-float-slow-delay hidden md:block" />
+          <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-white/10" />} className="top-[65%] left-[20%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<CheckCircle className="w-3 h-3 sm:w-5 sm:h-5 text-emerald-300/20" />} className="top-[70%] left-[8%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-emerald-300/20" />} className="top-[80%] right-[4%] animate-float-slow-delay hidden md:block" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[90%] left-[15%] animate-float-slow hidden sm:block" />
         </div>
 
         {/* ---------- GRADIENT BLOBS ---------- */}
-        <div className="absolute top-[-10%] left-[-5%] w-[600px] h-[600px] bg-emerald-500/8 blur-[180px] rounded-full animate-pulse-slow pointer-events-none" />
-        <div className="absolute bottom-[-10%] right-[-5%] w-[600px] h-[600px] bg-teal-500/8 blur-[180px] rounded-full animate-pulse-slow-delay pointer-events-none" />
-        <div className="absolute top-[30%] left-[35%] w-[500px] h-[500px] bg-amber-500/5 blur-[150px] rounded-full animate-pulse-slow pointer-events-none" />
+        <div className="absolute top-[-10%] left-[-5%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-emerald-500/8 blur-[120px] sm:blur-[180px] rounded-full animate-pulse-slow pointer-events-none" />
+        <div className="absolute bottom-[-10%] right-[-5%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-teal-500/8 blur-[120px] sm:blur-[180px] rounded-full animate-pulse-slow-delay pointer-events-none" />
+        <div className="absolute top-[30%] left-[35%] w-[250px] sm:w-[500px] h-[250px] sm:h-[500px] bg-amber-500/5 blur-[100px] sm:blur-[150px] rounded-full animate-pulse-slow pointer-events-none" />
 
         {/* ---------- HERO SECTION ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pt-8 sm:pt-16 lg:pt-24 pb-4">
+        <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
           <div className="max-w-7xl mx-auto text-center">
             {/* BADGE */}
-            <div className="mb-6 sm:mb-8">
-              <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-emerald-300 text-xs sm:text-sm font-black tracking-[0.2em] uppercase">
-                <Diamond className="w-3 h-3 fill-emerald-300/50" />
+            <div className="mb-4 sm:mb-8">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-emerald-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
+                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-emerald-300/50" />
                 Relationship Health Assessment
               </div>
             </div>
 
             {/* TITLE */}
-            <div className="mb-6 sm:mb-10">
-              <h1 className="text-[42px] sm:text-[80px] lg:text-[100px] xl:text-[130px] font-black tracking-[-0.08em] leading-[0.9]">
+            <div className="mb-4 sm:mb-10">
+              <h1 className="text-[28px] xs:text-[32px] sm:text-[70px] lg:text-[80px] xl:text-[90px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
                 How Healthy Is
-                <span className="block bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent mt-2">
+                <span className="block bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent mt-1 sm:mt-2">
                   Your Relationship?
                 </span>
               </h1>
-              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Discover the green flags that indicate
                 trust, respect, communication,
                 emotional safety, and long-term relationship success.
@@ -844,37 +846,37 @@ export default function GreenFlagTestPage() {
             </div>
 
             {/* PREMIUM HERO CARD */}
-            <div className="max-w-sm mx-auto mb-8 sm:mb-12">
-              <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
+            <div className="max-w-[1400px] xs:max-w-[1400px] sm:max-w-sm mx-auto mb-6 sm:mb-12">
+              <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-4 sm:p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
                 <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                   <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/25 via-white/10 to-transparent" />
                 </div>
                 {/* Emerald Glow */}
-                <div className="absolute top-[-40%] left-[-20%] w-[200px] h-[200px] bg-emerald-500/20 blur-[80px] rounded-full pointer-events-none" />
+                <div className="absolute top-[-40%] left-[-20%] w-[120px] sm:w-[200px] h-[120px] sm:h-[200px] bg-emerald-500/20 blur-[50px] sm:blur-[80px] rounded-full pointer-events-none" />
                 {/* Gold Glow */}
-                <div className="absolute bottom-[-30%] right-[-20%] w-[180px] h-[180px] bg-amber-500/15 blur-[80px] rounded-full pointer-events-none" />
+                <div className="absolute bottom-[-30%] right-[-20%] w-[100px] sm:w-[180px] h-[100px] sm:h-[180px] bg-amber-500/15 blur-[50px] sm:blur-[80px] rounded-full pointer-events-none" />
                 <div className="relative z-[2]">
-                  <p className="text-white/40 text-[10px] font-black tracking-[0.3em] uppercase mb-6">
+                  <p className="text-white/40 text-[8px] sm:text-[10px] font-black tracking-[0.2em] sm:tracking-[0.3em] uppercase mb-3 sm:mb-6">
                     ━━━━━━━━━━━━━━━━━━━
                   </p>
 
-                  <div className="text-emerald-300/60 text-[10px] font-black tracking-[0.3em] uppercase mb-3">
+                  <div className="text-emerald-300/60 text-[8px] sm:text-[10px] font-black tracking-[0.2em] sm:tracking-[0.3em] uppercase mb-2 sm:mb-3">
                     Relationship Health
                   </div>
 
-                  <p className="text-[56px] sm:text-[68px] leading-none font-black bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(52,211,153,0.3)]">
+                  <p className="text-[32px] xs:text-[40px] sm:text-[68px] leading-none font-black bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(52,211,153,0.3)]">
                     94%
                   </p>
 
-                  <p className="text-lg leading-none font-black text-emerald-400 mt-3 mb-2">
+                  <p className="text-sm sm:text-lg leading-none font-black text-emerald-400 mt-1.5 sm:mt-3 mb-1 sm:mb-2">
                     Excellent Foundation
                   </p>
 
-                  <p className="text-white/40 text-sm font-medium mb-6">
+                  <p className="text-white/40 text-[10px] sm:text-sm font-medium mb-3 sm:mb-6">
                     Exceptional
                   </p>
 
-                  <p className="text-white/40 text-[10px] font-black tracking-[0.3em] uppercase">
+                  <p className="text-white/40 text-[8px] sm:text-[10px] font-black tracking-[0.2em] sm:tracking-[0.3em] uppercase">
                     ━━━━━━━━━━━━━━━━━━━
                   </p>
                 </div>
@@ -884,48 +886,48 @@ export default function GreenFlagTestPage() {
         </section>
 
         {/* ---------- QUIZ SECTION ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-6 sm:p-10" glowColor="from-emerald-500/10 via-teal-500/5 to-amber-500/5">
+            <GlassCard className="p-4 sm:p-10" glowColor="from-emerald-500/10 via-teal-500/5 to-amber-500/5">
               {results && showScoreCard ? (
                 /* ---------- RESULTS ---------- */
-                <div ref={resultRef} className="space-y-10">
+                <div ref={resultRef} className="space-y-6 sm:space-y-10">
                   {/* MAIN SCORE */}
                   <div className="text-center">
-                    <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-black uppercase tracking-[0.18em] mb-6">
-                      <Heart className="w-4 h-4" />
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
+                      <Heart className="w-3 h-3 sm:w-4 sm:h-4" />
                       Your Relationship Health Score
                     </div>
-                    <div className="mb-4">
+                    <div className="mb-3 sm:mb-4 scale-[0.85] sm:scale-100 origin-top">
                       <CircularMeter
                         percentage={results.percentage}
                         color="#34d399"
-                        size={200}
+                        size={160}
                       />
                     </div>
-                    <div className="inline-flex items-center gap-3 px-6 py-3 rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.01] border border-white/[0.08] backdrop-blur-xl mb-4">
-                      <h3 className="text-[24px] sm:text-[32px] leading-none font-black bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent">
+                    <div className="inline-flex items-center gap-2 sm:gap-3 px-3 py-2 sm:px-6 sm:py-3 rounded-xl sm:rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.01] border border-white/[0.08] backdrop-blur-xl mb-3 sm:mb-4">
+                      <h3 className="text-[18px] sm:text-[32px] leading-none font-black bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent">
                         {levelInfo?.label}
                       </h3>
                     </div>
-                    <p className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-bold text-sm mb-4">
-                      <CheckCircle className="w-4 h-4" />
+                    <p className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-bold text-[11px] sm:text-sm mb-2 sm:mb-4">
+                      <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" />
                       {levelInfo?.subtitle || ""}
                     </p>
-                    <p className="text-white/60 text-sm leading-relaxed max-w-md mx-auto font-medium mt-2">
+                    <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-7xl mx-auto font-medium mt-1 sm:mt-2 px-2 sm:px-0">
                       {levelInfo?.description}
                     </p>
                   </div>
 
                   {/* CATEGORY BREAKDOWN */}
                   <div>
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <Target className="w-4 h-4" />
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <Target className="w-3 h-3 sm:w-4 sm:h-4" />
                         Category Breakdown
                       </div>
                     </div>
-                    <div className="space-y-4">
+                    <div className="space-y-3 sm:space-y-4">
                       {CATEGORIES.map((cat) => (
                         <AnimatedBar
                           key={cat.id}
@@ -939,24 +941,24 @@ export default function GreenFlagTestPage() {
                   </div>
 
                   {/* YOUR GREEN FLAGS */}
-                  <GlassCard className="p-6 sm:p-8" glowColor="from-emerald-500/10 via-transparent to-transparent">
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <CheckCircle className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-8" glowColor="from-emerald-500/10 via-transparent to-transparent">
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" />
                         Your Green Flags
                       </div>
                     </div>
-                    <div className="grid sm:grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3">
                       {results.greenFlags.map((flag, i) => (
-                        <div key={i} className="flex items-center gap-3 px-4 py-3 rounded-xl bg-emerald-500/5 border border-emerald-500/10">
-                          <span className="w-6 h-6 rounded-full bg-emerald-500/20 flex items-center justify-center shrink-0">
-                            <CheckCircle className="w-3.5 h-3.5 text-emerald-400" />
+                        <div key={i} className="flex items-center gap-2 sm:gap-3 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl bg-emerald-500/5 border border-emerald-500/10">
+                          <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-emerald-500/20 flex items-center justify-center shrink-0">
+                            <CheckCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-emerald-400" />
                           </span>
-                          <span className="text-white/70 text-sm font-medium">{flag}</span>
+                          <span className="text-white/70 text-xs sm:text-sm font-medium">{flag}</span>
                         </div>
                       ))}
                       {results.greenFlags.length === 0 && (
-                        <p className="text-white/40 text-sm col-span-2 text-center py-4">
+                        <p className="text-white/40 text-xs sm:text-sm col-span-1 sm:col-span-2 text-center py-3 sm:py-4">
                           Focus on building positive patterns in your relationship.
                         </p>
                       )}
@@ -964,35 +966,35 @@ export default function GreenFlagTestPage() {
                   </GlassCard>
 
                   {/* GROWTH OPPORTUNITIES */}
-                  <GlassCard className="p-6 sm:p-8" glowColor="from-amber-500/8 via-transparent to-transparent">
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <Sparkles className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-8" glowColor="from-amber-500/8 via-transparent to-transparent">
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <Sparkles className="w-3 h-3 sm:w-4 sm:h-4" />
                         Growth Opportunities
                       </div>
                     </div>
-                    <div className="grid sm:grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-3">
                       {results.advice.map((tip, i) => (
-                        <div key={i} className="flex items-start gap-3 px-4 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
-                          <span className="w-6 h-6 rounded-full bg-gradient-to-br from-emerald-500 to-amber-400 flex items-center justify-center text-xs text-white font-black shrink-0 mt-0.5">
+                        <div key={i} className="flex items-start gap-2 sm:gap-3 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
+                          <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-gradient-to-br from-emerald-500 to-amber-400 flex items-center justify-center text-[10px] sm:text-xs text-white font-black shrink-0 mt-0.5">
                             {i + 1}
                           </span>
-                          <span className="text-white/60 text-sm font-medium">{tip}</span>
+                          <span className="text-white/60 text-xs sm:text-sm font-medium">{tip}</span>
                         </div>
                       ))}
                     </div>
                   </GlassCard>
 
                   {/* PERSONALIZED ADVICE */}
-                  <GlassCard className="p-6 sm:p-10" glowColor="from-emerald-500/8 via-teal-500/5 to-amber-500/5">
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <BookHeart className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-10" glowColor="from-emerald-500/8 via-teal-500/5 to-amber-500/5">
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <BookHeart className="w-3 h-3 sm:w-4 sm:h-4" />
                         Personalized LoveVerse Advice
                       </div>
                     </div>
-                    <div className="text-center max-w-xl mx-auto">
-                      <p className="text-white/70 text-base leading-relaxed font-medium">
+                    <div className="text-center max-w-7xl mx-auto">
+                      <p className="text-white/70 text-[13px] sm:text-base leading-relaxed font-medium px-2 sm:px-0">
                         Your strongest asset is{" "}
                         <span className="text-emerald-400 font-bold">{results.strongestCategory}</span>.
                         Continue creating meaningful experiences,
@@ -1003,97 +1005,97 @@ export default function GreenFlagTestPage() {
                   </GlassCard>
 
                   {/* ACTION BUTTONS */}
-                  <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+                  <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
                     <button
                       onClick={shareResult}
-                      className="inline-flex items-center justify-center gap-3 px-10 h-[56px] rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-black tracking-[0.08em] uppercase hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(52,211,153,0.2)]"
+                      className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(52,211,153,0.2)]"
                     >
                       {copied ? (
                         <>
-                          <Sparkles className="w-4 h-4" />
+                          <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                           Copied!
                         </>
                       ) : (
                         <>
-                          <Share2 className="w-4 h-4" />
+                          <Share2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                           Share Result
                         </>
                       )}
                     </button>
                     <button
                       onClick={resetQuiz}
-                      className="inline-flex items-center justify-center gap-3 px-10 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300 w-full sm:w-auto"
+                      className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300 w-full sm:w-auto"
                     >
-                      <RefreshCw className="w-4 h-4" />
+                      <RefreshCw className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                       Take Test Again
                     </button>
                   </div>
 
                   {/* ---------- SHARE CARD ---------- */}
-                  <GlassCard className="p-8 sm:p-12 text-center" glowColor="from-emerald-500/15 via-teal-500/10 to-amber-500/5">
-                    <p className="text-emerald-300 text-xs sm:text-sm font-black tracking-[0.25em] uppercase mb-6">
-                      <Diamond className="inline-block w-4 h-4 fill-emerald-300 mr-1" />
+                  <GlassCard className="p-5 sm:p-12 text-center" glowColor="from-emerald-500/15 via-teal-500/10 to-amber-500/5">
+                    <p className="text-emerald-300 text-[10px] sm:text-sm font-black tracking-[0.18em] sm:tracking-[0.25em] uppercase mb-3 sm:mb-6">
+                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-emerald-300 mr-0.5 sm:mr-1" />
                       LOVEVERSE
-                      <Diamond className="inline-block w-4 h-4 fill-emerald-300 ml-1" />
+                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-emerald-300 ml-0.5 sm:ml-1" />
                     </p>
-                    <p className="text-white/40 text-xs font-medium tracking-[0.2em] uppercase mb-3">
+                    <p className="text-white/40 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-2 sm:mb-3">
                       Green Flag Test
                     </p>
-                    <p className="text-[48px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent mb-4">
+                    <p className="text-[32px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent mb-2 sm:mb-4">
                       {results.percentage}%
                     </p>
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-bold text-sm mb-4">
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-bold text-[11px] sm:text-sm mb-2 sm:mb-4">
                       {levelInfo?.label}
                     </div>
-                    <p className="text-white/25 text-xs font-mono tracking-[0.2em] uppercase">
+                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">
                       myloveverse.com
                     </p>
                   </GlassCard>
                 </div>
               ) : showIntro ? (
                 /* ---------- INTRO ---------- */
-                <div className="text-center space-y-8">
-                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-emerald-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(52,211,153,0.3)]">
-                    <CheckCircle className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
+                <div className="text-center space-y-5 sm:space-y-8">
+                  <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-emerald-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(52,211,153,0.3)]">
+                    <CheckCircle className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                   </div>
                   <div>
-                    <h2 className="text-[24px] sm:text-[32px] font-black mb-4">
+                    <h2 className="text-[20px] sm:text-[32px] font-black mb-3 sm:mb-4">
                       What Are{" "}
                       <span className="bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent">
                         Green Flags?
                       </span>
                     </h2>
-                    <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-lg mx-auto">
+                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">
                       Green flags are healthy relationship behaviors
                       that indicate trust, respect, emotional maturity,
                       good communication, and long-term compatibility.
                     </p>
-                    <p className="text-white/40 text-sm sm:text-base leading-relaxed max-w-lg mx-auto mt-4">
+                    <p className="text-white/40 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">
                       This assessment helps identify strengths
                       within your relationship.
                     </p>
                   </div>
-                  <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 sm:gap-3 max-w-lg mx-auto">
+                  <div className="grid grid-cols-4 gap-1.5 sm:gap-3 max-w-7xl mx-auto">
                     {CATEGORIES.map((cat) => (
                       <div
                         key={cat.id}
-                        className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-3 text-center hover:bg-white/[0.06] transition-all duration-300"
+                        className="rounded-xl sm:rounded-2xl bg-white/[0.03] border border-white/[0.06] p-2 sm:p-3 text-center hover:bg-white/[0.06] transition-all duration-300"
                       >
-                        <span className="text-2xl block mb-1">{cat.icon}</span>
-                        <span className="text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">
+                        <span className="text-lg sm:text-2xl block mb-0.5 sm:mb-1">{cat.icon}</span>
+                        <span className="text-[6px] xs:text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">
                           {cat.label}
                         </span>
                       </div>
                     ))}
                   </div>
-                  <div className="text-white/40 text-xs font-medium">
+                  <div className="text-white/40 text-[11px] sm:text-xs font-medium">
                     25 questions · 7 categories · 3 minutes
                   </div>
                   <button
                     onClick={() => setShowIntro(false)}
-                    className="inline-flex items-center justify-center gap-3 px-10 h-[60px] rounded-full bg-gradient-to-r from-emerald-600 to-amber-500 text-white font-black tracking-[0.08em] uppercase text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(52,211,153,0.25)]"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-8 sm:px-10 h-[50px] sm:h-[60px] rounded-full bg-gradient-to-r from-emerald-600 to-amber-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(52,211,153,0.25)]"
                   >
-                    <Zap className="w-5 h-5" />
+                    <Zap className="w-4 h-4 sm:w-5 sm:h-5" />
                     Start The Test
                   </button>
                 </div>
@@ -1101,22 +1103,22 @@ export default function GreenFlagTestPage() {
                 /* ---------- QUESTIONS ---------- */
                 <div>
                   {/* PROGRESS */}
-                  <div className="mb-6">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-white/40 text-xs font-bold uppercase tracking-wider">
+                  <div className="mb-4 sm:mb-6">
+                    <div className="flex items-center justify-between mb-1.5 sm:mb-2">
+                      <span className="text-white/40 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
                         Question {currentQuestion + 1} of {QUESTIONS.length}
                       </span>
-                      <span className="text-white/40 text-xs font-bold">
+                      <span className="text-white/40 text-[10px] sm:text-xs font-bold">
                         {getQuestionsAnswered()}/{QUESTIONS.length}
                       </span>
                     </div>
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="text-sm">{currentCategory?.icon}</span>
-                      <span className="text-white/30 text-xs font-bold uppercase tracking-wider">
+                    <div className="flex items-center gap-1.5 sm:gap-2 mb-1.5 sm:mb-2">
+                      <span className="text-sm sm:text-base">{currentCategory?.icon}</span>
+                      <span className="text-white/30 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
                         {currentCategory?.label}
                       </span>
                     </div>
-                    <div className="w-full h-2 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+                    <div className="w-full h-1.5 sm:h-2 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
                       <div
                         className="h-full rounded-full transition-all duration-500 ease-out bg-gradient-to-r from-emerald-500 via-teal-500 to-amber-500"
                         style={{ width: `${progressPercent}%` }}
@@ -1125,28 +1127,28 @@ export default function GreenFlagTestPage() {
                   </div>
 
                   {/* QUESTION */}
-                  <div className="mb-6">
-                    <h3 className="text-[18px] sm:text-[22px] font-black leading-tight text-center">
+                  <div className="mb-4 sm:mb-6">
+                    <h3 className="text-[16px] sm:text-[22px] font-black leading-tight text-center px-2 sm:px-0">
                       {QUESTIONS[currentQuestion].text}
                     </h3>
                   </div>
 
                   {/* OPTIONS */}
-                  <div className="space-y-3">
+                  <div className="space-y-2 sm:space-y-3">
                     {QUESTIONS[currentQuestion].options.map((opt, idx) => (
                       <button
                         key={idx}
                         onClick={() => handleAnswer(opt.score)}
-                        className="w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.08] hover:border-white/[0.15] active:scale-[0.98] group"
+                        className="w-full text-left p-3 sm:p-5 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.08] hover:border-white/[0.15] active:scale-[0.98] group"
                       >
-                        <div className="flex items-center gap-4">
-                          <div className="w-8 h-8 rounded-full bg-white/[0.05] border border-white/[0.08] flex items-center justify-center shrink-0 group-hover:border-emerald-400/30 group-hover:bg-emerald-500/10 transition-all duration-300">
-                            <span className="text-sm font-bold text-white/40 group-hover:text-emerald-300 transition-colors duration-300">
+                        <div className="flex items-center gap-3 sm:gap-4">
+                          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/[0.05] border border-white/[0.08] flex items-center justify-center shrink-0 group-hover:border-emerald-400/30 group-hover:bg-emerald-500/10 transition-all duration-300">
+                            <span className="text-xs sm:text-sm font-bold text-white/40 group-hover:text-emerald-300 transition-colors duration-300">
                               {idx + 1}
                             </span>
                           </div>
                           <div>
-                            <span className="block text-base sm:text-lg font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-emerald-200 group-hover:to-amber-200 transition-all duration-300">
+                            <span className="block text-[14px] sm:text-lg font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-emerald-200 group-hover:to-amber-200 transition-all duration-300">
                               {opt.text}
                             </span>
                           </div>
@@ -1156,18 +1158,18 @@ export default function GreenFlagTestPage() {
                   </div>
 
                   {/* NAVIGATION */}
-                  <div className="flex items-center justify-between mt-8 sm:mt-10">
+                  <div className="flex items-center justify-between mt-6 sm:mt-10">
                     <button
                       onClick={handleBack}
                       disabled={currentQuestion === 0}
-                      className="px-6 h-[52px] rounded-full border border-white/[0.12] text-white/50 font-bold uppercase tracking-[0.08em] text-xs disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white/[0.04] hover:text-white/80 transition-all duration-300"
+                      className="px-4 sm:px-6 h-[42px] sm:h-[52px] rounded-full border border-white/[0.12] text-white/50 font-bold uppercase tracking-[0.06em] sm:tracking-[0.08em] text-[10px] sm:text-xs disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white/[0.04] hover:text-white/80 transition-all duration-300"
                     >
                       Back
                     </button>
-                    <span className="text-white/20 text-xs font-medium">
+                    <span className="text-white/20 text-[11px] sm:text-xs font-medium">
                       {currentQuestion + 1} / {QUESTIONS.length}
                     </span>
-                    <div className="w-[88px]" />
+                    <div className="w-[60px] sm:w-[88px]" />
                   </div>
                 </div>
               )}
@@ -1175,86 +1177,73 @@ export default function GreenFlagTestPage() {
           </div>
         </section>
 
-        {/* ---------- SEO: What Are Green Flags In A Relationship ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
-                What Are Green Flags In A Relationship?
-              </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Green flags in a relationship are positive indicators that signal a healthy, thriving partnership. Unlike red flags which warn of potential problems, green flags highlight behaviors, attitudes, and patterns that build trust, respect, and lasting love. Recognizing these positive signs is essential for understanding the strengths in your relationship and nurturing what's working well. Whether you're in a new relationship or a long-term partnership, green flags provide a roadmap for what healthy love looks and feels like.
-                </p>
-                <p>
-                  <strong>Trust</strong> is one of the most fundamental green flags. When you trust your partner, you feel secure in their commitment, confident in their honesty, and safe in their reliability. Trust means you don't feel the need to check their phone, question their whereabouts, or doubt their intentions. It's built through consistent actions over time—doing what they say they'll do, being transparent about their feelings, and demonstrating that your well-being matters to them. In relationships where trust is strong, partners give each other the benefit of the doubt and communicate openly when concerns arise.
-                </p>
-                <p>
-                  <strong>Respect</strong> is another crucial green flag that shows your partner values you as an equal. Respect manifests in how they speak to you, how they handle disagreements, and how they consider your boundaries and autonomy. A respectful partner listens to your opinions even when they differ from their own, honors your boundaries without pushing back, and treats you with kindness and dignity in all situations. They don't belittle, mock, or dismiss your feelings. Respect is the foundation upon which love can genuinely flourish.
-                </p>
-                <p>
-                  <strong>Communication</strong> green flags indicate that you and your partner can navigate conversations effectively and compassionately. Healthy communication includes active listening, expressing feelings without blame, using "I" statements, asking clarifying questions, and creating a safe space for difficult topics. When communication is strong, conflicts become opportunities for growth rather than sources of damage. Partners who communicate well can address issues early before they escalate, express appreciation regularly, and maintain emotional intimacy through meaningful conversations.
-                </p>
-                <p>
-                  <strong>Healthy Boundaries</strong> are green flags that show both partners maintain their individuality while building a life together. Boundaries include having personal space, maintaining friendships outside the relationship, pursuing individual hobbies and interests, and respecting each other's need for alone time. Partners who respect boundaries understand that healthy relationships require autonomy as well as togetherness. They don't take boundary-setting as a personal attack but rather as a sign of self-awareness and emotional maturity.
-                </p>
-                <p>
-                  <strong>Emotional Safety</strong> is the green flag that allows genuine intimacy to thrive. When you feel emotionally safe, you can express your true feelings, share your vulnerabilities, and be your authentic self without fear of judgment, ridicule, or punishment. Emotional safety means your partner validates your feelings, offers comfort during difficult times, and creates an environment where you can be completely yourself. This safety is the foundation of deep connection and lasting love.
-                </p>
-              </div>
-            </GlassCard>
-          </div>
-        </section>
-
-        {/* ---------- SEO: Top Green Flags In Healthy Relationships ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
-                Top Green Flags In Healthy Relationships
-              </h2>
-
-              {[
-                { title: "Open Communication", desc: "Open communication is perhaps the most important green flag in any relationship. It means both partners feel safe expressing their thoughts, feelings, and needs without fear of judgment or retaliation. In relationships with open communication, conversations flow naturally—both about everyday topics and deeper emotional subjects. Partners listen actively, seek to understand before being understood, and address issues directly rather than letting resentment build. When communication breaks down, relationships suffer. When it thrives, everything else becomes possible." },
-                { title: "Mutual Respect", desc: "Mutual respect is the bedrock of healthy relationships. It means valuing each other as equals, considering each other's feelings and perspectives, and treating each other with dignity even during disagreements. A partner who respects you will honor your boundaries, support your decisions, and never belittle or mock you. Respect shows in both big and small ways—how they talk about you to others, how they handle your vulnerabilities, and how they treat your differences as valuable rather than threatening. Without mutual respect, love cannot reach its full potential." },
-                { title: "Consistency", desc: "Consistency is a crucial green flag that builds trust and security over time. A consistent partner behaves predictably in their love, attention, and commitment. They don't swing between hot and cold, showering you with affection one day and becoming distant the next. Consistency means their words align with their actions, they show up when they say they will, and their feelings for you remain steady. Inconsistent behavior can create anxiety and insecurity, while consistency creates a foundation of safety and reliability." },
-                { title: "Accountability", desc: "Accountability is the ability to take responsibility for one's actions, mistakes, and their impact on the relationship. A partner who demonstrates accountability apologizes sincerely when they're wrong, makes amends, and actively works to change problematic behaviors. They don't deflect blame, make excuses, or play the victim. Accountability shows emotional maturity and a genuine commitment to the relationship's health. When both partners practice accountability, conflicts become opportunities for growth rather than sources of ongoing resentment." },
-                { title: "Supportive Behavior", desc: "Supportive behavior is a green flag that shows your partner is invested in your happiness and success. A supportive partner celebrates your achievements without jealousy, encourages your goals and dreams, and stands by you during difficult times. They're your biggest cheerleader and your safest place to fall. Support also means being present—listening when you need to vent, offering help when you're struggling, and showing up for important moments. In healthy relationships, support flows both ways, creating a partnership that makes both individuals stronger." },
-                { title: "Healthy Independence", desc: "Healthy independence means both partners maintain their own identity, friendships, hobbies, and interests while building a life together. It's a green flag because it prevents codependency and ensures the relationship enhances both partners' lives rather than consuming them. Partners who maintain healthy independence trust each other enough to spend time apart, encourage each other's personal growth, and don't feel threatened by each other's friendships or pursuits. This independence actually strengthens the relationship by bringing new energy and experiences to share." },
-                { title: "Emotional Intelligence", desc: "Emotional intelligence—the ability to recognize, understand, and manage emotions—is a powerful green flag. Partners with high emotional intelligence can identify their own feelings and express them constructively, empathize with their partner's perspective, regulate their emotions during conflicts, and repair relationship ruptures effectively. They're better at giving and receiving feedback, apologizing authentically, and providing emotional support. Emotional intelligence makes navigating the inevitable challenges of a relationship smoother and more rewarding." },
-              ].map((item, i) => (
-                <div key={i} className="mb-8 last:mb-0">
-                  <h3 className="text-[18px] sm:text-[22px] leading-tight tracking-[-0.5px] font-black mb-3 flex items-center gap-3">
-                    <span className="text-2xl text-emerald-400">✅</span>
-                    {item.title}
-                  </h3>
-                  <p className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9]">
-                    {item.desc}
-                  </p>
+        {/* ---------- SEO SECTIONS ---------- */}
+        {[
+          { title: "What Are Green Flags In A Relationship?", content: [
+            "Green flags in a relationship are positive indicators that signal a healthy, thriving partnership. Unlike red flags which warn of potential problems, green flags highlight behaviors, attitudes, and patterns that build trust, respect, and lasting love. Recognizing these positive signs is essential for understanding the strengths in your relationship and nurturing what's working well. Whether you're in a new relationship or a long-term partnership, green flags provide a roadmap for what healthy love looks and feels like.",
+            "<strong>Trust</strong> is one of the most fundamental green flags. When you trust your partner, you feel secure in their commitment, confident in their honesty, and safe in their reliability. Trust means you don't feel the need to check their phone, question their whereabouts, or doubt their intentions. It's built through consistent actions over time—doing what they say they'll do, being transparent about their feelings, and demonstrating that your well-being matters to them. In relationships where trust is strong, partners give each other the benefit of the doubt and communicate openly when concerns arise.",
+            "<strong>Respect</strong> is another crucial green flag that shows your partner values you as an equal. Respect manifests in how they speak to you, how they handle disagreements, and how they consider your boundaries and autonomy. A respectful partner listens to your opinions even when they differ from their own, honors your boundaries without pushing back, and treats you with kindness and dignity in all situations. They don't belittle, mock, or dismiss your feelings. Respect is the foundation upon which love can genuinely flourish.",
+            "<strong>Communication</strong> green flags indicate that you and your partner can navigate conversations effectively and compassionately. Healthy communication includes active listening, expressing feelings without blame, using 'I' statements, asking clarifying questions, and creating a safe space for difficult topics. When communication is strong, conflicts become opportunities for growth rather than sources of damage. Partners who communicate well can address issues early before they escalate, express appreciation regularly, and maintain emotional intimacy through meaningful conversations.",
+            "<strong>Healthy Boundaries</strong> are green flags that show both partners maintain their individuality while building a life together. Boundaries include having personal space, maintaining friendships outside the relationship, pursuing individual hobbies and interests, and respecting each other's need for alone time. Partners who respect boundaries understand that healthy relationships require autonomy as well as togetherness.",
+            "<strong>Emotional Safety</strong> is the green flag that allows genuine intimacy to thrive. When you feel emotionally safe, you can express your true feelings, share your vulnerabilities, and be your authentic self without fear of judgment, ridicule, or punishment. Emotional safety means your partner validates your feelings, offers comfort during difficult times, and creates an environment where you can be completely yourself.",
+          ]},
+          { title: "Top Green Flags In Healthy Relationships", items: [
+            { title: "Open Communication", desc: "Open communication is perhaps the most important green flag in any relationship. It means both partners feel safe expressing their thoughts, feelings, and needs without fear of judgment or retaliation. In relationships with open communication, conversations flow naturally—both about everyday topics and deeper emotional subjects. Partners listen actively, seek to understand before being understood, and address issues directly rather than letting resentment build." },
+            { title: "Mutual Respect", desc: "Mutual respect is the bedrock of healthy relationships. It means valuing each other as equals, considering each other's feelings and perspectives, and treating each other with dignity even during disagreements. A partner who respects you will honor your boundaries, support your decisions, and never belittle or mock you." },
+            { title: "Consistency", desc: "Consistency is a crucial green flag that builds trust and security over time. A consistent partner behaves predictably in their love, attention, and commitment. They don't swing between hot and cold, showering you with affection one day and becoming distant the next. Consistency means their words align with their actions." },
+            { title: "Accountability", desc: "Accountability is the ability to take responsibility for one's actions, mistakes, and their impact on the relationship. A partner who demonstrates accountability apologizes sincerely when they're wrong, makes amends, and actively works to change problematic behaviors. They don't deflect blame, make excuses, or play the victim." },
+            { title: "Supportive Behavior", desc: "Supportive behavior is a green flag that shows your partner is invested in your happiness and success. A supportive partner celebrates your achievements without jealousy, encourages your goals and dreams, and stands by you during difficult times. They're your biggest cheerleader and your safest place to fall." },
+            { title: "Healthy Independence", desc: "Healthy independence means both partners maintain their own identity, friendships, hobbies, and interests while building a life together. It's a green flag because it prevents codependency and ensures the relationship enhances both partners' lives rather than consuming them." },
+            { title: "Emotional Intelligence", desc: "Emotional intelligence—the ability to recognize, understand, and manage emotions—is a powerful green flag. Partners with high emotional intelligence can identify their own feelings and express them constructively, empathize with their partner's perspective, regulate their emotions during conflicts, and repair relationship ruptures effectively." },
+          ]},
+        ].map((section, si) => (
+          <section key={si} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+            <div className="max-w-7xl mx-auto">
+              <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
+                <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
+                  {section.title}
+                </h2>
+                <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                  {section.content && section.content.map((p, i) => (
+                    <p key={i} dangerouslySetInnerHTML={p.startsWith("<") ? { __html: p } : undefined}>
+                      {!p.startsWith("<") ? p : undefined}
+                    </p>
+                  ))}
+                  {section.items && section.items.map((item, i) => (
+                    <div key={i} className="mb-4 sm:mb-8 last:mb-0">
+                      <h3 className="text-[16px] sm:text-[22px] leading-tight tracking-[-0.3px] sm:tracking-[-0.5px] font-black mb-2 sm:mb-3 flex items-center gap-2 sm:gap-3">
+                        <span className="text-lg sm:text-2xl text-emerald-400">✅</span>
+                        {item.title}
+                      </h3>
+                      <p className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9]">
+                        {item.desc}
+                      </p>
+                    </div>
+                  ))}
                 </div>
-              ))}
-            </GlassCard>
-          </div>
-        </section>
+              </GlassCard>
+            </div>
+          </section>
+        ))}
 
         {/* ---------- SEO: Green Flags vs Red Flags ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3 sm:mb-6">
                 Green Flags vs Red Flags
               </h2>
-              <p className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] mb-8">
+              <p className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] mb-4 sm:mb-8">
                 Understanding both green flags (positive indicators) and red flags (warning signs) is essential for evaluating relationship health. Below is a comprehensive comparison to help you distinguish between healthy and unhealthy relationship patterns.
               </p>
 
               {/* Comparison Table */}
-              <div className="overflow-x-auto rounded-2xl border border-white/[0.06]">
-                <table className="w-full text-left text-sm">
+              <div className="overflow-x-auto rounded-xl sm:rounded-2xl border border-white/[0.06]">
+                <table className="w-full text-left text-[11px] sm:text-sm">
                   <thead>
                     <tr className="border-b border-white/[0.06]">
-                      <th className="p-4 sm:p-5 font-black text-emerald-300 bg-emerald-500/5">Green Flags ✅</th>
-                      <th className="p-4 sm:p-5 font-black text-rose-300 bg-rose-500/5">Red Flags ⚠️</th>
+                      <th className="p-2 sm:p-5 font-black text-emerald-300 bg-emerald-500/5">Green Flags ✅</th>
+                      <th className="p-2 sm:p-5 font-black text-rose-300 bg-rose-500/5">Red Flags ⚠️</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -1276,8 +1265,8 @@ export default function GreenFlagTestPage() {
                       { green: "Shows appreciation and gratitude", red: "Takes you for granted or feels entitled" },
                     ].map((row, i) => (
                       <tr key={i} className={`border-b border-white/[0.04] ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
-                        <td className="p-4 sm:p-5 text-emerald-300/80 font-medium">{row.green}</td>
-                        <td className="p-4 sm:p-5 text-rose-400/80 font-medium">{row.red}</td>
+                        <td className="p-2 sm:p-5 text-emerald-300/80 font-medium">{row.green}</td>
+                        <td className="p-2 sm:p-5 text-rose-400/80 font-medium">{row.red}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -1288,165 +1277,117 @@ export default function GreenFlagTestPage() {
         </section>
 
         {/* ---------- SEO: Signs Of A Healthy Relationship ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Signs Of A Healthy Relationship
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  A healthy relationship is characterized by mutual respect, trust, open communication, and emotional support. While every relationship has its unique dynamics, there are universal signs that indicate a partnership is thriving. Recognizing these signs can help you appreciate what's working well and identify areas where you can continue to grow together.
-                </p>
-                <p>
-                  <strong>You feel safe being your authentic self.</strong> In a healthy relationship, you don't have to pretend, hide parts of yourself, or walk on eggshells. You can express your true thoughts, feelings, and opinions without fear of punishment, ridicule, or rejection. Your partner accepts you for who you are—flaws and all—and encourages you to be authentic. This psychological safety is the foundation of genuine intimacy and connection. When you can be completely yourself, love becomes a source of freedom rather than constraint.
-                </p>
-                <p>
-                  <strong>Trust comes naturally and easily.</strong> In a healthy relationship, trust is the default. You don't feel the need to check your partner's phone, monitor their whereabouts, or question their loyalty. Trust is built through consistent honesty, reliability, and transparency over time. Both partners feel secure in the relationship and confident in each other's commitment. This security allows the relationship to thrive without the drain of constant suspicion or insecurity. When trust is strong, both partners can focus on building a beautiful life together rather than worrying about what might go wrong.
-                </p>
-                <p>
-                  <strong>Conflicts are resolved constructively.</strong> Disagreements are natural in any relationship, but healthy couples handle them differently. Instead of attacking each other, they address the issue at hand. They listen to understand, not just to respond. They take responsibility for their part, apologize sincerely, and work toward solutions together. Arguments don't spiral into personal attacks, and the goal is resolution, not winning. After a conflict, the relationship feels stronger, not damaged. Healthy conflict resolution is one of the most important green flags in any long-term relationship.
-                </p>
-                <p>
-                  <strong>You maintain your independence.</strong> Healthy relationships don't require you to give up your identity, friendships, hobbies, or goals. Both partners maintain their independence while building a life together. You have your own friends, interests, and time apart, and your partner supports your individuality rather than resenting it. This independence actually strengthens the relationship by preventing codependency and ensuring both partners continue to grow as individuals. When you maintain your independence, you bring more to the relationship, not less.
-                </p>
-                <p>
-                  <strong>You share core values and life goals.</strong> While opposites can attract, sharing core values is essential for long-term relationship success. These values might include honesty, family, financial responsibility, spirituality, communication style, and life goals. When partners share fundamental values, they face life's decisions and challenges from a place of alignment rather than constant conflict. This doesn't mean agreeing on everything—it means sharing the principles that guide your most important life choices and decisions.
-                </p>
-                <p>
-                  <strong>You support each other's growth and evolution.</strong> Healthy relationships are partnerships where both people grow—individually and together. Your partner celebrates your achievements, encourages your ambitions, and supports your personal development. They want to see you succeed and become the best version of yourself, even when your growth requires change or challenges them. Mutual growth creates a dynamic, evolving relationship that doesn't get stuck in stagnant patterns. When both partners are growing, the relationship stays vibrant and exciting.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>A healthy relationship is characterized by mutual respect, trust, open communication, and emotional support. While every relationship has its unique dynamics, there are universal signs that indicate a partnership is thriving. Recognizing these signs can help you appreciate what's working well and identify areas where you can continue to grow together.</p>
+                <p><strong>You feel safe being your authentic self.</strong> In a healthy relationship, you don't have to pretend, hide parts of yourself, or walk on eggshells. You can express your true thoughts, feelings, and opinions without fear of punishment, ridicule, or rejection. Your partner accepts you for who you are—flaws and all—and encourages you to be authentic. This psychological safety is the foundation of genuine intimacy and connection.</p>
+                <p><strong>Trust comes naturally and easily.</strong> In a healthy relationship, trust is the default. You don't feel the need to check your partner's phone, monitor their whereabouts, or question their loyalty. Trust is built through consistent honesty, reliability, and transparency over time. Both partners feel secure in the relationship and confident in each other's commitment.</p>
+                <p><strong>Conflicts are resolved constructively.</strong> Disagreements are natural in any relationship, but healthy couples handle them differently. Instead of attacking each other, they address the issue at hand. They listen to understand, not just to respond. They take responsibility for their part, apologize sincerely, and work toward solutions together.</p>
+                <p><strong>You maintain your independence.</strong> Healthy relationships don't require you to give up your identity, friendships, hobbies, or goals. Both partners maintain their independence while building a life together. You have your own friends, interests, and time apart, and your partner supports your individuality rather than resenting it.</p>
+                <p><strong>You share core values and life goals.</strong> While opposites can attract, sharing core values is essential for long-term relationship success. These values might include honesty, family, financial responsibility, spirituality, communication style, and life goals. When partners share fundamental values, they face life's decisions and challenges from a place of alignment.</p>
+                <p><strong>You support each other's growth and evolution.</strong> Healthy relationships are partnerships where both people grow—individually and together. Your partner celebrates your achievements, encourages your ambitions, and supports your personal development. They want to see you succeed and become the best version of yourself.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- SEO: How To Build A Strong Relationship ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 How To Build A Strong Relationship
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Building a strong, healthy relationship requires intentional effort, self-awareness, and commitment from both partners. While every relationship is unique, there are fundamental principles that form the foundation of strong, lasting partnerships. Whether you're starting a new relationship or working to strengthen an existing one, these key areas are essential for creating a connection that is fulfilling, supportive, and resilient.
-                </p>
-                <p>
-                  <strong>Communication.</strong> Effective communication is the lifeblood of any healthy relationship. It's not just about talking—it's about truly listening, understanding, and being understood. Practice active listening by giving your full attention when your partner speaks. Use "I" statements to express your feelings without blame, such as "I feel hurt when..." instead of "You always..." Create regular opportunities for meaningful conversation, whether it's a weekly date night or a daily check-in. Address issues early before they escalate, and always seek to understand your partner's perspective, even when you disagree.
-                </p>
-                <p>
-                  <strong>Trust.</strong> Trust is built through consistent actions over time, not just words. Be reliable—do what you say you'll do, show up when you're expected, and follow through on commitments. Be transparent about your feelings, thoughts, and experiences. Don't hide things from your partner, even if they seem small. When conflicts arise, address them honestly rather than avoiding them. Trust also means giving your partner the benefit of the doubt and not jumping to conclusions. Building trust takes time and patience, but it's the most valuable investment you can make in your relationship.
-                </p>
-                <p>
-                  <strong>Conflict Resolution.</strong> Every couple has disagreements—what matters is how you handle them. Approach conflicts as a team, not as adversaries. Focus on the issue at hand rather than attacking each other's character. Take breaks if conversations become too heated, but commit to returning to the discussion. Listen to understand, not just to respond. Apologize sincerely when you're wrong, and be willing to forgive when your partner makes mistakes. The goal of conflict resolution should be understanding and growth, not winning or being right.
-                </p>
-                <p>
-                  <strong>Respect.</strong> Respect is non-negotiable in any healthy relationship. Show respect by honoring your partner's boundaries, even when they differ from your own. Value their opinions and perspectives, even when you disagree. Speak to them with kindness, especially during disagreements. Never belittle, mock, or dismiss your partner's feelings or experiences. Respect also means treating your partner as an equal, consulting them on important decisions, and considering how your actions affect them. When respect is present, love can flourish in a safe and supportive environment.
-                </p>
-                <p>
-                  <strong>Quality Time.</strong> In our busy lives, intentional quality time is essential for maintaining connection. Make time for each other regularly, whether it's a weekly date night, a morning coffee together, or a weekend getaway. Put away phones and other distractions when you're together. Be fully present and engaged. Quality time doesn't have to be elaborate—sometimes the most meaningful moments are simple ones: cooking together, taking a walk, or just sitting and talking. The key is consistency and intention.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>Building a strong, healthy relationship requires intentional effort, self-awareness, and commitment from both partners. While every relationship is unique, there are fundamental principles that form the foundation of strong, lasting partnerships.</p>
+                <p><strong>Communication.</strong> Effective communication is the lifeblood of any healthy relationship. It's not just about talking—it's about truly listening, understanding, and being understood. Practice active listening by giving your full attention when your partner speaks. Use "I" statements to express your feelings without blame. Create regular opportunities for meaningful conversation.</p>
+                <p><strong>Trust.</strong> Trust is built through consistent actions over time, not just words. Be reliable—do what you say you'll do, show up when you're expected, and follow through on commitments. Be transparent about your feelings, thoughts, and experiences. Building trust takes time and patience, but it's the most valuable investment you can make in your relationship.</p>
+                <p><strong>Conflict Resolution.</strong> Every couple has disagreements—what matters is how you handle them. Approach conflicts as a team, not as adversaries. Focus on the issue at hand rather than attacking each other's character. Take breaks if conversations become too heated, but commit to returning to the discussion. The goal should be understanding and growth, not winning.</p>
+                <p><strong>Respect.</strong> Respect is non-negotiable in any healthy relationship. Show respect by honoring your partner's boundaries, even when they differ from your own. Value their opinions and perspectives, even when you disagree. Speak to them with kindness, especially during disagreements. Never belittle, mock, or dismiss your partner's feelings or experiences.</p>
+                <p><strong>Quality Time.</strong> In our busy lives, intentional quality time is essential for maintaining connection. Make time for each other regularly, whether it's a weekly date night, a morning coffee together, or a weekend getaway. Put away phones and other distractions when you're together. Be fully present and engaged.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- SEO: Can Green Flags Predict Long-Term Success ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Can Green Flags Predict Long-Term Success?
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Research in relationship psychology strongly suggests that green flags are significant predictors of long-term relationship success. Studies have found that couples who demonstrate high levels of trust, effective communication, mutual respect, and emotional support are more likely to report relationship satisfaction and stay together over time. These positive indicators create a foundation that helps couples navigate life's inevitable challenges together.
-                </p>
-                <p>
-                  The Gottman Institute's decades of research have identified several key predictors of relationship success, including the ability to repair after conflict, maintaining a positive perspective on your partner, and expressing appreciation and admiration regularly—all of which are green flags. Couples who maintain a 5:1 ratio of positive to negative interactions during conflicts are significantly more likely to have successful long-term relationships. This ratio is itself a powerful green flag.
-                </p>
-                <p>
-                  However, it's important to note that green flags should not be considered in isolation. A relationship with many green flags but also significant red flags needs careful evaluation. Green flags should be abundant and consistent across all areas of the relationship, not just present in some areas while serious problems exist in others. The most successful relationships have a strong foundation of green flags that outweigh any challenges the couple faces.
-                </p>
-                <p>
-                  Green flags also need to be maintained over time. Relationships are dynamic, and what creates success in the early stages may need to evolve as the relationship grows. Couples who consistently nurture their green flags—by continuing to communicate well, showing appreciation, respecting boundaries, and supporting each other's growth—are best positioned for long-term success. Regular relationship check-ins can help ensure that green flags remain strong and that new ones continue to develop.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>Research in relationship psychology strongly suggests that green flags are significant predictors of long-term relationship success. Studies have found that couples who demonstrate high levels of trust, effective communication, mutual respect, and emotional support are more likely to report relationship satisfaction and stay together over time.</p>
+                <p>The Gottman Institute's decades of research have identified several key predictors of relationship success, including the ability to repair after conflict, maintaining a positive perspective on your partner, and expressing appreciation and admiration regularly—all of which are green flags. Couples who maintain a 5:1 ratio of positive to negative interactions during conflicts are significantly more likely to have successful long-term relationships.</p>
+                <p>However, it's important to note that green flags should not be considered in isolation. A relationship with many green flags but also significant red flags needs careful evaluation. The most successful relationships have a strong foundation of green flags that outweigh any challenges the couple faces.</p>
+                <p>Green flags also need to be maintained over time. Relationships are dynamic, and what creates success in the early stages may need to evolve as the relationship grows. Couples who consistently nurture their green flags—by continuing to communicate well, showing appreciation, respecting boundaries, and supporting each other's growth—are best positioned for long-term success.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- SEO: Healthy Relationship Habits ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Healthy Relationship Habits
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Building a healthy relationship is about developing daily habits that nurture connection, trust, and love. These small, consistent actions create a strong foundation that can weather any storm. Here are essential habits that couples in healthy relationships practice regularly.
-                </p>
-                <p>
-                  <strong>Daily Appreciation.</strong> Express gratitude for your partner regularly. A simple "thank you" for everyday actions—making coffee, taking out the trash, listening to your day—reinforces that you notice and value their contributions. Couples who practice daily appreciation report higher relationship satisfaction and feel more connected. This habit shifts focus from what's missing to what's present, creating a positive cycle of gratitude and generosity.
-                </p>
-                <p>
-                  <strong>Regular Check-Ins.</strong> Set aside time regularly to check in with each other about how the relationship is going. This could be a weekly conversation where you discuss what's working well, what could be improved, and how you're feeling about the relationship. These check-ins prevent small issues from becoming big problems and ensure both partners feel heard and valued. They also create a space for celebrating successes and expressing appreciation.
-                </p>
-                <p>
-                  <strong>Active Listening.</strong> Practice truly listening when your partner speaks. Put down your phone, make eye contact, and give them your full attention. Show that you're listening by asking questions, reflecting back what you hear, and acknowledging their feelings. Active listening makes your partner feel valued and understood, which strengthens emotional intimacy and trust. It's one of the most powerful habits for maintaining a strong connection.
-                </p>
-                <p>
-                  <strong>Quality Time.</strong> Prioritize undivided time together regularly. Whether it's a weekly date night, a daily walk, or a weekend getaway, intentional time together keeps the connection strong. During this time, focus on each other without distractions like phones or television. Quality time doesn't have to be elaborate—what matters is that you're fully present and engaged with each other. These moments create shared experiences and memories that strengthen your bond.
-                </p>
-                <p>
-                  <strong>Physical Affection.</strong> Regular physical affection—hugs, kisses, hand-holding, cuddling—releases oxytocin, the bonding hormone, and strengthens emotional connection. Physical touch communicates love, safety, and belonging in ways that words cannot. Make physical affection a regular part of your daily routine, not something reserved for special occasions. Even small gestures like a hug when you come home or holding hands while watching TV can make a significant difference.
-                </p>
-                <p>
-                  <strong>Shared Growth.</strong> Encourage each other's personal growth and development. Support your partner's goals, celebrate their achievements, and help them become the best version of themselves. When both partners are growing, the relationship stays dynamic and evolving. Shared growth also means growing together—learning new things as a couple, setting relationship goals, and evolving your partnership over time. This habit ensures that your relationship continues to deepen and strengthen rather than becoming stagnant.
-                </p>
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                <p>Building a healthy relationship is about developing daily habits that nurture connection, trust, and love. These small, consistent actions create a strong foundation that can weather any storm.</p>
+                <p><strong>Daily Appreciation.</strong> Express gratitude for your partner regularly. A simple "thank you" for everyday actions—making coffee, taking out the trash, listening to your day—reinforces that you notice and value their contributions. Couples who practice daily appreciation report higher relationship satisfaction.</p>
+                <p><strong>Regular Check-Ins.</strong> Set aside time regularly to check in with each other about how the relationship is going. This could be a weekly conversation where you discuss what's working well, what could be improved, and how you're feeling about the relationship. These check-ins prevent small issues from becoming big problems.</p>
+                <p><strong>Active Listening.</strong> Practice truly listening when your partner speaks. Put down your phone, make eye contact, and give them your full attention. Show that you're listening by asking questions, reflecting back what you hear, and acknowledging their feelings. Active listening makes your partner feel valued and understood.</p>
+                <p><strong>Quality Time.</strong> Prioritize undivided time together regularly. Whether it's a weekly date night, a daily walk, or a weekend getaway, intentional time together keeps the connection strong. During this time, focus on each other without distractions like phones or television.</p>
+                <p><strong>Physical Affection.</strong> Regular physical affection—hugs, kisses, hand-holding, cuddling—releases oxytocin, the bonding hormone, and strengthens emotional connection. Physical touch communicates love, safety, and belonging in ways that words cannot.</p>
+                <p><strong>Shared Growth.</strong> Encourage each other's personal growth and development. Support your partner's goals, celebrate their achievements, and help them become the best version of themselves. When both partners are growing, the relationship stays dynamic and evolving.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         {/* ---------- FAQ ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-emerald-500/8 via-teal-500/5 to-amber-500/5">
-              <div className="text-center mb-10">
-                <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/8 via-teal-500/5 to-amber-500/5">
+              <div className="text-center mb-6 sm:mb-10">
+                <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                   Frequently Asked{" "}
                   <span className="bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent">
                     Questions
                   </span>
                 </h2>
               </div>
-              <div className="space-y-3">
+              <div className="space-y-2 sm:space-y-3">
                 {FAQ_DATA.map((faq, i) => (
                   <div
                     key={i}
-                    className="rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] overflow-hidden transition-all duration-300"
+                    className="rounded-xl sm:rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] overflow-hidden transition-all duration-300"
                   >
                     <button
                       onClick={() =>
                         setOpenFaq(openFaq === i ? null : i)
                       }
-                      className="w-full flex items-center justify-between p-4 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
+                      className="w-full flex items-center justify-between p-3 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
                     >
-                      <span className="text-sm sm:text-base font-bold pr-4">
+                      <span className="text-[13px] sm:text-base font-bold pr-3 sm:pr-4">
                         {faq.q}
                       </span>
                       <ChevronDown
-                        className={`w-5 h-5 text-emerald-400 shrink-0 transition-transform duration-300 ${
+                        className={`w-4 h-4 sm:w-5 sm:h-5 text-emerald-400 shrink-0 transition-transform duration-300 ${
                           openFaq === i ? "rotate-180" : ""
                         }`}
                       />
                     </button>
                     {openFaq === i && (
-                      <div className="px-4 sm:px-6 pb-4 sm:pb-6">
-                        <p className="text-white/50 text-sm leading-relaxed">
+                      <div className="px-3 sm:px-6 pb-3 sm:pb-6">
+                        <p className="text-white/50 text-[12px] sm:text-sm leading-relaxed">
                           {faq.a}
                         </p>
                       </div>
@@ -1459,82 +1400,82 @@ export default function GreenFlagTestPage() {
         </section>
 
         {/* ---------- RELATED TOOLS ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-8 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
+            <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
               </div>
               <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 via-transparent to-teal-500/5" />
               <div className="relative z-[1]">
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-emerald-600 to-amber-500 flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(52,211,153,0.3)]">
-                  <Sparkles className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
+                <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-emerald-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(52,211,153,0.3)]">
+                  <Sparkles className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                 </div>
-                <h2 className="text-[28px] sm:text-[48px] leading-[1.1] tracking-[-2px] font-black mb-4">
+                <h2 className="text-[24px] sm:text-[48px] leading-[1.1] tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                   Explore More{" "}
                   <span className="bg-gradient-to-r from-emerald-200 via-teal-300 to-amber-200 bg-clip-text text-transparent">
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Discover more romantic tools to explore your relationships, check compatibility, and celebrate your unique love story.
                 </p>
-                <div className="flex flex-wrap items-center justify-center gap-4">
+                <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
                   <a
                     href="/love-tools/red-flag-test"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.08em] uppercase shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:scale-[1.03] transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:scale-[1.03] transition-all duration-300"
                   >
-                    <AlertTriangle className="w-4 h-4" />
+                    <AlertTriangle className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                     Red Flag Test
                   </a>
                   <a
                     href="/love-tools/love-language-quiz"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Heart className="w-4 h-4 fill-white" />
-                    Love Language Quiz
+                    <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-white" />
+                    Love Language
                   </a>
                   <a
                     href="/love-tools/love-bombing-test"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Heart className="w-4 h-4" />
-                    Love Bombing Test
+                    <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Love Bombing
                   </a>
                   <a
                     href="/love-tools/soulmate-calculator"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Star className="w-4 h-4" />
-                    Soulmate Calculator
+                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Soulmate Calc
                   </a>
                   <a
                     href="/love-tools/relationship-compatibility-test"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Sparkles className="w-4 h-4" />
-                    Relationship Compatibility
+                    <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Compatibility
                   </a>
                   <a
                     href="/love-tools/zodiac-compatibility-calculator"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Gem className="w-4 h-4" />
-                    Zodiac Compatibility
+                    <Gem className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Zodiac
                   </a>
                   <a
                     href="/love-games/couple-quiz"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <Heart className="w-4 h-4" />
+                    <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                     Couple Quiz
                   </a>
                   <a
                     href="/quotes/relationship-quotes"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
-                    <BookHeart className="w-4 h-4" />
-                    Relationship Quotes
+                    <BookHeart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Quotes
                   </a>
                 </div>
               </div>

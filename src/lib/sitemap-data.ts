@@ -204,6 +204,24 @@ export const gamePages = [
   "/love-tools/red-flag-test",
   "/love-tools/love-bombing-test",
   "/love-tools/toxic-relationship-test",
+  "/attachment-style-test",
+  // Would You Rather Couples Edition
+  "/would-you-rather-couples",
+  "/would-you-rather-couples-funny",
+  "/would-you-rather-couples-romantic",
+  "/would-you-rather-couples-deep",
+  "/would-you-rather-couples-spicy",
+  "/would-you-rather-couples-long-distance",
+  "/would-you-rather-couples-married",
+  "/would-you-rather-new-couples",
+];
+
+// ---------- ATTACHMENT STYLE RESULT PAGES ----------
+export const attachmentStylePages = [
+  "/attachment-style/secure",
+  "/attachment-style/anxious",
+  "/attachment-style/avoidant",
+  "/attachment-style/fearful-avoidant",
 ];
 
 // ---------- STATIC / PUBLIC PAGES ----------

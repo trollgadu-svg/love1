@@ -584,7 +584,7 @@ export default function SoulmateCalculatorPage() {
 
             {/* TITLE */}
             <div className="mb-6 sm:mb-10">
-              <h1 className="text-[42px] sm:text-[80px] lg:text-[100px] xl:text-[130px] font-black tracking-[-0.08em] leading-[0.9]">
+              <h1 className="text-[20px] sm:text-[40px] lg:text-[70px] xl:text-[90px] font-black tracking-[-0.08em] leading-[0.9]">
                 Soulmate
                 <span className="block bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mt-2">
                   Calculator
@@ -598,7 +598,7 @@ export default function SoulmateCalculatorPage() {
             </div>
 
             {/* PREMIUM HERO MOCKUP */}
-            <div className="max-w-sm mx-auto mb-8 sm:mb-12">
+            <div className="max-w-7xl mx-auto mb-8 sm:mb-12">
               <div className="relative overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-xl p-6 text-center shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
                 <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                   <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" />
@@ -778,9 +778,9 @@ export default function SoulmateCalculatorPage() {
                 <GlassCard className="p-8 sm:p-12 text-center" glowColor="from-amber-500/8 via-pink-500/5 to-fuchsia-500/5">
                   <div className="relative">
                     <div className="flex items-center justify-center gap-4 mb-6 sm:mb-8">
-                      <div className="h-px flex-1 max-w-[80px] bg-gradient-to-r from-transparent to-amber-500/30" />
+                      <div className="h-px flex-1 max-w-[1400px] bg-gradient-to-r from-transparent to-amber-500/30" />
                       <Diamond className="w-5 h-5 text-amber-400 fill-amber-400/30" />
-                      <div className="h-px flex-1 max-w-[80px] bg-gradient-to-l from-transparent to-amber-500/30" />
+                      <div className="h-px flex-1 max-w-[1400px] bg-gradient-to-l from-transparent to-amber-500/30" />
                     </div>
 
                     <h3 className="text-[24px] sm:text-[48px] leading-tight tracking-[-2px] font-black text-transparent bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text mb-3 break-words">
@@ -809,7 +809,7 @@ export default function SoulmateCalculatorPage() {
                     </div>
 
                     {/* Compatibility Breakdown */}
-                    <div className="max-w-lg mx-auto space-y-4 mb-8">
+                    <div className="max-w-7xl mx-auto space-y-4 mb-8">
                       <AnimatedBar
                         label="Emotional Bond"
                         value={result.scores.emotional}
@@ -837,9 +837,9 @@ export default function SoulmateCalculatorPage() {
                     </div>
 
                     <div className="flex items-center justify-center gap-4 mt-6 sm:mt-8">
-                      <div className="h-px flex-1 max-w-[80px] bg-gradient-to-r from-transparent to-amber-500/30" />
+                      <div className="h-px flex-1 max-w-[1400px] bg-gradient-to-r from-transparent to-amber-500/30" />
                       <Diamond className="w-5 h-5 text-amber-400 fill-amber-400/30" />
-                      <div className="h-px flex-1 max-w-[80px] bg-gradient-to-l from-transparent to-amber-500/30" />
+                      <div className="h-px flex-1 max-w-[1400px] bg-gradient-to-l from-transparent to-amber-500/30" />
                     </div>
                   </div>
                 </GlassCard>
@@ -852,7 +852,7 @@ export default function SoulmateCalculatorPage() {
                         <BookHeart className="w-4 h-4" />
                         Soulmate Insights
                       </div>
-                      <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
+                      <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-7xl mx-auto">
                         Your relationship shows deep emotional alignment, strong communication, and long-term compatibility.
                       </p>
                     </div>
@@ -893,7 +893,7 @@ export default function SoulmateCalculatorPage() {
                     <div className="rounded-2xl bg-gradient-to-b from-amber-500/10 via-pink-500/5 to-transparent border border-amber-500/20 p-6 sm:p-8 text-center">
                       <Crown className="w-8 h-8 text-amber-400 mx-auto mb-3" />
                       <h4 className="text-base sm:text-lg font-black mb-3">Soulmate Advice</h4>
-                      <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
+                      <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-7xl mx-auto">
                         {result.advice}
                       </p>
                     </div>

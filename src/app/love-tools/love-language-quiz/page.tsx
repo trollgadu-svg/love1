@@ -517,11 +517,11 @@ function CircularMeter({ percentage, color = "#d946ef", size = 200, strokeWidth 
         />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
-        <span className="text-[36px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-white via-pink-200 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(217,70,239,0.3)]">
+        <span className="text-[28px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-white via-pink-200 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(217,70,239,0.3)]">
           {displayPct}%
         </span>
         {label && (
-          <span className="text-white/60 text-[10px] font-bold uppercase tracking-wider mt-1">{label}</span>
+          <span className="text-white/60 text-[8px] sm:text-[10px] font-bold uppercase tracking-wider mt-0.5 sm:mt-1">{label}</span>
         )}
       </div>
     </div>
@@ -540,7 +540,7 @@ function GlassCard({
 }) {
   return (
     <div
-      className={`relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}
+      className={`relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}
     >
       <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
         <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" />
@@ -562,15 +562,15 @@ function AnimatedBar({ label, value, color, icon }: { label: string; value: numb
   }, [value]);
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-1.5 sm:space-y-2">
       <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <span className="text-lg">{icon}</span>
-          <span className="text-white/60 text-sm font-medium">{label}</span>
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <span className="text-base sm:text-lg">{icon}</span>
+          <span className="text-white/60 text-xs sm:text-sm font-medium">{label}</span>
         </div>
-        <span className="text-white font-black text-sm">{value}%</span>
+        <span className="text-white font-black text-xs sm:text-sm">{value}%</span>
       </div>
-      <div className="w-full h-4 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+      <div className="w-full h-3 sm:h-4 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
         <div
           className="h-full rounded-full transition-all duration-[1500ms] ease-out"
           style={{
@@ -711,106 +711,26 @@ export default function LoveLanguageQuizPage() {
             "@context": "https://schema.org",
             "@type": "FAQPage",
             mainEntity: [
-              {
-                "@type": "Question",
-                name: "What is a love language?",
-                acceptedAnswer: { "@type": "Answer", text: "A love language is a concept popularized by Dr. Gary Chapman that describes how individuals prefer to give and receive love. The five love languages are Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, and Physical Touch. Understanding your love language—and your partner's—can dramatically improve communication, emotional connection, and relationship satisfaction." },
-              },
-              {
-                "@type": "Question",
-                name: "How accurate is a love language quiz?",
-                acceptedAnswer: { "@type": "Answer", text: "While no online quiz can replace deep self-reflection, the LoveVerse Love Language Quiz uses 20 carefully crafted questions across all five love languages to provide a meaningful indication of your primary and secondary love languages. For the most accurate results, answer each question based on your genuine feelings and experiences rather than what you think the answer should be." },
-              },
-              {
-                "@type": "Question",
-                name: "Can my love language change?",
-                acceptedAnswer: { "@type": "Answer", text: "Yes, love languages can change over time due to life circumstances, personal growth, and relationship experiences. Major life events like having children, career changes, or going through a difficult period can shift what makes you feel most loved. It's a good idea to reassess your love language periodically and communicate any changes with your partner." },
-              },
-              {
-                "@type": "Question",
-                name: "Can couples have different love languages?",
-                acceptedAnswer: { "@type": "Answer", text: "Absolutely—in fact, it's very common for couples to have different primary love languages. The key to a successful relationship when love languages differ is understanding and respecting each other's needs. Learning to express love in your partner's primary love language, even if it doesn't come naturally, is a powerful way to strengthen your bond and make them feel truly valued." },
-              },
-              {
-                "@type": "Question",
-                name: "Which love language is most common?",
-                acceptedAnswer: { "@type": "Answer", text: "Research and surveys suggest that Words of Affirmation and Quality Time are among the most common primary love languages, though distribution varies across populations and cultures. Physical Touch also ranks highly. The most important thing is not which love language is most common, but understanding which one speaks most deeply to you and your partner." },
-              },
-              {
-                "@type": "Question",
-                name: "How do I know my love language?",
-                acceptedAnswer: { "@type": "Answer", text: "The best way to discover your love language is to pay attention to what you most often request from your partner, what makes you feel most loved and appreciated, and what you naturally do to express love to others. Taking a comprehensive love language quiz like the LoveVerse Love Language Quiz can help clarify your primary and secondary love languages based on your responses to thoughtful questions." },
-              },
-              {
-                "@type": "Question",
-                name: "What if my partner has a different love language?",
-                acceptedAnswer: { "@type": "Answer", text: "Having different love languages is normal and can actually strengthen your relationship when handled with understanding. The key is to learn to speak each other's love languages intentionally. This means expressing love in ways that resonate with your partner, even if they differ from your natural preferences. Our Couple Matching Mode can help you understand your compatibility and get personalized insights." },
-              },
-              {
-                "@type": "Question",
-                name: "Can understanding love languages improve relationships?",
-                acceptedAnswer: { "@type": "Answer", text: "Yes, understanding love languages can dramatically improve relationships. When partners understand each other's love languages, they can express love in ways that are most meaningful to the other person. This reduces misunderstandings, increases emotional connection, and helps both partners feel truly valued and appreciated. Many couples report significant improvements after learning about love languages." },
-              },
-              {
-                "@type": "Question",
-                name: "What is Words of Affirmation love language?",
-                acceptedAnswer: { "@type": "Answer", text: "Words of Affirmation is a love language where individuals feel most loved when they receive verbal expressions of affection, appreciation, and encouragement. People with this love language thrive on kind words, compliments, 'I love you' statements, words of appreciation, and verbal support. Harsh words or criticism can be particularly hurtful to someone with this love language." },
-              },
-              {
-                "@type": "Question",
-                name: "What is Acts of Service love language?",
-                acceptedAnswer: { "@type": "Answer", text: "Acts of Service is a love language where individuals feel most loved when their partner does helpful things for them. This includes actions like cooking a meal, running errands, fixing things around the house, or taking care of responsibilities without being asked. For people with this love language, actions truly speak louder than words. Laziness or broken promises can be especially hurtful." },
-              },
-              {
-                "@type": "Question",
-                name: "What is Receiving Gifts love language?",
-                acceptedAnswer: { "@type": "Answer", text: "Receiving Gifts is a love language where individuals feel most loved when they receive thoughtful, meaningful presents. The key is not the monetary value but the thought, effort, and symbolism behind the gift. People with this love language appreciate surprises, celebrate milestones with gifts, and feel deeply valued when their partner remembers special occasions or brings them something meaningful." },
-              },
-              {
-                "@type": "Question",
-                name: "What is Quality Time love language?",
-                acceptedAnswer: { "@type": "Answer", text: "Quality Time is a love language where individuals feel most loved when their partner gives them undivided attention. This means being fully present together—not just in the same room but actively engaging with each other. Deep conversations, shared activities, date nights, and focused time together are essential. Distractions like phones or TV during time together can feel very hurtful to someone with this love language." },
-              },
-              {
-                "@type": "Question",
-                name: "What is Physical Touch love language?",
-                acceptedAnswer: { "@type": "Answer", text: "Physical Touch is a love language where individuals feel most loved through physical expressions of affection. This includes hugging, holding hands, kissing, cuddling, and sexual intimacy. People with this love language feel emotionally connected through physical closeness and can feel unloved or distant when physical affection is lacking. Small, consistent touches throughout the day are especially meaningful to them." },
-              },
-              {
-                "@type": "Question",
-                name: "How many questions are in the Love Verse love language quiz?",
-                acceptedAnswer: { "@type": "Answer", text: "The LoveVerse Love Language Quiz consists of 20 carefully designed questions that cover all five love languages. Each question presents five options corresponding to each love language, allowing the quiz to accurately determine your primary and secondary love language preferences. The more honestly you answer, the more accurate your results will be." },
-              },
-              {
-                "@type": "Question",
-                name: "How long does the love language test take?",
-                acceptedAnswer: { "@type": "Answer", text: "The LoveVerse Love Language Quiz takes approximately 3-5 minutes to complete. Each of the 20 questions is designed to be quick and intuitive so you can answer based on your genuine feelings. The quiz progresses smoothly with one question at a time, and you'll receive your complete results immediately after finishing all 20 questions." },
-              },
-              {
-                "@type": "Question",
-                name: "What is a secondary love language?",
-                acceptedAnswer: { "@type": "Answer", text: "A secondary love language is the second most dominant way you prefer to give and receive love. While your primary love language is the most important, your secondary love language also plays a significant role in how you feel loved and appreciated. Understanding both your primary and secondary love languages provides a more complete picture of your emotional needs in relationships." },
-              },
-              {
-                "@type": "Question",
-                name: "Can you have more than one love language?",
-                acceptedAnswer: { "@type": "Answer", text: "Yes, most people have a primary love language and one or two secondary love languages that are also important to them. While one love language tends to be the most dominant, the other languages still contribute to how you feel loved. The LoveVerse Love Language Quiz shows your percentage breakdown across all five love languages so you can see the full picture of your preferences." },
-              },
-              {
-                "@type": "Question",
-                name: "How can I discover my partner's love language?",
-                acceptedAnswer: { "@type": "Answer", text: "The best way to discover your partner's love language is to observe what they most often request, what makes them light up, and what hurts them the most. You can also ask them to take the LoveVerse Love Language Quiz, then use our Couple Matching Mode to see how your love languages interact. Pay attention to how they naturally express love to others—people often give love in the language they prefer to receive." },
-              },
-              {
-                "@type": "Question",
-                name: "Do love languages apply to all relationships?",
-                acceptedAnswer: { "@type": "Answer", text: "Yes, love languages can apply to all types of relationships, including romantic partnerships, friendships, family relationships, and even professional connections. Understanding the love languages of important people in your life can help you communicate appreciation and care in ways that resonate most deeply with them. However, the concept is most commonly and powerfully applied to romantic relationships." },
-              },
-              {
-                "@type": "Question",
-                name: "What are common love language mistakes?",
-                acceptedAnswer: { "@type": "Answer", text: "Common love language mistakes include giving gifts to someone who only values quality time, offering help to someone who needs verbal affirmation, assuming your partner's love language is the same as yours, expressing love in your own language rather than your partner's, and neglecting your partner's language because it doesn't come naturally to you. The key is learning to speak your partner's love language, even when it requires intentional effort." },
-              },
+              { "@type": "Question", name: "What is a love language?", acceptedAnswer: { "@type": "Answer", text: "A love language is a concept popularized by Dr. Gary Chapman that describes how individuals prefer to give and receive love. The five love languages are Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, and Physical Touch." } },
+              { "@type": "Question", name: "How accurate is a love language quiz?", acceptedAnswer: { "@type": "Answer", text: "While no online quiz can replace deep self-reflection, the LoveVerse Love Language Quiz uses 20 carefully crafted questions across all five love languages to provide a meaningful indication of your primary and secondary love languages." } },
+              { "@type": "Question", name: "Can my love language change?", acceptedAnswer: { "@type": "Answer", text: "Yes, love languages can change over time due to life circumstances, personal growth, and relationship experiences. Major life events can shift what makes you feel most loved." } },
+              { "@type": "Question", name: "Can couples have different love languages?", acceptedAnswer: { "@type": "Answer", text: "Absolutely—in fact, it's very common for couples to have different primary love languages. The key is understanding and respecting each other's needs." } },
+              { "@type": "Question", name: "Which love language is most common?", acceptedAnswer: { "@type": "Answer", text: "Research suggests that Words of Affirmation and Quality Time are among the most common primary love languages, though distribution varies across populations." } },
+              { "@type": "Question", name: "How do I know my love language?", acceptedAnswer: { "@type": "Answer", text: "Pay attention to what you most often request from your partner, what makes you feel most loved, and what you naturally do to express love to others." } },
+              { "@type": "Question", name: "What if my partner has a different love language?", acceptedAnswer: { "@type": "Answer", text: "Having different love languages is normal. The key is to learn to speak each other's love languages intentionally. Our Couple Matching Mode can help." } },
+              { "@type": "Question", name: "Can understanding love languages improve relationships?", acceptedAnswer: { "@type": "Answer", text: "Yes, understanding love languages can dramatically improve relationships by reducing misunderstandings and increasing emotional connection." } },
+              { "@type": "Question", name: "What is Words of Affirmation love language?", acceptedAnswer: { "@type": "Answer", text: "Words of Affirmation is a love language where individuals feel most loved when they receive verbal expressions of affection, appreciation, and encouragement." } },
+              { "@type": "Question", name: "What is Acts of Service love language?", acceptedAnswer: { "@type": "Answer", text: "Acts of Service is a love language where individuals feel most loved when their partner does helpful things for them." } },
+              { "@type": "Question", name: "What is Receiving Gifts love language?", acceptedAnswer: { "@type": "Answer", text: "Receiving Gifts is a love language where individuals feel most loved when they receive thoughtful, meaningful presents." } },
+              { "@type": "Question", name: "What is Quality Time love language?", acceptedAnswer: { "@type": "Answer", text: "Quality Time is a love language where individuals feel most loved when their partner gives them undivided attention." } },
+              { "@type": "Question", name: "What is Physical Touch love language?", acceptedAnswer: { "@type": "Answer", text: "Physical Touch is a love language where individuals feel most loved through physical expressions of affection." } },
+              { "@type": "Question", name: "How many questions are in the Love Verse love language quiz?", acceptedAnswer: { "@type": "Answer", text: "The LoveVerse Love Language Quiz consists of 20 carefully designed questions that cover all five love languages." } },
+              { "@type": "Question", name: "How long does the love language test take?", acceptedAnswer: { "@type": "Answer", text: "The LoveVerse Love Language Quiz takes approximately 3-5 minutes to complete." } },
+              { "@type": "Question", name: "What is a secondary love language?", acceptedAnswer: { "@type": "Answer", text: "A secondary love language is the second most dominant way you prefer to give and receive love." } },
+              { "@type": "Question", name: "Can you have more than one love language?", acceptedAnswer: { "@type": "Answer", text: "Yes, most people have a primary love language and one or two secondary love languages that are also important to them." } },
+              { "@type": "Question", name: "How can I discover my partner's love language?", acceptedAnswer: { "@type": "Answer", text: "Observe what they most often request, what makes them light up, and what hurts them the most. Ask them to take the LoveVerse Love Language Quiz." } },
+              { "@type": "Question", name: "Do love languages apply to all relationships?", acceptedAnswer: { "@type": "Answer", text: "Yes, love languages can apply to all types of relationships, including romantic partnerships, friendships, and family relationships." } },
+              { "@type": "Question", name: "What are common love language mistakes?", acceptedAnswer: { "@type": "Answer", text: "Common mistakes include giving gifts to someone who values quality time, offering help to someone who needs verbal affirmation, and assuming your partner's love language is the same as yours." } },
             ],
           }),
         }}
@@ -818,83 +738,81 @@ export default function LoveLanguageQuizPage() {
       <main className="relative overflow-hidden min-h-screen text-white bg-[radial-gradient(circle_at_top,#1e1b4b_0%,#111827_35%,#020617_100%)]">
         {/* ---------- FLOATING STARS BG ---------- */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <FloatingElement icon={<Star className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
-          <FloatingElement icon={<Sparkles className="w-5 h-5 text-white/10" />} className="top-[10%] right-[6%] animate-float-slow-delay" />
-          <FloatingElement icon={<Heart className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[18%] left-[15%] animate-float-slow" />
-          <FloatingElement icon={<Gem className="w-4 h-4 text-fuchsia-300/20" />} className="top-[25%] left-[12%] animate-float-slow" />
-          <FloatingElement icon={<Diamond className="w-4 h-4 text-amber-300/20 fill-amber-300/20" />} className="top-[35%] right-[3%] animate-float-slow-delay" />
-          <FloatingElement icon={<Crown className="w-4 h-4 text-amber-300/20" />} className="top-[42%] left-[5%] animate-float-slow" />
-          <FloatingElement icon={<Star className="w-5 h-5 text-white/10 fill-white/10" />} className="top-[50%] left-[2%] animate-float-slow" />
-          <FloatingElement icon={<Heart className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[55%] right-[10%] animate-float-slow-delay" />
-          <FloatingElement icon={<Sparkles className="w-4 h-4 text-white/10" />} className="top-[65%] left-[20%] animate-float-slow" />
-          <FloatingElement icon={<Diamond className="w-5 h-5 text-amber-300/20 fill-amber-300/20" />} className="top-[70%] left-[8%] animate-float-slow" />
-          <FloatingElement icon={<Gem className="w-4 h-4 text-fuchsia-300/20" />} className="top-[80%] right-[4%] animate-float-slow-delay" />
-          <FloatingElement icon={<Star className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[90%] left-[15%] animate-float-slow" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
+          <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-5 sm:h-5 text-white/10" />} className="top-[10%] right-[6%] animate-float-slow-delay hidden sm:block" />
+          <FloatingElement icon={<Heart className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[18%] left-[15%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-300/20" />} className="top-[25%] left-[12%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-4 sm:h-4 text-amber-300/20 fill-amber-300/20" />} className="top-[35%] right-[3%] animate-float-slow-delay hidden sm:block" />
+          <FloatingElement icon={<Crown className="w-3 h-3 sm:w-4 sm:h-4 text-amber-300/20" />} className="top-[42%] left-[5%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-5 sm:h-5 text-white/10 fill-white/10" />} className="top-[50%] left-[2%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Heart className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[55%] right-[10%] animate-float-slow-delay hidden md:block" />
+          <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-white/10" />} className="top-[65%] left-[20%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-5 sm:h-5 text-amber-300/20 fill-amber-300/20" />} className="top-[70%] left-[8%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-300/20" />} className="top-[80%] right-[4%] animate-float-slow-delay hidden md:block" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[90%] left-[15%] animate-float-slow hidden sm:block" />
         </div>
 
         {/* ---------- GRADIENT BLOBS ---------- */}
-        <div className="absolute top-[-10%] left-[-5%] w-[600px] h-[600px] bg-fuchsia-500/8 blur-[180px] rounded-full animate-pulse-slow pointer-events-none" />
-        <div className="absolute bottom-[-10%] right-[-5%] w-[600px] h-[600px] bg-pink-500/8 blur-[180px] rounded-full animate-pulse-slow-delay pointer-events-none" />
-        <div className="absolute top-[30%] left-[35%] w-[500px] h-[500px] bg-amber-500/5 blur-[150px] rounded-full animate-pulse-slow pointer-events-none" />
+        <div className="absolute top-[-10%] left-[-5%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-fuchsia-500/8 blur-[120px] sm:blur-[180px] rounded-full animate-pulse-slow pointer-events-none" />
+        <div className="absolute bottom-[-10%] right-[-5%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-pink-500/8 blur-[120px] sm:blur-[180px] rounded-full animate-pulse-slow-delay pointer-events-none" />
+        <div className="absolute top-[30%] left-[35%] w-[250px] sm:w-[500px] h-[250px] sm:h-[500px] bg-amber-500/5 blur-[100px] sm:blur-[150px] rounded-full animate-pulse-slow pointer-events-none" />
 
         {/* ---------- HERO SECTION ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pt-8 sm:pt-16 lg:pt-24 pb-4">
+        <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
           <div className="max-w-7xl mx-auto text-center">
             {/* BADGE */}
-            <div className="mb-6 sm:mb-8">
-              <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-xs sm:text-sm font-black tracking-[0.2em] uppercase">
-                <Diamond className="w-3 h-3 fill-amber-300/50" />
+            <div className="mb-4 sm:mb-8">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
+                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-amber-300/50" />
                 Premium Relationship Quiz
               </div>
             </div>
 
             {/* TITLE */}
-            <div className="mb-6 sm:mb-10">
-              <h1 className="text-[42px] sm:text-[80px] lg:text-[100px] xl:text-[130px] font-black tracking-[-0.08em] leading-[0.9]">
+            <div className="mb-4 sm:mb-10">
+              <h1 className="text-[28px] xs:text-[32px] sm:text-[60px] lg:text-[80px] xl:text-[90px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
                 Discover Your
-                <span className="block bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mt-2">
+                <span className="block bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mt-1 sm:mt-2">
                   Love Language
                 </span>
               </h1>
-              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Understand how you give and receive love.
                 Discover your dominant love language and
                 build stronger, healthier relationships.
               </p>
             </div>
 
-            {/* PREMIUM HERO CARD - GLASSMORPHISM */}
-            <div className="max-w-sm mx-auto mb-8 sm:mb-12">
-              <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
+            {/* PREMIUM HERO CARD */}
+            <div className="max-w-[1400px] xs:max-w-[1400px] sm:max-w-sm mx-auto mb-6 sm:mb-12">
+              <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-4 sm:p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
                 <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                   <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/25 via-white/10 to-transparent" />
                 </div>
-                {/* Pink Glow */}
-                <div className="absolute top-[-40%] left-[-20%] w-[200px] h-[200px] bg-fuchsia-500/20 blur-[80px] rounded-full pointer-events-none" />
-                {/* Gold Glow */}
-                <div className="absolute bottom-[-30%] right-[-20%] w-[180px] h-[180px] bg-amber-500/15 blur-[80px] rounded-full pointer-events-none" />
+                <div className="absolute top-[-40%] left-[-20%] w-[120px] sm:w-[200px] h-[120px] sm:h-[200px] bg-fuchsia-500/20 blur-[50px] sm:blur-[80px] rounded-full pointer-events-none" />
+                <div className="absolute bottom-[-30%] right-[-20%] w-[100px] sm:w-[180px] h-[100px] sm:h-[180px] bg-amber-500/15 blur-[50px] sm:blur-[80px] rounded-full pointer-events-none" />
                 <div className="relative z-[2]">
-                  <div className="flex items-center gap-3 mb-6">
+                  <div className="flex items-center gap-3 mb-3 sm:mb-6">
                     <div className="h-px flex-1 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
                   </div>
 
-                  <div className="text-amber-300/60 text-[10px] font-black tracking-[0.3em] uppercase mb-3">
+                  <div className="text-amber-300/60 text-[8px] sm:text-[10px] font-black tracking-[0.2em] sm:tracking-[0.3em] uppercase mb-2 sm:mb-3">
                     Love Language Result
                   </div>
 
-                  <p className="text-[56px] sm:text-[68px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(217,70,239,0.3)]">
+                  <p className="text-[25px] xs:text-[30px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(217,70,239,0.3)]">
                     Quality Time
                   </p>
 
-                  <p className="text-4xl sm:text-5xl leading-none font-black text-white/60 mt-3 mb-6">
+                  <p className="text-2xl sm:text-5xl leading-none font-black text-white/60 mt-2 sm:mt-3 mb-3 sm:mb-6">
                     92%
                   </p>
 
-                  <div className="flex items-center gap-3 mb-6">
+                  <div className="flex items-center gap-3 mb-3 sm:mb-6">
                     <div className="h-px flex-1 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
                   </div>
 
-                  <p className="text-white/40 text-xs font-medium">
+                  <p className="text-white/40 text-[10px] sm:text-xs font-medium">
                     You value meaningful moments and undivided attention.
                   </p>
                 </div>
@@ -904,69 +822,69 @@ export default function LoveLanguageQuizPage() {
         </section>
 
         {/* ---------- QUIZ SECTION ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-3xl mx-auto">
-            <GlassCard className="p-6 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+          <div className="max-w-7xl mx-auto">
+            <GlassCard className="p-4 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 /* ---------- RESULTS ---------- */
-                <div ref={resultRef} className="space-y-10">
+                <div ref={resultRef} className="space-y-6 sm:space-y-10">
                   {/* PRIMARY LOVE LANGUAGE */}
                   <div className="text-center">
-                    <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em] mb-6">
-                      <Sparkles className="w-4 h-4" />
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
+                      <Sparkles className="w-3 h-3 sm:w-4 sm:h-4" />
                       Your Love Language Result
                     </div>
-                    <div className="mb-4">
-                      <p className="text-white/40 text-xs font-medium tracking-[0.2em] uppercase mb-4">
+                    <div className="mb-3 sm:mb-4">
+                      <p className="text-white/40 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-3 sm:mb-4">
                         Primary Love Language
                       </p>
-                      <div className="inline-flex items-center gap-4 px-8 py-4 rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.01] border border-white/[0.08] backdrop-blur-xl">
-                        <span className="text-3xl">{primaryLang?.icon}</span>
-                        <h3 className="text-[32px] sm:text-[42px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent">
+                      <div className="inline-flex items-center gap-2 sm:gap-4 px-4 sm:px-8 py-2.5 sm:py-4 rounded-xl sm:rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.01] border border-white/[0.08] backdrop-blur-xl">
+                        <span className="text-2xl sm:text-3xl">{primaryLang?.icon}</span>
+                        <h3 className="text-[22px] sm:text-[42px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent">
                           {primaryLang?.label}
                         </h3>
                       </div>
                     </div>
-                    <div className="flex justify-center my-6">
+                    <div className="flex justify-center my-4 sm:my-6 scale-[0.85] sm:scale-100 origin-top">
                       <CircularMeter
                         percentage={results.percentages[results.primary]}
                         color={primaryLang?.color || "#d946ef"}
-                        size={200}
+                        size={160}
                       />
                     </div>
-                    <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-md mx-auto font-medium mb-4">
-                      {results.primary === "qualityTime" && "You value meaningful moments, deep conversations, and undivided attention. Quality time helps you feel loved, connected, and emotionally secure."}
-                      {results.primary === "wordsOfAffirmation" && "You thrive on verbal expressions of love and appreciation. Kind words, encouragement, and heartfelt conversations make you feel truly valued."}
-                      {results.primary === "actsOfService" && "You feel most loved when others do helpful things for you. Actions speak louder than words, and thoughtful gestures make you feel deeply cared for."}
-                      {results.primary === "receivingGifts" && "You feel cherished when someone gives you thoughtful, meaningful gifts. The thought and effort behind each gift speaks volumes to your heart."}
-                      {results.primary === "physicalTouch" && "You feel most connected through physical affection. Hugs, hand-holding, and gentle touches are essential for you to feel loved and secure."}
+                    <p className="text-white/60 text-[12px] sm:text-base leading-relaxed max-w-md mx-auto font-medium mb-3 sm:mb-4 px-2 sm:px-0">
+                      {results.primary === "qualityTime" && "You value meaningful moments, deep conversations, and undivided attention."}
+                      {results.primary === "wordsOfAffirmation" && "You thrive on verbal expressions of love and appreciation."}
+                      {results.primary === "actsOfService" && "You feel most loved when others do helpful things for you."}
+                      {results.primary === "receivingGifts" && "You feel cherished when someone gives you thoughtful, meaningful gifts."}
+                      {results.primary === "physicalTouch" && "You feel most connected through physical affection."}
                     </p>
                   </div>
 
                   {/* SECONDARY LOVE LANGUAGE */}
                   <div className="text-center">
-                    <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-xs font-black uppercase tracking-[0.18em] mb-6">
-                      <Heart className="w-4 h-4" />
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
+                      <Heart className="w-3 h-3 sm:w-4 sm:h-4" />
                       Secondary Love Language
                     </div>
-                    <div className="inline-flex items-center gap-3 px-6 py-3 rounded-2xl bg-white/[0.03] border border-white/[0.06]">
-                      <span className="text-2xl">{secondaryLang?.icon}</span>
+                    <div className="inline-flex items-center gap-2 sm:gap-3 px-4 sm:px-6 py-2 sm:py-3 rounded-xl sm:rounded-2xl bg-white/[0.03] border border-white/[0.06]">
+                      <span className="text-xl sm:text-2xl">{secondaryLang?.icon}</span>
                       <div className="text-left">
-                        <p className="text-white font-bold text-lg">{secondaryLang?.label}</p>
-                        <p className="text-white/40 text-sm">{results.percentages[results.secondary]}%</p>
+                        <p className="text-white font-bold text-sm sm:text-lg">{secondaryLang?.label}</p>
+                        <p className="text-white/40 text-xs sm:text-sm">{results.percentages[results.secondary]}%</p>
                       </div>
                     </div>
                   </div>
 
                   {/* LOVE LANGUAGE BREAKDOWN */}
                   <div>
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <Target className="w-4 h-4" />
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <Target className="w-3 h-3 sm:w-4 sm:h-4" />
                         Love Language Breakdown
                       </div>
                     </div>
-                    <div className="space-y-4">
+                    <div className="space-y-3 sm:space-y-4">
                       {LOVE_LANGUAGES.map((lang) => (
                         <AnimatedBar
                           key={lang.id}
@@ -980,24 +898,24 @@ export default function LoveLanguageQuizPage() {
                   </div>
 
                   {/* RELATIONSHIP ADVICE */}
-                  <GlassCard className="p-6 sm:p-10" glowColor="from-amber-500/8 via-pink-500/5 to-fuchsia-500/5">
-                    <div className="text-center mb-6">
-                      <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-xs font-black uppercase tracking-[0.18em]">
-                        <BookHeart className="w-4 h-4" />
+                  <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/8 via-pink-500/5 to-fuchsia-500/5">
+                    <div className="text-center mb-4 sm:mb-6">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                        <BookHeart className="w-3 h-3 sm:w-4 sm:h-4" />
                         Relationship Advice For You
                       </div>
                     </div>
-                    <div className="grid sm:grid-cols-2 gap-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                       {primaryLang && (
-                        <div className="rounded-2xl bg-gradient-to-b from-amber-500/10 via-pink-500/5 to-transparent border border-amber-500/20 p-6">
-                          <div className="flex items-center gap-3 mb-4">
-                            <span className="text-2xl">{primaryLang.icon}</span>
-                            <h4 className="text-lg font-black">{ADVICE[primaryLang.id].title}</h4>
+                        <div className="rounded-xl sm:rounded-2xl bg-gradient-to-b from-amber-500/10 via-pink-500/5 to-transparent border border-amber-500/20 p-4 sm:p-6">
+                          <div className="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4">
+                            <span className="text-xl sm:text-2xl">{primaryLang.icon}</span>
+                            <h4 className="text-base sm:text-lg font-black">{ADVICE[primaryLang.id].title}</h4>
                           </div>
-                          <ul className="space-y-2">
+                          <ul className="space-y-1.5 sm:space-y-2">
                             {ADVICE[primaryLang.id].tips.map((tip, i) => (
-                              <li key={i} className="flex items-start gap-3 text-white/60 text-sm">
-                                <span className="w-5 h-5 rounded-full bg-gradient-to-br from-fuchsia-500 to-amber-400 flex items-center justify-center text-[10px] text-white font-black shrink-0 mt-0.5">
+                              <li key={i} className="flex items-start gap-2 sm:gap-3 text-white/60 text-xs sm:text-sm">
+                                <span className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-gradient-to-br from-fuchsia-500 to-amber-400 flex items-center justify-center text-[8px] sm:text-[10px] text-white font-black shrink-0 mt-0.5">
                                   {i + 1}
                                 </span>
                                 {tip}
@@ -1007,15 +925,15 @@ export default function LoveLanguageQuizPage() {
                         </div>
                       )}
                       {secondaryLang && (
-                        <div className="rounded-2xl bg-gradient-to-b from-fuchsia-500/10 via-pink-500/5 to-transparent border border-fuchsia-500/20 p-6">
-                          <div className="flex items-center gap-3 mb-4">
-                            <span className="text-2xl">{secondaryLang.icon}</span>
-                            <h4 className="text-lg font-black">{ADVICE[secondaryLang.id].title}</h4>
+                        <div className="rounded-xl sm:rounded-2xl bg-gradient-to-b from-fuchsia-500/10 via-pink-500/5 to-transparent border border-fuchsia-500/20 p-4 sm:p-6">
+                          <div className="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4">
+                            <span className="text-xl sm:text-2xl">{secondaryLang.icon}</span>
+                            <h4 className="text-base sm:text-lg font-black">{ADVICE[secondaryLang.id].title}</h4>
                           </div>
-                          <ul className="space-y-2">
+                          <ul className="space-y-1.5 sm:space-y-2">
                             {ADVICE[secondaryLang.id].tips.map((tip, i) => (
-                              <li key={i} className="flex items-start gap-3 text-white/60 text-sm">
-                                <span className="w-5 h-5 rounded-full bg-gradient-to-br from-amber-500 to-fuchsia-400 flex items-center justify-center text-[10px] text-white font-black shrink-0 mt-0.5">
+                              <li key={i} className="flex items-start gap-2 sm:gap-3 text-white/60 text-xs sm:text-sm">
+                                <span className="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-gradient-to-br from-amber-500 to-fuchsia-400 flex items-center justify-center text-[8px] sm:text-[10px] text-white font-black shrink-0 mt-0.5">
                                   {i + 1}
                                 </span>
                                 {tip}
@@ -1028,99 +946,99 @@ export default function LoveLanguageQuizPage() {
                   </GlassCard>
 
                   {/* ACTION BUTTONS */}
-                  <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+                  <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
                     <button
                       onClick={shareResult}
-                      className="inline-flex items-center justify-center gap-3 px-10 h-[56px] rounded-full bg-gradient-to-r from-fuchsia-500 to-pink-500 text-white font-black tracking-[0.08em] uppercase hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(217,70,239,0.2)]"
+                      className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full bg-gradient-to-r from-fuchsia-500 to-pink-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(217,70,239,0.2)]"
                     >
                       {copied ? (
                         <>
-                          <Sparkles className="w-4 h-4" />
+                          <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                           Copied!
                         </>
                       ) : (
                         <>
-                          <Share2 className="w-4 h-4" />
+                          <Share2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                           Share Result
                         </>
                       )}
                     </button>
                     <button
                       onClick={resetQuiz}
-                      className="inline-flex items-center justify-center gap-3 px-10 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300 w-full sm:w-auto"
+                      className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300 w-full sm:w-auto"
                     >
-                      <RefreshCw className="w-4 h-4" />
+                      <RefreshCw className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                       Take Quiz Again
                     </button>
                   </div>
 
-                  {/* ---------- SHARE CARD ---------- */}
-                  <GlassCard className="p-8 sm:p-12 text-center" glowColor="from-amber-500/15 via-pink-500/10 to-fuchsia-500/5">
-                    <p className="text-amber-300 text-xs sm:text-sm font-black tracking-[0.25em] uppercase mb-6">
-                      <Diamond className="inline-block w-4 h-4 fill-amber-300 mr-1" />
+                  {/* SHARE CARD */}
+                  <GlassCard className="p-5 sm:p-12 text-center" glowColor="from-amber-500/15 via-pink-500/10 to-fuchsia-500/5">
+                    <p className="text-amber-300 text-[10px] sm:text-sm font-black tracking-[0.18em] sm:tracking-[0.25em] uppercase mb-3 sm:mb-6">
+                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-amber-300 mr-0.5 sm:mr-1" />
                       LOVEVERSE
-                      <Diamond className="inline-block w-4 h-4 fill-amber-300 ml-1" />
+                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-amber-300 ml-0.5 sm:ml-1" />
                     </p>
-                    <p className="text-white/40 text-xs font-medium tracking-[0.2em] uppercase mb-3">
+                    <p className="text-white/40 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-2 sm:mb-3">
                       Love Language Quiz
                     </p>
-                    <p className="text-white/50 text-xs font-medium tracking-widest uppercase mb-4">
+                    <p className="text-white/50 text-[10px] sm:text-xs font-medium tracking-widest uppercase mb-3 sm:mb-4">
                       Primary Love Language
                     </p>
-                    <div className="flex items-center justify-center gap-3 mb-4">
-                      <span className="text-3xl">{primaryLang?.icon}</span>
-                      <h3 className="text-[28px] sm:text-[36px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent">
+                    <div className="flex items-center justify-center gap-2 sm:gap-3 mb-3 sm:mb-4">
+                      <span className="text-2xl sm:text-3xl">{primaryLang?.icon}</span>
+                      <h3 className="text-[20px] sm:text-[36px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent">
                         {primaryLang?.label}
                       </h3>
                     </div>
-                    <p className="text-[48px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mb-6">
+                    <p className="text-[32px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mb-4 sm:mb-6">
                       {results.percentages[results.primary]}%
                     </p>
-                    <p className="text-white/25 text-xs font-mono tracking-[0.2em] uppercase">
+                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">
                       myloveverse.com
                     </p>
                   </GlassCard>
                 </div>
               ) : showIntro ? (
                 /* ---------- INTRO ---------- */
-                <div className="text-center space-y-8">
-                  <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
-                    <Heart className="w-7 h-7 sm:w-9 sm:h-9 text-white fill-white" />
+                <div className="text-center space-y-5 sm:space-y-8">
+                  <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
+                    <Heart className="w-6 h-6 sm:w-9 sm:h-9 text-white fill-white" />
                   </div>
                   <div>
-                    <h2 className="text-[24px] sm:text-[32px] font-black mb-4">
+                    <h2 className="text-[20px] sm:text-[32px] font-black mb-3 sm:mb-4">
                       Discover Your{" "}
                       <span className="bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent">
                         Love Language
                       </span>
                     </h2>
-                    <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-lg mx-auto">
+                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">
                       Answer 20 simple questions to discover your primary love language.
                       Are you Words of Affirmation, Acts of Service, Receiving Gifts,
                       Quality Time, or Physical Touch?
                     </p>
                   </div>
-                  <div className="grid grid-cols-5 gap-2 sm:gap-3 max-w-md mx-auto">
+                  <div className="grid grid-cols-5 gap-1.5 sm:gap-3 max-w-md mx-auto">
                     {LOVE_LANGUAGES.map((lang) => (
                       <div
                         key={lang.id}
-                        className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-3 sm:p-4 text-center hover:bg-white/[0.06] transition-all duration-300"
+                        className="rounded-xl sm:rounded-2xl bg-white/[0.03] border border-white/[0.06] p-2 sm:p-4 text-center hover:bg-white/[0.06] transition-all duration-300"
                       >
-                        <span className="text-2xl sm:text-3xl block mb-1">{lang.icon}</span>
-                        <span className="text-[8px] sm:text-[9px] text-white/50 font-bold leading-tight block">
+                        <span className="text-lg sm:text-3xl block mb-0.5 sm:mb-1">{lang.icon}</span>
+                        <span className="text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">
                           {lang.label.split(" ").slice(0, 2).join("\n")}
                         </span>
                       </div>
                     ))}
                   </div>
-                  <div className="text-white/40 text-xs font-medium">
+                  <div className="text-white/40 text-[11px] sm:text-xs font-medium">
                     20 questions · 3-5 minutes
                   </div>
                   <button
                     onClick={() => setShowIntro(false)}
-                    className="inline-flex items-center justify-center gap-3 px-10 h-[60px] rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 text-white font-black tracking-[0.08em] uppercase text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-8 sm:px-10 h-[50px] sm:h-[60px] rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]"
                   >
-                    <Zap className="w-5 h-5" />
+                    <Zap className="w-4 h-4 sm:w-5 sm:h-5" />
                     Start The Quiz
                   </button>
                 </div>
@@ -1128,16 +1046,16 @@ export default function LoveLanguageQuizPage() {
                 /* ---------- QUESTIONS ---------- */
                 <div>
                   {/* PROGRESS */}
-                  <div className="mb-6">
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="text-white/40 text-xs font-bold uppercase tracking-wider">
+                  <div className="mb-4 sm:mb-6">
+                    <div className="flex items-center justify-between mb-1.5 sm:mb-2">
+                      <span className="text-white/40 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
                         Question {currentQuestion + 1} of {QUESTIONS.length}
                       </span>
-                      <span className="text-white/40 text-xs font-bold">
+                      <span className="text-white/40 text-[10px] sm:text-xs font-bold">
                         {getQuestionsAnswered()}/{QUESTIONS.length}
                       </span>
                     </div>
-                    <div className="w-full h-2 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+                    <div className="w-full h-1.5 sm:h-2 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
                       <div
                         className="h-full rounded-full transition-all duration-500 ease-out bg-gradient-to-r from-fuchsia-500 via-pink-500 to-amber-500"
                         style={{ width: `${progressPercent}%` }}
@@ -1146,29 +1064,29 @@ export default function LoveLanguageQuizPage() {
                   </div>
 
                   {/* QUESTION */}
-                  <div className="mb-6">
-                    <h3 className="text-[18px] sm:text-[22px] font-black leading-tight text-center">
+                  <div className="mb-4 sm:mb-6">
+                    <h3 className="text-[16px] sm:text-[22px] font-black leading-tight text-center px-2 sm:px-0">
                       {QUESTIONS[currentQuestion].text}
                     </h3>
                   </div>
 
                   {/* OPTIONS */}
-                  <div className="space-y-3">
+                  <div className="space-y-2 sm:space-y-3">
                     {QUESTIONS[currentQuestion].options.map((opt, idx) => {
                       const langInfo = LOVE_LANGUAGES.find((l) => l.id === opt.language)!;
                       return (
                         <button
                           key={idx}
                           onClick={() => handleAnswer(opt.language)}
-                          className="w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.08] hover:border-white/[0.15] active:scale-[0.98] group"
+                          className="w-full text-left p-3 sm:p-5 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.08] hover:border-white/[0.15] active:scale-[0.98] group"
                         >
-                          <div className="flex items-center gap-4">
-                            <span className="text-2xl sm:text-3xl shrink-0">{langInfo.icon}</span>
+                          <div className="flex items-center gap-3 sm:gap-4">
+                            <span className="text-xl sm:text-3xl shrink-0">{langInfo.icon}</span>
                             <div>
-                              <span className="block text-base sm:text-lg font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-amber-200 group-hover:to-fuchsia-300 transition-all duration-300">
+                              <span className="block text-[14px] sm:text-lg font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-amber-200 group-hover:to-fuchsia-300 transition-all duration-300">
                                 {opt.text}
                               </span>
-                              <span className="block text-xs text-white/30 mt-0.5 font-medium">
+                              <span className="block text-[10px] sm:text-xs text-white/30 mt-0.5 font-medium">
                                 {langInfo.label}
                               </span>
                             </div>
@@ -1179,18 +1097,18 @@ export default function LoveLanguageQuizPage() {
                   </div>
 
                   {/* NAVIGATION */}
-                  <div className="flex items-center justify-between mt-8 sm:mt-10">
+                  <div className="flex items-center justify-between mt-6 sm:mt-10">
                     <button
                       onClick={handleBack}
                       disabled={currentQuestion === 0}
-                      className="px-6 h-[52px] rounded-full border border-white/[0.12] text-white/50 font-bold uppercase tracking-[0.08em] text-xs disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white/[0.04] hover:text-white/80 transition-all duration-300"
+                      className="px-4 sm:px-6 h-[42px] sm:h-[52px] rounded-full border border-white/[0.12] text-white/50 font-bold uppercase tracking-[0.06em] sm:tracking-[0.08em] text-[10px] sm:text-xs disabled:opacity-30 disabled:cursor-not-allowed hover:bg-white/[0.04] hover:text-white/80 transition-all duration-300"
                     >
                       Back
                     </button>
-                    <span className="text-white/20 text-xs font-medium">
+                    <span className="text-white/20 text-[11px] sm:text-xs font-medium">
                       {currentQuestion + 1} / {QUESTIONS.length}
                     </span>
-                    <div className="w-[88px]" /> {/* Spacer for alignment */}
+                    <div className="w-[60px] sm:w-[88px]" />
                   </div>
                 </div>
               )}
@@ -1199,37 +1117,37 @@ export default function LoveLanguageQuizPage() {
         </section>
 
         {/* ---------- COUPLE MATCHING MODE ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-3xl mx-auto">
-            <GlassCard className="p-6 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
-              <div className="text-center mb-8">
-                <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
-                  <Users className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+          <div className="max-w-7xl mx-auto">
+            <GlassCard className="p-4 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
+              <div className="text-center mb-6 sm:mb-8">
+                <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
+                  <Users className="w-5 h-5 sm:w-7 sm:h-7 text-white" />
                 </div>
-                <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em] mb-4">
-                  <Heart className="w-4 h-4" />
+                <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-3 sm:mb-4">
+                  <Heart className="w-3 h-3 sm:w-4 sm:h-4" />
                   Couple Matching Mode
                 </div>
-                <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-4">
+                <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3 sm:mb-4">
                   Match Your{" "}
                   <span className="bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent">
                     Love Languages
                   </span>
                 </h2>
-                <p className="text-white/50 text-sm max-w-lg mx-auto">
+                <p className="text-white/50 text-[12px] sm:text-sm max-w-7xl mx-auto px-2 sm:px-0">
                   See how your love languages work together. Enter your results and discover your couple compatibility.
                 </p>
               </div>
 
-              <div className="grid sm:grid-cols-2 gap-6 mb-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-6 sm:mb-8">
                 <div>
-                  <label className="block mb-3 text-sm font-bold text-white/70 uppercase tracking-wider">
+                  <label className="block mb-2 sm:mb-3 text-xs sm:text-sm font-bold text-white/70 uppercase tracking-wider">
                     Your Love Language
                   </label>
                   <select
                     value={yourLanguage}
                     onChange={(e) => setYourLanguage(e.target.value as LoveLanguageId)}
-                    className="w-full h-14 rounded-2xl bg-white/[0.04] border border-white/[0.08] px-5 text-base text-white outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_25px_rgba(217,70,239,0.12)] transition-all duration-300 font-medium appearance-none cursor-pointer"
+                    className="w-full h-12 sm:h-14 rounded-xl sm:rounded-2xl bg-white/[0.04] border border-white/[0.08] px-4 sm:px-5 text-sm sm:text-base text-white outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_25px_rgba(217,70,239,0.12)] transition-all duration-300 font-medium appearance-none cursor-pointer"
                   >
                     <option value="" className="bg-gray-900 text-white/50">Select your language</option>
                     {LOVE_LANGUAGES.map((lang) => (
@@ -1240,13 +1158,13 @@ export default function LoveLanguageQuizPage() {
                   </select>
                 </div>
                 <div>
-                  <label className="block mb-3 text-sm font-bold text-white/70 uppercase tracking-wider">
+                  <label className="block mb-2 sm:mb-3 text-xs sm:text-sm font-bold text-white/70 uppercase tracking-wider">
                     Partner Love Language
                   </label>
                   <select
                     value={partnerLanguage}
                     onChange={(e) => setPartnerLanguage(e.target.value as LoveLanguageId)}
-                    className="w-full h-14 rounded-2xl bg-white/[0.04] border border-white/[0.08] px-5 text-base text-white outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_25px_rgba(217,70,239,0.12)] transition-all duration-300 font-medium appearance-none cursor-pointer"
+                    className="w-full h-12 sm:h-14 rounded-xl sm:rounded-2xl bg-white/[0.04] border border-white/[0.08] px-4 sm:px-5 text-sm sm:text-base text-white outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_25px_rgba(217,70,239,0.12)] transition-all duration-300 font-medium appearance-none cursor-pointer"
                   >
                     <option value="" className="bg-gray-900 text-white/50">Select partner's language</option>
                     {LOVE_LANGUAGES.map((lang) => (
@@ -1262,69 +1180,68 @@ export default function LoveLanguageQuizPage() {
                 <button
                   onClick={calculateCoupleCompatibility}
                   disabled={!yourLanguage || !partnerLanguage}
-                  className="inline-flex items-center justify-center gap-3 px-10 h-[56px] rounded-full bg-gradient-to-r from-fuchsia-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.08em] uppercase text-sm disabled:opacity-30 disabled:cursor-not-allowed hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]"
+                  className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full bg-gradient-to-r from-fuchsia-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm disabled:opacity-30 disabled:cursor-not-allowed hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]"
                 >
-                  <Heart className="w-4 h-4 fill-white" />
+                  <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-white" />
                   Calculate Compatibility
                 </button>
               </div>
 
               {coupleCompatibility !== null && (
-                <div ref={coupleRef} className="mt-10 space-y-6">
+                <div ref={coupleRef} className="mt-8 sm:mt-10 space-y-5 sm:space-y-6">
                   <div className="text-center">
-                    <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em] mb-6">
-                      <Sparkles className="w-4 h-4" />
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
+                      <Sparkles className="w-3 h-3 sm:w-4 sm:h-4" />
                       Couple Compatibility
                     </div>
-                    <div className="flex items-center justify-center gap-4 sm:gap-8 mb-6">
+                    <div className="flex items-center justify-center gap-3 sm:gap-8 mb-4 sm:mb-6">
                       <div className="text-center">
-                        <span className="text-3xl sm:text-4xl block mb-2">{LOVE_LANGUAGES.find(l => l.id === yourLanguage)?.icon}</span>
-                        <p className="text-white/50 text-xs font-bold uppercase tracking-wider">{LOVE_LANGUAGES.find(l => l.id === yourLanguage)?.label.split(" ")[0]}</p>
+                        <span className="text-2xl sm:text-4xl block mb-1 sm:mb-2">{LOVE_LANGUAGES.find(l => l.id === yourLanguage)?.icon}</span>
+                        <p className="text-white/50 text-[10px] sm:text-xs font-bold uppercase tracking-wider">{LOVE_LANGUAGES.find(l => l.id === yourLanguage)?.label.split(" ")[0]}</p>
                       </div>
-                      <Heart className="w-6 h-6 sm:w-8 sm:h-8 text-fuchsia-400 fill-fuchsia-400 animate-pulse" />
+                      <Heart className="w-5 h-5 sm:w-8 sm:h-8 text-fuchsia-400 fill-fuchsia-400 animate-pulse" />
                       <div className="text-center">
-                        <span className="text-3xl sm:text-4xl block mb-2">{LOVE_LANGUAGES.find(l => l.id === partnerLanguage)?.icon}</span>
-                        <p className="text-white/50 text-xs font-bold uppercase tracking-wider">{LOVE_LANGUAGES.find(l => l.id === partnerLanguage)?.label.split(" ")[0]}</p>
+                        <span className="text-2xl sm:text-4xl block mb-1 sm:mb-2">{LOVE_LANGUAGES.find(l => l.id === partnerLanguage)?.icon}</span>
+                        <p className="text-white/50 text-[10px] sm:text-xs font-bold uppercase tracking-wider">{LOVE_LANGUAGES.find(l => l.id === partnerLanguage)?.label.split(" ")[0]}</p>
                       </div>
                     </div>
-                    <p className="text-[56px] sm:text-[72px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mb-4">
+                    <p className="text-[40px] sm:text-[72px] leading-none font-black bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mb-3 sm:mb-4">
                       {coupleCompatibility}%
                     </p>
-                    <p className="text-white/60 text-sm font-medium max-w-md mx-auto">
+                    <p className="text-white/60 text-[12px] sm:text-sm font-medium max-w-md mx-auto px-2 sm:px-0">
                       {COMPATIBILITY_INSIGHTS[getCompatibilityKey(yourLanguage as LoveLanguageId, partnerLanguage as LoveLanguageId)]?.description ||
-                        "Your love languages create a unique and beautiful dynamic. With understanding and intention, you can build a deeply fulfilling relationship."}
+                        "Your love languages create a unique and beautiful dynamic."}
                     </p>
                   </div>
 
-                  {/* STRENGTHS & CHALLENGES */}
                   {(() => {
                     const key = getCompatibilityKey(yourLanguage as LoveLanguageId, partnerLanguage as LoveLanguageId);
                     const insight = COMPATIBILITY_INSIGHTS[key];
                     if (!insight) return null;
                     return (
-                      <div className="grid sm:grid-cols-2 gap-4">
-                        <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-5">
-                          <h4 className="text-sm font-black mb-3 flex items-center gap-2 text-emerald-300">
-                            <Heart className="w-4 h-4 fill-emerald-400" />
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+                        <div className="rounded-xl sm:rounded-2xl bg-white/[0.03] border border-white/[0.06] p-4 sm:p-5">
+                          <h4 className="text-xs sm:text-sm font-black mb-2 sm:mb-3 flex items-center gap-1.5 sm:gap-2 text-emerald-300">
+                            <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-emerald-400" />
                             Strengths
                           </h4>
-                          <ul className="space-y-2">
+                          <ul className="space-y-1.5 sm:space-y-2">
                             {insight.strengths.map((s, i) => (
-                              <li key={i} className="flex items-start gap-2 text-white/50 text-sm">
+                              <li key={i} className="flex items-start gap-1.5 sm:gap-2 text-white/50 text-[12px] sm:text-sm">
                                 <span className="text-emerald-400 mt-0.5 font-bold">✓</span>
                                 {s}
                               </li>
                             ))}
                           </ul>
                         </div>
-                        <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-5">
-                          <h4 className="text-sm font-black mb-3 flex items-center gap-2 text-amber-300">
-                            <Target className="w-4 h-4" />
+                        <div className="rounded-xl sm:rounded-2xl bg-white/[0.03] border border-white/[0.06] p-4 sm:p-5">
+                          <h4 className="text-xs sm:text-sm font-black mb-2 sm:mb-3 flex items-center gap-1.5 sm:gap-2 text-amber-300">
+                            <Target className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                             Areas To Nurture
                           </h4>
-                          <ul className="space-y-2">
+                          <ul className="space-y-1.5 sm:space-y-2">
                             {insight.challenges.map((c, i) => (
-                              <li key={i} className="flex items-start gap-2 text-white/50 text-sm">
+                              <li key={i} className="flex items-start gap-1.5 sm:gap-2 text-white/50 text-[12px] sm:text-sm">
                                 <span className="text-amber-400 mt-0.5 font-bold">•</span>
                                 {c}
                               </li>
@@ -1340,232 +1257,104 @@ export default function LoveLanguageQuizPage() {
           </div>
         </section>
 
-        {/* ---------- SEO: What Is A Love Language ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
-                What Is A Love Language?
-              </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  A love language is a concept introduced by Dr. Gary Chapman in his bestselling book "The 5 Love Languages." It describes the different ways people express and experience love. According to Chapman, everyone has a primary love language—a specific way of receiving love that speaks most deeply to them. When your partner expresses love in your primary love language, you feel genuinely valued and understood. When they don't—even if they're expressing love in their own language—you might not feel loved at all.
-                </p>
-                <p>
-                  The five love languages are Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, and Physical Touch. Each represents a fundamentally different approach to giving and receiving love. Understanding these languages can transform how you communicate in your relationship, helping you express love in ways that your partner can actually receive. The LoveVerse Love Language Quiz is designed to help you identify your primary and secondary love languages, giving you a powerful tool for building stronger, more fulfilling relationships.
-                </p>
-                <p>
-                  The concept of love languages has resonated with millions of people worldwide because it addresses a common frustration in relationships: "I'm trying so hard, but my partner doesn't feel loved." Often, the issue isn't a lack of love—it's a difference in love languages. By identifying your love language and your partner's, you can learn to speak each other's language, creating a deeper emotional connection and a more satisfying relationship.
-                </p>
-                <p>
-                  Taking a love language test is the first step toward understanding this dynamic. The quiz helps you reflect on what truly makes you feel loved and appreciated. Your answers reveal patterns that might not be obvious in daily life. For example, you might discover that while you thought receiving gifts was important, what you really crave is quality time. This self-awareness is invaluable for building relationships that thrive.
-                </p>
-              </div>
-            </GlassCard>
-          </div>
-        </section>
+        {/* ---------- SEO SECTIONS ---------- */}
+        {[
+          { title: "What Is A Love Language?", content: ["A love language is a concept introduced by Dr. Gary Chapman in his bestselling book 'The 5 Love Languages.' It describes the different ways people express and experience love. According to Chapman, everyone has a primary love language—a specific way of receiving love that speaks most deeply to them.", "The five love languages are Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, and Physical Touch. Each represents a fundamentally different approach to giving and receiving love. Understanding these languages can transform how you communicate in your relationship.", "The concept of love languages has resonated with millions of people worldwide because it addresses a common frustration: 'I'm trying so hard, but my partner doesn't feel loved.' Often, the issue isn't a lack of love—it's a difference in love languages.", "Taking a love language test is the first step toward understanding this dynamic. The quiz helps you reflect on what truly makes you feel loved and appreciated. Your answers reveal patterns that might not be obvious in daily life."] },
+          { title: "Why Love Languages Matter", content: ["Understanding love languages is transformative because it addresses one of the most common and painful problems in relationships: the feeling of being unloved despite your partner's efforts. When partners speak different love languages, they can both be expressing love sincerely—yet neither feels loved.", "<strong>Communication.</strong> Love languages improve communication by giving couples a shared vocabulary to discuss their emotional needs. Instead of saying 'You don't love me,' you can say 'I need more quality time.'", "<strong>Connection.</strong> When you speak your partner's love language, you create a deep emotional connection that goes beyond surface-level interactions. Your partner feels truly seen, understood, and valued.", "<strong>Conflict Resolution.</strong> Many relationship conflicts are rooted in unmet love language needs. Understanding love languages helps couples identify the real source of conflicts and address them constructively.", "<strong>Relationship Satisfaction.</strong> Research confirms that understanding and applying love languages significantly increases relationship satisfaction. Taking a love language test is the first step toward this transformation."] },
+          { title: "How To Discover Your Partner's Love Language", content: ["Discovering your partner's love language is one of the most loving things you can do for your relationship. While the most straightforward way is to ask them to take the LoveVerse Love Language Quiz, there are also everyday clues.", "<strong>Listen to Their Complaints.</strong> What does your partner most often complain about? Complaints are often unmet love language needs in disguise.", "<strong>Observe What They Request.</strong> What does your partner most often ask for? The things they request most frequently are strong indicators of their love language.", "<strong>Notice How They Show Love.</strong> People often express love in the language they prefer to receive. Pay attention to how they naturally express love.", "<strong>Ask Directly.</strong> The most reliable way to discover your partner's love language is to have an open conversation about it. Ask them what makes them feel most loved and appreciated."] },
+          { title: "Common Love Language Mistakes", content: ["Even with the best intentions, many couples make common mistakes when it comes to love languages. Understanding these pitfalls can help you avoid them.", "<strong>Giving Gifts to Someone Who Only Values Quality Time.</strong> What they really want is your presence and attention.", "<strong>Offering Help to Someone Who Needs Verbal Affirmation.</strong> A simple 'I love you' can mean more than any action.", "<strong>Assuming Your Partner's Love Language Is the Same as Yours.</strong> The solution is to learn your partner's language—not assume they speak yours.", "<strong>Neglecting Your Partner's Language Because It Doesn't Come Naturally.</strong> The effort itself is an expression of love.", "<strong>Using Love Languages as a Scorecard.</strong> Love languages are not a transactional system. The goal is genuine connection, not meeting a quota."] },
+        ].map((section, si) => (
+          <section key={si} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+            <div className="max-w-7xl mx-auto">
+              <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+                <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
+                  {section.title}
+                </h2>
+                <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
+                  {section.content.map((p, i) => (
+                    <p key={i} dangerouslySetInnerHTML={p.startsWith("<") ? { __html: p } : undefined}>
+                      {!p.startsWith("<") ? p : undefined}
+                    </p>
+                  ))}
+                </div>
+              </GlassCard>
+            </div>
+          </section>
+        ))}
 
         {/* ---------- SEO: Five Love Languages Explained ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 The Five Love Languages Explained
               </h2>
-
               {[
-                {
-                  id: "wordsOfAffirmation" as LoveLanguageId,
-                  title: "Words of Affirmation",
-                  desc: "Words of Affirmation is the love language of verbal expression. People with this love language thrive on kind words, compliments, encouragement, and verbal expressions of love and appreciation. They feel most loved when their partner says 'I love you,' praises their efforts, or offers words of support during difficult times. Harsh words, criticism, or silence can be particularly damaging to someone with this love language.",
-                  icon: "💬",
-                },
-                {
-                  id: "actsOfService" as LoveLanguageId,
-                  title: "Acts of Service",
-                  desc: "Acts of Service is the love language of helpful actions. For people with this love language, actions truly speak louder than words. They feel most loved when their partner does things for them—cooking a meal, running an errand, fixing something around the house, or taking care of a responsibility. Laziness, broken promises, or a partner who creates more work can feel deeply hurtful. The key is doing these acts willingly and without being asked.",
-                  icon: "🤝",
-                },
-                {
-                  id: "receivingGifts" as LoveLanguageId,
-                  title: "Receiving Gifts",
-                  desc: "Receiving Gifts is the love language of thoughtful presents. People with this love language feel most loved when they receive meaningful gifts that show their partner was thinking of them. The monetary value doesn't matter—it's the thought, effort, and symbolism behind the gift that counts. A carefully chosen gift says 'You matter to me.' Forgotten birthdays, thoughtless presents, or the absence of small surprises can feel deeply unloving to someone with this love language.",
-                  icon: "🎁",
-                },
-                {
-                  id: "qualityTime" as LoveLanguageId,
-                  title: "Quality Time",
-                  desc: "Quality Time is the love language of undivided attention. People with this love language feel most loved when their partner gives them focused, uninterrupted time together. This means being fully present—putting away phones, making eye contact, and truly engaging with each other. Deep conversations, shared activities, and focused moments together are essential. Distracted presence or cancelled plans can feel like rejection to someone who values quality time above all.",
-                  icon: "⏰",
-                },
-                {
-                  id: "physicalTouch" as LoveLanguageId,
-                  title: "Physical Touch",
-                  desc: "Physical Touch is the love language of physical affection. People with this love language feel most connected and loved through physical expressions of affection—hugs, kisses, holding hands, cuddling, and sexual intimacy. Physical touch provides a sense of security, comfort, and emotional connection that words or actions alone cannot replace. The absence of physical affection can feel deeply painful and isolating to someone with this love language, even when other languages are being spoken.",
-                  icon: "🤗",
-                },
+                { id: "wordsOfAffirmation" as LoveLanguageId, title: "Words of Affirmation", desc: "Words of Affirmation is the love language of verbal expression. People with this love language thrive on kind words, compliments, encouragement, and verbal expressions of love and appreciation.", icon: "💬" },
+                { id: "actsOfService" as LoveLanguageId, title: "Acts of Service", desc: "Acts of Service is the love language of helpful actions. For people with this love language, actions truly speak louder than words. They feel most loved when their partner does things for them.", icon: "🤝" },
+                { id: "receivingGifts" as LoveLanguageId, title: "Receiving Gifts", desc: "Receiving Gifts is the love language of thoughtful presents. People with this love language feel most loved when they receive meaningful gifts that show their partner was thinking of them.", icon: "🎁" },
+                { id: "qualityTime" as LoveLanguageId, title: "Quality Time", desc: "Quality Time is the love language of undivided attention. People with this love language feel most loved when their partner gives them focused, uninterrupted time together.", icon: "⏰" },
+                { id: "physicalTouch" as LoveLanguageId, title: "Physical Touch", desc: "Physical Touch is the love language of physical affection. People with this love language feel most connected and loved through physical expressions of affection.", icon: "🤗" },
               ].map((lang) => (
-                <div key={lang.id} className="mb-8 last:mb-0">
-                  <h3 className="text-[18px] sm:text-[22px] leading-tight tracking-[-0.5px] font-black mb-3 flex items-center gap-3">
-                    <span className="text-2xl">{lang.icon}</span>
+                <div key={lang.id} className="mb-4 sm:mb-8 last:mb-0">
+                  <h3 className="text-[16px] sm:text-[22px] leading-tight tracking-[-0.3px] sm:tracking-[-0.5px] font-black mb-2 sm:mb-3 flex items-center gap-2 sm:gap-3">
+                    <span className="text-lg sm:text-2xl">{lang.icon}</span>
                     {lang.title}
                   </h3>
-                  <p className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9]">
-                    {lang.desc}
-                  </p>
+                  <p className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9]">{lang.desc}</p>
                 </div>
               ))}
             </GlassCard>
           </div>
         </section>
 
-        {/* ---------- SEO: Why Love Languages Matter ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
-                Why Love Languages Matter
-              </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Understanding love languages is transformative because it addresses one of the most common and painful problems in relationships: the feeling of being unloved despite your partner's efforts. When partners speak different love languages, they can both be expressing love sincerely—yet neither feels loved. This disconnect can lead to frustration, resentment, and emotional distance. The solution isn't to love more, but to love smarter—by learning to speak each other's love language.
-                </p>
-                <p>
-                  <strong>Communication.</strong> Love languages improve communication by giving couples a shared vocabulary to discuss their emotional needs. Instead of saying "You don't love me," you can say "I need more quality time." Instead of "I do so much for you," you can say "I feel most loved when I receive words of affirmation." This clarity transforms how couples communicate about their needs and prevents misunderstandings that can erode relationships over time.
-                </p>
-                <p>
-                  <strong>Connection.</strong> When you speak your partner's love language, you create a deep emotional connection that goes beyond surface-level interactions. Your partner feels truly seen, understood, and valued. This connection builds trust, intimacy, and a sense of security that strengthens the relationship. Couples who understand and practice each other's love languages report higher levels of relationship satisfaction and emotional closeness.
-                </p>
-                <p>
-                  <strong>Conflict Resolution.</strong> Many relationship conflicts are rooted in unmet love language needs. A partner who feels unloved because they haven't received words of affirmation may become critical or withdrawn. A partner who feels neglected because quality time is lacking may become resentful. Understanding love languages helps couples identify the real source of conflicts and address them constructively. Instead of arguing about surface issues, they can discuss the underlying emotional needs that aren't being met.
-                </p>
-                <p>
-                  <strong>Relationship Satisfaction.</strong> Research and countless testimonials confirm that understanding and applying love languages significantly increases relationship satisfaction. When both partners feel loved in the way they need to be loved, the relationship becomes a source of joy, support, and fulfillment. Taking a love language test is the first step toward this transformation, providing insights that can change how you approach your relationship and your partner.
-                </p>
-              </div>
-            </GlassCard>
-          </div>
-        </section>
-
-        {/* ---------- SEO: How To Discover Your Partner's Love Language ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
-                How To Discover Your Partner's Love Language
-              </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Discovering your partner's love language is one of the most loving things you can do for your relationship. While the most straightforward way is to ask them to take the LoveVerse Love Language Quiz, there are also everyday clues that can reveal their primary love language. By paying attention to what they complain about, what they request, and how they express love to others, you can gain deep insights into what makes them feel truly loved.
-                </p>
-                <p>
-                  <strong>Listen to Their Complaints.</strong> What does your partner most often complain about? If they say "You never listen to me" or "We never spend time together," they may be craving quality time. If they say "You never help out around here" or "I feel like I'm doing everything alone," they may need acts of service. If they say "You never say you love me" or "You don't appreciate me," words of affirmation may be their language. Complaints are often unmet love language needs in disguise.
-                </p>
-                <p>
-                  <strong>Observe What They Request.</strong> What does your partner most often ask for? If they regularly request date nights or time alone together, quality time is likely their language. If they ask for hugs, back rubs, or physical closeness, physical touch may be primary. If they ask for help with tasks or support with responsibilities, acts of service could be their language. The things they request most frequently are strong indicators of their love language.
-                </p>
-                <p>
-                  <strong>Notice How They Show Love.</strong> People often express love in the language they prefer to receive. If your partner is always giving you thoughtful gifts, receiving gifts may be their love language. If they constantly offer words of encouragement and appreciation, words of affirmation may be theirs. If they show love by doing things for you, acts of service might be their primary language. Pay attention to how they naturally express love—it's a direct window into their own needs.
-                </p>
-                <p>
-                  <strong>Ask Directly.</strong> The most reliable way to discover your partner's love language is to have an open conversation about it. Ask them what makes them feel most loved and appreciated. Share your own love language quiz results and invite them to take the quiz themselves. Using a love language test together can be a bonding experience that opens up meaningful conversations about your relationship needs and how you can better support each other.
-                </p>
-              </div>
-            </GlassCard>
-          </div>
-        </section>
-
-        {/* ---------- SEO: Common Love Language Mistakes ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
-                Common Love Language Mistakes
-              </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p>
-                  Even with the best intentions, many couples make common mistakes when it comes to love languages. Understanding these pitfalls can help you avoid them and build a stronger, more loving relationship. The key insight is that speaking your partner's love language requires intentional effort—especially when it doesn't come naturally to you.
-                </p>
-                <p>
-                  <strong>Giving Gifts to Someone Who Only Values Quality Time.</strong> This is one of the most common love language mismatches. You might spend time and money finding the perfect gift, but if your partner's love language is quality time, what they really want is your presence and attention. No gift can replace the feeling of being truly seen and heard. The solution is to put away distractions and give them focused, uninterrupted time together.
-                </p>
-                <p>
-                  <strong>Offering Help to Someone Who Needs Verbal Affirmation.</strong> When your partner's love language is Words of Affirmation, doing helpful tasks for them may not register as love. You might think "I cleaned the whole house—surely they know I love them!" while your partner is thinking "They never say they love me anymore." For someone who needs words of affirmation, a simple "I love you" or "You're amazing" can mean more than any action you could take.
-                </p>
-                <p>
-                  <strong>Assuming Your Partner's Love Language Is the Same as Yours.</strong> This is perhaps the most common mistake. We naturally express love in the way we prefer to receive it. If you love receiving gifts, you give gifts. If you love words of affirmation, you give compliments. But your partner may have a completely different love language. The result is both of you expressing love sincerely, yet neither of you feeling loved. The solution is to learn your partner's language—not assume they speak yours.
-                </p>
-                <p>
-                  <strong>Neglecting Your Partner's Language Because It Doesn't Come Naturally.</strong> Speaking a love language that isn't your own requires effort. If you're not naturally physically affectionate but your partner's language is Physical Touch, it may feel awkward or uncomfortable at first. If you're not naturally verbal but your partner needs Words of Affirmation, you may have to consciously practice. But the effort itself is an expression of love. Your willingness to step outside your comfort zone shows your partner that their needs matter to you.
-                </p>
-                <p>
-                  <strong>Using Love Languages as a Scorecard.</strong> Love languages are not a transactional system. They're not about keeping score of how many times you spoke your partner's language. The goal is genuine connection, not meeting a quota. Avoid saying things like "I spoke your love language three times today—what have you done for me?" This approach undermines the spirit of love languages, which is about generosity, understanding, and selfless giving. Speak your partner's language because you love them, not because you expect something in return.
-                </p>
-              </div>
-            </GlassCard>
-          </div>
-        </section>
-
         {/* ---------- FAQ ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/8 via-pink-500/5 to-fuchsia-500/5">
-              <div className="text-center mb-10">
-                <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-pink-500/5 to-fuchsia-500/5">
+              <div className="text-center mb-6 sm:mb-10">
+                <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                   Frequently Asked{" "}
                   <span className="bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent">
                     Questions
                   </span>
                 </h2>
               </div>
-              <div className="space-y-3">
+              <div className="space-y-2 sm:space-y-3">
                 {[
-                  { q: "What is a love language?", a: "A love language is a concept popularized by Dr. Gary Chapman that describes how individuals prefer to give and receive love. The five love languages are Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, and Physical Touch. Understanding your love language—and your partner's—can dramatically improve communication, emotional connection, and relationship satisfaction." },
-                  { q: "How accurate is a love language quiz?", a: "While no online quiz can replace deep self-reflection, the LoveVerse Love Language Quiz uses 20 carefully crafted questions across all five love languages to provide a meaningful indication of your primary and secondary love languages. For the most accurate results, answer each question based on your genuine feelings and experiences rather than what you think the answer should be." },
-                  { q: "Can my love language change?", a: "Yes, love languages can change over time due to life circumstances, personal growth, and relationship experiences. Major life events like having children, career changes, or going through a difficult period can shift what makes you feel most loved. It's a good idea to reassess your love language periodically and communicate any changes with your partner." },
-                  { q: "Can couples have different love languages?", a: "Absolutely—in fact, it's very common for couples to have different primary love languages. The key to a successful relationship when love languages differ is understanding and respecting each other's needs. Learning to express love in your partner's primary love language, even if it doesn't come naturally, is a powerful way to strengthen your bond and make them feel truly valued." },
-                  { q: "Which love language is most common?", a: "Research and surveys suggest that Words of Affirmation and Quality Time are among the most common primary love languages, though distribution varies across populations and cultures. Physical Touch also ranks highly. The most important thing is not which love language is most common, but understanding which one speaks most deeply to you and your partner." },
-                  { q: "How do I know my love language?", a: "The best way to discover your love language is to pay attention to what you most often request from your partner, what makes you feel most loved and appreciated, and what you naturally do to express love to others. Taking a comprehensive love language quiz like the LoveVerse Love Language Quiz can help clarify your primary and secondary love languages based on your responses to thoughtful questions." },
-                  { q: "What if my partner has a different love language?", a: "Having different love languages is normal and can actually strengthen your relationship when handled with understanding. The key is to learn to speak each other's love languages intentionally. This means expressing love in ways that resonate with your partner, even if they differ from your natural preferences. Our Couple Matching Mode can help you understand your compatibility and get personalized insights." },
-                  { q: "Can understanding love languages improve relationships?", a: "Yes, understanding love languages can dramatically improve relationships. When partners understand each other's love languages, they can express love in ways that are most meaningful to the other person. This reduces misunderstandings, increases emotional connection, and helps both partners feel truly valued and appreciated. Many couples report significant improvements after learning about love languages." },
-                  { q: "What is Words of Affirmation love language?", a: "Words of Affirmation is a love language where individuals feel most loved when they receive verbal expressions of affection, appreciation, and encouragement. People with this love language thrive on kind words, compliments, 'I love you' statements, words of appreciation, and verbal support. Harsh words or criticism can be particularly hurtful to someone with this love language." },
-                  { q: "What is Acts of Service love language?", a: "Acts of Service is a love language where individuals feel most loved when their partner does helpful things for them. This includes actions like cooking a meal, running errands, fixing things around the house, or taking care of responsibilities without being asked. For people with this love language, actions truly speak louder than words. Laziness or broken promises can be especially hurtful." },
-                  { q: "What is Receiving Gifts love language?", a: "Receiving Gifts is a love language where individuals feel most loved when they receive thoughtful, meaningful presents. The key is not the monetary value but the thought, effort, and symbolism behind the gift. People with this love language appreciate surprises, celebrate milestones with gifts, and feel deeply valued when their partner remembers special occasions or brings them something meaningful." },
-                  { q: "What is Quality Time love language?", a: "Quality Time is a love language where individuals feel most loved when their partner gives them undivided attention. This means being fully present together—not just in the same room but actively engaging with each other. Deep conversations, shared activities, date nights, and focused time together are essential. Distractions like phones or TV during time together can feel very hurtful to someone with this love language." },
-                  { q: "What is Physical Touch love language?", a: "Physical Touch is a love language where individuals feel most loved through physical expressions of affection. This includes hugging, holding hands, kissing, cuddling, and sexual intimacy. People with this love language feel emotionally connected through physical closeness and can feel unloved or distant when physical affection is lacking. Small, consistent touches throughout the day are especially meaningful to them." },
-                  { q: "How many questions are in the Love Verse love language quiz?", a: "The LoveVerse Love Language Quiz consists of 20 carefully designed questions that cover all five love languages. Each question presents five options corresponding to each love language, allowing the quiz to accurately determine your primary and secondary love language preferences. The more honestly you answer, the more accurate your results will be." },
-                  { q: "How long does the love language test take?", a: "The LoveVerse Love Language Quiz takes approximately 3-5 minutes to complete. Each of the 20 questions is designed to be quick and intuitive so you can answer based on your genuine feelings. The quiz progresses smoothly with one question at a time, and you'll receive your complete results immediately after finishing all 20 questions." },
-                  { q: "What is a secondary love language?", a: "A secondary love language is the second most dominant way you prefer to give and receive love. While your primary love language is the most important, your secondary love language also plays a significant role in how you feel loved and appreciated. Understanding both your primary and secondary love languages provides a more complete picture of your emotional needs in relationships." },
-                  { q: "Can you have more than one love language?", a: "Yes, most people have a primary love language and one or two secondary love languages that are also important to them. While one love language tends to be the most dominant, the other languages still contribute to how you feel loved. The LoveVerse Love Language Quiz shows your percentage breakdown across all five love languages so you can see the full picture of your preferences." },
-                  { q: "How can I discover my partner's love language?", a: "The best way to discover your partner's love language is to observe what they most often request, what makes them light up, and what hurts them the most. You can also ask them to take the LoveVerse Love Language Quiz, then use our Couple Matching Mode to see how your love languages interact. Pay attention to how they naturally express love to others—people often give love in the language they prefer to receive." },
-                  { q: "Do love languages apply to all relationships?", a: "Yes, love languages can apply to all types of relationships, including romantic partnerships, friendships, family relationships, and even professional connections. Understanding the love languages of important people in your life can help you communicate appreciation and care in ways that resonate most deeply with them. However, the concept is most commonly and powerfully applied to romantic relationships." },
-                  { q: "What are common love language mistakes?", a: "Common love language mistakes include giving gifts to someone who only values quality time, offering help to someone who needs verbal affirmation, assuming your partner's love language is the same as yours, expressing love in your own language rather than your partner's, and neglecting your partner's language because it doesn't come naturally to you. The key is learning to speak your partner's love language, even when it requires intentional effort." },
-                  { q: "How do I take the LoveVerse love language quiz?", a: "Taking the LoveVerse Love Language Quiz is simple. Click 'Start The Quiz' above, then answer 20 questions honestly, choosing the option that best reflects how you feel. Each question has five options corresponding to the five love languages. After completing all 20 questions, you'll receive a detailed breakdown of your primary and secondary love languages with personalized advice." },
+                  { q: "What is a love language?", a: "A love language is a concept popularized by Dr. Gary Chapman that describes how individuals prefer to give and receive love." },
+                  { q: "How accurate is a love language quiz?", a: "The LoveVerse Love Language Quiz uses 20 carefully crafted questions across all five love languages to provide a meaningful indication of your primary and secondary love languages." },
+                  { q: "Can my love language change?", a: "Yes, love languages can change over time due to life circumstances, personal growth, and relationship experiences." },
+                  { q: "Can couples have different love languages?", a: "Absolutely—it's very common. The key is understanding and respecting each other's needs." },
+                  { q: "Which love language is most common?", a: "Words of Affirmation and Quality Time are among the most common primary love languages." },
+                  { q: "How do I know my love language?", a: "Pay attention to what you most often request and what makes you feel most loved." },
+                  { q: "What if my partner has a different love language?", a: "Having different love languages is normal. Learn to speak each other's love languages intentionally." },
+                  { q: "Can understanding love languages improve relationships?", a: "Yes, dramatically. It reduces misunderstandings and increases emotional connection." },
+                  { q: "What is Words of Affirmation?", a: "Individuals feel most loved when they receive verbal expressions of affection and appreciation." },
+                  { q: "What is Acts of Service?", a: "Individuals feel most loved when their partner does helpful things for them." },
+                  { q: "What is Receiving Gifts?", a: "Individuals feel most loved when they receive thoughtful, meaningful presents." },
+                  { q: "What is Quality Time?", a: "Individuals feel most loved when their partner gives them undivided attention." },
+                  { q: "What is Physical Touch?", a: "Individuals feel most loved through physical expressions of affection." },
+                  { q: "How many questions are in the quiz?", a: "The LoveVerse Love Language Quiz consists of 20 carefully designed questions." },
+                  { q: "How long does the test take?", a: "The quiz takes approximately 3-5 minutes to complete." },
+                  { q: "What is a secondary love language?", a: "The second most dominant way you prefer to give and receive love." },
+                  { q: "Can you have more than one love language?", a: "Yes, most people have a primary love language and one or two secondary languages." },
+                  { q: "How can I discover my partner's love language?", a: "Observe what they request, what makes them light up, and ask them to take the quiz." },
                 ].map((faq, i) => (
                   <div
                     key={i}
-                    className="rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] overflow-hidden transition-all duration-300"
+                    className="rounded-xl sm:rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] overflow-hidden transition-all duration-300"
                   >
                     <button
-                      onClick={() =>
-                        setOpenFaq(openFaq === i ? null : i)
-                      }
-                      className="w-full flex items-center justify-between p-4 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
+                      onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                      className="w-full flex items-center justify-between p-3 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
                     >
-                      <span className="text-sm sm:text-base font-bold pr-4">
-                        {faq.q}
-                      </span>
-                      <ChevronDown
-                        className={`w-5 h-5 text-amber-400 shrink-0 transition-transform duration-300 ${
-                          openFaq === i ? "rotate-180" : ""
-                        }`}
-                      />
+                      <span className="text-[13px] sm:text-base font-bold pr-3 sm:pr-4">{faq.q}</span>
+                      <ChevronDown className={`w-4 h-4 sm:w-5 sm:h-5 text-amber-400 shrink-0 transition-transform duration-300 ${openFaq === i ? "rotate-180" : ""}`} />
                     </button>
                     {openFaq === i && (
-                      <div className="px-4 sm:px-6 pb-4 sm:pb-6">
-                        <p className="text-white/50 text-sm leading-relaxed">
-                          {faq.a}
-                        </p>
+                      <div className="px-3 sm:px-6 pb-3 sm:pb-6">
+                        <p className="text-white/50 text-[12px] sm:text-sm leading-relaxed">{faq.a}</p>
                       </div>
                     )}
                   </div>
@@ -1576,69 +1365,44 @@ export default function LoveLanguageQuizPage() {
         </section>
 
         {/* ---------- RELATED TOOLS ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-8 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
+            <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
               </div>
               <div className="absolute inset-0 bg-gradient-to-br from-amber-500/5 via-transparent to-fuchsia-500/5" />
               <div className="relative z-[1]">
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
-                  <Sparkles className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
+                <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
+                  <Sparkles className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                 </div>
-                <h2 className="text-[28px] sm:text-[48px] leading-[1.1] tracking-[-2px] font-black mb-4">
+                <h2 className="text-[24px] sm:text-[48px] leading-[1.1] tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                   Explore More{" "}
                   <span className="bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent">
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Discover more romantic tools to explore your relationships, check compatibility, and celebrate your unique love story.
                 </p>
-                <div className="flex flex-wrap items-center justify-center gap-4">
-                  <a
-                    href="/love-games/love-calculator"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full bg-gradient-to-r from-fuchsia-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.08em] uppercase shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:scale-[1.03] transition-all duration-300"
-                  >
-                    <Heart className="w-4 h-4 fill-white" />
-                    Love Calculator
-                  </a>
-                  <a
-                    href="/love-tools/soulmate-calculator"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
-                  >
-                    <Star className="w-4 h-4" />
-                    Soulmate Calculator
-                  </a>
-                  <a
-                    href="/love-tools/relationship-compatibility-test"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
-                  >
-                    <Sparkles className="w-4 h-4" />
-                    Relationship Compatibility
-                  </a>
-                  <a
-                    href="/love-tools/zodiac-compatibility-calculator"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
-                  >
-                    <Gem className="w-4 h-4" />
-                    Zodiac Compatibility
-                  </a>
-                  <a
-                    href="/love-games/couple-quiz"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
-                  >
-                    <Heart className="w-4 h-4" />
-                    Couple Quiz
-                  </a>
-                  <a
-                    href="/quotes/soulmate-quotes"
-                    className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
-                  >
-                    <BookHeart className="w-4 h-4" />
-                    Soulmate Quotes
-                  </a>
+                <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
+                  {[
+                    { href: "/love-games/love-calculator", label: "Love Calculator", icon: <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-white" />, color: "bg-gradient-to-r from-fuchsia-600 via-pink-500 to-amber-500" },
+                    { href: "/love-tools/soulmate-calculator", label: "Soulmate Calc", icon: <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
+                    { href: "/love-tools/relationship-compatibility-test", label: "Compatibility", icon: <Sparkles className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
+                    { href: "/love-tools/zodiac-compatibility-calculator", label: "Zodiac", icon: <Gem className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
+                    { href: "/love-games/couple-quiz", label: "Couple Quiz", icon: <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
+                    { href: "/quotes/soulmate-quotes", label: "Soulmate Quotes", icon: <BookHeart className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
+                  ].map((link, i) => (
+                    <a
+                      key={i}
+                      href={link.href}
+                      className={`inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full ${link.color || "border border-white/[0.15] text-white/70 hover:bg-white/[0.06] hover:text-white"} ${link.color ? "text-white font-black shadow-[0_20px_60px_rgba(217,70,239,0.25)]" : ""} font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:scale-[1.03] transition-all duration-300`}
+                    >
+                      {link.icon}
+                      {link.label}
+                    </a>
+                  ))}
                 </div>
               </div>
             </div>
@@ -1647,84 +1411,36 @@ export default function LoveLanguageQuizPage() {
         <SectionDivider />
       </main>
 
-      {/* ---------- GLOBAL STYLES ---------- */}
       <style jsx global>{`
         @keyframes float-slow {
-          0%,
-          100% {
-            transform: translateY(0px) rotate(0deg);
-          }
-          25% {
-            transform: translateY(-12px) rotate(3deg);
-          }
-          50% {
-            transform: translateY(-20px) rotate(0deg);
-          }
-          75% {
-            transform: translateY(-8px) rotate(-3deg);
-          }
+          0%, 100% { transform: translateY(0px) rotate(0deg); }
+          25% { transform: translateY(-12px) rotate(3deg); }
+          50% { transform: translateY(-20px) rotate(0deg); }
+          75% { transform: translateY(-8px) rotate(-3deg); }
         }
         @keyframes float-slow-delay {
-          0%,
-          100% {
-            transform: translateY(0px) rotate(0deg);
-          }
-          25% {
-            transform: translateY(-16px) rotate(-4deg);
-          }
-          50% {
-            transform: translateY(-24px) rotate(0deg);
-          }
-          75% {
-            transform: translateY(-10px) rotate(4deg);
-          }
+          0%, 100% { transform: translateY(0px) rotate(0deg); }
+          25% { transform: translateY(-16px) rotate(-4deg); }
+          50% { transform: translateY(-24px) rotate(0deg); }
+          75% { transform: translateY(-10px) rotate(4deg); }
         }
         @keyframes pulse-slow {
-          0%,
-          100% {
-            opacity: 0.4;
-            transform: scale(1);
-          }
-          50% {
-            opacity: 0.7;
-            transform: scale(1.1);
-          }
+          0%, 100% { opacity: 0.4; transform: scale(1); }
+          50% { opacity: 0.7; transform: scale(1.1); }
         }
         @keyframes pulse-slow-delay {
-          0%,
-          100% {
-            opacity: 0.3;
-            transform: scale(1);
-          }
-          50% {
-            opacity: 0.6;
-            transform: scale(1.08);
-          }
+          0%, 100% { opacity: 0.3; transform: scale(1); }
+          50% { opacity: 0.6; transform: scale(1.08); }
         }
         @keyframes float {
-          0%,
-          100% {
-            transform: translateY(0px);
-          }
-          50% {
-            transform: translateY(-15px);
-          }
+          0%, 100% { transform: translateY(0px); }
+          50% { transform: translateY(-15px); }
         }
-        .animate-float {
-          animation: float-slow 8s ease-in-out infinite;
-        }
-        .animate-float-slow {
-          animation: float-slow 10s ease-in-out infinite;
-        }
-        .animate-float-slow-delay {
-          animation: float-slow-delay 12s ease-in-out infinite;
-        }
-        .animate-pulse-slow {
-          animation: pulse-slow 6s ease-in-out infinite;
-        }
-        .animate-pulse-slow-delay {
-          animation: pulse-slow-delay 8s ease-in-out infinite;
-        }
+        .animate-float { animation: float-slow 8s ease-in-out infinite; }
+        .animate-float-slow { animation: float-slow 10s ease-in-out infinite; }
+        .animate-float-slow-delay { animation: float-slow-delay 12s ease-in-out infinite; }
+        .animate-pulse-slow { animation: pulse-slow 6s ease-in-out infinite; }
+        .animate-pulse-slow-delay { animation: pulse-slow-delay 8s ease-in-out infinite; }
       `}</style>
     </>
   );

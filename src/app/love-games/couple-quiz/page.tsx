@@ -436,7 +436,7 @@ export default function CoupleQuizPage() {
                     Know Your Partner?
                   </span>
                 </h1>
-                <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-3xl mx-auto font-medium mt-4 sm:mt-6">
+                <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
                   Take the ultimate relationship challenge, compare answers, and discover your couple compatibility score.
                 </p>
               </div>
@@ -555,7 +555,7 @@ export default function CoupleQuizPage() {
                     <p className="text-xl sm:text-2xl font-bold mb-6">
                       {player1Questions[currentQuestionIndex]?.question}
                     </p>
-                    <div className="grid sm:grid-cols-2 gap-3 max-w-2xl mx-auto">
+                    <div className="grid sm:grid-cols-2 gap-3 max-w-7xl mx-auto">
                       {player1Questions[currentQuestionIndex]?.options.map((option) => (
                         <button
                           key={option}
@@ -600,7 +600,7 @@ export default function CoupleQuizPage() {
                     <p className="text-xl sm:text-2xl font-bold mb-6">
                       {player2Questions[currentQuestionIndex]?.question}
                     </p>
-                    <div className="grid sm:grid-cols-2 gap-3 max-w-2xl mx-auto">
+                    <div className="grid sm:grid-cols-2 gap-3 max-w-7xl mx-auto">
                       {player2Questions[currentQuestionIndex]?.options.map((option) => (
                         <button
                           key={option}
@@ -682,7 +682,7 @@ export default function CoupleQuizPage() {
                       </span>
                     </h2>
                   </div>
-                  <div className="space-y-5 max-w-2xl mx-auto">
+                  <div className="space-y-5 max-w-7xl mx-auto">
                     <CategoryBar label="Personal Knowledge" value={result.categoryScores.Personal} color="from-fuchsia-500 to-purple-400" />
                     <CategoryBar label="Romance" value={result.categoryScores.Romance} color="from-pink-500 to-rose-400" />
                     <CategoryBar label="Future Goals" value={result.categoryScores.Future} color="from-amber-500 to-orange-400" />
@@ -701,7 +701,7 @@ export default function CoupleQuizPage() {
                       </span>
                     </h2>
                   </div>
-                  <div className="max-w-2xl mx-auto space-y-4">
+                  <div className="max-w-7xl mx-auto space-y-4">
                     {insights.map((text, i) => (
                       <div key={i} className="flex items-start gap-3 p-4 rounded-2xl bg-white/[0.03] border border-white/[0.06]">
                         <Lightbulb className="w-5 h-5 text-fuchsia-400 shrink-0 mt-0.5" />
@@ -736,7 +736,7 @@ export default function CoupleQuizPage() {
                       <span className="bg-gradient-to-r from-amber-300 via-yellow-200 to-orange-200 bg-clip-text text-transparent">Improve</span>
                     </h2>
                   </div>
-                  <div className="max-w-xl mx-auto space-y-3">
+                  <div className="max-w-7xl mx-auto space-y-3">
                     {areas.map((area, i) => (
                       <div key={i} className="flex items-center gap-3 p-4 rounded-2xl bg-white/[0.03] border border-white/[0.06]">
                         <ArrowRight className="w-4 h-4 text-amber-400 shrink-0" />
@@ -752,7 +752,7 @@ export default function CoupleQuizPage() {
                     <Award className="w-4 h-4" />
                     Relationship Advice
                   </div>
-                  <p className="text-white/70 text-lg sm:text-xl leading-relaxed max-w-2xl mx-auto italic font-medium">
+                  <p className="text-white/70 text-lg sm:text-xl leading-relaxed max-w-7xl mx-auto italic font-medium">
                     &ldquo;{advice}&rdquo;
                   </p>
                 </GlassCard>
@@ -797,7 +797,7 @@ export default function CoupleQuizPage() {
                 How It{" "}
                 <span className="bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent">Works</span>
               </h2>
-              <p className="text-white/50 text-[15px] sm:text-[17px] max-w-xl mx-auto font-medium">
+              <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto font-medium">
                 Three simple steps to discover how well you know your partner.
               </p>
             </div>
@@ -964,7 +964,7 @@ export default function CoupleQuizPage() {
                 Unlock More{" "}
                 <span className="bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent">LoveVerse Games</span>
               </h2>
-              <p className="text-white/50 text-[15px] sm:text-[17px] max-w-xl mx-auto font-medium">
+              <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto font-medium">
                 Explore our collection of premium relationship tools and games.
               </p>
             </div>
@@ -1014,7 +1014,7 @@ export default function CoupleQuizPage() {
                     Connection?
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-xl mx-auto mb-8 font-medium">
+                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">
                   Take the Couple Quiz Challenge now and discover how well you really know each other.
                 </p>
                 <button

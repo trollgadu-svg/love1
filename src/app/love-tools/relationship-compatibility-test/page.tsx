@@ -233,7 +233,9 @@ interface CircularMeterProps {
   size?: number;
   strokeWidth?: number;
 }
-function CircularMeter({ percentage, size = 220, strokeWidth = 14 }: CircularMeterProps) {
+function CircularMeter({ percentage, size = 160, strokeWidth = 14 }: CircularMeterProps) {
+  const defaultSize = size;
+  const actualSize = defaultSize;
   const radius = (size - strokeWidth) / 2;
   const circumference = 2 * Math.PI * radius;
   const offset = circumference - (percentage / 100) * circumference;
@@ -294,8 +296,8 @@ function CircularMeter({ percentage, size = 220, strokeWidth = 14 }: CircularMet
         />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
-        <Heart className="w-6 h-6 sm:w-8 sm:h-8 text-fuchsia-300 fill-fuchsia-300 mb-1 animate-pulse" />
-        <span className="text-[42px] sm:text-[56px] leading-none font-black bg-gradient-to-r from-fuchsia-200 via-pink-300 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(217,70,239,0.3)]">
+        <Heart className="w-4 h-4 sm:w-8 sm:h-8 text-fuchsia-300 fill-fuchsia-300 mb-0.5 sm:mb-1 animate-pulse" />
+        <span className="text-[28px] sm:text-[56px] leading-none font-black bg-gradient-to-r from-fuchsia-200 via-pink-300 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(217,70,239,0.3)]">
           {displayPct}%
         </span>
       </div>
@@ -315,7 +317,7 @@ function GlassCard({
 }) {
   return (
     <div
-      className={`relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}
+      className={`relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}
     >
       <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
         <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" />
@@ -337,12 +339,12 @@ function AnimatedBar({ label, value, color }: { label: string; value: number; co
   }, [value]);
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-1.5 sm:space-y-2">
       <div className="flex items-center justify-between">
-        <span className="text-white/60 text-sm font-medium">{label}</span>
-        <span className="text-white font-black text-sm">{value}%</span>
+        <span className="text-white/60 text-xs sm:text-sm font-medium">{label}</span>
+        <span className="text-white font-black text-xs sm:text-sm">{value}%</span>
       </div>
-      <div className="w-full h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
+      <div className="w-full h-2 sm:h-3 rounded-full bg-white/[0.04] overflow-hidden border border-white/[0.06]">
         <div
           className="h-full rounded-full transition-all duration-[1500ms] ease-out"
           style={{
@@ -544,7 +546,7 @@ export default function RelationshipCompatibilityTestPage() {
       case 2:
         return (
           <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-md mx-auto">
+            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
               How often do you and your partner communicate openly about your feelings, thoughts, and daily experiences?
             </p>
             {COMMUNICATION_OPTIONS.map((opt) => (
@@ -567,7 +569,7 @@ export default function RelationshipCompatibilityTestPage() {
       case 3:
         return (
           <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-md mx-auto">
+            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
               How much do you trust each other in your relationship?
             </p>
             {TRUST_OPTIONS.map((opt) => (
@@ -590,7 +592,7 @@ export default function RelationshipCompatibilityTestPage() {
       case 4:
         return (
           <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-md mx-auto">
+            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
               How do you typically handle disagreements or conflicts in your relationship?
             </p>
             {CONFLICT_OPTIONS.map((opt) => (
@@ -613,7 +615,7 @@ export default function RelationshipCompatibilityTestPage() {
       case 5:
         return (
           <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-md mx-auto">
+            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
               How aligned are your future goals—career, family, lifestyle, and personal aspirations?
             </p>
             {FUTURE_OPTIONS.map((opt) => (
@@ -636,7 +638,7 @@ export default function RelationshipCompatibilityTestPage() {
       case 6:
         return (
           <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-md mx-auto">
+            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
               How strong is the romantic chemistry and physical connection in your relationship?
             </p>
             {ROMANCE_OPTIONS.map((opt) => (
@@ -804,46 +806,46 @@ export default function RelationshipCompatibilityTestPage() {
       <main className="relative overflow-hidden min-h-screen text-white bg-[radial-gradient(circle_at_top,#1e1b4b_0%,#111827_35%,#020617_100%)]">
         {/* ---------- FLOATING STARS BG ---------- */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <FloatingElement icon={<Star className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
-          <FloatingElement icon={<Sparkles className="w-5 h-5 text-white/10" />} className="top-[10%] right-[6%] animate-float-slow-delay" />
-          <FloatingElement icon={<Heart className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[18%] left-[15%] animate-float-slow" />
-          <FloatingElement icon={<Gem className="w-4 h-4 text-fuchsia-300/20" />} className="top-[25%] left-[12%] animate-float-slow" />
-          <FloatingElement icon={<Diamond className="w-4 h-4 text-amber-300/20 fill-amber-300/20" />} className="top-[35%] right-[3%] animate-float-slow-delay" />
-          <FloatingElement icon={<Crown className="w-4 h-4 text-amber-300/20" />} className="top-[42%] left-[5%] animate-float-slow" />
-          <FloatingElement icon={<Star className="w-5 h-5 text-white/10 fill-white/10" />} className="top-[50%] left-[2%] animate-float-slow" />
-          <FloatingElement icon={<Heart className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[55%] right-[10%] animate-float-slow-delay" />
-          <FloatingElement icon={<Sparkles className="w-4 h-4 text-white/10" />} className="top-[65%] left-[20%] animate-float-slow" />
-          <FloatingElement icon={<Diamond className="w-5 h-5 text-amber-300/20 fill-amber-300/20" />} className="top-[70%] left-[8%] animate-float-slow" />
-          <FloatingElement icon={<Gem className="w-4 h-4 text-fuchsia-300/20" />} className="top-[80%] right-[4%] animate-float-slow-delay" />
-          <FloatingElement icon={<Star className="w-4 h-4 text-white/10 fill-white/10" />} className="top-[90%] left-[15%] animate-float-slow" />
-          <FloatingElement icon={<Infinity className="w-5 h-5 text-amber-300/20" />} className="top-[45%] left-[20%] animate-float-slow-delay" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
+          <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-5 sm:h-5 text-white/10" />} className="top-[10%] right-[6%] animate-float-slow-delay hidden sm:block" />
+          <FloatingElement icon={<Heart className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[18%] left-[15%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-300/20" />} className="top-[25%] left-[12%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-4 sm:h-4 text-amber-300/20 fill-amber-300/20" />} className="top-[35%] right-[3%] animate-float-slow-delay hidden sm:block" />
+          <FloatingElement icon={<Crown className="w-3 h-3 sm:w-4 sm:h-4 text-amber-300/20" />} className="top-[42%] left-[5%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-5 sm:h-5 text-white/10 fill-white/10" />} className="top-[50%] left-[2%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Heart className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[55%] right-[10%] animate-float-slow-delay hidden md:block" />
+          <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-white/10" />} className="top-[65%] left-[20%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-5 sm:h-5 text-amber-300/20 fill-amber-300/20" />} className="top-[70%] left-[8%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-300/20" />} className="top-[80%] right-[4%] animate-float-slow-delay hidden md:block" />
+          <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[90%] left-[15%] animate-float-slow hidden sm:block" />
+          <FloatingElement icon={<Infinity className="w-3 h-3 sm:w-5 sm:h-5 text-amber-300/20" />} className="top-[45%] left-[20%] animate-float-slow-delay hidden sm:block" />
         </div>
 
         {/* ---------- GRADIENT BLOBS ---------- */}
-        <div className="absolute top-[-10%] left-[-5%] w-[600px] h-[600px] bg-fuchsia-500/8 blur-[180px] rounded-full animate-pulse-slow pointer-events-none" />
-        <div className="absolute bottom-[-10%] right-[-5%] w-[600px] h-[600px] bg-pink-500/8 blur-[180px] rounded-full animate-pulse-slow-delay pointer-events-none" />
-        <div className="absolute top-[30%] left-[35%] w-[500px] h-[500px] bg-amber-500/5 blur-[150px] rounded-full animate-pulse-slow pointer-events-none" />
+        <div className="absolute top-[-10%] left-[-5%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-fuchsia-500/8 blur-[120px] sm:blur-[180px] rounded-full animate-pulse-slow pointer-events-none" />
+        <div className="absolute bottom-[-10%] right-[-5%] w-[300px] sm:w-[600px] h-[300px] sm:h-[600px] bg-pink-500/8 blur-[120px] sm:blur-[180px] rounded-full animate-pulse-slow-delay pointer-events-none" />
+        <div className="absolute top-[30%] left-[35%] w-[250px] sm:w-[500px] h-[250px] sm:h-[500px] bg-amber-500/5 blur-[100px] sm:blur-[150px] rounded-full animate-pulse-slow pointer-events-none" />
 
         {/* ---------- HERO SECTION ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pt-8 sm:pt-16 lg:pt-24 pb-4">
+        <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
           <div className="max-w-7xl mx-auto text-center">
             {/* BADGE */}
-            <div className="mb-6 sm:mb-8">
-              <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-xs sm:text-sm font-black tracking-[0.2em] uppercase">
-                <Diamond className="w-3 h-3 fill-amber-300/50" />
+            <div className="mb-4 sm:mb-8">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
+                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-amber-300/50" />
                 Premium Relationship Assessment
               </div>
             </div>
 
             {/* TITLE */}
-            <div className="mb-6 sm:mb-10">
-              <h1 className="text-[42px] sm:text-[80px] lg:text-[100px] xl:text-[130px] font-black tracking-[-0.08em] leading-[0.9]">
+            <div className="mb-4 sm:mb-10">
+              <h1 className="text-[28px] xs:text-[28px] sm:text-[60px] lg:text-[80px] xl:text-[90px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
                 Relationship
                 <span className="block bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mt-2">
                   Compatibility Test
                 </span>
               </h1>
-              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Discover emotional connection, communication strength,
                 trust levels, romantic chemistry, and long-term
                 relationship potential with LoveVerse.
@@ -851,15 +853,13 @@ export default function RelationshipCompatibilityTestPage() {
             </div>
 
             {/* PREMIUM HERO CARD - GLASSMORPHISM */}
-            <div className="max-w-sm mx-auto mb-8 sm:mb-12">
-              <div className="relative overflow-hidden rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
+            <div className="max-w-[1400px] xs:max-w-[1400px] sm:max-w-sm mx-auto mb-6 sm:mb-12">
+              <div className="relative overflow-hidden rounded-2xl sm:rounded-3xl border border-white/[0.08] bg-gradient-to-b from-white/[0.06] to-white/[0.01] backdrop-blur-2xl p-4 sm:p-8 text-center shadow-[0_30px_80px_rgba(0,0,0,0.5)]">
                 <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                   <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/25 via-white/10 to-transparent" />
                 </div>
-                {/* Fuchsia Glow */}
-                <div className="absolute top-[-40%] left-[-20%] w-[200px] h-[200px] bg-fuchsia-500/20 blur-[80px] rounded-full pointer-events-none" />
-                {/* Gold Glow */}
-                <div className="absolute bottom-[-30%] right-[-20%] w-[180px] h-[180px] bg-amber-500/15 blur-[80px] rounded-full pointer-events-none" />
+                <div className="absolute top-[-40%] left-[-20%] w-[120px] sm:w-[200px] h-[120px] sm:h-[200px] bg-fuchsia-500/20 blur-[50px] sm:blur-[80px] rounded-full pointer-events-none" />
+                <div className="absolute bottom-[-30%] right-[-20%] w-[100px] sm:w-[180px] h-[100px] sm:h-[180px] bg-amber-500/15 blur-[50px] sm:blur-[80px] rounded-full pointer-events-none" />
                 <div className="relative z-[2]">
                   {/* Divider */}
                   <div className="flex items-center gap-3 mb-6">
@@ -894,8 +894,8 @@ export default function RelationshipCompatibilityTestPage() {
         </section>
 
         {/* ---------- QUIZ SECTION ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-3xl mx-auto">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+          <div className="max-w-7xl mx-auto">
             {/* STEP INDICATOR */}
             {!result && (
               <div className="flex items-center justify-center gap-2 mb-8">
@@ -925,7 +925,7 @@ export default function RelationshipCompatibilityTestPage() {
             )}
 
             {/* QUIZ CARD */}
-            <GlassCard className="p-6 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
+            <GlassCard className="p-4 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
               {result ? (
                 /* ---------- RESULT ---------- */
                 <div ref={resultRef} className="space-y-8">
@@ -999,7 +999,7 @@ export default function RelationshipCompatibilityTestPage() {
                         Relationship Timeline
                       </div>
                     </div>
-                    <div className="space-y-4 max-w-lg mx-auto">
+                    <div className="space-y-4 max-w-7xl mx-auto">
                       <TimelineBar label="Communication" value={result.breakdown.communication} color="#60a5fa" />
                       <TimelineBar label="Trust" value={result.breakdown.trust} color="#34d399" />
                       <TimelineBar label="Romance" value={result.breakdown.romance} color="#f472b6" />
@@ -1015,7 +1015,7 @@ export default function RelationshipCompatibilityTestPage() {
                         Relationship Insights
                       </div>
                     </div>
-                    <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-xl mx-auto text-center mb-8">
+                    <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-7xl mx-auto text-center mb-8">
                       {result.insight}
                     </p>
                     <div className="grid sm:grid-cols-2 gap-6 mb-6">
@@ -1052,7 +1052,7 @@ export default function RelationshipCompatibilityTestPage() {
                     <div className="rounded-2xl bg-gradient-to-b from-amber-500/10 via-pink-500/5 to-transparent border border-amber-500/20 p-6 sm:p-8">
                       <Crown className="w-8 h-8 text-amber-400 mx-auto mb-3" />
                       <h4 className="text-base sm:text-lg font-black text-center mb-4">Personalized LoveVerse Advice</h4>
-                      <ul className="space-y-3 max-w-lg mx-auto">
+                      <ul className="space-y-3 max-w-7xl mx-auto">
                         {result.advice.map((a, i) => (
                           <li key={i} className="flex items-start gap-3 text-white/60 text-sm">
                             <span className="w-5 h-5 rounded-full bg-gradient-to-br from-fuchsia-500 to-amber-400 flex items-center justify-center text-[10px] text-white font-black shrink-0 mt-0.5">
@@ -1162,13 +1162,13 @@ export default function RelationshipCompatibilityTestPage() {
         </section>
 
         {/* ---------- SEO: What Is Relationship Compatibility ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 What Is Relationship Compatibility?
               </h2>
-              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
+              <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
                 <p>
                   Relationship compatibility is the measure of how well two individuals align in their values, communication styles, emotional needs, life goals, and interpersonal dynamics. It is not about being identical—rather, it is about how harmoniously two people's unique personalities and patterns work together to create a fulfilling, sustainable partnership. A relationship compatibility test evaluates these dimensions to provide insight into the strength and potential of your bond.
                 </p>
@@ -1190,10 +1190,10 @@ export default function RelationshipCompatibilityTestPage() {
         </section>
 
         {/* ---------- SEO: Why Compatibility Matters In Relationships ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Why Compatibility Matters In Relationships
               </h2>
               <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
@@ -1221,10 +1221,10 @@ export default function RelationshipCompatibilityTestPage() {
         </section>
 
         {/* ---------- SEO: Key Signs Of A Healthy Relationship ---------- */}
-        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
-              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
+              <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Key Signs Of A Healthy Relationship
               </h2>
               <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
