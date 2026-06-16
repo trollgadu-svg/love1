@@ -259,7 +259,7 @@ export default function RelationshipToolsSection() {
           </h3>
 
           {/* TRUST CARDS */}
-          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
             {trustReasons.map((reason, index) => {
               const Icon = reason.icon;
               return (

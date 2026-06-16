@@ -139,7 +139,7 @@ export default function TravelShowcase() {
         </div>
 
         {/* Bottom Grid */}
-        <div className="grid sm:grid-cols-3 gap-3 sm:gap-6 mt-4 sm:mt-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-6 mt-4 sm:mt-8">
 
           {destinations.map((item) => {
             const Icon = item.icon;
