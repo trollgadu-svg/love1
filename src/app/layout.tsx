@@ -40,16 +40,17 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
   title: {
-    default: "LoveVerse - Create Romantic Proposals, Love Letters & Surprises Online",
-    template: "%s | LoveVerse - Romantic Love Experiences",
+    default: "LoveVerse | Romantic Proposal Ideas, Love Games & Relationship Tools",
+    template: "%s | LoveVerse",
   },
   description:
-    "Create beautiful romantic proposal pages, love messages, anniversary surprises, yes/no proposal pages, and magical relationship memories. Discover love calculator, romantic quotes, date ideas, gift guides, and proposal inspiration for couples.",
-  
+    "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",
+
+  themeColor: "#ff4d8d",
+
   icons: {
-    icon: "/LoveVerse.png",
-    shortcut: "/LoveVerse.png",
-    apple: "/LoveVerse.png",
+    icon: "/loveverse.png",
+    apple: "/apple-touch-icon.png",
   },
 
   keywords: [
@@ -73,6 +74,7 @@ export const metadata: Metadata = {
   ],
 
   openGraph: {
+    url: "https://myloveverse.com",
     type: "website",
     locale: "en_US",
     siteName: "LoveVerse",
@@ -109,9 +111,7 @@ export const metadata: Metadata = {
     },
   },
 
-  verification: {
-    google: "google-site-verification-code",
-  },
+  verification: {},
 
   alternates: {
     canonical: "https://myloveverse.com",
@@ -142,7 +142,10 @@ export default function RootLayout({
               name: "LoveVerse",
               url: "https://myloveverse.com",
               logo: "https://myloveverse.com/LoveVerse.png",
-              description: "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+              description: "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",
+              sameAs: [
+                "https://instagram.com/loveverseofficial_",
+              ],
             }),
           }}
         />
@@ -154,14 +157,6 @@ export default function RootLayout({
               "@type": "WebSite",
               name: "LoveVerse",
               url: "https://myloveverse.com",
-              potentialAction: {
-                "@type": "SearchAction",
-                target: {
-                  "@type": "EntryPoint",
-                  urlTemplate: "https://myloveverse.com/search?q={search_term_string}",
-                },
-                "query-input": "required name=search_term_string",
-              },
             }),
           }}
         />

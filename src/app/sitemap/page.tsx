@@ -26,7 +26,7 @@ const sections = [
     type: "website",
     locale: "en_US",
     siteName: "LoveVerse",
-    url: "https://loveverse.com/sitemap",
+    url: "https://myloveverse.com/sitemap",
     images: [{ url: "/og/loveverse-og.jpg", width: 1200, height: 630, alt: "LoveVerse" }],
   },
     twitter: {
@@ -36,7 +36,7 @@ const sections = [
     images: ["/og/loveverse-og.jpg"],
   },
     alternates: {
-    canonical: "https://loveverse.com/sitemap",
+    canonical: "https://myloveverse.com/sitemap",
   },
 },
   {

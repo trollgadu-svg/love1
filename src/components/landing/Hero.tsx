@@ -66,7 +66,13 @@ function FloatingHearts({ active }: { active: boolean }) {
 
 /* ---------- LIGHTWEIGHT CONFETTI (wraps react-confetti) ---------- */
 function ConfettiEffect({ active }: { active: boolean }) {
-  if (typeof window === "undefined") return null;
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) return null;
 
   return (
     <ReactConfetti

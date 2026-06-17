@@ -9,6 +9,7 @@ import {
   giftPages,
   travelPages,
   comparePages,
+  wyrPages,
   attachmentStylePages,
 } from "@/lib/sitemap-data";
 
@@ -99,7 +100,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${url}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
-    priority: 0.8,
+    priority: url === "/attachment-style-test" ? 0.85 : 0.8,
+  }));
+
+  const wyr = wyrPages.map((url: string) => ({
+    url: `${baseUrl}${url}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: url === "/would-you-rather-couples" ? 0.85 : 0.8,
   }));
 
   const sitemapUrls = [
@@ -112,6 +120,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...gifts,
     ...travel,
     ...compares,
+    ...wyr,
     ...attachmentStyle,
   ];
 
