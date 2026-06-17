@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { funnyAnniversaryQuotes } from "../funnyAnniversaryQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Funny Anniversary Quotes for Couples | LoveVerse","2":"Hilarious Marriage Sayings for Him and Her | LoveVerse","3":"Witty Love Messages for Anniversaries | LoveVerse","4":"Playful Couple Captions for Celebration | LoveVerse"};
 

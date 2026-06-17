@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { cuteLoveQuotes } from "../cuteLoveQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Cute Love Quotes for Couples | LoveVerse","2":"Sweet Romantic Sayings for Him and Her | LoveVerse","3":"Adorable Love Messages for Your Boyfriend | LoveVerse","4":"Cute Relationship Quotes for New Couples | LoveVerse"};
 

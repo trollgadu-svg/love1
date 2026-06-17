@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { marriageQuotes } from "../marriageQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Marriage Quotes for Couples | LoveVerse","2":"Forever Love Quotes for Married Couples | LoveVerse","3":"Heartfelt Wedding Anniversary Messages | LoveVerse","4":"Deep Marriage Quotes About Lasting Love | LoveVerse"};
 

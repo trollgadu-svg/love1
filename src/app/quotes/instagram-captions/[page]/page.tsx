@@ -5,46 +5,170 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { instagramCaptions } from "../instagramCaptions";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
-const pageTitles: Record<number, string> = {"1":"500+ Romantic Instagram Captions | LoveVerse","2":"Instagram Love Quotes for Couples | LoveVerse","3":"Hashtag-Ready Couple Captions | LoveVerse","4":"Beautiful Instagram Posts About Love | LoveVerse"};
+const pageTitles: Record<number, string> = {
+  1: "500+ Romantic Instagram Captions | LoveVerse",
+  2: "Instagram Love Quotes for Couples | LoveVerse",
+  3: "Hashtag-Ready Couple Captions | LoveVerse",
+  4: "Beautiful Instagram Posts About Love | LoveVerse",
+};
 
-const pageDescriptions: Record<number, string> = {"1":"Discover Instagram captions for love, romantic social media quotes, beautiful couple captions, hashtag-ready love messages, and stunning caption ideas for your posts.","2":"Instagram love quotes for couples that capture the beauty of your relationship and pair perfectly with your most cherished photos together.","3":"Hashtag-ready couple captions designed to boost your social media presence while celebrating your unique love story in an authentic and engaging way.","4":"Beautiful Instagram posts about love that express your feelings with elegance and style. Perfect for sharing your happiest moments with the world."};
+const pageDescriptions: Record<number, string> = {
+  1: "Discover Instagram captions for love, romantic social media quotes, beautiful couple captions, hashtag-ready love messages, and stunning caption ideas for your posts.",
+  2: "Instagram love quotes for couples that capture the beauty of your relationship and pair perfectly with your most cherished photos together.",
+  3: "Hashtag-ready couple captions designed to boost your social media presence while celebrating your unique love story in an authentic and engaging way.",
+  4: "Beautiful Instagram posts about love that express your feelings with elegance and style. Perfect for sharing your happiest moments with the world.",
+};
 
-const seoSections = [{"heading":"Romantic Instagram Love Captions","text":"Romantic Instagram love captions transform your photos into beautiful love stories. These carefully chosen words add depth and emotion to your posts, making every shared moment even more meaningful."},{"heading":"Couple Captions For Social Media","text":"Couple captions for social media celebrate your relationship in a way that feels both personal and relatable. They capture your unique bond while inspiring others with your beautiful love story."},{"heading":"Hashtag-Ready Love Messages","text":"Hashtag-ready love messages combine romance with social media strategy. These captions are designed to be discoverable, engaging, and shareable while expressing the depth of your feelings."},{"heading":"Short And Sweet Instagram Quotes","text":"Short and sweet Instagram quotes prove that brevity can be beautiful. A few carefully chosen words can express more than paragraphs, letting your photos shine while your message resonates."},{"heading":"How Captions Enhance Your Love Posts","text":"Captions enhance your love posts by providing context, emotion, and personality to your photos. The right words turn a simple image into a treasured memory that tells your unique story."},{"heading":"Choosing The Perfect Couple Caption","text":"Choosing the perfect couple caption means finding words that reflect your relationship's authentic energy—whether that's romantic, playful, adventurous, or beautifully ordinary."}];
+const seoSections = [
+  {
+    heading: "Romantic Instagram Love Captions",
+    text: "Romantic Instagram love captions transform your photos into beautiful love stories. These carefully chosen words add depth and emotion to your posts, making every shared moment even more meaningful.",
+  },
+  {
+    heading: "Couple Captions For Social Media",
+    text: "Couple captions for social media celebrate your relationship in a way that feels both personal and relatable. They capture your unique bond while inspiring others with your beautiful love story.",
+  },
+  {
+    heading: "Hashtag-Ready Love Messages",
+    text: "Hashtag-ready love messages combine romance with social media strategy. These captions are designed to be discoverable, engaging, and shareable while expressing the depth of your feelings.",
+  },
+  {
+    heading: "Short And Sweet Instagram Quotes",
+    text: "Short and sweet Instagram quotes prove that brevity can be beautiful. A few carefully chosen words can express more than paragraphs, letting your photos shine while your message resonates.",
+  },
+  {
+    heading: "How Captions Enhance Your Love Posts",
+    text: "Captions enhance your love posts by providing context, emotion, and personality to your photos. The right words turn a simple image into a treasured memory that tells your unique story.",
+  },
+  {
+    heading: "Choosing The Perfect Couple Caption",
+    text: "Choosing the perfect couple caption means finding words that reflect your relationship's authentic energy—whether that's romantic, playful, adventurous, or beautifully ordinary.",
+  },
+];
 
-const faqItems = [{"question":"What are the best Instagram captions for couples?","answer":"The best Instagram captions for couples are authentic, emotional, and pair beautifully with your photos. Choose words that reflect your unique relationship and the joy you share."},{"question":"How do I write a love caption for Instagram?","answer":"Write a love caption by focusing on genuine emotions, including personal details, and keeping your tone authentic. The most engaging captions feel real and relatable to your audience."},{"question":"What are popular hashtags for couple photos?","answer":"Popular hashtags for couple photos include #CoupleGoals, #RelationshipGoals, #LoveWins, #CoupleOfTheDay, #TrueLove, #BetterTogether, and #CouplePhotography."},{"question":"Can Instagram captions strengthen my relationship?","answer":"While captions themselves don't replace real connection, publicly celebrating your partner can make them feel valued and appreciated. It's a small gesture that contributes to a positive dynamic."},{"question":"What are romantic Instagram quotes?","answer":"Romantic Instagram quotes are short, beautiful expressions of love that capture the essence of your feelings. They're designed to resonate emotionally and complement your visual content."},{"question":"How do I choose the right hashtags?","answer":"Choose hashtags that are relevant to your post, popular enough to be discoverable, and specific enough to connect with your target audience. Mix broad and niche hashtags for best results."},{"question":"What are short love captions for Instagram?","answer":"Short love captions deliver maximum emotion in minimal words. They're perfect for letting your photos speak while adding a touch of romance to your post."},{"question":"Are there captions for new relationships on Instagram?","answer":"Yes, captions for new relationships capture the excitement, butterflies, and beautiful uncertainty of falling in love. They celebrate the beginning of a beautiful journey together."}];
+const faqItems = [
+  {
+    question: "What are the best Instagram captions for couples?",
+    answer: "The best Instagram captions for couples are authentic, emotional, and pair beautifully with your photos. Choose words that reflect your unique relationship and the joy you share.",
+  },
+  {
+    question: "How do I write a love caption for Instagram?",
+    answer: "Write a love caption by focusing on genuine emotions, including personal details, and keeping your tone authentic. The most engaging captions feel real and relatable to your audience.",
+  },
+  {
+    question: "What are popular hashtags for couple photos?",
+    answer: "Popular hashtags for couple photos include #CoupleGoals, #RelationshipGoals, #LoveWins, #CoupleOfTheDay, #TrueLove, #BetterTogether, and #CouplePhotography.",
+  },
+  {
+    question: "Can Instagram captions strengthen my relationship?",
+    answer: "While captions themselves don't replace real connection, publicly celebrating your partner can make them feel valued and appreciated. It's a small gesture that contributes to a positive dynamic.",
+  },
+  {
+    question: "What are romantic Instagram quotes?",
+    answer: "Romantic Instagram quotes are short, beautiful expressions of love that capture the essence of your feelings. They're designed to resonate emotionally and complement your visual content.",
+  },
+  {
+    question: "How do I choose the right hashtags?",
+    answer: "Choose hashtags that are relevant to your post, popular enough to be discoverable, and specific enough to connect with your target audience. Mix broad and niche hashtags for best results.",
+  },
+  {
+    question: "What are short love captions for Instagram?",
+    answer: "Short love captions deliver maximum emotion in minimal words. They're perfect for letting your photos speak while adding a touch of romance to your post.",
+  },
+  {
+    question: "Are there captions for new relationships on Instagram?",
+    answer: "Yes, captions for new relationships capture the excitement, butterflies, and beautiful uncertainty of falling in love. They celebrate the beginning of a beautiful journey together.",
+  },
+];
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(instagramCaptions.length / QUOTES_PER_PAGE);
-  if (totalPages <= 0) return [{ page: "1" }];
   return Array.from({ length: totalPages }, (_, i) => ({ page: String(i + 1) }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ page: string }>;
+}): Promise<Metadata> {
   const { page } = await params;
   const currentPage = Number(page);
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
-  const quotesPreview = instagramCaptions.slice(start, start + 3).join(" • ");
+  const quotesPreview = instagramCaptions
+    .slice(start, start + 3)
+    .join(" • ");
   const pageUrl = `https://myloveverse.com/quotes/instagram-captions/${page}`;
-  const title = pageTitles[currentPage] ?? `Instagram Captions - Page ${currentPage} | LoveVerse`;
-  const description = pageDescriptions[currentPage] ?? `Discover beautiful instagram captions, romantic messages, and heartfelt wishes. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
+  const title =
+    pageTitles[currentPage] ??
+    `Instagram Captions - Page ${currentPage} | LoveVerse`;
+  const description =
+    pageDescriptions[currentPage] ??
+    `Discover beautiful Instagram captions, romantic messages, and heartfelt wishes. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
   return {
     title,
     description,
-    keywords: ["Instagram captions","love captions for Instagram","romantic Instagram quotes","couple captions","Instagram love messages","social media love captions","romantic captions for Instagram","Instagram couple quotes","love Instagram posts","Instagram romance captions","Insta captions for couples","relationship Instagram captions"],
-    alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
-    openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1552058544-f2b08422138a?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Instagram Captions by LoveVerse" }], locale: "en_US", type: "article" },
-    twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1552058544-f2b08422138a?w=1200&h=630&fit=crop"] },
+    keywords: [
+      "Instagram captions",
+      "love captions for Instagram",
+      "romantic Instagram quotes",
+      "couple captions",
+      "Instagram love messages",
+      "social media love captions",
+      "romantic captions for Instagram",
+      "Instagram couple quotes",
+      "love Instagram posts",
+      "Instagram romance captions",
+      "Insta captions for couples",
+      "relationship Instagram captions",
+    ],
+    alternates: {
+      canonical: pageUrl,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
+    openGraph: {
+      title,
+      description,
+      url: pageUrl,
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "https://images.unsplash.com/photo-1552058544-f2b08422138a?w=1200&h=630&fit=crop",
+          width: 1200,
+          height: 630,
+          alt: "Instagram Captions by LoveVerse",
+        },
+      ],
+      locale: "en_US",
+      type: "article",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [
+        "https://images.unsplash.com/photo-1552058544-f2b08422138a?w=1200&h=630&fit=crop",
+      ],
+    },
   };
 }
 
-export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
+export default async function InstagramCaptionsPage({
+  params,
+}: {
+  params: Promise<{ page: string }>;
+}) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+
+  if (isNaN(currentPage) || currentPage < 1) {
+    notFound();
+  }
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -52,34 +176,61 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
   const totalPages = Math.ceil(instagramCaptions.length / QUOTES_PER_PAGE);
   const pageUrl = `https://myloveverse.com/quotes/instagram-captions/${page}`;
 
-  if (quotes.length === 0) notFound();
-
-  const relatedCollections = [{"title":"Anniversary Quotes","label":"Romantic Collection","href":"/quotes/anniversary-quotes/1","desc":"Celebrate relationship milestones, forever moments and romantic memories with the most beautiful anniversary quotes."},{"title":"Quotes For Wife","label":"Wife Collection","href":"/quotes/quotes-for-wife/1","desc":"Romantic quotes for wife, heartfelt love messages, and emotional husband to wife sayings."},{"title":"Quotes For Husband","label":"Husband Collection","href":"/quotes/quotes-for-husband/1","desc":"Romantic quotes for husband, appreciation messages, and deep love words from wife to husband."},{"title":"Cute Love Quotes","label":"Cute Collection","href":"/quotes/cute-love-quotes/1","desc":"Adorable cute love quotes, sweet couple messages, and romantic relationship captions."},{"title":"Heart Touching Quotes","label":"Emotional Collection","href":"/quotes/heart-touching-love-quotes/1","desc":"Deep emotional love messages, soulmate feelings, forever-love words and heartfelt romantic quotes."},{"title":"Love Proposal Quotes","label":"Proposal Collection","href":"/quotes/love-proposal-quotes/1","desc":"Beautiful proposal quotes, romantic confession lines, and emotional words for unforgettable moments."}];
-  const siteLinks = [{"title":"Proposal Ideas","href":"/proposal-ideas","desc":"Romantic proposal inspiration, surprise ideas, engagement plans and luxury proposal moments."},{"title":"Travel Destinations","href":"/travel","desc":"Romantic getaways, honeymoon guides, proposal destinations and unforgettable travel experiences."},{"title":"Love Stories","href":"/love-stories","desc":"True love stories, soulmate journeys, romantic memories and emotional relationship reads."},{"title":"Love Games","href":"/love-games","desc":"Couple quizzes, love challenges and playful activities to deepen your bond."}];
+  if (quotes.length === 0) {
+    notFound();
+  }
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "CollectionPage",
-          name: "500+ Instagram Captions",
-          description: "Discover Instagram captions for love, romantic social media quotes, beautiful couple captions, hashtag-ready love messages, and stunning caption ideas for your posts.",
-          url: pageUrl,
-          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
-        }),
-      }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://myloveverse.com/quotes" },
-            { "@type": "ListItem", position: 3, name: "Instagram Captions", item: pageUrl },
-          ],
-        }),
-      }} />
+      {/* JSON-LD SEO - Page level */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: "500+ Instagram Captions",
+            description:
+              "Discover Instagram captions for love, romantic social media quotes, beautiful couple captions, hashtag-ready love messages, and stunning caption ideas for your posts.",
+            url: pageUrl,
+            publisher: {
+              "@type": "Organization",
+              name: "LoveVerse",
+              url: "https://myloveverse.com",
+            },
+          }),
+        }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: "https://myloveverse.com",
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Quotes",
+                item: "https://myloveverse.com/quotes",
+              },
+              {
+                "@type": "ListItem",
+                position: 3,
+                name: "Instagram Captions",
+                item: pageUrl,
+              },
+            ],
+          }),
+        }}
+      />
 
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
@@ -94,7 +245,20 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           heroImage="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000841/absolutvision-82TpEld0_e4-unsplash_trt93m.jpg"
           seoSections={seoSections}
           faqItems={faqItems}
-          pageKeywords={["Instagram captions","love captions for Instagram","romantic Instagram quotes","couple captions","Instagram love messages","social media love captions","romantic captions for Instagram","Instagram couple quotes","love Instagram posts","Instagram romance captions","Insta captions for couples","relationship Instagram captions"]}
+          pageKeywords={[
+            "Instagram captions",
+            "love captions for Instagram",
+            "romantic Instagram quotes",
+            "couple captions",
+            "Instagram love messages",
+            "social media love captions",
+            "romantic captions for Instagram",
+            "Instagram couple quotes",
+            "love Instagram posts",
+            "Instagram romance captions",
+            "Insta captions for couples",
+            "relationship Instagram captions",
+          ]}
         />
 
         {/* RELATED COLLECTIONS */}
@@ -117,7 +281,44 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
 
             {/* Collection Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 lg:gap-8">
-              {relatedCollections.map((item) => (
+              {[
+                {
+                  title: "Anniversary Quotes",
+                  label: "Romantic Collection",
+                  href: "/quotes/anniversary-quotes/1",
+                  desc: "Celebrate relationship milestones, forever moments and romantic memories with the most beautiful anniversary quotes.",
+                },
+                {
+                  title: "Quotes For Wife",
+                  label: "Wife Collection",
+                  href: "/quotes/quotes-for-wife/1",
+                  desc: "Romantic quotes for wife, heartfelt love messages, and emotional husband to wife sayings.",
+                },
+                {
+                  title: "Quotes For Husband",
+                  label: "Husband Collection",
+                  href: "/quotes/quotes-for-husband/1",
+                  desc: "Romantic quotes for husband, appreciation messages, and deep love words from wife to husband.",
+                },
+                {
+                  title: "Cute Love Quotes",
+                  label: "Cute Collection",
+                  href: "/quotes/cute-love-quotes/1",
+                  desc: "Adorable cute love quotes, sweet couple messages, and romantic relationship captions.",
+                },
+                {
+                  title: "Heart Touching Quotes",
+                  label: "Emotional Collection",
+                  href: "/quotes/heart-touching-love-quotes/1",
+                  desc: "Deep emotional love messages, soulmate feelings, forever-love words and heartfelt romantic quotes.",
+                },
+                {
+                  title: "Love Proposal Quotes",
+                  label: "Proposal Collection",
+                  href: "/quotes/love-proposal-quotes/1",
+                  desc: "Beautiful proposal quotes, romantic confession lines, and emotional words for unforgettable moments.",
+                },
+              ].map((item) => (
                 <Link
                   key={item.title}
                   href={item.href}
@@ -157,7 +358,12 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
                   </h3>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-                  {siteLinks.map((item) => (
+                  {[
+                    { title: "Proposal Ideas", href: "/proposal-ideas", desc: "Romantic proposal inspiration, surprise ideas, engagement plans and luxury proposal moments." },
+                    { title: "Travel Destinations", href: "/travel", desc: "Romantic getaways, honeymoon guides, proposal destinations and unforgettable travel experiences." },
+                    { title: "Love Stories", href: "/love-stories", desc: "True love stories, soulmate journeys, romantic memories and emotional relationship reads." },
+                    { title: "Love Games", href: "/love-games", desc: "Couple quizzes, love challenges and playful activities to deepen your bond." },
+                  ].map((item) => (
                     <Link
                       key={item.title}
                       href={item.href}

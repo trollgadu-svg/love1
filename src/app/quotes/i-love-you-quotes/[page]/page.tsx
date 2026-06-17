@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { iLoveYouQuotes } from "../iLoveYouQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {
   1: "300+ I Love You Quotes to Express Your Feelings | LoveVerse",

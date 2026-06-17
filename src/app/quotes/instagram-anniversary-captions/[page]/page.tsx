@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { instagramAnniversaryCaptions } from "../instagramAnniversaryCaptions";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Instagram Anniversary Captions | LoveVerse","2":"Social Media Love Quotes for Couples | LoveVerse","3":"Hashtag-Ready Anniversary Captions | LoveVerse","4":"Romantic Instagram Posts for Anniversary | LoveVerse"};
 

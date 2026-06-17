@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { heartTouchingLoveQuotes } from "../heartTouchingLoveQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Heart Touching Love Quotes for Couples | LoveVerse","2":"Deep Emotional Love Quotes That Make You Cry | LoveVerse","3":"Soulful Relationship Sayings for True Love | LoveVerse","4":"Unforgettable Love Messages for Your Soulmate | LoveVerse"};
 

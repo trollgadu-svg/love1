@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { proposalQuotes } from "../proposalQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Love Proposal Quotes for Couples | LoveVerse","2":"Romantic Marriage Proposal Messages | LoveVerse","3":"Emotional Confession Quotes for Him and Her | LoveVerse","4":"Beautiful Engagement Captions for Couples | LoveVerse"};
 

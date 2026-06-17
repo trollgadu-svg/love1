@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { longDistanceLoveQuotes } from "../longDistanceLoveQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Long Distance Love Quotes for Couples | LoveVerse","2":"Missing You Quotes for Distance Relationships | LoveVerse","3":"Heartfelt Distance Love Messages | LoveVerse","4":"Forever Love Across Distance Quotes | LoveVerse"};
 

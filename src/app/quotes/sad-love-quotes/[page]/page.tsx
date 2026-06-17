@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { sadQuotes } from "../sadQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Sad Love Quotes for Healing Hearts | LoveVerse","2":"Heartbreak Quotes That Make You Cry | LoveVerse","3":"Deep Emotional Sad Love Messages | LoveVerse","4":"Moving On Quotes After Heartbreak | LoveVerse"};
 

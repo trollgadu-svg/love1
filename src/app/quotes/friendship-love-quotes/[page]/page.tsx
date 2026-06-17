@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { friendshipQuotes } from "../friendshipQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Beautiful Friendship Quotes for Friends | LoveVerse","2":"Heart Touching Best Friend Quotes That Make You Cry | LoveVerse","3":"Emotional Friendship Messages for Your Bestie | LoveVerse","4":"Deep Friendship Quotes About True Bonds | LoveVerse"};
 

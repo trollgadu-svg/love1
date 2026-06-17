@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { quotesForHusband } from "../quotesForHusband";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Romantic Quotes For Husband | LoveVerse","2":"Heartfelt Love Quotes For Husband | LoveVerse","3":"Wife to Husband Appreciation Quotes | LoveVerse","4":"Deep Emotional Husband Quotes | LoveVerse"};
 

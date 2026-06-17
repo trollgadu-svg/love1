@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { goodMorningLoveQuotes } from "../goodMorningLoveQuotes";
 
-const QUOTES_PER_PAGE = 40;
+const QUOTES_PER_PAGE = 80;
 
 const pageTitles: Record<number, string> = {"1":"500+ Good Morning Love Quotes for Couples | LoveVerse","2":"Sweet Good Morning Messages for Him and Her | LoveVerse","3":"Romantic Sunrise Quotes to Start Your Day | LoveVerse","4":"Cute Morning Love Notes for Your Partner | LoveVerse"};
 

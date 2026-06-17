@@ -140,6 +140,78 @@ export function articleSchema(params: {
 /**
  * Common breadcrumb paths used across the site
  */
+/**
+ * Game Schema for interactive game pages
+ */
+export function gameSchema(params: {
+  name: string;
+  description: string;
+  url: string;
+  numberOfPlayers?: string;
+  genre?: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Game",
+    name: params.name,
+    description: params.description,
+    url: `${SITE_URL}${params.url}`,
+    numberOfPlayers: params.numberOfPlayers || "2",
+    genre: params.genre || "Party Game",
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "USD",
+    },
+  };
+}
+
+/**
+ * ItemList Schema for question lists
+ */
+export function itemListSchema(params: {
+  name: string;
+  description: string;
+  url: string;
+  numberOfItems: number;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: params.name,
+    description: params.description,
+    url: `${SITE_URL}${params.url}`,
+    numberOfItems: params.numberOfItems,
+    itemListOrder: "http://schema.org/ItemListOrderAscending",
+  };
+}
+
+/**
+ * ItemList Schema with actual items for SEO
+ */
+export function itemListWithItemsSchema(params: {
+  name: string;
+  description: string;
+  url: string;
+  items: Array<{ name: string; description: string }>;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: params.name,
+    description: params.description,
+    url: `${SITE_URL}${params.url}`,
+    numberOfItems: params.items.length,
+    itemListOrder: "http://schema.org/ItemListOrderAscending",
+    itemListElement: params.items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      description: item.description,
+    })),
+  };
+}
+
 export function getBreadcrumbs(pathname: string) {
   const parts = pathname.split("/").filter(Boolean);
   const items: Array<{ name: string; url: string }> = [
