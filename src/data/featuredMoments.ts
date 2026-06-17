@@ -26,7 +26,7 @@ export const featuredMoments: FeaturedMoment[] = [
       "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781416973/WhatsApp_Image_2026-06-14_at_11.29.48_AM_nxrncq.jpg",
       "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781416973/WhatsApp_Image_2026-06-14_at_11.29.49_AM_zjqjtk.jpg",
     ],
-    videos: ["/moments/proposal-1/video.mp4"],
+    videos: ["https://res.cloudinary.com/dsxxjksi2/video/upload/v1779089806/Screen_Recording_2026-01-29_142917_quki20.mp4"],
     date: "Today",
   },
   {
