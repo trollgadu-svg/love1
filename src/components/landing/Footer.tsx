@@ -1,15 +1,19 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Camera,
-  Users,
+  Instagram,
   Mail,
   ArrowRight,
 } from "lucide-react";
 
 export default function Footer() {
+  const [email, setEmail] = useState("");
+  const mailtoHref = email
+    ? `mailto:loveverse.support@gmail.com?subject=LoveVerse%20Inquiry&body=My%20email:%20${encodeURIComponent(email)}`
+    : `mailto:loveverse.support@gmail.com?subject=LoveVerse%20Inquiry`;
   return (
     <footer className="relative overflow-hidden bg-gradient-to-b from-[#050816] to-[#03050f]">
 
@@ -67,21 +71,20 @@ export default function Footer() {
               <div className="mt-5 flex justify-center lg:justify-start gap-2">
 
                 <Link
-                  href="#"
+                  href="https://www.instagram.com/loveverseofficial_/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Follow LoveVerse on Instagram"
+                  title="Follow LoveVerse on Instagram"
                   className="h-10 w-10 sm:h-11 sm:w-11 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl flex items-center justify-center text-white/70 hover:text-pink-400 hover:border-pink-500/30 transition"
                 >
-                  <Camera className="w-5 h-5" />
-                </Link>
-
-                <Link
-                  href="#"
-                  className="h-10 w-10 sm:h-11 sm:w-11 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl flex items-center justify-center text-white/70 hover:text-pink-400 hover:border-pink-500/30 transition"
-                >
-                  <Users className="w-5 h-5" />
+                  <Instagram className="w-5 h-5" />
                 </Link>
 
                 <Link
                   href="/contact"
+                  aria-label="Contact LoveVerse"
+                  title="Contact LoveVerse"
                   className="h-10 w-10 sm:h-11 sm:w-11 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl flex items-center justify-center text-white/70 hover:text-pink-400 hover:border-pink-500/30 transition"
                 >
                   <Mail className="w-5 h-5" />
@@ -209,14 +212,18 @@ export default function Footer() {
                 <input
                   type="email"
                   placeholder="Your Email"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
                   className="flex-1 bg-transparent px-3 py-2.5 text-sm text-white outline-none placeholder:text-white/40"
                 />
 
-                <button
+                <a
+                  href={mailtoHref}
+                  aria-label="Email LoveVerse"
                   className="h-10 w-10 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white flex items-center justify-center"
                 >
                   <ArrowRight className="w-4 h-4" />
-                </button>
+                </a>
 
               </div>
 
