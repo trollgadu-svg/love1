@@ -327,7 +327,7 @@ export default function Navbar() {
               className="flex items-center gap-2 sm:gap-3 min-w-0"
             >
               <Image
-                src="/Favicon.png"
+                src="/loveverse.png"
                 alt="LoveVerse"
                 width={70}
                 height={70}
@@ -392,7 +392,7 @@ export default function Navbar() {
             <div className="flex items-center justify-between mb-6 px-1 pt-1">
               <div className="flex items-center gap-3">
                 <Image
-                  src="/Favicon.png"
+                  src="/loveverse.png"
                   alt="LoveVerse"
                   width={70}
                   height={70}

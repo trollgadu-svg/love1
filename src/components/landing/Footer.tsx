@@ -37,7 +37,7 @@ export default function Footer() {
               <div className="flex items-center justify-center lg:justify-start gap-3">
 
               <Image
-        src="/Favicon.png"
+        src="/loveverse.png"
         alt="LoveVerse"
         width={60}
         height={60}

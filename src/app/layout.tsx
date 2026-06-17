@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   themeColor: "#ff4d8d",
 
   icons: {
-    icon: "/loveverse.png",
+    icon: "/favicon.png",
     apple: "/apple-touch-icon.png",
   },
 
