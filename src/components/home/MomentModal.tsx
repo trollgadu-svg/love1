@@ -3,10 +3,10 @@
 import { useEffect, useCallback } from "react";
 import Image from "next/image";
 import { X, Heart, Diamond, Sparkles, Star, ChevronLeft, ChevronRight } from "lucide-react";
-import type { FeaturedMoment } from "@/data/featuredMoments";
+import type { FeaturedCelebration } from "@/data/featuredMoments";
 
 interface MomentModalProps {
-  moment: FeaturedMoment | null;
+  moment: FeaturedCelebration | null;
   onClose: () => void;
 }
 

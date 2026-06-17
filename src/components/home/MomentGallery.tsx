@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import { Heart } from "lucide-react";
-import type { FeaturedMoment } from "@/data/featuredMoments";
+import type { FeaturedCelebration } from "@/data/featuredMoments";
 
 interface MomentGalleryProps {
-  moments: FeaturedMoment[];
-  onSelect: (moment: FeaturedMoment) => void;
+  moments: FeaturedCelebration[];
+  onSelect: (moment: FeaturedCelebration) => void;
 }
 
 export default function MomentGallery({ moments, onSelect }: MomentGalleryProps) {

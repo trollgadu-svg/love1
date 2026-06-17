@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 import { Play, Heart, Diamond, Sparkles, Star } from "lucide-react";
-import type { FeaturedMoment } from "@/data/featuredMoments";
+import type { FeaturedCelebration } from "@/data/featuredMoments";
 
 interface MomentHeroCardProps {
-  moment: FeaturedMoment;
-  onViewStory: (moment: FeaturedMoment) => void;
+  moment: FeaturedCelebration;
+  onViewStory: (moment: FeaturedCelebration) => void;
 }
 
 const typeConfig: Record<string, { icon: React.ReactNode; label: string; gradient: string; badgeBg: string; accent: string }> = {

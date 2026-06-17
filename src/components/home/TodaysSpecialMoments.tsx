@@ -2,15 +2,15 @@
 
 import { useState } from "react";
 import { Sparkles, Heart } from "lucide-react";
-import { featuredMoments } from "@/data/featuredMoments";
-import type { FeaturedMoment } from "@/data/featuredMoments";
+import { featuredCelebrations } from "@/data/featuredMoments";
+import type { FeaturedCelebration } from "@/data/featuredMoments";
 import MomentHeroCard from "./MomentHeroCard";
 import MomentModal from "./MomentModal";
 
 export default function TodaysSpecialMoments() {
-  const [selectedMoment, setSelectedMoment] = useState<FeaturedMoment | null>(null);
+  const [selectedMoment, setSelectedMoment] = useState<FeaturedCelebration | null>(null);
 
-  const todaysMoments = featuredMoments.filter((m) => m.featured).slice(0, 3);
+  const todaysMoments = featuredCelebrations.filter((m) => m.featured).slice(0, 3);
 
   return (
     <>
