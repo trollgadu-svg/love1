@@ -44,6 +44,10 @@ import {
   CheckCircle,
   TriangleAlert,
   Flame,
+  Gift as GiftIcon,
+  Tent,
+  PartyPopper,
+  Music,
 } from "lucide-react";
 import Image from "next/image";
 
@@ -74,14 +78,19 @@ const NAV_SECTIONS: NavSection[] = [
     href: "/love-stories",
     icon: <BookHeart className="w-[18px] h-[18px]" />,
     subs: [
-      { label: "College Love", href: "/love-stories/college-love-stories", icon: <GraduationCap className="w-[15px] h-[15px]" /> },
+      { label: "— Popular —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Soulmate Stories", href: "/love-stories/soulmate-stories", icon: <Infinity className="w-[15px] h-[15px]" /> },
+      { label: "Real Love Stories", href: "/love-stories/real-love-stories", icon: <Smile className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Love Stories", href: "/love-stories/romantic-love-stories", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      // Milestones
+      { label: "— Milestones —", href: "#", icon: <Diamond className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Proposal Stories", href: "/love-stories/proposal-stories", icon: <Diamond className="w-[15px] h-[15px]" /> },
-      { label: "Long Distance", href: "/love-stories/long-distance-love-stories", icon: <MapPin className="w-[15px] h-[15px]" /> },
-      { label: "Emotional", href: "/love-stories/emotional-love-stories", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Heartbreak", href: "/love-stories/heartbreak-stories", icon: <Frown className="w-[15px] h-[15px]" /> },
-      { label: "Real Love", href: "/love-stories/real-love-stories", icon: <Smile className="w-[15px] h-[15px]" /> },
-      { label: "Romantic", href: "/love-stories/romantic-love-stories", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "College Love Stories", href: "/love-stories/college-love-stories", icon: <GraduationCap className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance Stories", href: "/love-stories/long-distance-love-stories", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      // Emotional
+      { label: "— Emotional —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Emotional Love Stories", href: "/love-stories/emotional-love-stories", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Heartbreak Stories", href: "/love-stories/heartbreak-stories", icon: <Frown className="w-[15px] h-[15px]" /> },
     ],
   },
   {
@@ -89,15 +98,37 @@ const NAV_SECTIONS: NavSection[] = [
     href: "/quotes",
     icon: <Quote className="w-[18px] h-[18px]" />,
     subs: [
-      { label: "Anniversary", href: "/quotes/anniversary-quotes", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
-      { label: "Cute Love", href: "/quotes/cute-love-quotes", icon: <Candy className="w-[15px] h-[15px]" /> },
-      { label: "Heart Touching", href: "/quotes/heart-touching-love-quotes", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
-      { label: "Good Morning", href: "/quotes/good-morning-love-quotes", icon: <Sunrise className="w-[15px] h-[15px]" /> },
-      { label: "Long Distance", href: "/quotes/long-distance-love-quotes", icon: <MapPin className="w-[15px] h-[15px]" /> },
-      { label: "Love Proposal", href: "/quotes/love-proposal-quotes", icon: <Gem className="w-[15px] h-[15px]" /> },
-      { label: "Marriage", href: "/quotes/marriage-quotes", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Sad Love", href: "/quotes/sad-love-quotes", icon: <Frown className="w-[15px] h-[15px]" /> },
-      { label: "Friendship", href: "/quotes/friendship-love-quotes", icon: <Users className="w-[15px] h-[15px]" /> },
+      { label: "— Most Loved —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Anniversary Quotes", href: "/quotes/anniversary-quotes", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Cute Love Quotes", href: "/quotes/cute-love-quotes", icon: <Candy className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Love Quotes", href: "/quotes/romantic-love-quotes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Heart Touching Quotes", href: "/quotes/heart-touching-love-quotes", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      // Relationships
+      { label: "— Relationships —", href: "#", icon: <Users className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Relationship Quotes", href: "/quotes/relationship-quotes", icon: <Users className="w-[15px] h-[15px]" /> },
+      { label: "Quotes for Husband", href: "/quotes/quotes-for-husband", icon: <UserPlus className="w-[15px] h-[15px]" /> },
+      { label: "Quotes for Wife", href: "/quotes/quotes-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
+      { label: "Marriage Quotes", href: "/quotes/marriage-quotes", icon: <Heart className="w-[15px] h-[15px]" /> },
+      // Feelings
+      { label: "— Feelings —", href: "#", icon: <Sunrise className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Good Morning Quotes", href: "/quotes/good-morning-love-quotes", icon: <Sunrise className="w-[15px] h-[15px]" /> },
+      { label: "Love Proposal Quotes", href: "/quotes/love-proposal-quotes", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "I Love You Quotes", href: "/quotes/i-love-you-quotes", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Missing You Quotes", href: "/quotes/missing-you-quotes", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      // Deep & Emotional
+      { label: "— Deep & Emotional —", href: "#", icon: <Moon className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Deep Love Quotes", href: "/quotes/deep-love-quotes", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Sad Love Quotes", href: "/quotes/sad-love-quotes", icon: <Frown className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance Quotes", href: "/quotes/long-distance-love-quotes", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Soulmate Quotes", href: "/quotes/soulmate-quotes", icon: <Infinity className="w-[15px] h-[15px]" /> },
+      { label: "Short Love Quotes", href: "/quotes/short-love-quotes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      // Social & Fun
+      { label: "— Social & Fun —", href: "#", icon: <PartyPopper className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Instagram Captions", href: "/quotes/instagram-captions", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Instagram Anniversary Captions", href: "/quotes/instagram-anniversary-captions", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Friendship Love Quotes", href: "/quotes/friendship-love-quotes", icon: <Users className="w-[15px] h-[15px]" /> },
+      { label: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes", icon: <Smile className="w-[15px] h-[15px]" /> },
     ],
   },
   {
@@ -105,15 +136,28 @@ const NAV_SECTIONS: NavSection[] = [
     href: "/date-ideas",
     icon: <CalendarHeart className="w-[18px] h-[18px]" />,
     subs: [
-      { label: "Romantic", href: "/date-ideas/romantic-date-ideas", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Cheap", href: "/date-ideas/cheap-date-ideas", icon: <Gem className="w-[15px] h-[15px]" /> },
-      { label: "Cute", href: "/date-ideas/cute-date-ideas", icon: <Candy className="w-[15px] h-[15px]" /> },
-      { label: "Outdoor", href: "/date-ideas/outdoor-date-ideas", icon: <Trees className="w-[15px] h-[15px]" /> },
-      { label: "Indoor", href: "/date-ideas/indoor-date-ideas", icon: <Home className="w-[15px] h-[15px]" /> },
-      { label: "Luxury", href: "/date-ideas/luxury-date-ideas", icon: <Crown className="w-[15px] h-[15px]" /> },
-      { label: "Summer", href: "/date-ideas/summer-date-ideas", icon: <Sun className="w-[15px] h-[15px]" /> },
-      { label: "Winter", href: "/date-ideas/winter-date-ideas", icon: <Snowflake className="w-[15px] h-[15px]" /> },
-      { label: "Beach", href: "/date-ideas/beach-date-ideas", icon: <Umbrella className="w-[15px] h-[15px]" /> },
+      { label: "— Popular —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Romantic Date Ideas", href: "/date-ideas/romantic-date-ideas", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Cute Date Ideas", href: "/date-ideas/cute-date-ideas", icon: <Candy className="w-[15px] h-[15px]" /> },
+      { label: "Cheap Date Ideas", href: "/date-ideas/cheap-date-ideas", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Luxury Date Ideas", href: "/date-ideas/luxury-date-ideas", icon: <Crown className="w-[15px] h-[15px]" /> },
+      // Settings
+      { label: "— Settings —", href: "#", icon: <Trees className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Outdoor Date Ideas", href: "/date-ideas/outdoor-date-ideas", icon: <Trees className="w-[15px] h-[15px]" /> },
+      { label: "Indoor Date Ideas", href: "/date-ideas/indoor-date-ideas", icon: <Home className="w-[15px] h-[15px]" /> },
+      { label: "Beach Date Ideas", href: "/date-ideas/beach-date-ideas", icon: <Umbrella className="w-[15px] h-[15px]" /> },
+      { label: "Summer Date Ideas", href: "/date-ideas/summer-date-ideas", icon: <Sun className="w-[15px] h-[15px]" /> },
+      { label: "Winter Date Ideas", href: "/date-ideas/winter-date-ideas", icon: <Snowflake className="w-[15px] h-[15px]" /> },
+      // City Guides
+      { label: "— City Guides —", href: "#", icon: <MapPin className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Mumbai", href: "/date-ideas/mumbai", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Delhi", href: "/date-ideas/delhi", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Bangalore", href: "/date-ideas/bangalore", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Goa", href: "/date-ideas/goa", icon: <Umbrella className="w-[15px] h-[15px]" /> },
+      { label: "Hyderabad", href: "/date-ideas/hyderabad", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Paris", href: "/date-ideas/paris", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Bali", href: "/date-ideas/bali", icon: <Umbrella className="w-[15px] h-[15px]" /> },
+      { label: "Santorini", href: "/date-ideas/santorini", icon: <Sun className="w-[15px] h-[15px]" /> },
     ],
   },
   {
@@ -121,15 +165,35 @@ const NAV_SECTIONS: NavSection[] = [
     href: "/gifts",
     icon: <Gift className="w-[18px] h-[18px]" />,
     subs: [
-      { label: "For Girlfriend", href: "/gifts/gifts-for-girlfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "For Boyfriend", href: "/gifts/gifts-for-boyfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "For Wife", href: "/gifts/gifts-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
-      { label: "For Husband", href: "/gifts/gifts-for-husband", icon: <UserPlus className="w-[15px] h-[15px]" /> },
-      { label: "Anniversary", href: "/gifts/anniversary-gifts", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
-      { label: "Valentine's Day", href: "/gifts/valentines-day-gifts", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "— For Him & Her —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Gifts for Girlfriend", href: "/gifts/gifts-for-girlfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Gifts for Boyfriend", href: "/gifts/gifts-for-boyfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Gifts for Wife", href: "/gifts/gifts-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
+      { label: "Gifts for Husband", href: "/gifts/gifts-for-husband", icon: <UserPlus className="w-[15px] h-[15px]" /> },
+      // Occasions
+      { label: "— Occasions —", href: "#", icon: <CalendarHeart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Anniversary Gifts", href: "/gifts/anniversary-gifts", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Valentine's Day Gifts", href: "/gifts/valentines-day-gifts", icon: <Sparkle className="w-[15px] h-[15px]" /> },
       { label: "Wedding Gifts", href: "/gifts/wedding-gifts", icon: <Castle className="w-[15px] h-[15px]" /> },
-      { label: "Luxury", href: "/gifts/luxury-romantic-gifts", icon: <Crown className="w-[15px] h-[15px]" /> },
+      { label: "Birthday Gifts", href: "/gifts/birthday-gifts", icon: <PartyPopper className="w-[15px] h-[15px]" /> },
+      { label: "Christmas Gifts", href: "/gifts/christmas-gifts", icon: <Stars className="w-[15px] h-[15px]" /> },
+      // Romantic
+      { label: "— Romantic —", href: "#", icon: <Sparkle className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Proposal Gifts", href: "/gifts/proposal-gifts", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Surprises", href: "/gifts/romantic-surprises", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Soulmate Gifts", href: "/gifts/soulmate-gifts", icon: <Infinity className="w-[15px] h-[15px]" /> },
+      { label: "Personalized Gifts", href: "/gifts/personalized-gifts", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance Gifts", href: "/gifts/long-distance-gifts", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Apology Gifts", href: "/gifts/apology-gifts", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Experience Gifts", href: "/gifts/experience-gifts", icon: <Music className="w-[15px] h-[15px]" /> },
+      // By Budget
+      { label: "— By Budget —", href: "#", icon: <Gem className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Under ₹500", href: "/gifts/under-500", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Under ₹1,000", href: "/gifts/under-1000", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Under ₹2,000", href: "/gifts/under-2000", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Under ₹5,000", href: "/gifts/under-5000", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Under ₹10,000", href: "/gifts/under-10000", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Luxury Gifts", href: "/gifts/luxury-romantic-gifts", icon: <Crown className="w-[15px] h-[15px]" /> },
     ],
   },
   {
@@ -137,9 +201,17 @@ const NAV_SECTIONS: NavSection[] = [
     href: "/travel",
     icon: <Plane className="w-[18px] h-[18px]" />,
     subs: [
+      { label: "— Romantic —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Romantic Destinations", href: "/travel/romantic-destinations", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Honeymoon", href: "/travel/honeymoon-destinations", icon: <Ship className="w-[15px] h-[15px]" /> },
+      { label: "Best Romantic Destinations", href: "/travel/best-romantic-destinations", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      // Honeymoon
+      { label: "— Honeymoon —", href: "#", icon: <Ship className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Honeymoon Destinations", href: "/travel/honeymoon-destinations", icon: <Ship className="w-[15px] h-[15px]" /> },
+      { label: "Best Honeymoon Destinations", href: "/travel/best-honeymoon-destinations", icon: <Stars className="w-[15px] h-[15px]" /> },
+      // Proposals
+      { label: "— Proposal —", href: "#", icon: <Diamond className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Proposal Destinations", href: "/travel/proposal-destinations", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      { label: "Best Proposal Destinations", href: "/travel/best-proposal-destinations", icon: <Stars className="w-[15px] h-[15px]" /> },
     ],
   },
   {
@@ -147,11 +219,14 @@ const NAV_SECTIONS: NavSection[] = [
     href: "/proposal-ideas",
     icon: <Diamond className="w-[18px] h-[18px]" />,
     subs: [
-      { label: "Romantic", href: "/proposal-ideas/romantic-proposals", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Adventure", href: "/proposal-ideas/adventure-proposals", icon: <Mountain className="w-[15px] h-[15px]" /> },
-      { label: "Beach", href: "/proposal-ideas/beach-proposals", icon: <Umbrella className="w-[15px] h-[15px]" /> },
-      { label: "Destination", href: "/proposal-ideas/destination-proposals", icon: <Plane className="w-[15px] h-[15px]" /> },
-      { label: "Surprise", href: "/proposal-ideas/surprise-proposals", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "— By Style —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Romantic Proposals", href: "/proposal-ideas/romantic-proposals", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Adventure Proposals", href: "/proposal-ideas/adventure-proposals", icon: <Mountain className="w-[15px] h-[15px]" /> },
+      { label: "Surprise Proposals", href: "/proposal-ideas/surprise-proposals", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      // By Location
+      { label: "— By Location —", href: "#", icon: <MapPin className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Beach Proposals", href: "/proposal-ideas/beach-proposals", icon: <Umbrella className="w-[15px] h-[15px]" /> },
+      { label: "Destination Proposals", href: "/proposal-ideas/destination-proposals", icon: <Plane className="w-[15px] h-[15px]" /> },
     ],
   },
   {
@@ -387,7 +462,7 @@ export default function Navbar() {
                     {hasSubs && (
                       <div
                         className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                          isExpanded ? "max-h-[600px] opacity-100" : "max-h-0 opacity-0"
+                          isExpanded ? "max-h-[1200px] opacity-100" : "max-h-0 opacity-0"
                         }`}
                       >
                         <div className="ml-9 pl-2 border-l-2 border-[#ff2f7b]/20 mt-1 mb-1.5 space-y-0.5">
@@ -457,26 +532,6 @@ export default function Navbar() {
             {/* ── DIVIDER ── */}
             <div className="mt-6 mb-4 border-t border-[#ff2f7b]/15" />
 
-         {/*  buttons 
-            <div className="flex flex-col gap-3">
-              <Link
-                href="/login"
-                onClick={() => setOpen(false)}
-                className="w-full h-[54px] rounded-[18px] border border-[#ff2f7b]/25 bg-white/80 shadow-[0_6px_18px_rgba(15,23,42,0.04)] flex items-center justify-center gap-2 text-[#09122C] font-bold text-[16px] transition-all duration-300 hover:border-[#ff2f7b]/40 hover:bg-[#faf7f2]"
-              >
-                <CircleUser className="w-[18px] h-[18px] text-[#ff2f7b]" />
-                Sign In
-              </Link>
-              <Link
-                href="/register"
-                onClick={() => setOpen(false)}
-                className="w-full h-[56px] rounded-[18px] bg-gradient-to-r from-[#ff2f7b] to-[#e8286e] text-white flex items-center justify-center gap-2 font-black text-[16px] shadow-[0_14px_30px_rgba(255,47,123,0.35)] active:scale-[0.98] transition hover:from-[#e8286e] hover:to-[#d1225f]"
-              >
-                <Sparkle className="w-[18px] h-[18px]" />
-                Join LoveVerse
-              </Link>
-            </div> 
-            */}
             {/* ── FOOTER ── */}
             <div className="mt-auto pt-6 mt-8 border-t border-[#ff2f7b]/10">
               <div className="px-1">
