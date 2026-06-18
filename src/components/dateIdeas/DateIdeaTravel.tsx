@@ -4,7 +4,7 @@ const destinations = [
     country: "India",
     editorial: "Sun-kissed beaches, Portuguese heritage, and vibrant sunsets make Goa India's ultimate romantic escape.",
     href: "/travel/romantic-destinations/goa-romance-guide",
-    image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=800&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg",
     gradient: "from-amber-900/60 to-black/60",
   },
   {
@@ -12,7 +12,7 @@ const destinations = [
     country: "India",
     editorial: "Snow-capped peaks, serene Dal Lake shikaras, and enchanting Mughal gardens create paradise for couples.",
     href: "/travel/romantic-destinations/kashmir-romance-guide",
-    image: "https://images.unsplash.com/photo-1597432538812-3c256e5f0c6a?q=80&w=800&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780984410/naweedey-XHG0uFAlEGM-unsplash_gc4dnt.jpg",
     gradient: "from-blue-900/60 to-black/60",
   },
   {
@@ -20,7 +20,7 @@ const destinations = [
     country: "India",
     editorial: "The City of Lakes offers royal palaces, intimate boat rides, and timeless romance in every sunset.",
     href: "/travel/romantic-destinations/udaipur-romance-guide",
-    image: "https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=800&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg",
     gradient: "from-rose-900/60 to-black/60",
   },
   {
@@ -28,7 +28,7 @@ const destinations = [
     country: "France",
     editorial: "The City of Light weaves romance through every arrondissement—from the Eiffel's glow to hidden bistros.",
     href: "/travel/romantic-destinations/paris-romance-guide",
-    image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=800&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg",
     gradient: "from-violet-900/60 to-black/60",
   },
   {
@@ -36,7 +36,7 @@ const destinations = [
     country: "Indonesia",
     editorial: "Tropical serenity meets spiritual luxury in Bali's rice terraces, cliff temples, and oceanfront villas.",
     href: "/travel/romantic-destinations/bali-romance-guide",
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947422/david-edelstein-N4DbvTUDikw-unsplash_vvfckj.jpg",
     gradient: "from-emerald-900/60 to-black/60",
   },
   {
@@ -44,7 +44,7 @@ const destinations = [
     country: "Greece",
     editorial: "Whitewashed dreams against the Aegean blue—Santorini's sunsets are the world's most romantic tableau.",
     href: "/travel/romantic-destinations/santorini-romance-guide",
-    image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=800&auto=format&fit=crop",
+    image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781076409/pexels-diego-f-parra-33199-15532995_viqiq8.jpg",
     gradient: "from-orange-900/60 to-black/60",
   },
 ];

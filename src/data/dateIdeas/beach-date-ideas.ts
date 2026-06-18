@@ -7,14 +7,14 @@ export const beachDateIdeas = [
   category: "date-ideas",
 
   image:
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-2_fgcbli.webp",
 
   excerpt:
     "Discover unforgettable beach date ideas featuring romantic sunsets, seaside picnics, candlelight dinners, tropical escapes and meaningful experiences designed to bring couples closer together.",
 
   romanceScore: 10,
 
-  budget: "₹₹ - ₹₹₹₹",
+  budget: "₹₹1000 - ₹₹50000 ($20 - $1000)",
 
   duration: "2 Hours - Full Day",
 
@@ -27,12 +27,16 @@ export const beachDateIdeas = [
     "Discover the ultimate guide to beach date ideas featuring sunset walks, seaside picnics, beach bonfires, luxury resorts, tropical escapes and unforgettable romantic experiences for couples.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1600",
-    "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?q=80&w=1600",
-    "https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780940364/nicole-chen-hvarYahLAxc-unsplash_dtohlk.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780857649/azrul-aziz-DsvY9NRykRg-unsplash_ttbkjt.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780858392/quino-al-mBQIfKlvowM-unsplash_d7gfr9.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781723788/resized_pexels-asadphoto-12516844_vgouuv.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781723790/resized_pexels-josh-willink-11499-58572_yjhqdh.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781723786/resized_pexels-moralestorres98-37906888_o1rbau.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781723782/resized_pexels-asadphoto-12516845_n8awow.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722647/resized_pexels-olesia-sydorenko-1084913-11877237_f512ep.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-pavel-danilyuk-9143831_ac6mxw.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-5_xuhxpv.webp",
   ],
 
   timeline: [

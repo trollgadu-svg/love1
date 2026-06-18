@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 
 import "./globals.css";
 
@@ -45,8 +45,6 @@ export const metadata: Metadata = {
   },
   description:
     "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",
-
-  themeColor: "#ff4d8d",
 
   icons: {
     icon: "/favicon.png",
@@ -116,6 +114,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#ff4d8d",
 };
 
 export default function RootLayout({

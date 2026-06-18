@@ -282,7 +282,7 @@ export default function Hero() {
   }, [noPhase, noTimerDone]);
 
   return (
-    <section className="relative overflow-hidden bg-[#fcfcfd] min-h-screen pt-16 sm:pt-24 lg:pt-32 pb-10 sm:pb-14">
+    <section className="relative overflow-hidden bg-[#fcfcfd] min-h-screen pt-16 sm:pt-24 lg:pt-32 pb-6 sm:pb-14">
       <div className="absolute top-[-180px] left-[-160px] w-[320px] sm:w-[420px] h-[320px] sm:h-[420px] bg-pink-100/40 rounded-full blur-[120px]" />
       <div className="absolute bottom-[-180px] right-[-160px] w-[320px] sm:w-[420px] h-[320px] sm:h-[420px] bg-rose-100/40 rounded-full blur-[120px]" />
 
@@ -309,10 +309,10 @@ export default function Hero() {
               Design proposal pages, anniversary surprises, birthday wishes, countdowns and premium featured celebrations for the people who matter most.
             </p>
 
-            <div className="mt-8 flex flex-col sm:flex-row gap-4 mx-auto lg:mx-0 max-w-[400px] sm:max-w-none">
+            <div className="mt-8 flex flex-col sm:flex-row gap-4 items-center mx-auto lg:mx-0">
               <Link
                 href="/contact-us-surprise"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-full max-w-[380px] sm:max-w-none"
               >
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-white/15 flex items-center justify-center">
@@ -328,7 +328,7 @@ export default function Hero() {
 
               <Link
                 href="/share-your-story"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-full max-w-[380px] sm:max-w-none"
               >
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-pink-600">
@@ -347,7 +347,7 @@ export default function Hero() {
           {/* RIGHT IMAGE — second on mobile */}
           <div className="relative order-2 lg:order-2 mt-8 sm:mt-10 lg:mt-0">
             {/* Mobile: h-[260px] / tablet: sm:h-[340px] */}
-            <div className="lg:hidden max-w-[420px] mx-auto overflow-hidden rounded-[24px] sm:rounded-[30px]">
+            <div className="lg:hidden overflow-hidden rounded-[24px] sm:rounded-[30px]">
               <div className="relative h-[260px] sm:h-[340px] overflow-hidden rounded-[24px] sm:rounded-[30px] border border-pink-100 bg-white shadow-[0_20px_55px_rgba(255,77,141,0.16)]">
                 <Image
                   src="/proposal.png"

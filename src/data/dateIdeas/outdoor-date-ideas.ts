@@ -7,13 +7,13 @@ export const outdoorDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720414/resized_pexels-lebele-19158787_huj17b.webp",
   excerpt:
     "Discover breathtaking outdoor date ideas for couples who love adventure, nature and romance under the open sky. From hiking to sunset sailing, explore the world together.",
 
   romanceScore: 9,
 
-  budget: "₹₹",
+  budget: "₹₹1000 - ₹₹5,000 ($20 - $50)",
 
   duration: "3-8 Hours",
 
@@ -587,9 +587,16 @@ Your connection provides the romance.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1800&auto=format&fit=crop"
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722647/resized_pexels-olesia-sydorenko-1084913-11877237_f512ep.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722646/resized_pexels-summerstock-322035_jlhl0q.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722646/resized_pexels-israwmx-24246047_p9p8ib.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722646/resized_pexels-ron-lach-9652354_m3tawq.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722645/resized_pexels-vlada-karpovich-8528746_wbvxob.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722645/resized_pexels-freestockpro-9260467_ams6up.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720413/resized_pexels-olly-3973943_cqamvc.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-pavel-danilyuk-9143831_ac6mxw.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-beccacorreiaph-8487027_zjq7wn.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-5_xuhxpv.webp",
   ],
 
   tips: [

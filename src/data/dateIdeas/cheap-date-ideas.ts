@@ -7,13 +7,13 @@ export const cheapDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
   excerpt:
     "Discover creative and romantic cheap date ideas that prove love doesn't need a big budget. Affordable, memorable and absolutely enchanting experiences for couples.",
 
   romanceScore: 8.5,
 
-  budget: "₹",
+  budget: "₹100 - ₹1000 ($1 - $10)",
 
   duration: "1-4 Hours",
 
@@ -556,10 +556,23 @@ These qualities make any date unforgettable.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1529543544282-ea66976807f1?q=80&w=1800&auto=format&fit=crop"
-  ],
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-1_uewbri.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-5_xuhxpv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-3_wigdev.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932094/everton-vila-AsahNlC0VhQ-unsplash_nousiq.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-6_xts8hy.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719182/resized_pexels-vlada-karpovich-4873539_babunv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720414/resized_pexels-lebele-19158787_huj17b.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719182/resized_pexels-bertellifotografia-12802221_zvgt2o.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720411/resized_pexels-pavel-danilyuk-7234322_id8j1c.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-pavel-danilyuk-9143831_ac6mxw.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720411/resized_pexels-asyafilmco-19717358_nnsgvq.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-cottonbro-4009754_w79yj4.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-beccacorreiaph-8487027_zjq7wn.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720411/resized_pexels-roman-odintsov-5912362_abbqjo.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720413/resized_pexels-hadyanphotograph-1296664_w0fdfz.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720413/resized_pexels-olly-3973943_cqamvc.webp",  
+],
 
   tips: [
     "Focus on experience and connection rather than spending money.",

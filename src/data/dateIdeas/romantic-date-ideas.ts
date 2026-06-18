@@ -13,7 +13,7 @@ export const romanticDateIdeas = [
 
   romanceScore: 10,
 
-  budget: "₹₹ - ₹₹₹₹",
+  budget: "₹₹5000 - ₹₹45000 ($100 - $500)",
 
   duration: "2 Hours - Full Day",
 
@@ -27,12 +27,16 @@ export const romanticDateIdeas = [
 
   gallery: [
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932645/aziz-acharki-z3V1VKhWd_M-unsplash_zdc7xp.jpg",
-    "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1600",
-    "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1600",
-    "https://images.unsplash.com/photo-1494774157365-9e04c6720e47?q=80&w=1600",
-    "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1600",
-    "https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-1_uewbri.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-2_fgcbli.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-8_qwmldl.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780940364/nicole-chen-hvarYahLAxc-unsplash_dtohlk.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-5_xuhxpv.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-6_xts8hy.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-3_wigdev.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-7_iq9nk4.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933509/zan-lazarevic-WrueFKpTlQs-unsplash_wcrp03.jpg",
   ],
 
   timeline: [

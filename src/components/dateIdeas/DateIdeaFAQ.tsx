@@ -16,7 +16,7 @@ export default function DateIdeaFAQ({ faqs }: Props) {
       <div className="absolute left-0 top-0 w-80 h-80 bg-pink-200/20 blur-[150px] rounded-full" />
       <div className="absolute right-0 bottom-0 w-80 h-80 bg-rose-200/20 blur-[150px] rounded-full" />
 
-      <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header */}
         <div className="text-center mb-12 sm:mb-16">
           <span className="inline-block text-[#ff2f7b] uppercase tracking-[0.25em] text-xs font-black">

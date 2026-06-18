@@ -7,15 +7,15 @@ export const cuteDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-1_uewbri.webp",
   excerpt:
     "Discover adorable cute date ideas filled with sweet moments, playful activities and heartwarming experiences that bring smiles and create precious memories.",
 
   romanceScore: 9,
 
-  budget: "₹₹",
+  budget: "₹₹3000 - ₹₹15000 ($50 - $200)",
 
-  duration: "2-5 Hours",
+  duration: "2-12 Hours",
 
   bestTime: "Year Round",
 
@@ -530,10 +530,17 @@ When you embrace this mindset, every date becomes cute.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1529543544282-ea66976807f1?q=80&w=1800&auto=format&fit=crop"
-  ],
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719182/resized_pexels-vlada-karpovich-4873539_babunv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719182/resized_pexels-rdne-5530714_p3ufvn.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719181/resized_pexels-shvets-production-8933368_zuwjaj.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-5_xuhxpv.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-7_iq9nk4.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-4_nawxcx.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719182/resized_pexels-katerina-holmes-5911298_d1odi0.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933234/michael-fenton-0ZQ8vojHNuc-unsplash_yleymj.jpg",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116427/pexels-jill-burrow-6636027_codmuj.jpg",
+],
 
   tips: [
     "Embrace silliness and playfulness during your date.",
