@@ -9,44 +9,44 @@ interface Props {
 
 export default function DateIdeaDetailHero({ idea }: Props) {
   return (
-    <section className="relative min-h-[90vh] flex items-end overflow-hidden">
-      {/* Background Image */}
+    <section className="relative min-h-[75vh] sm:min-h-[85vh] flex items-end overflow-hidden">
       <div className="absolute inset-0">
         <Image
           src={idea.image}
           alt={idea.title}
           fill
           className="object-cover"
+          priority
         />
       </div>
 
-      {/* Overlays */}
-      <div className="absolute inset-0 bg-linear-to-t from-black via-black/50 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f] via-[#0a0a0f]/50 to-transparent" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(244, 242, 237, 0.12),transparent_40%)]" />
 
-      {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pb-12 sm:pb-16 lg:pb-24 w-full">
-        <span className="inline-block text-white/70 uppercase tracking-[0.4em] text-xs font-semibold mb-4 sm:mb-6">
-          Romantic Date Idea
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pb-10 sm:pb-16 lg:pb-24 w-full">
+        <span className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
+          <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
+          <span className="text-[8px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">
+            Romantic Date Idea
+          </span>
         </span>
 
-        <h1 className="text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-[0.95] tracking-tight mb-4 sm:mb-6">
+        <h1 className="text-white text-2xl sm:text-4xl md:text-6xl lg:text-7xl font-black leading-[0.95] tracking-tight mb-3 md:mb-6">
           {idea.title}
         </h1>
 
-        <p className="text-white/80 text-base sm:text-lg md:text-xl max-w-3xl leading-relaxed mb-8 sm:mb-10">
+        <p className="text-white/50 text-xs sm:text-base md:text-xl max-w-3xl leading-relaxed mb-6 md:mb-10">
           {idea.excerpt}
         </p>
 
-        <div className="flex flex-wrap gap-3 sm:gap-4">
-          <span className="rounded-full bg-white/10 backdrop-blur px-4 py-2 text-white text-sm sm:text-base font-semibold">
-            ❤️ {idea.romanceScore}/10
+        <div className="flex flex-wrap gap-2 sm:gap-4">
+          <span className="rounded-full border border-amber-500/10 bg-amber-500/5 px-3 py-1.5 md:px-4 md:py-2 text-white/80 text-[9px] sm:text-sm md:text-base font-semibold">
+            <span className="text-amber-400">❤️</span> {idea.romanceScore}/10
           </span>
-
-          <span className="rounded-full bg-white/10 backdrop-blur px-4 py-2 text-white text-sm sm:text-base font-semibold">
+          <span className="rounded-full border border-white/5 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 text-white/60 text-[9px] sm:text-sm md:text-base font-semibold">
             {idea.budget}
           </span>
-
-          <span className="rounded-full bg-white/10 backdrop-blur px-4 py-2 text-white text-sm sm:text-base font-semibold">
+          <span className="rounded-full border border-white/5 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 text-white/60 text-[9px] sm:text-sm md:text-base font-semibold">
             {idea.duration}
           </span>
         </div>

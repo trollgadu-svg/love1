@@ -467,7 +467,7 @@ const faqSchema = {
               ♡ Romantic Collections
             </div>
 
-            <h1 className="text-[26px]
+            <h1 className="text-[36px]
 sm:text-[60px]
 lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-black text-[#09122C] mb-8">
               Quotes For
@@ -476,7 +476,7 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
               </span>
             </h1>
 
-            <p className="text-[14px] sm:text-[22px] leading-[1.6] text-[#5b6275] max-w-7xl mx-auto font-medium">
+            <p className="text-[18px] sm:text-[22px] leading-[1.6] text-[#5b6275] max-w-7xl mx-auto font-medium">
               Discover proposal quotes, anniversary wishes, emotional heartbreak
               lines, cute relationship words and unforgettable romantic feelings.
             </p>
@@ -485,11 +485,11 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
 
           <section className="max-w-7xl mx-auto px-6 pb-20 text-center">
 
-  <h2 className="text-4xl md:text-5xl font-black text-[#09122C] mb-8">
+  <h2 className="text-2xl md:text-5xl font-black text-[#09122C] mb-8">
     Romantic Quotes For Every Relationship
   </h2>
 
-  <p className="text-lg leading-relaxed text-[#5b6275] max-w-7xl mx-auto">
+  <p className="text-16px leading-relaxed text-[#5b6275] max-w-7xl mx-auto">
     Discover thousands of romantic love quotes,
     proposal quotes, marriage quotes, anniversary wishes,
     soulmate messages, heartbreak quotes, long distance

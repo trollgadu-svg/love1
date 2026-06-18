@@ -1,3 +1,7 @@
+"use client";
+
+import { useRef, useState } from "react";
+
 const destinations = [
   {
     name: "Goa",
@@ -50,56 +54,150 @@ const destinations = [
 ];
 
 export default function DateIdeaTravel() {
+  const scrollRef = useRef<HTMLDivElement>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const handleScroll = () => {
+    if (!scrollRef.current) return;
+    const scrollLeft = scrollRef.current.scrollLeft;
+    const cardWidth = scrollRef.current.offsetWidth;
+    const idx = Math.round(scrollLeft / cardWidth);
+    if (idx !== activeIndex) setActiveIndex(Math.min(idx, destinations.length - 1));
+  };
+
+  const scrollTo = (index: number) => {
+    if (!scrollRef.current) return;
+    scrollRef.current.scrollTo({
+      left: index * scrollRef.current.offsetWidth,
+      behavior: "smooth",
+    });
+    setActiveIndex(index);
+  };
+
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-12 sm:py-16 lg:py-24">
-      <div className="text-center mb-10 sm:mb-14">
-        <span className="inline-block text-[#ff2f7b] uppercase tracking-[0.35em] text-xs font-black">
-          LoveVerse Travel
-        </span>
+    <section className="relative py-12 sm:py-16 lg:py-24 overflow-hidden">
+      <div className="absolute inset-0 bg-[#0a0a0f]" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-amber-500/[0.02] rounded-full blur-[150px]" />
 
-        <h2 className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]">
-          Romantic Destinations
-        </h2>
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div className="text-center mb-10 sm:mb-14">
+          <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
+            <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
+            <span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">
+              LoveVerse Travel
+            </span>
+          </div>
 
-        <p className="mt-4 text-[#5c4e3e] max-w-2xl mx-auto leading-7">
-          Elevate your date experience with an unforgettable getaway. Explore handpicked destinations from India and around the world.
-        </p>
-      </div>
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
+            <span className="bg-gradient-to-r from-white via-amber-100 to-amber-200 bg-clip-text text-transparent">
+              Romantic Destinations
+            </span>
+          </h2>
 
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {destinations.map((dest) => (
-          <a
-            key={dest.name}
-            href={dest.href}
-            className="group relative overflow-hidden rounded-3xl h-[400px] sm:h-[440px] block"
+          <p className="mt-3 md:mt-4 text-xs md:text-base leading-6 md:leading-7 text-white/40 max-w-2xl mx-auto">
+            Elevate your date experience with an unforgettable getaway. Explore handpicked destinations from India and around the world.
+          </p>
+        </div>
+
+        {/* Mobile: App-style swipeable carousel */}
+        <div className="md:hidden -mx-4">
+          <div
+            ref={scrollRef}
+            onScroll={handleScroll}
+            className="overflow-x-auto scrollbar-hide snap-x snap-mandatory"
           >
-            {/* Background Image */}
-            <div
-              className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-              style={{ backgroundImage: `url(${dest.image})` }}
-            />
+            <div className="flex">
+              {destinations.map((dest, idx) => (
+                <a
+                  key={dest.name}
+                  href={dest.href}
+                  className="group flex-shrink-0 w-screen snap-start relative h-[460px] overflow-hidden"
+                >
+                  {/* Full screen image */}
+                  <div
+                    className="absolute inset-0 bg-cover bg-center transition-all duration-700 group-hover:scale-110"
+                    style={{ backgroundImage: `url(${dest.image})` }}
+                  />
 
-            {/* Gradient Overlay */}
-            <div className={`absolute inset-0 bg-gradient-to-t ${dest.gradient} transition-opacity duration-300`} />
+                  {/* Gradient overlay */}
+                  <div className={`absolute inset-0 bg-gradient-to-t ${dest.gradient}`} />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
-            {/* Content */}
-            <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
-              <p className="text-white/60 text-xs uppercase tracking-[0.3em] mb-2">
-                {dest.country}
-              </p>
-              <h3 className="text-white text-2xl sm:text-3xl font-bold mb-2">
-                {dest.name}
-              </h3>
-              <p className="text-white/80 text-sm leading-6 mb-4 max-w-xs">
-                {dest.editorial}
-              </p>
-              <span className="inline-flex items-center gap-2 text-white font-semibold text-sm uppercase tracking-[0.2em] group-hover:gap-3 transition-all">
-                Explore Guide
-                <span aria-hidden="true">→</span>
-              </span>
+                  {/* Content */}
+                  <div className="absolute bottom-0 left-0 right-0 p-6 pb-10">
+                    <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/10 backdrop-blur-xl px-3 py-1 mb-3">
+                      <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
+                      <span className="text-[8px] uppercase tracking-[0.3em] text-white/70">
+                        {dest.country}
+                      </span>
+                    </div>
+                    <h3 className="text-white text-2xl font-black tracking-tight mb-2">
+                      {dest.name}
+                    </h3>
+                    <p className="text-white/60 text-sm leading-6 max-w-sm line-clamp-2">
+                      {dest.editorial}
+                    </p>
+                    <span className="inline-flex items-center gap-2 text-amber-400 font-bold text-xs uppercase tracking-[0.2em] mt-4 group-hover:gap-3 transition-all">
+                      Explore Guide <span className="text-lg">→</span>
+                    </span>
+                  </div>
+
+                  {/* Destination number */}
+                  <div className="absolute top-6 right-6 text-6xl font-black text-white/5 select-none">
+                    {String(idx + 1).padStart(2, "0")}
+                  </div>
+                </a>
+              ))}
             </div>
-          </a>
-        ))}
+          </div>
+
+          {/* Pagination dots */}
+          <div className="flex items-center justify-center gap-2 mt-5">
+            {destinations.map((_, idx) => (
+              <button
+                key={idx}
+                onClick={() => scrollTo(idx)}
+                className={`rounded-full transition-all duration-300 ${
+                  idx === activeIndex
+                    ? "w-8 h-2 bg-gradient-to-r from-amber-400 to-rose-400"
+                    : "w-2 h-2 bg-white/20 hover:bg-white/30"
+                }`}
+              />
+            ))}
+          </div>
+        </div>
+
+        {/* Desktop: Grid */}
+        <div className="hidden md:grid gap-5 md:gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {destinations.map((dest) => (
+            <a
+              key={dest.name}
+              href={dest.href}
+              className="group relative overflow-hidden rounded-2xl md:rounded-3xl h-[380px] sm:h-[420px] block"
+            >
+              <div
+                className="absolute inset-0 bg-cover bg-center transition-all duration-700 group-hover:scale-110"
+                style={{ backgroundImage: `url(${dest.image})` }}
+              />
+              <div className={`absolute inset-0 bg-gradient-to-t ${dest.gradient} transition-opacity duration-300`} />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
+                <p className="text-white/40 text-[9px] md:text-xs uppercase tracking-[0.3em] mb-2">
+                  {dest.country}
+                </p>
+                <h3 className="text-white text-xl sm:text-2xl md:text-3xl font-bold mb-2">
+                  {dest.name}
+                </h3>
+                <p className="text-white/60 text-xs md:text-sm leading-6 mb-4 max-w-xs line-clamp-2">
+                  {dest.editorial}
+                </p>
+                <span className="inline-flex items-center gap-2 text-amber-400 font-bold text-[10px] md:text-xs uppercase tracking-[0.2em] group-hover:gap-3 transition-all">
+                  Explore Guide <span className="text-lg">→</span>
+                </span>
+              </div>
+            </a>
+          ))}
+        </div>
       </div>
     </section>
   );

@@ -15,8 +15,8 @@ export default function DateIdeaStoryIntro({ idea }: Props) {
   return (
     <section className="relative py-12 sm:py-16 lg:py-28 overflow-hidden">
       {/* Ambient glow */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-amber-400/5 rounded-full blur-[150px]" />
-      <div className="absolute bottom-0 left-0 w-80 h-80 bg-rose-400/5 rounded-full blur-[120px]" />
+      <div className="absolute top-0 right-0 w-96 h-96 bg-amber-400/10 rounded-full blur-[150px]" />
+      <div className="absolute bottom-0 left-0 w-80 h-80 bg-rose-400/10 rounded-full blur-[120px]" />
 
       <div className="max-w-7xl mx-auto px-5 md:px-6 lg:px-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
@@ -30,7 +30,7 @@ export default function DateIdeaStoryIntro({ idea }: Props) {
               </span>
             </div>
 
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black leading-[1.1] tracking-tight mb-4 md:mb-6 text-slate-900">
+            <h2 className="text-xl sm:text-2xl md:text-4xl lg:text-5xl font-black leading-[1.1] tracking-tight mb-4 md:mb-6 text-slate-900">
               {firstParagraph}
             </h2>
 
@@ -44,8 +44,8 @@ export default function DateIdeaStoryIntro({ idea }: Props) {
 
             {/* Decorative divider */}
             <div className="mt-6 md:mt-10 flex items-center gap-3">
-              <div className="h-px w-8 md:w-12 bg-gradient-to-r from-amber-400/40 to-transparent" />
-              <span className="text-[8px] md:text-[10px] uppercase tracking-[0.4em] text-amber-500/50 font-medium">
+              <div className="h-px w-6 md:w-12 bg-gradient-to-r from-amber-400/40 to-transparent" />
+              <span className="text-[7px] md:text-[10px] uppercase tracking-[0.4em] text-amber-500/50 font-medium">
                 LoveVerse Curated
               </span>
             </div>
@@ -61,7 +61,7 @@ export default function DateIdeaStoryIntro({ idea }: Props) {
               const gallery = idea.gallery ?? [];
               const storyImage = gallery.find((g) => g && g !== idea.image) ?? gallery[0] ?? idea.image;
               return (
-                <div className="relative w-full min-h-[280px] sm:min-h-[320px] md:min-h-[400px] lg:min-h-[480px] overflow-hidden rounded-2xl md:rounded-3xl shadow-[0_40px_100px_-20px_rgba(0,0,0,0.08)]">
+                <div className="relative w-full min-h-[220px] sm:min-h-[280px] md:min-h-[400px] lg:min-h-[480px] overflow-hidden rounded-2xl md:rounded-3xl shadow-[0_40px_100px_-20px_rgba(0,0,0,0.08)]">
                   <Image
                     src={storyImage}
                     alt={idea.title}
@@ -71,15 +71,15 @@ export default function DateIdeaStoryIntro({ idea }: Props) {
                   {/* Gradient overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
                   {/* Top-right accent */}
-                  <div className="absolute top-3 right-3 md:top-4 md:right-4 px-2.5 py-1 md:px-3 md:py-1.5 rounded-full bg-white/80 backdrop-blur-xl border border-white/20 shadow-sm">
-                    <span className="text-[7px] md:text-[10px] uppercase tracking-[0.2em] text-amber-700 font-bold">Curated</span>
+                  <div className="absolute top-3 right-3 md:top-4 md:right-4 px-2 py-1 md:px-3 md:py-1.5 rounded-full bg-white/80 backdrop-blur-xl border border-white/20 shadow-sm">
+                    <span className="text-[6px] md:text-[10px] uppercase tracking-[0.2em] text-amber-700 font-bold">Curated</span>
                   </div>
                 </div>
               );
             })()}
 
             {/* Bottom decorative corner */}
-            <div className="absolute -bottom-3 -left-3 md:-bottom-5 md:-left-5 w-16 h-16 md:w-24 md:h-24 border border-amber-200/30 rounded-2xl md:rounded-3xl -z-10" />
+            <div className="absolute -bottom-3 -left-3 md:-bottom-5 md:-left-5 w-12 h-12 md:w-24 md:h-24 border border-amber-200/30 rounded-2xl md:rounded-3xl -z-10" />
           </div>
         </div>
       </div>

@@ -108,8 +108,8 @@ export default function DateIdeasGrid() {
 
               {/* Bottom Content */}
               <div className="absolute bottom-0 left-0 right-0 p-4 md:p-8 lg:p-10 z-10">
-                <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold tracking-tight leading-[1.1]">{featured.title}</h3>
-                <p className="mt-2 md:mt-3 max-w-7xl text-xs md:text-sm lg:text-base leading-relaxed text-white/50 line-clamp-2">{featured.excerpt}</p>
+              <h3 className="text-lg sm:text-xl md:text-2xl lg:text-4xl font-extrabold tracking-tight leading-[1.1]">{featured.title}</h3>
+                <p className="mt-1 md:mt-3 max-w-7xl text-[10px] sm:text-xs md:text-sm lg:text-base leading-relaxed text-white/50 line-clamp-1 sm:line-clamp-2">{featured.excerpt}</p>
                 <div className="mt-2 md:mt-4 flex flex-wrap items-center gap-2 md:gap-4 text-[8px] md:text-xs uppercase tracking-[0.15em] text-white/40">
                   {featured.duration && (
                     <span className="flex items-center gap-1 md:gap-1.5">

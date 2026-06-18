@@ -19,30 +19,40 @@ const perfectForIcons: Record<string, string> = {
 
 export default function DateIdeaPerfectFor({ items }: Props) {
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-12 sm:py-16 lg:py-20">
-      <div className="text-center mb-10 sm:mb-14">
-        <span className="inline-block text-[#ff2f7b] uppercase tracking-[0.35em] text-xs font-black">
-          Curated For You
-        </span>
-        <h2 className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]">
-          Perfect For
-        </h2>
-      </div>
+    <section className="relative py-12 sm:py-16 lg:py-24 overflow-hidden">
+      <div className="absolute inset-0 bg-[#0a0a0f]" />
+      <div className="absolute bottom-0 right-0 w-80 h-80 bg-rose-500/[0.03] rounded-full blur-[150px]" />
 
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-        {items.map((item) => (
-          <div
-            key={item}
-            className="group bg-[#fffdf9] border border-[#e7dfd3] rounded-2xl p-5 text-center transition-all duration-300 hover:border-[#ff2f7b]/30 hover:shadow-lg hover:-translate-y-1"
-          >
-            <div className="text-3xl mb-3">
-              {perfectForIcons[item] || "❤️"}
-            </div>
-            <span className="text-sm font-semibold text-[#5c4e3e] group-hover:text-[#09122C] transition-colors">
-              {item}
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div className="text-center mb-10 sm:mb-14">
+          <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
+            <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
+            <span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">
+              Curated For You
             </span>
           </div>
-        ))}
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
+            <span className="bg-gradient-to-r from-white via-amber-100 to-amber-200 bg-clip-text text-transparent">
+              Perfect For
+            </span>
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 md:gap-4">
+          {items.map((item) => (
+            <div
+              key={item}
+              className="group rounded-2xl border border-white/5 bg-white/[0.02] p-5 text-center transition-all duration-500 hover:border-amber-500/20 hover:bg-white/[0.04] hover:-translate-y-1"
+            >
+              <div className="text-3xl mb-3">
+                {perfectForIcons[item] || "❤️"}
+              </div>
+              <span className="text-xs md:text-sm font-semibold text-white/50 group-hover:text-white/80 transition-colors">
+                {item}
+              </span>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

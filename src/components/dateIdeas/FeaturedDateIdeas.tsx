@@ -29,41 +29,57 @@ const featuredIdeas = [
 
 export default function FeaturedDateIdeas() {
   return (
-    <section className="mx-auto max-w-7xl px-6 py-24">
-      <div className="mb-10 text-center">
-        <p className="text-sm uppercase tracking-[0.35em] text-amber-300">Featured Date Ideas</p>
-        <h2 className="mt-4 text-4xl font-black text-slate-950 sm:text-5xl">A luxe showcase for unforgettable evenings.</h2>
-      </div>
+    <section className="relative py-12 sm:py-16 lg:py-24 overflow-hidden">
+      <div className="absolute inset-0 bg-[#0a0a0f]" />
+      <div className="absolute top-0 right-0 w-96 h-96 bg-amber-500/[0.03] rounded-full blur-[150px]" />
 
-      <div className="grid gap-6 lg:grid-cols-[1.7fr_1fr]">
-        <div className="relative overflow-hidden rounded-[40px] border border-white/10 bg-slate-950 shadow-[0_40px_120px_rgba(15,23,42,0.25)]">
-          <div className="relative w-full h-full min-h-[420px] overflow-hidden">
-            <Image src={featuredIdeas[0].image} alt={featuredIdeas[0].title} fill sizes="(max-width: 1024px) 100vw, 63vw" className="object-cover" />
+      <div className="relative max-w-7xl mx-auto px-5 md:px-6 lg:px-10">
+        <div className="mb-10 md:mb-14 text-center">
+          <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
+            <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
+            <span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">
+              Featured Date Ideas
+            </span>
           </div>
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/25 to-transparent" />
-          <div className="absolute bottom-0 left-0 right-0 p-10">
-            <span className="inline-flex rounded-full border border-white/15 bg-white/10 px-4 py-2 text-xs uppercase tracking-[0.35em] text-white/80 backdrop-blur-sm">{featuredIdeas[0].label}</span>
-            <h2 className="mt-6 text-4xl font-black text-white sm:text-5xl">{featuredIdeas[0].title}</h2>
-            <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-200 sm:text-base">{featuredIdeas[0].description}</p>
-          </div>
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]">
+            <span className="bg-gradient-to-r from-white via-amber-100 to-amber-200 bg-clip-text text-transparent">
+              A luxe showcase for unforgettable evenings.
+            </span>
+          </h2>
         </div>
 
-        <div className="grid gap-6">
-          {featuredIdeas.slice(1).map((idea) => (
-            <article key={idea.title} className="overflow-hidden rounded-[32px] border border-white/10 bg-white/5 shadow-[0_30px_70px_rgba(15,23,42,0.12)] transition hover:-translate-y-1 hover:bg-white/10">
-              <div className="relative overflow-hidden">
-                <div className="relative w-full h-44 overflow-hidden">
-                  <Image src={idea.image} alt={idea.title} fill sizes="(max-width: 1024px) 100vw, 37vw" className="object-cover" />
+        <div className="grid gap-6 lg:grid-cols-[1.7fr_1fr]">
+          {/* Main Feature */}
+          <div className="relative overflow-hidden rounded-2xl md:rounded-[40px] border border-white/5 bg-white/[0.02]">
+            <div className="relative w-full h-full min-h-[420px] overflow-hidden">
+              <Image src={featuredIdeas[0].image} alt={featuredIdeas[0].title} fill sizes="(max-width: 1024px) 100vw, 63vw" className="object-cover transition-all duration-700 hover:scale-105" />
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/95 via-[#0a0a0f]/25 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 p-6 md:p-10">
+              <span className="inline-flex rounded-full border border-amber-500/10 bg-amber-500/5 px-3 py-1.5 text-[9px] md:text-xs uppercase tracking-[0.2em] text-amber-400">{featuredIdeas[0].label}</span>
+              <h2 className="mt-4 md:mt-6 text-2xl md:text-4xl lg:text-5xl font-black text-white leading-[1.1]">{featuredIdeas[0].title}</h2>
+              <p className="mt-3 md:mt-4 max-w-2xl text-sm md:text-base leading-7 text-white/50">{featuredIdeas[0].description}</p>
+            </div>
+          </div>
+
+          {/* Side Cards */}
+          <div className="grid gap-6">
+            {featuredIdeas.slice(1).map((idea) => (
+              <article key={idea.title} className="group relative overflow-hidden rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] transition-all duration-500 hover:border-amber-500/20 hover:bg-white/[0.04] hover:-translate-y-1">
+                <div className="relative overflow-hidden">
+                  <div className="relative w-full h-44 overflow-hidden">
+                    <Image src={idea.image} alt={idea.title} fill sizes="(max-width: 1024px) 100vw, 37vw" className="object-cover transition-all duration-700 group-hover:scale-105" />
+                  </div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/80 via-transparent to-transparent" />
+                  <span className="absolute left-3 md:left-4 top-3 md:top-4 inline-flex rounded-full border border-amber-500/10 bg-amber-500/5 px-2.5 py-1 text-[8px] md:text-[10px] uppercase tracking-[0.2em] text-amber-400">{idea.label}</span>
                 </div>
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
-                <span className="absolute left-4 top-4 inline-flex rounded-full bg-amber-300/90 px-3 py-1 text-[11px] uppercase tracking-[0.35em] text-slate-950">{idea.label}</span>
-              </div>
-              <div className="p-6">
-                <h3 className="text-2xl font-semibold text-slate-950">{idea.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-600">{idea.description}</p>
-              </div>
-            </article>
-          ))}
+                <div className="p-5 md:p-6">
+                  <h3 className="text-lg md:text-xl font-bold text-white/80 group-hover:text-white transition-colors">{idea.title}</h3>
+                  <p className="mt-2 text-xs md:text-sm leading-6 text-white/40">{idea.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
     </section>
