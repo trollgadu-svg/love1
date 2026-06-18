@@ -290,7 +290,7 @@ export default function Hero() {
         <div className="grid lg:grid-cols-[0.88fr_1fr] gap-4 sm:gap-8 lg:gap-12 items-center lg:items-start">
           {/* LEFT CONTENT — first on mobile */}
           <div className="order-1 lg:order-1 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-pink-100 shadow-sm mx-auto lg:mx-0">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-pink-100 shadow-sm mx-auto lg:mx-0 mb-2">
               <Heart size={12} className="fill-pink-500 text-pink-500" />
               <span className="text-sm font-semibold text-pink-600">
                 Romantic Experiences Platform
@@ -298,7 +298,7 @@ export default function Hero() {
             </div>
 
             <h1
-              className="mt-6 mx-auto w-full max-w-[300px] sm:max-w-[520px] lg:max-w-none text-center lg:text-left text-[#0F172A] font-black leading-[1] tracking-[-0.03em] text-[28px] sm:text-[48px] lg:text-[68px] xl:text-[76px]"
+              className="mt-4 mx-auto max-w-[260px] sm:max-w-[480px] lg:max-w-none text-center lg:text-left text-[#0F172A] font-black leading-[0.95] tracking-[-0.04em] text-[26px] sm:text-[48px] lg:text-[68px]"
             >
               Create Proposal Pages,
               <br />
@@ -308,7 +308,7 @@ export default function Hero() {
             </h1>
 
             <p
-              className="mt-5 text-[#475569] text-[15px] sm:text-[16px] lg:text-[17px] leading-[1.7] max-w-[300px] sm:max-w-[540px] mx-auto lg:mx-0"
+              className="mt-5 mx-auto max-w-[340px] text-center lg:text-left text-[#475569] text-[17px] leading-[1.8]"
             >
               Design proposal pages, anniversary surprises, birthday wishes, countdowns and premium featured celebrations for the people who matter most.
             </p>
@@ -318,15 +318,15 @@ export default function Hero() {
             >
               <Link
                 href="/contact-us-surprise"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-full max-w-[320px] lg:max-w-[280px] mx-auto lg:mx-0 flex-shrink-0"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-full max-w-[340px] lg:max-w-[360px] mx-auto lg:mx-0 flex-shrink-0"
               >
-                <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-white/15 flex items-center justify-center">
+                <div className="flex items-center gap-4 w-full min-w-0">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-white/15 flex items-center justify-center flex-shrink-0">
                     <Wand2 size={18} className="sm:w-5 sm:h-5" />
                   </div>
-                  <div>
-                    <p className="text-base sm:text-lg font-bold">Create a Surprise</p>
-                    <p className="text-xs sm:text-sm text-white/80">Design a personalized surprise for your loved one</p>
+                  <div className="flex-1 min-w-0">
+                    <p className="text-base sm:text-lg font-bold leading-tight">Create a Surprise</p>
+                    <p className="text-xs sm:text-sm text-white/80 leading-relaxed line-clamp-2">Design a personalized surprise for your loved one</p>
                   </div>
                 </div>
                 <ChevronRight size={18} className="sm:w-5 sm:h-5" />
@@ -334,15 +334,15 @@ export default function Hero() {
 
               <Link
                 href="/share-your-story"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-full max-w-[320px] lg:max-w-[280px] mx-auto lg:mx-0 flex-shrink-0"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-full max-w-[340px] lg:max-w-[360px] mx-auto lg:mx-0 flex-shrink-0"
               >
-                <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-pink-600">
+                <div className="flex items-center gap-4 w-full min-w-0">
+                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-pink-600 flex-shrink-0">
                     <Sparkles size={18} className="sm:w-5 sm:h-5" />
                   </div>
-                  <div>
-                    <p className="text-base sm:text-lg font-bold text-[#0F172A]">Feature Your Celebration</p>
-                    <p className="text-xs sm:text-sm text-[#64748B]">Share your love story and get featured on our platform</p>
+                  <div className="flex-1 min-w-0">
+                    <p className="text-base sm:text-lg font-bold leading-tight text-[#0F172A]">Feature Your Celebration</p>
+                    <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed line-clamp-2">Share your love story and get featured on our platform</p>
                   </div>
                 </div>
                 <ChevronRight size={18} className="sm:w-5 sm:h-5 text-[#94A3B8]" />
