@@ -64,26 +64,30 @@ export default function ContactSurprisePage() {
       <section className="relative px-4 sm:px-6 lg:px-10 pt-20 pb-24">
         <div className="max-w-[1600px] mx-auto">
           <div className="grid gap-16 lg:grid-cols-2 lg:items-center">
-            <div className="max-w-2xl">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-pink-100 text-pink-600 text-[11px] sm:text-xs font-black tracking-[0.2em] uppercase shadow-sm mb-8">
+            <div className="max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-pink-100 text-pink-600 text-[11px] sm:text-xs font-black tracking-[0.2em] uppercase shadow-sm mb-8 mx-auto lg:mx-0">
                 <Sparkles className="w-4 h-4" />
                 Featured On LoveVerse
               </div>
 
-              <h1 className="text-[42px] sm:text-[56px] md:text-[72px] lg:text-[92px] xl:text-[108px] leading-[1.02] sm:leading-[0.96] tracking-[-2px] font-black text-[#09122C] mb-8">
+              <h1
+                className="mx-auto max-w-[340px] sm:max-w-[600px] lg:max-w-none text-center lg:text-left text-[40px] sm:text-[56px] md:text-[72px] lg:text-[92px] xl:text-[108px] leading-[0.95] tracking-[-2px] font-black text-[#09122C] mb-8"
+              >
                 Surprise
                 <span className="block bg-gradient-to-r from-pink-500 to-rose-500 bg-clip-text text-transparent">
                   Someone Beautifully
                 </span>
               </h1>
 
-              <p className="text-[#5d6472] text-base sm:text-lg md:text-xl leading-8 max-w-xl font-medium mb-10">
+              <p
+                className="mx-auto lg:mx-0 max-w-[360px] sm:max-w-xl text-center lg:text-left text-[#5d6472] text-base sm:text-lg md:text-xl leading-8 font-medium mb-10"
+              >
                 Send your romantic wishes, birthday messages, anniversary stories, or proposal ideas — LoveVerse will transform them into a luxury cinematic experience crafted to delight and inspire.
               </p>
 
-              <div className="space-y-4 mb-10">
+              <div className="space-y-4 mb-10 max-w-[420px] mx-auto lg:mx-0">
                 {steps.map((step, index) => (
-                  <div key={index} className="flex items-start gap-4">
+                  <div key={index} className="flex items-start gap-4 justify-start text-left">
                     <div className="mt-1 flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-r from-pink-500 to-rose-500 shadow-lg shrink-0">
                       <Check className="w-5 h-5 text-white" />
                     </div>
@@ -94,10 +98,12 @@ export default function ContactSurprisePage() {
                 ))}
               </div>
 
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+              <div
+                className="flex flex-col gap-4 items-center sm:flex-row sm:justify-center lg:justify-start"
+              >
                 <a
-                  href="mailto:loveverse@gmail.com"
-                  className="group inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 h-[64px] rounded-full bg-gradient-to-r from-pink-500 via-rose-500 to-pink-500 text-white font-black tracking-[0.12em] uppercase shadow-[0_25px_80px_rgba(255,105,180,0.28)] hover:scale-[1.03] transition-all duration-300"
+                  href="mailto:loveverse.support@gmail.com"
+                  className="group inline-flex w-full max-w-[340px] sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 h-[64px] rounded-full bg-gradient-to-r from-pink-500 via-rose-500 to-pink-500 text-white font-black tracking-[0.12em] uppercase shadow-[0_25px_80px_rgba(255,105,180,0.28)] hover:scale-[1.03] transition-all duration-300"
                 >
                   <Mail className="w-5 h-5" />
                   Contact Through Email
@@ -105,10 +111,10 @@ export default function ContactSurprisePage() {
                 </a>
 
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/loveverseofficial_/"
                   target="_blank"
                   rel="noreferrer"
-                  className="group inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 h-[64px] rounded-full border border-pink-100 bg-white text-[#09122C] font-black tracking-[0.12em] uppercase hover:bg-pink-50 transition-all duration-300 shadow-sm"
+                  className="group inline-flex w-full max-w-[340px] sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 h-[64px] rounded-full border border-pink-100 bg-white text-[#09122C] font-black tracking-[0.12em] uppercase hover:bg-pink-50 transition-all duration-300 shadow-sm"
                 >
                   <FaInstagram className="w-5 h-5" />
                   Instagram DM

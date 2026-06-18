@@ -287,9 +287,9 @@ export default function Hero() {
       <div className="absolute bottom-[-180px] right-[-160px] w-[320px] sm:w-[420px] h-[320px] sm:h-[420px] bg-rose-100/40 rounded-full blur-[120px]" />
 
       <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-[0.88fr_1fr] gap-4 sm:gap-8 lg:gap-12 items-center lg:items-start">
+        <div className="grid lg:grid-cols-[minmax(0,560px)_1fr] gap-8 lg:gap-12 items-center lg:items-start">
           {/* LEFT CONTENT — first on mobile */}
-          <div className="order-1 lg:order-1 text-center lg:text-left">
+          <div className="order-1 lg:order-1 text-center lg:text-left max-w-[560px]">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-pink-100 shadow-sm mx-auto lg:mx-0 mb-2">
               <Heart size={12} className="fill-pink-500 text-pink-500" />
               <span className="text-sm font-semibold text-pink-600">
@@ -298,27 +298,31 @@ export default function Hero() {
             </div>
 
             <h1
-              className="mt-4 mx-auto max-w-[260px] sm:max-w-[480px] lg:max-w-none text-center lg:text-left text-[#0F172A] font-black leading-[0.95] tracking-[-0.04em] text-[26px] sm:text-[48px] lg:text-[68px]"
+              className="mt-4 mx-auto max-w-[320px] sm:max-w-[520px] lg:max-w-none text-center lg:text-left font-black leading-[0.9] tracking-[-0.04em] text-[clamp(2.5rem,9vw,4rem)] text-[#0F172A]"
             >
               Create Proposal Pages,
               <br />
               <span className="bg-gradient-to-r from-[#ff2670] via-[#ff4d8d] to-[#ff6aa2] bg-clip-text text-transparent">
-                Love Surprises & Featured Celebrations
+                Love Surprises &
+              </span>
+              <br />
+              <span className="bg-gradient-to-r from-[#ff2670] via-[#ff4d8d] to-[#ff6aa2] bg-clip-text text-transparent">
+                Featured Celebrations
               </span>
             </h1>
 
             <p
-              className="mt-5 mx-auto max-w-[340px] text-center lg:text-left text-[#475569] text-[17px] leading-[1.8]"
+              className="mt-5 mx-auto max-w-[350px] px-2 text-center lg:text-left text-[#475569] text-[16px] leading-[1.8]"
             >
               Design proposal pages, anniversary surprises, birthday wishes, countdowns and premium featured celebrations for the people who matter most.
             </p>
 
             <div
-              className="mt-8 flex flex-col lg:flex-row gap-4 items-center lg:items-stretch justify-center lg:justify-start w-full"
+              className="mt-8 flex flex-col lg:flex-row gap-4 w-full"
             >
               <Link
                 href="/contact-us-surprise"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-full max-w-[340px] lg:max-w-[360px] mx-auto lg:mx-0 flex-shrink-0"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-full max-w-[340px] lg:w-[270px] lg:max-w-[270px] mx-auto lg:mx-0 flex-shrink-0"
               >
                 <div className="flex items-center gap-4 w-full min-w-0">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-white/15 flex items-center justify-center flex-shrink-0">
@@ -334,7 +338,7 @@ export default function Hero() {
 
               <Link
                 href="/share-your-story"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-full max-w-[340px] lg:max-w-[360px] mx-auto lg:mx-0 flex-shrink-0"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-full max-w-[340px] lg:w-[270px] lg:max-w-[270px] mx-auto lg:mx-0 flex-shrink-0"
               >
                 <div className="flex items-center gap-4 w-full min-w-0">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-pink-600 flex-shrink-0">

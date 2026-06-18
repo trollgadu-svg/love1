@@ -26,16 +26,10 @@ export default function HomePage() {
         <LoveSidebar />
 
         <Hero />
-        <SectionDivider />
-
         <FeaturedCelebrationsSection />
-        <SectionDivider />
 
         <HomeSurprises />
         <SurpriseMomentsSection />
-
-         <RelationshipToolsSection />
-        <SectionDivider />
 
        <LoveStoriesSection/>
        <SectionDivider />
@@ -52,8 +46,11 @@ export default function HomePage() {
         <ProposalIdeasHomeSection />
         <SectionDivider />
 
-        <QuotesPreviewSection/>
+        
+         <RelationshipToolsSection />
         <SectionDivider />
+
+        <QuotesPreviewSection/>
 
         <FinalCTASection />
         <SectionDivider />

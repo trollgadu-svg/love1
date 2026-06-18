@@ -1,5 +1,3 @@
-// src/components/home/QuotesPreviewSection.tsx
-
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -89,9 +87,9 @@ count: "700+ Quotes",
 
 export default function QuotesPreviewSection() {
   return (
-    <section className="relative overflow-hidden mt-10 sm:mt-24 lg:mt-32 py-12 sm:py-24 lg:py-32 bg-[linear-gradient(180deg,#fff7fa_0%,#fffdfd_50%,#fff7fa_100%)]">
+    <section className="relative overflow-hidden mt-10 sm:mt-24 lg:mt-32 py-12 sm:py-24 lg:py-32 bg-white">
 
-      {/* BACKGROUND */}
+      {/* BACKGROUND GLOWS */}
       
       <div className="absolute top-0 left-[-120px] h-[400px] w-[400px] rounded-full bg-pink-200/20 blur-[120px]" />
       <div className="absolute bottom-0 right-[-120px] h-[400px] w-[400px] rounded-full bg-rose-200/20 blur-[120px]" />
@@ -101,17 +99,16 @@ export default function QuotesPreviewSection() {
         {/* HEADER */}
         <div className="text-center max-w-[1200px] mx-auto">
 
-          <div className="inline-flex items-center gap-2 px-3 sm:px-5 py-1.5 sm:py-3 rounded-full bg-white border border-pink-100 shadow-sm text-pink-600 text-[9px] sm:text-xs font-black tracking-[0.18em] uppercase">
-
+          <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] text-[#D16D8A] text-[9px] sm:text-xs uppercase tracking-[0.3em]">
+            <Sparkles className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
             Romantic Quote Collections
-
           </div>
 
           <h2 className="mt-4 text-[22px] sm:text-[48px] lg:text-[64px] xl:text-[76px] leading-[0.95] sm:leading-[0.92] tracking-[-0.04em] sm:tracking-[-0.05em] font-black text-[#09122C]">
 
             Beautiful Words
 
-            <span className="block bg-gradient-to-r from-pink-500 via-rose-500 to-pink-600 bg-clip-text text-transparent">
+            <span className="block bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">
               For Every Feeling
             </span>
 
@@ -135,7 +132,7 @@ text-center
 
           <Link
             href="/quotes"
-            className="mt-5 sm:mt-10 mx-auto inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-full bg-[#09122C] px-5 sm:px-8 py-3 sm:py-5 text-white text-[11px] sm:text-base font-black tracking-[0.08em] uppercase shadow-[0_16px_40px_rgba(9,18,44,0.18)] transition-all duration-500 hover:bg-pink-600"
+            className="mt-5 sm:mt-10 mx-auto inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-full bg-[#09122C] px-5 sm:px-8 py-3 sm:py-5 text-white text-[11px] sm:text-base font-medium tracking-[0.08em] uppercase shadow-[0_16px_40px_rgba(9,18,44,0.18)] transition-all duration-500 hover:scale-105"
           >
             Explore All Quotes
 
@@ -169,39 +166,25 @@ lg:grid-cols-3 gap-2 sm:gap-4">
     <Link
       key={category.title}
       href={category.href}
-     className={`
+     className="
 group
-rounded-[16px] sm:rounded-[24px]
+rounded-[20px] sm:rounded-[32px]
 border
-border-pink-100
-p-3 sm:p-5
-min-h-[90px] sm:min-h-[170px]
+border-[#F0E6E9]
+bg-[#FAF8F7]
+p-4 sm:p-6
 shadow-sm
 transition-all
 duration-500
 hover:-translate-y-1
 hover:shadow-xl
-
-${
-  category.title === "Emotional Love"
-    ? "bg-gradient-to-br from-rose-50 to-pink-50"
-    : category.title === "Romantic Love"
-    ? "bg-gradient-to-br from-fuchsia-50 to-rose-50"
-    : category.title === "Long Distance"
-    ? "bg-gradient-to-br from-violet-50 to-indigo-50"
-    : category.title === "Morning Romance"
-    ? "bg-gradient-to-br from-orange-50 to-yellow-50"
-    : category.title === "Proposal Quotes"
-    ? "bg-gradient-to-br from-pink-50 to-rose-50"
-    : "bg-gradient-to-br from-purple-50 to-pink-50"
-}
-`}
+"
     >
-      <div className="w-7 h-7 sm:w-12 sm:h-12 rounded-lg sm:rounded-2xl bg-pink-50 flex items-center justify-center">
-        <Icon className="w-3.5 h-3.5 sm:w-6 sm:h-6 text-pink-600" />
+      <div className="w-7 h-7 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-white flex items-center justify-center">
+        <Icon className="w-3.5 h-3.5 sm:w-6 sm:h-6 text-[#D16D8A]" />
       </div>
 
-      <h4 className="mt-1.5 sm:mt-3 text-[#09122C] text-[11px] sm:text-lg font-black">
+      <h4 className="mt-2 sm:mt-4 text-[#09122C] text-[11px] sm:text-lg font-black">
         {category.title}
       </h4>
 
@@ -209,7 +192,7 @@ ${
         {category.count}
       </p>
 
-      <div className="mt-1 sm:mt-2 flex items-center gap-1 text-pink-600 font-bold text-[8px] sm:text-sm">
+      <div className="mt-2 sm:mt-4 flex items-center gap-1 text-[#09122C] font-bold text-[8px] sm:text-sm">
         Explore
         <ArrowRight className="w-2 h-2 sm:w-4 sm:h-4" />
       </div>
@@ -259,47 +242,41 @@ lg:grid-cols-3 gap-3 sm:gap-5">
   <Link
     key={item.title}
     href={item.href}
-    className={`
-rounded-[16px] sm:rounded-[24px]
+    className="
+group
+rounded-[20px] sm:rounded-[32px]
 border
-border-pink-100
-p-4 sm:p-6 lg:p-8
-shadow-[0_10px_30px_rgba(236,72,153,0.08)]
+border-[#F0E6E9]
+bg-[#FAF8F7]
+p-6 sm:p-8
+shadow-sm
 transition-all
 duration-500
 hover:-translate-y-1
 hover:shadow-xl
-
-${
-  index === 0
-    ? "bg-gradient-to-br from-rose-50 via-pink-50 to-white"
-    : index === 1
-    ? "bg-gradient-to-br from-orange-50 via-amber-50 to-white"
-    : "bg-gradient-to-br from-violet-50 via-indigo-50 to-white"
-}
-`}
+"
   >
     {
   index === 0 ? (
-    <Heart className="w-6 h-6 sm:w-10 sm:h-10 text-pink-500 mb-2 sm:mb-4" />
+    <Heart className="w-6 h-6 sm:w-10 sm:h-10 text-[#D16D8A] mb-2 sm:mb-4" />
   ) : index === 1 ? (
-    <Sunrise className="w-6 h-6 sm:w-10 sm:h-10 text-orange-500 mb-2 sm:mb-4" />
+    <Sunrise className="w-6 h-6 sm:w-10 sm:h-10 text-[#D16D8A] mb-2 sm:mb-4" />
   ) : (
-    <Plane className="w-6 h-6 sm:w-10 sm:h-10 text-violet-500 mb-2 sm:mb-4" />
+    <Plane className="w-6 h-6 sm:w-10 sm:h-10 text-[#D16D8A] mb-2 sm:mb-4" />
   )
 }
-   <div className={`
+   <div className="
 hidden sm:inline-flex
 rounded-full
-bg-gradient-to-r
-${item.gradient}
+bg-[#FFF5F8]
+border border-[#F7D7E1]
 px-3 py-1.5
-text-[10px]
+text-[9px]
 font-black
 tracking-[0.15em]
 uppercase
-text-white
-`}>
+text-[#D16D8A]
+">
       {item.tag}
     </div>
 
@@ -317,7 +294,7 @@ line-clamp-2
       &ldquo;{item.quote}&rdquo;
     </p>
 
-    <div className="mt-3 sm:mt-6 flex items-center gap-2 text-pink-600 font-bold text-[11px] sm:text-base">
+    <div className="mt-3 sm:mt-6 flex items-center gap-2 text-[#09122C] font-bold text-[11px] sm:text-base">
       Explore Collection
       <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
     </div>
