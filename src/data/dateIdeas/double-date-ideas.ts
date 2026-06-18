@@ -7,7 +7,7 @@ export const doubleDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1529543544282-ea66976807f1?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-8_qwmldl.webp",
   excerpt:
     "Discover exciting double date ideas that make spending time with other couples fun, memorable and perfectly balanced. From games to dining, create shared joy together.",
 
@@ -546,9 +546,12 @@ The goal is for everyone to feel comfortable and enjoy the experience.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1529543544282-ea66976807f1?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1556911073-52567d7a864c?q=80&w=1800&auto=format&fit=crop"
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-3_wigdev.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-6_xts8hy.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-1_uewbri.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932089/manuel-moreno-DGa0LQ0yDPc-unsplash_h3febi.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804687/resized_gabrielle-henderson-pL1qsBqCatk-unsplash_dras0t.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804684/resized_philip-jahn-PYkpulrIMG0-unsplash_prrnqi.webp"
   ],
 
   tips: [

@@ -7,14 +7,14 @@ export const anniversaryDateIdeas = [
   category: "date-ideas",
 
   image:
-    "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/joel-overbeck-fGPGd9PFd3w-unsplash_zooupa.jpg",
 
   excerpt:
     "Discover unforgettable anniversary date ideas designed to celebrate love, create meaningful memories and strengthen your relationship through extraordinary experiences.",
 
   romanceScore: 10,
 
-  budget: "₹₹₹",
+  budget: "₹1000 -₹10000($20-1200)",
 
   duration: "Half Day - Full Day",
 
@@ -27,12 +27,12 @@ export const anniversaryDateIdeas = [
     "Discover the ultimate anniversary date ideas guide featuring romantic experiences, luxury celebrations, memorable activities and meaningful ways to celebrate your relationship.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1600",
-    "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1600",
-    "https://images.unsplash.com/photo-1494774157365-9e04c6720e47?q=80&w=1600",
-    "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1600",
-    "https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/thomas-grams-yV67Np2NQRg-unsplash_lsxn2v.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932088/vows-on-the-move-p0vZplFhKYI-unsplash_sq5daj.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933504/vinarija-perak-ddZBB09L0KI-unsplash_znrpx4.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-8_qwmldl.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_jan-jirasek-7HxZ440_TaM-unsplash_ymaeci.webp"
   ],
 
   timeline: [

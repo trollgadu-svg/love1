@@ -7,7 +7,7 @@ export const longDistanceDateIdeas = [
   category: "date-ideas",
 
   image:
-    "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781810681/resized_kelly-sikkema-4le7k9XVYjE-unsplash_j43s7d.webp",
 
   excerpt:
     "Discover meaningful long-distance date ideas designed to strengthen emotional connection, create unforgettable memories and help couples feel closer no matter how many miles separate them.",
@@ -27,12 +27,12 @@ export const longDistanceDateIdeas = [
     "Discover the ultimate guide to long-distance date ideas featuring virtual movie nights, online games, video call experiences, digital surprises and meaningful ways to stay connected.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600",
-    "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1600",
-    "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1600",
-    "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1600",
-    "https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781810682/resized_vitaly-gariev-wNEiroUZdmA-unsplash_biugux.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781810679/resized_priscilla-du-preez-BjhUu6BpUZA-unsplash_drgvdq.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781810678/resized_ling-app-QVh_8mkvwPY-unsplash_sbvu7x.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781810678/resized_rifki-kurniawan-PY2vX1apH3U-unsplash_sgzo6y.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809767/resized_kalegin-0ERqZwmR68k-unsplash_d5gdzy.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809765/resized_stefan-stefancik-0wMmxNB6Xzc-unsplash_jhriab.webp"
   ],
 
   timeline: [

@@ -7,13 +7,13 @@ export const rainyDayDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1504609813442-a8924e83f76e?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/joel-overbeck-fGPGd9PFd3w-unsplash_zooupa.jpg",
   excerpt:
     "Discover cozy and romantic rainy day date ideas that turn gloomy weather into the perfect excuse for warmth, intimacy and unforgettable moments together.",
 
   romanceScore: 9,
 
-  budget: "₹₹",
+  budget: "₹1000 - ₹3000($15 - $40)",
 
   duration: "3-8 Hours",
 
@@ -587,9 +587,12 @@ A rainy day date is a gift of time together.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1504609813442-a8924e83f76e?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1556911073-52567d7a864c?q=80&w=1800&auto=format&fit=crop"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/greg-rakozy-SSxIGsySh8o-unsplash_jgxm0n.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/halanna-halila-8lQyd8wEAzI-unsplash_wgyvy9.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/wyxina-tresse-xYHXKviw400-unsplash_gktgri.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/thomas-grams-yV67Np2NQRg-unsplash_lsxn2v.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/valentina-kondrasyuk-z_xjvBFgjRw-unsplash_o64k3t.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807072/reza-shayestehpour-Nw_D8v79PM4-unsplash_uwtqcp.jpg",
   ],
 
   tips: [

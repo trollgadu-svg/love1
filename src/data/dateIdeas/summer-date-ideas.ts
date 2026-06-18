@@ -7,14 +7,13 @@ export const summerDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780940364/nicole-chen-hvarYahLAxc-unsplash_dtohlk.jpg",
   excerpt:
     "Discover unforgettable summer date ideas filled with sunshine, adventure and warm-weather romance. From beach days to sunset picnics, create the perfect summer love story.",
 
   romanceScore: 9,
 
-  budget: "₹₹",
-
+  budget: "₹500 -₹10000($10 -$100)",
   duration: "3-8 Hours",
 
   bestTime: "March to September",
@@ -554,9 +553,14 @@ The best summer moments are often unplanned.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1800&auto=format&fit=crop"
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781803265/resized_dylan-mcleod-im8WvPhe04o-unsplash_vsom8a.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781803264/resized_cooper-gu-Awuv-Uuvv7o-unsplash_yeqib6.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781803264/resized_vivu-vietnam-5_c0U_ZIMlg-unsplash_rx3uxs.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781803264/resized_filip-rankovic-grobgaard-PTHuY0Mmt28-unsplash_dcgrd5.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781803264/resized_caitlin-venerussi-ch5QGWmDBFA-unsplash_xgetjw.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781803264/resized_colynary-media-EZsxepMwj9g-unsplash_fnnwxx.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-5_xuhxpv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-2_fgcbli.webp",
   ],
 
   tips: [

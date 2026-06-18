@@ -7,14 +7,14 @@ export const luxuryDateIdeas = [
   category: "date-ideas",
 
   image:
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804683/resized_zero-take-t4yzxOtDZgQ-unsplash_psli0g.webp",
 
   excerpt:
     "Discover unforgettable luxury date ideas featuring private yacht experiences, five-star resorts, helicopter adventures, spa retreats and extraordinary moments designed for romance.",
 
   romanceScore: 10,
 
-  budget: "₹₹₹ - ₹₹₹₹₹",
+  budget: "₹5000 - ₹10000 ($100 - $500)",
 
   duration: "Half Day - Weekend",
 
@@ -27,12 +27,14 @@ export const luxuryDateIdeas = [
     "Discover the ultimate guide to luxury date ideas featuring private yachts, luxury resorts, fine dining, helicopter tours, spa retreats and unforgettable romantic experiences.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600",
-    "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804688/resized_ender-vatan-vzu-CXpBUTA-unsplash_svuimy.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804687/resized_alex-bertha-Jyg7xHRmXiU-unsplash_tynmp2.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804687/resized_gabrielle-henderson-pL1qsBqCatk-unsplash_dras0t.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804684/resized_vita-vilcina-KtOid0FLjqU-unsplash_jw00vj.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804684/resized_philip-jahn-PYkpulrIMG0-unsplash_prrnqi.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804684/resized_yaroslav-muzychenko-xG-pV6Eu-bE-unsplash_cbifao.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804684/resized_mohamed-masaau-nfF5-G6cFwY-unsplash_dtmu6u.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804683/resized_dorin-seremet-TaBBR57-KO4-unsplash_bzpd5q.webp",
   ],
 
   timeline: [

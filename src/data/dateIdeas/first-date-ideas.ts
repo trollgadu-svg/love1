@@ -13,7 +13,7 @@ export const firstDateIdeas = [
 
   romanceScore: 9.5,
 
-  budget: "₹₹",
+  budget: "₹200 - ₹1000($3-15)",
 
   duration: "2-5 Hours",
 
@@ -475,6 +475,17 @@ And every first date contains the possibility of something extraordinary.
 `
     }
   ],
+
+   gallery: [
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812030/resized_jahanzeb-ahsan-TLo7RDtONFA-unsplash_tr8dun.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812029/resized_patrick-nguyen-Q5ZHf3jOW0c-unsplash_xfr82i.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812027/resized_ivan-benets-6-zEmwjWDCQ-unsplash_wmdrji.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812026/resized_nicole-geri-JIzTc5oHxb0-unsplash_lggyxi.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812025/resized_sj-b1B7NEtoyBk-unsplash_wt3iwf.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812023/resized_cara-eliason-QwwrrDuhlYg-unsplash_wftte2.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812021/resized_felipe-bustillo-4VDRCoNuvE0-unsplash_qqrpzv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811625/resized_ani-kolleshi-O1fZYFpXvFQ-unsplash_b22909.webp",
+],
 
   quote:
     "Every unforgettable love story begins with a simple first hello and the courage to say yes to a first date."

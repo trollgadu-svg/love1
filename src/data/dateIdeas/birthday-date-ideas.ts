@@ -7,13 +7,13 @@ export const birthdayDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1464349153735-7db50ed83c84?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_nick-fewings-kmLUcvhqhSo-unsplash_y3vg0l.webp",
   excerpt:
     "Discover unforgettable birthday date ideas that make your loved one feel celebrated, cherished and adored on their special day with thoughtful romantic experiences.",
 
   romanceScore: 9.5,
 
-  budget: "₹₹₹",
+  budget: "₹500 - ₹1,500($7 - $20)",
 
   duration: "Full Day Celebration",
 
@@ -552,9 +552,12 @@ Honor it with intention.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1464349153735-7db50ed83c84?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1558636508-e0db3814bd1d?q=80&w=1800&auto=format&fit=crop"
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_engin-akyurt-U1STAb-UDZA-unsplash_yk7zlb.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807490/resized_let-s-go-together-Kz8xmA35IVw-unsplash_bpiwpr.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_jan-jirasek-7HxZ440_TaM-unsplash_ymaeci.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116429/pexels-this-and-no-internet-25-288559-35336025_xxhrq7.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025835/pexels-pecapslight-7413284_vnqbus.jpg",
   ],
 
   tips: [

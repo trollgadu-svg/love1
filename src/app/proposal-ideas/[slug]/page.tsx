@@ -206,7 +206,7 @@ Decorations should support the mood without overwhelming the moment. Focus on on
 
       <div className="relative mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
         {/* ===== HERO ===== */}
-        <div className="relative h-[400px] sm:h-[500px] lg:h-[600px] overflow-hidden bg-[#F6EEE7]">
+        <div className="relative h-[320px] sm:h-[400px] lg:h-[460px] overflow-hidden bg-[#F6EEE7]">
           <Image
             src={proposal.image}
             alt={proposal.title}
@@ -215,18 +215,20 @@ Decorations should support the mood without overwhelming the moment. Focus on on
             priority
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/90 via-[#171717]/30 to-transparent" />
-          <div className="absolute bottom-0 left-0 right-0 p-8 sm:p-12 lg:p-16">
-            <div className="inline-flex items-center gap-3 border-b border-white/30 pb-2 text-[11px] font-semibold uppercase tracking-[0.35em] text-white/70">
-              <Heart size={14} />
-              {proposal.category}
+          <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/80 via-[#171717]/20 to-transparent" />
+          <div className="absolute inset-0 flex items-center justify-center">
+            <div className="text-center px-6 sm:px-8 max-w-[800px]">
+              <div className="inline-flex items-center gap-2 border border-white/20 rounded-full px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-white/60">
+                <Heart size={10} />
+                LoveVerse Editorial Premium
+              </div>
+              <h1 className="font-['Playfair_Display'] mt-5 text-[30px] sm:text-[42px] lg:text-[52px] font-bold leading-[1.05] tracking-[-0.02em] text-white">
+                {proposal.title}
+              </h1>
+              <p className="font-['Poppins'] mt-3 max-w-[600px] mx-auto text-[14px] leading-[1.7] text-white/50">
+                {proposal.content}
+              </p>
             </div>
-            <h1 className="font-['Playfair_Display'] mt-6 max-w-[900px] text-[36px] sm:text-[48px] lg:text-[64px] font-bold leading-[0.95] tracking-[-0.03em] text-white">
-              {proposal.title}
-            </h1>
-            <p className="font-['Poppins'] mt-4 max-w-[640px] text-[15px] leading-[1.8] text-white/60">
-              {proposal.content}
-            </p>
           </div>
         </div>
 

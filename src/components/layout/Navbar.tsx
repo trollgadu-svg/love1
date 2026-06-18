@@ -141,13 +141,30 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "Cute Date Ideas", href: "/date-ideas/cute-date-ideas", icon: <Candy className="w-[15px] h-[15px]" /> },
       { label: "Cheap Date Ideas", href: "/date-ideas/cheap-date-ideas", icon: <Gem className="w-[15px] h-[15px]" /> },
       { label: "Luxury Date Ideas", href: "/date-ideas/luxury-date-ideas", icon: <Crown className="w-[15px] h-[15px]" /> },
-      // Settings
-      { label: "— Settings —", href: "#", icon: <Trees className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Anniversary Date Ideas", href: "/date-ideas/anniversary-date-ideas", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "First Date Ideas", href: "/date-ideas/first-date-ideas", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Birthday Date Ideas", href: "/date-ideas/birthday-date-ideas", icon: <PartyPopper className="w-[15px] h-[15px]" /> },
+      // By Setting
+      { label: "— By Setting —", href: "#", icon: <Trees className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Outdoor Date Ideas", href: "/date-ideas/outdoor-date-ideas", icon: <Trees className="w-[15px] h-[15px]" /> },
       { label: "Indoor Date Ideas", href: "/date-ideas/indoor-date-ideas", icon: <Home className="w-[15px] h-[15px]" /> },
+      { label: "At-Home Date Ideas", href: "/date-ideas/at-home-date-ideas", icon: <Home className="w-[15px] h-[15px]" /> },
       { label: "Beach Date Ideas", href: "/date-ideas/beach-date-ideas", icon: <Umbrella className="w-[15px] h-[15px]" /> },
+      { label: "Rainy Day Date Ideas", href: "/date-ideas/rainy-day-date-ideas", icon: <Umbrella className="w-[15px] h-[15px]" /> },
       { label: "Summer Date Ideas", href: "/date-ideas/summer-date-ideas", icon: <Sun className="w-[15px] h-[15px]" /> },
       { label: "Winter Date Ideas", href: "/date-ideas/winter-date-ideas", icon: <Snowflake className="w-[15px] h-[15px]" /> },
+      // By Occasion
+      { label: "— By Occasion —", href: "#", icon: <CalendarHeart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Valentine's Day Date Ideas", href: "/date-ideas/valentine-date-ideas", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Christmas Date Ideas", href: "/date-ideas/christmas-date-ideas", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Date Night Ideas", href: "/date-ideas/date-night-ideas", icon: <Moon className="w-[15px] h-[15px]" /> },
+      { label: "Double Date Ideas", href: "/date-ideas/double-date-ideas", icon: <Users className="w-[15px] h-[15px]" /> },
+      { label: "Proposal Date Ideas", href: "/date-ideas/proposal-date-ideas", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      // By Type
+      { label: "— By Type —", href: "#", icon: <Plane className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Long Distance Date Ideas", href: "/date-ideas/long-distance-date-ideas", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Travel Date Ideas", href: "/date-ideas/travel-date-ideas", icon: <Plane className="w-[15px] h-[15px]" /> },
+      { label: "Honeymoon Date Ideas", href: "/date-ideas/honeymoon-date-ideas", icon: <Ship className="w-[15px] h-[15px]" /> },
       // City Guides
       { label: "— City Guides —", href: "#", icon: <MapPin className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Mumbai", href: "/date-ideas/mumbai", icon: <MapPin className="w-[15px] h-[15px]" /> },

@@ -12,7 +12,7 @@ export const anniversaryDateIdeas = [
 
   romanceScore: 10,
 
-  budget: "₹₹₹",
+  budget: "₹1000 - ₹5000($15 - $100)",
 
   duration: "Half Day - Full Day",
 
@@ -427,11 +427,11 @@ That kind of connection is what keeps love strong year after year.
   title: "Sunset Sailboat Anniversary Date",
   category: "date-ideas",
   image:
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781118278/andrea-maiolo-QYPBn8jzFsg-unsplash_m7kutf.jpg",
   excerpt:
     "Set sail on a romantic sunset cruise with champagne, soft music and intimate conversation to celebrate your anniversary with a magical evening on the water.",
   romanceScore: 10,
-  budget: "₹₹₹₹",
+  budget: "₹2000 - ₹2,0000($70 - $300)",
   duration: "Evening",
   bestTime: "Spring - Autumn",
   seoTitle:
@@ -440,9 +440,9 @@ That kind of connection is what keeps love strong year after year.
     "Discover a luxurious sunset sailboat anniversary date idea with champagne, private views and unforgettable ocean romance for couples celebrating an important milestone.",
   gallery: [
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780940364/nicole-chen-hvarYahLAxc-unsplash_dtohlk.jpg",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_jan-jirasek-7HxZ440_TaM-unsplash_ymaeci.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/joel-overbeck-fGPGd9PFd3w-unsplash_zooupa.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804187/resized_konstantin-mishchenko-jX8grWrjHuw-unsplash_tyzqoz.webp"
   ],
   timeline: [
     { time: "6:00 PM", activity: "Meet at the marina and board the sailboat." },

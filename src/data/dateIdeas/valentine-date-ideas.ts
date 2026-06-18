@@ -7,13 +7,13 @@ export const valentineDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_michael-blake-WPMAaIbnhQU-unsplash_tgww5l.webp",
   excerpt:
     "Discover enchanting Valentine's date ideas designed to create unforgettable moments of romance, luxury, and heartfelt connection with your special someone.",
 
   romanceScore: 10,
 
-  budget: "₹₹₹",
+  budget: "₹500 - ₹50,00($10-100)",
 
   duration: "3-8 Hours",
 
@@ -486,9 +486,12 @@ The most romantic gift you can give on Valentine's Day is your undivided attenti
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=1800&auto=format&fit=crop"
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808874/resized_thought-catalog-r9RmKAe65to-unsplash_pvpigq.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_michele-blackwell-evRB-x0TJkM-unsplash_gx6hmn.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_eli-pluma-Q87yXLaChXo-unsplash_zyccab.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808876/resized_alexander-grey-J3m69BAg30s-unsplash_swd9lb.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808876/resized_matt-nelson-2Rb2I8TZ6O8-unsplash_izftrf.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_wolfgang-hasselmann-TwLGzTFFFio-unsplash_w83ele.webp"
   ],
 
   tips: [

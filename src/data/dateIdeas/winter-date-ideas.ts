@@ -7,14 +7,14 @@ export const winterDateIdeas = [
   category: "date-ideas",
 
   image:
-    "https://images.unsplash.com/photo-1517299321609-52687d1bc55a?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804186/resized_colby-thomas-r6TLRDY4Ll0-unsplash_mkg3vs.webp",
 
   excerpt:
     "Discover magical winter date ideas featuring snowy escapes, cozy cabin retreats, hot chocolate experiences, festive adventures and unforgettable romantic moments for couples.",
 
   romanceScore: 10,
 
-  budget: "₹₹ - ₹₹₹₹",
+  budget: "₹1000 - ₹10000 ($50 - $500)",
 
   duration: "2 Hours - Weekend Escape",
 
@@ -27,12 +27,13 @@ export const winterDateIdeas = [
     "Discover the ultimate guide to winter date ideas featuring snowy adventures, cozy cabins, Christmas experiences, hot chocolate dates, winter road trips and romantic seasonal activities.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1517299321609-52687d1bc55a?q=80&w=1600",
-    "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?q=80&w=1600",
-    "https://images.unsplash.com/photo-1482517967863-00e15c9b44be?q=80&w=1600",
-    "https://images.unsplash.com/photo-1510798831971-661eb04b3739?q=80&w=1600",
-    "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804190/resized_aurora-k-tLSO-XNGLOw-unsplash_pbm7hm.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804190/resized_daiwei-lu-tU7sNs6tmt8-unsplash_aqizev.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804187/resized_daniele-buso-qzUenL35ZYw-unsplash_yhbak0.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804187/resized_bob-canning-r53rNKb_7s8-unsplash_zutalr.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804187/resized_konstantin-mishchenko-jX8grWrjHuw-unsplash_tyzqoz.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804187/resized_hanna-lazar-gvNixuBhC2Y-unsplash_xdclkd.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804186/resized_colby-thomas-r6TLRDY4Ll0-unsplash_mkg3vs.webp"
   ],
 
   timeline: [

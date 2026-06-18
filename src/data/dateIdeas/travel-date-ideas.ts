@@ -7,13 +7,13 @@ export const travelDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809765/resized_dino-reichmuth-A5rCN8626Ck-unsplash_i5lw8i.webp",
   excerpt:
     "Discover extraordinary travel date ideas that turn journeys into romantic adventures. From weekend getaways to global explorations, create unforgettable memories together.",
 
   romanceScore: 10,
 
-  budget: "₹₹₹₹",
+  budget: "₹3000-₹20000($50-$300)",
 
   duration: "Weekend to Weeks",
 
@@ -602,10 +602,15 @@ Every discovery is a shared joy.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1800&auto=format&fit=crop"
-  ],
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809765/resized_mesut-kaya-eOcyhe5-9sQ-unsplash_ec38ly.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809767/resized_emilipothese-Fz5chaOGADE-unsplash_rhmpcp.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809767/resized_kalegin-0ERqZwmR68k-unsplash_d5gdzy.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809767/resized_briona-baker-2CnZ19gQgak-unsplash_kkwfft.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809766/resized_julian-timmerman-Fn27DlI8bZ8-unsplash_mprmwj.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809765/resized_mesut-kaya-eOcyhe5-9sQ-unsplash_ec38ly.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809765/resized_stefan-stefancik-0wMmxNB6Xzc-unsplash_jhriab.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/valentina-kondrasyuk-z_xjvBFgjRw-unsplash_o64k3t.jpg"
+ ],
 
   tips: [
     "Plan trips together to build anticipation and teamwork.",

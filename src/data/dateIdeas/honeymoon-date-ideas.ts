@@ -7,13 +7,13 @@ export const honeymoonDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1416339440234-2d0aa8b5be9c?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811265/resized_darren-lawrence-EpeNGhitrlc-unsplash_wbdnn7.webp",
   excerpt:
     "Discover the most romantic honeymoon date ideas for newlyweds. From luxury resorts to exotic adventures, create the perfect start to your forever together.",
 
   romanceScore: 10,
 
-  budget: "₹₹₹₹",
+  budget: "₹20000 - ₹100000($300-1500)",
 
   duration: "5-14 Days",
 
@@ -655,9 +655,13 @@ Savor every moment.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1416339440234-2d0aa8b5be9c?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=1800&auto=format&fit=crop"
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811268/resized_claudia-lam-0dJlra7gP3Q-unsplash_mta2ae.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811267/resized_upgraded-points-xjTp2RjWg3A-unsplash_myzx45.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811266/resized_upgraded-points-KVym2PAn1gA-unsplash_by1fb3.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811261/resized_serey-kim-Wo1UT4GNuBE-unsplash_guhzce.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811260/resized_the-now-time-vFO8pErjlh8-unsplash_jckbao.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811259/resized_jimmy-conover-EdiRlVafUtQ-unsplash_jaaxzt.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811259/resized_roberto-nickson-3AQoI70U9FQ-unsplash_g51cf9.webp",
   ],
 
   tips: [

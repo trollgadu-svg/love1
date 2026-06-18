@@ -7,13 +7,13 @@ export const christmasDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1512389142860-9c449e58a714?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809341/resized_toni-cuenca-CvFARq2qu8Y-unsplash_1_hkylbc.webp",
   excerpt:
     "Discover enchanting Christmas date ideas filled with holiday magic, cozy winter romance and festive celebrations that make the season truly unforgettable.",
 
   romanceScore: 10,
 
-  budget: "₹₹₹",
+  budget: "₹1000-₹1000($20-$120)",
 
   duration: "3-8 Hours",
 
@@ -567,10 +567,15 @@ Make your partner feel like the greatest gift of all.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1512389142860-9c449e58a714?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1513297887119-d46091b24bfa?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1543258103-a62bdc69d2b7?q=80&w=1800&auto=format&fit=crop"
-  ],
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809339/resized_chad-madden-SUTfFCAHV_A-unsplash_uvk4ud.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809340/resized_mel-poole-LUPXhXj2ip0-unsplash_pvgq0n.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809341/resized_melanie-rosillo-galvan-EFsXQpzSCuM-unsplash_pn975c.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809339/resized_jonathan-borba-vcX5AhBwk6s-unsplash_vdjgvb.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809339/resized_chad-madden-SUTfFCAHV_A-unsplash_uvk4ud.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_eli-pluma-Q87yXLaChXo-unsplash_zyccab.webp",
+ "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_michele-blackwell-evRB-x0TJkM-unsplash_gx6hmn.webp",
+ "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808874/resized_thought-catalog-r9RmKAe65to-unsplash_pvpigq.webp"
+],
 
   tips: [
     "Book holiday events and restaurants well in advance.",

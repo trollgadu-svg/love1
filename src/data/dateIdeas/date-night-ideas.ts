@@ -7,13 +7,13 @@ export const dateNightIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812022/resized_siednji-leon-WIAzM82tO88-unsplash_gmtkgd.webp",
   excerpt:
     "Discover enchanting date night ideas that transform ordinary evenings into extraordinary romantic experiences. From candlelit dinners to starlit adventures.",
 
   romanceScore: 9,
 
-  budget: "₹₹₹",
+  budget: "₹500 - ₹5000($10-60)",
 
   duration: "3-6 Hours",
 
@@ -571,10 +571,15 @@ This is your time to celebrate your love.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=1800&auto=format&fit=crop"
-  ],
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812030/resized_jahanzeb-ahsan-TLo7RDtONFA-unsplash_tr8dun.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812029/resized_patrick-nguyen-Q5ZHf3jOW0c-unsplash_xfr82i.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812027/resized_ivan-benets-6-zEmwjWDCQ-unsplash_wmdrji.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812026/resized_nicole-geri-JIzTc5oHxb0-unsplash_lggyxi.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812025/resized_sj-b1B7NEtoyBk-unsplash_wt3iwf.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812023/resized_cara-eliason-QwwrrDuhlYg-unsplash_wftte2.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812021/resized_felipe-bustillo-4VDRCoNuvE0-unsplash_qqrpzv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811625/resized_ani-kolleshi-O1fZYFpXvFQ-unsplash_b22909.webp",
+],
 
   tips: [
     "Protect your date night by putting away phones and distractions.",

@@ -7,13 +7,13 @@ export const proposalDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811625/resized_ani-kolleshi-O1fZYFpXvFQ-unsplash_b22909.webp",
   excerpt:
     "Discover enchanting proposal date ideas that create the perfect setting for the most important question of your life. Romantic, personalized and absolutely unforgettable.",
 
   romanceScore: 10,
 
-  budget: "₹₹₹₹",
+  budget: "₹2000-₹10000($30-$1500)",
 
   duration: "Full Day Celebration",
 
@@ -611,9 +611,13 @@ A proposal from the heart is always perfect.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=1800&auto=format&fit=crop"
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811626/resized_leo_visions-hqUkno6qO9Q-unsplash_jhmbi9.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811624/resized_andre-jackson-IXLS59CTgDE-unsplash_vkw8xd.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811268/resized_claudia-lam-0dJlra7gP3Q-unsplash_mta2ae.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811267/resized_upgraded-points-xjTp2RjWg3A-unsplash_myzx45.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_michael-blake-WPMAaIbnhQU-unsplash_tgww5l.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_michele-blackwell-evRB-x0TJkM-unsplash_gx6hmn.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_jan-jirasek-7HxZ440_TaM-unsplash_ymaeci.webp"
   ],
 
   tips: [
