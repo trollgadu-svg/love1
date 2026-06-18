@@ -134,7 +134,7 @@ export default function RelationshipToolsSection() {
           </div>
 
           {/* GRADIENT HEADING - compact on mobile */}
-          <h2 className="text-[26px] sm:text-[50px] lg:text-[70px] xl:text-[86px] leading-[1.0] sm:leading-[0.88] tracking-[-2px] sm:tracking-[-4px] lg:tracking-[-6px] font-black mb-5 md:mb-8">
+          <h2 className="text-[32px] sm:text-[50px] lg:text-[70px] xl:text-[86px] leading-[1.0] sm:leading-[0.88] tracking-[-2px] sm:tracking-[-4px] lg:tracking-[-6px] font-black mb-5 md:mb-8">
             <span className="text-white">Relationship Tools</span>
             <span className="block bg-gradient-to-r from-pink-400 via-rose-400 to-purple-400 bg-clip-text text-transparent">
               Built For Modern Love

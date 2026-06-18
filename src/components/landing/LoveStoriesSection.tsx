@@ -65,7 +65,7 @@ export default function LoveStoriesSection() {
             Stories Of Love
           </div>
 
-          <h2 className="mt-4 sm:mt-8 text-[24px] sm:text-[48px] lg:text-[64px] xl:text-[62px] font-serif leading-tight bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">
+          <h2 className="mt-4 sm:mt-8 text-[34px] sm:text-[48px] lg:text-[64px] xl:text-[62px] font-serif leading-tight bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">
             Stories That Made
             <br />
             Forever Possible

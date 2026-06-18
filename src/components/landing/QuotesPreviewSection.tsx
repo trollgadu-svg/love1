@@ -104,7 +104,7 @@ export default function QuotesPreviewSection() {
             Romantic Quote Collections
           </div>
 
-          <h2 className="mt-4 text-[22px] sm:text-[48px] lg:text-[64px] xl:text-[76px] leading-[0.95] sm:leading-[0.92] tracking-[-0.04em] sm:tracking-[-0.05em] font-black text-[#09122C]">
+          <h2 className="mt-4 text-[32px] sm:text-[48px] lg:text-[64px] xl:text-[76px] leading-[0.95] sm:leading-[0.92] tracking-[-0.04em] sm:tracking-[-0.05em] font-black text-[#09122C]">
 
             Beautiful Words
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ChevronDown, HelpCircle, Search, MessageCircle, Sparkles, Heart, BookOpen, Mail } from "lucide-react";
+import { ChevronDown, HelpCircle, Search, MessageCircle, Sparkles, Heart, BookOpen, Mail, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
@@ -104,32 +104,31 @@ const faqs = [
 
 export default function FAQPage() {
   return (
-    <main className="min-h-screen bg-[#faf7fb]">
+    <main className="min-h-screen bg-[#FAF8F7]">
 
       {/* ===== HERO SECTION ===== */}
-      <section className="relative min-h-[50vh] flex items-center">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#fff0f5] via-white to-[#faf7fb]" />
-        <div className="absolute top-10 right-0 w-[400px] h-[400px] bg-pink-200/20 rounded-full blur-[120px]" />
-        <div className="absolute bottom-0 left-0 w-[350px] h-[350px] bg-rose-200/20 rounded-full blur-[100px]" />
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F7] via-white to-[#FAF8F7] py-16 sm:py-24 lg:py-32">
+        <div className="absolute top-10 right-0 w-[400px] h-[400px] bg-pink-200/15 rounded-full blur-[120px]" />
+        <div className="absolute bottom-0 left-0 w-[350px] h-[350px] bg-rose-200/15 rounded-full blur-[100px]" />
 
-        <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+        <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-8">
           <div className="text-center max-w-7xl mx-auto">
-            <div className="inline-flex items-center gap-3 rounded-full border border-pink-200/60 bg-white/80 backdrop-blur-sm px-6 py-2.5 shadow-sm mx-auto">
-              <HelpCircle className="w-4 h-4 text-pink-500" />
-              <span className="text-[11px] sm:text-xs font-bold tracking-[0.2em] uppercase text-pink-600">
+            <div className="inline-flex items-center gap-3 rounded-full border border-[#F0E6E9] bg-white/80 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
+              <HelpCircle className="w-4 h-4 text-[#D16D8A]" />
+              <span className="text-[11px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#D16D8A]">
                 Help Center
               </span>
-              <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+              <Sparkles className="w-3.5 h-3.5 text-[#E8A0BF]" />
             </div>
 
             <h1 className="mt-8 text-[28px] min-[400px]:text-[36px] sm:text-[54px] lg:text-[74px] font-black leading-[0.9] tracking-[-0.05em] text-[#09122C] text-center">
               Frequently Asked
-              <span className="block mt-2 bg-gradient-to-r from-pink-500 via-rose-500 to-pink-600 bg-clip-text text-transparent">
+              <span className="block mt-2 bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">
                 Questions
               </span>
             </h1>
 
-            <p className="mt-6 mx-auto text-[15px] sm:text-lg lg:text-xl leading-relaxed sm:leading-8 text-[#5d6472] text-center">
+            <p className="mt-6 mx-auto text-[15px] sm:text-lg lg:text-xl leading-relaxed sm:leading-8 text-[#5F6675] text-center">
               Everything you need to know about LoveVerse. Can't find what you're looking for? 
               Feel free to reach out to our team.
             </p>
@@ -137,26 +136,23 @@ export default function FAQPage() {
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link
                 href="/contact"
-                className="group inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 px-8 py-4 text-white font-bold text-sm sm:text-base shadow-lg shadow-pink-200/50 hover:shadow-xl hover:shadow-pink-300/50 hover:-translate-y-0.5 transition-all duration-300"
+                className="group inline-flex items-center justify-center gap-3 rounded-full bg-[#09122C] px-8 py-4 text-white font-bold text-sm sm:text-base shadow-lg hover:scale-105 transition-all duration-300"
               >
                 <Mail className="w-4 h-4" />
                 Contact Support
               </Link>
               <Link
                 href="/about"
-                className="group inline-flex items-center justify-center gap-2 rounded-full border-2 border-pink-200 bg-white/80 backdrop-blur-sm px-8 py-4 text-[#09122C] font-bold text-sm sm:text-base hover:border-pink-300 hover:bg-white transition-all duration-300"
+                className="group inline-flex items-center justify-center gap-2 rounded-full border border-[#F0E6E9] bg-white/80 backdrop-blur-sm px-8 py-4 text-[#09122C] font-bold text-sm sm:text-base hover:bg-white transition-all duration-300"
               >
-                <BookOpen className="w-4 h-4 text-pink-500" />
+                <BookOpen className="w-4 h-4 text-[#D16D8A]" />
                 Learn About Us
               </Link>
             </div>
           </div>
         </div>
-
-        <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#faf7fb] to-transparent" />
       </section>
-            <SectionDivider/>
-
+      <SectionDivider/>
 
       {/* ===== QUICK LINKS ===== */}
       <section className="pb-16 lg:pb-20">
@@ -166,10 +162,10 @@ export default function FAQPage() {
               <a
                 key={group.category}
                 href={`#${group.category.toLowerCase().replace(/\s+/g, "-")}`}
-                className="group bg-white rounded-2xl border border-pink-100 p-4 sm:p-5 text-center shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+                className="group bg-white rounded-2xl border border-[#F0E6E9] p-4 sm:p-5 text-center shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
               >
-                <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-pink-50 to-rose-50 border border-pink-100 flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300">
-                  <HelpCircle className="w-5 h-5 sm:w-6 sm:h-6 text-pink-500" />
+                <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-[#FAF8F7] border border-[#F0E6E9] flex items-center justify-center mx-auto group-hover:scale-110 transition-transform duration-300">
+                  <HelpCircle className="w-5 h-5 sm:w-6 sm:h-6 text-[#D16D8A]" />
                 </div>
                 <span className="mt-2 block text-[11px] sm:text-xs font-bold text-[#09122C] uppercase tracking-[0.1em]">
                   {group.category}
@@ -190,31 +186,31 @@ export default function FAQPage() {
               className="mb-14 sm:mb-16 scroll-mt-24"
             >
               <div className="flex items-center gap-4 mb-8">
-                <div className="h-px flex-1 bg-gradient-to-r from-pink-200 to-transparent" />
-                <span className="inline-flex items-center gap-2 rounded-full bg-pink-50 border border-pink-100 px-5 py-2 shadow-sm mx-auto">
-                  <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase text-pink-600">
+                <div className="h-px flex-1 bg-gradient-to-r from-[#D16D8A]/30 to-transparent" />
+                <span className="inline-flex items-center gap-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] px-5 py-2 shadow-sm mx-auto">
+                  <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#D16D8A]">
                     {group.category}
                   </span>
                 </span>
-                <div className="h-px flex-1 bg-gradient-to-l from-pink-200 to-transparent" />
+                <div className="h-px flex-1 bg-gradient-to-l from-[#D16D8A]/30 to-transparent" />
               </div>
 
               <div className="space-y-4 sm:space-y-5">
                 {group.items.map((faq, index) => (
                   <details
                     key={index}
-                    className="group rounded-[24px] sm:rounded-[32px] bg-white border border-pink-100 p-5 sm:p-8 shadow-md hover:shadow-xl transition-all duration-300 open:shadow-lg open:border-pink-200"
+                    className="group rounded-[24px] sm:rounded-[32px] bg-white border border-[#F0E6E9] p-5 sm:p-8 shadow-md hover:shadow-xl transition-all duration-300 open:shadow-lg open:border-[#D16D8A]/30"
                   >
                     <summary className="flex cursor-pointer items-center justify-between list-none gap-4">
                       <h2 className="text-[15px] sm:text-lg lg:text-xl font-black text-[#09122C] text-left pr-2">
                         {faq.question}
                       </h2>
-                      <div className="shrink-0 w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-gradient-to-br from-pink-50 to-rose-50 border border-pink-100 flex items-center justify-center group-open:bg-gradient-to-br group-open:from-pink-500 group-open:to-rose-500 transition-all duration-300">
-                        <ChevronDown className="w-4 h-4 sm:w-5 sm:h-5 text-pink-500 group-open:text-white transition-all duration-300 group-open:rotate-180" />
+                      <div className="shrink-0 w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#FAF8F7] border border-[#F0E6E9] flex items-center justify-center group-open:bg-gradient-to-br group-open:from-[#D16D8A] group-open:to-[#B76E79] transition-all duration-300">
+                        <ChevronDown className="w-4 h-4 sm:w-5 sm:h-5 text-[#D16D8A] group-open:text-white transition-all duration-300 group-open:rotate-180" />
                       </div>
                     </summary>
-                    <div className="mt-4 sm:mt-5 pt-4 sm:pt-5 border-t border-pink-50">
-                      <p className="text-[#5d6472] text-[14px] sm:text-base lg:text-lg leading-[1.8] sm:leading-[1.9]">
+                    <div className="mt-4 sm:mt-5 pt-4 sm:pt-5 border-t border-[#F0E6E9]">
+                      <p className="text-[#5F6675] text-[14px] sm:text-base lg:text-lg leading-[1.8] sm:leading-[1.9]">
                         {faq.answer}
                       </p>
                     </div>
@@ -230,14 +226,14 @@ export default function FAQPage() {
       {/* ===== STILL HAVE QUESTIONS ===== */}
       <section className="pb-24">
         <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
-          <div className="relative overflow-hidden rounded-[32px] sm:rounded-[40px] bg-gradient-to-br from-[#0a0a1a] via-[#120A24] to-[#1A0D2E] p-8 sm:p-12 lg:p-16 text-center">
+          <div className="relative overflow-hidden rounded-[32px] sm:rounded-[40px] bg-[#09122C] p-8 sm:p-12 lg:p-16 text-center">
             
-            <div className="absolute right-0 top-0 w-[400px] h-[400px] bg-pink-500/10 blur-[120px]" />
-            <div className="absolute left-0 bottom-0 w-[250px] h-[250px] bg-purple-500/10 blur-[80px]" />
+            <div className="absolute right-0 top-0 w-[400px] h-[400px] bg-[#D16D8A]/10 blur-[120px]" />
+            <div className="absolute left-0 bottom-0 w-[250px] h-[250px] bg-[#B76E79]/10 blur-[80px]" />
 
             <div className="relative max-w-7xl mx-auto">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
-                <MessageCircle className="w-4 h-4 text-amber-400" />
+                <MessageCircle className="w-4 h-4 text-[#E8A0BF]" />
                 <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase text-white/80">
                   Still Have Questions?
                 </span>
@@ -255,7 +251,7 @@ export default function FAQPage() {
               <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Link
                   href="/contact"
-                  className="group inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 px-8 py-4 text-white font-bold text-sm sm:text-base shadow-lg shadow-pink-500/25 hover:shadow-xl hover:shadow-pink-500/30 hover:-translate-y-0.5 transition-all duration-300"
+                  className="group inline-flex items-center justify-center gap-3 rounded-full bg-white px-8 py-4 text-[#09122C] font-bold text-sm sm:text-base shadow-lg hover:scale-105 transition-all duration-300"
                 >
                   <Mail className="w-4 h-4" />
                   Contact Us
@@ -272,8 +268,6 @@ export default function FAQPage() {
           </div>
         </div>
       </section>
-            <SectionDivider/>
-
 
     </main>
   );

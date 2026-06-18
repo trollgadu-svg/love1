@@ -49,7 +49,7 @@ export default function ProposalIdeasHomeSection() {
             Proposal Ideas
           </span>
 
-          <h2 className="mt-4 sm:mt-8 text-[22px] sm:text-[38px] lg:text-[54px] xl:text-[62px] font-serif leading-tight bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">
+          <h2 className="mt-4 sm:mt-8 text-[32px] sm:text-[38px] lg:text-[54px] xl:text-[62px] font-serif leading-tight bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">
             Extraordinary Ways
             <br />
             To Ask Forever

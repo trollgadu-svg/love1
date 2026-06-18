@@ -48,7 +48,7 @@ export default function FinalCTASection() {
         <div className="mt-10 sm:mt-12 flex flex-col sm:flex-row justify-center items-center gap-4 mx-auto">
 
           <Link
-            href="/create-story"
+            href="/contact-us-surprise"
             className="inline-flex items-center justify-center gap-3 rounded-full bg-white px-10 py-4 text-[#09122C] font-semibold text-sm sm:text-base shadow-lg transition-all duration-300 hover:scale-105 min-w-[180px]"
           >
             Create Story
