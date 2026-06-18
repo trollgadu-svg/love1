@@ -1,27 +1,40 @@
 "use client";
 
 import Link from "next/link";
-
-import {
-  Heart,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function ProposalCTA() {
   return (
-    <div className="mt-28 text-center px-4 sm:px-0">
-      <h2 className="text-[32px] sm:text-[42px] font-black leading-[1.05] tracking-[-0.06em] text-[#24131d]">
-        Your Proposal Deserves
+    <section className="mt-40 relative overflow-hidden bg-[#171717]">
+      {/* LUXURY GRADIENT OVERLAY */}
+      <div className="absolute inset-0 bg-gradient-to-br from-[#B76E79]/10 via-transparent to-[#5D2333]/20" />
+      <div className="absolute top-[-200px] right-[-200px] w-[500px] h-[500px] rounded-full bg-[#B76E79]/5 blur-[120px]" />
+      <div className="absolute bottom-[-200px] left-[-200px] w-[500px] h-[500px] rounded-full bg-[#5D2333]/10 blur-[120px]" />
 
-        <span className="block bg-gradient-to-r from-[#6b1d3a] via-[#8c2548] to-[#b4536f] bg-clip-text text-transparent">A Beautiful Story</span>
-      </h2>
+      <div className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 py-24 sm:py-32 lg:py-40 text-center">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+          Create Your Story
+        </p>
 
-      <p className="mx-auto mt-8 max-w-[760px] text-[16px] sm:text-[18px] leading-[2] text-[#655560]">Create elegant proposal memories, cinematic romantic experiences and premium storytelling pages.</p>
+        <h2 className="font-['Playfair_Display'] mt-8 text-[36px] sm:text-[52px] lg:text-[72px] font-bold leading-[0.95] tracking-[-0.03em] text-white">
+          Ready To Create
+          <span className="block italic text-[#B76E79]">Your Perfect Proposal?</span>
+        </h2>
 
-      <Link href="/share-your-story" className="mx-auto mt-12 inline-flex items-center gap-3 rounded-[22px] bg-gradient-to-r from-[#6b1d3a] via-[#8c2548] to-[#b4536f] px-6 py-4 text-base sm:px-9 sm:py-5 text-white font-bold">
-        Start Your Love Story
+        <p className="font-['Poppins'] mt-6 text-[16px] leading-[1.8] text-white/50 max-w-[520px] mx-auto">
+          Explore 200+ luxury proposal experiences, curated for modern couples who believe in extraordinary love stories.
+        </p>
 
-        <Heart size={18} />
-      </Link>
-    </div>
+        <div className="mt-12 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+          <Link
+            href="/proposal-ideas"
+            className="inline-flex items-center gap-3 border-b-2 border-[#B76E79] pb-2 text-[13px] font-semibold uppercase tracking-[0.25em] text-white transition-colors duration-300 hover:text-[#B76E79]"
+          >
+            Explore Ideas
+            <ArrowRight size={14} />
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }

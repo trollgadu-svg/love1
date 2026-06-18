@@ -1,69 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800&family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #111827;
+  --champagne: #F6EEE7;
+  --rose-gold: #B76E79;
+  --burgundy: #5D2333;
+  --ivory: #FFFDF9;
+  --charcoal: #171717;
 }
 
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
-  min-width: 0;
+  padding: 0;
+  margin: 0;
 }
 
-html,
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  font-family: var(--font-poppins);
-}
-button {
-  cursor: pointer;
-  border: none;
-  outline: none;
-}
-
-a {
-  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  background: var(--ivory);
+  color: var(--charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-img {
-  max-width: 100%;
-  display: block;
-  -webkit-user-drag: none;
+h1, h2, h3 {
+  font-family: "Playfair Display", serif;
 }
 
-::selection {
-  background: rgba(236, 72, 153, 0.15);
-  color: #09122c;
+/* Drop cap for editorial story sections */
+.drop-cap::first-letter {
+  font-family: "Playfair Display", serif;
+  font-size: 4.5em;
+  font-weight: 800;
+  float: left;
+  line-height: 0.85;
+  margin-right: 0.15em;
+  margin-top: 0.05em;
+  color: var(--burgundy);
 }
 
-/* SCROLLBAR */
-
+/* Luxury scrollbar */
 ::-webkit-scrollbar {
-  width: 7px;
-}
-
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(
-    #f472b6,
-    #ec4899
-  );
-  border-radius: 20px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(
-    #ec4899,
-    #db2777
-  );
+  width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: var(--ivory);
 }
 
-/* Firefox scrollbar */
-* {
-  scrollbar-width: thin;
-  scrollbar-color: #f472b6 transparent;
+::-webkit-scrollbar-thumb {
+  background: var(--rose-gold);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--burgundy);
+}
+
+/* Selection */
+::selection {
+  background: var(--rose-gold);
+  color: white;
+}
+
+/* Reading progress bar */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--rose-gold), var(--burgundy));
+  z-index: 100;
+  transition: width 0.1s ease;
 }

@@ -7,13 +7,13 @@ export const indoorDateIdeas = [
   category: "date-ideas",
 
   image:
-"https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=1800&auto=format&fit=crop",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932089/manuel-moreno-DGa0LQ0yDPc-unsplash_h3febi.jpg",
   excerpt:
     "Discover cozy and romantic indoor date ideas perfect for rainy days, winter evenings or anytime you want to create magic without leaving home.",
 
   romanceScore: 8.5,
 
-  budget: "₹₹",
+  budget: "₹500 - ₹5,000 ($10-$100)",
 
   duration: "2-6 Hours",
 
@@ -556,9 +556,15 @@ Treat your indoor date with the same care you would a night out.
 `,
 
   gallery: [
-"https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1800&auto=format&fit=crop",
-"https://images.unsplash.com/photo-1556911073-52567d7a864c?q=80&w=1800&auto=format&fit=crop"
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_velizar-ivanov-rbBfl8Ls8-c-unsplash_e3lqpt.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_vitaly-gariev-nA2yJiC8aeI-unsplash_oqh5m5.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_vitaly-gariev-j5mdse1hf_M-unsplash_dj76eo.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_vitaly-gariev-P3xX-O97tEU-unsplash_pkiqne.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_toa-heftiba-9vNFtkm-Pus-unsplash_ehecyq.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_vitaly-gariev-m2S72ik44kc-unsplash_hhdavh.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-3_wigdev.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933504/vinarija-perak-ddZBB09L0KI-unsplash_znrpx4.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
   ],
 
   tips: [
