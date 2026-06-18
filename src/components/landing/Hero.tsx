@@ -287,7 +287,7 @@ export default function Hero() {
       <div className="absolute bottom-[-180px] right-[-160px] w-[320px] sm:w-[420px] h-[320px] sm:h-[420px] bg-rose-100/40 rounded-full blur-[120px]" />
 
       <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-[0.92fr_1fr] gap-4 sm:gap-8 lg:gap-12 items-center">
+        <div className="grid lg:grid-cols-[0.88fr_1fr] gap-4 sm:gap-8 lg:gap-12 items-center lg:items-start">
           {/* LEFT CONTENT — first on mobile */}
           <div className="order-1 lg:order-1 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-pink-100 shadow-sm mx-auto lg:mx-0">
@@ -297,7 +297,9 @@ export default function Hero() {
               </span>
             </div>
 
-            <h1 className="mt-6 mx-auto max-w-[340px] sm:max-w-[580px] text-center lg:text-left text-[#0F172A] font-black leading-[1] tracking-[-0.03em] text-[28px] sm:text-[48px] lg:text-[68px] xl:text-[76px]">
+            <h1
+              className="mt-6 mx-auto w-full max-w-[300px] sm:max-w-[520px] lg:max-w-none text-center lg:text-left text-[#0F172A] font-black leading-[1] tracking-[-0.03em] text-[28px] sm:text-[48px] lg:text-[68px] xl:text-[76px]"
+            >
               Create Proposal Pages,
               <br />
               <span className="bg-gradient-to-r from-[#ff2670] via-[#ff4d8d] to-[#ff6aa2] bg-clip-text text-transparent">
@@ -305,14 +307,18 @@ export default function Hero() {
               </span>
             </h1>
 
-            <p className="mt-5 text-[#475569] text-[15px] sm:text-[16px] lg:text-[17px] leading-[1.7] max-w-[540px] mx-auto lg:mx-0">
+            <p
+              className="mt-5 text-[#475569] text-[15px] sm:text-[16px] lg:text-[17px] leading-[1.7] max-w-[300px] sm:max-w-[540px] mx-auto lg:mx-0"
+            >
               Design proposal pages, anniversary surprises, birthday wishes, countdowns and premium featured celebrations for the people who matter most.
             </p>
 
-            <div className="mt-8 flex flex-col sm:flex-row gap-4 items-center justify-center lg:justify-start w-full">
+            <div
+              className="mt-8 flex flex-col lg:flex-row gap-4 items-center lg:items-stretch justify-center lg:justify-start w-full"
+            >
               <Link
                 href="/contact-us-surprise"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-full max-w-[320px] mx-auto sm:max-w-none"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-full max-w-[320px] lg:max-w-[280px] mx-auto lg:mx-0 flex-shrink-0"
               >
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-white/15 flex items-center justify-center">
@@ -328,7 +334,7 @@ export default function Hero() {
 
               <Link
                 href="/share-your-story"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-full max-w-[320px] mx-auto sm:max-w-none"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-full max-w-[320px] lg:max-w-[280px] mx-auto lg:mx-0 flex-shrink-0"
               >
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-pink-600">
@@ -345,7 +351,7 @@ export default function Hero() {
           </div>
 
           {/* RIGHT IMAGE — second on mobile */}
-          <div className="relative order-2 lg:order-2 mt-6 sm:mt-8 lg:mt-0 w-full">
+          <div className="relative order-2 lg:order-2 mt-6 sm:mt-8 lg:-mt-6 w-full">
             {/* Mobile: h-[260px] / tablet: sm:h-[340px] */}
             <div className="lg:hidden overflow-hidden rounded-[24px] sm:rounded-[30px]">
               <div className="relative h-[420px] sm:h-[520px] overflow-hidden rounded-[28px] border border-pink-100 bg-white shadow-[0_20px_55px_rgba(255,77,141,0.16)]">
