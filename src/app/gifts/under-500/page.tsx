@@ -173,7 +173,7 @@ export default function Under500Page() {
       <section className="relative isolate overflow-hidden pt-28 pb-24 px-4 sm:px-6 lg:px-8">
         <div className="absolute inset-0 -z-10 bg-cover bg-center" style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=1600&h=900&fit=crop)' }} />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-amber-950/80 via-amber-900/60 to-orange-900/60" />
-        <div className="mx-auto max-w-5xl text-center text-white relative z-10">
+        <div className="mx-auto max-w-7xl text-center text-white relative z-10">
           <span className="inline-block text-[11px] uppercase tracking-[0.5em] text-amber-300 mb-8 font-semibold bg-white/10 backdrop-blur-sm px-6 py-2.5 rounded-full border border-amber-200/20">
             WARMTH & THOUGHT • BUDGET GUIDE 2026
           </span>
@@ -187,10 +187,10 @@ export default function Under500Page() {
             <span className="text-amber-300 text-lg font-light italic">Thoughtful. Warm. Meaningful.</span>
             <span className="w-12 sm:w-20 h-[2px] bg-amber-400 rounded-full" />
           </div>
-          <p className="text-lg sm:text-xl text-amber-50/80 max-w-3xl mx-auto leading-relaxed font-light">
+          <p className="text-lg sm:text-xl text-amber-50/80 max-w-7xl mx-auto leading-relaxed font-light">
             The most meaningful gifts are not always the most expensive. Sometimes a handwritten note, a carefully chosen keepsake, or a thoughtful surprise creates more emotion than a luxury purchase.
           </p>
-          <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto">
+          <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-7xl mx-auto">
             <div className="rounded-2xl border border-amber-200/20 bg-amber-900/30 backdrop-blur-sm p-4 sm:p-5">
               <div className="text-2xl sm:text-3xl font-bold text-amber-200">35+</div>
               <p className="text-xs text-amber-300/80 mt-1.5 tracking-wider uppercase">Curated Ideas</p>
@@ -218,7 +218,7 @@ export default function Under500Page() {
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">Curated Selection</span>
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 tracking-tight">Top 10 Gifts Under ₹500 <span className="text-amber-600">($6)</span></h2>
             <div className="w-16 h-[3px] bg-amber-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">These ideas balance emotional impact, personal meaning, and presentation potential.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">These ideas balance emotional impact, personal meaning, and presentation potential.</p>
           </div>
           <div className="grid gap-6 lg:grid-cols-2">
             {topFeaturedGifts.map((gift, idx) => (
@@ -254,7 +254,7 @@ export default function Under500Page() {
 
       {/* ===== 3. WARM STORYTELLING ===== */}
       <section className="py-24 sm:py-28 px-4 sm:px-6 lg:px-8 bg-amber-50/60">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-14 text-center">
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">The Heart of Giving</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">Why ₹500 <span className="text-amber-600">($6)</span> Gifts Create the Deepest Connections</h2>
@@ -314,7 +314,7 @@ export default function Under500Page() {
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">Compare & Decide</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">How Top Budget Gifts Compare</h2>
             <div className="w-12 h-[3px] bg-amber-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">Not all budget gifts are created equal. See which ones pack the most emotional punch.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">Not all budget gifts are created equal. See which ones pack the most emotional punch.</p>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {comparisonData.map((row) => (
@@ -437,7 +437,7 @@ export default function Under500Page() {
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">Expand Your Options</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">25 More Gift Ideas Under ₹500 <span className="text-amber-600">($6)</span></h2>
             <div className="w-12 h-[3px] bg-amber-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">Thoughtfully curated alternatives, each under ₹500 ($6).</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">Thoughtfully curated alternatives, each under ₹500 ($6).</p>
           </div>
           <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {remainingGifts.map((gift) => (
@@ -470,7 +470,7 @@ export default function Under500Page() {
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">Trending Now</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">Romantic Gift Trends 2026</h2>
             <div className="w-12 h-[3px] bg-amber-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">Discover what couples are gifting most this year.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">Discover what couples are gifting most this year.</p>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {trends2026.map((trend) => (
@@ -492,7 +492,7 @@ export default function Under500Page() {
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">By Occasion</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">Gifts For Every Occasion</h2>
             <div className="w-12 h-[3px] bg-amber-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">Find the perfect gift for every romantic milestone.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">Find the perfect gift for every romantic milestone.</p>
           </div>
           <div className="grid gap-5 grid-cols-2 sm:grid-cols-3 lg:grid-cols-6">
             {occasions.map((occ) => (
@@ -513,7 +513,7 @@ export default function Under500Page() {
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">Handmade With Love</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">DIY Romantic Gifts Under ₹300 <span className="text-amber-600">($3.60)</span></h2>
             <div className="w-12 h-[3px] bg-amber-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">The most luxurious budget gifts are often homemade. These ideas cost under ₹300 ($3.60) but feel priceless.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">The most luxurious budget gifts are often homemade. These ideas cost under ₹300 ($3.60) but feel priceless.</p>
           </div>
           <div className="grid gap-8 lg:grid-cols-3">
             {diyGifts.map((diy) => (
@@ -542,7 +542,7 @@ export default function Under500Page() {
 
       {/* ===== 11. PEOPLE ALSO SEARCH FOR ===== */}
       <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-amber-50/40">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">Explore More</span>
             <h2 className="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight">People Also Search For</h2>
@@ -572,12 +572,12 @@ export default function Under500Page() {
 
       {/* ===== 12. FAQ ===== */}
       <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-3xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-14 text-center">
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">Got Questions?</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">Frequently Asked Questions</h2>
             <div className="w-12 h-[3px] bg-amber-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">Common questions about choosing and gifting romantic presents on a budget.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">Common questions about choosing and gifting romantic presents on a budget.</p>
           </div>
           <div className="space-y-5">
             {[
@@ -612,7 +612,7 @@ export default function Under500Page() {
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-amber-700 mb-5 font-semibold">Keep Exploring</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">Explore More Gift Guides</h2>
             <div className="w-12 h-[3px] bg-amber-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">Find the perfect gift regardless of budget and occasion.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">Find the perfect gift regardless of budget and occasion.</p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {internalLinks.map((link) => (
@@ -636,12 +636,12 @@ export default function Under500Page() {
           <div className="absolute top-10 left-10 text-[200px] font-black text-amber-200 select-none" style={{ fontFamily: 'serif' }}>❤</div>
           <div className="absolute bottom-10 right-10 text-[200px] font-black text-amber-200 select-none" style={{ fontFamily: 'serif' }}>₹</div>
         </div>
-        <div className="mx-auto max-w-4xl text-center relative z-10">
+        <div className="mx-auto max-w-7xl text-center relative z-10">
           <span className="inline-block text-[11px] uppercase tracking-[0.5em] text-amber-300 mb-8 font-semibold bg-white/5 backdrop-blur-sm px-6 py-2.5 rounded-full border border-amber-200/10">LoveVerse Editorial</span>
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight mb-8">The value of a gift is not measured by its price.</h2>
           <div className="w-16 h-[3px] bg-amber-400 mx-auto mb-8 rounded-full" />
-          <p className="text-lg sm:text-xl leading-relaxed max-w-3xl mx-auto text-amber-100 font-light">It is measured by the smile it creates.</p>
-          <p className="text-base sm:text-lg leading-relaxed max-w-2xl mx-auto text-amber-200/70 font-light mt-6">A ₹200 ($2.40) keepsake chosen with care can become more meaningful than a luxury purchase chosen without thought. Because romance lives in intention. And the most memorable gifts are the ones that make someone feel truly seen.</p>
+          <p className="text-lg sm:text-xl leading-relaxed max-w-7xl mx-auto text-amber-100 font-light">It is measured by the smile it creates.</p>
+          <p className="text-base sm:text-lg leading-relaxed max-w-7xl mx-auto text-amber-200/70 font-light mt-6">A ₹200 ($2.40) keepsake chosen with care can become more meaningful than a luxury purchase chosen without thought. Because romance lives in intention. And the most memorable gifts are the ones that make someone feel truly seen.</p>
           <Link href="/gifts" className="mt-10 inline-flex items-center justify-center rounded-full border-2 border-amber-200 bg-amber-500 px-8 py-4 text-base font-semibold text-amber-950 shadow-xl shadow-amber-500/30 transition hover:bg-amber-400 hover:border-amber-300 hover:shadow-2xl hover:shadow-amber-500/40">
             Explore All Gift Guides <ArrowRight className="ml-3 h-5 w-5" />
           </Link>

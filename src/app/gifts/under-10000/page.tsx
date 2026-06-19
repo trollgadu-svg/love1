@@ -185,7 +185,7 @@ export default function Under10000Page() {
           <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025828/pexels-faizialiphotography-9267840_bpmujj.jpg" alt="Ultimate luxury gifts" fill sizes="100vw" className="object-cover" priority />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/80 via-black/50 to-pink-900/60" />
-        <div className="mx-auto max-w-6xl w-full relative z-10 pt-24 pb-20">
+        <div className="mx-auto max-w-7xl w-full relative z-10 pt-24 pb-20">
           <div className="max-w-3xl">
             <div className="flex items-center gap-3 mb-6">
               <div className="h-px w-8 bg-pink-400" />
@@ -212,7 +212,7 @@ export default function Under10000Page() {
               </span>
             </div>
             <div className="w-24 h-px bg-gradient-to-r from-pink-400 to-transparent mb-8" />
-            <p className="text-lg sm:text-xl text-white/80 max-w-2xl leading-relaxed font-light">
+            <p className="text-lg sm:text-xl text-white/80 max-w-7xl leading-relaxed font-light">
               Enter the pinnacle of luxury gifting. Investment-grade pieces, bespoke creations, and experiences that become the defining moments of your love story.
             </p>
           </div>
@@ -314,7 +314,7 @@ export default function Under10000Page() {
           <div className="mb-16">
             <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Ultimate Selection</p>
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900">Top 10 Ultimate Ideas</h2>
-            <p className="text-gray-500 mt-3 max-w-2xl leading-relaxed">These investment-grade options represent the pinnacle of luxury gifting.</p>
+            <p className="text-gray-500 mt-3 max-w-7xl leading-relaxed">These investment-grade options represent the pinnacle of luxury gifting.</p>
           </div>
           <div className="grid gap-6 lg:grid-cols-2">
             {topFeaturedGifts.map((gift, idx) => (
@@ -357,7 +357,7 @@ export default function Under10000Page() {
             <p className="text-xs uppercase tracking-[0.35em] text-pink-600 font-medium">Fresh & Trending</p>
           </div>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Trending Ultimate Gifts 2026</h2>
-          <p className="text-gray-500 mb-16 max-w-2xl leading-relaxed">These premium gift categories define luxury in 2026.</p>
+          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">These premium gift categories define luxury in 2026.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {trendingGifts.map((item) => (
               <div key={item.title} className="group rounded-2xl border border-gray-200 bg-gradient-to-b from-white to-pink-50/30 p-6 hover:border-pink-300 hover:shadow-lg transition-all duration-300">
@@ -417,7 +417,7 @@ export default function Under10000Page() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <div className="relative h-[280px] sm:h-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl">
-                <Image src="https://images.unsplash.com/photo-1509941943102-edc8d36e2c32?w=600&h=700&fit=crop" alt="Gifts for boyfriend" fill sizes="100vw" className="object-cover" />
+                <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000955/jens-kreuter-PKnn-nXCNhs-unsplash_ckxrkq.jpg" alt="Gifts for boyfriend" fill sizes="100vw" className="object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 sm:left-8 sm:right-8 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 p-5 sm:p-6 text-white">
                   <div className="inline-flex items-center gap-2 bg-pink-600/40 backdrop-blur-sm rounded-full px-3 py-1 text-xs mb-3 w-fit border border-pink-400/30">
@@ -454,7 +454,7 @@ export default function Under10000Page() {
         <div className="mx-auto max-w-7xl">
           <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Complete Collection</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">25+ More Ultimate Ideas</h2>
-          <p className="text-gray-600 mb-16 max-w-2xl leading-relaxed">Explore premium alternatives at the highest luxury tiers. Each one selected for maximum emotional impact.</p>
+          <p className="text-gray-600 mb-16 max-w-7xl leading-relaxed">Explore premium alternatives at the highest luxury tiers. Each one selected for maximum emotional impact.</p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {remainingGifts.map((gift) => (
               <div key={gift.title} className="group relative rounded-2xl border border-gray-200 bg-white p-5 hover:border-pink-200 hover:shadow-lg transition-all duration-300 cursor-default">
@@ -482,7 +482,7 @@ export default function Under10000Page() {
         <div className="mx-auto max-w-7xl">
           <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">At a Glance</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Ultimate Gift Comparison</h2>
-          <p className="text-gray-600 mb-16 max-w-2xl leading-relaxed">At ₹10,000 ($120), you're creating legacy moments.</p>
+          <p className="text-gray-600 mb-16 max-w-7xl leading-relaxed">At ₹10,000 ($120), you're creating legacy moments.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {comparisonCards.map((card) => (
               <div key={card.type} className="rounded-3xl border border-gray-200 bg-white p-6 sm:p-8 hover:shadow-lg hover:border-pink-200 transition-all duration-300">
@@ -519,7 +519,7 @@ export default function Under10000Page() {
         <div className="mx-auto max-w-7xl">
           <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Occasion Guide</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Ultimate Gifts By Occasion</h2>
-          <p className="text-gray-500 mb-16 max-w-2xl leading-relaxed">Find the perfect ultimate gift for every milestone moment.</p>
+          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Find the perfect ultimate gift for every milestone moment.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {occasionGifts.map((occasion) => (
               <Link key={occasion.title} href={occasion.href} className="group relative rounded-3xl overflow-hidden h-[300px] block">
@@ -537,7 +537,7 @@ export default function Under10000Page() {
 
       {/* ===== 10. STORYTELLING ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-rose-50">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-600 mb-3 font-medium text-center">LoveVerse Storytelling</p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-8 text-center">Why Gifts Under ₹10,000 ($120) Create Eternal Legacies</h2>
           <div className="prose prose-lg prose-rose max-w-none">
@@ -560,7 +560,7 @@ export default function Under10000Page() {
 
       {/* ===== 11. PEOPLE ALSO SEARCH FOR ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white border-t border-gray-100">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="flex items-center gap-3 mb-8">
             <Search className="h-5 w-5 text-pink-600" />
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">People Also Search For</h2>
@@ -578,10 +578,10 @@ export default function Under10000Page() {
 
       {/* ===== 12. FAQ ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-pink-50/50 to-white">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Help & Guidance</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Ultimate Gift FAQs</h2>
-          <p className="text-gray-500 mb-16 max-w-2xl leading-relaxed">Everything you need to know about choosing ultimate gifts under ₹10,000 ($120).</p>
+          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Everything you need to know about choosing ultimate gifts under ₹10,000 ($120).</p>
           <div className="space-y-5">
             {faqs.map((faq) => (
               <details key={faq.question} className="group rounded-2xl border border-gray-200/80 bg-white/80 backdrop-blur-sm p-6 hover:border-pink-200/80 transition-all duration-300 shadow-sm">
@@ -604,7 +604,7 @@ export default function Under10000Page() {
         <div className="mx-auto max-w-7xl">
           <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Explore More</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Related Gift Guides</h2>
-          <p className="text-gray-500 mb-16 max-w-2xl leading-relaxed">Continue exploring our curated collection of romantic gift guides.</p>
+          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Continue exploring our curated collection of romantic gift guides.</p>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {internalLinks.map((link) => (
               <Link key={link.title} href={link.href} className="group relative rounded-3xl overflow-hidden h-[320px] block shadow-sm hover:shadow-xl transition-all duration-500">
@@ -629,7 +629,7 @@ export default function Under10000Page() {
           <div className="absolute top-10 left-10 text-[200px] font-black text-white select-none">LV</div>
           <div className="absolute bottom-10 right-10 text-[200px] font-black text-white select-none">26</div>
         </div>
-        <div className="mx-auto max-w-4xl text-center relative z-10">
+        <div className="mx-auto max-w-7xl text-center relative z-10">
           <p className="text-xs uppercase tracking-[0.4em] text-pink-300 mb-6 font-medium">LoveVerse Editorial</p>
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight mb-8">At ₹10,000 ($120), love becomes legacy.</h2>
           <p className="text-lg sm:text-xl lg:text-2xl leading-relaxed max-w-3xl mx-auto text-pink-100 font-light">These are not just gifts—they are monuments to your love.</p>
@@ -647,7 +647,7 @@ export default function Under10000Page() {
               <p className="text-pink-300 text-sm mt-1">($120) Experience becomes eternal memory</p>
             </div>
           </div>
-          <p className="text-pink-200 font-light mb-10 max-w-2xl mx-auto">Premium gifts aren't purchased—they're inherited by time itself, becoming more precious with every passing year.</p>
+          <p className="text-pink-200 font-light mb-10 max-w-7xl mx-auto">Premium gifts aren't purchased—they're inherited by time itself, becoming more precious with every passing year.</p>
           <Link href="/gifts" className="inline-flex items-center justify-center rounded-full border-2 border-white bg-white px-8 py-4 text-lg font-semibold text-pink-700 shadow-xl shadow-pink-500/30 transition hover:bg-pink-100 hover:border-pink-100 hover:scale-105 active:scale-95">
             Explore All Gift Guides <ArrowRight className="ml-3 h-5 w-5" />
           </Link>

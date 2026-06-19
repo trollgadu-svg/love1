@@ -7,14 +7,14 @@ export const atHomeDateIdeas = [
   category: "date-ideas",
 
   image:
-    "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812025/resized_sj-b1B7NEtoyBk-unsplash_wt3iwf.webp",
 
   excerpt:
     "Discover romantic at-home date ideas that transform ordinary evenings into meaningful experiences filled with connection, laughter and unforgettable memories.",
 
   romanceScore: 9.8,
 
-  budget: "₹ - ₹₹",
+  budget: "₹500 - ₹5000($7-$70)",
 
   duration: "1 Hour - Full Evening",
 
@@ -27,14 +27,14 @@ export const atHomeDateIdeas = [
     "Discover the ultimate guide to at-home date ideas featuring movie nights, candlelight dinners, home spa experiences, indoor picnics and romantic activities for couples.",
 
   gallery: [
-  "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1600&auto=format&fit=crop", // cozy couple coffee morning
-
-  "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop", // romantic candlelight dinner
-
-  "https://images.unsplash.com/photo-1528715471579-d1bcf0ba5e83?q=80&w=1600&auto=format&fit=crop", // cooking together
-
-  "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1600&auto=format&fit=crop", // cozy movie night
-
+ "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812030/resized_jahanzeb-ahsan-TLo7RDtONFA-unsplash_tr8dun.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812029/resized_patrick-nguyen-Q5ZHf3jOW0c-unsplash_xfr82i.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812027/resized_ivan-benets-6-zEmwjWDCQ-unsplash_wmdrji.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812026/resized_nicole-geri-JIzTc5oHxb0-unsplash_lggyxi.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812025/resized_sj-b1B7NEtoyBk-unsplash_wt3iwf.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812023/resized_cara-eliason-QwwrrDuhlYg-unsplash_wftte2.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812021/resized_felipe-bustillo-4VDRCoNuvE0-unsplash_qqrpzv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811625/resized_ani-kolleshi-O1fZYFpXvFQ-unsplash_b22909.webp",
 ],
 
   timeline: [

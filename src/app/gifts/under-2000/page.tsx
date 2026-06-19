@@ -153,8 +153,8 @@ export default function Under2000Page() {
           <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025828/pexels-faizialiphotography-9267840_bpmujj.jpg" alt="Luxury romantic gifts" fill sizes="100vw" className="object-cover" priority />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-purple-950/80 via-violet-900/60 to-fuchsia-900/60" />
-        <div className="mx-auto max-w-6xl w-full relative z-10 pt-24 pb-20">
-          <div className="max-w-3xl">
+        <div className="mx-auto max-w-7xl w-full relative z-10 pt-24 pb-20">
+          <div className="max-w-7xl">
             <div className="flex items-center gap-3 mb-6">
               <div className="h-px w-8 bg-purple-400" />
               <span className="text-purple-300 text-xs sm:text-sm uppercase tracking-[0.4em] font-medium">LoveVerse Royal Collection</span>
@@ -167,9 +167,9 @@ export default function Under2000Page() {
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90"><Heart className="h-4 w-4 text-purple-300" /> For Girlfriend • Boyfriend • Couples</span>
             </div>
             <div className="w-24 h-px bg-gradient-to-r from-purple-400 to-transparent mb-8" />
-            <p className="text-lg sm:text-xl text-white/80 max-w-2xl leading-relaxed font-light">Discover premium, personalized gifts that prove thoughtfulness outshines price tags. Enter the world of true luxury at ₹2,000 ($24).</p>
+            <p className="text-lg sm:text-xl text-white/80 max-w-7xl leading-relaxed font-light">Discover premium, personalized gifts that prove thoughtfulness outshines price tags. Enter the world of true luxury at ₹2,000 ($24).</p>
           </div>
-          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl">
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-7xl">
             <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-5 text-center">
               <div className="text-2xl sm:text-3xl font-bold text-purple-200">35</div>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wider">Luxury Ideas</p>
@@ -261,7 +261,7 @@ export default function Under2000Page() {
 
       {/* ===== 3. ROYAL STORYTELLING ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-purple-50 to-white">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <p className="text-xs uppercase tracking-[0.35em] text-purple-600 mb-3 font-medium text-center">LoveVerse Storytelling</p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-8 text-center">Why Gifts Under ₹2,000 <span className="text-purple-600">($24)</span> Feel Truly Luxurious</h2>
           <div className="prose prose-lg prose-purple max-w-none">
@@ -422,7 +422,7 @@ export default function Under2000Page() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <div className="relative h-[280px] sm:h-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl">
-                <Image src="https://images.unsplash.com/photo-1509941943102-edc8d36e2c32?w=600&h=700&fit=crop" alt="Gifts for boyfriend" fill className="object-cover" />
+                <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000955/jens-kreuter-PKnn-nXCNhs-unsplash_ckxrkq.jpg" alt="Gifts for boyfriend" fill className="object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 p-5 sm:p-6 text-white">
                   <div className="inline-flex items-center gap-2 bg-purple-600/40 backdrop-blur-sm rounded-full px-3 py-1 text-xs mb-3 w-fit border border-purple-400/30">
@@ -456,7 +456,7 @@ export default function Under2000Page() {
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-7xl">
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">25 More Luxury Ideas Under ₹2,000 <span className="text-purple-600">($24)</span></h2>
-          <p className="text-gray-600 mb-16 max-w-2xl leading-relaxed">Expand your options with these thoughtfully curated premium alternatives.</p>
+          <p className="text-gray-600 mb-16 max-w-7xl leading-relaxed">Expand your options with these thoughtfully curated premium alternatives.</p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {remainingGifts.map((gift) => (
               <div key={gift.title} className="group relative rounded-2xl border border-purple-200 bg-white p-5 hover:border-purple-400 hover:shadow-lg transition-all cursor-default">
@@ -484,7 +484,7 @@ export default function Under2000Page() {
             <TrendingUp className="h-5 w-5 text-purple-600" />
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Trending Luxury Gifts 2026</h2>
           </div>
-          <p className="text-gray-500 mb-16 max-w-2xl leading-relaxed">These gift categories are gaining popularity this year.</p>
+          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">These gift categories are gaining popularity this year.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {trendingGifts.map((item) => (
               <div key={item.title} className="group rounded-2xl border border-purple-200 bg-gradient-to-b from-white to-purple-50/30 p-6 hover:border-purple-400 hover:shadow-lg transition-all">
@@ -503,7 +503,7 @@ export default function Under2000Page() {
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-7xl">
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Luxury Gifts By Occasion</h2>
-          <p className="text-gray-500 mb-16 max-w-2xl leading-relaxed">Find the perfect gift for every special moment.</p>
+          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Find the perfect gift for every special moment.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {occasionGifts.map((occasion) => (
               <Link key={occasion.title} href={occasion.href} className="group relative rounded-3xl overflow-hidden h-[300px] block">
@@ -521,7 +521,7 @@ export default function Under2000Page() {
 
       {/* ===== 11. PEOPLE ALSO SEARCH FOR ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-purple-50/20 border-t border-purple-100">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="flex items-center gap-3 mb-8">
             <Search className="h-5 w-5 text-purple-600" />
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">People Also Search For</h2>
@@ -547,10 +547,10 @@ export default function Under2000Page() {
 
       {/* ===== 12. FAQ ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <p className="text-xs uppercase tracking-[0.35em] text-purple-600 mb-3 font-medium">Help & Guidance</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
-          <p className="text-gray-500 mb-16 max-w-2xl leading-relaxed">Everything you need to know about choosing premium gifts under ₹2,000 ($24).</p>
+          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Everything you need to know about choosing premium gifts under ₹2,000 ($24).</p>
           <div className="space-y-5">
             {[
               { q: 'What is the best romantic gift under ₹2,000 ($24)?', a: 'Premium watches, designer jewelry, professional photo books, or commissioned art offer lasting value. Quality and personalization matter most at this budget level.' },
@@ -581,7 +581,7 @@ export default function Under2000Page() {
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-purple-50/20">
         <div className="mx-auto max-w-7xl">
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Related Gift Guides</h2>
-          <p className="text-gray-500 mb-16 max-w-2xl leading-relaxed">Continue exploring our curated collection.</p>
+          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Continue exploring our curated collection.</p>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {internalLinks.map((link) => (
               <Link key={link.title} href={link.href} className="group relative rounded-3xl overflow-hidden h-[320px] block shadow-sm hover:shadow-xl transition-all duration-500">
@@ -604,11 +604,11 @@ export default function Under2000Page() {
           <div className="absolute top-10 left-10 text-[200px] font-black text-purple-200 select-none">L</div>
           <div className="absolute bottom-10 right-10 text-[200px] font-black text-purple-200 select-none">V</div>
         </div>
-        <div className="mx-auto max-w-4xl text-center relative z-10">
+        <div className="mx-auto max-w-7xl text-center relative z-10">
           <p className="text-xs uppercase tracking-[0.4em] text-purple-300 mb-6 font-medium">LoveVerse Royal Edit</p>
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight mb-8">Luxury is intention made tangible.</h2>
-          <p className="text-lg sm:text-xl lg:text-2xl leading-relaxed max-w-3xl mx-auto text-purple-100 font-light">At ₹2,000 ($24), every choice matters.</p>
-          <div className="grid sm:grid-cols-3 gap-4 max-w-2xl mx-auto mt-12 mb-12">
+          <p className="text-lg sm:text-xl lg:text-2xl leading-relaxed max-w-7xl mx-auto text-purple-100 font-light">At ₹2,000 ($24), every choice matters.</p>
+          <div className="grid sm:grid-cols-3 gap-4 max-w-7xl mx-auto mt-12 mb-12">
             <div className="rounded-2xl border border-purple-200/20 bg-white/5 backdrop-blur-sm p-5">
               <p className="text-2xl font-bold text-purple-200">₹1,800</p>
               <p className="text-purple-300 text-sm mt-1">($22) Designer jewelry becomes heirloom</p>
@@ -622,7 +622,7 @@ export default function Under2000Page() {
               <p className="text-purple-300 text-sm mt-1">($24) Experience becomes memory</p>
             </div>
           </div>
-          <p className="text-purple-200/70 font-light mb-10 max-w-2xl mx-auto">True luxury is when your partner wears your gift, displays your gift, and shares your gift for years to come.</p>
+          <p className="text-purple-200/70 font-light mb-10 max-w-7xl mx-auto">True luxury is when your partner wears your gift, displays your gift, and shares your gift for years to come.</p>
           <Link href="/gifts" className="inline-flex items-center justify-center rounded-full border-2 border-purple-200 bg-purple-600 px-8 py-4 text-lg font-semibold text-white shadow-xl shadow-purple-500/30 transition hover:bg-purple-500 hover:border-purple-300 hover:scale-105 active:scale-95">
             Explore All Gift Guides <ArrowRight className="ml-3 h-5 w-5" />
           </Link>
