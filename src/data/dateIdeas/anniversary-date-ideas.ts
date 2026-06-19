@@ -24,18 +24,14 @@ export const anniversaryDateIdeas = [
   seoDescription:
     "Discover the ultimate anniversary date ideas guide featuring romantic experiences, luxury celebrations, memorable activities and meaningful ways to celebrate your relationship.",
 
-  gallery: [
-    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932094/everton-vila-AsahNlC0VhQ-unsplash_nousiq.jpg",
-
-    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780940364/nicole-chen-hvarYahLAxc-unsplash_dtohlk.jpg",   
- "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1600",
-    "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1600",
-    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933504/vinarija-perak-ddZBB09L0KI-unsplash_znrpx4.jpg",
+   gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/thomas-grams-yV67Np2NQRg-unsplash_lsxn2v.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932088/vows-on-the-move-p0vZplFhKYI-unsplash_sq5daj.jpg",
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",
-    "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1600",
-    "https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933504/vinarija-perak-ddZBB09L0KI-unsplash_znrpx4.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-8_qwmldl.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_jan-jirasek-7HxZ440_TaM-unsplash_ymaeci.webp"
   ],
-
   timeline: [
     {
       time: "9:00 AM",
@@ -442,6 +438,9 @@ That kind of connection is what keeps love strong year after year.
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780940364/nicole-chen-hvarYahLAxc-unsplash_dtohlk.jpg",
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_jan-jirasek-7HxZ440_TaM-unsplash_ymaeci.webp",
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/joel-overbeck-fGPGd9PFd3w-unsplash_zooupa.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/thomas-grams-yV67Np2NQRg-unsplash_lsxn2v.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932088/vows-on-the-move-p0vZplFhKYI-unsplash_sq5daj.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804187/resized_konstantin-mishchenko-jX8grWrjHuw-unsplash_tyzqoz.webp"
   ],
   timeline: [
@@ -649,7 +648,7 @@ This shared meal becomes a reminder that cooking together is also loving togethe
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932089/manuel-moreno-DGa0LQ0yDPc-unsplash_h3febi.jpg",  excerpt:
     "Celebrate your anniversary with a luxury wellness escape featuring couples massages, private spa rituals and quiet relaxation for meaningful connection.",
   romanceScore: 8,
-  budget: "₹₹₹₹",
+  budget: "₹3000-₹15000($50 - $200)",
   duration: "Full Day",
   bestTime: "Year Round",
   seoTitle:
@@ -660,7 +659,11 @@ This shared meal becomes a reminder that cooking together is also loving togethe
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932089/manuel-moreno-DGa0LQ0yDPc-unsplash_h3febi.jpg",
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/kym-ellis-aF1NPSnDQLw-unsplash_ydjmkw.jpg",
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
-  ],
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933504/vinarija-perak-ddZBB09L0KI-unsplash_znrpx4.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-8_qwmldl.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_jan-jirasek-7HxZ440_TaM-unsplash_ymaeci.webp"
+],
 
   timeline: [
     { time: "10:00 AM", activity: "Arrive at the spa resort and unwind in the relaxation lounge." },
@@ -752,11 +755,11 @@ These small rituals help the experience last beyond the day itself.
   title: "Scenic Mountain Picnic and Hike Anniversary Date",
   category: "date-ideas",
   image:
-    "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=774&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812029/resized_patrick-nguyen-Q5ZHf3jOW0c-unsplash_xfr82i.webp",
   excerpt:
     "Celebrate your anniversary with a scenic mountain hike and a luxury picnic at the summit, blending active adventure with romantic views and meaningful time together.",
   romanceScore: 9,
-  budget: "₹₹₹",
+  budget: "₹2000-₹10000($30 - $150)",
   duration: "Half Day - Full Day",
   bestTime: "Spring - Autumn",
   seoTitle:
@@ -764,9 +767,12 @@ These small rituals help the experience last beyond the day itself.
   seoDescription:
     "Discover a scenic mountain picnic and hike anniversary idea with breathtaking views, meaningful conversation and unforgettable outdoor romance.",
   gallery: [
-    "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600",
-    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811267/resized_upgraded-points-xjTp2RjWg3A-unsplash_myzx45.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811265/resized_darren-lawrence-EpeNGhitrlc-unsplash_wbdnn7.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811626/resized_leo_visions-hqUkno6qO9Q-unsplash_jhmbi9.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811259/resized_jimmy-conover-EdiRlVafUtQ-unsplash_jaaxzt.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781118277/melissa-askew-mYzSRaKLMVE-unsplash_lcqcgr.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780911838/datingscout-WB294UEtDhU-unsplash_o4zag3.jpg",
   ],
   timeline: [
     { time: "8:00 AM", activity: "Start the hike from the trailhead with a packed backpack." },
@@ -854,11 +860,11 @@ These details make the anniversary more memorable and meaningful.
   title: "Cultural City Exploration Anniversary Evening",
   category: "date-ideas",
   image:
-    "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=774&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781894144/resized_yoshitsugu-saito-ylVoOmwotG4-unsplash_ugiwod.webp",
   excerpt:
     "Celebrate your anniversary with a cultural city evening that includes art, music, cuisine and meaningful discoveries in an urban setting.",
   romanceScore: 9,
-  budget: "₹₹₹",
+  budget: "₹300-₹5000($5 - $100)",
   duration: "Evening",
   bestTime: "Year Round",
   seoTitle:
@@ -866,9 +872,13 @@ These details make the anniversary more memorable and meaningful.
   seoDescription:
     "Find a city culture anniversary idea with museum visits, live music, culinary discovery and romantic urban experiences for a memorable celebration.",
   gallery: [
-    "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812030/resized_jahanzeb-ahsan-TLo7RDtONFA-unsplash_tr8dun.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781894144/resized_mahmut-yildiz-DkQvYvCR6Wg-unsplash_rf8tes.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781894144/resized_leandro-de-torres-Mlmi8QnXJWw-unsplash_sbm0qs.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781894145/resized_anh-vy-I0aBAeof-nk-unsplash_wxgxji.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781894145/resized_zac-ong-JHN1-mpgXjo-unsplash_nwmol3.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812025/resized_sj-b1B7NEtoyBk-unsplash_wt3iwf.webp"
+
   ],
   timeline: [
     { time: "5:30 PM", activity: "Begin at a gallery or museum for an art-filled start." },
@@ -949,22 +959,28 @@ The right neighborhood makes the dinner feel like the heart of the celebration.
   title: "Cozy At-Home Movie Night Anniversary",
   category: "date-ideas",
   image:
-    "https://images.unsplash.com/photo-1517511620798-cec17d428bc0?auto=format&fit=crop&w=774&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720411/resized_pexels-pavel-danilyuk-7234322_id8j1c.webp",
   excerpt:
     "Turn your anniversary into a cozy at-home movie night with soft lighting, gourmet snacks and a carefully curated film lineup for heartfelt together-time.",
   romanceScore: 8,
-  budget: "₹₹",
+  budget: "₹500-₹2000($10 - $30)",
   duration: "Evening",
   bestTime: "Year Round",
   seoTitle:
     "Cozy Home Movie Night Anniversary | Intimate Anniversary Ideas | LoveVerse",
   seoDescription:
     "Find a cozy at-home movie night anniversary idea with luxury snacks, romantic ambiance and thoughtful details for a memorable celebration at home.",
+ 
   gallery: [
-    "https://images.unsplash.com/photo-1517511620798-cec17d428bc0?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1600"
-  ],
+ "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812030/resized_jahanzeb-ahsan-TLo7RDtONFA-unsplash_tr8dun.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812029/resized_patrick-nguyen-Q5ZHf3jOW0c-unsplash_xfr82i.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812027/resized_ivan-benets-6-zEmwjWDCQ-unsplash_wmdrji.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812026/resized_nicole-geri-JIzTc5oHxb0-unsplash_lggyxi.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812025/resized_sj-b1B7NEtoyBk-unsplash_wt3iwf.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812023/resized_cara-eliason-QwwrrDuhlYg-unsplash_wftte2.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812021/resized_felipe-bustillo-4VDRCoNuvE0-unsplash_qqrpzv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811625/resized_ani-kolleshi-O1fZYFpXvFQ-unsplash_b22909.webp",
+],
   timeline: [
     { time: "6:00 PM", activity: "Create a cozy home theater area with blankets and pillows." },
     { time: "6:30 PM", activity: "Prepare gourmet snacks, wine and a special dessert." },
@@ -1048,7 +1064,7 @@ These small moments create the emotional depth that makes the night unforgettabl
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/kym-ellis-aF1NPSnDQLw-unsplash_ydjmkw.jpg",  excerpt:
     "Celebrate your anniversary among vines with a vineyard wine tasting date that blends elegant flavors, scenic views and romantic quiet time.",
   romanceScore: 9,
-  budget: "₹₹₹",
+  budget: "₹2000-₹10000($30 - $150)",
   duration: "Afternoon - Evening",
   bestTime: "Late Spring - Fall",
   seoTitle:
@@ -1058,8 +1074,12 @@ These small moments create the emotional depth that makes the night unforgettabl
   gallery: [
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933509/zan-lazarevic-WrueFKpTlQs-unsplash_wcrp03.jpg",    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933506/dan-meyers-0AgtPoAARtE-unsplash_xsat6p.jpg",
-"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933504/vinarija-perak-ddZBB09L0KI-unsplash_znrpx4.jpg",  ],
-  timeline: [
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933504/vinarija-perak-ddZBB09L0KI-unsplash_znrpx4.jpg",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812023/resized_cara-eliason-QwwrrDuhlYg-unsplash_wftte2.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812021/resized_felipe-bustillo-4VDRCoNuvE0-unsplash_qqrpzv.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811625/resized_ani-kolleshi-O1fZYFpXvFQ-unsplash_b22909.webp",
+],
+timeline: [
     { time: "2:00 PM", activity: "Arrive at the vineyard and begin with a private tour." },
     { time: "3:00 PM", activity: "Sample wines with a guided tasting paired with cheese." },
     { time: "4:30 PM", activity: "Enjoy a picnic or winery lunch among the vines." },
@@ -1144,7 +1164,7 @@ These souvenirs help you revisit the anniversary long after the day ends.
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",  excerpt:
     "Create a magical rooftop anniversary with stargazing, candles, and a gourmet dinner under the open sky for an unforgettable romantic evening.",
   romanceScore: 10,
-  budget: "₹₹₹",
+  budget: "₹500-₹2000($10 - $30)",
   duration: "Evening",
   bestTime: "Clear Nights",
   seoTitle:
@@ -1153,7 +1173,13 @@ These souvenirs help you revisit the anniversary long after the day ends.
     "Discover a rooftop stargazing anniversary dinner idea with candles, cozy seating and celestial romance for a memorable couples celebration.",
   gallery: [
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1600"
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-pavel-danilyuk-9143831_ac6mxw.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722645/resized_pexels-vlada-karpovich-8528746_wbvxob.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781722645/resized_pexels-freestockpro-9260467_ams6up.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720413/resized_pexels-olly-3973943_cqamvc.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-pavel-danilyuk-9143831_ac6mxw.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-beccacorreiaph-8487027_zjq7wn.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-6_xts8hy.webp"
   ],
   timeline: [
     { time: "7:00 PM", activity: "Set up a rooftop table with soft lighting and comfortable seating." },
@@ -1236,7 +1262,7 @@ These details help the stars become part of your anniversary story.
   title: "Art Gallery and Craft Workshop Anniversary Date",
   category: "date-ideas",
   image:
-    "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=774&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932087/andrew-neel-acowe0pCVBg-unsplash_k62bry.jpg",
   excerpt:
     "Mark your anniversary with art gallery visits and a hands-on craft workshop that inspire creativity, conversation and a lasting keepsake.",
   romanceScore: 9,
@@ -1247,10 +1273,16 @@ These details help the stars become part of your anniversary story.
     "Art Gallery Craft Workshop Anniversary Date | Creative Anniversary Ideas | LoveVerse",
   seoDescription:
     "Discover an art gallery and craft workshop anniversary date idea with creative exploration, intimate conversation and a meaningful keepsake experience.",
-  gallery: [
-    "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1600",
-    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600"
+    gallery: [
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_velizar-ivanov-rbBfl8Ls8-c-unsplash_e3lqpt.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_vitaly-gariev-nA2yJiC8aeI-unsplash_oqh5m5.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_vitaly-gariev-j5mdse1hf_M-unsplash_dj76eo.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_vitaly-gariev-P3xX-O97tEU-unsplash_pkiqne.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_toa-heftiba-9vNFtkm-Pus-unsplash_ehecyq.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781797762/resized_vitaly-gariev-m2S72ik44kc-unsplash_hhdavh.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-3_wigdev.webp",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780933504/vinarija-perak-ddZBB09L0KI-unsplash_znrpx4.jpg",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
   ],
   timeline: [
     { time: "3:00 PM", activity: "Visit a gallery or museum and explore the exhibits together." },
