@@ -230,7 +230,7 @@ export default function BirthdayGiftsPage() {
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Frequently Asked Questions</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gift FAQs</h2>
           </div>
-          <div className="mx-auto max-w-4xl space-y-4">
+          <div className="mx-auto max-w-7xl space-y-4">
             {faqs.map((faq, i) => (
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
@@ -253,7 +253,7 @@ export default function BirthdayGiftsPage() {
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-300 mb-6">LoveVerse Editorial</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">Celebrate their birthday with a gift that tells your story.</h2>
-          <p className="mt-8 text-base sm:text-lg max-w-4xl mx-auto text-rose-100">
+          <p className="mt-8 text-base sm:text-lg max-w-7xl mx-auto text-rose-100">
             The best birthday gifts are chosen with intention, presented with care, and remembered forever.<br />LoveVerse helps you create moments that last a lifetime.
           </p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">

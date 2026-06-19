@@ -1,139 +1,77 @@
-import LoveStoryCategoryPage from "@/components/loveStories/LoveStoryCategoryPage";
-import { soulmateStories } from "../data";
+import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
+import { soulmateStories } from "../data/soulmateStories";
 
-// Story data module import for soulmate stories
 export const metadata = {
-  title:
-    "Beautiful Soulmate Stories & Forever Love | LoveVerse",
-
-  description:
-    "Read emotional soulmate stories, forever love journeys and unforgettable romantic experiences.",
-
-  keywords: [
-    "soulmate stories",
-    "forever love stories",
-    "destiny romance stories",
-    "emotional soulmate journeys",
-    "soulmate relationship stories",
-    "love that feels destined",
-    "romantic soulmate tales",
-    "soulmate love journeys",
-  ],
-
-  alternates: {
-    canonical:
-      "https://myloveverse.com/love-stories/soulmate-stories",
+  title: "Soulmate Stories — Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+  description: "Read emotional soulmate stories about destiny, twin flame connections, forever love, and the unforgettable moment two souls recognize each other across time.",
+  openGraph: {
+    title: "Soulmate Stories — Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+    description: "Explore soulmate connection stories, destined love, twin flame journeys and emotional forever bonds.",
+    url: "https://myloveverse.com/love-stories/soulmate-stories",
+    siteName: "LoveVerse",
+    type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Soulmate Stories — Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+    description: "Explore soulmate connection stories, destined love, twin flame journeys and emotional forever bonds.",
+  },
+  keywords: ["soulmate stories", "destiny love stories", "twin flame connections", "forever love stories", "soulmate connection", "meant to be together", "romantic destiny", "emotional soulmate journeys"],
+  alternates: { canonical: "https://myloveverse.com/love-stories/soulmate-stories" },
 };
 
 export default function Page() {
   return (
-    <LoveStoryCategoryPage
+    <EditorialCategoryPage
       title="Soulmate Stories"
-      description="Explore beautiful soulmate stories filled with destiny, forever love and emotional relationship journeys."
-      heroBadge="Soulmate Romance Collection"
-      heroHeadline="When Two Souls"
-      heroAccentHeadline="Find Each Other"
-      heroDescription="Read uplifting stories of soulmate connections, deep emotional chemistry, and love that feels destined."
-      quickFactsTitle="Quick Facts"
-      quickFactsSubheading="The Heart of Soulmate Romance"
-      popularThemesTitle="Popular Soulmate Romance Themes"
-      popularThemesSubheading="Soulmate Romance Themes Couples Love"
-      quickFacts={[
-        { label: "Bond", value: "Unforgettable connection" },
-        { label: "Theme", value: "Destiny and love" },
-        { label: "Feeling", value: "Soulful romance" },
-        { label: "Journey", value: "Heartfelt discovery" },
-      ]}
-      seoSections={[
-        {
-          heading: "What Makes Soulmate Stories Magical",
-          paragraphs: [
-            "Soulmate stories celebrate the rare feeling of meeting someone who seems to understand you completely.",
-            "These tales are about emotional resonance, shared purpose, and the way true love can feel both effortless and profound.",
-          ],
-        },
-        {
-          heading: "Finding Forever In The Small Moments",
-          paragraphs: [
-            "Many soulmate stories begin with small moments that unexpectedly grow into lifelong connection.",
-            "The most memorable stories highlight how two people feel seen, supported, and truly home with one another.",
-          ],
-        },
-      ]}
-      popularThemes={[
-        "Destined Connections",
-        "Instant Chemistry",
-        "Shared Dreams",
-        "Deep Emotional Bonds",
-        "Forever Love",
-      ]}
-      faqs={[
-        {
-          question: "How do soulmate stories differ from regular love stories?",
-          answer:
-            "Soulmate stories focus on deep emotional connection, destiny, and the feeling that two people were meant to find one another.",
-        },
-        {
-          question: "Can soulmate stories be true?",
-          answer:
-            "Yes. Many couples describe soulmate love as a strong emotional bond and a sense of belonging with their partner.",
-        },
-        {
-          question: "What makes someone feel like a soulmate?",
-          answer:
-            "It feels like being truly seen, understood, and instinctively connected at a deeper level than before.",
-        },
-        {
-          question: "Are soulmate stories always romantic?",
-          answer:
-            "Most are romantic, but they also often include emotional honesty, shared values, and a sense of comfort.",
-        },
-        {
-          question: "Can soulmate bonds grow over time?",
-          answer:
-            "Yes. Many soulmate stories start with attraction and deepen through shared experiences and emotional trust.",
-        },
-        {
-          question: "What themes appear in soulmate stories?",
-          answer:
-            "Themes of destiny, synchronicity, healing, and mutual support are common in soulmate narratives.",
-        },
-        {
-          question: "Do soulmate stories encourage self-reflection?",
-          answer:
-            "They often do, because finding a soulmate can prompt people to understand themselves more deeply.",
-        },
-        {
-          question: "Can soulmate stories help you believe in love?",
-          answer:
-            "Yes. They offer hopeful examples of deep connection and the idea that love can feel meant to be.",
-        },
-        {
-          question: "Is destiny important in soulmate stories?",
-          answer:
-            "Destiny is a common theme, but the most meaningful stories still emphasize effort, communication, and care.",
-        },
-        {
-          question: "How do soulmate stories end well?",
-          answer:
-            "With mutual understanding, lasting commitment, and the sense that both people choose each other every day.",
-        },
-      ]}
-      relatedLinks={[
-        { label: "Romantic Love Stories", href: "/love-stories/romantic-love-stories" },
-        { label: "Real Love Stories", href: "/love-stories/real-love-stories" },
-        { label: "Long Distance Love Stories", href: "/love-stories/long-distance-love-stories" },
-        { label: "Proposal Stories", href: "/love-stories/proposal-stories" },
-        { label: "Emotional Love Stories", href: "/love-stories/emotional-love-stories" },
-        { label: "All Love Stories", href: "/love-stories" },
-      ]}
-      finalSeoHeading="True Soulmate Connection"
-      finalSeoParagraphs={[
-        "Soulmate stories inspire hope and remind us that deep emotional connection is possible when two people truly see each other.",
-        "These tales encourage us to trust our hearts and cherish the love that feels meant to last.",
-      ]}
+      description="Explore emotional soulmate stories about destiny, twin flame connections, and the forever bonds that transcend time and distance."
       stories={soulmateStories}
+      heroImage="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889696/resized_pexels-asadphoto-1024981_tyw38o.webp"
+      categorySlug="soulmate-stories"
+      seoContent={{
+        intro: "Soulmate stories remind us that some connections are written in the stars. Whether you believe in one true soulmate or the soulmates we choose to build together, these narratives capture the profound moment when two people recognize something timeless in each other. Each story explores the quiet certainty of knowing you have found the person who feels like home. From chance encounters that feel destined to relationships that grow stronger through every challenge, soulmate stories celebrate the deep emotional bond that defines love at its most transformative. These are not fairy tales—they are real experiences shared by real people who dared to believe in something deeper.",
+        whyReadersLove: "Readers are drawn to soulmate stories because they speak to the universal longing for a connection that feels preordained. These narratives offer hope, reassurance, and the beautiful reminder that meaningful love is possible. They validate the feeling that some people enter our lives for a reason, and that love can be both gentle and powerful.",
+        sections: [
+          {
+            heading: "Destiny And Romantic Connections",
+            paragraphs: [
+              "Destiny in love often feels like a series of small moments leading to one life-changing meeting. Soulmate stories capture this beautifully—missed trains, wrong turns, unexpected encounters that rearrange our lives forever. Readers love the magic of ordinary moments becoming extraordinary.",
+              "When two people meet against all odds, the story feels larger than life. These narratives remind us that love often arrives when we least expect it, and that timing—however mysterious—plays a role in every great romance. The belief that some meetings are meant to be gives soulmate stories their emotional power.",
+            ],
+          },
+          {
+            heading: "Twin Flame Connections",
+            paragraphs: [
+              "Twin flame relationships are often described as mirror connections—intense, transformative, and deeply reflective. Unlike casual romance, twin flame bonds push both individuals to grow, heal, and become their most authentic selves. Soulmate stories that explore this dynamic offer readers a glimpse into love as a catalyst for personal evolution.",
+              "These narratives are not always easy. Twin flame connections can involve separation, challenge, and profound self-discovery. But the depth of emotion and the sense of recognition make these stories unforgettable. Readers connect with the raw honesty and the belief that love can be both a comfort and a call to become more.",
+            ],
+          },
+          {
+            heading: "Forever Love And Emotional Bonds",
+            paragraphs: [
+              "Forever love in soulmate stories is not about perfection—it is about persistence. These narratives show couples who choose each other through joy and hardship, growth and change. The emotional bond between soulmates is built on trust, vulnerability, and the quiet commitment to stay present through every season of life.",
+              "Readers find comfort in the enduring quality of these relationships. In a world where love can feel fleeting, soulmate stories offer the reassurance that deep, lasting connection is real. They celebrate the beauty of growing old together, of knowing someone so completely that words become unnecessary.",
+            ],
+          },
+          {
+            heading: "How Soulmate Stories Inspire Hope",
+            paragraphs: [
+              "Soulmate stories inspire hope because they affirm that love is not random. Whether through fate, timing, or conscious choice, these narratives suggest that meaningful relationships are available to those who remain open to connection. They encourage readers to trust their hearts, pay attention to signs, and believe in the possibility of profound love.",
+              "For those who have not yet found their person, soulmate stories offer a vision of what is possible. For those who have, they validate the miracle of having found someone who feels like a mirror to the soul. Hope, after all, is the quiet thread that runs through every great love story.",
+            ],
+          },
+        ],
+      }}
+      faqs={[
+        { question: "Are soulmates real?", answer: "Many people believe soulmates are real—whether as destined partners or as connections we build through deep emotional commitment. Soulmate stories celebrate both perspectives and show that meaningful love is possible." },
+        { question: "How do you know someone is your soulmate?", answer: "Soulmate recognition often feels like coming home—a deep sense of comfort, understanding, and being truly seen. These stories capture that unique moment of knowing." },
+        { question: "What is a twin flame?", answer: "A twin flame is often described as a mirror soul—a connection that challenges you to grow, heal, and become your highest self. Unlike soulmates, twin flame bonds are intensely transformative." },
+        { question: "Can soulmate stories help me believe in love again?", answer: "Yes. Soulmate stories remind readers that deep, meaningful connections are real and possible. They offer hope and emotional reassurance." },
+        { question: "Are soulmate relationships perfect?", answer: "No. Soulmate relationships require effort, communication, and growth. What makes them special is the depth of emotional connection and the commitment to stay present through challenges." },
+        { question: "What makes soulmate stories different from other love stories?", answer: "Soulmate stories emphasize destiny, emotional recognition, and a sense of timeless connection. They focus on the journey of finding a person who feels like home." },
+        { question: "Can I share my soulmate story on LoveVerse?", answer: "Yes! LoveVerse welcomes real soulmate stories from readers who want to share their journey of destiny, connection, and forever love." },
+        { question: "Why are soulmate stories so emotional?", answer: "Soulmate stories explore the deepest human longing—to be truly known and deeply loved. That vulnerability makes them profoundly emotional and relatable." },
+      ]}
     />
   );
 }

@@ -241,7 +241,7 @@ export default function ExperienceGiftsForCouplesPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#111111]/90 via-[#111111]/70 to-[#111111]/50" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/60 via-transparent to-[#111111]/40" />
         </div>
-        <div className="relative mx-auto max-w-5xl text-center">
+        <div className="relative mx-auto max-w-7xl text-center">
           <span className="inline-block text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">
             LoveVerse Editorial
           </span>
@@ -254,7 +254,7 @@ export default function ExperienceGiftsForCouplesPage() {
             <br />
             <span className="text-[#C9A96E]">The Best Gifts Are Lived.</span>
           </p>
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/50">
+          <p className="mx-auto mt-6 max-w-7xl text-base leading-relaxed text-white/50">
             Curated Romantic Escapes, Luxury Adventures & Memories For A Lifetime
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
@@ -270,7 +270,7 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== INFO BAR (no reading time) ===== */}
       <section className="border-b border-[#111111]/10 bg-white px-4 sm:px-6 lg:px-8 py-6">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-center">
             <div>
               <p className="text-[10px] uppercase tracking-[0.25em] text-[#111111]/40">Written By</p>
@@ -292,7 +292,7 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== TOC (reduced to 6) ===== */}
       <section className="sticky top-0 z-40 border-b border-[#111111]/10 bg-white/95 backdrop-blur-sm px-4 sm:px-6 lg:px-8 py-3 shadow-sm">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="flex items-center justify-center gap-1.5 sm:gap-3 overflow-x-auto no-scrollbar">
             {[
               { label: 'Best Gifts', href: '#best-gifts' },
@@ -316,7 +316,7 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== EDITORIAL INTRO: WHY EXPERIENCES (full width editorial block) ===== */}
       <section className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[1.2fr,0.8fr] lg:items-center">
             <div>
               <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">The LoveVerse Philosophy</span>
@@ -360,14 +360,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 01 · BEST GIFTS (with image editorial) ===== */}
       <section id="best-gifts" className="bg-[#F8F5EF] px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">01 — Best Gifts</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Best Experience Gifts{' '}
               <span className="font-serif italic text-[#C9A96E]">For Couples</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-[#111111]/60">
               From romantic dinners to private yacht days — twenty unforgettable experiences curated for every style of couple.
             </p>
           </div>
@@ -409,14 +409,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 02 · LUXURY EXPERIENCES (with image grid) ===== */}
       <section id="luxury-experiences" className="bg-[#111111] px-4 sm:px-6 lg:px-8 py-16 lg:py-24 text-white">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">02 — Luxury</span>
             <h2 className="mt-4 text-3xl font-light sm:text-4xl lg:text-5xl">
               Luxury Experiences That Feel{' '}
               <span className="font-serif italic text-[#C9A96E]">Extraordinary</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-white/50">
+            <p className="mx-auto mt-4 max-w-7xl text-white/50">
               Luxury is not just about price. It is about thoughtful detail, seamless service, and elevated moments that make a couple feel cherished.
             </p>
           </div>
@@ -491,14 +491,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 03 · ADVENTURE EXPERIENCES (with image grid) ===== */}
       <section id="adventure-experiences" className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">03 — Adventure</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Adventure Experiences{' '}
               <span className="font-serif italic text-[#C9A96E]">For Two</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-[#111111]/60">
               For the couple who craves excitement — experiences that strengthen trust, spark adrenaline, and create stories for a lifetime.
             </p>
           </div>
@@ -570,14 +570,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 04 · TRAVEL EXPERIENCES (editorial block) ===== */}
       <section id="travel-experiences" className="bg-[#F8F5EF] px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">04 — Travel</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Travel Experiences That Feel{' '}
               <span className="font-serif italic text-[#C9A96E]">Effortless</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-[#111111]/60">
               Travel is one of the most powerful experience gifts a couple can receive. It creates new rituals, introduces fresh scenery, and gives them a shared story.
             </p>
           </div>
@@ -642,14 +642,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 05 · FOOD & WELLNESS ===== */}
       <section id="food-experiences" className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">05 — Food & Wellness</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Food, Wine & Wellness{' '}
               <span className="font-serif italic text-[#C9A96E]">For Two</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-[#111111]/60">
               Shared meals and wellness rituals are a classic way to celebrate connection and restore balance together.
             </p>
           </div>
@@ -707,14 +707,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 06 · FEATURED COUPLE STORY (magazine layout) ===== */}
       <section id="featured-story" className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">06 — Featured Story</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Stories From Couples Who Chose{' '}
               <span className="font-serif italic text-[#C9A96E]">Experience Gifts</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-[#111111]/60">
               Real stories show how experience gifts become meaningful chapters in a relationship.
             </p>
           </div>
@@ -784,14 +784,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 07 · LUXURY DESTINATIONS GALLERY ===== */}
       <section id="luxury-gallery" className="bg-[#111111] px-4 sm:px-6 lg:px-8 py-16 lg:py-24 text-white">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">07 — Destinations</span>
             <h2 className="mt-4 text-3xl font-light sm:text-4xl lg:text-5xl">
               Luxury Destinations{' '}
               <span className="font-serif italic text-[#C9A96E]">Gallery</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-white/50">
+            <p className="mx-auto mt-4 max-w-7xl text-white/50">
               Four extraordinary places designed for romance, wonder, and timeless memories.
             </p>
           </div>
@@ -845,14 +845,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 08 · ROMANTIC EXPERIENCES / HIGH TRAFFIC KEYWORD SECTIONS ===== */}
       <section id="romantic-experiences" className="bg-[#F8F5EF] px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">08 — Romantic</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Romantic Experiences{' '}
               <span className="font-serif italic text-[#C9A96E]">For Couples</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-[#111111]/60">
               Romance is about presence, attention, and quiet luxury. These experiences help you craft a date that feels intentional and unforgettable.
             </p>
           </div>
@@ -881,7 +881,7 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 09 · HIGH TRAFFIC KEYWORDS EDITORIAL ===== */}
       <section className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">09 — More Inspiration</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -935,7 +935,7 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== ROMANTIC QUOTE SECTION ===== */}
       <section className="bg-[#111111] px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <span className="inline-block text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">LoveVerse Wisdom</span>
           <blockquote className="mt-8">
             <p className="text-3xl font-light leading-relaxed text-white sm:text-4xl lg:text-5xl">
@@ -960,14 +960,14 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 10 · GIFT COMPANIES ===== */}
       <section className="bg-[#F8F5EF] px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">10 — Partners</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Top Experience Gift{' '}
               <span className="font-serif italic text-[#C9A96E]">Companies</span>
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-[#111111]/60">
               Trusted companies offering premium experience gifts that are easy to book and beautifully packaged.
             </p>
           </div>
@@ -996,7 +996,7 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 11 · FAQ ===== */}
       <section id="faq" className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">11 — FAQ</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -1025,7 +1025,7 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== 12 · RELATED GUIDES ===== */}
       <section className="bg-[#F8F5EF] px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">12 — Explore More</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -1058,7 +1058,7 @@ export default function ExperienceGiftsForCouplesPage() {
 
       {/* ===== LUXURY CTA ===== */}
       <section className="bg-[#111111] px-4 py-20 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <span className="inline-block text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">
             LoveVerse
           </span>
@@ -1066,7 +1066,7 @@ export default function ExperienceGiftsForCouplesPage() {
             Turn your next gift into a{' '}
             <span className="font-serif italic text-[#C9A96E]">memory you keep forever</span>
           </h2>
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/50">
+          <p className="mx-auto mt-6 max-w-7xl text-base leading-relaxed text-white/50">
             Choose an experience that feels personal, elevated, and easy to enjoy. The right gift is not just a present — it is a moment you both remember together.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">

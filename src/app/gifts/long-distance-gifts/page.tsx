@@ -79,7 +79,7 @@ export default function LongDistanceGiftsPage() {
             Long Distance Gifts
             <span className="block mt-2">That Bridge The Miles</span>
           </h1>
-          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-4xl mx-auto leading-relaxed">
+          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-7xl mx-auto leading-relaxed">
             Distance means so much when someone means everything. Discover gifts that bring your heart closer, no matter how far apart you are.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
@@ -228,7 +228,7 @@ export default function LongDistanceGiftsPage() {
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Frequently Asked Questions</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Long Distance Gift FAQs</h2>
           </div>
-          <div className="mx-auto max-w-4xl space-y-4">
+          <div className="mx-auto max-w-7xl space-y-4">
             {faqs.map((faq, i) => (
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
@@ -251,7 +251,7 @@ export default function LongDistanceGiftsPage() {
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-300 mb-6">LoveVerse LDR Collection</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">Distance is temporary. Love is forever.</h2>
-          <p className="mt-8 text-base sm:text-lg max-w-4xl mx-auto text-rose-100">
+          <p className="mt-8 text-base sm:text-lg max-w-7xl mx-auto text-rose-100">
             Let LoveVerse help you find gifts that make the miles feel smaller<br />and your connection feel stronger than ever.
           </p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">

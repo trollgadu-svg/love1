@@ -197,12 +197,12 @@ const NAV_SECTIONS: NavSection[] = [
       // Romantic
       { label: "— Romantic —", href: "#", icon: <Sparkle className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Proposal Gifts", href: "/gifts/proposal-gifts", icon: <Diamond className="w-[15px] h-[15px]" /> },
-      { label: "Romantic Surprises", href: "/gifts/romantic-surprises", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Surprises", href: "/gifts/romantic-surprise-box-ideas", icon: <Sparkle className="w-[15px] h-[15px]" /> },
       { label: "Soulmate Gifts", href: "/gifts/soulmate-gifts", icon: <Infinity className="w-[15px] h-[15px]" /> },
-      { label: "Personalized Gifts", href: "/gifts/personalized-gifts", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "Personalized Gifts", href: "/gifts/personalized-romantic-gifts", icon: <Gem className="w-[15px] h-[15px]" /> },
       { label: "Long Distance Gifts", href: "/gifts/long-distance-gifts", icon: <MapPin className="w-[15px] h-[15px]" /> },
       { label: "Apology Gifts", href: "/gifts/apology-gifts", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
-      { label: "Experience Gifts", href: "/gifts/experience-gifts", icon: <Music className="w-[15px] h-[15px]" /> },
+      { label: "Experience Gifts", href: "/gifts/experience-gifts-for-couples", icon: <Music className="w-[15px] h-[15px]" /> },
       // By Budget
       { label: "— By Budget —", href: "#", icon: <Gem className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Under ₹500", href: "/gifts/under-500", icon: <Gem className="w-[15px] h-[15px]" /> },

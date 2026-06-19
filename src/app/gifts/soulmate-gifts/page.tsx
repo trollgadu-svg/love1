@@ -341,9 +341,9 @@ export default function SoulmateGiftsPage() {
     <main className="bg-white text-slate-900">
       <section className="relative overflow-hidden bg-linear-to-br from-pink-50 via-white to-red-50 py-20 px-4 sm:px-6 lg:px-8">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(236,72,153,0.15),transparent_40%)]" />
-        <div className="relative mx-auto max-w-6xl">
+        <div className="relative mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-            <div className="mx-auto max-w-3xl lg:mx-0">
+            <div className="mx-auto max-w-7xl lg:mx-0">
               <p className="mb-6 text-sm font-semibold uppercase tracking-[0.3em] text-pink-700">Soulmate Gifts</p>
               <h1 className="text-4xl font-black tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
                 101 Meaningful Gifts
@@ -392,7 +392,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="table-of-contents" className="border-t border-slate-200 bg-white py-12 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-2xl font-bold text-slate-950">On this page</h2>
           <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[
@@ -418,7 +418,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
             <div className="rounded-4xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
               <h2 className="text-3xl font-bold text-slate-950">Soulmate Gift Finder</h2>
@@ -468,9 +468,9 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Editor’s Choice</h2>
-          <p className="mt-3 max-w-2xl text-slate-600">These are the soulmate gifts our editors believe tell the strongest love story.</p>
+          <p className="mt-3 max-w-7xl text-slate-600">These are the soulmate gifts our editors believe tell the strongest love story.</p>
           <div className="mt-8 grid gap-6 lg:grid-cols-3">
             {editorPicks.map((pick) => (
               <div key={pick.title} className="rounded-4xl border border-slate-200 bg-white p-8 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
@@ -484,7 +484,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="what-is-a-soulmate-gift" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
             <div className="rounded-4xl bg-white p-10 shadow-sm ring-1 ring-slate-200">
               <h2 className="text-3xl font-bold text-slate-950">What Is A Soulmate Gift?</h2>
@@ -538,7 +538,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="signs" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-8 lg:grid-cols-[1fr_0.75fr] lg:items-start">
             <div>
               <h2 className="text-3xl font-bold text-slate-950">Signs You’ve Found Your Soulmate</h2>
@@ -576,11 +576,11 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="best-gifts" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[0.95fr_0.65fr] lg:items-start">
             <div>
               <h2 className="text-3xl font-bold text-slate-950">Best Soulmate Gifts</h2>
-              <p className="mt-4 max-w-2xl text-slate-600">A quick comparison of soulmate gift categories helps you choose the right direction — the type of gift, the emotional pull, and the moments it is made to celebrate.</p>
+              <p className="mt-4 max-w-7xl text-slate-600">A quick comparison of soulmate gift categories helps you choose the right direction — the type of gift, the emotional pull, and the moments it is made to celebrate.</p>
               <div className="mt-10 overflow-hidden rounded-4xl border border-slate-200 bg-white shadow-sm">
                 <table className="min-w-full divide-y divide-slate-200 text-left text-sm">
                   <thead className="bg-slate-50">
@@ -636,9 +636,9 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="budget-guides" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Gift Budget Guide</h2>
-          <p className="mt-4 max-w-2xl text-slate-600">Find soulmate gifts that feel meaningful at every budget level, from intimate tokens to luxurious experiences that become part of your shared story.</p>
+          <p className="mt-4 max-w-7xl text-slate-600">Find soulmate gifts that feel meaningful at every budget level, from intimate tokens to luxurious experiences that become part of your shared story.</p>
           <div className="mt-10 grid gap-6 lg:grid-cols-2 xl:grid-cols-3">
             {budgetSections.map((section) => (
               <div key={section.title} className="rounded-4xl border border-slate-200 bg-white p-8 shadow-sm">
@@ -656,7 +656,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="personalized" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
             <div className="rounded-4xl bg-pink-50 p-10 shadow-sm ring-1 ring-pink-200">
               <h2 className="text-3xl font-bold text-slate-950">Personalized Soulmate Gifts</h2>
@@ -690,7 +690,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="luxury" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
             <div>
               <h2 className="text-3xl font-bold text-slate-950">Luxury Soulmate Gifts</h2>
@@ -725,7 +725,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="jewelry" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="rounded-4xl bg-linear-to-tr from-pink-50 via-white to-red-50 p-10 shadow-sm ring-1 ring-pink-200">
             <h2 className="text-3xl font-bold text-slate-950">Soulmate Jewelry</h2>
             <p className="mt-4 text-slate-600 leading-8">
@@ -743,7 +743,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="memory-gifts" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Memory Gifts</h2>
           <p className="mt-4 text-slate-600 leading-8">
             Memory gifts are the soulmate gift category that feels most like a personal time capsule. They preserve the small moments, the inside jokes, and the milestones you will revisit for years.
@@ -759,7 +759,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="experience-gifts" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Experience Gifts</h2>
           <p className="mt-4 text-slate-600 leading-8">
             Experiences are gifts you carry in your heart. For soulmates, they create new memories, deepen trust, and turn ordinary days into stories you tell forever.
@@ -775,7 +775,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="soulmate-quote" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="rounded-4xl bg-linear-to-r from-pink-50 via-white to-slate-50 p-12 text-center shadow-sm ring-1 ring-pink-200">
             <p className="text-6xl font-black leading-none text-pink-200">“</p>
             <p className="mt-6 text-2xl font-semibold text-slate-950">The soulmate gift is the one that feels like it belonged in your story before it was ever wrapped. It arrives as a memory, a promise, and a bridge to every chapter yet to come.</p>
@@ -785,9 +785,9 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="gift-timeline" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">A Soulmate Gift Timeline</h2>
-          <p className="mt-4 max-w-2xl text-slate-600">Soulmate gifts are not just one moment. They can be part of a timeline of connection — from first sparks to lifelong rituals.</p>
+          <p className="mt-4 max-w-7xl text-slate-600">Soulmate gifts are not just one moment. They can be part of a timeline of connection — from first sparks to lifelong rituals.</p>
           <div className="mt-10 relative">
             <div className="absolute left-5 top-0 h-full w-px bg-pink-200" aria-hidden="true" />
             <div className="space-y-10">
@@ -795,7 +795,7 @@ export default function SoulmateGiftsPage() {
                 <div key={step.title} className="relative pl-14">
                   <div className="absolute left-0 top-2 flex h-10 w-10 items-center justify-center rounded-full bg-pink-600 text-sm font-semibold text-white">{index + 1}</div>
                   <h3 className="text-2xl font-semibold text-slate-950">{step.title}</h3>
-                  <p className="mt-3 text-slate-600 leading-8 max-w-3xl">{step.detail}</p>
+                  <p className="mt-3 text-slate-600 leading-8 max-w-7xl">{step.detail}</p>
                 </div>
               ))}
             </div>
@@ -804,7 +804,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="relationship-stage" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Gifts By Relationship Stage</h2>
           <p className="mt-4 text-slate-600 leading-8">
             The right soulmate gift changes as your relationship grows. Use this guide to match the moment you are in with a gift that feels meaningful for now.</p>
@@ -824,7 +824,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="love-language" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[1fr_0.8fr] lg:items-start">
             <div>
               <h2 className="text-3xl font-bold text-slate-950">Soulmate Gifts By Love Language</h2>
@@ -848,7 +848,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="personality" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Gifts By Personality</h2>
           <p className="mt-4 text-slate-600 leading-8">
             Choose a soulmate gift that fits the personality behind the love. Different hearts are moved by different expressions of romance.
@@ -869,7 +869,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="occasion" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Gifts By Occasion</h2>
           <p className="mt-4 text-slate-600 leading-8">
             Certain occasions call for soulmate gifts that feel ceremonial, deliberate, and built to last.
@@ -890,7 +890,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="for-her" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[1fr_0.95fr] lg:items-center">
             <div>
               <h2 className="text-3xl font-bold text-slate-950">Best Soulmate Gifts For Women</h2>
@@ -919,7 +919,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="for-him" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[0.95fr_1fr] lg:items-center">
             <div className="rounded-4xl bg-white p-10 shadow-sm ring-1 ring-slate-200">
               <h2 className="text-3xl font-bold text-slate-950">Best Soulmate Gifts For Men</h2>
@@ -948,7 +948,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="couples" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Gifts For Couples</h2>
           <p className="mt-4 text-slate-600 leading-8">
             Gifts for soulmate couples are meant to be experienced together. They are the ideas that help build shared rituals, new memories, and a stronger partnership.
@@ -964,7 +964,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="traditions" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Traditions Around The World</h2>
           <p className="mt-4 text-slate-600 leading-8">
             Unique cultural rituals can inspire your soulmate gift. These traditions show how love is celebrated differently, and how you can borrow the most romantic ideas for your own story.
@@ -987,7 +987,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="stories" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">LoveVerse Soulmate Stories</h2>
           <p className="mt-4 text-slate-600 leading-8">
             Real soulmate stories make gift ideas feel alive. These moments show how thoughtful presents become treasured parts of a couple’s shared history.
@@ -1006,7 +1006,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="mistakes" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="rounded-4xl bg-linear-to-br from-white via-pink-50 to-red-50 p-10 shadow-sm ring-1 ring-pink-200">
             <h2 className="text-3xl font-bold text-slate-950">Soulmate Gift Mistakes</h2>
             <p className="mt-4 text-slate-600 leading-8">
@@ -1024,7 +1024,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="people-also-ask" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">People Also Ask</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {[
@@ -1043,9 +1043,9 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="people-also-search" className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">People Also Search For</h2>
-          <p className="mt-4 max-w-2xl text-slate-600">These related search ideas help capture the wider soulmate gift intent and suggest other ways people look for meaning, memory, and romance.</p>
+          <p className="mt-4 max-w-7xl text-slate-600">These related search ideas help capture the wider soulmate gift intent and suggest other ways people look for meaning, memory, and romance.</p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {peopleAlsoSearchFor.map((term) => (
               <div key={term} className="rounded-4xl border border-slate-200 bg-pink-50 p-6 shadow-sm">
@@ -1057,9 +1057,9 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="quick-gift-finder" className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Quick Soulmate Gift Finder</h2>
-          <p className="mt-4 max-w-2xl text-slate-600">If you want to choose fast, start with the mood that matches your relationship and then pick one of the gift styles below.</p>
+          <p className="mt-4 max-w-7xl text-slate-600">If you want to choose fast, start with the mood that matches your relationship and then pick one of the gift styles below.</p>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {quickFinderCards.map((card) => (
               <div key={card.label} className="rounded-4xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
@@ -1072,9 +1072,9 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="gift-checklist" className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">How To Choose The Perfect Soulmate Gift</h2>
-          <p className="mt-4 max-w-2xl text-slate-600">Use this checklist to keep your soulmate gift meaningful, memorable, and truly connected to the love you share.</p>
+          <p className="mt-4 max-w-7xl text-slate-600">Use this checklist to keep your soulmate gift meaningful, memorable, and truly connected to the love you share.</p>
           <div className="mt-10 grid gap-6 sm:grid-cols-2">
             {soulmateChecklist.map((item) => (
               <div key={item.title} className="rounded-4xl border border-slate-200 bg-slate-50 p-8 shadow-sm">
@@ -1087,7 +1087,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section id="faq" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Soulmate Gifts FAQ</h2>
           <p className="mt-4 text-slate-600 leading-8">
             The most common soulmate gift questions, answered with romance, clarity, and practical advice.
@@ -1104,7 +1104,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section className="border-t border-slate-200 bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <h2 className="text-3xl font-bold text-slate-950">Related Guides</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {relatedGuides.map((guide) => (
@@ -1124,7 +1124,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section className="py-12 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-4xl rounded-4xl border border-slate-200 bg-slate-50 p-10 shadow-sm">
+        <div className="mx-auto max-w-7xl rounded-4xl border border-slate-200 bg-slate-50 p-10 shadow-sm">
           <p className="text-sm uppercase tracking-[0.28em] text-pink-700">Written By</p>
           <h2 className="mt-3 text-3xl font-bold text-slate-950">LoveVerse</h2>
           <p className="mt-4 text-slate-600 leading-8">Relationship writers · Gift experts</p>
@@ -1133,7 +1133,7 @@ export default function SoulmateGiftsPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl rounded-4xl bg-white p-10 shadow-sm ring-1 ring-slate-200">
+        <div className="mx-auto max-w-7xl rounded-4xl bg-white p-10 shadow-sm ring-1 ring-slate-200">
           <div className="grid gap-8 lg:grid-cols-[1.3fr_0.7fr] lg:items-center">
             <div>
               <h2 className="text-3xl font-bold text-slate-950">Ready to choose a soulmate gift?</h2>

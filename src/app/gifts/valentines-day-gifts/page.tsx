@@ -305,7 +305,7 @@ export default function ValentinesDayGiftsPage() {
       <section className="relative min-h-[85vh] flex items-center overflow-hidden bg-[#111111] px-4 sm:px-6 lg:px-8">
         <div className="absolute inset-0 bg-[url('/LoveVerse.png')] bg-cover bg-center opacity-5" />
         <div className="absolute inset-0 bg-gradient-to-br from-[#111111] via-[#1a1a1a] to-[#0d0d0d]" />
-        <div className="relative mx-auto w-full max-w-6xl">
+        <div className="relative mx-auto w-full max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-[1.3fr_0.8fr] lg:items-center">
             <div>
               <p className="text-xs uppercase tracking-[0.35em] text-[#C9A96E]">LoveVerse Curated</p>
@@ -317,7 +317,7 @@ export default function ValentinesDayGiftsPage() {
                   DAY GIFTS
                 </h1>
               </div>
-              <p className="mt-6 max-w-2xl text-2xl font-light leading-relaxed text-white/80">
+              <p className="mt-6 max-w-7xl text-2xl font-light leading-relaxed text-white/80">
                 101 Romantic, Luxury &<br />
                 Personalized Gift Ideas
               </p>
@@ -366,7 +366,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── STICKY NAV ─── */}
       <section className="sticky top-0 z-20 border-b border-[#e5ddd0] bg-white/95 backdrop-blur-sm py-3">
-        <div className="mx-auto flex max-w-6xl overflow-x-auto whitespace-nowrap items-center gap-2 px-4 sm:px-6 scrollbar-hide">
+        <div className="mx-auto flex max-w-7xl overflow-x-auto whitespace-nowrap items-center gap-2 px-4 sm:px-6 scrollbar-hide">
           {[
             { label: 'Featured', href: '#featured-collections' },
             { label: 'Editor&rsquo;s Choice', href: '#editor-choice' },
@@ -392,13 +392,13 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── FEATURED COLLECTIONS ─── */}
       <section id="featured-collections" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Featured Valentine's Collection</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Curated for the ones who matter most
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#555]">
+            <p className="mx-auto mt-4 max-w-7xl text-base leading-relaxed text-[#555]">
               Discover our handpicked selection of the finest Valentine's gifts, each chosen for its ability to transform a moment into a memory.
             </p>
           </div>
@@ -434,7 +434,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── EDITOR'S CHOICE ─── */}
       <section id="editor-choice" className="bg-[#F7F3ED] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Editor's Choice</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -463,7 +463,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── BEST VALENTINE'S GIFTS ─── */}
       <section id="best-gifts" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Best Valentine's Day Gifts</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -490,7 +490,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── LUXURY GIFTS ─── */}
       <section id="luxury-gifts" className="bg-[#111111] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Luxury Valentine's Gifts</p>
             <h2 className="mt-4 text-3xl font-light text-white sm:text-4xl lg:text-5xl">
@@ -523,7 +523,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── PERSONALIZED GIFTS ─── */}
       <section id="personalized-gifts" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Personalized Valentine's Gifts</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -556,7 +556,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── EXPERIENCE GIFTS ─── */}
       <section id="experience-gifts" className="bg-[#F7F3ED] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Experience Valentine's Gifts</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -583,7 +583,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── BY RELATIONSHIP STAGE ─── */}
       <section id="relationship-stage" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Gifts By Relationship Stage</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -611,7 +611,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── BY RELATIONSHIP LENGTH ─── */}
       <section id="relationship-length" className="bg-[#F7F3ED] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Gifts By Relationship Length</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -637,7 +637,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── BY PERSONALITY ─── */}
       <section id="by-personality" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Gifts By Personality</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -672,7 +672,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── BY ZODIAC SIGN ─── */}
       <section id="zodiac" className="bg-[#F7F3ED] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Valentine's Gifts By Zodiac Sign</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -695,7 +695,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── BY OCCUPATION ─── */}
       <section id="occupation" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Gifts By Occupation</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -721,7 +721,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── QUOTE DIVIDER ─── */}
       <section className="bg-[#111111] py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <blockquote className="text-2xl font-light text-white/90 italic">
             &ldquo;The best Valentine's gifts are reminders that someone was paying attention to the small details of who you are.&rdquo;
           </blockquote>
@@ -731,7 +731,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── WHY VALENTINE'S GIFTS MATTER ─── */}
       <section className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-start">
             <div>
               <div className="mb-6">
@@ -773,7 +773,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── GIFTS FOR GIRLFRIEND ─── */}
       <section id="gifts-for-girlfriend" className="bg-[#F7F3ED] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-6">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Valentine's Gifts For Girlfriend</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -825,7 +825,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── GIFTS FOR BOYFRIEND ─── */}
       <section id="gifts-for-boyfriend" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-6">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Valentine's Gifts For Boyfriend</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -877,7 +877,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── GIFTS FOR WIFE ─── */}
       <section id="gifts-for-wife" className="bg-[#F7F3ED] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-6">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Valentine's Gifts For Wife</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -929,7 +929,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── GIFTS FOR HUSBAND ─── */}
       <section id="gifts-for-husband" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-6">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Valentine's Gifts For Husband</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -981,7 +981,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── STORIES ─── */}
       <section id="stories" className="bg-[#F7F3ED] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">LoveVerse Stories</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -1004,7 +1004,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── QUOTE DIVIDER ─── */}
       <section className="bg-[#111111] py-16 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <blockquote className="text-2xl font-light text-white/90 italic">
             &ldquo;The most valuable Valentine's gift is your partner knowing that you see them — completely, honestly, and with intention.&rdquo;
           </blockquote>
@@ -1014,7 +1014,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── FAQ ─── */}
       <section id="faq" className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">FAQ</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -1034,7 +1034,7 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── RELATED GUIDES ─── */}
       <section id="related-guides" className="bg-[#F7F3ED] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.35em] text-[#C9A96E]">Related Guides</p>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -1063,12 +1063,12 @@ export default function ValentinesDayGiftsPage() {
 
       {/* ─── FINAL CTA ─── */}
       <section className="bg-[#111111] py-20 px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-6xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <p className="text-xs uppercase tracking-[0.35em] text-[#C9A96E]/60">Final CTA</p>
           <h2 className="mt-4 text-3xl font-light text-white sm:text-4xl lg:text-5xl">
             Make this Valentine's Day the one they remember
           </h2>
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-white/50">
+          <p className="mx-auto mt-6 max-w-7xl text-base leading-8 text-white/50">
             Choose a gift that speaks to your story, your love language, and your shared future. Use LoveVerse to turn Valentine's Day into a celebration of connection, attention, and unforgettable moments.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

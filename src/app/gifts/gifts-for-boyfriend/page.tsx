@@ -498,7 +498,7 @@ export default function GiftsForBoyfriendPage() {
           <div className="absolute inset-0 bg-black/65" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/30" />
         </div>
-        <div className="relative max-w-4xl mx-auto text-center">
+        <div className="relative max-w-7xl mx-auto text-center">
           <span className="inline-flex items-center justify-center text-sm uppercase tracking-[0.45em] text-[#C9A96E]">
             LOVEVERSE EDITORIAL
           </span>
@@ -508,7 +508,7 @@ export default function GiftsForBoyfriendPage() {
             <span className="block mt-2 text-[#C9A96E]">Your Boyfriend</span>
           </h1>
 
-          <p className="mt-5 max-w-2xl mx-auto text-base sm:text-lg text-white/80 leading-relaxed">
+          <p className="mt-5 max-w-7xl mx-auto text-base sm:text-lg text-white/80 leading-relaxed">
             A luxe gift guide crafted for romantic moments,
             premium experiences, and thoughtful keepsakes
             that feel cinematic from start to finish.
@@ -538,7 +538,7 @@ export default function GiftsForBoyfriendPage() {
       {/* Featured Luxury Gallery - Replaces Quick Gift Finder */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Featured Luxury Gallery</h2>
             <p className="mt-4 text-lg text-[#111111]/70">
@@ -567,7 +567,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="gift-by-occasion" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Gifts For Every Occasion</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Editorial gift categories that feel polished, premium, and ready for the moment.</p>
@@ -596,7 +596,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="romantic-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Top Gift Picks For Boyfriend</h2>
             <p className="mt-4 text-lg text-[#111111]/70">An editorial layout designed for premium recommendations and polished storytelling.</p>
@@ -634,7 +634,7 @@ export default function GiftsForBoyfriendPage() {
           <div className="max-w-full text-center lg:pb-6">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111] mb-4`}>Gift Ideas By Personality</h2>
-            <p className="mx-auto max-w-2xl text-lg text-[#111111]/70">Browse handsome personality cards and choose the gift that fits his style.</p>
+            <p className="mx-auto max-w-7xl text-lg text-[#111111]/70">Browse handsome personality cards and choose the gift that fits his style.</p>
           </div>
 
           <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -664,7 +664,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="loveverse-stories" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>LoveVerse Stories</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Real stories that inspire thoughtful gifts, memorable moments, and emotional connection.</p>
@@ -693,7 +693,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="featured-gallery" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Featured Gallery</h2>
             <p className="mt-4 text-lg text-[#111111]/70">A refined edit of premium gift moments and luxury inspiration.</p>
@@ -722,7 +722,7 @@ export default function GiftsForBoyfriendPage() {
       <section id="luxury-gifts" className="relative py-20 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(201,169,110,0.12),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(255,255,255,0.06),transparent_30%)]" />
         <div className="relative max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className="text-sm uppercase tracking-[0.35em] text-[#C9A96E]/90 mb-4">LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle}`}>Luxury Gifts For Boyfriend</h2>
             <p className="mt-4 text-lg text-white/60">Elevated gift ideas and premium categories for the most memorable moments.</p>
@@ -747,7 +747,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="romantic-destinations" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Gift-Worthy Destinations</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Image-rich destination cards curated for romantic escapes and adventure getaways.</p>
@@ -777,7 +777,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="love-language" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Love Language Essentials</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Minimal premium cards for the ways he feels most loved.</p>
@@ -796,7 +796,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="relationship-stage" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Gifts For Every Stage Of Love</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Curated gift ideas designed for every chapter of your relationship.</p>
@@ -817,7 +817,7 @@ export default function GiftsForBoyfriendPage() {
       </section>
 
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-7xl mx-auto text-center">
           <p className="text-4xl sm:text-6xl font-extrabold text-white leading-tight">
             &ldquo;The best gifts are the ones that feel like they were made just for him.&rdquo;
           </p>
@@ -825,8 +825,8 @@ export default function GiftsForBoyfriendPage() {
       </section>
 
       <section id="faqs" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
-        <div className="max-w-3xl mx-auto">
-          <div className="max-w-3xl">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Frequently Asked Questions</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Comprehensive FAQ guide with expert answers on choosing, personalizing, and gifting for your boyfriend.</p>
@@ -839,7 +839,7 @@ export default function GiftsForBoyfriendPage() {
                   {faq.question}
                   <span className="ml-4 text-xl text-[#111111]/40 transition-transform duration-300 group-open:rotate-45 shrink-0">+</span>
                 </summary>
-                <div className="mt-4 text-sm text-[#111111]/60 leading-relaxed max-w-2xl">
+                <div className="mt-4 text-sm text-[#111111]/60 leading-relaxed max-w-7xl">
                   {faq.answer}
                 </div>
               </details>
@@ -850,7 +850,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="budget-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Gifts By Budget</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Find the perfect gift at any price point. Thoughtful gifting isn&rsquo;t about spending more&mdash;it&rsquo;s about choosing the right gift.</p>
@@ -870,7 +870,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="occasion-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Gifts By Occasion</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Find the perfect gift for every special moment and relationship milestone.</p>
@@ -889,7 +889,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="gift-comparisons" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Gift Type Comparisons</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Understand the differences between popular gift categories to make the best choice.</p>
@@ -909,7 +909,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section id="eeat-section" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className="text-sm uppercase tracking-[0.7em] text-[#C9A96E] mb-4">EDITORIAL CREDENTIALS</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] mb-6">About This Guide</h2>
           </div>
@@ -935,7 +935,7 @@ export default function GiftsForBoyfriendPage() {
 
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className={`${sectionTitle} text-[#111111]`}>Perfect Gifts For Your Boyfriend: An Editorial Guide</h2>
             <p className="mt-4 text-lg text-[#111111]/70">A thoughtful, stylish guide to help you choose gifts that feel personal, polished, and unforgettable. Whether you&rsquo;re shopping for an <Link href="/gifts/anniversary-gifts" className="text-[#C9A96E] hover:text-[#C9A96E]/80 underline">anniversary</Link>, <Link href="/date-ideas" className="text-[#C9A96E] hover:text-[#C9A96E]/80 underline">special occasion</Link>, or just because.</p>
@@ -980,7 +980,7 @@ export default function GiftsForBoyfriendPage() {
       </section>
 
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
-        <div className="max-w-2xl mx-auto text-center">
+        <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Ready To Make His Gift Unforgettable?</h2>
           <p className="text-lg text-white/60 mb-8">Choose a thoughtful gift that feels personal, premium, and made just for him. Start exploring curated ideas designed to create a memorable surprise that celebrates your unique love story.</p>
           <Link href="/gifts" className="inline-block rounded-full px-10 py-5 bg-[#C9A96E] text-[#111111] font-bold shadow-2xl transition-transform duration-300 hover:scale-105">

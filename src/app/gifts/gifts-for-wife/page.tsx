@@ -520,7 +520,7 @@ export default function GiftsForWifePage() {
   return (
     <main className="min-h-screen bg-white">
       <section className="px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto py-4 text-sm text-gray-600">
+        <div className="max-w-7xl mx-auto py-4 text-sm text-gray-600">
           <nav aria-label="Breadcrumb" className="inline-flex items-center gap-2">
             <Link href="/" className="hover:text-rose-700">Home</Link>
             <span>/</span>
@@ -533,7 +533,7 @@ export default function GiftsForWifePage() {
 
       {/* Hero Section */}
       <section className="relative py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-rose-50 via-white to-pink-50">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
             Best Gifts For Wife (2026):<br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-600 to-pink-600">
@@ -564,7 +564,7 @@ export default function GiftsForWifePage() {
       </section>
 
       <section className="sticky top-16 z-10 bg-white border-b border-gray-200 py-4">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-2xl border border-gray-200 bg-white shadow-sm p-4 md:p-5">
             <div className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-rose-600">Jump To</div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 md:gap-3 text-sm">
@@ -592,7 +592,7 @@ export default function GiftsForWifePage() {
       </section>
 
       <section className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">LoveVerse Editor's Choice</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {editorPicks.map((pick, index) => (
@@ -608,7 +608,7 @@ export default function GiftsForWifePage() {
 
       {/* Quick Gift Finder */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-gray-50">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8 text-center">
             Find The Perfect Gift For Your Wife
           </h2>
@@ -633,7 +633,7 @@ export default function GiftsForWifePage() {
 
       {/* Top Gifts */}
       <section id="best-gifts" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
             Best Gifts For Wife
           </h2>
@@ -659,7 +659,7 @@ export default function GiftsForWifePage() {
 
       {/* Luxury Gifts */}
       <section id="luxury" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-rose-50 to-pink-50">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
             Luxury Gifts For Wife
           </h2>
@@ -690,7 +690,7 @@ export default function GiftsForWifePage() {
 
       {/* Personalized Gifts */}
       <section id="personalized" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Personalized Gifts For Wife
           </h2>
@@ -712,7 +712,7 @@ export default function GiftsForWifePage() {
 
       {/* Unique Gifts */}
       <section id="unique-gifts" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-white to-rose-50">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Unique Gifts For Wife
           </h2>
@@ -730,7 +730,7 @@ export default function GiftsForWifePage() {
 
       {/* Anniversary Gifts */}
       <section id="anniversary" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-red-50">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Anniversary Gifts For Wife
           </h2>
@@ -764,7 +764,7 @@ export default function GiftsForWifePage() {
 
       {/* Experience Gifts */}
       <section id="experience-gifts" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
             Experience Gifts For Wife
           </h2>
@@ -785,7 +785,7 @@ export default function GiftsForWifePage() {
 
       {/* Gifts By Occasion */}
       <section id="gifts-by-occasion" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-white to-rose-50">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Gifts By Occasion
           </h2>
@@ -802,7 +802,7 @@ export default function GiftsForWifePage() {
 
       {/* Gifts By Marriage Stage */}
       <section id="marriage-stages" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Gifts By Marriage Stage
           </h2>
@@ -819,7 +819,7 @@ export default function GiftsForWifePage() {
 
       {/* Gifts By Personality */}
       <section id="gifts-by-personality" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-rose-50 to-white">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Gifts By Personality
           </h2>
@@ -836,7 +836,7 @@ export default function GiftsForWifePage() {
 
       {/* Love Language Gifts */}
       <section id="love-language" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Love Language Gift Ideas
           </h2>
@@ -853,7 +853,7 @@ export default function GiftsForWifePage() {
 
       {/* LoveVerse Stories */}
       <section id="loveverse-stories" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-rose-50 to-pink-50">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             LoveVerse Stories
           </h2>
@@ -870,7 +870,7 @@ export default function GiftsForWifePage() {
 
       {/* Marriage Timeline */}
       <section id="marriage-timeline" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Marriage Timeline
           </h2>
@@ -886,14 +886,14 @@ export default function GiftsForWifePage() {
       </section>
 
       <section className="py-10 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-white via-rose-50 to-pink-50">
-        <div className="max-w-4xl mx-auto rounded-3xl border border-rose-200 bg-white p-10 text-center shadow-sm">
+        <div className="max-w-7xl mx-auto rounded-3xl border border-rose-200 bg-white p-10 text-center shadow-sm">
           <p className="text-xl sm:text-2xl font-semibold text-gray-900">{romanticQuote}</p>
         </div>
       </section>
 
       {/* Budget Friendly */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-green-50">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
             Thoughtful Gifts At Every Price Point
           </h2>
@@ -924,7 +924,7 @@ export default function GiftsForWifePage() {
 
       {/* DIY Gifts */}
       <section id="diy-gifts" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             DIY Romantic Gifts For Wife
           </h2>
@@ -947,7 +947,7 @@ export default function GiftsForWifePage() {
 
       {/* How To Choose */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             How To Choose The Perfect Gift For Your Wife
           </h2>
@@ -994,7 +994,7 @@ export default function GiftsForWifePage() {
 
       {/* Mistakes to Avoid */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             Gift Mistakes To Avoid
           </h2>
@@ -1017,7 +1017,7 @@ export default function GiftsForWifePage() {
 
       {/* FAQ */}
       <section id="faqs" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             Frequently Asked Questions
           </h2>
@@ -1048,7 +1048,7 @@ export default function GiftsForWifePage() {
 
       {/* Related Guides */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-gray-50">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             Related Gift Guides
           </h2>
@@ -1081,7 +1081,7 @@ export default function GiftsForWifePage() {
 
       {/* Long-Form SEO Article */}
       <section id="longform-content" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-4xl mx-auto prose prose-pink prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-pink prose-lg">
           <h2>Gifts For Wife: Thoughtful, Timeless, and Luxurious</h2>
           {longFormSections.map((section, index) => (
             <div key={index}>
@@ -1096,7 +1096,7 @@ export default function GiftsForWifePage() {
 
       {/* Final CTA */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-rose-600 to-pink-600 text-white">
-        <div className="max-w-2xl mx-auto text-center">
+        <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">
             Celebrate The Woman You Love
           </h2>

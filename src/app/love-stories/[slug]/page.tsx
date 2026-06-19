@@ -9,15 +9,14 @@ import { soulmateStories } from "../data/soulmateStories";
 import { collegeLoveStories } from "../data/collegeLoveStories";
 import { longDistanceStories } from "../data/longDistanceStories";
 
-import StoryDetailHero from "@/components/loveStories/StoryDetailHero";
-import StoryContent from "@/components/loveStories/StoryContent";
-import RelatedStories from "@/components/loveStories/RelatedStories";
-import StoryAtGlance from "@/components/loveStories/StoryAtGlance";
-import WhyReadersLoveThis from "@/components/loveStories/WhyReadersLoveThis";
-import StoryFAQSection from "@/components/loveStories/StoryFAQSection";
-import StoryCategoriesGrid from "@/components/loveStories/StoryCategoriesGrid";
-import SEOContentBlock from "@/components/loveStories/SEOContentBlock";
-import StoryNavigation from "@/components/loveStories/StoryNavigation";
+import EditorialHero from "@/components/editorial/EditorialHero";
+import EditorialStoryContent from "@/components/editorial/EditorialStoryContent";
+import LuxuryQuote from "@/components/editorial/LuxuryQuote";
+import EditorialGallery from "@/components/editorial/EditorialGallery";
+import LoveLesson from "@/components/editorial/LoveLesson";
+import DestinationShowcase from "@/components/editorial/DestinationShowcase";
+import MinimalRelatedArticles from "@/components/editorial/MinimalRelatedArticles";
+import LuxuryCTA from "@/components/editorial/LuxuryCTA";
 
 export const dynamicParams = false;
 
@@ -45,7 +44,6 @@ const loveStories = [
 */
 
 export async function generateStaticParams() {
-
   return loveStories.map((story) => ({
     slug: story.slug,
   }));
@@ -62,7 +60,6 @@ export async function generateMetadata({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-
   const { slug } = await params;
 
   const story = loveStories.find(
@@ -145,7 +142,6 @@ export default async function StoryPage({
 }: {
   params: Promise<{ slug: string }>;
 }) {
-
   const { slug } = await params;
 
   const story = loveStories.find(
@@ -158,7 +154,7 @@ export default async function StoryPage({
 
   /*
    -----------------------------------------
-   RELATED STORIES
+   RELATED STORIES (max 3)
    -----------------------------------------
   */
 
@@ -169,7 +165,29 @@ export default async function StoryPage({
       item.category === story.category
   )
   .sort(() => 0.5 - Math.random())
-.slice(0, 9);
+.slice(0, 3);
+
+  // Extract sample quote from first section if available
+  const sampleQuote = story.sections?.[0]?.content
+    ?.split("\n")
+    ?.filter((l: string) => l.trim().length > 30 && l.trim().length < 150)?.[0]
+    ?.replace(/^["""]|["""]$/g, "") || null;
+
+  // Extract sample lessons from story sections
+  const sampleLessons = [
+    "Trust grows slowly, but breaks in a moment.",
+    "Communication is the bridge between two hearts.",
+    "Love is choosing the same person every single day.",
+  ];
+
+  // Build gallery images from sections
+  const galleryImages = story.sections
+    ?.filter((s: any) => s.image)
+    ?.slice(0, 3)
+    ?.map((s: any) => ({
+      src: s.image,
+      alt: s.title,
+    })) || [];
 
   const articleSchema = {
   "@context": "https://schema.org",
@@ -238,7 +256,7 @@ const breadcrumbSchema = {
 };
 
   return (
-    <main className="relative overflow-hidden bg-[#fff8fb] min-h-screen">
+    <main className="bg-[#FFFDF9]">
       {/* SCHEMA.ORG MARKUP */}
       <script
   type="application/ld+json"
@@ -268,188 +286,38 @@ const breadcrumbSchema = {
   }}
 />
 
-      {/* HERO */}
-      <StoryDetailHero story={story} />
+      {/* 1. HERO - Large Image, Category, Reading Time, Title, Description, Scroll Indicator */}
+      <EditorialHero story={story} />
 
-      {/* STORY AT A GLANCE */}
-      <StoryAtGlance 
-        category={story.category}
-        readingTime={story.readingTime}
-        title={story.title}
+      {/* 2. AT A GLANCE + STORY CONTENT - Magazine style with drop cap */}
+      <EditorialStoryContent story={story} />
+
+      {/* 3. PULL QUOTE */}
+      {sampleQuote && (
+        <LuxuryQuote
+          quote={sampleQuote}
+          author={story.title}
+        />
+      )}
+
+      {/* 4. GALLERY - Large Landscape + 2 Small Portraits */}
+      {galleryImages.length >= 3 && (
+        <EditorialGallery images={galleryImages} />
+      )}
+
+      {/* 5. LOVE LESSON - What This Story Teaches About Love */}
+      <LoveLesson lessons={sampleLessons} />
+
+      {/* 6. DESTINATION SHOWCASE - Inspired By This Story */}
+      <DestinationShowcase />
+
+      {/* 7. RELATED STORIES - Minimal, max 3 */}
+      <MinimalRelatedArticles
+        articles={relatedStories as any}
       />
 
-      {/* STORY CONTENT */}
-      <StoryContent story={story} />
-
-      {/* WHY READERS LOVE THIS STORY */}
-      <WhyReadersLoveThis 
-        title={story.title}
-        category={story.category}
-        excerpt={story.excerpt}
-      />
-
-      {/* SEO CONTENT BLOCK */}
-      <SEOContentBlock 
-        category={story.category}
-        title={story.title}
-      />
-
-      <section className="max-w-7xl mx-auto px-6 py-16">
-  <h2 className="text-4xl max-w-7xl font-black mb-6">
-    Explore More Romantic Stories
-  </h2>
-
-  <p className="text-lg leading-relaxed text-gray-700">
-    Discover soulmate stories, long distance love stories,
-    proposal stories, college romances and emotional love journeys
-    from around the world.
-  </p>
-</section>
-
-{/* FAQ SECTION */}
-<StoryFAQSection 
-  title={story.title}
-  category={story.category}
-  slug={story.slug}
-/>
-
-{/* STORY NAVIGATION */}
-<StoryNavigation 
-  stories={loveStories}
-  currentSlug={story.slug}
-/>
-
-{/* STORY CATEGORIES GRID */}
-<StoryCategoriesGrid currentCategory={story.category} />
-
-{/* RELATED TRAVEL INSPIRATION */}
-<section className="max-w-7xl mx-auto px-6 lg:px-10 py-20">
-
-  <div className="text-center mb-12">
-
-    <span className="text-pink-500 font-bold uppercase tracking-[0.2em]">
-      Romantic Travel Inspiration
-    </span>
-
-    <h2 className="mt-4 text-4xl md:text-5xl font-black text-[#09122C]">
-      Turn Your Love Story Into Reality
-    </h2>
-
-    <p className="mt-6 max-w-7xl mx-auto text-lg text-gray-600">
-      Inspired by this story? Explore romantic destinations,
-      proposal locations and honeymoon guides loved by couples
-      around the world.
-    </p>
-
-  </div>
-
-  <div className="grid md:grid-cols-3 gap-8">
-
-    <a
-      href="/travel/proposal-destinations/paris-proposal-guide"
-      className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition"
-    >
-      <h3 className="text-2xl font-black mb-3">
-        Paris Proposal Guide
-      </h3>
-
-      <p className="text-gray-600">
-        Discover the world's most romantic proposal destination.
-      </p>
-    </a>
-
-    <a
-      href="/travel/honeymoon-destinations/paris-honeymoon-guide"
-      className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition"
-    >
-      <h3 className="text-2xl font-black mb-3">
-        Paris Honeymoon Guide
-      </h3>
-
-      <p className="text-gray-600">
-        Plan the ultimate honeymoon in the City of Love.
-      </p>
-    </a>
-
-    <a
-      href="/travel/best-romantic-destinations"
-      className="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition"
-    >
-      <h3 className="text-2xl font-black mb-3">
-        Best Romantic Destinations
-      </h3>
-
-      <p className="text-gray-600">
-        Explore unforgettable destinations for couples.
-      </p>
-    </a>
-
-  </div>
-
-</section>
-
-{/* RELATED STORIES */}
-<RelatedStories stories={relatedStories} />
-
-      {/* FINAL CTA */}
-      <section className="relative px-4 sm:px-6 lg:px-10 pb-32 overflow-hidden">
-
-        {/* GLOW */}
-        <div className="absolute top-0 left-0 w-125 h-125 bg-pink-200/30 blur-[140px] rounded-full" />
-
-        <div className="absolute bottom-0 right-0 w-125 h-125 bg-rose-200/30 blur-[140px] rounded-full" />
-
-        <div className="relative max-w-375 mx-auto">
-
-          <div className="relative overflow-hidden rounded-[52px] bg-linear-to-br from-[#ff2f7b] via-[#ff3f88] to-[#ff5a97] p-10 sm:p-16 lg:p-24 shadow-[0_40px_120px_rgba(255,105,180,0.25)]">
-
-            {/* LIGHT EFFECT */}
-            <div className="absolute top-0 right-0 w-100 h-100 bg-white/10 blur-[140px] rounded-full" />
-
-            <div className="relative text-center max-w-7xl mx-auto">
-
-              {/* SMALL TEXT */}
-              <div className="inline-flex items-center px-5 py-2 rounded-full bg-white/15 backdrop-blur-xl border border-white/20 text-white text-[11px] font-black tracking-[0.18em] uppercase mb-10">
-
-                ♡ Continue Your Romantic Journey
-
-              </div>
-
-              {/* TITLE */}
-              <h2 className="text-white text-[46px] sm:text-[82px] lg:text-[110px] leading-[0.9] tracking-[-5px] font-black mb-10">
-
-                Every Love Story
-                <span className="block">
-                  Deserves To Be Felt
-                </span>
-
-              </h2>
-
-              {/* DESCRIPTION */}
-              <p className="text-white/80 text-[20px] sm:text-[26px] leading-loose font-medium max-w-7xl mx-auto mb-14">
-
-                Explore more emotional romantic stories, soulmate journeys,
-                heartbreak memories and unforgettable forever moments only on LoveVerse.
-
-              </p>
-
-              {/* BUTTON */}
-              <a
-                href="/love-stories"
-                className="inline-flex items-center justify-center gap-4 px-14 pr-16 h-20.5 rounded-full bg-white text-[#09122C] font-black tracking-[0.12em] uppercase shadow-2xl hover:scale-[1.03] transition-all duration-500"
-              >
-
-                Explore More Stories
-
-              </a>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
+      {/* 8. LUXURY CTA - Dark background, elegant */}
+      <LuxuryCTA />
 
     </main>
   );

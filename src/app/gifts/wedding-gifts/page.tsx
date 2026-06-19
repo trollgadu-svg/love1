@@ -395,8 +395,8 @@ export default function WeddingGiftsPage() {
           }}
         />
 
-        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
-          <div className="max-w-3xl">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+          <div className="max-w-7xl">
             {/* Gold badge */}
             <div className="inline-flex items-center gap-2 mb-6">
               <span className="h-px w-8 bg-amber-400/60" />
@@ -463,13 +463,13 @@ export default function WeddingGiftsPage() {
 
       {/* ===== SHOP BY COLLECTION ===== */}
       <section id="featured-collections" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Shop By Collection</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
               Curated Collections
             </h2>
-            <p className="mt-4 max-w-2xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               Browse our most-loved wedding gift collections, each crafted with intention and meaning.
             </p>
           </div>
@@ -506,7 +506,7 @@ export default function WeddingGiftsPage() {
 
       {/* ===== EDITOR'S CHOICE - LARGE CARDS ===== */}
       <section className="bg-stone-950 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="inline-flex items-center gap-3 mb-4">
               <span className="h-px w-8 bg-amber-400/60" />
@@ -517,7 +517,7 @@ export default function WeddingGiftsPage() {
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
               The gifts our editors believe become stories.
             </h2>
-            <p className="mt-4 max-w-2xl text-stone-400 text-lg font-light">
+            <p className="mt-4 max-w-7xl text-stone-400 text-lg font-light">
               These are wedding gifts chosen for their lasting meaning, emotional impact, and the way they become part
               of a couple's first married traditions.
             </p>
@@ -561,13 +561,13 @@ export default function WeddingGiftsPage() {
 
       {/* ===== BEST WEDDING GIFTS (ItemList) ===== */}
       <section id="best-wedding-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Best Wedding Gifts</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
               The strongest wedding gifts for every couple
             </h2>
-            <p className="mt-4 max-w-3xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               These gifts are chosen for their balance of romance, practicality, and long-term significance.
             </p>
           </div>
@@ -590,13 +590,13 @@ export default function WeddingGiftsPage() {
 
       {/* ===== WEDDING GIFTS FOR NEWLYWEDS ===== */}
       <section id="wedding-gifts-for-newlyweds" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Wedding Gifts For Newlyweds</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
               Life after the wedding
             </h2>
-            <p className="mt-4 max-w-2xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               Newlyweds are writing their first pages together. The right gift helps them build the rituals, spaces,
               and traditions that make their new life feel grounded and deeply personal.
             </p>
@@ -623,13 +623,13 @@ export default function WeddingGiftsPage() {
 
       {/* ===== TRENDING WEDDING GIFTS 2026 ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Trending 2026</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
               Trending Wedding Gifts 2026
             </h2>
-            <p className="mt-4 max-w-2xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               The most sought-after wedding gifts this year, chosen for their freshness, innovation, and emotional impact.
             </p>
           </div>
@@ -652,7 +652,7 @@ export default function WeddingGiftsPage() {
 
       {/* ===== LUXURY WEDDING GIFTS ===== */}
       <section id="luxury-wedding-gifts" className="bg-stone-950 py-24 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="grid gap-12 lg:grid-cols-2 items-center">
             <div>
               <div className="inline-flex items-center gap-3 mb-4">
@@ -717,7 +717,7 @@ export default function WeddingGiftsPage() {
 
       {/* ===== QUOTE DIVIDER ===== */}
       <section className="bg-stone-950 border-t border-white/5 py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-7xl mx-auto text-center">
           <span className="inline-block text-6xl text-amber-400/30 font-serif">"</span>
           <blockquote className="mt-4 text-3xl sm:text-4xl font-light leading-tight text-white -mt-6">
             The best wedding gifts don't celebrate a single day. They celebrate a lifetime.
@@ -732,8 +732,8 @@ export default function WeddingGiftsPage() {
 
       {/* ===== PERSONALIZED GIFTS ===== */}
       <section id="personalized-wedding-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <div className="max-w-2xl mb-12">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-7xl mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Personalized</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Personalized Wedding Gifts</h2>
             <p className="mt-4 text-stone-600 text-lg leading-relaxed">
@@ -769,8 +769,8 @@ export default function WeddingGiftsPage() {
 
       {/* ===== EXPERIENCE GIFTS ===== */}
       <section id="wedding-experience-gifts" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
-          <div className="max-w-2xl mb-12">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-7xl mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Experiences</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Experience Gifts</h2>
             <p className="mt-4 text-stone-600 text-lg leading-relaxed">
@@ -797,11 +797,11 @@ export default function WeddingGiftsPage() {
 
       {/* ===== BY PERSONALITY ===== */}
       <section id="wedding-gifts-by-personality" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Personality</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Personality</h2>
-            <p className="mt-4 max-w-2xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               Match the gift to the couple's personality for a more meaningful and memorable choice.
             </p>
           </div>
@@ -829,11 +829,11 @@ export default function WeddingGiftsPage() {
 
       {/* ===== BY RELATIONSHIP ===== */}
       <section id="wedding-gifts-by-relationship" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Relationship</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Relationship</h2>
-            <p className="mt-4 max-w-2xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               Tailored ideas for every wedding role — from sister to son, best friend to family member.
             </p>
           </div>
@@ -861,11 +861,11 @@ export default function WeddingGiftsPage() {
 
       {/* ===== BY RELATIONSHIP LENGTH (SEO) ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">SEO</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Relationship Length</h2>
-            <p className="mt-4 max-w-2xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               Find the perfect gift for couples celebrating milestones at every stage of their relationship.
             </p>
           </div>
@@ -893,11 +893,11 @@ export default function WeddingGiftsPage() {
 
       {/* ===== BY ZODIAC SIGN (SEO) ===== */}
       <section className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">SEO</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Zodiac Sign</h2>
-            <p className="mt-4 max-w-2xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               Find gifts that align with the couple's zodiac signs for a uniquely personal touch.
             </p>
           </div>
@@ -925,11 +925,11 @@ export default function WeddingGiftsPage() {
 
       {/* ===== BY PROFESSION (SEO) ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">SEO</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Profession</h2>
-            <p className="mt-4 max-w-2xl text-stone-600 text-lg leading-relaxed">
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
               Gifts tailored to the couple's professional lives — thoughtful picks for doctors, engineers, teachers, and entrepreneurs.
             </p>
           </div>
@@ -957,7 +957,7 @@ export default function WeddingGiftsPage() {
 
       {/* ===== LOVEVERSE WEDDING STORIES ===== */}
       <section id="loveverse-wedding-stories" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Stories</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
@@ -991,8 +991,8 @@ export default function WeddingGiftsPage() {
 
       {/* ===== FIRST YEAR TIMELINE ===== */}
       <section id="first-year-timeline" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <div className="max-w-2xl mb-12">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-7xl mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Timeline</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
               First Year Of Marriage Gift Timeline
@@ -1022,7 +1022,7 @@ export default function WeddingGiftsPage() {
 
       {/* ===== PEOPLE ALSO ASK ===== */}
       <section className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">People Also Ask</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Common questions wedding shoppers search for</h2>
@@ -1043,7 +1043,7 @@ export default function WeddingGiftsPage() {
 
       {/* ===== FAQ ===== */}
       <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">FAQ</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding gift questions answered</h2>
@@ -1064,7 +1064,7 @@ export default function WeddingGiftsPage() {
 
       {/* ===== RELATED GUIDES ===== */}
       <section id="related-guides" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Related Guides</p>
             <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Explore more LoveVerse gift guides</h2>
@@ -1090,7 +1090,7 @@ export default function WeddingGiftsPage() {
 
       {/* ===== FINAL CTA ===== */}
       <section className="bg-stone-950 py-24 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto text-center">
+        <div className="max-w-7xl mx-auto text-center">
           <div className="inline-flex items-center gap-3 mb-6 justify-center">
             <span className="h-px w-8 bg-amber-400/60" />
             <span className="text-xs uppercase tracking-[0.35em] text-amber-400/80 font-medium">
@@ -1098,10 +1098,10 @@ export default function WeddingGiftsPage() {
             </span>
             <span className="h-px w-8 bg-amber-400/60" />
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white max-w-4xl mx-auto leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white max-w-7xl mx-auto leading-tight">
             Give a wedding gift that feels timeless and unforgettable
           </h2>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-stone-400">
+          <p className="mx-auto mt-6 max-w-7xl text-lg leading-relaxed text-stone-400">
             Choose a gift that honors the couple's story, supports their new life together, and creates a memory the
             newlyweds will come back to for years.
           </p>

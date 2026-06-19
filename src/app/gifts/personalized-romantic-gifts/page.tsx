@@ -198,8 +198,8 @@ export default function PersonalizedRomanticGiftsPage() {
             sizes="100vw"
           />
         </div>
-        <div className="relative mx-auto max-w-6xl">
-          <div className="mx-auto max-w-4xl text-center">
+        <div className="relative mx-auto max-w-7xl">
+          <div className="mx-auto max-w-7xl text-center">
             <span className="inline-block text-sm font-light uppercase tracking-[0.4em] text-[#C9A96E]">
               LoveVerse
             </span>
@@ -210,7 +210,7 @@ export default function PersonalizedRomanticGiftsPage() {
             <h2 className="mt-4 text-lg font-light text-white/80 sm:text-xl lg:text-2xl">
               Every Love Story Deserves A Gift Created For One Person
             </h2>
-            <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/60">
+            <p className="mx-auto mt-6 max-w-7xl text-base leading-relaxed text-white/60">
               Custom jewelry, love story keepsakes, memory books, and luxury experiences — each piece designed to honor a love that exists nowhere else.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-2 text-xs font-light uppercase tracking-widest text-white/40">
@@ -238,7 +238,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 01 · LUXURY PERSONALIZED GALLERY ===== */}
       <section id="gallery" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">01 — The Gallery</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -311,7 +311,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 02 · EDITOR'S CHOICE ===== */}
       <section id="editors-choice" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">02 — Editor's Choice</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -344,7 +344,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 03 · FEATURED STORY (magazine layout) ===== */}
       <section id="story" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">03 — Featured Story</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -413,7 +413,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== EDITORIAL QUOTE ===== */}
       <section className="bg-[#111111] px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <p className="text-3xl font-light leading-snug text-white sm:text-4xl lg:text-5xl">
             &ldquo;The most meaningful gifts are not bought.
           </p>
@@ -428,13 +428,13 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 04 · FOR HER (editorial layout) ===== */}
       <section id="for-her" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">04 — For Her</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Personalized Gifts For Her
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-base leading-relaxed text-[#111111]/60">
               The most meaningful gifts for her are the ones that reflect who she is — her style, her memories, the places she holds dear. Each of these personalized gifts is designed to feel like it was made for her alone.
             </p>
           </div>
@@ -476,13 +476,13 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 05 · FOR HIM (editorial layout) ===== */}
       <section id="for-him" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">05 — For Him</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Personalized Gifts For Him
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-base leading-relaxed text-[#111111]/60">
               Personalized gifts for him should feel substantial, meaningful, and deeply personal. Whether he is an adventurer, a connoisseur, or a sentimentalist, these ideas move beyond the expected and create a moment that honors your story together.
             </p>
           </div>
@@ -524,13 +524,13 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 06 · LUXURY COLLECTION (editorial cards with rich text) ===== */}
       <section id="custom-jewelry" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">06 — Luxury Collection</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Bespoke Personalized Gifts
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-base leading-relaxed text-[#111111]/60">
               For those who believe a gift should be as extraordinary as the love it celebrates. These are not just presents — they are heirlooms in the making, crafted with intention and designed to last.
             </p>
           </div>
@@ -571,7 +571,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== SEO CONTENT: PERSONALIZED ANNIVERSARY GIFTS ===== */}
       <section id="personalized-anniversary-gifts" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr] items-start">
             <div className="relative overflow-hidden rounded-[32px] bg-[#111111] h-80 sm:h-96 lg:h-[500px]">
               <Image
@@ -606,7 +606,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== SEO CONTENT: PERSONALIZED GIFTS FOR COUPLES ===== */}
       <section className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr] items-start">
             <div className="order-2 lg:order-1">
               <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">For Couples</span>
@@ -641,7 +641,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== SEO CONTENT: CUSTOM ROMANTIC GIFTS ===== */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr] items-start">
             <div className="relative overflow-hidden rounded-[32px] bg-[#111111] h-80 sm:h-96 lg:h-[500px]">
               <Image
@@ -676,7 +676,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== SEO CONTENT: LUXURY PERSONALIZED GIFTS ===== */}
       <section className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr] items-start">
             <div className="order-2 lg:order-1">
               <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">Luxury</span>
@@ -721,7 +721,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 07 · PERSONALIZED COLLECTIONS (image-based grid) ===== */}
       <section id="collections" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">07 — Collections</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
@@ -791,7 +791,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== RELATED GUIDES ===== */}
       <section className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">
               Explore More
@@ -827,7 +827,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== FAQ ===== */}
       <section id="faq" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">
               People Also Ask
@@ -890,14 +890,14 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== DARK CTA ===== */}
       <section className="bg-[#111111] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
             LoveVerse
           </span>
           <blockquote className="mt-8 text-2xl font-light leading-tight text-white sm:text-3xl lg:text-4xl">
             &ldquo;A personalized gift is not just an object. It is a moment wrapped in meaning, designed for one person, and destined to be remembered forever.&rdquo;
           </blockquote>
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/50">
+          <p className="mx-auto mt-6 max-w-7xl text-base leading-relaxed text-white/50">
             The finest gifts are not the most expensive — they are the ones that could only have been chosen by you, for them. When the story, the craftsmanship, and the intention align, the gift becomes timeless.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
@@ -919,7 +919,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== AUTHOR BOX (EEAT) ===== */}
       <section className="border-t border-[#111111]/10 bg-white px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto flex max-w-4xl flex-col items-center gap-6 text-center sm:flex-row sm:text-left">
+        <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 text-center sm:flex-row sm:text-left">
           <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-[#111111] text-lg font-light text-[#C9A96E]">
             LV
           </div>

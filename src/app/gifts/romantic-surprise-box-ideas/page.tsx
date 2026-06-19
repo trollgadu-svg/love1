@@ -128,8 +128,8 @@ export default function RomanticSurpriseBoxPage() {
     <main className="min-h-screen bg-white text-gray-900">
       <section className="relative overflow-hidden bg-linear-to-br from-amber-50 via-white to-orange-100 py-24 px-4 sm:px-6 lg:px-8">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(251,191,36,0.18),transparent_40%)] pointer-events-none" />
-        <div className="relative max-w-6xl mx-auto">
-          <div className="max-w-3xl">
+        <div className="relative max-w-7xl mx-auto">
+          <div className="max-w-7xl">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700 mb-6">LoveVerse Gift Guide</p>
             <h1 className="text-5xl sm:text-6xl font-semibold tracking-tight text-gray-900 leading-tight">
               101 Romantic Surprise Box Ideas
@@ -162,7 +162,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="bg-white py-10 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Quick Navigation</p>
             <div className="mt-6 grid gap-3 sm:grid-cols-3 lg:grid-cols-4">
@@ -195,12 +195,12 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="rounded-3xl border border-amber-100 bg-amber-50 p-8 shadow-sm">
             <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
               <div>
                 <p className="text-2xl font-semibold text-gray-900">Surprise Box Finder</p>
-                <p className="mt-2 text-gray-600 max-w-2xl">
+                <p className="mt-2 text-gray-600 max-w-7xl">
                   Start with the perfect recipient and theme, then let LoveVerse guide you toward the most meaningful romantic surprise box for your relationship.
                 </p>
               </div>
@@ -244,11 +244,11 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-10 text-center">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Editor's Choice</p>
             <h2 className="mt-4 text-4xl font-semibold text-gray-900">LoveVerse Selection</h2>
-            <p className="mt-3 text-gray-600 max-w-2xl mx-auto">
+            <p className="mt-3 text-gray-600 max-w-7xl mx-auto">
               These surprise box concepts are chosen for emotional impact, unforgettable presentation, and romance that feels handcrafted.
             </p>
           </div>
@@ -265,10 +265,10 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-950 text-white">
-        <div className="max-w-6xl mx-auto rounded-[40px] border border-white/10 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.18),transparent_40%)] p-10">
+        <div className="max-w-7xl mx-auto rounded-[40px] border border-white/10 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.18),transparent_40%)] p-10">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-300">Memory Timeline</p>
           <h2 className="mt-4 text-4xl font-semibold">The story of your gift, step by step</h2>
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-200">
+          <p className="mt-4 max-w-7xl text-lg leading-relaxed text-slate-200">
             A romantic surprise box is also an emotional timeline. Each item represents a moment in your relationship, from the first message to the shared trip, and points toward a future full of new memories.
           </p>
           <div className="mt-10 grid gap-4 sm:grid-cols-4">
@@ -282,17 +282,17 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-900 text-white">
-        <div className="max-w-6xl mx-auto rounded-[40px] border border-white/10 bg-slate-950/70 p-10">
+        <div className="max-w-7xl mx-auto rounded-[40px] border border-white/10 bg-slate-950/70 p-10">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-300">The Art Of Romantic Gift Giving</p>
           <h2 className="mt-4 text-4xl font-semibold">A thoughtful box is the first chapter of a lasting story.</h2>
-          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-slate-200">
+          <p className="mt-6 max-w-7xl text-lg leading-relaxed text-slate-200">
             True romance is created by the details, from the way the ribbons are tied to the notes that explain why you chose each item. A luxury gift box should feel editorial, deliberate, and designed to be remembered every time the lid opens.
           </p>
         </div>
       </section>
 
       <section id="what-is-a-surprise-box" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>What Is A Romantic Surprise Box?</h2>
           <p>
             A romantic surprise box is more than a package. It is a story told through objects, notes, sensations, and the tension of anticipation. The moment the lid lifts, the recipient enters a carefully designed experience that feels as intimate as a private letter.
@@ -330,7 +330,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Why Surprise Boxes Feel More Personal</h2>
           <p>
             A surprise box feels more personal than a single gift because it mirrors the way people build relationships: with many small moments rather than one grand gesture. Each item represents a memory, interest, or feeling, and together they create an impression of intimacy.
@@ -355,7 +355,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-10 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <blockquote className="rounded-3xl border-l-4 border-amber-400 bg-amber-50 p-8 text-gray-700">
             <p className="text-2xl font-semibold">"The best surprises are proof that someone was paying attention."</p>
             <footer className="mt-5 text-sm uppercase tracking-[0.24em] text-gray-500">— LoveVerse</footer>
@@ -364,7 +364,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="best-ideas" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-10 text-center">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Best Romantic Surprise Box Ideas</p>
             <h2 className="mt-4 text-4xl font-semibold text-gray-900">Gifts That Feel Like a Story</h2>
@@ -401,7 +401,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="diy" className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>DIY Surprise Boxes</h2>
           <p>
             DIY romantic surprise boxes are among the most heartfelt gifts you can give. They let you control every detail, choose a theme that suits your partner, and demonstrate effort in a memorable way.
@@ -436,7 +436,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="luxury" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Luxury Surprise Boxes</h2>
           <p>
             Luxury surprise boxes are about elevated choices: premium texture, designer treats, and a sense of indulgence. They are perfect for anniversaries, milestone birthdays, or when you want to create a truly special experience.
@@ -460,7 +460,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="personalized" className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Personalized Surprise Boxes</h2>
           <p>
             Personalized surprise boxes are the truest expression of a relationship. They turn ordinary items into meaningful treasures and make each gift feel designed just for your partner.
@@ -481,7 +481,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="memory-boxes" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-10 text-center">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Memory Boxes</p>
             <h2 className="mt-4 text-4xl font-semibold text-gray-900">The Heart of LoveVerse</h2>
@@ -529,7 +529,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="long-distance" className="py-16 px-4 sm:px-6 lg:px-8 bg-[#faf8f7]">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Long Distance Surprise Boxes</h2>
           <p>
             Long distance relationships deserve gifts that bridge the miles. A surprise box sent from afar should feel intimate, thoughtful, and comforting, reminding your partner that love can be present even when you are apart.
@@ -550,7 +550,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="anniversary" className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Anniversary Surprise Boxes</h2>
           <p>
             Anniversary boxes are ideal for commemorating the milestones that matter most. They transform a date into a celebration of your shared history and your future together.
@@ -568,7 +568,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="birthday" className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Birthday Surprise Boxes</h2>
           <p>
             Birthday surprise boxes are an opportunity to celebrate the person as an individual. Build a box around their favorite treats, hobbies, and the special details that make their year uniquely theirs.
@@ -580,7 +580,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8" id="valentines">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Valentine's Surprise Boxes</h2>
           <p>
             Valentine’s surprise boxes are classic for a reason. They combine romance, intimacy, and small luxuries into one unforgettable package.
@@ -592,7 +592,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Surprise Boxes By Occasion</h2>
           <p>
             The right surprise box can turn any celebration into an intimate memory. Beyond birthdays and anniversaries, LoveVerse boxes shine for holidays, proposals, and once-in-a-lifetime ceremonies.
@@ -618,7 +618,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white" id="for-wife">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Surprise Boxes For Wife</h2>
           <p>
             Surprise boxes for wives should feel elegant and deeply personal. This is a gift that honors the partnership you share while celebrating the person she is inside and out.
@@ -648,7 +648,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50" id="for-husband">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Surprise Boxes For Husband</h2>
           <p>
             Surprise boxes for husbands should feel grounded, intentional, and meaningful. They are an opportunity to celebrate your bond with something that reflects his tastes, his routines, and your shared life.
@@ -678,7 +678,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#faf8f7]" id="for-couples">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Surprise Boxes For Couples</h2>
           <p>
             Surprise boxes for couples are a chance to celebrate the relationship itself. These boxes are designed for shared moments, mutual memories, and experiences that feel richer when opened together.
@@ -712,7 +712,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="for-girlfriend" className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Surprise Boxes For Girlfriend</h2>
           <p>
             A surprise box for your girlfriend should feel feminine, thoughtful, and beautifully personal. It is a chance to celebrate the relationship she shares with you through small, curated moments.
@@ -742,7 +742,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="for-boyfriend" className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Surprise Boxes For Boyfriend</h2>
           <p>
             A surprise box for your boyfriend should feel authentic, exciting, and personal. It is a chance to give him something practical, sentimental, and a little unexpected all at once.
@@ -769,7 +769,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-10 text-center">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Surprise Boxes By Love Language</p>
             <h2 className="mt-4 text-4xl font-semibold text-gray-900">Match Your Gift to Their Heart</h2>
@@ -786,7 +786,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-10 text-center">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Surprise Boxes By Personality</p>
             <h2 className="mt-4 text-4xl font-semibold text-gray-900">Find the Perfect Match</h2>
@@ -803,7 +803,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#faf8f7]">
-        <div className="max-w-6xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>How To Build A Perfect Surprise Box</h2>
           <p>
             The best surprise boxes are built with intention. Follow these steps to create a box that feels cohesive, luxurious, and deeply meaningful.
@@ -823,7 +823,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-10 text-center">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Unboxing Experience Guide</p>
             <h2 className="mt-4 text-4xl font-semibold text-gray-900">Make the Reveal Unforgettable</h2>
@@ -870,7 +870,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-10 text-center">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">LoveVerse Surprise Stories</p>
             <h2 className="mt-4 text-4xl font-semibold text-gray-900">Real Moments, Real Magic</h2>
@@ -920,7 +920,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Mistakes To Avoid</h2>
           <ul>
             <li>Skipping personalization in favor of generic items.</li>
@@ -936,7 +936,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto overflow-x-auto rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+        <div className="max-w-7xl mx-auto overflow-x-auto rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
           <h2 className="text-3xl font-semibold text-gray-900">Comparison Table</h2>
           <div className="mt-6 min-w-full">
             <table className="min-w-full divide-y divide-slate-200 text-left text-sm text-gray-700">
@@ -975,7 +975,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>People Also Ask</h2>
           <div className="space-y-6">
             <div>
@@ -995,7 +995,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section id="faq" className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>FAQ</h2>
           {faqs.map((faq) => (
             <div key={faq.question} className="mb-8">
@@ -1007,7 +1007,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-5xl mx-auto prose prose-amber prose-lg">
+        <div className="max-w-7xl mx-auto prose prose-amber prose-lg">
           <h2>Related Guides</h2>
           <ul className="list-disc pl-5 space-y-3">
             <li>
@@ -1055,7 +1055,7 @@ export default function RomanticSurpriseBoxPage() {
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-linear-to-br from-amber-50 to-orange-100">
-        <div className="max-w-5xl mx-auto rounded-3xl border border-amber-200 bg-white/90 p-10 shadow-xl">
+        <div className="max-w-7xl mx-auto rounded-3xl border border-amber-200 bg-white/90 p-10 shadow-xl">
           <div className="text-center">
             <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Final CTA</p>
             <h2 className="mt-4 text-4xl font-semibold text-gray-900">Build a surprise box they'll never forget.</h2>

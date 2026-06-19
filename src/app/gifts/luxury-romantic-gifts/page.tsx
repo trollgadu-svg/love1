@@ -193,7 +193,7 @@ export default function LuxuryRomanticGiftsPage() {
     <main className="min-h-screen bg-[#F8F5EF]">
       {/* Breadcrumb */}
       <section className="px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto py-4 text-sm text-[#6B6B6B]">
+        <div className="max-w-7xl mx-auto py-4 text-sm text-[#6B6B6B]">
           <nav aria-label="Breadcrumb" className="inline-flex items-center gap-2">
             <Link href="/" className="hover:text-[#C9A96E]">Home</Link>
             <span>/</span>
@@ -216,14 +216,14 @@ export default function LuxuryRomanticGiftsPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-8 sm:p-12 lg:p-20">
-          <div className="max-w-6xl mx-auto">
+          <div className="max-w-7xl mx-auto">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-4 font-medium">
               Editor's Collection 2026
             </p>
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-white mb-4 leading-tight">
               Luxury Romantic Gifts
             </h1>
-            <p className="text-xl sm:text-2xl text-white/80 mb-8 max-w-2xl font-light">
+            <p className="text-xl sm:text-2xl text-white/80 mb-8 max-w-7xl font-light">
               For Extraordinary Love Stories
             </p>
             <Link
@@ -263,7 +263,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 2. Luxury Magazine Gallery + Gift Quiz */}
       <section id="gallery" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Visual Stories</p>
             <h2 className="text-4xl sm:text-5xl font-bold text-[#111111]">Luxury In Every Frame</h2>
@@ -305,7 +305,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 3. Editor's Story — Big Image + Story */}
       <section id="editors-choice" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Editor's Choice</p>
             <h2 className="text-4xl sm:text-5xl font-bold text-[#111111]">Curated For You</h2>
@@ -351,10 +351,10 @@ export default function LuxuryRomanticGiftsPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-8 sm:p-12 lg:p-20">
-          <div className="max-w-6xl mx-auto">
+          <div className="max-w-7xl mx-auto">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Feature Story</p>
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-4 max-w-3xl">Paris: The Ultimate Luxury Gift</h2>
-            <p className="text-white/80 text-lg max-w-2xl mb-6 leading-relaxed">
+            <p className="text-white/80 text-lg max-w-7xl mb-6 leading-relaxed">
               A romantic city built for unforgettable gestures. Private Seine cruises, couture shopping, and Michelin-starred dinners create a gift that becomes a story you still tell years later.
             </p>
             <Link
@@ -372,7 +372,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 5. Luxury Travel Story */}
       <section id="travel-story" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Travel</p>
             <h2 className="text-4xl sm:text-5xl font-bold text-[#111111]">Extraordinary Destinations</h2>
@@ -431,10 +431,10 @@ export default function LuxuryRomanticGiftsPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-8 sm:p-12 lg:p-20">
-          <div className="max-w-6xl mx-auto">
+          <div className="max-w-7xl mx-auto">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Jewelry</p>
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-4 max-w-3xl">Jewelry That Becomes A Legacy</h2>
-            <p className="text-white/80 text-lg max-w-2xl mb-6 leading-relaxed">
+            <p className="text-white/80 text-lg max-w-7xl mb-6 leading-relaxed">
               Luxury jewelry is more than sparkle. It is a story captured in metal and gemstones — a gift that becomes a daily reminder of your love, your intention, and the moment you chose to make it permanent.
             </p>
             <Link
@@ -452,7 +452,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 7. Luxury Moments — editorial panels */}
       <section id="luxury-moments" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Through The Years</p>
             <h2 className="text-4xl sm:text-5xl font-bold text-[#111111]">Luxury Moments Through The Years</h2>
@@ -486,10 +486,10 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 8. Gift Categories */}
       <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
-        <div className="max-w-6xl mx-auto text-center">
+        <div className="max-w-7xl mx-auto text-center">
           <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Find Your Gift</p>
           <h2 className="text-4xl sm:text-5xl font-bold mb-4">Curated Collections</h2>
-          <p className="text-white/60 text-lg mb-10 max-w-2xl mx-auto">
+          <p className="text-white/60 text-lg mb-10 max-w-7xl mx-auto">
             Discover the perfect luxury gift tailored to your relationship
           </p>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4 max-w-3xl mx-auto">
@@ -511,7 +511,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 9. Three Principles Of Luxury Gifting */}
       <section id="principles" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12 text-center">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Philosophy</p>
             <h2 className="text-4xl sm:text-5xl font-bold text-[#111111]">Three Principles Of Luxury Gifting</h2>
@@ -553,7 +553,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 10. Editorial Showcase — Vogue style with images + overlays */}
       <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Editorial</p>
             <h2 className="text-4xl sm:text-5xl font-bold text-[#111111]">Featured Stories</h2>
@@ -571,7 +571,7 @@ export default function LuxuryRomanticGiftsPage() {
                 <div className="absolute bottom-0 left-0 right-0 p-8 lg:p-12">
                   <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-2 font-medium">{item.subtitle}</p>
                   <h3 className="text-4xl lg:text-5xl font-bold text-white mb-3">{item.title}</h3>
-                  <p className="text-white/70 text-lg max-w-2xl leading-relaxed">{item.description}</p>
+                  <p className="text-white/70 text-lg max-w-7xl leading-relaxed">{item.description}</p>
                 </div>
               </Link>
             ))}
@@ -610,7 +610,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 12. Explore LoveVerse Collections — replaces Related Guides */}
       <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">Collections</p>
             <h2 className="text-4xl sm:text-5xl font-bold text-[#111111]">Explore LoveVerse Collections</h2>
@@ -642,7 +642,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 13. Author Section — EEAT */}
       <section className="py-12 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-7xl mx-auto text-center">
           <div className="w-16 h-16 rounded-full bg-[#111111] flex items-center justify-center mx-auto mb-4">
             <svg className="w-8 h-8 text-[#C9A96E]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>
           </div>
@@ -656,12 +656,12 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 14. Dark CTA */}
       <section className="py-20 sm:py-28 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-7xl mx-auto text-center">
           <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-4 font-medium">LoveVerse</p>
           <h2 className="text-4xl sm:text-5xl font-bold mb-6 leading-tight">
             The Most Valuable Gifts Are The Ones That Tell A Story
           </h2>
-          <p className="text-white/60 text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-white/60 text-lg mb-8 max-w-7xl mx-auto leading-relaxed">
             Whether it's a diamond necklace, a handwritten letter, or a once-in-a-lifetime journey, the best luxury gifts create memories that last forever.
           </p>
           <Link

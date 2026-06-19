@@ -193,8 +193,8 @@ export default function ProposalGiftsPage() {
             sizes="100vw"
           />
         </div>
-        <div className="relative mx-auto max-w-6xl">
-          <div className="mx-auto max-w-3xl text-center">
+        <div className="relative mx-auto max-w-7xl">
+          <div className="mx-auto max-w-7xl text-center">
             <span className="inline-block text-sm font-light uppercase tracking-[0.4em] text-[#C9A96E]">
               LoveVerse
             </span>
@@ -206,7 +206,7 @@ export default function ProposalGiftsPage() {
             <h2 className="mt-4 text-2xl font-light text-white/80 sm:text-3xl lg:text-4xl">
               The Ultimate Proposal Gift Collection
             </h2>
-            <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
+            <p className="mx-auto mt-6 max-w-7xl text-base leading-relaxed text-white/70 sm:text-lg">
               Luxury proposal gifts, personalized keepsakes, proposal gift ideas, and unforgettable engagement gifts — curated for extraordinary love stories.
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
@@ -229,7 +229,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== LUXURY PROPOSAL GALLERY ===== */}
       <section id="gallery" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               The Gallery
@@ -298,7 +298,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== EDITOR'S CHOICE ===== */}
       <section id="editors-choice" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               Editor's Choice
@@ -331,7 +331,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== LUXURY PROPOSAL GIFT IDEAS (SEO ~500 words) ===== */}
       <section id="luxury-proposal-gifts" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               Luxury Collection
@@ -339,7 +339,7 @@ export default function ProposalGiftsPage() {
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Luxury Proposal Gifts
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-base leading-relaxed text-[#111111]/60">
               For those who believe the proposal should be as extraordinary as the love it celebrates, luxury proposal gifts transform a memorable moment into an heirloom. These are not just presents — they are carefully orchestrated experiences, bespoke keepsakes, and gestures designed to reflect the depth of your commitment. From private yacht proposals in the Maldives to custom-designed jewelry that tells your story, luxury proposal gifts are defined by intention, craftsmanship, and an unwavering attention to detail.
             </p>
           </div>
@@ -378,7 +378,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== PROPOSAL GIFTS FOR HER (SEO ~400 words) ===== */}
       <section className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               For Her
@@ -386,7 +386,7 @@ export default function ProposalGiftsPage() {
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Proposal Gifts For Her
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-base leading-relaxed text-[#111111]/60">
               Finding the perfect proposal gifts for her means choosing something that reflects her personality, your relationship, and the significance of the moment. Whether she is romantic, adventurous, or minimalist, the right gift makes her feel truly seen. From timeless jewelry to bespoke keepsakes, these proposal gift ideas for women are designed to complement the ring and create a layered, emotional experience she will remember forever.
             </p>
           </div>
@@ -426,7 +426,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== PROPOSAL GIFTS FOR HIM (SEO ~400 words) ===== */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               For Him
@@ -434,7 +434,7 @@ export default function ProposalGiftsPage() {
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Proposal Gifts For Him
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#111111]/60">
+            <p className="mx-auto mt-4 max-w-7xl text-base leading-relaxed text-[#111111]/60">
               Proposal gifts for him should feel personal, substantial, and reflective of his character. Whether he is an adventurer, a connoisseur, or a sentimentalist, the best proposal gifts for men combine thoughtfulness with timeless appeal. These ideas move beyond the expected and create a proposal moment that feels authentic to your relationship.
             </p>
           </div>
@@ -474,7 +474,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== LUXURY PROPOSAL STORY (magazine style with images) ===== */}
       <section id="story" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               LoveVerse Stories
@@ -561,7 +561,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== PROPOSAL MOOD BOARD ===== */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               Mood Board
@@ -607,7 +607,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== DESTINATIONS ===== */}
       <section id="destinations" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               Destinations
@@ -669,7 +669,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== PROPOSAL COLLECTIONS (image-based grid) ===== */}
       <section id="collections" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               Collections
@@ -735,7 +735,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== RELATED GUIDES ===== */}
       <section className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               Explore More
@@ -771,7 +771,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== PEOPLE ALSO ASK ===== */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               People Also Ask
@@ -834,7 +834,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== FAQ ===== */}
       <section id="faq" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
               FAQ
@@ -904,14 +904,14 @@ export default function ProposalGiftsPage() {
 
       {/* ===== DARK CTA ===== */}
       <section className="bg-[#111111] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
             LoveVerse
           </span>
           <blockquote className="mt-8 text-2xl font-light leading-tight text-white sm:text-3xl lg:text-4xl">
             &ldquo;Luxury is not the price tag — it is the thought, the presentation, and the feeling that this moment was created just for you.&rdquo;
           </blockquote>
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/50">
+          <p className="mx-auto mt-6 max-w-7xl text-base leading-relaxed text-white/50">
             The most memorable proposals feel effortless because every detail was designed with care. When the gift, the setting, and the story are aligned, the moment becomes timeless.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
@@ -933,7 +933,7 @@ export default function ProposalGiftsPage() {
 
       {/* ===== AUTHOR BOX (EEAT) ===== */}
       <section className="border-t border-[#111111]/10 bg-white px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto flex max-w-4xl flex-col items-center gap-6 text-center sm:flex-row sm:text-left">
+        <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 text-center sm:flex-row sm:text-left">
           <div className="flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-[#111111] text-lg font-light text-[#C9A96E]">
             LV
           </div>

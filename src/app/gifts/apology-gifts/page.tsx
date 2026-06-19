@@ -78,7 +78,7 @@ export default function ApologyGiftsPage() {
             Apology Gifts
             <span className="block mt-2">That Speak From The Heart</span>
           </h1>
-          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-4xl mx-auto leading-relaxed">
+          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-7xl mx-auto leading-relaxed">
             When words are not enough, a thoughtful gift can open the door to healing. Curated keepsakes and experiences that show you care.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
@@ -194,7 +194,7 @@ export default function ApologyGiftsPage() {
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Frequently Asked Questions</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Apology Gift FAQs</h2>
           </div>
-          <div className="mx-auto max-w-4xl space-y-4">
+          <div className="mx-auto max-w-7xl space-y-4">
             {faqs.map((faq, i) => (
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
@@ -217,7 +217,7 @@ export default function ApologyGiftsPage() {
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-300 mb-6">LoveVerse Editorial</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">The best apology is sincere words followed by meaningful action.</h2>
-          <p className="mt-8 text-base sm:text-lg max-w-4xl mx-auto text-rose-100">
+          <p className="mt-8 text-base sm:text-lg max-w-7xl mx-auto text-rose-100">
             Let LoveVerse help you find a gift that opens the door to healing.<br />Because every relationship deserves a chance to grow stronger.
           </p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">

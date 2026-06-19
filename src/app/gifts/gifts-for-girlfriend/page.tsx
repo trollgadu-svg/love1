@@ -277,7 +277,7 @@ export default function GiftsForGirlfriendPage() {
           <div className="absolute inset-0 bg-black/65" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/30" />
         </div>
-        <div className="relative max-w-4xl mx-auto text-center">
+        <div className="relative max-w-7xl mx-auto text-center">
           <span className="inline-flex items-center justify-center text-sm uppercase tracking-[0.45em] text-[#C9A96E]">
             LOVEVERSE EDITORIAL
           </span>
@@ -310,7 +310,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Luxury Editorial Gallery */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl mb-10">
+          <div className="max-w-7xl mb-10">
             <p className={sectionSubtitle}>LOVEVERSE EDITORIAL</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">Luxury Collection</h2>
             <p className="mt-4 text-lg text-[#111111]/70">A refined edit of premium gift categories curated for the woman who deserves the extraordinary.</p>
@@ -344,7 +344,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Featured Gifts */}
       <section id="featured-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">Top Romantic Gifts For Girlfriend</h2>
             <p className="mt-4 text-lg text-[#111111]/70">An editorial layout with alternating content for a premium magazine feel.</p>
@@ -380,7 +380,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Gifts For Girlfriend By Occasion */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">Gifts For Girlfriend By Occasion</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Every celebration deserves a gift that matches the moment. Whether it is her birthday, your anniversary, or a holiday surprise, here are curated ideas for every special occasion.</p>
@@ -426,7 +426,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Gifts For Girlfriend By Budget */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">Gifts For Girlfriend By Budget</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Finding the perfect gift is not about how much you spend — it is about how much thought you put in. Here are recommendations across every price range.</p>
@@ -475,7 +475,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Personalized Gifts For Girlfriend */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">Personalized Gifts For Girlfriend</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Custom gifts carry an emotional weight that store-bought items can never match. When you personalise a gift, you are saying &ldquo;I thought about you specifically.&rdquo; These are the best <Link href="/gifts/personalized-romantic-gifts" className="text-[#C9A96E] underline underline-offset-2">personalized gifts for girlfriend</Link> that combine creativity with lasting sentimental value.</p>
@@ -519,7 +519,7 @@ export default function GiftsForGirlfriendPage() {
       <section id="luxury-gifts" className="relative py-20 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(201,169,110,0.12),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(255,255,255,0.05),transparent_30%)]" />
         <div className="relative max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em]">Luxury Gifts For Girlfriend</h2>
             <p className="mt-4 text-lg text-white/60">For the woman who appreciates the finest things in life, these <Link href="/gifts/luxury-romantic-gifts" className="text-[#C9A96E] underline underline-offset-2">luxury gifts for girlfriend</Link> combine exclusivity, craftsmanship, and unforgettable presentation. Whether you are celebrating a milestone anniversary, a promotion, or simply want to show her how much she means to you, these premium categories deliver an experience as extraordinary as she is.</p>
@@ -539,7 +539,7 @@ export default function GiftsForGirlfriendPage() {
               </div>
             ))}
           </div>
-          <div className="mt-10 max-w-3xl text-white/60 text-sm leading-relaxed">
+          <div className="mt-10 max-w-7xl text-white/60 text-sm leading-relaxed">
             <p><strong className="text-white/80">Designer gifts for girlfriend</strong> go beyond price tags — they represent a commitment to quality and taste. From Maison de l&rsquo;Amour diamond collections to private villa escapes in Santorini, each gift in this category is selected for its ability to create a moment of pure, unfiltered joy. Luxury gifting is not about excess; it is about choosing something that reflects her unique spirit and the depth of your appreciation for her.</p>
           </div>
         </div>
@@ -548,7 +548,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Romantic Destinations */}
       <section id="romantic-destinations" className="py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">Romantic Destinations</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Image-rich destination cards designed for premium travel inspiration.</p>
@@ -577,7 +577,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Love Stories */}
       <section id="loveverse-stories" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">LoveVerse Stories</h2>
             <p className="mt-4 text-lg text-[#111111]/70">Bold, cinematic stories with a luxury editorial feel.</p>
@@ -607,7 +607,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Editorial Guide */}
       <section className="py-20 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl">
+          <div className="max-w-7xl">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">Perfect Gifts For Your Girlfriend: An Exhaustive Guide</h2>
             <p className="mt-4 text-lg text-[#111111]/70">A luxury editorial guide to help you choose thoughtful, memorable gifts with premium presentation and emotional impact.</p>
@@ -688,7 +688,7 @@ export default function GiftsForGirlfriendPage() {
 
       {/* FAQ - Apple style */}
       <section id="faqs" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-3xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <div className="mb-14">
             <p className={sectionSubtitle}>LOVEVERSE CURATION</p>
             <h2 className="text-4xl md:text-5xl font-bold tracking-[-0.03em] text-[#111111]">Frequently Asked Questions</h2>

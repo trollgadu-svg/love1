@@ -1,139 +1,45 @@
-import LoveStoryCategoryPage from "@/components/loveStories/LoveStoryCategoryPage";
-import { proposalStories } from "../data";
+import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
+import { proposalStories } from "../data/proposalStories";
 
-// Story data module import for proposal stories
 export const metadata = {
-  title:
-    "Romantic Proposal Stories & Forever Moments | LoveVerse",
-
-  description:
-    "Read unforgettable proposal stories, engagement memories and emotional romantic moments.",
-
-  keywords: [
-    "proposal stories",
-    "engagement proposal stories",
-    "romantic proposal ideas",
-    "forever moment stories",
-    "proposal romance",
-    "engagement memories",
-    "surprise proposal stories",
-    "love proposal stories",
-  ],
-
-  alternates: {
-    canonical:
-      "https://myloveverse.com/love-stories/proposal-stories",
+  title: "Proposal Stories — Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
+  description: "Read emotional proposal stories, romantic engagement journeys, and unforgettable forever moments from real couples who found the courage to ask the question.",
+  openGraph: {
+    title: "Proposal Stories — Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
+    description: "Explore romantic proposal stories, engagement journeys, and the unforgettable moment someone says yes.",
+    url: "https://myloveverse.com/love-stories/proposal-stories",
+    siteName: "LoveVerse",
+    type: "website",
   },
+  twitter: { card: "summary_large_image", title: "Proposal Stories — Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse", description: "Explore romantic proposal stories, engagement journeys, and the unforgettable moment someone says yes." },
+  keywords: ["proposal stories", "engagement stories", "marriage proposals", "romantic proposal ideas", "forever moments", "saying yes", "proposal journeys"],
+  alternates: { canonical: "https://myloveverse.com/love-stories/proposal-stories" },
 };
 
 export default function Page() {
   return (
-    <LoveStoryCategoryPage
+    <EditorialCategoryPage
       title="Proposal Stories"
-      description="Discover romantic proposal stories filled with emotional moments, forever promises and unforgettable memories."
-      heroBadge="Proposal Romance Collection"
-      heroHeadline="Forever Starts"
-      heroAccentHeadline="With A Question"
-      heroDescription="Experience stories of magical proposals, emotional engagements, and the love that led to a lifetime commitment."
-      quickFactsTitle="Quick Facts"
-      quickFactsSubheading="The Heart of Proposal Romance"
-      popularThemesTitle="Popular Proposal Romance Themes"
-      popularThemesSubheading="Proposal Romance Themes Couples Love"
-      quickFacts={[
-        { label: "Moment", value: "Forever proposals" },
-        { label: "Emotion", value: "Hope & joy" },
-        { label: "Style", value: "Cinematic and heartfelt" },
-        { label: "Memory", value: "Once-in-a-lifetime" },
-      ]}
-      seoSections={[
-        {
-          heading: "Why Proposal Stories Are Irresistible",
-          paragraphs: [
-            "Proposal stories capture the nervous excitement, heartfelt promises, and unforgettable moments that define the beginning of forever.",
-            "They are full of romance, sincerity, and the joyful chaos of asking someone to spend a lifetime together.",
-          ],
-        },
-        {
-          heading: "From First Kiss To Forever Promise",
-          paragraphs: [
-            "The best proposal stories show how a relationship grows from simple beginnings into a moment worth remembering forever.",
-            "Every story offers insight into what makes a proposal meaningful: authenticity, creativity, and love that feels unmistakably true.",
-          ],
-        },
-      ]}
-      popularThemes={[
-        "Surprise Proposals",
-        "Romantic Destinations",
-        "Personalized Rings",
-        "Love Confessions",
-        "Dreamy Engagements",
-      ]}
-      faqs={[
-        {
-          question: "What makes a proposal story memorable?",
-          answer:
-            "A memorable story includes heartfelt emotion, a personal touch, and a sense that the moment truly reflected the couple’s love.",
-        },
-        {
-          question: "Can proposal stories inspire real proposals?",
-          answer:
-            "Absolutely. Reading how others planned and shared their proposals can inspire your own meaningful moment.",
-        },
-        {
-          question: "What should a romantic proposal include?",
-          answer:
-            "It should include sincerity, personal meaning, and a setting that feels special to both partners.",
-        },
-        {
-          question: "Are surprise proposals always better?",
-          answer:
-            "Not always. The best proposal is the one that suits the couple’s personality, whether it is private or surprising.",
-        },
-        {
-          question: "How can stories help with proposal planning?",
-          answer:
-            "They offer ideas for locations, wording, timing, and ways to make the moment unique and unforgettable.",
-        },
-        {
-          question: "What emotion defines a great proposal?",
-          answer:
-            "Love and excitement, mixed with the comfort of knowing you are ready to take the next step together.",
-        },
-        {
-          question: "Should a proposal be public or private?",
-          answer:
-            "It depends on the couple. Choose what feels most meaningful and comfortable for both people.",
-        },
-        {
-          question: "Can a simple proposal feel romantic?",
-          answer:
-            "Yes. The most romantic proposals are often the ones with genuine emotion and thoughtful intention.",
-        },
-        {
-          question: "What makes a proposal story timeless?",
-          answer:
-            "The personal details, emotional honesty, and the promise of a shared life ahead make it unforgettable.",
-        },
-        {
-          question: "How do proposal stories help couples dream together?",
-          answer:
-            "They show possibilities, inspire hope, and remind partners that their future can be filled with meaningful moments.",
-        },
-      ]}
-      relatedLinks={[
-        { label: "Romantic Love Stories", href: "/love-stories/romantic-love-stories" },
-        { label: "Soulmate Stories", href: "/love-stories/soulmate-stories" },
-        { label: "Real Love Stories", href: "/love-stories/real-love-stories" },
-        { label: "Long Distance Love Stories", href: "/love-stories/long-distance-love-stories" },
-        { label: "Heartbreak Stories", href: "/love-stories/heartbreak-stories" },
-        { label: "All Love Stories", href: "/love-stories" },
-      ]}
-      finalSeoHeading="Proposals That Spark Forever"
-      finalSeoParagraphs={[
-        "Proposal stories remind us that the most unforgettable moments often come from genuine love, thoughtful planning, and shared excitement for the future.",
-        "Whether intimate or grand, these proposals celebrate the courage it takes to ask the question that changes your lives forever.",
-      ]}
+      description="Read emotional proposal stories, romantic engagement journeys, and the unforgettable forever moments when love becomes a promise."
       stories={proposalStories}
+      heroImage="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889691/resized_pexels-10-star-321296-912473_xqispe.webp"
+      categorySlug="proposal-stories"
+      seoContent={{
+        intro: "Proposal stories capture the single most transformative moment in a romantic relationship—the instant when love transforms into a promise. These narratives celebrate the courage, creativity, and emotional honesty required to ask the most important question of a lifetime. From elaborately planned surprises to spontaneous declarations of forever, every proposal story carries the same emotional weight: the willingness to choose someone for a lifetime. LoveVerse proposal stories offer readers a glimpse into these beautiful moments, inspiring hope and reminding us that the courage to love openly is one of the most beautiful human experiences.",
+        whyReadersLove: "Proposal stories are pure emotional gold. Readers love the anticipation, the romantic setup, and the overwhelming joy of the yes. These stories remind us that true love is worth the risk of asking.",
+        sections: [
+          { heading: "Romantic Engagement Journeys", paragraphs: ["Every proposal begins with a story—a couple, their history, and the moment one person decides it is time. These narratives explore the journey leading to the question: the shared memories, the inside jokes, the challenges overcome together. Readers fall in love with the couple before the ring ever appears.", "The emotional buildup is what makes proposal stories unforgettable. The nervousness, the hope, the carefully chosen words—all of it builds toward a moment that changes everything. LoveVerse captures this journey with beautiful detail."] },
+          { heading: "Forever Moments And The Courage To Ask", paragraphs: ["Asking someone to spend their life with you requires extraordinary courage. Proposal stories celebrate this bravery, showing readers that the risk of vulnerability is always worth taking. Whether the proposal is public or private, grand or simple, the courage to speak your heart is what makes these stories inspiring.", "The yes is only part of the magic. The real beauty lies in the moment of connection—when two people look at each other and know, without doubt, that they have found their person. These forever moments stay with readers long after the story ends."] },
+        ],
+      }}
+      faqs={[
+        { question: "What makes a proposal story unforgettable?", answer: "The most unforgettable proposals come from the heart. When the moment reflects the couple's unique love story, it becomes truly magical." },
+        { question: "Are these real proposal stories?", answer: "Yes. Every proposal story on LoveVerse is from real couples who experienced these beautiful moments." },
+        { question: "Can I get proposal ideas from these stories?", answer: "Absolutely. Many readers find creative inspiration for their own proposals from the beautiful stories shared here." },
+        { question: "What is the most romantic proposal story?", answer: "Romance is personal. Explore our collection to find the proposal story that resonates with your heart." },
+        { question: "How do I plan a romantic proposal?", answer: "Start with your partner's personality. The best proposals feel authentic and reflect your unique relationship journey." },
+        { question: "Can I share my proposal story?", answer: "Yes. LoveVerse invites readers to share their proposal journey and inspire others with their forever moment." },
+      ]}
     />
   );
 }

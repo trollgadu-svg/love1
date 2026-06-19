@@ -1,141 +1,59 @@
-import LoveStoryCategoryPage from "@/components/loveStories/LoveStoryCategoryPage";
-
-import {
-  romanticLoveStories,
-} from "../data/romanticLoveStories";
+import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
+import { romanticLoveStories } from "../data/romanticLoveStories";
 
 export const metadata = {
-  title:
-    "Romantic Love Stories & Forever Memories | LoveVerse",
-
-  description:
-    "Explore romantic relationship stories, emotional love journeys and unforgettable forever moments.",
-
-  keywords: [
-    "romantic love stories",
-    "love stories",
-    "romantic relationship stories",
-    "emotional romance",
-    "forever love memories",
-    "romantic journey stories",
-    "heartfelt love tales",
-    "romantic love moments",
-  ],
-
-  alternates: {
-    canonical:
-      "https://myloveverse.com/love-stories/romantic-love-stories",
+  title: "Romantic Love Stories — Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
+  description: "Read emotional romantic love stories filled with unforgettable memories, passionate moments, and heartfelt relationship journeys that celebrate true romance.",
+  openGraph: {
+    title: "Romantic Love Stories — Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
+    description: "Explore romantic love stories, emotional connections, and unforgettable relationship moments.",
+    url: "https://myloveverse.com/love-stories/romantic-love-stories",
+    siteName: "LoveVerse",
+    type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Romantic Love Stories — Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
+    description: "Explore romantic love stories, emotional connections, and unforgettable relationship moments.",
+  },
+  keywords: ["romantic love stories", "emotional romance stories", "relationship memories", "romantic moments", "heartfelt love stories", "passionate romance", "forever memories"],
+  alternates: { canonical: "https://myloveverse.com/love-stories/romantic-love-stories" },
 };
 
 export default function Page() {
   return (
-    <LoveStoryCategoryPage
+    <EditorialCategoryPage
       title="Romantic Love Stories"
-      description="Read beautiful romantic stories filled with emotional relationship memories, forever promises and magical love moments."
-      heroBadge="Romantic Memories Collection"
-      heroHeadline="Romantic Love"
-      heroAccentHeadline="Stories For The Heart"
-      heroDescription="Discover romantic stories that celebrate tender moments, starry nights, and love that feels timeless."
-      quickFactsTitle="Quick Facts"
-      quickFactsSubheading="The Heart of Romantic Love"
-      popularThemesTitle="Popular Romantic Love Themes"
-      popularThemesSubheading="Romantic Love Themes Couples Love"
-      quickFacts={[
-        { label: "Mood", value: "Dreamy romance" },
-        { label: "Emotion", value: "Warmth & joy" },
-        { label: "Setting", value: "Everyday magic" },
-        { label: "Promise", value: "Forever memories" },
-      ]}
-      seoSections={[
-        {
-          heading: "Why Romantic Stories Inspire Us",
-          paragraphs: [
-            "Romantic love stories remind us of the beauty in everyday gestures, shared dreams, and the quiet moments that feel unforgettable.",
-            "These stories show how romance can be both grand and simple, and how love grows stronger with care, trust, and meaningful connection.",
-          ],
-        },
-        {
-          heading: "The Heart Of Lasting Love",
-          paragraphs: [
-            "Romantic stories often highlight the gestures, conversations, and memories that make a relationship feel cherished.",
-            "They inspire readers to celebrate love in all its forms and to hold onto the moments that make romance feel real.",
-          ],
-        },
-      ]}
-      popularThemes={[
-        "Candlelight Dates",
-        "Love Letters",
-        "Forever Promises",
-        "Sunset Moments",
-        "Couple Adventures",
-      ]}
-      faqs={[
-        {
-          question: "What makes a love story romantic?",
-          answer:
-            "A romantic story brings emotional depth, intimacy, and the sense that two people truly enjoy being together.",
-        },
-        {
-          question: "Can romantic stories feel real?",
-          answer:
-            "Yes. Many romantic stories are inspired by true experiences and everyday moments that become meaningful over time.",
-        },
-        {
-          question: "How do romantic stories inspire readers?",
-          answer:
-            "They encourage readers to notice the small gestures and shared moments that make love feel special.",
-        },
-        {
-          question: "What is the heart of romantic love stories?",
-          answer:
-            "This genre is about tenderness, trust, and the emotional warmth that grows through shared experiences.",
-        },
-        {
-          question: "Can romance be simple and still powerful?",
-          answer:
-            "Yes. Simple acts of kindness and sincere affection can make the most powerful romantic memories.",
-        },
-        {
-          question: "Why do romantic stories remain popular?",
-          answer:
-            "Because they remind readers that love can be beautiful, hopeful, and deeply meaningful in everyday life.",
-        },
-        {
-          question: "What themes appear in romantic stories?",
-          answer:
-            "Themes like candlelit dates, love letters, and sunset walks often appear in romantic love stories.",
-        },
-        {
-          question: "Are romantic stories about passion or comfort?",
-          answer:
-            "They can be about both—passion in the moment and the comfort that comes from feeling truly cared for.",
-        },
-        {
-          question: "How do romantic stories stay timeless?",
-          answer:
-            "By capturing emotions that feel universal and by showing how love can grow through everyday connection.",
-        },
-        {
-          question: "What makes a romantic ending satisfying?",
-          answer:
-            "A satisfying ending feels hopeful, authentic, and true to the relationship’s emotional journey.",
-        },
-      ]}
-      relatedLinks={[
-        { label: "Soulmate Stories", href: "/love-stories/soulmate-stories" },
-        { label: "Proposal Stories", href: "/love-stories/proposal-stories" },
-        { label: "Real Love Stories", href: "/love-stories/real-love-stories" },
-        { label: "Emotional Love Stories", href: "/love-stories/emotional-love-stories" },
-        { label: "Long Distance Love Stories", href: "/love-stories/long-distance-love-stories" },
-        { label: "All Love Stories", href: "/love-stories" },
-      ]}
-      finalSeoHeading="Celebrate Romantic Connection"
-      finalSeoParagraphs={[
-        "Romantic love stories help readers feel hopeful, inspired, and reminded that love can be found in beautiful shared moments.",
-        "These stories capture the warmth of true connection and the promise of a love that lasts.",
-      ]}
+      description="Read emotional romantic love stories filled with unforgettable memories, romantic moments and heartfelt relationship journeys."
       stories={romanticLoveStories}
+      heroImage="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-2997777-6272270_rpcmqk.webp"
+      categorySlug="romantic-love-stories"
+      seoContent={{
+        intro: "Romantic love stories capture the beauty of two hearts connecting, the tenderness of quiet moments, and the passion of grand gestures. These narratives celebrate love in its most beautiful form—the kind of romance that makes life feel extraordinary. From first glances to lifelong commitments, romantic stories remind us that love is the most powerful emotion we can experience. Each story on LoveVerse is a testament to the enduring power of romance, offering readers a glimpse into relationships defined by deep emotional connection, thoughtful gestures, and the willingness to choose love every single day.",
+        whyReadersLove: "Romantic stories offer an escape into beautiful emotions. Readers are drawn to the tenderness, the vulnerability, and the hope these narratives inspire. They remind us that romance is alive and that meaningful connections are worth pursuing.",
+        sections: [
+          {
+            heading: "Emotional Romance And Heartfelt Connections",
+            paragraphs: ["Romantic love thrives on emotional intimacy—the ability to be vulnerable, seen, and cherished. These stories explore the depth of feeling that develops when two people truly open their hearts to each other. From whispered confessions to silent understanding, romantic narratives celebrate the profound beauty of being emotionally connected.", "Readers connect with the authenticity of these moments. Romance is not just about candlelit dinners and dramatic confessions—it is about the quiet certainty of knowing someone loves you completely. These stories honor both the grand and the gentle sides of love."],
+          },
+          {
+            heading: "Unforgettable Romantic Moments",
+            paragraphs: ["Every romantic story has moments that take your breath away. A surprise gesture, a meaningful glance, a courageous declaration of love. These unforgettable scenes become the emotional anchors of the narrative, reminding readers why romance matters so deeply.", "LoveVerse romantic stories capture these moments with beautiful detail, allowing readers to experience the wonder alongside the storyteller. Whether it is a first kiss under the stars or a quiet reunion after time apart, these moments stay with us long after the story ends."],
+          },
+          {
+            heading: "Forever Memories And Lifelong Love",
+            paragraphs: ["The most powerful romantic stories are those that stand the test of time. They show couples growing together through seasons of life, celebrating anniversaries, weathering storms, and building a lifetime of shared memories. Forever love is not about perfection—it is about persistence, tenderness, and the daily choice to stay committed.", "These narratives inspire readers to believe in lasting love. They prove that romance does not fade with time—it deepens. The couple who laughs together, cries together, and grows together creates a bond that becomes the foundation of a beautiful life."],
+          },
+        ],
+      }}
+      faqs={[
+        { question: "What makes a love story romantic?", answer: "A romantic love story is defined by emotional depth, genuine connection, and moments that celebrate the beauty of two people choosing each other." },
+        { question: "Are these stories based on real experiences?", answer: "Yes. Romantic love stories on LoveVerse are inspired by real relationships and genuine emotional experiences." },
+        { question: "Can romantic stories help improve my relationship?", answer: "Many readers find inspiration in romantic stories—new ideas for gestures, deeper appreciation for their partner, and renewed commitment to their own love story." },
+        { question: "What is the most romantic story on LoveVerse?", answer: "Every reader has a favorite. Explore our collection to find the romantic story that speaks to your heart." },
+        { question: "Why do romantic stories matter?", answer: "Romantic stories celebrate the best parts of human connection—love, vulnerability, and the courage to open your heart to another person." },
+        { question: "Can I submit my romantic story?", answer: "Yes. LoveVerse welcomes romantic stories from readers who want to share their beautiful relationship journey." },
+      ]}
     />
   );
 }

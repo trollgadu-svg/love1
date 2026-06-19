@@ -228,7 +228,7 @@ export default function ChristmasGiftsPage() {
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-600">Frequently Asked Questions</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Christmas Gift FAQs</h2>
           </div>
-          <div className="mx-auto max-w-4xl space-y-4">
+          <div className="mx-auto max-w-7xl space-y-4">
             {faqs.map((faq, i) => (
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
@@ -251,7 +251,7 @@ export default function ChristmasGiftsPage() {
         <div className="max-w-7xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-300 mb-6">LoveVerse Holiday Collection</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">Make this Christmas one they will never forget.</h2>
-          <p className="mt-8 text-base sm:text-lg max-w-4xl mx-auto text-red-100">
+          <p className="mt-8 text-base sm:text-lg max-w-7xl mx-auto text-red-100">
             The most romantic holiday gifts are chosen with intention and presented with love.<br />LoveVerse helps you create Christmas magic that lasts a lifetime.
           </p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">
