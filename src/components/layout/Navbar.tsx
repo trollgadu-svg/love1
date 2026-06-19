@@ -356,7 +356,6 @@ export default function Navbar() {
                   LoveVerse
                 </h1>
                 <p className="flex items-center gap-1 text-[#ff2f7b] font-semibold text-[6px] xs:text-[7px] sm:text-[11px] lg:text-[12px] mt-[3px] whitespace-nowrap leading-none">
-                  <Sparkles size={9} className="shrink-0 sm:w-[12px] sm:h-[12px] text-[#ff2f7b]" />
                   <span className="truncate">Curated Love Experiences</span>
                 </p>
               </div>
@@ -420,7 +419,6 @@ export default function Navbar() {
                     LoveVerse
                   </h2>
                   <p className="text-[#ff2f7b] text-[10px] font-semibold mt-1.5 flex items-center gap-1">
-                    <Sparkles size={10} className="text-[#ff2f7b]" />
                     Curated Love
                   </p>
                 </div>

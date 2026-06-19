@@ -11,6 +11,8 @@ import {
   Wand2,
   ChevronRight,
   X,
+  Circle,
+  Star,
 } from "lucide-react";
 
 /* ---------- FLOATING HEARTS ---------- */
@@ -101,7 +103,7 @@ function ConfettiEffect({ active }: { active: boolean }) {
   );
 }
 
-/* ---------- LUXURY MODAL ---------- */
+/* ---------- LUXURY MODAL - Professional Premium Popup ---------- */
 function LuxuryModal({
   open,
   onClose,
@@ -128,20 +130,23 @@ function LuxuryModal({
   }, [open, handleKeyDown]);
 
   return (
-    <AnimatePresence>
+    <AnimatePresence mode="wait">
       {open && (
         <motion.div
-          className="fixed inset-0 z-[60] flex items-center justify-center px-4"
+          key="luxury-modal"
+          className="fixed inset-0 z-[60] flex items-center justify-center px-4 py-8"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.3, ease: "easeOut" }}
+          transition={{ duration: 0.3 }}
           role="dialog"
           aria-modal="true"
           aria-labelledby="hero-modal-title"
         >
+          {/* Backdrop */}
           <motion.div
-            className="absolute inset-0 bg-black/50 backdrop-blur-sm"
+            key="luxury-backdrop"
+            className="absolute inset-0 bg-black/70 backdrop-blur-sm"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -149,83 +154,84 @@ function LuxuryModal({
           />
 
           <motion.div
-            className="relative w-full max-w-[440px] bg-white rounded-3xl shadow-2xl overflow-hidden"
-            initial={{ opacity: 0, scale: 0.7, y: 60 }}
+            key="luxury-card"
+            className="relative w-full max-w-[400px]"
+            initial={{ opacity: 0, scale: 0.9, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.7, y: 60 }}
-            transition={{
-              type: "spring",
-              stiffness: 260,
-              damping: 22,
-              mass: 1,
-            }}
+            exit={{ opacity: 0, scale: 0.9, y: 30 }}
+            transition={{ type: "spring", stiffness: 300, damping: 25 }}
           >
-            <button
-              onClick={onClose}
-              className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center transition-colors"
-              aria-label="Close modal"
-            >
-              <X size={18} className="text-gray-500" />
-            </button>
-
-            <div className="bg-gradient-to-r from-[#ff2670] via-[#ff4d8d] to-[#ff6aa2] px-6 pt-12 pb-10 text-center">
-              <motion.div
-                initial={{ scale: 0 }}
-                animate={{ scale: 1 }}
-                transition={{
-                  type: "spring",
-                  stiffness: 300,
-                  damping: 14,
-                  delay: 0.15,
-                }}
+            <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
+              {/* Close */}
+              <button
+                onClick={onClose}
+                className="absolute top-3 right-3 z-20 w-8 h-8 rounded-full bg-black/10 hover:bg-black/20 flex items-center justify-center transition-colors"
+                aria-label="Close modal"
               >
-                <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-white/20 backdrop-blur-sm mb-5">
-                  <Heart className="fill-white text-white" size={34} />
-                </div>
-              </motion.div>
+                <X size={14} className="text-white" />
+              </button>
 
-              <motion.h2
-                id="hero-modal-title"
-                className="text-3xl sm:text-4xl font-black text-white tracking-tight"
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.25, duration: 0.4 }}
-              >
-                Congratulations ❤️
-              </motion.h2>
-            </div>
-
-            <div className="px-6 pt-6 pb-8 text-center">
-              <motion.p
-                className="text-[#475569] text-[15px] leading-relaxed mb-8 max-w-[360px] mx-auto"
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.35, duration: 0.4 }}
-              >
-                Every unforgettable love story begins with a magical moment.
-                Create proposal pages, romantic surprises and featured
-                celebrations on LoveVerse.
-              </motion.p>
-
-              <motion.div
-                className="flex flex-col sm:flex-row gap-3"
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.45, duration: 0.4 }}
-              >
-                <Link
-                  href="/contact-us-surprise"
-                  className="flex-1 h-[54px] rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white font-bold text-base flex items-center justify-center shadow-[0_10px_25px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition-transform"
+              {/* Top gradient */}
+              <div className="px-6 pt-14 pb-10 text-center bg-gradient-to-br from-[#ff2670] via-[#ff4d8d] to-[#ff6aa2]">
+                <motion.div
+                  className="inline-flex mb-4"
+                  initial={{ scale: 0 }}
+                  animate={{ scale: 1 }}
+                  transition={{ type: "spring", stiffness: 350, damping: 14, delay: 0.15 }}
                 >
-                  Create My Surprise
-                </Link>
-                <Link
-                  href="/"
-                  className="flex-1 h-[54px] rounded-2xl bg-white border border-[#edf0f3] text-[#0F172A] font-bold text-base flex items-center justify-center hover:border-pink-200 transition-colors"
+                  <div className="w-[68px] h-[68px] rounded-full bg-white/20 flex items-center justify-center border-2 border-white/30">
+                    <Heart className="fill-white text-white" size={28} />
+                  </div>
+                </motion.div>
+
+                <motion.h2
+                  id="hero-modal-title"
+                  className="text-[26px] sm:text-[30px] font-black text-white leading-[1.15]"
+                  initial={{ opacity: 0, y: 12 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.25, duration: 0.4 }}
                 >
-                  Explore LoveVerse
-                </Link>
-              </motion.div>
+                  Congratulations!
+                  <br />
+                  <span className="text-white/90 text-[20px] sm:text-[24px] font-bold">
+                    You said YES to Love ❤️
+                  </span>
+                </motion.h2>
+              </div>
+
+              {/* Bottom content */}
+              <div className="px-6 pt-5 pb-6 text-center bg-white">
+                <motion.p
+                  className="text-[#475569] text-[14px] leading-relaxed mb-5"
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.35, duration: 0.4 }}
+                >
+                  Every unforgettable love story begins with a magical moment.
+                  Create proposal pages, romantic surprises and featured
+                  celebrations on LoveVerse.
+                </motion.p>
+
+                <motion.div
+                  className="flex flex-col sm:flex-row gap-2.5"
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.45, duration: 0.4 }}
+                >
+                  <Link
+                    href="/contact-us-surprise"
+                    className="flex-1 h-[48px] rounded-xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white font-bold text-[14px] flex items-center justify-center shadow-[0_8px_20px_rgba(255,77,141,0.2)] hover:shadow-[0_12px_28px_rgba(255,77,141,0.3)] hover:-translate-y-[1px] transition-all duration-200 active:translate-y-0"
+                  >
+                    Create My Surprise
+                  </Link>
+                  <Link
+                    href="/"
+                    className="flex-1 h-[48px] rounded-xl bg-white border border-gray-200 text-[#0F172A] font-bold text-[14px] flex items-center justify-center hover:border-pink-200 hover:bg-pink-50/30 transition-all duration-200 active:scale-[0.98]"
+                  >
+                    Explore LoveVerse
+                  </Link>
+                </motion.div>
+              </div>
             </div>
           </motion.div>
         </motion.div>
@@ -314,42 +320,42 @@ export default function Hero() {
             <p
               className="mt-5 mx-auto max-w-[350px] px-2 text-center lg:text-left text-[#475569] text-[16px] leading-[1.8]"
             >
-              Design proposal pages, anniversary surprises, birthday wishes, countdowns and premium featured celebrations for the people who matter most.
+              Design and Display secrete messages,proposal pages, anniversary surprises, birthday wishes, countdowns and premium featured celebrations for the people who matter most.
             </p>
 
             <div
-              className="mt-8 flex flex-col lg:flex-row gap-4 w-full"
+              className="mt-8 flex flex-col lg:flex-row items-center lg:items-start gap-4 w-full"
             >
               <Link
                 href="/contact-us-surprise"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-full max-w-[340px] lg:w-[270px] lg:max-w-[270px] mx-auto lg:mx-0 flex-shrink-0"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-5 sm:px-6 rounded-2xl bg-gradient-to-r from-[#ff2670] to-[#ff5c97] text-white shadow-[0_15px_35px_rgba(255,77,141,0.25)] hover:scale-[1.02] transition duration-300 w-auto min-w-0 max-w-[320px] lg:w-[270px] lg:max-w-[270px] mx-auto lg:mx-0 flex-shrink-0"
               >
-                <div className="flex items-center gap-4 w-full min-w-0">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-white/15 flex items-center justify-center flex-shrink-0">
-                    <Wand2 size={18} className="sm:w-5 sm:h-5" />
+                <div className="flex items-center gap-3 sm:gap-4 w-full min-w-0">
+                  <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-2xl bg-white/15 flex items-center justify-center flex-shrink-0">
+                    <Wand2 size={16} className="sm:w-5 sm:h-5" />
                   </div>
                   <div className="flex-1 min-w-0">
-                    <p className="text-base sm:text-lg font-bold leading-tight">Create a Surprise</p>
-                    <p className="text-xs sm:text-sm text-white/80 leading-relaxed line-clamp-2">Design a personalized surprise for your loved one</p>
+                    <p className="text-sm sm:text-lg font-bold leading-tight">Create a Surprise</p>
+                    <p className="text-[11px] sm:text-sm text-white/80 leading-relaxed line-clamp-2">Design a personalized surprise for your loved one</p>
                   </div>
                 </div>
-                <ChevronRight size={18} className="sm:w-5 sm:h-5" />
+                <ChevronRight size={16} className="sm:w-5 sm:h-5 flex-shrink-0" />
               </Link>
 
               <Link
                 href="/share-your-story"
-                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-full max-w-[340px] lg:w-[270px] lg:max-w-[270px] mx-auto lg:mx-0 flex-shrink-0"
+                className="group flex items-center justify-between gap-4 h-[64px] sm:h-[72px] px-5 sm:px-6 rounded-2xl bg-white border border-[#edf0f3] shadow-sm hover:border-pink-200 transition duration-300 w-auto min-w-0 max-w-[320px] lg:w-[270px] lg:max-w-[270px] mx-auto lg:mx-0 flex-shrink-0"
               >
-                <div className="flex items-center gap-4 w-full min-w-0">
-                  <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-pink-600 flex-shrink-0">
-                    <Sparkles size={18} className="sm:w-5 sm:h-5" />
+                <div className="flex items-center gap-3 sm:gap-4 w-full min-w-0">
+                  <div className="w-9 h-9 sm:w-12 sm:h-12 rounded-2xl bg-pink-50 border border-pink-100 flex items-center justify-center text-pink-600 flex-shrink-0">
+                    <Sparkles size={16} className="sm:w-5 sm:h-5" />
                   </div>
                   <div className="flex-1 min-w-0">
-                    <p className="text-base sm:text-lg font-bold leading-tight text-[#0F172A]">Feature Your Celebration</p>
-                    <p className="text-xs sm:text-sm text-[#64748B] leading-relaxed line-clamp-2">Share your love story and get featured on our platform</p>
+                    <p className="text-sm sm:text-lg font-bold leading-tight text-[#0F172A]">Submit LovesStory</p>
+                    <p className="text-[11px] sm:text-sm text-[#64748B] leading-relaxed line-clamp-2">Share your love story on our platform</p>
                   </div>
                 </div>
-                <ChevronRight size={18} className="sm:w-5 sm:h-5 text-[#94A3B8]" />
+                <ChevronRight size={16} className="sm:w-5 sm:h-5 text-[#94A3B8] flex-shrink-0" />
               </Link>
             </div>
           </div>
