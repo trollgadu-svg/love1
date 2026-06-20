@@ -665,9 +665,9 @@ export default function AnniversaryGiftsPage() {
 
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              {heading:'Star Map', desc:'Personalized night-sky art that captures the exact alignment of stars from your special night.', img:'https://images.unsplash.com/photo-1516339901601-2e1b62dc0c72?w=800&q=80'},
-              {heading:'Memory Book', desc:'A curated keepsake album designed to hold your most cherished shared moments.', img:'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800&q=80'},
-              {heading:'Paris Escape', desc:'An all-inclusive luxury travel experience to the most romantic city in the world.', img:'https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800&q=80'},
+              {heading:'Star Map', desc:'Personalized night-sky art that captures the exact alignment of stars from your special night.', img:'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-8_qwmldl.webp'},
+              {heading:'Memory Book', desc:'A curated keepsake album designed to hold your most cherished shared moments.', img:'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811259/resized_roberto-nickson-3AQoI70U9FQ-unsplash_g51cf9.webp'},
+              {heading:'Paris Escape', desc:'An all-inclusive luxury travel experience to the most romantic city in the world.', img:'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg'},
             ].map((item, idx) => (
               <div key={idx} className="rounded-[28px] border border-gray-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition-all group">
                 <div className="relative h-64 overflow-hidden">

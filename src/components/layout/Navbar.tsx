@@ -12,7 +12,6 @@ import {
   Gift,
   Plane,
   Diamond,
-  Gamepad2,
   ChevronRight,
   GraduationCap,
   Infinity,
@@ -32,7 +31,6 @@ import {
   Sparkle,
   Star,
   Calculator,
-  Swords,
   CircleUser,
   UserPlus,
   Sunrise,
@@ -274,20 +272,6 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "Married Edition", href: "/would-you-rather-couples-married", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
       { label: "New Couples Edition", href: "/would-you-rather-new-couples", icon: <Stars className="w-[15px] h-[15px]" /> },
       { label: "Spicy Edition", href: "/would-you-rather-couples-spicy", icon: <Flame className="w-[15px] h-[15px]" /> },
-    ],
-  },
-  {
-    label: "Love Games",
-    href: "/love-games",
-    icon: <Gamepad2 className="w-[18px] h-[18px]" />,
-    subs: [
-      // Popular
-      { label: "— Popular —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Love Calculator", href: "/love-games/love-calculator", icon: <Calculator className="w-[15px] h-[15px]" /> },
-      // Fun & Challenges
-      { label: "— Fun & Challenges —", href: "#", icon: <Swords className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Couple Quiz", href: "/love-games/couple-quiz", icon: <Stars className="w-[15px] h-[15px]" /> },
-      { label: "Love Challenge", href: "/love-games/love-challenge", icon: <Swords className="w-[15px] h-[15px]" /> },
     ],
   },
 ];
