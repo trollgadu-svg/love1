@@ -165,14 +165,14 @@ export default function GiftsPage() {
     '@graph': [
       {
         '@type': 'WebPage',
-        '@id': 'https://loveverse.com/gifts',
-        url: 'https://loveverse.com/gifts',
+        '@id': 'https://myloveverse.com/gifts',
+        url: 'https://myloveverse.com/gifts',
         name: 'Luxury Romantic Gifts & Gift Ideas | LoveVerse',
         description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, Valentine\'s Day, luxury and personalized gifts.',
         inLanguage: 'en-US',
       },
-      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://loveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://loveverse.com/gifts' }] },
-      { '@type': 'Organization', name: 'LoveVerse', url: 'https://loveverse.com' },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' }] },
+      { '@type': 'Organization', name: 'LoveVerse', url: 'https://myloveverse.com' },
       { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
     ],
   };

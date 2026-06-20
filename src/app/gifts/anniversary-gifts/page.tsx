@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: '/images/gifts/ring.jpg',
+        url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781977769/natalie-kinnear--PjKfs_mbII-unsplash_ubwnpc.jpg',
         width: 1200,
         height: 630,
         alt: 'Best Anniversary Gifts 2026 - LoveVerse',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Anniversary Gifts That Tell Your Story | LoveVerse',
     description: 'Curated luxury, personalized, and experience gifts for every anniversary milestone.',
-    images: ['/images/gifts/ring.jpg'],
+    images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1781977768/vitaly-gariev-RF92O0I3yUg-unsplash_lgkxpw.jpg'],
   },
   alternates: {
     canonical: 'https://myloveverse.com/gifts/anniversary-gifts',
@@ -70,7 +70,7 @@ export default function AnniversaryGiftsPage() {
     "@type": "Article",
     "headline": "Best Anniversary Gifts (2026): Romantic & Meaningful Ideas",
     "description": "Celebrate your relationship milestone with the best anniversary gifts. From luxury experiences to personalized keepsakes and meaningful surprises.",
-    "image": "https://myloveverse.com/images/gifts/ring.jpg",
+    "image": "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&q=80",
     "author": {
       "@type": "Organization",
       "name": "LoveVerse"
@@ -86,7 +86,7 @@ export default function AnniversaryGiftsPage() {
       {/* ─────────────────────────────────────── */}
       <section className="relative h-[90vh] min-h-[600px]">
         <Image
-          src="/images/gifts/ring.jpg"
+          src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116427/pablo-heimplatz-ZODcBkEohk8-unsplash_lyfljx.jpg"
           alt="Anniversary celebration"
           fill
           className="object-cover"
@@ -134,7 +134,7 @@ export default function AnniversaryGiftsPage() {
           <div className="grid grid-cols-12 gap-4 auto-rows-[280px] md:auto-rows-[400px]">
             <div className="relative col-span-12 md:col-span-7 row-span-1 rounded-[28px] overflow-hidden">
               <Image
-                src="/images/gifts/flowers.jpg"
+                src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116427/pexels-jill-burrow-6636027_codmuj.jpg"
                 alt="Romantic anniversary flowers"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"
@@ -144,7 +144,7 @@ export default function AnniversaryGiftsPage() {
             </div>
             <div className="relative col-span-12 md:col-span-5 row-span-1 rounded-[28px] overflow-hidden">
               <Image
-                src="/images/gifts/dinner.jpg"
+                src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781977770/veronika-martinelli-gqzHugD7epc-unsplash_c2vhgo.jpg"
                 alt="Romantic anniversary dinner"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"
@@ -154,7 +154,7 @@ export default function AnniversaryGiftsPage() {
             </div>
             <div className="relative col-span-12 sm:col-span-4 row-span-1 rounded-[28px] overflow-hidden">
               <Image
-                src="/images/gifts/travel.jpg"
+                src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811626/resized_leo_visions-hqUkno6qO9Q-unsplash_jhmbi9.webp"
                 alt="Anniversary travel"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"
@@ -163,7 +163,7 @@ export default function AnniversaryGiftsPage() {
             </div>
             <div className="relative col-span-12 sm:col-span-4 row-span-1 rounded-[28px] overflow-hidden">
               <Image
-                src="/images/anniversary/paris-anniversary.jpg"
+                src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg"
                 alt="Paris anniversary escape"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"
@@ -172,7 +172,7 @@ export default function AnniversaryGiftsPage() {
             </div>
             <div className="relative col-span-12 sm:col-span-4 row-span-1 rounded-[28px] overflow-hidden">
               <Image
-                src="/images/anniversary/signature-collection.jpg"
+                src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941518/nopparuj-lamaikul-5rRWneZHerU-unsplash_na1jbe.jpg"
                 alt="Signature collection"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"
@@ -205,7 +205,7 @@ export default function AnniversaryGiftsPage() {
             <article className="grid gap-8 md:gap-12 lg:grid-cols-12 lg:items-center">
               <div className="relative h-[450px] md:h-[550px] lg:col-span-7 rounded-[28px] overflow-hidden">
                 <Image
-                  src="/images/anniversary/sunrise-surprise.jpg"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932088/vows-on-the-move-p0vZplFhKYI-unsplash_sq5daj.jpg"
                   alt="The Night We Danced Under City Lights"
                   fill
                   className="object-cover"
@@ -247,7 +247,7 @@ export default function AnniversaryGiftsPage() {
               </div>
               <div className="relative h-[450px] md:h-[550px] lg:col-span-7 rounded-[28px] overflow-hidden order-1 lg:order-2">
                 <Image
-                  src="/images/anniversary/candlelit-moment.jpg"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg"
                   alt="Candlelit Keepsake Moment"
                   fill
                   className="object-cover"
@@ -265,7 +265,7 @@ export default function AnniversaryGiftsPage() {
             <article className="grid gap-8 md:gap-12 lg:grid-cols-12 lg:items-center">
               <div className="relative h-[450px] md:h-[550px] lg:col-span-7 rounded-[28px] overflow-hidden">
                 <Image
-                  src="/images/anniversary/destination-story.jpg"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/valentina-kondrasyuk-z_xjvBFgjRw-unsplash_o64k3t.jpg"
                   alt="Destination Story"
                   fill
                   className="object-cover"
@@ -507,7 +507,10 @@ export default function AnniversaryGiftsPage() {
       {/* QUOTE SECTION — Visual rhythm break      */}
       {/* ─────────────────────────────────────── */}
       <section className="relative py-28 md:py-36 px-5 md:px-8 bg-stone-900 overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/images/anniversary/rooftop-reveal.jpg')] bg-cover bg-center opacity-20" />
+        <div
+          className="absolute inset-0 bg-cover bg-center opacity-20"
+          style={{ backgroundImage: "url('https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/wyxina-tresse-xYHXKviw400-unsplash_gktgri.jpg')" }}
+        />
         <div className="absolute inset-0 bg-gradient-to-r from-stone-900/90 via-stone-900/70 to-stone-900/90" />
 
         <div className="relative max-w-7xl mx-auto text-center">
@@ -546,7 +549,7 @@ export default function AnniversaryGiftsPage() {
             <article className="group rounded-[32px] overflow-hidden bg-stone-50 shadow-lg hover:shadow-2xl transition-all">
               <div className="relative h-[400px] overflow-hidden">
                 <Image
-                  src="/images/anniversary/paris-anniversary.jpg"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg"
                   alt="Paris Anniversary Escape"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -571,7 +574,7 @@ export default function AnniversaryGiftsPage() {
             <article className="group rounded-[32px] overflow-hidden bg-stone-50 shadow-lg hover:shadow-2xl transition-all">
               <div className="relative h-[400px] overflow-hidden">
                 <Image
-                  src="/images/anniversary/rooftop-reveal.jpg"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811261/resized_serey-kim-Wo1UT4GNuBE-unsplash_guhzce.webp"
                   alt="Private Rooftop Reveal"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -596,7 +599,7 @@ export default function AnniversaryGiftsPage() {
             <article className="group rounded-[32px] overflow-hidden bg-stone-50 shadow-lg hover:shadow-2xl transition-all">
               <div className="relative h-[400px] overflow-hidden">
                 <Image
-                  src="/images/gifts/memory-book.jpg"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808874/resized_thought-catalog-r9RmKAe65to-unsplash_pvpigq.webp"
                   alt="Custom Memory Book"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -621,7 +624,7 @@ export default function AnniversaryGiftsPage() {
             <article className="group rounded-[32px] overflow-hidden bg-stone-50 shadow-lg hover:shadow-2xl transition-all">
               <div className="relative h-[400px] overflow-hidden">
                 <Image
-                  src="/images/gifts/star-map.jpg"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-pavel-danilyuk-9143831_ac6mxw.webp"
                   alt="Custom Star Map"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -662,9 +665,9 @@ export default function AnniversaryGiftsPage() {
 
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              {heading:'Star Map', desc:'Personalized night-sky art that captures the exact alignment of stars from your special night.', img:'/images/gifts/star-map.jpg'},
-              {heading:'Memory Book', desc:'A curated keepsake album designed to hold your most cherished shared moments.', img:'/images/gifts/memory-book.jpg'},
-              {heading:'Paris Escape', desc:'An all-inclusive luxury travel experience to the most romantic city in the world.', img:'/images/gifts/paris-escape.jpg'},
+              {heading:'Star Map', desc:'Personalized night-sky art that captures the exact alignment of stars from your special night.', img:'https://images.unsplash.com/photo-1516339901601-2e1b62dc0c72?w=800&q=80'},
+              {heading:'Memory Book', desc:'A curated keepsake album designed to hold your most cherished shared moments.', img:'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800&q=80'},
+              {heading:'Paris Escape', desc:'An all-inclusive luxury travel experience to the most romantic city in the world.', img:'https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800&q=80'},
             ].map((item, idx) => (
               <div key={idx} className="rounded-[28px] border border-gray-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition-all group">
                 <div className="relative h-64 overflow-hidden">
@@ -706,11 +709,11 @@ export default function AnniversaryGiftsPage() {
               </h2>
 
               <div className="space-y-4">
-                <Link href="/date-ideas/anniversary-date-ideas" className="group flex items-center justify-between p-5 bg-gray-50 rounded-[20px] border border-gray-100 hover:border-rose-200 hover:shadow-md transition-all">
+                <Link href="/date-ideas" className="group flex items-center justify-between p-5 bg-gray-50 rounded-[20px] border border-gray-100 hover:border-rose-200 hover:shadow-md transition-all">
                   <span className="text-lg font-semibold text-gray-900 group-hover:text-rose-700 transition-colors">Anniversary Date Ideas</span>
                   <span className="text-rose-600 group-hover:translate-x-1 transition-transform">→</span>
                 </Link>
-                <Link href="/travel/romantic-destinations" className="group flex items-center justify-between p-5 bg-gray-50 rounded-[20px] border border-gray-100 hover:border-rose-200 hover:shadow-md transition-all">
+                <Link href="/travel/best-romantic-destinations" className="group flex items-center justify-between p-5 bg-gray-50 rounded-[20px] border border-gray-100 hover:border-rose-200 hover:shadow-md transition-all">
                   <span className="text-lg font-semibold text-gray-900 group-hover:text-rose-700 transition-colors">Romantic Getaways</span>
                   <span className="text-rose-600 group-hover:translate-x-1 transition-transform">→</span>
                 </Link>
@@ -775,7 +778,7 @@ export default function AnniversaryGiftsPage() {
       {/* ─────────────────────────────────────── */}
       <section className="relative h-[500px] md:h-[600px] overflow-hidden">
         <Image
-          src="/images/gifts/travel.jpg"
+          src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-2_fgcbli.webp"
           alt="Discover more love stories"
           fill
           className="object-cover"

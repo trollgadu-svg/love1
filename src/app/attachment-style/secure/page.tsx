@@ -12,9 +12,12 @@ import {
   MessageCircle,
   BookHeart,
   Zap,
+  Diamond,
+  Crown,
+  Infinity,
+  Sun,
 } from "lucide-react";
 import Link from "next/link";
-import SectionDivider from "@/components/common/SectionDivider";
 
 export default function SecureAttachmentPage() {
   const strengths = [
@@ -28,272 +31,179 @@ export default function SecureAttachmentPage() {
 
   const relationshipHabits = [
     "You express affection freely without fear of rejection.",
-    "You seek partners who are emotionally available.",
-    "You give your partner space without feeling threatened.",
-    "You respond to your partner's needs with empathy.",
-    "You maintain a balanced sense of self within relationships.",
-    "You approach problems as a team rather than adversaries.",
-  ];
-
-  const communicationStyle = [
-    "You use 'I' statements and own your feelings.",
-    "You listen actively without becoming defensive.",
-    "You address issues directly before they escalate.",
-    "You validate your partner's emotions even when you disagree.",
-    "You ask clarifying questions instead of making assumptions.",
-    "You express appreciation and gratitude regularly.",
+    "You seek support from your partner when life gets hard — and offer it in return.",
+    "You balance time together and apart without anxiety or guilt.",
+    "You feel secure even when your partner needs space.",
+    "Your self-worth is not dependent on constant reassurance.",
   ];
 
   const growthTips = [
-    "Continue nurturing your emotional intelligence through self-reflection.",
-    "Be mindful of partners who may have different attachment styles and adapt your communication.",
-    "Support loved ones with insecure attachment by offering consistent, patient reassurance.",
-    "Deepen your practice of vulnerability in all relationships — not just romantic ones.",
-    "Consider attachment-focused therapy to further refine your relational skills.",
-    "Share your secure patterns with others — you can be a healing presence in their lives.",
+    "Recognise that not everyone operates from a secure base — be patient with partners who have different attachment styles.",
+    "Use your secure foundation to help your partner feel safe — lead with calm consistency.",
+    "If you find yourself in a relationship with anxious or avoidant patterns, communicate clearly without taking their behaviour personally.",
+    "Continue nurturing your independence — secure attachment thrives on the balance of 'me' and 'we'.",
+    "Model healthy conflict resolution — your ability to stay regulated under pressure is a gift to your relationship.",
   ];
 
   return (
-    <>
-      {/* HERO */}
-      <section className="relative min-h-[60vh] flex items-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0F172A] via-[#111827] to-[#1E293B]" />
-        <div className="absolute top-1/3 right-1/3 w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[120px]" />
-        <div className="absolute bottom-1/4 left-1/4 w-[400px] h-[400px] rounded-full bg-teal-500/5 blur-[100px]" />
+    <main className="relative overflow-hidden min-h-screen bg-[#070B14]">
+      {/* Ambient Glows */}
+      <div className="absolute -top-40 -left-40 w-[700px] h-[700px] bg-emerald-600/10 blur-[200px] rounded-full pointer-events-none" />
+      <div className="absolute -top-20 right-0 w-[500px] h-[500px] bg-teal-600/10 blur-[180px] rounded-full pointer-events-none" />
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-green-600/5 blur-[160px] rounded-full pointer-events-none" />
+      <div className="absolute top-1/4 right-[12%] w-32 h-32 bg-gradient-to-br from-emerald-400/20 to-teal-400/10 blur-[60px] rounded-full pointer-events-none" />
+      <div className="absolute bottom-1/3 left-[10%] w-24 h-24 bg-gradient-to-br from-teal-400/15 to-green-400/10 blur-[50px] rounded-full pointer-events-none" />
+      <div className="absolute top-[15%] left-[5%] w-1 h-1 bg-emerald-400/30 rounded-full animate-pulse" />
+      <div className="absolute top-[30%] right-[8%] w-1.5 h-1.5 bg-teal-400/30 rounded-full animate-ping" />
+      <div className="absolute bottom-[25%] left-[12%] w-1 h-1 bg-green-400/30 rounded-full animate-pulse" />
 
-        <div className="relative z-10 max-w-4xl mx-auto px-4 py-20 text-center">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6 }}
-          >
-            <span className="text-7xl block mb-6">🛡️</span>
-            <h1
-              className="text-3xl sm:text-4xl md:text-6xl font-bold text-white mb-4 sm:mb-6"
-              style={{ fontFamily: "'Playfair Display', serif" }}
-            >
-              You Have a{" "}
-              <span className="text-emerald-400">Secure Attachment</span> Style
+      {/* Hero */}
+      <section className="relative px-4 sm:px-6 lg:px-10 pt-24 sm:pt-32 lg:pt-40 pb-16 sm:pb-28">
+        <div className="max-w-[1700px] mx-auto">
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-center max-w-4xl mx-auto">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 backdrop-blur-xl border border-white/10 text-emerald-300 text-xs sm:text-sm font-black uppercase tracking-[0.16em] shadow-sm mb-6 sm:mb-8">
+              <Crown className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-400" />
+              Attachment Style Result
+            </div>
+            <h1 className="text-[32px] sm:text-[60px] lg:text-[72px] leading-[1.1] sm:leading-tight tracking-[-1px] sm:tracking-[-2px] font-black text-white mb-4 sm:mb-6">
+              Secure
+              <span className="block bg-gradient-to-r from-emerald-400 via-teal-400 to-green-400 bg-clip-text text-transparent mt-1 sm:mt-2">Attachment Style</span>
             </h1>
-            <p className="text-base sm:text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-              You are comfortable with intimacy, trust others easily, and maintain
-              healthy, balanced relationships. Your secure foundation allows you to
-              love freely and navigate conflict with grace.
+            <p className="text-[14px] sm:text-[18px] leading-relaxed text-white/60 max-w-3xl mx-auto font-medium">
+              You have a secure attachment style — the foundation of healthy, resilient relationships. You are comfortable with intimacy, trust easily, and communicate your needs with clarity and confidence.
             </p>
+            <div className="flex flex-wrap justify-center gap-3 sm:gap-5 mt-6 sm:mt-8">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.08em]">
+                <CheckCircle className="w-3 h-3" /> Healthiest Pattern
+              </div>
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/50 text-[10px] sm:text-xs font-black uppercase tracking-[0.08em]">
+                <Users className="w-3 h-3" /> ~50% of Population
+              </div>
+            </div>
           </motion.div>
         </div>
       </section>
 
-      <SectionDivider />
-
-      {/* STRENGTHS */}
-      <section className="relative py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center mb-16"
-            style={{ fontFamily: "'Playfair Display', serif" }}
-          >
-            Your <span className="text-emerald-400">Strengths</span>
-          </motion.h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {strengths.map((s, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.05 }}
-                className="flex items-start gap-3 backdrop-blur-xl bg-white/5 border border-emerald-500/20 rounded-xl p-5"
-              >
-                <CheckCircle className="w-5 h-5 text-emerald-400 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-300">{s}</span>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <SectionDivider />
-
-      {/* RELATIONSHIP HABITS */}
-      <section className="relative py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center mb-16"
-            style={{ fontFamily: "'Playfair Display', serif" }}
-          >
-            Your Relationship <span className="text-emerald-400">Habits</span>
-          </motion.h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {relationshipHabits.map((h, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, x: i % 2 === 0 ? -20 : 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.05 }}
-                className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-6"
-              >
-                <div className="flex items-center gap-3 mb-3">
-                  <Heart className="w-5 h-5 text-emerald-400" />
-                  <h3 className="text-white font-medium">Habit {i + 1}</h3>
+      {/* Core Strengths */}
+      <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
+        <div className="max-w-[1700px] mx-auto">
+          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-5xl mx-auto">
+            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
+              <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
+              <div className="relative z-[1]">
+                <div className="flex items-center gap-3 mb-6 sm:mb-8">
+                  <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-emerald-500/20 to-teal-500/20 flex items-center justify-center">
+                    <Crown className="w-5 h-5 sm:w-7 sm:h-7 text-emerald-400" />
+                  </div>
+                  <div>
+                    <h2 className="text-[20px] sm:text-[32px] font-black text-white">Your Core Strengths</h2>
+                    <p className="text-white/40 text-xs sm:text-sm">What makes secure attachment powerful</p>
+                  </div>
                 </div>
-                <p className="text-gray-400">{h}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <SectionDivider />
-
-      {/* COMMUNICATION STYLE */}
-      <section className="relative py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center mb-16"
-            style={{ fontFamily: "'Playfair Display', serif" }}
-          >
-            Your Communication <span className="text-emerald-400">Style</span>
-          </motion.h2>
-
-          <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-8">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {communicationStyle.map((c, i) => (
-                <div key={i} className="flex items-start gap-3">
-                  <MessageCircle className="w-5 h-5 text-emerald-400 flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-300">{c}</span>
+                <div className="grid sm:grid-cols-2 gap-3 sm:gap-4">
+                  {strengths.map((s, i) => (
+                    <motion.div key={i} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.08 }} className="flex items-start gap-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-emerald-500/5 to-teal-500/5 border border-emerald-500/10 hover:bg-emerald-500/10 transition-all duration-300">
+                      <CheckCircle className="w-5 h-5 sm:w-6 sm:h-6 text-emerald-400 shrink-0 mt-0.5" strokeWidth={2} />
+                      <span className="text-white/70 text-[13px] sm:text-[15px] font-medium leading-relaxed">{s}</span>
+                    </motion.div>
+                  ))}
                 </div>
-              ))}
+              </div>
             </div>
-          </div>
+          </motion.div>
         </div>
       </section>
 
-      <SectionDivider />
-
-      {/* GROWTH TIPS */}
-      <section className="relative py-24 px-4">
-        <div className="max-w-4xl mx-auto">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-3xl md:text-4xl font-bold text-center mb-16"
-            style={{ fontFamily: "'Playfair Display', serif" }}
-          >
-            Growth <span className="text-emerald-400">Tips</span>
-          </motion.h2>
-
-          <div className="space-y-4">
-            {growthTips.map((t, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.05 }}
-                className="flex items-start gap-4 backdrop-blur-xl bg-gradient-to-r from-emerald-500/5 to-transparent border border-emerald-500/10 rounded-xl p-5"
-              >
-                <span className="flex-shrink-0 w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400 font-bold text-sm">
-                  {i + 1}
-                </span>
-                <p className="text-gray-300">{t}</p>
-              </motion.div>
-            ))}
-          </div>
+      {/* Relationship Habits */}
+      <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
+        <div className="max-w-[1700px] mx-auto">
+          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-5xl mx-auto">
+            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
+              <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
+              <div className="relative z-[1]">
+                <div className="flex items-center gap-3 mb-6 sm:mb-8">
+                  <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-emerald-500/20 to-teal-500/20 flex items-center justify-center">
+                    <Heart className="w-5 h-5 sm:w-7 sm:h-7 text-emerald-400" />
+                  </div>
+                  <div>
+                    <h2 className="text-[20px] sm:text-[32px] font-black text-white">Relationship Habits</h2>
+                    <p className="text-white/40 text-xs sm:text-sm">How secure attachment shows up in your daily interactions</p>
+                  </div>
+                </div>
+                <div className="space-y-3 sm:space-y-4">
+                  {relationshipHabits.map((h, i) => (
+                    <motion.div key={i} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.08 }} className="flex items-start gap-3 p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/[0.06] hover:bg-white/[0.06] transition-all duration-300">
+                      <div className="w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-emerald-500/20 flex items-center justify-center shrink-0 mt-0.5">
+                        <Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-emerald-400" />
+                      </div>
+                      <span className="text-white/60 text-[13px] sm:text-[15px] font-medium leading-relaxed">{h}</span>
+                    </motion.div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 
-      <SectionDivider />
+      {/* Growth Tips */}
+      <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
+        <div className="max-w-[1700px] mx-auto">
+          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-5xl mx-auto">
+            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
+              <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
+              <div className="relative z-[1]">
+                <div className="flex items-center gap-3 mb-6 sm:mb-8">
+                  <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-amber-500/20 to-orange-500/20 flex items-center justify-center">
+                    <Zap className="w-5 h-5 sm:w-7 sm:h-7 text-amber-400" />
+                  </div>
+                  <div>
+                    <h2 className="text-[20px] sm:text-[32px] font-black text-white">Growth Tips</h2>
+                    <p className="text-white/40 text-xs sm:text-sm">How to continue nurturing your secure attachment</p>
+                  </div>
+                </div>
+                <div className="space-y-3 sm:space-y-4">
+                  {growthTips.map((t, i) => (
+                    <motion.div key={i} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.08 }} className="flex items-start gap-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-amber-500/5 to-orange-500/5 border border-amber-500/10 hover:bg-amber-500/10 transition-all duration-300">
+                      <div className="w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-gradient-to-br from-amber-500/20 to-orange-500/20 flex items-center justify-center shrink-0 mt-0.5">
+                        <span className="text-amber-400 font-black text-xs sm:text-sm">{i + 1}</span>
+                      </div>
+                      <span className="text-white/60 text-[13px] sm:text-[15px] font-medium leading-relaxed">{t}</span>
+                    </motion.div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
 
       {/* CTA */}
-      <section className="relative py-20 px-4">
-        <div className="max-w-3xl mx-auto text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <h2
-              className="text-3xl md:text-4xl font-bold text-white mb-6"
-              style={{ fontFamily: "'Playfair Display', serif" }}
-            >
-              Explore More About{" "}
-              <span className="text-emerald-400">Yourself</span>
-            </h2>
-            <p className="text-gray-400 mb-8 max-w-lg mx-auto">
-              Continue your journey of self-discovery with our other relationship tools.
-            </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <Link
-                href="/attachment-style-test"
-                className="px-8 py-4 bg-emerald-500 text-white font-semibold rounded-xl hover:bg-emerald-600 transition-all duration-300"
-              >
-                <span className="flex items-center gap-2">
-                  Retake Test
-                  <RefreshCwIcon className="w-4 h-4" />
-                </span>
-              </Link>
-              <Link
-                href="/love-tools/relationship-compatibility-test"
-                className="px-8 py-4 border border-white/20 text-white font-medium rounded-xl hover:bg-white/5 transition-all duration-300"
-              >
-                Check Compatibility
-              </Link>
+      <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
+        <div className="max-w-[1700px] mx-auto">
+          <div className="relative overflow-hidden rounded-3xl sm:rounded-[48px] bg-gradient-to-br from-emerald-600 via-teal-600 to-green-700 p-8 sm:p-16 lg:p-20 text-center shadow-[0_30px_80px_rgba(16,185,129,0.2)]">
+            <div className="absolute -top-20 -right-20 w-60 h-60 sm:w-80 sm:h-80 bg-white/5 blur-[120px] rounded-full" />
+            <div className="absolute -bottom-20 -left-20 w-60 h-60 sm:w-80 sm:h-80 bg-teal-300/10 blur-[120px] rounded-full" />
+            <div className="relative z-10 max-w-4xl mx-auto">
+              <div className="mb-4 sm:mb-6 flex justify-center">
+                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/10 flex items-center justify-center">
+                  <Infinity className="w-8 h-8 sm:w-10 sm:h-10 text-white" strokeWidth={1.5} />
+                </div>
+              </div>
+              <h2 className="text-[24px] sm:text-[38px] lg:text-[48px] leading-tight tracking-[-1px] sm:tracking-[-1.5px] font-black text-white mb-3 sm:mb-4">Keep Growing Together</h2>
+              <p className="text-white/70 text-[13px] sm:text-[17px] leading-relaxed font-medium mb-6 sm:mb-8 max-w-3xl mx-auto">Explore more relationship insights and tools to build even stronger connections.</p>
+              <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5">
+                <Link href="/love-tools" className="inline-flex items-center gap-2 sm:gap-3 px-6 py-3 sm:px-10 sm:py-4 rounded-full bg-white text-emerald-700 font-black text-[13px] sm:text-[18px] shadow-lg hover:scale-105 transition-all duration-500">
+                  All Love Tools <ArrowRight className="w-3.5 h-3.5 sm:w-5 sm:h-5" strokeWidth={2.5} />
+                </Link>
+                <Link href="/love-tools/relationship-compatibility-test" className="inline-flex items-center gap-2 sm:gap-3 px-6 py-3 sm:px-10 sm:py-4 rounded-full border-2 border-white/30 text-white font-black text-[13px] sm:text-[18px] hover:bg-white/10 hover:scale-105 transition-all duration-500">
+                  Compatibility Test <ArrowRight className="w-3.5 h-3.5 sm:w-5 sm:h-5" strokeWidth={2.5} />
+                </Link>
+              </div>
             </div>
-          </motion.div>
-
-          {/* Internal links */}
-          <div className="mt-12 flex flex-wrap justify-center gap-3">
-            <Link href="/love-tools/green-flag-test" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-emerald-400 hover:border-emerald-400/30 transition-all">
-              Green Flag Test
-            </Link>
-            <Link href="/love-tools/red-flag-test" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-emerald-400 hover:border-emerald-400/30 transition-all">
-              Red Flag Test
-            </Link>
-            <Link href="/love-tools/love-language-quiz" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-emerald-400 hover:border-emerald-400/30 transition-all">
-              Love Language Quiz
-            </Link>
-            <Link href="/love-tools/soulmate-calculator" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-emerald-400 hover:border-emerald-400/30 transition-all">
-              Soulmate Calculator
-            </Link>
           </div>
         </div>
       </section>
-    </>
-  );
-}
-
-function RefreshCwIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="16"
-      height="16"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={className}
-    >
-      <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
-      <path d="M21 3v5h-5" />
-      <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
-      <path d="M3 21v-5h5" />
-    </svg>
+    </main>
   );
 }

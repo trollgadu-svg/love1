@@ -11,6 +11,7 @@ import {
   comparePages,
   wyrPages,
   attachmentStylePages,
+  loveToolPages,
 } from "@/lib/sitemap-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -110,6 +111,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: url === "/would-you-rather-couples" ? 0.85 : 0.8,
   }));
 
+  const loveTools = loveToolPages.map((url: string) => ({
+    url: `${baseUrl}${url}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: url === "/love-tools" ? 0.9 : 0.8,
+  }));
+
   const sitemapUrls = [
     ...staticPages,
     ...proposals,
@@ -122,6 +130,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...compares,
     ...wyr,
     ...attachmentStyle,
+    ...loveTools,
   ];
 
   return Array.from(

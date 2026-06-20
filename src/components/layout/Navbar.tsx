@@ -30,6 +30,7 @@ import {
   Gem,
   Users,
   Sparkle,
+  Star,
   Calculator,
   Swords,
   CircleUser,
@@ -247,18 +248,24 @@ const NAV_SECTIONS: NavSection[] = [
     ],
   },
   {
-    label: "Love Games",
-    href: "/love-games",
-    icon: <Gamepad2 className="w-[18px] h-[18px]" />,
+    label: "Love Tools",
+    href: "/love-tools",
+    icon: <Calculator className="w-[18px] h-[18px]" />,
     subs: [
-      // Popular
-      { label: "— Popular —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Love Calculator", href: "/love-games/love-calculator", icon: <Calculator className="w-[15px] h-[15px]" /> },
-      { label: "Soulmate Calculator", href: "/love-tools/soulmate-calculator", icon: <Diamond className="w-[15px] h-[15px]" /> },
-      { label: "Relationship Compatibility", href: "/love-tools/relationship-compatibility-test", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
-      { label: "Zodiac Compatibility", href: "/love-tools/zodiac-compatibility-calculator", icon: <Moon className="w-[15px] h-[15px]" /> },
-      // Couple Games
-      { label: "— Couple Games —", href: "#", icon: <Gamepad2 className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      // Overview
+      { label: "— Overview —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "All Love Tools", href: "/love-tools", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      // Categories
+      { label: "— By Category —", href: "#", icon: <Star className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Compatibility Tests", href: "/love-tools/categories/compatibility-tests", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Relationship Health", href: "/love-tools/categories/relationship-health", icon: <CheckCircle className="w-[15px] h-[15px]" /> },
+      { label: "Love Quizzes", href: "/love-tools/categories/quizzes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Compatibility Calculators", href: "/love-tools/categories/compatibility-calculators", icon: <Moon className="w-[15px] h-[15px]" /> },
+      // Attachment Style
+      { label: "— Attachment Style —", href: "#", icon: <GraduationCap className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Attachment Style Test", href: "/attachment-style-test", icon: <GraduationCap className="w-[15px] h-[15px]" /> },
+      // Would You Rather Games
+      { label: "— Would You Rather —", href: "#", icon: <Sparkles className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Would You Rather", href: "/would-you-rather-couples", icon: <Sparkles className="w-[15px] h-[15px]" /> },
       { label: "Romantic Edition", href: "/would-you-rather-couples-romantic", icon: <Heart className="w-[15px] h-[15px]" /> },
       { label: "Funny Edition", href: "/would-you-rather-couples-funny", icon: <Smile className="w-[15px] h-[15px]" /> },
@@ -267,14 +274,16 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "Married Edition", href: "/would-you-rather-couples-married", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
       { label: "New Couples Edition", href: "/would-you-rather-new-couples", icon: <Stars className="w-[15px] h-[15px]" /> },
       { label: "Spicy Edition", href: "/would-you-rather-couples-spicy", icon: <Flame className="w-[15px] h-[15px]" /> },
-      // Relationship Tests
-      { label: "— Relationship Tests —", href: "#", icon: <CheckCircle className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Love Language Quiz", href: "/love-tools/love-language-quiz", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      { label: "Attachment Style Test", href: "/attachment-style-test", icon: <GraduationCap className="w-[15px] h-[15px]" /> },
-      { label: "Green Flag Test", href: "/love-tools/green-flag-test", icon: <CheckCircle className="w-[15px] h-[15px]" /> },
-      { label: "Red Flag Test", href: "/love-tools/red-flag-test", icon: <TriangleAlert className="w-[15px] h-[15px]" /> },
-      { label: "Love Bombing Test", href: "/love-tools/love-bombing-test", icon: <AlertTriangle className="w-[15px] h-[15px]" /> },
-      { label: "Toxic Relationship Test", href: "/love-tools/toxic-relationship-test", icon: <TriangleAlert className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Love Games",
+    href: "/love-games",
+    icon: <Gamepad2 className="w-[18px] h-[18px]" />,
+    subs: [
+      // Popular
+      { label: "— Popular —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Love Calculator", href: "/love-games/love-calculator", icon: <Calculator className="w-[15px] h-[15px]" /> },
       // Fun & Challenges
       { label: "— Fun & Challenges —", href: "#", icon: <Swords className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Couple Quiz", href: "/love-games/couple-quiz", icon: <Stars className="w-[15px] h-[15px]" /> },

@@ -190,20 +190,30 @@ export const comparePages = [
   "/compare/paris-vs-santorini",
 ];
 
+// ---------- LOVE TOOLS PAGES ----------
+
+export const loveToolPages = [
+  "/love-tools",
+  "/love-tools/categories/compatibility-tests",
+  "/love-tools/categories/relationship-health",
+  "/love-tools/categories/quizzes",
+  "/love-tools/categories/compatibility-calculators",
+  "/love-tools/red-flag-test",
+  "/love-tools/green-flag-test",
+  "/love-tools/toxic-relationship-test",
+  "/love-tools/love-bombing-test",
+  "/love-tools/relationship-compatibility-test",
+  "/love-tools/zodiac-compatibility-calculator",
+  "/love-tools/soulmate-calculator",
+  "/love-tools/love-language-quiz",
+];
+
 // ---------- GAME PAGES ----------
 
 export const gamePages = [
   "/love-games",
   "/love-games/love-calculator",
   "/love-games/couple-quiz",
-  "/love-tools/zodiac-compatibility-calculator",
-  "/love-tools/soulmate-calculator",
-  "/love-tools/relationship-compatibility-test",
-  "/love-tools/love-language-quiz",
-  "/love-tools/green-flag-test",
-  "/love-tools/red-flag-test",
-  "/love-tools/love-bombing-test",
-  "/love-tools/toxic-relationship-test",
 ];
 
 // ---------- WOULD YOU RATHER PAGES ----------

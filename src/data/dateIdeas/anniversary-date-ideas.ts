@@ -542,11 +542,11 @@ These small gestures turn an already special evening into a truly unforgettable 
   title: "Private Cooking Class Anniversary Date",
   category: "date-ideas",
   image:
-    "https://images.unsplash.com/photo-1523986371872-9d3ba2e2f25?auto=format&fit=crop&w=774&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781969270/resized_jason-briscoe-n4ymhyyFY7A-unsplash_qcgwsw.webp",
   excerpt:
     "Elevate your anniversary with a private cooking class that combines creativity, laughter and delicious memories as you prepare a special meal together.",
   romanceScore: 9,
-  budget: "₹₹₹",
+  budget: "₹500-₹2000($10 - $50)",
   duration: "3-4 Hours",
   bestTime: "Year Round",
   seoTitle:
@@ -554,9 +554,12 @@ These small gestures turn an already special evening into a truly unforgettable 
   seoDescription:
     "Explore a private cooking class anniversary date idea for couples, blending hands-on meal preparation, romantic ambiance and gourmet together-time.",
   gallery: [
-    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600",
-    "https://images.unsplash.com/photo-1523983697427-5c23a12df1e9?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516685304081-de7947d419d5?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781969270/resized_jason-briscoe-VBsG1VOgLIU-unsplash_gz4scq.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781969270/resized_odiseo-castrejon-bG5rhvRH0JM-unsplash_msqtxf.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781969271/resized_benny-hassum-KNzbx8KjZEc-unsplash_zd3g00.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781969271/resized_gkvp-oCRDX-DZZJE-unsplash_fs8ccd.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781969272/resized_vitaly-gariev-1FZQ3GQ7aDU-unsplash_ve6b7c.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812030/resized_jahanzeb-ahsan-TLo7RDtONFA-unsplash_tr8dun.webp"
   ],
   timeline: [
     { time: "5:00 PM", activity: "Arrive at the private kitchen studio and meet your chef." },

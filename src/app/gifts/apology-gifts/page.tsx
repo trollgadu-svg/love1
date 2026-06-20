@@ -6,7 +6,24 @@ import { ArrowRight, Gift, Heart } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Apology Gifts (2026): Meaningful Gifts To Say Sorry & Heal Your Relationship | LoveVerse',
   description: 'Discover the most meaningful apology gifts to show you care. From personalized keepsakes to heartfelt experiences, find the perfect sorry gift for girlfriend, boyfriend, wife, or husband.',
-  keywords: 'apology gifts, sorry gifts, apology gifts for girlfriend, apology gifts for boyfriend, meaningful sorry gifts, romantic apology gifts, i am sorry gifts for her, i am sorry gifts for him',
+  keywords: [
+    "apology gifts",
+    "sorry gifts",
+    "i am sorry gifts",
+    "apology gifts for girlfriend",
+    "apology gifts for boyfriend",
+    "apology gifts for wife",
+    "apology gifts for husband",
+    "romantic apology gifts",
+    "meaningful apology gifts",
+    "gift ideas to say sorry",
+    "best apology gifts",
+    "forgive me gifts",
+    "sorry gift ideas",
+    "personalized apology gifts",
+    "luxury apology gifts",
+    "relationship apology gifts"
+  ],
   openGraph: {
     title: 'Apology Gifts That Speak From The Heart | LoveVerse',
     description: 'Meaningful apology gifts curated to help you express regret and rebuild connection. From personalized keepsakes to heartfelt experiences for her or him.',
@@ -53,6 +70,14 @@ export default function ApologyGiftsPage() {
     { question: 'What apology gift makes a man feel understood?', answer: 'Men appreciate apology gifts that show effort and understanding. A planned experience he will enjoy, a practical luxury item he mentioned, or a sincere letter paired with a small meaningful token.' },
     { question: 'Should I give an apology gift in person?', answer: 'Yes — an apology gift is most impactful when given in person with a sincere conversation. The physical presence and honest words together create the foundation for rebuilding trust.' },
     { question: 'Can a romantic gesture fix a relationship?', answer: 'A romantic gesture alone cannot fix a relationship, but it can open the door to healing. The most important part is the sincere conversation and commitment to change. A gift shows you care, but words and actions rebuild trust.' },
+    { question: 'What are the best apology gifts for her?', answer: 'The best apology gifts for her include personalized jewelry, handwritten letters, custom photo albums, spa experiences, and romantic surprise dates. Choose something that reflects her personality and shows you truly understand what she values.' },
+    { question: 'What are the best apology gifts for him?', answer: 'The best apology gifts for him include premium accessories, experience gifts like concert tickets or weekend getaways, custom keepsakes, grooming sets, and thoughtful items that align with his hobbies and interests.' },
+    { question: 'Can gifts save a relationship?', answer: 'Gifts alone cannot save a relationship, but they can be a powerful symbol of your commitment to change. A sincere apology paired with meaningful action and consistent effort over time is what truly heals a relationship.' },
+    { question: 'What should I write in an apology gift?', answer: 'Write honestly about what happened, take full responsibility without excuses, express genuine remorse, acknowledge the hurt caused, and share your commitment to doing better. Keep it personal and specific to your situation.' },
+    { question: 'Are personalized apology gifts better?', answer: 'Yes, personalized apology gifts are often more meaningful because they show extra thought and effort. Custom engravings, photo books, and monogrammed items demonstrate that you invested time in creating something unique for your partner.' },
+    { question: 'What apology gifts work for long distance relationships?', answer: 'For long distance relationships, consider sending a care package with handwritten letters, a custom star map of a significant date, a subscription box, a surprise delivery of their favorite treats, or a planned virtual date experience.' },
+    { question: 'How much should I spend on an apology gift?', answer: 'The amount you spend matters less than the thought behind it. Focus on choosing something meaningful within your budget. A heartfelt letter with a small thoughtful gift can be more powerful than an expensive item without sincerity.' },
+    { question: 'What is a luxury apology gift?', answer: 'A luxury apology gift is a premium item that shows you went above and beyond to express regret. This could include designer jewelry, a luxury watch, a high-end spa package, a first-class weekend getaway, or a custom-made piece of art.' },
   ];
 
   const jsonLd = {
@@ -61,6 +86,15 @@ export default function ApologyGiftsPage() {
       { '@type': 'WebPage', '@id': 'https://myloveverse.com/gifts/apology-gifts', url: 'https://myloveverse.com/gifts/apology-gifts', name: 'Meaningful Apology Gifts (2026) | LoveVerse', description: 'Discover apology gifts that speak from the heart. Personalized keepsakes and heartfelt experiences to help heal and rebuild connection.', inLanguage: 'en-US' },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' }, { '@type': 'ListItem', position: 3, name: 'Apology Gifts', item: 'https://myloveverse.com/gifts/apology-gifts' }] },
       { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
+      {
+        '@type': 'ItemList',
+        'name': 'Best Apology Gifts',
+        'itemListElement': [
+          { '@type': 'ListItem', 'position': 1, 'name': 'Personalized Photo Frame' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Custom Jewelry' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Romantic Experience Gift' },
+        ],
+      },
     ],
   };
 
@@ -150,27 +184,130 @@ export default function ApologyGiftsPage() {
 
       <SectionDivider />
 
-      {/* OCCASION INTERLINKS */}
+      {/* APOLOGY GIFTS FOR GIRLFRIEND */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Apology Gifts For Girlfriend</h2>
+          <p>
+            Looking for the perfect apology gift for your girlfriend?
+            Meaningful gifts, heartfelt letters, flowers, personalized
+            keepsakes and romantic surprises can help rebuild trust.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* APOLOGY GIFTS FOR BOYFRIEND */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Apology Gifts For Boyfriend</h2>
+          <p>
+            The best apology gifts for him combine sincerity,
+            effort and personal meaning. Experience gifts,
+            premium accessories and custom keepsakes work well.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* APOLOGY GIFTS FOR WIFE */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Apology Gifts For Wife</h2>
+          <p>
+            Show your wife that you value your relationship
+            with thoughtful apology gifts that focus on
+            rebuilding connection and appreciation.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* APOLOGY GIFTS FOR HUSBAND */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Apology Gifts For Husband</h2>
+          <p>
+            Apology gifts for husbands should emphasize
+            understanding, effort and meaningful actions.
+            Shared experiences often work better than expensive items.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* 20 BEST APOLOGY GIFT IDEAS */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Curated List</p>
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">20 Best Apology Gift Ideas</h2>
+            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">Thoughtfully curated apology gifts that show genuine remorse and a commitment to making things right.</p>
+          </div>
+          <div className="max-w-4xl mx-auto">
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                'Handwritten apology letter',
+                'Personalized photo frame',
+                'Custom star map',
+                'Memory scrapbook',
+                'Love coupon book',
+                'Romantic dinner date',
+                'Spa experience',
+                'Weekend getaway',
+                'Luxury flowers',
+                'Custom jewelry',
+                'Message in a bottle',
+                'Relationship journal',
+                'Couple experience box',
+                'Matching bracelets',
+                'Customized music plaque',
+                'Love jar with notes',
+                'Favorite book collection',
+                'Chocolate gift box',
+                'Memory video montage',
+                'Surprise date night',
+              ].map((item, i) => (
+                <li key={i} className="flex items-center gap-3 rounded-2xl bg-white border border-gray-100 p-4 shadow-sm hover:shadow-md hover:border-rose-200 transition-all duration-300">
+                  <span className="flex-shrink-0 h-8 w-8 rounded-full bg-rose-100 flex items-center justify-center text-rose-600 font-bold text-sm">{i + 1}</span>
+                  <span className="text-gray-800 font-medium">{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* INTERNAL LINK GRID */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">More Gift Guides</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Explore LoveVerse Gift Collections</h2>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
             {[
-              { title: 'Birthday Gifts', href: '/gifts/birthday-gifts' },
-              { title: 'Anniversary Gifts', href: '/gifts/anniversary-gifts' },
-              { title: 'Christmas Gifts', href: '/gifts/christmas-gifts' },
-              { title: 'Valentine Gifts', href: '/gifts/valentines-day-gifts' },
-              { title: 'Wedding Gifts', href: '/gifts/wedding-gifts' },
-              { title: 'Proposal Gifts', href: '/gifts/proposal-gifts' },
-              { title: 'Long Distance Gifts', href: '/gifts/long-distance-gifts' },
-              { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts' },
-              { title: 'Gifts For Her', href: '/gifts/gifts-for-girlfriend' },
-              { title: 'Gifts For Him', href: '/gifts/gifts-for-boyfriend' },
-              { title: 'Luxury Gifts', href: '/gifts/luxury-romantic-gifts' },
+              { title: 'Gifts For Girlfriend', href: '/gifts/gifts-for-girlfriend' },
+              { title: 'Gifts For Boyfriend', href: '/gifts/gifts-for-boyfriend' },
+              { title: 'Gifts For Wife', href: '/gifts/gifts-for-wife' },
+              { title: 'Gifts For Husband', href: '/gifts/gifts-for-husband' },
               { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts' },
+              { title: 'Luxury Gifts', href: '/gifts/luxury-romantic-gifts' },
+              { title: 'Long Distance Gifts', href: '/gifts/long-distance-gifts' },
+              { title: 'Proposal Gifts', href: '/gifts/proposal-gifts' },
+              { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts' },
+              { title: 'Birthday Gifts', href: '/gifts/birthday-gifts' },
+              { title: 'Christmas Gifts', href: '/gifts/christmas-gifts' },
+              { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples' },
+              { title: 'Under ₹500', href: '/gifts/under-500' },
+              { title: 'Under ₹1000', href: '/gifts/under-1000' },
+              { title: 'Under ₹2000', href: '/gifts/under-2000' },
             ].map((item, i) => (
               <Link key={i} href={item.href} className="group rounded-2xl bg-white border border-gray-100 p-4 shadow-sm hover:shadow-lg hover:border-rose-200 transition-all duration-300 hover:-translate-y-0.5">
                 <div className="flex items-center gap-3">
