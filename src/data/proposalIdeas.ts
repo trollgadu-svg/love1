@@ -58,7 +58,7 @@ const rawProposalIdeas: ProposalIdea[] = [
     "Create a magical sunset proposal beside the ocean with candles, flowers and cinematic romantic vibes.",
 
   image:
-    "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984922/resized_elizeu-dias-RN6ts8IZ4_0-unsplash_oi2rg0.webp",
 
   content:
     "A beach sunset proposal blends golden light, soft sand and the sound of waves into a memory you will carry forever.",
@@ -79,9 +79,9 @@ const rawProposalIdeas: ProposalIdea[] = [
     "Romantic acoustic music",
   ],
   gallery: [
-  "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=1600&auto=format&fit=crop",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984920/resized_camille-minouflet-d7M5Xramf8g-unsplash_ms89k6.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984921/resized_rendy-novantino-uxjA4ycgUPw-unsplash_ldgzmc.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984917/resized_sebastien-jermer-n7DY58YFg9E-unsplash_ot5i4t.webp",
 ],
 
   tips: [
@@ -413,7 +413,7 @@ If you are already in a destination location, consider extending the experience 
     "Elegant rooftop proposal experience with skyline views and candles.",
 
   image:
-    "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984922/resized_filipp-romanovski-azvXVTG3ccQ-unsplash_r16ljx.webp",
 
   content:
     "A rooftop candlelight proposal turns a city evening into a private world of glow, glass and heartfelt romance.",
@@ -449,9 +449,9 @@ The answer arrives through tears, smiles and emotional laughter. The embrace aft
     "Romantic violin performance",
   ],
   gallery: [
-  "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=1600&auto=format&fit=crop",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984904/resized_point3d-commercial-imaging-ltd-oxeCZrodz78-unsplash_h1oobz.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984921/resized_javier-gonzalez-fotografo-Lq5rJl4nvA8-unsplash_fvoszu.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984920/resized_filipp-romanovski-3u79wTZfc-w-unsplash_ainv2z.webp",
 ],
 
   tips: [
@@ -922,7 +922,7 @@ If the rooftop venue and staff created a beautiful experience, leave a positive 
     "Transform your home into a romantic dream.",
 
   image:
-    "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984904/resized_point3d-commercial-imaging-ltd-oxeCZrodz78-unsplash_h1oobz.webp",
 
   content:
     "Decorating your home for a proposal makes the moment feel lovingly handcrafted, safe and deeply personal.",
@@ -956,9 +956,9 @@ Long after the decorations disappear, the home itself changes forever. Every roo
     "Fairy light ceiling decor",
   ],
   gallery: [
-  "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=1600&auto=format&fit=crop",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809341/resized_melanie-rosillo-galvan-EFsXQpzSCuM-unsplash_pn975c.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719182/resized_pexels-bertellifotografia-12802221_zvgt2o.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
 ],
 
   tips: [
@@ -1027,7 +1027,7 @@ When the proposal happened there, it felt natural and tender — the home itself
     "Classic romantic dinner proposal setup.",
 
   image:
-    "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
 
   content:
     "A candlelight dinner proposal creates a classic romantic setting full of soft shadows, warm conversation and meaningful intention.",
@@ -1056,9 +1056,9 @@ When the ring appears, tears and smiles immediately fill the moment. The dinner 
     "Private romantic dinner",
   ],
   gallery: [
-  "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1600&auto=format&fit=crop",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719182/resized_pexels-bertellifotografia-12802221_zvgt2o.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-8_qwmldl.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",
 ],
 
   tips: [
@@ -1125,7 +1125,7 @@ When the ring appeared with dessert, the proposal felt natural and perfectly pla
     "Romantic garden proposal with greenery.",
 
   image:
-    "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_jan-jirasek-7HxZ440_TaM-unsplash_ymaeci.webp",
 
   content:
     "A garden proposal brings nature into the moment, with blooming flowers, sunlight and fresh air creating a gentle romantic backdrop.",
@@ -1156,9 +1156,9 @@ When the proposal finally happens, the garden becomes forever connected to the m
     "Natural greenery backdrop",
   ],
   gallery: [
-  "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1525253086316-d0c936c814f8?q=80&w=1600&auto=format&fit=crop",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811265/resized_darren-lawrence-EpeNGhitrlc-unsplash_wbdnn7.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804684/resized_philip-jahn-PYkpulrIMG0-unsplash_prrnqi.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781719182/resized_pexels-bertellifotografia-12802221_zvgt2o.webp",
 ],
 
   tips: [
@@ -1324,7 +1324,7 @@ When the ring was revealed, the balcony felt like a private world above the city
     "Luxury hotel proposal setup with roses.",
 
   image:
-    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984904/resized_visualsofdana-T5pL6ciEn-I-unsplash_elwph8.webp",
 
   content:
     "A luxury hotel room proposal is polished, elegant and filled with pampering details that turn the moment into a memorable escape.",
@@ -1356,9 +1356,9 @@ When the proposal happens, the suite transforms into more than just a hotel room
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1473835004680-4a79f5e2a7db?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984913/resized_valeriia-bugaiova-_pPHgeHz1uk-unsplash_ujbo55.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984914/resized_reisetopia-aI6Su7Mu9Ro-unsplash_zgtgcs.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984904/resized_point3d-commercial-imaging-ltd-oxeCZrodz78-unsplash_h1oobz.webp",
   ],
 
   tips: [
@@ -1819,7 +1819,7 @@ Thank the hotel staff who helped coordinate the proposal. A handwritten note or 
     "Cinematic rain proposal experience.",
 
   image:
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/greg-rakozy-SSxIGsySh8o-unsplash_jgxm0n.jpg",
 
   content:
     "A rain proposal uses weather to create dramatic romance, making every drop feel like part of your story.",
@@ -1849,9 +1849,9 @@ The proposal feels imperfect in the most beautiful way possible. That authentici
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1519241047957-be31d7379a5d?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/valentina-kondrasyuk-z_xjvBFgjRw-unsplash_o64k3t.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/thomas-grams-yV67Np2NQRg-unsplash_lsxn2v.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/wyxina-tresse-xYHXKviw400-unsplash_gktgri.jpg",
   ],
 
   tips: [
@@ -3386,7 +3386,7 @@ Long after the fireworks disappear from the sky, every celebration, every glowin
     "Luxury helicopter proposal inspiration.",
 
   image:
-    "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984918/resized_isaac-benhesed-nCm8AOjM_zE-unsplash_lteppz.webp",
 
   content:
     "A helicopter proposal adds adrenaline and luxury, turning your romantic moment into an elevated adventure.",
@@ -3422,9 +3422,9 @@ The answer arrives through tears, smiles and unforgettable embraces while the he
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1518169640979-d3df0e4a5acf?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1519999482648-25049ddd37b1?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984913/resized_kevin-schmid-ve48YLoEJZA-unsplash_yyb9gj.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984917/resized_sebastien-jermer-n7DY58YFg9E-unsplash_ot5i4t.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984917/resized_cristian-grecu-ipckz_9zDXY-unsplash_omtlh9.webp",
   ],
 
   tips: [
@@ -3790,7 +3790,7 @@ Long after the proposal ends, every museum visit, every quiet gallery and every 
     "Exclusive island proposal experience.",
 
   image:
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984916/resized_claudio-poggio-MRVazFxfm50-unsplash_ik1bjr.webp",
 
   content:
     "A private island proposal is exclusive and dreamy, with paradise surrounding your most important moment.",
@@ -3826,9 +3826,9 @@ Long after the evening ends, every ocean sunset will carry memories of the momen
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1493553619284-5bfa164504d2?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984905/resized_ivan-ragozin-o9oQaOGpLz0-unsplash_ujmoqe.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984916/resized_luke-dean-weymark-o_rKNRoNz8s-unsplash_oqni1n.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984912/resized_derek-thomson-TWoL-QCZubY-unsplash_skkqha.webp",
   ],
 
   tips: [
@@ -4053,7 +4053,7 @@ Long after the proposal ends, every sunflower, every golden sunset and every war
     "Romantic boat proposal on peaceful lake.",
 
   image:
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984864/resized_jared-brashier-duNHkmSkW6M-unsplash_g8jktp.webp",
 
   content:
     "A boat lake proposal is calm and romantic, with quiet water and a gentle setting that feels beautifully private.",
@@ -4087,9 +4087,9 @@ The proposal feels intimate, elegant and unforgettable because it combines emoti
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984864/resized_diana-macesanu-3ciHxbx9H0U-unsplash_zzevnx.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984865/resized_david-henrichs-72AYEEBJpz4-unsplash_v6krjm.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984864/resized_jason-mavrommatis-XYrjl3j7smo-unsplash_lxchwr.webp",
   ],
 
   tips: [
