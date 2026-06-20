@@ -19,39 +19,31 @@ export async function generateStaticParams() {
   }));
 }
 
-function getDefaultFaqItems() {
+function getDefaultFaqItems(proposal: ProposalIdea) {
   return [
     {
-      question: "When should I plan my proposal?",
-      answer: "Plan your proposal at least three weeks in advance to secure the location, vendors and backup options. This gives you enough time to coordinate details without rushing the experience.",
+      question: `What makes a ${proposal.title} romantic?`,
+      answer: `A ${proposal.title} proposal is romantic because it combines a stunning natural or architectural setting with intimate, personal touches. The ambiance, lighting and exclusivity of the location create a cinematic backdrop that elevates the emotional weight of the moment, making it feel both luxurious and deeply meaningful.`,
     },
     {
-      question: "How much does a proposal cost?",
-      answer: "Costs range widely depending on the setting, vendors and luxury level. Budget proposals can be under $500, mid range can run $1,000 to $3,000, while luxury experiences often exceed $5,000.",
+      question: `How much does a ${proposal.title} cost?`,
+      answer: `Costs for a ${proposal.title} proposal range widely depending on the setting, vendors and luxury level. Budget-friendly options can be under $500, mid-range experiences run $1,000 to $3,000, while luxury ${proposal.title} proposals often exceed $5,000 including photography, decorations, catering and premium upgrades.`,
     },
     {
-      question: "What if it rains?",
-      answer: "Always have an indoor backup plan, such as a resort suite, villa room or private covered dining area. Keep vendors ready to move the schedule if weather becomes unpredictable.",
+      question: `What should I wear for a ${proposal.title}?`,
+      answer: `For a ${proposal.title} proposal, choose elegant, weather-appropriate attire that complements the setting. Light layers work well for outdoor settings, while formal or semi-formal attire suits luxury venues. Neutral tones and soft fabrics photograph beautifully and keep the focus on the moment.`,
     },
     {
-      question: "Should I hire a photographer?",
-      answer: "A photographer captures the emotion and details you might miss in the moment. Hidden or discreet photographers are ideal for preserving the surprise while still delivering cinematic images.",
+      question: `Can I do a ${proposal.title} on a budget?`,
+      answer: `Absolutely. A ${proposal.title} proposal can be executed on a budget by choosing public locations, DIY decorations, and relying on natural lighting instead of hired vendors. Focus on the emotional elements — a heartfelt speech, meaningful location and the ring — rather than expensive add-ons.`,
     },
     {
-      question: "How do I hide the ring?",
-      answer: "Keep the ring with a trusted helper, in a secure box or inside a meaningful object. Avoid hiding it in bags that may be opened accidentally or in locations that might leak or shift.",
+      question: `Do I need a photographer for a ${proposal.title}?`,
+      answer: `A photographer is highly recommended for a ${proposal.title} proposal. Hidden or discreet photographers capture the surprise reaction and cinematic wide shots of the setting. Professional photos preserve the memory far better than smartphone shots and give you high-quality images for announcements and albums.`,
     },
     {
-      question: "What should I wear?",
-      answer: "Choose outfits that are elegant, comfortable and weather-appropriate. Light layers work well for beach proposals, while formal attire suits rooftop and luxury locations.",
-    },
-    {
-      question: "How long should the speech be?",
-      answer: "Aim for one to two minutes of heartfelt words. Focus on your shared journey, why this moment matters and why you want to spend your future together.",
-    },
-    {
-      question: "Is sunset the best time?",
-      answer: "Sunset is popular for photography and romance, but golden hour before sunset or early evening after dinner can be equally beautiful and less crowded.",
+      question: `What is the best season for a ${proposal.title}?`,
+      answer: `The best season for a ${proposal.title} proposal depends on the climate of your chosen location. Generally, late spring through early fall offers warm weather, longer daylight hours and golden sunsets. For tropical or indoor settings, any season works with proper planning and weather backups.`,
     },
   ];
 }
@@ -62,16 +54,34 @@ export async function generateMetadata({ params }: Props) {
   if (!proposal) return {};
 
   const url = `https://myloveverse.com/proposal-ideas/${proposal.slug}`;
+  const seoTitle = `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse`;
+  const seoDescription = `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`;
 
   return {
-    title: `${proposal.title} Proposal Idea | LoveVerse`,
-    description: proposal.description,
-    keywords: [proposal.title, proposal.category, "Proposal Ideas", "Romantic Proposal Ideas", "Luxury Proposal Ideas", "Proposal Planning", "Engagement Ideas", "Marriage Proposal", "LoveVerse"],
+    title: seoTitle,
+    description: seoDescription,
+    keywords: [
+      proposal.title,
+      `${proposal.title} proposal ideas`,
+      `${proposal.title} engagement ideas`,
+      `${proposal.title} proposal planning`,
+      "proposal ideas",
+      "romantic proposal ideas",
+      "marriage proposal ideas",
+      "engagement proposal ideas",
+      "luxury proposal ideas",
+      "proposal speech ideas",
+      "proposal planning guide",
+      "proposal decorations",
+      "proposal photography",
+      "proposal checklist",
+      "LoveVerse",
+    ],
     alternates: { canonical: url },
     robots: { index: true, follow: true },
     openGraph: {
-      title: `${proposal.title} Proposal Idea | LoveVerse`,
-      description: proposal.description,
+      title: seoTitle,
+      description: seoDescription,
       url,
       siteName: "LoveVerse",
       type: "article",
@@ -79,8 +89,8 @@ export async function generateMetadata({ params }: Props) {
     },
     twitter: {
       card: "summary_large_image",
-      title: proposal.title,
-      description: proposal.description,
+      title: seoTitle,
+      description: seoDescription,
       images: [proposal.image],
     },
   };
@@ -97,8 +107,8 @@ export default async function ProposalDetailPage({ params }: Props) {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: proposal.title,
-    description: proposal.description,
+    headline: `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal`,
+    description: `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`,
     image: proposal.image,
     author: { "@type": "Organization", name: "LoveVerse" },
     publisher: { "@type": "Organization", name: "LoveVerse" },
@@ -111,7 +121,21 @@ export default async function ProposalDetailPage({ params }: Props) {
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
       { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
-      { "@type": "ListItem", position: 3, name: proposal.title, item: `https://myloveverse.com/proposal-ideas/${proposal.slug}` },
+      { "@type": "ListItem", position: 3, name: `${proposal.title} Proposal Ideas`, item: `https://myloveverse.com/proposal-ideas/${proposal.slug}` },
+    ],
+  };
+
+  const itemListSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Proposal Planning Steps",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Choose Location" },
+      { "@type": "ListItem", position: 2, name: "Book Photographer" },
+      { "@type": "ListItem", position: 3, name: "Prepare Proposal Speech" },
+      { "@type": "ListItem", position: 4, name: "Arrange Decorations" },
+      { "@type": "ListItem", position: 5, name: "Plan The Timeline" },
+      { "@type": "ListItem", position: 6, name: "Celebrate Together" },
     ],
   };
 
@@ -154,7 +178,7 @@ Decorations should support the mood without overwhelming the moment. Focus on on
     { id: "emotional", label: "Emotional", text: proposalSpeech.emotional },
   ];
 
-  const faqItems = proposal.faqs ?? getDefaultFaqItems();
+  const faqItems = proposal.faqs ?? getDefaultFaqItems(proposal);
 
   const faqSchema = faqItems.length
     ? {
@@ -191,6 +215,9 @@ Decorations should support the mood without overwhelming the moment. Focus on on
     { id: "story", label: "Story" },
     { id: "at-a-glance", label: "At A Glance" },
     { id: "planning-guide", label: "Planning" },
+    { id: "why-perfect", label: "Why It's Perfect" },
+    { id: "best-time", label: "Best Time" },
+    { id: "photography-tips", label: "Photography Tips" },
     { id: "luxury-tips", label: "Luxury Tips" },
     { id: "timeline", label: "Timeline" },
     { id: "budget", label: "Budget" },
@@ -198,10 +225,19 @@ Decorations should support the mood without overwhelming the moment. Focus on on
     { id: "faq", label: "FAQ" },
   ];
 
+  const topicalLinks = [
+    { href: "/proposal-ideas", label: "All Proposal Ideas" },
+    { href: "/gifts/proposal-gifts", label: "Proposal Gifts" },
+    { href: "/gifts/luxury-romantic-gifts", label: "Luxury Romantic Gifts" },
+    { href: "/gifts/personalized-romantic-gifts", label: "Personalized Romantic Gifts" },
+    { href: "/gifts/soulmate-gifts", label: "Soulmate Gifts" },
+  ];
+
   return (
     <section className="bg-[#FFFDF9] pt-[120px] pb-32">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
 
       <div className="relative mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
@@ -223,7 +259,7 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                 LoveVerse Editorial Premium
               </div>
               <h1 className="font-['Playfair_Display'] mt-5 text-[30px] sm:text-[42px] lg:text-[52px] font-bold leading-[1.05] tracking-[-0.02em] text-white">
-                {proposal.title}
+                {proposal.title} Proposal Ideas
               </h1>
               <p className="font-['Poppins'] mt-3 max-w-[600px] mx-auto text-[14px] leading-[1.7] text-white/50">
                 {proposal.content}
@@ -344,6 +380,69 @@ Decorations should support the mood without overwhelming the moment. Focus on on
               </div>
             </section>
 
+            {/* ===== WHY {proposal.title} IS A PERFECT PROPOSAL IDEA ===== */}
+            <section id="why-perfect" className="mt-24">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                Why Choose This
+              </p>
+              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                Why {proposal.title} Is A Perfect Proposal Idea
+              </h2>
+              <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
+                <p>
+                  {proposal.title} remains one of the most romantic proposal ideas because it combines breathtaking natural beauty with an intimate, personal atmosphere. The setting itself creates a sense of occasion — the open sky, the sound of waves or the panoramic views instantly elevate the emotional weight of the moment. Unlike indoor venues, a {proposal.title} proposal feels expansive, freeing and deeply connected to the world around you, which makes the experience feel both grand and deeply personal.
+                </p>
+                <p>
+                  What makes {proposal.title} truly special is the versatility it offers. Whether you prefer a sunrise ceremony with just the two of you, a sunset celebration with a hidden photographer capturing every angle, or a fully styled luxury setup with candles, flowers and a private dinner, the location adapts to your vision. The natural elements — golden light, open horizons and serene surroundings — do half the work of creating a romantic atmosphere, leaving you free to focus on the moment that matters most.
+                </p>
+                <p>
+                  For couples who value both adventure and intimacy, a {proposal.title} proposal strikes the perfect balance. It offers a sense of discovery and spontaneity while still allowing for meticulous planning. The result is a proposal that feels effortless, cinematic and unforgettable — exactly the kind of memory that sets the tone for a lifetime together.
+                </p>
+              </div>
+            </section>
+
+            {/* ===== BEST TIME FOR A {proposal.title} ===== */}
+            <section id="best-time" className="mt-24">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                Timing
+              </p>
+              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                Best Time For A {proposal.title}
+              </h2>
+              <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
+                <p>
+                  The ideal time for a {proposal.title} proposal is during golden hour — roughly one hour before sunset — when the light is warm, soft and flattering for both photography and the overall ambiance. This window typically offers the most dramatic skies, longest shadows and a naturally romantic glow that requires no artificial lighting. For beach or waterfront proposals, golden hour also means calmer winds and more reflective water surfaces, creating a mirror-like effect that enhances the scenery.
+                </p>
+                <p>
+                  If golden hour is not feasible, early morning sunrise proposals are an excellent alternative. The light is similarly soft, locations are less crowded and the quiet stillness of dawn adds a layer of intimacy that sunset sometimes lacks. For luxury rooftop or cityscape proposals, evening twilight — the blue hour after sunset — creates a sophisticated, moody backdrop with city lights beginning to twinkle in the distance.
+                </p>
+                <p>
+                  Seasonally, late spring through early fall offers the most reliable weather for {proposal.title} proposals, with longer daylight hours and milder temperatures. However, each season brings its own charm: spring offers blooming flowers and fresh greenery, summer provides long warm evenings, fall delivers rich golden and amber tones, and winter can offer dramatic, moody skies or snow-dusted landscapes for a truly unique proposal aesthetic.
+                </p>
+              </div>
+            </section>
+
+            {/* ===== PHOTOGRAPHY TIPS FOR {proposal.title} ===== */}
+            <section id="photography-tips" className="mt-24">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                Photography
+              </p>
+              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                Photography Tips For {proposal.title}
+              </h2>
+              <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
+                <p>
+                  Capturing a {proposal.title} proposal requires a photographer who understands both the setting and the emotional stakes. Wide shots are essential to showcase the scale and beauty of the location — the horizon, the open sky, the surrounding landscape. These establishing shots set the scene and give context to the proposal story. At the same time, tight close-ups of the ring reveal, the reaction on your partner&rsquo;s face and the embrace afterward are what make the gallery feel personal and cinematic.
+                </p>
+                <p>
+                  For the best results, work with a photographer who specializes in surprise proposals and hidden camera techniques. A photographer positioned at a distance with a telephoto lens can capture the genuine, unposed reaction without being noticed. After the proposal, transition into a guided portrait session where you can take full advantage of the golden hour light and the stunning backdrop. Drone photography adds an extra dimension, capturing sweeping aerial views that make the proposal location look truly spectacular.
+                </p>
+                <p>
+                  Lighting is everything in {proposal.title} photography. Position yourselves so the sun is behind or to the side of the photographer, creating a soft, even glow on your faces. Avoid harsh midday sun, which creates unflattering shadows and squinting. If proposing in the evening, consider subtle artificial lighting — string lights, candles or a small LED panel — to keep the subjects well-lit without overpowering the natural ambiance of the setting.
+                </p>
+              </div>
+            </section>
+
             {/* ===== LUXURY TIPS ===== */}
             <section id="luxury-tips" className="mt-24">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
@@ -409,7 +508,7 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                 Proposal Speech
               </p>
               <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                What to say during a {proposal.category}
+                Marriage Proposal Speech Examples For A {proposal.title}
               </h2>
               <div className="mt-10 space-y-4">
                 {speechTabs.map((tab) => (
@@ -452,8 +551,37 @@ Decorations should support the mood without overwhelming the moment. Focus on on
             {/* ===== BEST ROMANTIC DESTINATIONS ===== */}
             <ProposalDestinations category={proposal.category} />
 
+            {/* ===== TOPICAL AUTHORITY CLUSTER ===== */}
+            <section className="mt-24">
+              <div className="border-t border-[#171717]/10 pt-16">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                  Explore More
+                </p>
+                <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                  Proposal Ideas & Romantic Gifts
+                </h2>
+                <p className="mt-4 text-[16px] leading-[1.8] text-[#4a4a4a] max-w-[600px]">
+                  Discover more inspiration across our proposal and gift ecosystem to plan the perfect romantic experience.
+                </p>
+              </div>
+              <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {topicalLinks.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="group flex items-center justify-between border border-[#171717]/10 rounded-lg px-6 py-5 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
+                  >
+                    <span className="text-[14px] font-medium text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
+                      {link.label}
+                    </span>
+                    <ArrowRight size={14} className="text-[#B76E79]/40 transition-all duration-300 group-hover:text-[#B76E79] group-hover:translate-x-1" />
+                  </Link>
+                ))}
+              </div>
+            </section>
+
             {/* ===== RELATED ARTICLES ===== */}
-            <section id="related-articles" className="mt-32">
+            <section id="related-articles" className="mt-24">
               <div className="border-t border-[#171717]/10 pt-16">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                   More Inspiration
@@ -494,6 +622,64 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                     </div>
                   </Link>
                 ))}
+              </div>
+            </section>
+
+            {/* ===== ADDITIONAL INTERNAL LINKS ===== */}
+            <section className="mt-24">
+              <div className="border-t border-[#171717]/10 pt-16">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                  More LoveVerse
+                </p>
+                <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                  Plan Your Perfect Love Story
+                </h2>
+              </div>
+              <div className="mt-10 grid gap-6 sm:grid-cols-2">
+                <Link
+                  href="/proposal-ideas"
+                  className="group block rounded-xl border border-[#171717]/10 p-8 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
+                >
+                  <h3 className="font-['Playfair_Display'] text-[22px] font-bold text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
+                    All Proposal Ideas
+                  </h3>
+                  <p className="mt-2 text-[14px] leading-[1.7] text-[#4a4a4a]">
+                    Browse 200+ curated proposal ideas for every style, budget and destination.
+                  </p>
+                </Link>
+                <Link
+                  href="/gifts/proposal-gifts"
+                  className="group block rounded-xl border border-[#171717]/10 p-8 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
+                >
+                  <h3 className="font-['Playfair_Display'] text-[22px] font-bold text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
+                    Proposal Gifts
+                  </h3>
+                  <p className="mt-2 text-[14px] leading-[1.7] text-[#4a4a4a]">
+                    Find the perfect engagement gift to complement your proposal moment.
+                  </p>
+                </Link>
+                <Link
+                  href="/love-stories"
+                  className="group block rounded-xl border border-[#171717]/10 p-8 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
+                >
+                  <h3 className="font-['Playfair_Display'] text-[22px] font-bold text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
+                    Love Stories
+                  </h3>
+                  <p className="mt-2 text-[14px] leading-[1.7] text-[#4a4a4a]">
+                    Read real and inspiring love stories from couples around the world.
+                  </p>
+                </Link>
+                <Link
+                  href="/gifts/luxury-romantic-gifts"
+                  className="group block rounded-xl border border-[#171717]/10 p-8 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
+                >
+                  <h3 className="font-['Playfair_Display'] text-[22px] font-bold text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
+                    Luxury Romantic Gifts
+                  </h3>
+                  <p className="mt-2 text-[14px] leading-[1.7] text-[#4a4a4a]">
+                    Discover premium romantic gifts for life&rsquo;s most special moments.
+                  </p>
+                </Link>
               </div>
             </section>
 

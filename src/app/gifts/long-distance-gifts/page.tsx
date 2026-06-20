@@ -6,7 +6,7 @@ import { ArrowRight, Gift, Heart } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Long Distance Relationship Gifts (2026): Thoughtful Ideas For LDR Couples | LoveVerse',
   description: 'Discover the best long distance relationship gifts to bridge the miles. From personalized keepsakes and surprise care packages to experience gifts for LDR couples curated by LoveVerse.',
-  keywords: 'long distance gifts, long distance relationship gifts, LDR gifts, gifts for long distance couples, romantic long distance gifts, care package ideas, personalized LDR gifts, missing you gifts',
+  keywords: 'long distance gifts, long distance relationship gifts, LDR gifts, gifts for long distance couples, long distance gifts for girlfriend, long distance gifts for boyfriend, long distance gifts for wife, long distance gifts for husband, personalized long distance gifts, romantic long distance gifts, care package ideas, missing you gifts, virtual date gifts, long distance anniversary gifts, best long distance gifts 2026, LDR care package, long distance couple gifts, long distance birthday gifts',
   openGraph: {
     title: 'Long Distance Relationship Gifts That Bridge The Miles | LoveVerse',
     description: 'Curated gifts for long distance couples — from personalized keepsakes and surprise care packages to technology and experience gifts that bring you closer.',
@@ -54,6 +54,14 @@ export default function LongDistanceGiftsPage() {
     { question: 'What are romantic anniversary gifts for LDR couples?', answer: 'Romantic anniversary gifts for long distance couples include a custom love story book, a surprise visit planned with their friends, a matching set of keepsake jewelry, or a virtual date experience like a private cooking class or wine tasting together on video call.' },
     { question: 'What personalized gifts work best for distance?', answer: 'Personalized LDR gifts like a coordinates necklace of where you met, a custom illustration of both of you, a handwritten letter book, a personalized map marking your love journey, or an engraved watch with your anniversary date are deeply meaningful.' },
     { question: 'How do I make my long distance partner feel loved?', answer: 'Consistency and creativity matter most. Send unexpected letters, plan virtual dates, surprise them with small gifts on ordinary days, create shared rituals like watching the same show, and always count down to your next visit with visible excitement.' },
+    { question: 'What are the best long distance gifts for a girlfriend?', answer: 'The best long distance gifts for a girlfriend include personalized jewelry, care packages filled with her favorite things, handwritten love letters, matching keepsakes, and surprise deliveries that make her feel cherished across the miles.' },
+    { question: 'What are the best long distance gifts for a boyfriend?', answer: 'The best long distance gifts for a boyfriend include personalized accessories, gaming gear, experience gifts like virtual date nights, care packages with his favorite snacks, and custom keepsakes that remind him of your bond.' },
+    { question: 'What are long distance anniversary gifts?', answer: 'Long distance anniversary gifts include custom love story books, surprise visit plans, matching jewelry sets, virtual date experiences like private cooking classes, and personalized star maps of your special date.' },
+    { question: 'What are personalized long distance gifts?', answer: 'Personalized long distance gifts include coordinates jewelry, custom couple portraits, engraved keepsakes, personalized maps marking your love journey, and custom photo books that tell your story.' },
+    { question: 'How do I surprise my long distance partner?', answer: 'Surprise your long distance partner with unexpected deliveries — their favorite food, a handwritten letter on an ordinary day, a custom video message, or a surprise care package at their doorstep coordinated with their friends.' },
+    { question: 'What should I put in a long distance care package?', answer: 'Fill a long distance care package with their favorite snacks, a handwritten letter, a small keepsake, a playlist QR code, a piece of your clothing with your scent, printed photos, and a countdown calendar to your next visit.' },
+    { question: 'What are long distance gifts under ₹1000?', answer: 'Long distance gifts under ₹1000 include personalized keychains, photo prints, handwritten letter sets, small care packages, matching bracelets, and custom couple illustrations.' },
+    { question: 'What gifts help couples feel closer in a long distance relationship?', answer: 'Gifts that help couples feel closer include long distance touch lamps, synchronized bracelets, smart picture frames, subscription boxes for virtual date nights, and shared experience gifts like online classes or games.' },
   ];
 
   const jsonLd = {
@@ -62,6 +70,7 @@ export default function LongDistanceGiftsPage() {
       { '@type': 'WebPage', '@id': 'https://myloveverse.com/gifts/long-distance-gifts', url: 'https://myloveverse.com/gifts/long-distance-gifts', name: 'Long Distance Relationship Gifts (2026) | LoveVerse', description: 'Discover thoughtful long distance relationship gifts that bridge the miles. Care packages, personalized keepsakes, and experience gifts for LDR couples.', inLanguage: 'en-US' },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' }, { '@type': 'ListItem', position: 3, name: 'Long Distance Gifts', item: 'https://myloveverse.com/gifts/long-distance-gifts' }] },
       { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
+      { '@type': 'ItemList', name: 'Best Long Distance Gifts', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Long Distance Touch Lamp' }, { '@type': 'ListItem', position: 2, name: 'Care Package' }, { '@type': 'ListItem', position: 3, name: 'Personalized Photo Album' }] },
     ],
   };
 
@@ -79,8 +88,12 @@ export default function LongDistanceGiftsPage() {
             Long Distance Gifts
             <span className="block mt-2">That Bridge The Miles</span>
           </h1>
-          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-7xl mx-auto leading-relaxed">
-            Distance means so much when someone means everything. Discover gifts that bring your heart closer, no matter how far apart you are.
+          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-5xl mx-auto leading-relaxed">
+            Discover the best long distance relationship gifts for
+            girlfriend, boyfriend, wife and husband. Explore care
+            packages, personalized keepsakes, virtual date gifts,
+            matching accessories and meaningful LDR gift ideas curated
+            by LoveVerse.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
             <Link href="#gift-guides" className="inline-flex items-center justify-center rounded-full bg-white px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition-all hover:bg-rose-50 hover:shadow-xl hover:-translate-y-0.5 w-full sm:w-auto">
@@ -184,6 +197,134 @@ export default function LongDistanceGiftsPage() {
 
       <SectionDivider />
 
+      {/* LONG DISTANCE GIFTS FOR GIRLFRIEND */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Long Distance Gifts For Girlfriend</h2>
+          <p>
+            The best long distance gifts for girlfriends include
+            personalized keepsakes, care packages, matching jewelry,
+            love letters and surprise deliveries that remind her she
+            is always in your heart.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* LONG DISTANCE GIFTS FOR BOYFRIEND */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Long Distance Gifts For Boyfriend</h2>
+          <p>
+            Long distance gifts for boyfriends should create
+            connection despite the miles. Personalized accessories,
+            gaming gifts, experience gifts and care packages work well.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* LONG DISTANCE GIFTS FOR WIFE */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Long Distance Gifts For Wife</h2>
+          <p>
+            Thoughtful long distance gifts for wives include custom
+            jewelry, memory books, surprise flower deliveries and
+            romantic experiences planned for your next reunion.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* LONG DISTANCE GIFTS FOR HUSBAND */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Long Distance Gifts For Husband</h2>
+          <p>
+            Long distance gifts for husbands can include luxury
+            accessories, custom keepsakes, care packages and
+            shared virtual experiences.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* 25 BEST LONG DISTANCE GIFT IDEAS */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-10">
+            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Top Picks</p>
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">25 Best Long Distance Relationship Gift Ideas</h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              'Long Distance Touch Lamps',
+              'Custom Photo Album',
+              'Love Letter Box',
+              'Care Package',
+              'Personalized Star Map',
+              'Matching Bracelets',
+              'Matching Necklaces',
+              'Coordinates Jewelry',
+              'Virtual Date Night Box',
+              'Custom Couple Portrait',
+              'Voice Message Keepsake',
+              'Memory Scrapbook',
+              'Countdown Calendar',
+              'Personalized Wallet Card',
+              'Digital Picture Frame',
+              'Customized Playlist Plaque',
+              'Movie Night Gift Box',
+              'Adventure Fund Jar',
+              'Personalized Blanket',
+              'Handwritten Letter Collection',
+              'Matching Hoodies',
+              'Couple Journal',
+              'Surprise Snack Box',
+              'Future Travel Map',
+              'Reunion Experience Voucher',
+            ].map((item, i) => (
+              <div key={i} className="flex items-center gap-3 rounded-2xl bg-white border border-gray-100 p-4 shadow-sm hover:shadow-md hover:border-rose-200 transition-all duration-300">
+                <span className="flex-shrink-0 h-8 w-8 rounded-full bg-rose-100 flex items-center justify-center text-rose-700 font-bold text-sm">{i + 1}</span>
+                <span className="text-sm font-medium text-gray-800">{item}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* BUDGET SEO CONTENT */}
+      <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
+        <div className="max-w-7xl mx-auto prose prose-rose prose-lg">
+          <h2>Long Distance Gifts Under ₹500</h2>
+          <p>
+            Affordable LDR gifts include handwritten letters,
+            photo prints, personalized keychains and small care packages.
+          </p>
+
+          <h2>Long Distance Gifts Under ₹1000</h2>
+          <p>
+            At this budget you can find personalized gifts,
+            matching accessories and creative care package ideas.
+          </p>
+
+          <h2>Long Distance Gifts Under ₹2000</h2>
+          <p>
+            Premium keepsakes, custom jewelry and virtual
+            experience gifts become available within this range.
+          </p>
+        </div>
+      </section>
+
+      <SectionDivider />
+
       {/* OCCASION INTERLINKS */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-7xl mx-auto">
@@ -203,8 +344,12 @@ export default function LongDistanceGiftsPage() {
               { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts' },
               { title: 'Gifts For Her', href: '/gifts/gifts-for-girlfriend' },
               { title: 'Gifts For Him', href: '/gifts/gifts-for-boyfriend' },
+              { title: 'Gifts For Wife', href: '/gifts/gifts-for-wife' },
+              { title: 'Gifts For Husband', href: '/gifts/gifts-for-husband' },
               { title: 'Luxury Gifts', href: '/gifts/luxury-romantic-gifts' },
               { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts' },
+              { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts' },
+              { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples' },
             ].map((item, i) => (
               <Link key={i} href={item.href} className="group rounded-2xl bg-white border border-gray-100 p-4 shadow-sm hover:shadow-lg hover:border-rose-200 transition-all duration-300 hover:-translate-y-0.5">
                 <div className="flex items-center gap-3">

@@ -6,7 +6,27 @@ import { ArrowRight, Gift, Heart, Sparkles } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Best Birthday Gifts (2026): Romantic & Meaningful Ideas For Her & Him | LoveVerse',
   description: 'Discover the best birthday gifts for girlfriend, boyfriend, wife, and husband. From luxury experiences to personalized keepsakes and surprise ideas curated by LoveVerse.',
-  keywords: 'birthday gifts, romantic birthday gifts, birthday gifts for girlfriend, birthday gifts for boyfriend, surprise birthday gifts, luxury birthday gifts, personalized birthday gifts, meaningful birthday presents',
+  keywords: [
+    "birthday gifts",
+    "birthday gifts for girlfriend",
+    "birthday gifts for boyfriend",
+    "birthday gifts for wife",
+    "birthday gifts for husband",
+    "romantic birthday gifts",
+    "luxury birthday gifts",
+    "personalized birthday gifts",
+    "birthday surprise ideas",
+    "meaningful birthday gifts",
+    "unique birthday gifts",
+    "birthday gifts for her",
+    "birthday gifts for him",
+    "birthday gift ideas",
+    "birthday presents",
+    "birthday gifts under 500",
+    "birthday gifts under 1000",
+    "birthday gifts under 2000",
+    "best birthday gifts 2026"
+  ],
   openGraph: {
     title: 'Birthday Gifts That Celebrate Your Love Story | LoveVerse',
     description: 'Make their birthday unforgettable with luxury romantic gifts curated for the one you love. Discover personalized, experience, and surprise birthday ideas.',
@@ -56,6 +76,14 @@ export default function BirthdayGiftsPage() {
     { question: 'How can I make a simple birthday gift feel more romantic?', answer: 'Presentation transforms any gift. Use premium wrapping, add a heartfelt handwritten letter, pair the gift with a romantic experience, and include small meaningful touches like their favorite flowers or a playlist.' },
     { question: 'What birthday gift makes a woman feel special?', answer: 'A gift that shows you listen — something connected to a story she told you, a detail she mentioned months ago, or a dream she shared. Pair a quality keepsake with a letter that explains why you chose it.' },
     { question: 'What birthday gift makes a man feel appreciated?', answer: 'Men feel appreciated when a gift reflects understanding. A premium accessory he wouldn\'t buy himself, an adventure experience, or a practical luxury item paired with a sincere note communicates deep appreciation.' },
+    { question: 'What are the best birthday gifts for a wife?', answer: 'The best birthday gifts for a wife combine romance with thoughtfulness. Luxury jewelry, personalized keepsakes, surprise weekend getaways, and curated experience gifts create unforgettable celebrations that show deep appreciation and love.' },
+    { question: 'What are the best birthday gifts for a husband?', answer: 'The best birthday gifts for a husband focus on his passions and personality. Premium accessories, adventure experiences, personalized keepsakes, and luxury gadgets that he wouldn\'t buy himself make the most impact.' },
+    { question: 'What are luxury birthday gifts?', answer: 'Luxury birthday gifts include designer jewelry, premium watches, high-end experiences like private dining or hot air balloon rides, custom artwork, and curated surprise boxes with premium products and personalized touches.' },
+    { question: 'What are personalized birthday gifts?', answer: 'Personalized birthday gifts are customized items that reflect your unique relationship. Popular options include engraved jewelry, custom star maps, love story books, personalized photo albums, coordinate necklaces, and custom couple portraits.' },
+    { question: 'What are birthday gifts under ₹1000?', answer: 'Birthday gifts under ₹1000 include personalized photo frames, custom mugs, handwritten love letter sets, small jewelry pieces, memory jars, and curated playlists. These thoughtful options prove that meaningful gifts don\'t need a big budget.' },
+    { question: 'How can I surprise my girlfriend on her birthday?', answer: 'Surprise your girlfriend with a multi-layered celebration: a morning love note, a personalized keepsake gift, a planned romantic dinner or experience, and a heartfelt letter. Adding elements like flowers, her favorite music, and a memory-filled setting amplifies the surprise.' },
+    { question: 'How can I surprise my boyfriend on his birthday?', answer: 'Surprise your boyfriend with experiences tied to his interests — a planned adventure day, tickets to an event he loves, a curated gift box with his favorite items, or a surprise gathering with close friends. Pair it with a personalized gift for lasting impact.' },
+    { question: 'What is a meaningful birthday gift?', answer: 'A meaningful birthday gift connects to your shared story and shows deep understanding. Examples include a custom star map of a significant date, a love letter collection, a memory book of your journey together, or an experience that revisits where you first met.' },
   ];
 
   const jsonLd = {
@@ -64,6 +92,15 @@ export default function BirthdayGiftsPage() {
       { '@type': 'WebPage', '@id': 'https://myloveverse.com/gifts/birthday-gifts', url: 'https://myloveverse.com/gifts/birthday-gifts', name: 'Best Birthday Gifts (2026) | LoveVerse', description: 'Discover romantic birthday gifts for her and him. Luxury, personalized, and surprise gift ideas curated by LoveVerse.', inLanguage: 'en-US' },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' }, { '@type': 'ListItem', position: 3, name: 'Birthday Gifts', item: 'https://myloveverse.com/gifts/birthday-gifts' }] },
       { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
+      {
+        '@type': 'ItemList',
+        name: 'Best Birthday Gifts',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Personalized Photo Album' },
+          { '@type': 'ListItem', position: 2, name: 'Custom Star Map' },
+          { '@type': 'ListItem', position: 3, name: 'Luxury Jewelry' },
+        ],
+      },
     ],
   };
 
@@ -81,8 +118,11 @@ export default function BirthdayGiftsPage() {
             Birthday Gifts
             <span className="block mt-2">For Your Forever Person</span>
           </h1>
-          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-7xl mx-auto leading-relaxed">
-            Make their birthday unforgettable with gifts chosen to reflect your love story — from luxury keepsakes to surprise experiences.
+          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-5xl mx-auto leading-relaxed">
+            Discover the best birthday gifts for girlfriend, boyfriend,
+            wife and husband. Explore personalized birthday gifts,
+            luxury birthday presents, surprise gift ideas and meaningful
+            birthday experiences curated by LoveVerse.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
             <Link href="#gift-guides" className="inline-flex items-center justify-center rounded-full bg-white px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition-all hover:bg-rose-50 hover:shadow-xl hover:-translate-y-0.5 w-full sm:w-auto">
@@ -159,6 +199,26 @@ export default function BirthdayGiftsPage() {
               </Link>
             ))}
           </div>
+          {/* BUDGET SEO CONTENT */}
+          <div className="mt-12 max-w-7xl mx-auto prose prose-rose prose-lg">
+            <h2>Birthday Gifts Under ₹500</h2>
+            <p>
+              Affordable birthday gifts can still feel thoughtful and romantic.
+              Handwritten letters, custom photo prints and memory jars are popular options.
+            </p>
+
+            <h2>Birthday Gifts Under ₹1000</h2>
+            <p>
+              At this budget you can find personalized gifts,
+              couple accessories and unique keepsakes.
+            </p>
+
+            <h2>Birthday Gifts Under ₹2000</h2>
+            <p>
+              Premium personalized gifts, surprise boxes,
+              and experience-based gifts become available.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -181,6 +241,64 @@ export default function BirthdayGiftsPage() {
           
           <h3>Pair gifts with meaningful moments</h3>
           <p>A luxury gift becomes unforgettable when paired with a shared experience. A custom piece of jewelry revealed during a private dinner, a surprise trip tied to a memory, or a love letter presented with a curated playlist — these combinations create the kind of birthdays love stories are made of.</p>
+
+          <h2>Birthday Gifts For Girlfriend</h2>
+          <p>
+            Looking for the perfect birthday gift for your girlfriend?
+            Personalized keepsakes, romantic surprise boxes, custom jewelry,
+            experience gifts and memory books remain some of the most meaningful choices.
+          </p>
+
+          <h2>Birthday Gifts For Boyfriend</h2>
+          <p>
+            The best birthday gifts for boyfriends combine personality,
+            adventure and emotional connection. Consider luxury accessories,
+            experience gifts and personalized keepsakes.
+          </p>
+
+          <h2>Birthday Gifts For Wife</h2>
+          <p>
+            Celebrate your wife with thoughtful birthday gifts that
+            show appreciation and love. Luxury experiences,
+            custom jewelry and romantic surprises create unforgettable memories.
+          </p>
+
+          <h2>Birthday Gifts For Husband</h2>
+          <p>
+            Birthday gifts for husbands should feel personal,
+            thoughtful and meaningful. Shared experiences,
+            premium accessories and memory-driven gifts work especially well.
+          </p>
+
+          <h2>25 Best Birthday Gift Ideas</h2>
+
+          <ul>
+            <li>Personalized Photo Album</li>
+            <li>Custom Star Map</li>
+            <li>Love Letter Box</li>
+            <li>Memory Scrapbook</li>
+            <li>Luxury Watch</li>
+            <li>Custom Jewelry</li>
+            <li>Weekend Getaway</li>
+            <li>Spa Experience</li>
+            <li>Couple Adventure Experience</li>
+            <li>Romantic Dinner Date</li>
+            <li>Personalized Music Plaque</li>
+            <li>Photo Frame Collage</li>
+            <li>Custom Couple Portrait</li>
+            <li>Luxury Perfume</li>
+            <li>Matching Bracelets</li>
+            <li>Personalized Wallet</li>
+            <li>Message Jar</li>
+            <li>Chocolate Gift Box</li>
+            <li>Love Story Book</li>
+            <li>Birthday Surprise Box</li>
+            <li>Engraved Necklace</li>
+            <li>Adventure Trip</li>
+            <li>Luxury Handbag</li>
+            <li>Gaming Accessories</li>
+            <li>Couple Experience Voucher</li>
+          </ul>
         </div>
       </section>
 
@@ -207,6 +325,10 @@ export default function BirthdayGiftsPage() {
               { title: 'Gifts For Him', href: '/gifts/gifts-for-boyfriend' },
               { title: 'Luxury Gifts', href: '/gifts/luxury-romantic-gifts' },
               { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts' },
+              { title: 'Gifts For Wife', href: '/gifts/gifts-for-wife' },
+              { title: 'Gifts For Husband', href: '/gifts/gifts-for-husband' },
+              { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples' },
+              { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts' },
             ].map((item, i) => (
               <Link key={i} href={item.href} className="group rounded-2xl bg-white border border-gray-100 p-4 shadow-sm hover:shadow-lg hover:border-rose-200 transition-all duration-300 hover:-translate-y-0.5">
                 <div className="flex items-center gap-3">
