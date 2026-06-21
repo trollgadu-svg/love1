@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { funnyAnniversaryQuotes } from "../funnyAnniversaryQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Funny Anniversary Quotes for Couples | LoveVerse","2":"Hilarious Marriage Sayings for Him and Her | LoveVerse","3":"Witty Love Messages for Anniversaries | LoveVerse","4":"Playful Couple Captions for Celebration | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["funny anniversary quotes","hilarious marriage sayings","humorous couple captions","witty anniversary messages","playful love quotes","funny marriage quotes","anniversary jokes","funny couple captions","silly love sayings","comedy relationship quotes","funny husband wife quotes","anniversary humor"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Funny Anniversary Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1200&h=630&fit=crop"] },
   };

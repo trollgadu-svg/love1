@@ -198,8 +198,10 @@ export default function RootLayout({
           }}
         />
 
-        {/* APP */}
-        {children}
+        {/* APP - with consistent viewport padding for mobile & desktop */}
+        <div className="w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 mx-auto max-w-[1920px]">
+          {children}
+        </div>
 
 <Footer/>
       </body>

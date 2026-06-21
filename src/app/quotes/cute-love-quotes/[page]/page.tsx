@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { cuteLoveQuotes } from "../cuteLoveQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Cute Love Quotes for Couples | LoveVerse","2":"Sweet Romantic Sayings for Him and Her | LoveVerse","3":"Adorable Love Messages for Your Boyfriend | LoveVerse","4":"Cute Relationship Quotes for New Couples | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["cute love quotes","adorable relationship quotes","sweet couple captions","cute romantic sayings","relationship messages","cute couple quotes","romantic captions","love sayings","heart touching love quotes","sweet romantic messages","couple relationship quotes","love captions","cute boyfriend quotes","cute girlfriend quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/cute-love-og.jpg", width: 1200, height: 630, alt: "Cute Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://myloveverse.com/images/cute-love-og.jpg"] },
   };

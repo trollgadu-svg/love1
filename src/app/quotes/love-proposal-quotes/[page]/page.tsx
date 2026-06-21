@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { proposalQuotes } from "../proposalQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Love Proposal Quotes for Couples | LoveVerse","2":"Romantic Marriage Proposal Messages | LoveVerse","3":"Emotional Confession Quotes for Him and Her | LoveVerse","4":"Beautiful Engagement Captions for Couples | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["love proposal quotes","proposal messages","engagement quotes","marriage proposal sayings","romantic confession quotes","proposal captions","engagement captions","proposal romantic words","will you marry me quotes","proposal love messages","engagement love quotes","romantic proposal sayings"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Love Proposal Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&h=630&fit=crop"] },
   };

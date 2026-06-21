@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { friendshipQuotes } from "../friendshipQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Beautiful Friendship Quotes for Friends | LoveVerse","2":"Heart Touching Best Friend Quotes That Make You Cry | LoveVerse","3":"Emotional Friendship Messages for Your Bestie | LoveVerse","4":"Deep Friendship Quotes About True Bonds | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["friendship quotes","best friend quotes","friendship captions","heart touching friendship quotes","meaningful friendship sayings","bestie quotes","deep friendship messages","friendship love quotes","emotional friendship words","true friend quotes","friendship day quotes","quotes for best friends"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/friendship-og.jpg", width: 1200, height: 630, alt: "Beautiful Friendship Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://myloveverse.com/images/friendship-og.jpg"] },
   };

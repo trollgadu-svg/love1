@@ -292,7 +292,7 @@ export default function Hero() {
       <div className="absolute top-[-180px] left-[-160px] w-[320px] sm:w-[420px] h-[320px] sm:h-[420px] bg-pink-100/40 rounded-full blur-[120px]" />
       <div className="absolute bottom-[-180px] right-[-160px] w-[320px] sm:w-[420px] h-[320px] sm:h-[420px] bg-rose-100/40 rounded-full blur-[120px]" />
 
-      <div className="relative max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative max-w-[1280px] mx-auto">
         <div className="grid lg:grid-cols-[minmax(0,560px)_1fr] gap-8 lg:gap-12 items-center lg:items-start">
           {/* LEFT CONTENT — first on mobile */}
           <div className="order-1 lg:order-1 text-center lg:text-left max-w-[560px]">

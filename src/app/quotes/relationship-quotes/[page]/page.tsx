@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { relationshipQuotes } from "../relationshipQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
   1: "200+ Relationship Quotes for Strong Couples | LoveVerse",
@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["relationship quotes","love quotes","relationship messages","couple quotes","commitment quotes","trust quotes","relationship captions","love and relationship quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: {
       title,
       description,

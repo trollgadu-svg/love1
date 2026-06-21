@@ -1225,7 +1225,7 @@ When the ring was offered under the flowering arch, the setting itself seemed to
     "Balcony proposal decorated with fairy lights.",
 
   image:
-    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804684/resized_vita-vilcina-KtOid0FLjqU-unsplash_jw00vj.webp",
 
   content:
     "A balcony lit with fairy lights gives a proposal a cozy, sparkling charm that feels intimate and dreamlike at once.",
@@ -1256,9 +1256,9 @@ The answer arrives through tears, smiles and long emotional embraces while fairy
     "Warm candle ambiance",
   ],
 gallery: [
-  "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1496412705862-e0088f16f791?q=80&w=1600&auto=format&fit=crop",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-5_xuhxpv.webp",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932089/manuel-moreno-DGa0LQ0yDPc-unsplash_h3febi.jpg",
+  "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932091/jonathan-j-castellon-be8AmxavYp8-unsplash_pwjmzx.jpg",
 ],
   tips: [
     "Use warm white lighting",
@@ -1927,7 +1927,7 @@ When the proposal happens, the airport becomes more than just a travel destinati
     "Proposal surrounded by beautiful memories.",
 
   image:
-    "https://images.unsplash.com/photo-1511988617509-a57c8a288659?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022194/resized_debby-hudson-1tCQcTjLoRQ-unsplash_jriycf.webp",
 
   content:
     "A photo gallery proposal celebrates your shared history by surrounding the moment with the images that define your love.",
@@ -1957,9 +1957,9 @@ When the ring appears, emotions become impossible to control. The proposal feels
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1519947486511-46149fa0a254?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022192/resized_gilber-franco-WTYUFK84i4k-unsplash_udj6i3.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022189/resized_mick-haupt-VbI0LMaGMlg-unsplash_sluqak.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022183/resized_eric-park-QbX8A8eHfzw-unsplash_esmjwt.webp",
   ],
 
   tips: [
@@ -1981,7 +1981,7 @@ When the ring appears, emotions become impossible to control. The proposal feels
     "Walk through your relationship memories.",
 
   image:
-    "https://images.unsplash.com/photo-1516589091380-5d8e87df6999?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022183/resized_mick-haupt-K9T7I9CAfWI-unsplash_ki2vfy.webp",
 
   content:
     "A memory lane proposal is a thoughtful walk through your relationship, with every step remembering why you chose each other.",
@@ -2012,9 +2012,9 @@ The final proposal setup waits at the last destination surrounded by candles, fl
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022194/resized_leyre-BB-nPvP0yLg-unsplash_gcy7up.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022194/resized_debby-hudson-1tCQcTjLoRQ-unsplash_jriycf.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022189/resized_resized_tom-6XN5VS2U0Os-unsplash_aimiqa.webp",
   ],
 
   tips: [
@@ -2036,7 +2036,7 @@ The final proposal setup waits at the last destination surrounded by candles, fl
     "Elegant surprise ring reveal proposal.",
 
   image:
-    "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022190/resized_jeongim-kwon-sqWzP97H_bo-unsplash_ks9ske.webp",
 
   content:
     "A surprise ring box proposal creates a beautifully quiet reveal when the ring appears exactly when they least expect it.",
@@ -2068,9 +2068,9 @@ The answer arrives through tears, smiles and emotional embraces while the entire
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1500336624523-d727130c3328?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1526045612212-70caf35c14df?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1498598451813-4a8268cc5c8f?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022179/resized_amit-kumar-WCunXWXbgso-unsplash_v8sfkj.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022180/resized_emily-finch-cCr-91KBcKo-unsplash_igb0wb.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022180/resized_micheal-johnson-654f45kX5_w-unsplash_kopyrg.webp",
   ],
 
   tips: [
@@ -2090,7 +2090,7 @@ The answer arrives through tears, smiles and emotional embraces while the entire
     "Luxury romantic car boot surprise setup.",
 
   image:
-    "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782021552/resized_osman-rana-Oi1fJwi35oI-unsplash_vsfdlz.webp",
 
   content:
     "A car boot proposal turns a familiar place into a magical surprise filled with lights, flowers and personality.",
@@ -2172,9 +2172,9 @@ After the yes, they stayed beside the car, laughing and crying under the glow of
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1529038534810-0f2576f66ccf?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1543132223-4f8839ee0f0a?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782021552/resized_tom-6XN5VS2U0Os-unsplash_ypw4ag.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782021553/resized_sergio-garcia-tV3VV4cF2RU-unsplash_nbfv23.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984922/resized_elizeu-dias-RN6ts8IZ4_0-unsplash_oi2rg0.webp",
   ],
 
   tips: [
@@ -2331,7 +2331,7 @@ Years later, every drone flying across the sky will remind you of this exact eve
     "Romantic vacation proposal inspiration.",
 
   image:
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811267/resized_upgraded-points-xjTp2RjWg3A-unsplash_myzx45.webp",
 
   content:
     "A vacation proposal makes travel memories even more meaningful by choosing the perfect destination moment to say yes.",
@@ -2413,9 +2413,9 @@ Later, they celebrated under foreign lights, knowing that this trip was no longe
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811266/resized_upgraded-points-KVym2PAn1gA-unsplash_by1fb3.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811259/resized_jimmy-conover-EdiRlVafUtQ-unsplash_jaaxzt.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809766/resized_julian-timmerman-Fn27DlI8bZ8-unsplash_mprmwj.webp",
   ],
 
   tips: [
@@ -2822,7 +2822,7 @@ Take photos of the location where you proposed so you can remember exactly where
     "Surprise proposal during live concert.",
 
   image:
-    "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022179/resized_danny-howe-bn-D2bCvpik-unsplash_oxsnys.webp",
 
   content:
     "A concert proposal uses the energy of live music to make the moment feel public, emotional and unforgettable.",
@@ -2874,9 +2874,9 @@ Long after the concert ends, every song from that night will remind you of this 
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1488318246572-6a6c3f2ade1e?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1518977956817-988a6d59292b?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022181/resized_nainoa-shizuru-NcdG9mK3PBY-unsplash_l8l304.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809341/resized_melanie-rosillo-galvan-EFsXQpzSCuM-unsplash_pn975c.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804683/resized_zero-take-t4yzxOtDZgQ-unsplash_psli0g.webp",
   ],
 
   tips: [
@@ -3131,7 +3131,7 @@ Long after the proposal ends, every beach sunset, every picnic blanket and every
     "Elegant yacht proposal experience.",
 
   image:
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984905/resized_ivan-ragozin-o9oQaOGpLz0-unsplash_ujmoqe.webp",
 
   content:
     "A yacht proposal feels lavish and intimate, with the open water adding the perfect sense of freedom and luxury.",
@@ -3191,9 +3191,9 @@ Long after the evening ends, every sunset over the ocean, every yacht passing th
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1504215680853-026ed2a45def?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984912/resized_derek-thomson-TWoL-QCZubY-unsplash_skkqha.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984917/resized_sebastien-jermer-n7DY58YFg9E-unsplash_ot5i4t.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984916/resized_claudio-poggio-MRVazFxfm50-unsplash_ik1bjr.webp",
   ],
 
   tips: [

@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { goodMorningLoveQuotes } from "../goodMorningLoveQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Good Morning Love Quotes for Couples | LoveVerse","2":"Sweet Good Morning Messages for Him and Her | LoveVerse","3":"Romantic Sunrise Quotes to Start Your Day | LoveVerse","4":"Cute Morning Love Notes for Your Partner | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["good morning love quotes","romantic morning quotes","sweet wake up messages","morning love captions","cute morning relationship quotes","good morning romantic sayings","heart touching morning messages","morning wishes for couples","sunrise love quotes","beautiful morning messages","morning love greetings","romantic wake up quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/good-morning-og.jpg", width: 1200, height: 630, alt: "Good Morning Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://myloveverse.com/images/good-morning-og.jpg"] },
   };

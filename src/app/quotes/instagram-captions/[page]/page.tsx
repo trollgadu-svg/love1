@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { instagramCaptions } from "../instagramCaptions";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
   1: "500+ Romantic Instagram Captions | LoveVerse",
@@ -128,7 +128,7 @@ export async function generateMetadata({
       canonical: pageUrl,
     },
     robots: {
-      index: true,
+      index: currentPage === 1,
       follow: true,
     },
     openGraph: {

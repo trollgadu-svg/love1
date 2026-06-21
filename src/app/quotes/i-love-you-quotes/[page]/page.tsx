@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { iLoveYouQuotes } from "../iLoveYouQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
   1: "300+ I Love You Quotes to Express Your Feelings | LoveVerse",
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["I love you quotes","I love you messages","love quotes","romantic quotes","I love you captions","love sayings","romantic messages","sweet love quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: {
       title,
       description,

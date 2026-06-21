@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { deepLoveQuotes } from "../deepLoveQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
   1: "200+ Deep Love Quotes for Soulful Hearts | LoveVerse",
@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["deep love quotes","deep quotes","love quotes","soulmate quotes","deep love messages","relationship quotes","profound love quotes","emotional love quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: {
       title,
       description,

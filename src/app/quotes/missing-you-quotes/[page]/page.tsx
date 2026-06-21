@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { missingYouQuotes } from "../missingYouQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
   1: "150+ Missing You Quotes for Long-Distance Love | LoveVerse",
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["missing you quotes","I miss you quotes","long distance love quotes","missing someone quotes","miss you messages","love quotes","separation quotes","distance love quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: {
       title,
       description,

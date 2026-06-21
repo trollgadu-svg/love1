@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { quotesForHusband } from "../quotesForHusband";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Romantic Quotes For Husband | LoveVerse","2":"Heartfelt Love Quotes For Husband | LoveVerse","3":"Wife to Husband Appreciation Quotes | LoveVerse","4":"Deep Emotional Husband Quotes | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["quotes for husband","love quotes for husband","husband quotes","romantic quotes for husband","wife to husband quotes","appreciation quotes husband","heartfelt husband quotes","emotional husband messages","anniversary quotes for husband","love messages for husband","soulmate husband quotes","marriage quotes for husband"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1560252809-5f28c6b2b5c7?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Quotes For Husband by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1560252809-5f28c6b2b5c7?w=1200&h=630&fit=crop"] },
   };

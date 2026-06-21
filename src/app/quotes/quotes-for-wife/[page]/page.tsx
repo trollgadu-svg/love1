@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { quotesForWife } from "../quotesForWife";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Romantic Quotes For Wife | LoveVerse","2":"Heartfelt Love Quotes For Wife | LoveVerse","3":"Emotional Husband to Wife Quotes | LoveVerse","4":"Deep Romantic Wife Quotes | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["quotes for wife","love quotes for wife","wife quotes","romantic quotes for wife","husband to wife quotes","love messages for wife","heartfelt wife quotes","emotional quotes for wife","romantic wife sayings","appreciation quotes for wife","marriage quotes for wife","soulmate wife quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Quotes For Wife by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=1200&h=630&fit=crop"] },
   };

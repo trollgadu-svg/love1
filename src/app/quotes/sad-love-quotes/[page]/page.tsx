@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { sadQuotes } from "../sadQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Sad Love Quotes for Healing Hearts | LoveVerse","2":"Heartbreak Quotes That Make You Cry | LoveVerse","3":"Deep Emotional Sad Love Messages | LoveVerse","4":"Moving On Quotes After Heartbreak | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["sad love quotes","heartbreak quotes","missing someone quotes","broken heart quotes","emotional sad messages","moving on quotes","healing quotes after breakup","crying love quotes","sad relationship quotes","painful love sayings","emotional heartbreak captions","letting go quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Sad Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop"] },
   };

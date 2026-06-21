@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { shortAnniversaryCaptions } from "../shortAnniversaryCaptions";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
   1: "500+ Short Anniversary Captions | LoveVerse",
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     title, description,
     keywords: ["short anniversary captions", "sweet anniversary sayings", "short love quotes", "brief anniversary messages", "small anniversary wishes", "short romantic captions", "Instagram anniversary captions", "cute short love quotes", "quick love messages", "anniversary caption ideas"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Short Anniversary Captions by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop"] },
   };

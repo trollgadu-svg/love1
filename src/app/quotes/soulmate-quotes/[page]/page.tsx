@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { soulmateQuotes } from "../soulmateQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
   1: "200+ Soulmate Quotes for True Love | LoveVerse",
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["soulmate quotes","twin flame quotes","soulmate messages","destined love quotes","true love quotes","soul connection quotes","soulmate captions","twin soul quotes","forever love quotes","soulmate love quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: {
       title,
       description,

@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { QuoteCollectionPage } from "@/components/quotes/QuoteCollectionPage";
 import { heartTouchingLoveQuotes } from "../heartTouchingLoveQuotes";
 
-const QUOTES_PER_PAGE = 80;
+const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {"1":"500+ Heart Touching Love Quotes for Couples | LoveVerse","2":"Deep Emotional Love Quotes That Make You Cry | LoveVerse","3":"Soulful Relationship Sayings for True Love | LoveVerse","4":"Unforgettable Love Messages for Your Soulmate | LoveVerse"};
 
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["heart touching love quotes","deep emotional love quotes","romantic emotional sayings","soul touching relationship quotes","deep love captions","emotional romantic messages","heartfelt love quotes","true love sayings","relationship feelings quotes","unforgettable love words","soulful romantic captions","deep love messages","touching relationship words"],
     alternates: { canonical: pageUrl },
-    robots: { index: true, follow: true },
+    robots: { index: currentPage === 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/heart-touching-og.jpg", width: 1200, height: 630, alt: "Heart Touching Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://myloveverse.com/images/heart-touching-og.jpg"] },
   };
