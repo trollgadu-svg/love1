@@ -36,12 +36,7 @@ import { longDistanceStories } from "@/app/love-stories/data/longDistanceStories
 const QUOTES_PER_PAGE = 40;
 
 function computeQuotePages(quotes: string[], basePath: string): string[] {
-  const totalPages = Math.ceil(quotes.length / QUOTES_PER_PAGE);
-  const pages: string[] = [basePath]; // Main collection page
-  for (let i = 1; i <= totalPages; i++) {
-    pages.push(`${basePath}/${i}`);
-  }
-  return pages;
+  return [basePath];
 }
 
 // ---------- QUOTE PAGES ----------
@@ -78,9 +73,6 @@ const proposalSlugs = proposalIdeas.map((p) => `/proposal-ideas/${p.slug}`);
 
 export const proposalPages = [
   "/proposal-ideas",
-  "/proposal-ideas/page/1",
-  "/proposal-ideas/page/2",
-  "/proposal-ideas/page/3",
   ...proposalSlugs,
 ];
 
@@ -249,7 +241,6 @@ export const staticPagePaths = [
   "/terms-and-conditions",
   "/disclaimer",
   "/sitemap",
-  "/robots.txt",
   "/share-your-story",
   "/contact-us-surprise",
 ];
