@@ -109,7 +109,11 @@ export const metadata: Metadata = {
     },
   },
 
-  verification: {},
+verification: {
+  google: "G-EHG2B1TK40",
+},
+
+  manifest: "/site.webmanifest",
 
   alternates: {
     canonical: "https://myloveverse.com",
@@ -117,7 +121,10 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#ff4d8d",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ff4d8d" },
+    { media: "(prefers-color-scheme: dark)", color: "#ff4d8d" },
+  ],
 };
 
 export default function RootLayout({
@@ -159,6 +166,11 @@ export default function RootLayout({
               "@type": "WebSite",
               name: "LoveVerse",
               url: "https://myloveverse.com",
+              potentialAction: {
+                "@type": "SearchAction",
+                target: "https://myloveverse.com/search?q={search_term_string}",
+                "query-input": "required name=search_term_string",
+              },
             }),
           }}
         />
@@ -198,10 +210,7 @@ export default function RootLayout({
           }}
         />
 
-        {/* APP - with consistent viewport padding for mobile & desktop */}
-        <div className="w-full px-3 sm:px-5 md:px-6 lg:px-8 xl:px-10 mx-auto max-w-[1920px]">
-          {children}
-        </div>
+        {children}
 
 <Footer/>
       </body>
