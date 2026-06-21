@@ -198,6 +198,13 @@ export const loveToolPages = [
   "/love-tools/zodiac-compatibility-calculator",
   "/love-tools/soulmate-calculator",
   "/love-tools/love-language-quiz",
+  "/love-tools/love-percentage-calculator",
+  "/love-tools/crush-compatibility-test",
+  "/love-tools/marriage-compatibility-test",
+  "/love-tools/relationship-readiness-test",
+  "/love-tools/first-kiss-calculator",
+  "/love-tools/flirting-style-quiz",
+  "/love-tools/soulmate-initial-predictor",
 ];
 
 // ---------- GAME PAGES ----------

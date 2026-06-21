@@ -32,6 +32,8 @@ const IMAGES = [
   { filename: 'red-flag-test.jpg', title: 'Red Flag Test', subtitle: 'Check Relationship Warning Signs', colors: ['#0B0D2B','#2D0808','#3A0A0A'], icon: '\u26A0' },
   { filename: 'toxic-relationship-test.jpg', title: 'Toxic Relationship Test', subtitle: 'Is Your Relationship Healthy or Toxic?', colors: ['#0B0D2B','#2D0808','#3A0A0A'], icon: '\u26A0' },
   { filename: 'love-bombing-test.jpg', title: 'Love Bombing Test', subtitle: 'Recognize Manipulative Relationship Patterns', colors: ['#0B0D2B','#2D0808','#3A0A0A'], icon: '\u26A0' },
+  { filename: 'love-percentage-calculator.jpg', title: 'Love Percentage Calculator', subtitle: 'Calculate Your Love Compatibility Score Instantly', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2665' },
+  { filename: 'crush-compatibility-test.jpg', title: 'Crush Compatibility Test', subtitle: 'Discover How Compatible You Are With Your Crush', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2764' },
 
   // === Quotes ===
   { filename: 'love-quotes.jpg', title: 'Love Quotes', subtitle: 'Beautiful Words for Every Romantic Moment', colors: ['#0B0D2B','#1A0A2E','#2D0842'], icon: '\u201C' },

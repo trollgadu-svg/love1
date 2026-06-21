@@ -259,6 +259,12 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "Relationship Health", href: "/love-tools/categories/relationship-health", icon: <CheckCircle className="w-[15px] h-[15px]" /> },
       { label: "Love Quizzes", href: "/love-tools/categories/quizzes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
       { label: "Compatibility Calculators", href: "/love-tools/categories/compatibility-calculators", icon: <Moon className="w-[15px] h-[15px]" /> },
+      { label: "Crush Compatibility Test", href: "/love-tools/crush-compatibility-test", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Marriage Compatibility Test", href: "/love-tools/marriage-compatibility-test", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      { label: "Love Percentage Calculator", href: "/love-tools/love-percentage-calculator", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "First Kiss Calculator", href: "/love-tools/first-kiss-calculator", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Flirting Style Quiz", href: "/love-tools/flirting-style-quiz", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Soulmate Initial Predictor", href: "/love-tools/soulmate-initial-predictor", icon: <Sparkles className="w-[15px] h-[15px]" /> },
       // Attachment Style
       { label: "— Attachment Style —", href: "#", icon: <GraduationCap className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Attachment Style Test", href: "/attachment-style-test", icon: <GraduationCap className="w-[15px] h-[15px]" /> },

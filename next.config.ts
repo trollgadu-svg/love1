@@ -14,9 +14,16 @@ const securityHeaders = [
     value: "strict-origin-when-cross-origin",
   },
   {
+    key: "Strict-Transport-Security",
+    value: "max-age=31536000; includeSubDomains; preload",
+  },
+  {
+    key: "X-XSS-Protection",
+    value: "1; mode=block",
+  },
+  {
     key: "Permissions-Policy",
-    value:
-      "camera=(), microphone=(), geolocation=(), interest-cohort=()",
+    value: "camera=(), microphone=(), geolocation=()",
   },
 ];
 
@@ -42,8 +49,6 @@ const nextConfig: NextConfig = {
         hostname: "images.openai.com",
       },
     ],
-
-    unoptimized: true,
   },
 
   async headers() {

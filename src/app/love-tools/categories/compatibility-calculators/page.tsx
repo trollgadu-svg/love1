@@ -28,13 +28,17 @@ import {
 import { loveTools } from "@/data/loveTools";
 
 export const metadata: Metadata = {
-  title: "Compatibility Calculators - Free Love Calculator, Zodiac & Soulmate Calculator 2026 | LoveVerse",
-  description: "Use free compatibility calculators including Zodiac Compatibility Calculator and Soulmate Calculator. Discover cosmic connections, romantic compatibility scores, and astrological love matches.",
+  title: "Compatibility Calculators - Free Love Calculator, Zodiac & First Kiss Calculator 2026 | LoveVerse",
+  description: "Use free compatibility calculators including First Kiss Calculator, Zodiac Compatibility Calculator and Soulmate Calculator. Track romantic milestones, discover cosmic connections and love scores.",
   keywords: [
     "compatibility calculator",
     "zodiac compatibility calculator",
     "soulmate calculator",
     "love calculator",
+    "first kiss calculator",
+    "days since first kiss",
+    "relationship milestone calculator",
+    "kiss anniversary calculator",
     "zodiac love match",
     "astrology compatibility",
     "sun sign compatibility",
@@ -53,8 +57,8 @@ export const metadata: Metadata = {
     "cosmic love calculator",
   ],
   openGraph: {
-    title: "Compatibility Calculators - Free Love Calculator, Zodiac & Soulmate Calculator | LoveVerse",
-    description: "Use free compatibility calculators including Zodiac Compatibility Calculator and Soulmate Calculator. Discover cosmic connections and romantic compatibility scores.",
+    title: "Compatibility Calculators - Free Love Calculator, Zodiac & First Kiss Calculator | LoveVerse",
+    description: "Use free compatibility calculators including First Kiss Calculator, Zodiac Compatibility Calculator and Soulmate Calculator. Track romantic milestones and discover cosmic connections.",
     url: "https://myloveverse.com/love-tools/categories/compatibility-calculators",
     siteName: "LoveVerse",
     type: "website",
