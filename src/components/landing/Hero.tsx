@@ -437,8 +437,8 @@ export default function Hero() {
             </div>
 
             {/* Desktop: h-[420px] / xl:h-[500px] */}
-            <div className="hidden lg:block overflow-hidden rounded-[24px] sm:rounded-[30px] border border-pink-100 bg-white shadow-[0_20px_55px_rgba(255,77,141,0.16)] max-w-[760px] ml-auto">
-              <div className="relative h-[420px] xl:h-[500px] w-full">
+<div className="hidden lg:block overflow-hidden rounded-[30px] border border-pink-100 bg-white shadow-[0_20px_55px_rgba(255,77,141,0.16)] w-full">
+                <div className="relative h-[520px] xl:h-[650px] w-full">
                 <Image
                   src="/proposal.png"
                   alt="LoveVerse proposal page"

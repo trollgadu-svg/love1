@@ -64,7 +64,7 @@ export default function AnxiousAttachmentPage() {
 
       <section className="relative px-4 sm:px-6 lg:px-10 pt-24 sm:pt-32 lg:pt-40 pb-16 sm:pb-28">
         <div className="max-w-[1700px] mx-auto">
-          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-center max-w-4xl mx-auto">
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-center max-w-7xl mx-auto">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 backdrop-blur-xl border border-white/10 text-pink-300 text-xs sm:text-sm font-black uppercase tracking-[0.16em] shadow-sm mb-6 sm:mb-8">
               <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-pink-400" />
               Attachment Style Result
@@ -73,7 +73,7 @@ export default function AnxiousAttachmentPage() {
               Anxious
               <span className="block bg-gradient-to-r from-pink-400 via-rose-400 to-fuchsia-400 bg-clip-text text-transparent mt-1 sm:mt-2">Attachment Style</span>
             </h1>
-            <p className="text-[14px] sm:text-[18px] leading-relaxed text-white/60 max-w-3xl mx-auto font-medium">
+            <p className="text-[14px] sm:text-[18px] leading-relaxed text-white/60 max-w-7xl mx-auto font-medium">
               Anxious attachment is characterized by a deep desire for closeness and a fear of abandonment. If this is your style, you love deeply, feel intensely, and crave emotional connection — but you may struggle with insecurity, doubt, and a constant need for reassurance.
             </p>
             <div className="flex flex-wrap justify-center gap-3 sm:gap-5 mt-6 sm:mt-8">
@@ -90,7 +90,7 @@ export default function AnxiousAttachmentPage() {
 
       <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
         <div className="max-w-[1700px] mx-auto">
-          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-5xl mx-auto">
+          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-7xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
               <div className="relative z-[1]">
@@ -119,7 +119,7 @@ export default function AnxiousAttachmentPage() {
 
       <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
         <div className="max-w-[1700px] mx-auto">
-          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-5xl mx-auto">
+          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-7xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
               <div className="relative z-[1]">
@@ -150,7 +150,7 @@ export default function AnxiousAttachmentPage() {
 
       <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
         <div className="max-w-[1700px] mx-auto">
-          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-5xl mx-auto">
+          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-7xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
               <div className="relative z-[1]">
@@ -184,14 +184,14 @@ export default function AnxiousAttachmentPage() {
           <div className="relative overflow-hidden rounded-3xl sm:rounded-[48px] bg-gradient-to-br from-pink-600 via-rose-600 to-fuchsia-700 p-8 sm:p-16 lg:p-20 text-center shadow-[0_30px_80px_rgba(236,72,153,0.2)]">
             <div className="absolute -top-20 -right-20 w-60 h-60 sm:w-80 sm:h-80 bg-white/5 blur-[120px] rounded-full" />
             <div className="absolute -bottom-20 -left-20 w-60 h-60 sm:w-80 sm:h-80 bg-rose-300/10 blur-[120px] rounded-full" />
-            <div className="relative z-10 max-w-4xl mx-auto">
+            <div className="relative z-10 max-w-7xl mx-auto">
               <div className="mb-4 sm:mb-6 flex justify-center">
                 <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/10 flex items-center justify-center">
                   <BookHeart className="w-8 h-8 sm:w-10 sm:h-10 text-white" strokeWidth={1.5} />
                 </div>
               </div>
               <h2 className="text-[24px] sm:text-[38px] lg:text-[48px] leading-tight tracking-[-1px] sm:tracking-[-1.5px] font-black text-white mb-3 sm:mb-4">Your Journey to Secure Attachment Starts Here</h2>
-              <p className="text-white/70 text-[13px] sm:text-[17px] leading-relaxed font-medium mb-6 sm:mb-8 max-w-3xl mx-auto">Explore tools and resources to understand your attachment style and build healthier relationships.</p>
+              <p className="text-white/70 text-[13px] sm:text-[17px] leading-relaxed font-medium mb-6 sm:mb-8 max-w-7xl mx-auto">Explore tools and resources to understand your attachment style and build healthier relationships.</p>
               <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5">
                 <Link href="/attachment-style-test" className="inline-flex items-center gap-2 sm:gap-3 px-6 py-3 sm:px-10 sm:py-4 rounded-full bg-white text-pink-700 font-black text-[13px] sm:text-[18px] shadow-lg hover:scale-105 transition-all duration-500">
                   Retake Test <ArrowRight className="w-3.5 h-3.5 sm:w-5 sm:h-5" strokeWidth={2.5} />

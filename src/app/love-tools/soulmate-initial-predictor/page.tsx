@@ -393,7 +393,7 @@ export default function SoulmateInitialPredictorPage() {
         </div>
 
         {/* ========== HERO SECTION ========== */}
-        <section className="relative px-4 sm:px-6 lg:px-10 min-h-[90vh] sm:min-h-screen flex items-center" style={{ paddingTop: "80px" }}>
+        <section className="relative px-4 sm:px-6 lg:px-10 pt-16 pb-10">
           <div className="max-w-7xl mx-auto w-full">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-16 items-center">
               {/* LEFT */}
@@ -448,7 +448,7 @@ export default function SoulmateInitialPredictorPage() {
               </div>
 
               {/* RIGHT - Preview Card */}
-              <div className="max-w-md mx-auto lg:mx-0 lg:ml-auto w-full hidden lg:block">
+              <div className="max-w-md mx-auto lg:mx-0 lg:ml-auto w-full block">
                 <div className="relative overflow-hidden rounded-3xl border p-8 text-center backdrop-blur-2xl" style={{ borderColor: "rgba(212,175,55,0.15)", background: "rgba(255,255,255,0.03)" }}>
                   <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                     <div className="absolute inset-0 rounded-[inherit]" style={{ background: "linear-gradient(to bottom, rgba(212,175,55,0.2), rgba(168,85,247,0.1), transparent)" }} />
@@ -659,8 +659,8 @@ export default function SoulmateInitialPredictorPage() {
                     Your Soulmate Initial
                   </p>
                   <div className="relative inline-block" style={{ filter: showInitial ? "none" : "blur(20px)" }}>
-                    {showInitial ? (
-                      <p className="text-[80px] sm:text-[140px] md:text-[180px] lg:text-[220px] font-black leading-none bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent animate-pulse" style={{ textShadow: "0 0 60px rgba(212,175,55,0.3)" }}>
+                  {showInitial ? (
+                      <p className="text-[80px] sm:text-[140px] md:text-[180px] lg:text-[220px] font-black leading-none bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent animate-glow">
                         {predictedInitial}
                       </p>
                     ) : (
@@ -1087,6 +1087,17 @@ export default function SoulmateInitialPredictorPage() {
           }
           .animate-fadeIn {
             animation: fadeIn 0.8s ease-out forwards;
+          }
+          @keyframes glow {
+            0%, 100% {
+              filter: drop-shadow(0 0 40px rgba(212,175,55,0.3)) drop-shadow(0 0 80px rgba(212,175,55,0.15));
+            }
+            50% {
+              filter: drop-shadow(0 0 60px rgba(212,175,55,0.5)) drop-shadow(0 0 120px rgba(212,175,55,0.25));
+            }
+          }
+          .animate-glow {
+            animation: glow 2s ease-in-out infinite;
           }
         `}</style>
       </main>

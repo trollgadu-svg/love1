@@ -301,11 +301,11 @@ export default function RedFlagTestPage() {
               </div>
             </div>
             <div className="mb-4 sm:mb-10">
-              <h1 className="text-[28px] xs:text-[30px] sm:text-[60px] lg:text-[70px] xl:text-[90px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
+              <h1 className="text-[36px] xs:text-[36px] sm:text-[60px] lg:text-[70px] xl:text-[90px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
                 Are There{" "}
                 <span className="block bg-gradient-to-r from-rose-200 via-pink-300 to-amber-200 bg-clip-text text-transparent mt-1 sm:mt-2">Red Flags?</span>
               </h1>
-              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-white/50 text-[14px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Identify warning signs of unhealthy relationship patterns including control, dishonesty, disrespect, and emotional manipulation.
               </p>
             </div>

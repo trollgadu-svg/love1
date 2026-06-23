@@ -584,7 +584,7 @@ export default function SoulmateCalculatorPage() {
 
             {/* TITLE */}
             <div className="mb-6 sm:mb-10">
-              <h1 className="text-[20px] sm:text-[40px] lg:text-[70px] xl:text-[90px] font-black tracking-[-0.08em] leading-[0.9]">
+              <h1 className="text-[32px] sm:text-[40px] lg:text-[70px] xl:text-[90px] font-black tracking-[-0.08em] leading-[0.9]">
                 Soulmate
                 <span className="block bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mt-2">
                   Calculator

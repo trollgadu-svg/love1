@@ -431,14 +431,14 @@ export default function LoveLettersHub() {
       {/* ============================================================ */}
       {/* HERO — Luxury Editorial Layout */}
       {/* ============================================================ */}
-      <section className="relative min-h-[450px] lg:min-h-[480px] flex items-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-[#FAF7F2] via-white to-[#FAF7F2]" />
+  <section className="relative overflow-hidden py-4">
+          <div className="absolute inset-0 bg-gradient-to-br from-[#FAF7F2] via-white to-[#FAF7F2]" />
         <div className="absolute inset-0 opacity-[0.03]">
           <div className="absolute top-20 left-20 w-80 h-80 bg-[#8B1538] rounded-full blur-3xl" />
           <div className="absolute bottom-20 right-20 w-96 h-96 bg-[#D4AF37] rounded-full blur-3xl" />
         </div>
 
-        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-5 lg:px-10 py-6 lg:py-12">
+        <div className="relative z-10 w-full max-w-[1440px] mx-auto px-5 lg:px-10 py-2">
           <div className="grid lg:grid-cols-[1.15fr_0.85fr] gap-12 xl:gap-20 items-center">
             {/* Left — Editorial Typography */}
             <div className="text-center lg:text-left">

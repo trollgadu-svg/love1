@@ -30,7 +30,6 @@ import {
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import SectionDivider from "@/components/common/SectionDivider";
 
 /* ---------- TYPES ---------- */
 type AttachmentType = "secure" | "anxious" | "avoidant" | "fearful-avoidant";
@@ -261,7 +260,7 @@ function FloatingGlassCard({
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, delay, ease: "easeOut" }}
       style={{ x, y, rotate }}
-      className="absolute backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-5 shadow-2xl"
+      className="absolute backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-2xl p-5 shadow-2xl"
     >
       {children}
     </motion.div>
@@ -289,7 +288,7 @@ function RelationshipWheel({ result }: { result?: AttachmentType }) {
   const isHighlighted = (type: AttachmentType) => result === type;
 
   return (
-    <div className="relative w-64 h-64 mx-auto">
+    <div className="relative w-40 h-40 sm:w-52 sm:h-52 lg:w-64 lg:h-64 mx-auto">
       <svg viewBox="0 0 200 200" className="w-full h-full">
         {/* Background ring */}
         <circle cx="100" cy="100" r="90" fill="none" stroke="rgba(255,255,255,0.05)" strokeWidth="2" />
@@ -380,10 +379,10 @@ function TrustBadge({ icon, text }: { icon: React.ReactNode; text: string }) {
   return (
     <motion.div
       whileHover={{ scale: 1.05 }}
-      className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm"
+      className="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-800/60 border border-white/20 backdrop-blur-sm"
     >
       <span className="text-[#C6A969]">{icon}</span>
-      <span className="text-sm text-gray-300">{text}</span>
+      <span className="text-sm text-white">{text}</span>
     </motion.div>
   );
 }
@@ -392,7 +391,7 @@ function TrustBadge({ icon, text }: { icon: React.ReactNode; text: string }) {
 function WhatIsAttachmentTheory() {
   return (
     <section className="relative py-24 px-4">
-      <div className="max-w-4xl mx-auto">
+      <div className="max-w-7xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -409,7 +408,7 @@ function WhatIsAttachmentTheory() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-8"
+            className="backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-2xl p-8"
           >
             <h3 className="text-xl font-semibold text-white mb-4 flex items-center gap-3">
               <BookHeart className="w-5 h-5 text-[#C6A969]" />
@@ -435,7 +434,7 @@ function WhatIsAttachmentTheory() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-8"
+            className="backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-2xl p-8"
           >
             <h3 className="text-xl font-semibold text-white mb-4 flex items-center gap-3">
               <Heart className="w-5 h-5 text-[#C6A969]" />
@@ -459,7 +458,7 @@ function WhatIsAttachmentTheory() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-8"
+            className="backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-2xl p-8"
           >
             <h3 className="text-xl font-semibold text-white mb-4 flex items-center gap-3">
               <Users className="w-5 h-5 text-[#C6A969]" />
@@ -485,7 +484,7 @@ function WhatIsAttachmentTheory() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-8"
+            className="backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-2xl p-8"
           >
             <h3 className="text-xl font-semibold text-white mb-4 flex items-center gap-3">
               <Shield className="w-5 h-5 text-[#C6A969]" />
@@ -584,14 +583,14 @@ function AttachmentStyleOverview() {
                 <span className="text-3xl">{style.icon}</span>
                 <div>
                   <h3 className="text-xl font-bold text-white">{style.title}</h3>
-                  <p className="text-gray-400 text-sm mt-1">{style.description}</p>
+                  <p className="text-gray-300 text-sm mt-1">{style.description}</p>
                 </div>
               </div>
               <div className="flex flex-wrap gap-2 mt-4">
                 {style.traits.map((trait) => (
                   <span
                     key={trait}
-                    className="text-xs px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-gray-300"
+                    className="text-xs px-3 py-1.5 rounded-full bg-slate-800/60 border border-white/20 text-white"
                   >
                     {trait}
                   </span>
@@ -646,7 +645,7 @@ function FAQ() {
 
   return (
     <section className="relative py-24 px-4">
-      <div className="max-w-3xl mx-auto">
+      <div className="max-w-7xl mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -669,7 +668,7 @@ function FAQ() {
             >
               <button
                 onClick={() => setOpenIndex(openIndex === i ? null : i)}
-                className="w-full text-left backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-5 hover:bg-white/10 transition-all duration-300"
+                className="w-full text-left backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-xl p-5 hover:bg-slate-800/60 transition-all duration-300"
               >
                 <div className="flex items-center justify-between">
                   <span className="text-white font-medium pr-4">{faq.q}</span>
@@ -688,7 +687,7 @@ function FAQ() {
                       transition={{ duration: 0.3 }}
                       className="overflow-hidden"
                     >
-                      <p className="mt-4 text-gray-400 leading-relaxed">{faq.a}</p>
+                      <p className="mt-4 text-gray-300 leading-relaxed">{faq.a}</p>
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -827,7 +826,7 @@ export default function AttachmentStyleTestPage() {
       <BreadcrumbSchemaMarkup />
 
       {/* ===== HERO SECTION ===== */}
-      <section className="relative min-h-[90vh] sm:min-h-screen flex items-center overflow-hidden" style={{ paddingTop: "72px" }}>
+      <section className="relative px-4 sm:px-6 lg:px-10 pt-16 pb-10">
         {/* Background gradients */}
         <div className="absolute inset-0 bg-gradient-to-br from-[#0F172A] via-[#111827] to-[#1E293B]" />
         <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full bg-[#C6A969]/5 blur-[120px]" />
@@ -850,7 +849,7 @@ export default function AttachmentStyleTestPage() {
                   <span className="text-[#C6A969]">Attachment</span>{" "}
                   Style
                 </h1>
-                <p className="text-sm sm:text-lg md:text-xl text-gray-300 max-w-lg mb-4 sm:mb-6 leading-relaxed">
+                <p className="text-sm sm:text-lg md:text-xl text-white/85 max-w-lg mb-4 sm:mb-6 leading-relaxed">
                   Understand how you connect, love, trust, and build relationships
                   through a scientifically inspired attachment style assessment.
                 </p>
@@ -899,7 +898,7 @@ export default function AttachmentStyleTestPage() {
             </div>
 
             {/* RIGHT: Floating Glass Cards + Relationship Wheel */}
-            <div className="relative h-[400px] lg:h-[500px] hidden lg:block">
+            <div className="relative h-[400px] lg:h-[500px] block">
               {/* Relationship Wheel */}
               <motion.div
                 initial={{ opacity: 0, scale: 0.8 }}
@@ -943,8 +942,6 @@ export default function AttachmentStyleTestPage() {
         </div>
       </section>
 
-      <SectionDivider />
-
       {/* ===== QUIZ SECTION ===== */}
       <section
         ref={quizRef}
@@ -968,15 +965,15 @@ export default function AttachmentStyleTestPage() {
                 Attachment Style{" "}
                 <span className="text-[#C6A969]">Assessment</span>
               </h2>
-              <p className="text-gray-400 mb-8 max-w-xl mx-auto">
+              <p className="text-gray-300 mb-8 max-w-xl mx-auto">
                 Answer 24 questions to discover your attachment style. Choose how much
                 you agree with each statement.
               </p>
 
               {/* Scale preview */}
-              <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 mb-8 max-w-md mx-auto">
-                <p className="text-sm text-gray-400 mb-3">Scale:</p>
-                <div className="flex justify-between text-xs text-gray-500">
+              <div className="backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-2xl p-6 mb-8 max-w-md mx-auto">
+                <p className="text-sm text-gray-300 mb-3">Scale:</p>
+                <div className="flex justify-between text-xs text-gray-300">
                   <span>Strongly Disagree</span>
                   <span>Neutral</span>
                   <span>Strongly Agree</span>
@@ -1015,7 +1012,7 @@ export default function AttachmentStyleTestPage() {
                 <ProgressRing progress={progress} />
                 <div className="flex-1">
                   <div className="flex justify-between text-sm mb-2">
-                    <span className="text-gray-400">
+                    <span className="text-gray-300">
                       Question {currentQuestion + 1} of 24
                     </span>
                     <span className="text-[#C6A969] font-medium">
@@ -1041,7 +1038,7 @@ export default function AttachmentStyleTestPage() {
                   exit={{ opacity: 0, x: -50 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-8 mb-6">
+                  <div className="backdrop-blur-xl bg-slate-900/70 border border-white/20 rounded-2xl p-8 mb-6">
                     {/* Dimension tag */}
                     <span
                       className="text-xs px-3 py-1.5 rounded-full mb-4 inline-block font-medium"
@@ -1069,7 +1066,7 @@ export default function AttachmentStyleTestPage() {
                             className={`w-full text-left p-4 rounded-xl border transition-all duration-200 group ${
                               answers[currentQuestion] === value
                                 ? "border-[#C6A969] bg-[#C6A969]/10"
-                                : "border-white/10 bg-white/5 hover:border-white/20 hover:bg-white/10"
+                                : "border-white/20 bg-slate-800/60 hover:border-white/30 hover:bg-slate-800/80"
                             }`}
                           >
                             <div className="flex items-center gap-4">
@@ -1088,7 +1085,7 @@ export default function AttachmentStyleTestPage() {
                                 className={`font-medium ${
                                   answers[currentQuestion] === value
                                     ? "text-white"
-                                    : "text-gray-400"
+                                    : "text-gray-300"
                                 }`}
                               >
                                 {label}
@@ -1121,7 +1118,7 @@ export default function AttachmentStyleTestPage() {
                 >
                   Your Results
                 </motion.h2>
-                <p className="text-gray-400">
+                <p className="text-gray-300">
                   Here's how you scored across the four attachment styles
                 </p>
               </div>
@@ -1142,8 +1139,8 @@ export default function AttachmentStyleTestPage() {
                       transition={{ duration: 0.5 }}
                       className={`backdrop-blur-xl rounded-xl p-5 border transition-all duration-500 ${
                         isWinner
-                          ? "bg-white/10 border-[#C6A969]/50"
-                          : "bg-white/5 border-white/10"
+                          ? "bg-slate-800/60 border-[#C6A969]/50"
+                          : "bg-slate-900/60 border-white/20"
                       }`}
                     >
                       <div className="flex items-center justify-between mb-2">
@@ -1170,7 +1167,7 @@ export default function AttachmentStyleTestPage() {
                           transition={{ duration: 1, delay: 0.3 }}
                         />
                       </div>
-                      <div className="flex justify-between mt-1 text-xs text-gray-500">
+                      <div className="flex justify-between mt-1 text-xs text-gray-300">
                         <span>{percent}%</span>
                         <span>{info.description}</span>
                       </div>
@@ -1200,7 +1197,7 @@ export default function AttachmentStyleTestPage() {
                         {ATTACHMENT_INFO[result].label}
                       </span>
                     </h3>
-                    <p className="text-gray-400 mb-6 max-w-md mx-auto">
+                    <p className="text-gray-300 mb-6 max-w-md mx-auto">
                       {ATTACHMENT_INFO[result].description}
                     </p>
 
@@ -1227,7 +1224,7 @@ export default function AttachmentStyleTestPage() {
               <div className="text-center">
                 <button
                   onClick={resetQuiz}
-                  className="flex items-center gap-2 px-6 py-3 text-gray-400 hover:text-white transition-colors mx-auto"
+                  className="flex items-center gap-2 px-6 py-3 text-gray-300 hover:text-white transition-colors mx-auto"
                 >
                   <RefreshCw className="w-4 h-4" />
                   Retake Test
@@ -1235,25 +1232,25 @@ export default function AttachmentStyleTestPage() {
               </div>
 
               {/* Internal Links */}
-              <div className="mt-12 backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6">
+              <div className="mt-12 backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-2xl p-6">
                 <h4 className="text-white font-medium mb-4 text-center">Explore More Tools</h4>
                 <div className="flex flex-wrap justify-center gap-3">
-                  <Link href="/love-tools/green-flag-test" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
+                  <Link href="/love-tools/green-flag-test" className="text-sm px-4 py-2 rounded-full bg-slate-800/60 border border-white/20 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
                     Green Flag Test
                   </Link>
-                  <Link href="/love-tools/red-flag-test" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
+                  <Link href="/love-tools/red-flag-test" className="text-sm px-4 py-2 rounded-full bg-slate-800/60 border border-white/20 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
                     Red Flag Test
                   </Link>
-                  <Link href="/love-tools/love-language-quiz" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
+                  <Link href="/love-tools/love-language-quiz" className="text-sm px-4 py-2 rounded-full bg-slate-800/60 border border-white/20 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
                     Love Language Quiz
                   </Link>
-                  <Link href="/love-tools/relationship-compatibility-test" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
+                  <Link href="/love-tools/relationship-compatibility-test" className="text-sm px-4 py-2 rounded-full bg-slate-800/60 border border-white/20 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
                     Relationship Compatibility
                   </Link>
-                  <Link href="/love-tools/toxic-relationship-test" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
+                  <Link href="/love-tools/toxic-relationship-test" className="text-sm px-4 py-2 rounded-full bg-slate-800/60 border border-white/20 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
                     Toxic Relationship Test
                   </Link>
-                  <Link href="/love-tools/soulmate-calculator" className="text-sm px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
+                  <Link href="/love-tools/soulmate-calculator" className="text-sm px-4 py-2 rounded-full bg-slate-800/60 border border-white/20 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">
                     Soulmate Calculator
                   </Link>
                 </div>
@@ -1263,62 +1260,19 @@ export default function AttachmentStyleTestPage() {
         </div>
       </section>
 
-      <SectionDivider />
-
       {/* ===== WHAT IS ATTACHMENT THEORY ===== */}
       <WhatIsAttachmentTheory />
-
-      <SectionDivider />
 
       {/* ===== ATTACHMENT STYLE OVERVIEW ===== */}
       <section id="attachment-overview">
         <AttachmentStyleOverview />
       </section>
 
-      <SectionDivider />
-
-      {/* ===== START QUIZ STICKY CTA ===== */}
-      <section className="relative py-16 px-4">
-        <div className="max-w-3xl mx-auto text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <h2
-              className="text-3xl md:text-4xl font-bold text-white mb-4"
-              style={{ fontFamily: "'Playfair Display', serif" }}
-            >
-              Ready to Discover Your{" "}
-              <span className="text-[#C6A969]">Attachment Style</span>?
-            </h2>
-            <p className="text-gray-400 mb-8 max-w-lg mx-auto">
-              Take our free 5-minute assessment and get instant insights into your
-              relationship patterns.
-            </p>
-            <button
-              onClick={() => {
-                setQuizStarted(true);
-                setTimeout(() => quizRef.current?.scrollIntoView({ behavior: "smooth" }), 100);
-              }}
-              className="px-10 py-4 bg-[#C6A969] text-[#0F172A] font-semibold rounded-xl hover:shadow-lg hover:shadow-[#C6A969]/25 hover:scale-105 transition-all duration-300"
-            >
-              Start Free Test
-            </button>
-          </motion.div>
-        </div>
-      </section>
-
-      <SectionDivider />
-
       {/* ===== FAQ ===== */}
       <FAQ />
-
-      <SectionDivider />
-
       {/* ===== COMPARE STYLES SECTION ===== */}
       <section className="relative py-24 px-4">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-7xl mx-auto">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -1331,15 +1285,15 @@ export default function AttachmentStyleTestPage() {
           </motion.h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <Link href="/attachment-style/secure" className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-all text-center group">
+            <Link href="/attachment-style/secure" className="backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-xl p-6 hover:bg-slate-800/60 transition-all text-center group">
               <span className="text-[#C6A969] font-medium group-hover:text-white transition-colors">Secure vs Anxious</span>
               <ChevronRight className="w-4 h-4 text-[#C6A969] mx-auto mt-2 opacity-0 group-hover:opacity-100 transition-opacity" />
             </Link>
-            <Link href="/attachment-style/secure" className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-all text-center group">
+            <Link href="/attachment-style/secure" className="backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-xl p-6 hover:bg-slate-800/60 transition-all text-center group">
               <span className="text-[#C6A969] font-medium group-hover:text-white transition-colors">Secure vs Avoidant</span>
               <ChevronRight className="w-4 h-4 text-[#C6A969] mx-auto mt-2 opacity-0 group-hover:opacity-100 transition-opacity" />
             </Link>
-            <Link href="/attachment-style/anxious" className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-6 hover:bg-white/10 transition-all text-center group">
+            <Link href="/attachment-style/anxious" className="backdrop-blur-xl bg-slate-900/60 border border-white/20 rounded-xl p-6 hover:bg-slate-800/60 transition-all text-center group">
               <span className="text-[#C6A969] font-medium group-hover:text-white transition-colors">Anxious vs Avoidant</span>
               <ChevronRight className="w-4 h-4 text-[#C6A969] mx-auto mt-2 opacity-0 group-hover:opacity-100 transition-opacity" />
             </Link>

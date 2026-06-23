@@ -51,6 +51,7 @@ import {
   Wand2,
   CheckCircle2,
   Circle,
+  Check,
 } from "lucide-react";
 
 // ─── Types ───────────────────────────────────────────────────────────────────
@@ -89,21 +90,21 @@ interface ShareInfo {
 }
 
 // ─── Data ────────────────────────────────────────────────────────────────────
-const recipientData: { value: Recipient; label: string; icon: React.ReactNode }[] = [
-  { value: "girlfriend", label: "Girlfriend", icon: <Heart className="w-6 h-6 text-pink-500" /> },
-  { value: "boyfriend", label: "Boyfriend", icon: <Heart className="w-6 h-6 text-blue-500" /> },
-  { value: "wife", label: "Wife", icon: <Gem className="w-6 h-6 text-rose-500" /> },
-  { value: "husband", label: "Husband", icon: <Crown className="w-6 h-6 text-slate-600" /> },
-  { value: "crush", label: "Crush", icon: <Sparkles className="w-6 h-6 text-pink-400" /> },
-  { value: "soulmate", label: "Soulmate", icon: <Star className="w-6 h-6 text-purple-500" /> },
-  { value: "long-distance", label: "Long Distance", icon: <Globe className="w-6 h-6 text-blue-500" /> },
-  { value: "fiance", label: "Fiancé", icon: <GemIcon className="w-6 h-6 text-amber-500" /> },
+const recipientData: { value: Recipient; label: string; icon: React.ReactNode; badge?: string; badgeColor?: string }[] = [
+  { value: "girlfriend", label: "Girlfriend", icon: <Heart className="w-6 h-6 text-pink-500" />, badge: "Most Popular", badgeColor: "bg-rose-100 text-rose-600" },
+  { value: "boyfriend", label: "Boyfriend", icon: <Heart className="w-6 h-6 text-blue-500" />, badge: "Top Choice", badgeColor: "bg-blue-100 text-blue-600" },
+  { value: "wife", label: "Wife", icon: <Gem className="w-6 h-6 text-rose-500" />, badge: "Deep Romance", badgeColor: "bg-rose-100 text-rose-600" },
+  { value: "husband", label: "Husband", icon: <Crown className="w-6 h-6 text-slate-600" />, badge: "Solid Love", badgeColor: "bg-slate-100 text-slate-600" },
+  { value: "crush", label: "Crush", icon: <Sparkles className="w-6 h-6 text-pink-400" />, badge: "Sweet", badgeColor: "bg-pink-100 text-pink-600" },
+  { value: "soulmate", label: "Soulmate", icon: <Star className="w-6 h-6 text-purple-500" />, badge: "Destined Love", badgeColor: "bg-purple-100 text-purple-600" },
+  { value: "long-distance", label: "Long Distance", icon: <Globe className="w-6 h-6 text-blue-500" />, badge: "Strong Bond", badgeColor: "bg-blue-100 text-blue-600" },
+  { value: "fiance", label: "Fiancé", icon: <GemIcon className="w-6 h-6 text-amber-500" />, badge: "Special", badgeColor: "bg-amber-100 text-amber-600" },
   { value: "ex-girlfriend", label: "Ex Girlfriend", icon: <Heart className="w-6 h-6 text-gray-400" /> },
   { value: "ex-boyfriend", label: "Ex Boyfriend", icon: <Heart className="w-6 h-6 text-gray-400" /> },
-  { value: "future-wife", label: "Future Wife", icon: <Gem className="w-6 h-6 text-purple-400" /> },
-  { value: "future-husband", label: "Future Husband", icon: <Crown className="w-6 h-6 text-indigo-400" /> },
-  { value: "best-friend", label: "Best Friend", icon: <Users className="w-6 h-6 text-teal-500" /> },
-  { value: "secret-crush", label: "Secret Crush", icon: <Sparkles className="w-6 h-6 text-rose-400" /> },
+  { value: "future-wife", label: "Future Wife", icon: <Gem className="w-6 h-6 text-purple-400" />, badge: "Dreaming", badgeColor: "bg-purple-100 text-purple-600" },
+  { value: "future-husband", label: "Future Husband", icon: <Crown className="w-6 h-6 text-indigo-400" />, badge: "Dreaming", badgeColor: "bg-indigo-100 text-indigo-600" },
+  { value: "best-friend", label: "Best Friend", icon: <Users className="w-6 h-6 text-teal-500" />, badge: "Treasured", badgeColor: "bg-teal-100 text-teal-600" },
+  { value: "secret-crush", label: "Secret Crush", icon: <Sparkles className="w-6 h-6 text-rose-400" />, badge: "Secret", badgeColor: "bg-rose-100 text-rose-600" },
 ];
 
 const occasionData: { value: Occasion; label: string; icon: React.ReactNode }[] = [
@@ -150,13 +151,13 @@ const writingStyles: { value: WritingStyle; label: string; icon: React.ReactNode
 
 // ─── Stationery themes ──────────────────────────────────────────────────────
 const stationeryMap: Record<string, { border: string; bg: string; text: string; accent: string; seal: string }> = {
-  "classic-romance": { border: "border-rose-300", bg: "bg-white", text: "text-gray-800", accent: "text-rose-600", seal: "from-rose-400 to-pink-500" },
-  "royal-romance": { border: "border-purple-300", bg: "bg-gradient-to-br from-purple-50 to-white", text: "text-gray-800", accent: "text-purple-600", seal: "from-purple-400 to-indigo-500" },
-  "poetic": { border: "border-indigo-300", bg: "bg-gradient-to-br from-indigo-50 to-blue-50", text: "text-indigo-900", accent: "text-indigo-600", seal: "from-indigo-400 to-blue-500" },
-  "vintage": { border: "border-amber-300", bg: "bg-gradient-to-br from-amber-50 to-yellow-50", text: "text-amber-900", accent: "text-amber-700", seal: "from-amber-500 to-yellow-600" },
-  "luxury": { border: "border-yellow-400", bg: "bg-gradient-to-br from-yellow-50 to-amber-50", text: "text-amber-900", accent: "text-yellow-600", seal: "from-yellow-500 to-amber-600" },
-  "modern": { border: "border-slate-300", bg: "bg-white", text: "text-slate-800", accent: "text-slate-600", seal: "from-slate-400 to-gray-500" },
-  "soulmate": { border: "border-violet-300", bg: "bg-gradient-to-br from-violet-50 to-purple-50", text: "text-violet-900", accent: "text-violet-600", seal: "from-violet-400 to-purple-500" },
+  "classic-romance": { border: "border-rose-300", bg: "bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3]", text: "text-gray-800", accent: "text-rose-600", seal: "from-rose-400 to-pink-500" },
+  "royal-romance": { border: "border-purple-300", bg: "bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3]", text: "text-gray-800", accent: "text-purple-600", seal: "from-purple-400 to-indigo-500" },
+  "poetic": { border: "border-indigo-300", bg: "bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3]", text: "text-indigo-900", accent: "text-indigo-600", seal: "from-indigo-400 to-blue-500" },
+  "vintage": { border: "border-amber-300", bg: "bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3]", text: "text-amber-900", accent: "text-amber-700", seal: "from-amber-500 to-yellow-600" },
+  "luxury": { border: "border-yellow-400", bg: "bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3]", text: "text-amber-900", accent: "text-yellow-600", seal: "from-yellow-500 to-amber-600" },
+  "modern": { border: "border-slate-300", bg: "bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3]", text: "text-slate-800", accent: "text-slate-600", seal: "from-slate-400 to-gray-500" },
+  "soulmate": { border: "border-violet-300", bg: "bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3]", text: "text-violet-900", accent: "text-violet-600", seal: "from-violet-400 to-purple-500" },
 };
 
 // ─── Signature options ──────────────────────────────────────────────────────
@@ -285,6 +286,21 @@ function calcShareInfo(letter: string): ShareInfo {
 
 const steps = ["Recipient", "Occasion", "Tone", "Your Story", "Style", "Create"];
 
+function getScoreLabel(score: number): string {
+  if (score >= 90) return "Exceptional";
+  if (score >= 75) return "Very High";
+  if (score >= 60) return "High";
+  if (score >= 40) return "Good";
+  return "Developing";
+}
+
+function getScoreColor(score: number): string {
+  if (score >= 90) return "text-emerald-600";
+  if (score >= 75) return "text-green-600";
+  if (score >= 60) return "text-amber-600";
+  return "text-gray-500";
+}
+
 // ─── Component ───────────────────────────────────────────────────────────────
 export default function LoveLetterGenerator() {
   const [step, setStep] = useState(0);
@@ -306,6 +322,7 @@ export default function LoveLetterGenerator() {
   const [generationStep, setGenerationStep] = useState(0);
   const [displayedText, setDisplayedText] = useState("");
   const [isTyping, setIsTyping] = useState(false);
+  const [previewTab, setPreviewTab] = useState<"preview" | "reading">("preview");
   const previewRef = useRef<HTMLDivElement>(null);
   const stationery = stationeryMap[formData.writingStyle] || stationeryMap["classic-romance"];
 
@@ -314,6 +331,12 @@ export default function LoveLetterGenerator() {
     { label: "Building emotional profile...", icon: Sparkles, duration: 500 },
     { label: "Creating romantic structure...", icon: PenTool, duration: 500 },
     { label: "Writing your letter...", icon: Wand2, duration: 1000 },
+  ];
+
+  const generationStepsAI = [
+    { label: "Recipient", status: "complete" as const },
+    { label: "Tone", status: "complete" as const },
+    { label: "Occasion", status: "complete" as const },
   ];
 
   useEffect(() => {
@@ -360,14 +383,15 @@ export default function LoveLetterGenerator() {
       let currentIndex = 0;
       const typingInterval = setInterval(() => {
         if (currentIndex < l.length) {
-          setDisplayedText(l.slice(0, currentIndex + 1));
+            currentIndex += 4;
+          setDisplayedText(l.slice(0, currentIndex));
           currentIndex++;
         } else {
           clearInterval(typingInterval);
           setIsTyping(false);
           setDisplayedText(l);
         }
-      }, 15);
+      }, 10);
       
       setCopied(false);
       setShowSuccess(true);
@@ -456,7 +480,7 @@ export default function LoveLetterGenerator() {
       }} />
 
       {/* ─── HERO ───────────────────────────────────────────────────────── */}
-      <section className="relative min-h-[75vh] lg:min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-rose-50 via-white to-pink-50">
+      <section className="relative min-h-[45vh] lg:min-h-screen flex items-center overflow-hidden bg-gradient-to-br from-rose-50 via-white to-pink-50">
         <div className="absolute inset-0 opacity-[0.03]" style={{
           backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e11d48' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
         }} />
@@ -654,9 +678,28 @@ export default function LoveLetterGenerator() {
 
       {/* ─── STUDIO ──────────────────────────────────────────────────────── */}
       <section id="studio" className="max-w-6xl mx-auto px-4 py-12 sm:py-20 overflow-x-hidden">
-        <div className="mb-10">
+        {/* Mobile Bottom Floating Preview */}
+        {(formData.recipient && formData.occasion && formData.tone) && (
+          <div className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl border-t border-rose-200/60 shadow-[0_-10px_40px_rgba(0,0,0,0.08)] px-4 py-3">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <Heart className="w-4 h-4 text-rose-500" />
+                <span className="text-sm font-semibold text-gray-800">Letter Ready</span>
+                <span className="text-[10px] bg-gradient-to-r from-rose-500 to-pink-500 text-white px-2 py-0.5 rounded-full font-medium">
+                  {mood.romance}% Romance Score
+                </span>
+              </div>
+              <button onClick={() => previewRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })}
+                className="px-4 py-2 bg-gradient-to-r from-rose-500 to-pink-500 text-white rounded-xl text-sm font-medium flex items-center gap-1.5 shadow-lg shadow-rose-500/20 active:scale-95 transition-all">
+                <Eye className="w-4 h-4" /> Preview
+              </button>
+            </div>
+          </div>
+        )}
+
+        <div className="mb-4">
           {/* Mobile Progress Bar */}
-          <div className="sm:hidden mb-6">
+          <div className="sm:hidden mb-4">
             <div className="flex justify-between text-xs text-gray-500 mb-2">
               <span>Step {step + 1} of {steps.length}</span>
               <span>{Math.round(((step + 1) / steps.length) * 100)}%</span>
@@ -696,7 +739,7 @@ export default function LoveLetterGenerator() {
                       i === step ? "bg-gradient-to-r from-rose-500 to-pink-500 text-white shadow-lg shadow-rose-500/20 scale-110" :
                       i < step ? "bg-rose-100 text-rose-600" : "bg-gray-100 text-gray-400"
                     }`}>
-                      {i < step ? <ArrowRight className="w-4 h-4" /> : i + 1}
+                      {i < step ? <Check className="w-4 h-4" /> : i + 1}
                     </div>
                     <span className={`text-xs hidden sm:block ${
                       i === step ? "text-rose-600 font-semibold" : i < step ? "text-rose-500" : "text-gray-400"
@@ -711,7 +754,7 @@ export default function LoveLetterGenerator() {
           </div>
         </div>
 
-        {/* Floating Preview Chip (Mobile) */}
+        {/* Floating Preview Chip (Mobile) - replaced by sticky footer */}
         {(formData.recipient && formData.occasion && formData.tone) && (
           <button onClick={() => previewRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })}
             className="lg:hidden fixed bottom-5 right-5 w-auto rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white px-4 py-2.5 shadow-xl shadow-rose-500/30 z-40 text-sm font-medium flex items-center gap-2 hover:shadow-2xl hover:scale-105 transition-all active:scale-95">
@@ -720,7 +763,7 @@ export default function LoveLetterGenerator() {
           </button>
         )}
 
-        <div className="grid lg:grid-cols-[0.9fr_1.3fr] gap-8">
+        <div className="grid lg:grid-cols-[1fr_1.6fr] gap-8">
           {/* LEFT: Form */}
           <div>
             <div className="bg-white/80 backdrop-blur-xl rounded-3xl border border-rose-200/40 p-6 sm:p-8 shadow-xl shadow-rose-900/5 transition-all">
@@ -732,14 +775,23 @@ export default function LoveLetterGenerator() {
                       <h2 className="text-2xl font-bold text-gray-900 font-playfair">Who is this for?</h2>
                       <p className="text-gray-400 text-sm mt-1">Select your recipient</p>
                     </div>
-                    {/* Popular recipients first */}
+                    {/* Popular recipients first with badges */}
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-3">
                       {recipientData.filter(r => ["girlfriend", "boyfriend", "wife", "husband", "soulmate", "crush"].includes(r.value)).map(r => (
                         <motion.button key={r.value} onClick={() => setFormData(p => ({ ...p, recipient: r.value }))}
-                          className={`min-w-0 p-3 sm:p-4 rounded-2xl border-2 text-center transition-all ${formData.recipient === r.value ? "border-rose-400 bg-rose-50 shadow-lg shadow-rose-200/20" : "border-gray-100 bg-white hover:border-rose-200 hover:bg-rose-50/30"}`}
+                          className={`min-w-0 p-3 sm:p-4 rounded-2xl border-2 text-center transition-all relative ${
+                            formData.recipient === r.value 
+                              ? "border-rose-400 bg-rose-50 shadow-lg shadow-rose-200/20" 
+                              : "border-gray-100 bg-white hover:border-rose-200 hover:bg-rose-50/30"
+                          }`}
                           whileHover={{ scale: 1.03, y: -2 }} whileTap={{ scale: 0.97 }}>
                           <div className="flex justify-center mb-1">{r.icon}</div>
                           <span className={`text-[10px] sm:text-xs font-medium ${formData.recipient === r.value ? "text-rose-600" : "text-gray-600"}`}>{r.label}</span>
+                          {r.badge && (
+                            <span className={`absolute -top-1.5 -right-1.5 text-[8px] font-semibold px-1.5 py-0.5 rounded-full ${r.badgeColor || "bg-rose-100 text-rose-600"}`}>
+                              {r.badge}
+                            </span>
+                          )}
                         </motion.button>
                       ))}
                     </div>
@@ -754,10 +806,19 @@ export default function LoveLetterGenerator() {
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-3 mt-3">
                           {recipientData.filter(r => !["girlfriend", "boyfriend", "wife", "husband", "soulmate", "crush"].includes(r.value)).map(r => (
                             <motion.button key={r.value} onClick={() => setFormData(p => ({ ...p, recipient: r.value }))}
-                              className={`p-3 sm:p-4 rounded-2xl border-2 text-center transition-all ${formData.recipient === r.value ? "border-rose-400 bg-rose-50 shadow-lg shadow-rose-200/20" : "border-gray-100 bg-white hover:border-rose-200 hover:bg-rose-50/30"}`}
+                              className={`p-3 sm:p-4 rounded-2xl border-2 text-center transition-all relative ${
+                                formData.recipient === r.value 
+                                  ? "border-rose-400 bg-rose-50 shadow-lg shadow-rose-200/20" 
+                                  : "border-gray-100 bg-white hover:border-rose-200 hover:bg-rose-50/30"
+                              }`}
                               whileHover={{ scale: 1.03, y: -2 }} whileTap={{ scale: 0.97 }}>
                               <div className="flex justify-center mb-1">{r.icon}</div>
                               <span className={`text-[10px] sm:text-xs font-medium ${formData.recipient === r.value ? "text-rose-600" : "text-gray-600"}`}>{r.label}</span>
+                              {r.badge && (
+                                <span className={`absolute -top-1.5 -right-1.5 text-[8px] font-semibold px-1.5 py-0.5 rounded-full ${r.badgeColor || "bg-rose-100 text-rose-600"}`}>
+                                  {r.badge}
+                                </span>
+                              )}
                             </motion.button>
                           ))}
                         </div>
@@ -1000,25 +1061,65 @@ export default function LoveLetterGenerator() {
           </div>
 
           {/* RIGHT: Live Preview */}
-          <div ref={previewRef}>
+          <div ref={previewRef} className="pb-20 lg:pb-0">
             <div className="bg-white/80 backdrop-blur-xl rounded-3xl border border-rose-200/40 p-6 sm:p-8 shadow-xl shadow-rose-900/5 min-h-[500px] sticky top-24">
-              <div className="flex items-center justify-between mb-4">
-                <h2 className="text-xl font-bold text-gray-900 font-playfair flex items-center gap-2">
-                  <ScrollText className="w-5 h-5 text-rose-500" /> Your Letter
-                </h2>
-                <div className="flex items-center gap-2">
-                  {(formData.recipient && formData.occasion && formData.tone) && (
-                    <span className="text-[10px] text-rose-500 font-medium bg-rose-50 px-2 py-1 rounded-full inline-flex items-center gap-1">
-                      <Eye className="w-3 h-3" /> Live Preview
-                    </span>
-                  )}
+              {/* LOVEVERSE SIGNATURE Badge */}
+              <div className="flex justify-center mb-6">
+                <div className="bg-gradient-to-r from-amber-50 via-white to-amber-50 border border-amber-200/60 rounded-2xl px-6 py-2.5 shadow-sm inline-flex items-center gap-3">
+                  <div className="w-8 h-8 bg-gradient-to-br from-amber-500 to-rose-500 rounded-full flex items-center justify-center">
+                    <Sparkles className="w-4 h-4 text-white" />
+                  </div>
+                  <div>
+                    <div className="text-[10px] font-bold tracking-[0.3em] uppercase text-amber-700">LoveVerse Signature</div>
+                    <div className="text-[9px] text-amber-500/70 font-medium tracking-wider">Crafted with AI · Inspired by Real Romance</div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Glass AI Header */}
+              <div className="mb-5 rounded-2xl bg-gradient-to-r from-amber-50/80 via-rose-50/60 to-pink-50/80 border border-amber-200/40 p-4">
+                <div className="flex items-center justify-between mb-2">
+                  <div className="flex items-center gap-2">
+                    <div className="w-7 h-7 bg-gradient-to-br from-amber-500 to-rose-500 rounded-lg flex items-center justify-center">
+                      <Sparkles className="w-4 h-4 text-white" />
+                    </div>
+                    <div>
+                      <div className="text-xs font-bold text-gray-800">✨ AI Love Letter Preview</div>
+                    </div>
+                  </div>
                   {letter && (
-                    <button onClick={() => setReadingMode(true)}
-                      className="text-[10px] text-amber-600 font-medium bg-amber-50 px-2 py-1 rounded-full inline-flex items-center gap-1 hover:bg-amber-100 transition-colors">
-                      <Eye className="w-3 h-3" /> Reading Mode
-                    </button>
+                    <div className="flex gap-1">
+                      <button
+                        onClick={() => setPreviewTab("preview")}
+                        className={`px-3 py-1 text-[10px] font-medium rounded-lg transition-all ${
+                          previewTab === "preview" 
+                            ? "bg-white text-rose-600 shadow-sm border border-rose-200" 
+                            : "text-gray-500 hover:text-gray-700"
+                        }`}>
+                        Live Preview
+                      </button>
+                      <button
+                        onClick={() => { setPreviewTab("reading"); setReadingMode(true); }}
+                        className={`px-3 py-1 text-[10px] font-medium rounded-lg transition-all ${
+                          previewTab === "reading" 
+                            ? "bg-white text-amber-600 shadow-sm border border-amber-200" 
+                            : "text-gray-500 hover:text-gray-700"
+                        }`}>
+                        Reading Mode
+                      </button>
+                    </div>
                   )}
                 </div>
+                {(formData.recipient && formData.occasion && formData.tone) && !letter && (
+                  <div className="flex items-center gap-3 mt-1">
+                    {generationStepsAI.map((item, i) => (
+                      <div key={i} className="flex items-center gap-1">
+                        <Check className="w-3 h-3 text-green-500" />
+                        <span className="text-[10px] text-green-700 font-medium">{item.label}</span>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
 
               {isGenerating ? (
@@ -1028,6 +1129,28 @@ export default function LoveLetterGenerator() {
                   </div>
                   <h3 className="text-xl font-bold text-gray-900 font-playfair mb-4">AI Writing Live</h3>
                   <p className="text-gray-600 text-sm mb-6">LoveVerse AI is crafting your letter...</p>
+                  
+                  {/* Generation Progress */}
+                  <div className="w-full max-w-md space-y-2 mb-6">
+                    <div className="flex gap-1.5 justify-center">
+                      {[...Array(8)].map((_, i) => (
+                        <motion.div
+                          key={i}
+                          className="w-6 h-8 rounded-md bg-gradient-to-b from-amber-500 to-rose-500"
+                          animate={{
+                            opacity: [0.3, 1, 0.3],
+                            scale: [0.9, 1.1, 0.9],
+                          }}
+                          transition={{
+                            duration: 1.5,
+                            repeat: Infinity,
+                            delay: i * 0.12,
+                          }}
+                        />
+                      ))}
+                    </div>
+                    <p className="text-[10px] text-gray-400 font-medium mt-2">Generating your personalized letter</p>
+                  </div>
                   
                   {/* Generation Steps */}
                   <div className="w-full max-w-md space-y-3">
@@ -1051,22 +1174,60 @@ export default function LoveLetterGenerator() {
                     })}
                   </div>
                 </div>
-              ) : letter ? (
+              ) : letter && previewTab === "reading" ? (
                 <div>
-                  {/* Inspiration interlinks */}
-                  <div className="mb-4 p-3 bg-gradient-to-r from-amber-50/80 via-rose-50/60 to-pink-50/80 rounded-xl border border-amber-200/40">
-                    <p className="text-[10px] font-semibold text-gray-500 uppercase tracking-wider mb-2 flex items-center gap-1">
-                      <Lightbulb className="w-3 h-3" /> Looking for more inspiration?
-                    </p>
-                    <div className="flex flex-wrap gap-2">
-                      <Link href="/love-letters" className="text-[11px] text-rose-600 hover:text-rose-700 font-medium bg-white/80 px-2.5 py-1 rounded-lg border border-rose-200/40 transition-colors">Love Letter Examples</Link>
-                      <Link href="/date-ideas" className="text-[11px] text-rose-600 hover:text-rose-700 font-medium bg-white/80 px-2.5 py-1 rounded-lg border border-rose-200/40 transition-colors">Romantic Date Ideas</Link>
-                      <Link href="/proposal-ideas" className="text-[11px] text-rose-600 hover:text-rose-700 font-medium bg-white/80 px-2.5 py-1 rounded-lg border border-rose-200/40 transition-colors">Proposal Ideas</Link>
-                      <Link href="/love-stories" className="text-[11px] text-rose-600 hover:text-rose-700 font-medium bg-white/80 px-2.5 py-1 rounded-lg border border-rose-200/40 transition-colors">Real Love Stories</Link>
+                  {/* Reading Mode - Clean, distraction-free */}
+                  <div className={`rounded-2xl border-[3px] border-double bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3] p-6 sm:p-8 shadow-[0_30px_100px_rgba(0,0,0,0.08)] mb-5 relative overflow-hidden before:absolute before:inset-0 before:bg-[radial-gradient(ellipse_at_top,rgba(201,169,110,0.05)_0%,transparent_50%)]`}>
+                    <div className="absolute inset-0 opacity-[0.02] pointer-events-none" style={{
+                      backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23C9A96E' fill-opacity='0.3'/%3E%3C/svg%3E")`,
+                      backgroundSize: "120px 120px",
+                    }} />
+                    <div className="absolute top-0 left-0 w-full h-[3px] bg-gradient-to-r from-transparent via-[#C9A96E]/50 to-transparent" />
+                    <div className="absolute bottom-0 left-0 w-full h-[3px] bg-gradient-to-r from-transparent via-[#C9A96E]/50 to-transparent" />
+                    <div className="flex justify-center mb-4 relative z-10">
+                      <div className={`w-12 h-12 bg-gradient-to-br ${stationery.seal} rounded-full border-2 border-white/50 shadow-md flex items-center justify-center`}>
+                        <Heart className="w-5 h-5 text-white" />
+                      </div>
+                    </div>
+                    <div className={`whitespace-pre-line text-sm sm:text-base leading-relaxed ${stationery.text} font-[Georgia,serif] relative z-10`}>
+                      {displayedText}
+                    </div>
+                    <div className="mt-6 pt-4 border-t border-rose-200/50 relative z-10">
+                      <p className={`text-sm italic ${stationery.accent}`} style={{ fontFamily: "'Brush Script MT', 'Great Vibes', cursive" }}>
+                        ~ {formData.yourName || (formData.partnerName ? `Yours, ${formData.partnerName}` : "Your Love")}
+                      </p>
+                    </div>
+                    <div className="absolute top-4 right-5 text-[10px] text-[#C9A96E]/50 tracking-[0.25em] uppercase font-semibold">
+                      LoveVerse Signature
+                    </div>
+                    <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                      <div className="text-center opacity-[0.03]">
+                        <div className="text-6xl font-bold text-[#C9A96E]">LV</div>
+                        <div className="text-xs tracking-[0.3em] uppercase font-semibold text-[#C9A96E]">LoveVerse</div>
+                      </div>
                     </div>
                   </div>
 
-                  <div className={`rounded-2xl border-[3px] border-double bg-[#FFFDF7] p-6 sm:p-8 shadow-[0_40px_120px_rgba(0,0,0,0.12)] mb-5 relative overflow-hidden rotate-[0.4deg]`}>
+                  <div className="flex justify-center">
+                    <button
+                      onClick={() => setPreviewTab("preview")}
+                      className="px-4 py-2 bg-gradient-to-r from-rose-500 to-pink-500 text-white rounded-xl text-xs font-medium shadow-md hover:shadow-lg transition-all inline-flex items-center gap-1.5">
+                      <Eye className="w-3.5 h-3.5" /> Back to Preview
+                    </button>
+                  </div>
+                </div>
+              ) : letter ? (
+                <div>
+                  {/* Inspiration pills instead of crowded header */}
+                  <div className="mb-4 flex flex-wrap gap-1.5">
+                    <Link href="/love-letters" className="px-2.5 py-1 text-[10px] font-medium bg-rose-50 text-rose-600 rounded-full border border-rose-200/40 hover:bg-rose-100 transition-colors">💌 Love Examples</Link>
+                    <Link href="/date-ideas" className="px-2.5 py-1 text-[10px] font-medium bg-rose-50 text-rose-600 rounded-full border border-rose-200/40 hover:bg-rose-100 transition-colors">🌸 Date Ideas</Link>
+                    <Link href="/proposal-ideas" className="px-2.5 py-1 text-[10px] font-medium bg-rose-50 text-rose-600 rounded-full border border-rose-200/40 hover:bg-rose-100 transition-colors">💍 Proposals</Link>
+                    <Link href="/love-stories" className="px-2.5 py-1 text-[10px] font-medium bg-rose-50 text-rose-600 rounded-full border border-rose-200/40 hover:bg-rose-100 transition-colors">📖 Love Stories</Link>
+                  </div>
+
+                  {/* Luxury Paper */}
+                  <div className={`rounded-2xl border-[3px] border-double bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3] p-6 sm:p-8 shadow-[0_30px_100px_rgba(0,0,0,0.08)] mb-5 relative overflow-hidden before:absolute before:inset-0 before:bg-[radial-gradient(ellipse_at_top,rgba(201,169,110,0.05)_0%,transparent_50%)]`}>
                     <div className="absolute inset-0 opacity-[0.02] pointer-events-none" style={{
                       backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23C9A96E' fill-opacity='0.3'/%3E%3C/svg%3E")`,
                       backgroundSize: "120px 120px",
@@ -1099,52 +1260,38 @@ export default function LoveLetterGenerator() {
                     </div>
                   </div>
 
+                  {/* Luxury Metrics Cards */}
                   {shareInfo && (
-                    <div className="mb-5 p-5 bg-gradient-to-br from-amber-50/50 via-rose-50/30 to-pink-50/50 rounded-2xl border border-amber-200/40">
-                      <div className="flex items-center justify-between mb-4">
-                        <h3 className="text-sm font-semibold text-gray-700">Emotion Insights</h3>
-                        <span className="text-[10px] text-amber-700 bg-amber-100 px-2 py-1 rounded-full font-medium">
-                          Estimated Impact: {mood.impact}
-                        </span>
+                    <div className="mb-5">
+                      <div className="grid grid-cols-3 gap-2">
+                        <div className="p-3 bg-gradient-to-br from-rose-50 to-white rounded-2xl border border-rose-200/40 shadow-sm">
+                          <Heart className="w-4 h-4 text-rose-500 mb-1" />
+                          <div className="text-[10px] font-semibold text-gray-500">Romance</div>
+                          <div className={`text-sm font-bold ${getScoreColor(mood.romance)}`}>{getScoreLabel(mood.romance)}</div>
+                          <div className="text-[10px] text-gray-400">{mood.romance}%</div>
+                        </div>
+                        <div className="p-3 bg-gradient-to-br from-purple-50 to-white rounded-2xl border border-purple-200/40 shadow-sm">
+                          <Sparkles className="w-4 h-4 text-purple-500 mb-1" />
+                          <div className="text-[10px] font-semibold text-gray-500">Emotional Depth</div>
+                          <div className={`text-sm font-bold ${getScoreColor(mood.emotion)}`}>{getScoreLabel(mood.emotion)}</div>
+                          <div className="text-[10px] text-gray-400">{mood.emotion}%</div>
+                        </div>
+                        <div className="p-3 bg-gradient-to-br from-amber-50 to-white rounded-2xl border border-amber-200/40 shadow-sm">
+                          <Gem className="w-4 h-4 text-amber-500 mb-1" />
+                          <div className="text-[10px] font-semibold text-gray-500">Personalization</div>
+                          <div className={`text-sm font-bold ${getScoreColor(mood.personalization)}`}>{getScoreLabel(mood.personalization)}</div>
+                          <div className="text-[10px] text-gray-400">{mood.personalization}%</div>
+                        </div>
                       </div>
-                      <div className="space-y-3">
-                        <div>
-                          <div className="flex items-center justify-between mb-1">
-                            <span className="text-xs text-gray-600 flex items-center gap-1">
-                              <Heart className="w-3.5 h-3.5 text-rose-500" /> Romance Score
-                            </span>
-                            <span className="text-sm font-bold text-rose-600">{mood.romance}%</span>
-                          </div>
-                          <div className="w-full h-2 bg-rose-100 rounded-full overflow-hidden">
-                            <div className="h-full bg-gradient-to-r from-rose-400 to-pink-500 rounded-full" style={{ width: `${mood.romance}%` }} />
-                          </div>
-                        </div>
-                        <div>
-                          <div className="flex items-center justify-between mb-1">
-                            <span className="text-xs text-gray-600 flex items-center gap-1">
-                              <Sparkles className="w-3.5 h-3.5 text-purple-500" /> Emotional Depth
-                            </span>
-                            <span className="text-sm font-bold text-purple-600">{mood.emotion}%</span>
-                          </div>
-                          <div className="w-full h-2 bg-purple-100 rounded-full overflow-hidden">
-                            <div className="h-full bg-gradient-to-r from-purple-400 to-indigo-500 rounded-full" style={{ width: `${mood.emotion}%` }} />
-                          </div>
-                        </div>
-                        <div>
-                          <div className="flex items-center justify-between mb-1">
-                            <span className="text-xs text-gray-600 flex items-center gap-1">
-                              <Mail className="w-3.5 h-3.5 text-amber-500" /> Personalization
-                            </span>
-                            <span className="text-sm font-bold text-amber-600">{mood.personalization}%</span>
-                          </div>
-                          <div className="w-full h-2 bg-amber-100 rounded-full overflow-hidden">
-                            <div className="h-full bg-gradient-to-r from-amber-400 to-orange-500 rounded-full" style={{ width: `${mood.personalization}%` }} />
-                          </div>
-                        </div>
+                      <div className="mt-2 text-center">
+                        <span className="text-[9px] text-amber-600 font-medium bg-amber-50 px-2 py-0.5 rounded-full">
+                          Impact: {mood.impact}
+                        </span>
                       </div>
                     </div>
                   )}
 
+                  {/* AI Enhancements */}
                   <div className="mb-5">
                     <h3 className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1">
                       <Sparkles className="w-3.5 h-3.5 text-amber-500" /> AI Enhancements
@@ -1190,7 +1337,7 @@ export default function LoveLetterGenerator() {
                         className="py-3 px-4 rounded-2xl text-xs font-medium transition-all bg-gradient-to-r from-amber-500 to-rose-500 text-white hover:from-amber-600 hover:to-rose-600 flex items-center justify-center gap-1.5 shadow-md">
                         <Heart className="w-3.5 h-3.5" /> Save Letter
                       </button>
-                      <button onClick={() => setReadingMode(true)}
+                      <button onClick={() => { setPreviewTab("reading"); setReadingMode(true); }}
                         className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-amber-300 text-amber-700 hover:bg-amber-50 flex items-center justify-center gap-1.5">
                         <Eye className="w-3.5 h-3.5" /> Reading Mode
                       </button>
@@ -1201,7 +1348,7 @@ export default function LoveLetterGenerator() {
                 <div className="flex flex-col items-center justify-center min-h-[400px] text-center">
                   {(formData.recipient && formData.occasion && formData.tone) ? (
                     <div className="w-full">
-                      <div className={`rounded-2xl border-2 ${stationery.border} ${stationery.bg} p-6 shadow-inner mb-4 relative overflow-hidden`}>
+                      <div className={`rounded-2xl border-2 ${stationery.border} bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3] p-6 shadow-inner mb-4 relative overflow-hidden`}>
                         <div className="absolute inset-0 opacity-[0.02] pointer-events-none" style={{
                           backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23e11d48' fill-opacity='0.2'/%3E%3C/svg%3E")`,
                           backgroundSize: "120px 120px",
