@@ -21,6 +21,10 @@ const IMAGES = [
   { filename: 'about-og.jpg', title: 'About LoveVerse', subtitle: 'Every Love Story Deserves to Be Remembered', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u2726' },
   { filename: 'contact-og.jpg', title: 'Contact LoveVerse', subtitle: "We'd Love to Hear From You", colors: ['#0B0D2B','#14102E','#1A0A2E'], icon: '\u2709' },
 
+  // === Love Letter Generator ===
+  { filename: 'love-letter-generator.jpg', title: 'AI Love Letter Generator', subtitle: 'Create Beautiful Romantic Letters Instantly', colors: ['#0B0D2B','#1A0A2E','#2D0842'], icon: '\u270D' },
+  { filename: 'love-letters.jpg', title: 'Love Letters', subtitle: 'Hand-Crafted Examples for Every Relationship', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2665' },
+
   // === Love Tools ===
   { filename: 'love-calculator.jpg', title: 'Love Calculator', subtitle: 'Discover Your Love Compatibility Score', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2665' },
   { filename: 'zodiac-compatibility.jpg', title: 'Zodiac Compatibility', subtitle: 'Find Your Perfect Astrological Match', colors: ['#0B0D2B','#0F142E','#201A3A'], icon: '\u2661' },

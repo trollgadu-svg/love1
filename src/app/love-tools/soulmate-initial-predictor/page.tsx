@@ -193,7 +193,7 @@ const GlassCard = ({ children, className = "" }: { children: ReactNode; classNam
 );
 
 const CosmicBadge = ({ children }: { children: ReactNode }) => (
-  <div className="inline-flex items-center gap-2 rounded-full border px-4 py-2 backdrop-blur-xl mb-6 md:mb-8" style={{ borderColor: "rgba(212,175,55,0.2)", background: "rgba(255,255,255,0.05)" }}>
+  <div className="inline-flex items-center gap-2 rounded-full border px-4 py-2 backdrop-blur-xl mb-4 md:mb-6" style={{ borderColor: "rgba(212,175,55,0.2)", background: "rgba(255,255,255,0.05)" }}>
     <Sparkles className="w-3 h-3 md:w-4 md:h-4" style={{ color: "#D4AF37" }} />
     <span className="text-[10px] uppercase tracking-[0.4em] md:text-xs font-medium" style={{ color: "rgba(212,175,55,0.8)" }}>
       {children}
@@ -202,7 +202,7 @@ const CosmicBadge = ({ children }: { children: ReactNode }) => (
 );
 
 const SectionTitle = ({ children, gradient = "from-[#D4AF37] via-[#FF4D8D] to-[#A855F7]" }: { children: ReactNode; gradient?: string }) => (
-  <h2 className="text-2xl md:text-4xl lg:text-5xl font-black tracking-tight text-center mb-8 md:mb-12">
+  <h2 className="text-2xl md:text-4xl lg:text-5xl font-black tracking-tight text-center mb-6 md:mb-10">
     <span className={`bg-gradient-to-r ${gradient} bg-clip-text text-transparent`}>{children}</span>
   </h2>
 );
@@ -393,14 +393,14 @@ export default function SoulmateInitialPredictorPage() {
         </div>
 
         {/* ========== HERO SECTION ========== */}
-        <section className="relative px-4 sm:px-6 lg:px-10 min-h-screen flex items-center" style={{ paddingTop: "120px" }}>
+        <section className="relative px-4 sm:px-6 lg:px-10 min-h-[90vh] sm:min-h-screen flex items-center" style={{ paddingTop: "80px" }}>
           <div className="max-w-7xl mx-auto w-full">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-16 items-center">
               {/* LEFT */}
               <div className="text-center lg:text-left">
                 <CosmicBadge>LoveVerse Destiny Experience</CosmicBadge>
 
-                <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-[100px] font-black tracking-[-0.04em] leading-[0.9] mb-4 sm:mb-6">
+                <h1 className="text-[2.5rem] sm:text-5xl md:text-7xl lg:text-8xl xl:text-[100px] font-black tracking-[-0.04em] leading-[0.9] mb-3 sm:mb-4">
                   <span className="text-white">Soulmate Initial</span>
                   <br />
                   <span className="bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
@@ -408,10 +408,10 @@ export default function SoulmateInitialPredictorPage() {
                   </span>
                 </h1>
 
-                <p className="text-sm sm:text-lg md:text-xl text-white/60 leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium mb-4">
+                <p className="text-sm sm:text-lg md:text-xl text-white/60 leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium mb-2 sm:mb-3">
                   Discover the predicted first initial of your future soulmate and unlock a personalized romantic destiny reading.
                 </p>
-                <p className="text-xs sm:text-sm text-white/40 leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium mb-8">
+                <p className="text-xs sm:text-sm text-white/40 leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium mb-6 sm:mb-8">
                   Enter your details and begin a beautifully crafted journey into love, compatibility and future relationship possibilities.
                 </p>
 
@@ -419,7 +419,7 @@ export default function SoulmateInitialPredictorPage() {
                   onClick={() => {
                     document.getElementById("inputs-section")?.scrollIntoView({ behavior: "smooth" });
                   }}
-                  className="group inline-flex items-center gap-3 px-8 py-4 rounded-full text-sm font-bold uppercase tracking-[0.15em] transition-all duration-500 hover:scale-105 shadow-[0_0_40px_rgba(212,175,55,0.3)]"
+                  className="group inline-flex items-center gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-full text-xs sm:text-sm font-bold uppercase tracking-[0.15em] transition-all duration-500 hover:scale-105 shadow-[0_0_40px_rgba(212,175,55,0.3)]"
                   style={{
                     background: "linear-gradient(135deg, #D4AF37, #A855F7)",
                     color: "#000",
@@ -431,7 +431,7 @@ export default function SoulmateInitialPredictorPage() {
                 </button>
 
                 {/* Trust indicators */}
-                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 sm:gap-6 mt-8 text-white/40 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
+                <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-6 mt-6 sm:mt-8 text-white/40 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
                   <span className="inline-flex items-center gap-1.5 sm:gap-2">
                     <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" style={{ color: "#D4AF37" }} />
                     Free to Use
@@ -476,30 +476,30 @@ export default function SoulmateInitialPredictorPage() {
             </div>
 
             {/* Scroll indicator */}
-            <div className="flex flex-col items-center mt-12 animate-bounce">
-              <div className="w-[1px] h-10" style={{ background: "linear-gradient(to bottom, rgba(212,175,55,0.4), transparent)" }} />
+            <div className="flex flex-col items-center mt-8 sm:mt-12 animate-bounce">
+              <div className="w-[1px] h-8 sm:h-10" style={{ background: "linear-gradient(to bottom, rgba(212,175,55,0.4), transparent)" }} />
             </div>
           </div>
         </section>
 
         {/* ========== INPUTS SECTION ========== */}
-        <section id="inputs-section" className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20 scroll-mt-24">
+        <section id="inputs-section" className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20 scroll-mt-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-6 sm:p-10 md:p-14">
-              <div className="text-center mb-8 sm:mb-10">
+            <GlassCard className="p-5 sm:p-10 md:p-14">
+              <div className="text-center mb-6 sm:mb-10">
                 <CosmicBadge>Destiny Input Experience</CosmicBadge>
-                <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight mt-4">
+                <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight mt-3 sm:mt-4">
                   <span className="bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
                     Enter Your Details
                   </span>
                 </h2>
-                <p className="text-white/40 text-sm mt-2">Each answer shapes your unique destiny prediction</p>
+                <p className="text-white/40 text-xs sm:text-sm mt-1 sm:mt-2">Each answer shapes your unique destiny prediction</p>
               </div>
 
-              <div className="space-y-5 sm:space-y-6">
+              <div className="space-y-4 sm:space-y-6">
                 {/* Input 1: Name */}
                 <div>
-                  <label className="block text-white/50 text-xs font-bold uppercase tracking-wider mb-2">
+                  <label className="block text-white/50 text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
                     <User className="w-3.5 h-3.5 inline mr-1.5" style={{ color: "#D4AF37" }} />
                     Your First Name
                   </label>
@@ -508,7 +508,7 @@ export default function SoulmateInitialPredictorPage() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Enter your first name"
-                    className="w-full px-5 h-[52px] rounded-2xl text-white text-sm sm:text-base font-medium placeholder:text-white/20 focus:outline-none transition-all duration-300"
+                    className="w-full px-4 sm:px-5 h-[48px] sm:h-[52px] rounded-2xl text-white text-sm sm:text-base font-medium placeholder:text-white/20 focus:outline-none transition-all duration-300"
                     style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)", color: "#fff" }}
                     onFocus={(e) => { e.target.style.borderColor = "rgba(212,175,55,0.4)"; e.target.style.background = "rgba(255,255,255,0.06)"; }}
                     onBlur={(e) => { e.target.style.borderColor = "rgba(255,255,255,0.08)"; e.target.style.background = "rgba(255,255,255,0.04)"; }}
@@ -517,7 +517,7 @@ export default function SoulmateInitialPredictorPage() {
 
                 {/* Input 2: Birth Date */}
                 <div>
-                  <label className="block text-white/50 text-xs font-bold uppercase tracking-wider mb-2">
+                  <label className="block text-white/50 text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
                     <CalendarDays className="w-3.5 h-3.5 inline mr-1.5" style={{ color: "#A855F7" }} />
                     Birth Date
                   </label>
@@ -525,7 +525,7 @@ export default function SoulmateInitialPredictorPage() {
                     type="date"
                     value={birthDate}
                     onChange={(e) => setBirthDate(e.target.value)}
-                    className="w-full px-5 h-[52px] rounded-2xl text-white text-sm sm:text-base font-medium focus:outline-none transition-all duration-300"
+                    className="w-full px-4 sm:px-5 h-[48px] sm:h-[52px] rounded-2xl text-white text-sm sm:text-base font-medium focus:outline-none transition-all duration-300"
                     style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)", color: "#fff", colorScheme: "dark" }}
                     onFocus={(e) => { e.target.style.borderColor = "rgba(212,175,55,0.4)"; e.target.style.background = "rgba(255,255,255,0.06)"; }}
                     onBlur={(e) => { e.target.style.borderColor = "rgba(255,255,255,0.08)"; e.target.style.background = "rgba(255,255,255,0.04)"; }}
@@ -534,7 +534,7 @@ export default function SoulmateInitialPredictorPage() {
 
                 {/* Input 3: Relationship Status */}
                 <div>
-                  <label className="block text-white/50 text-xs font-bold uppercase tracking-wider mb-2">
+                  <label className="block text-white/50 text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
                     <Heart className="w-3.5 h-3.5 inline mr-1.5" style={{ color: "#FF4D8D" }} />
                     Relationship Status
                   </label>
@@ -543,7 +543,7 @@ export default function SoulmateInitialPredictorPage() {
                       <button
                         key={s}
                         onClick={() => setStatus(s)}
-                        className="px-3 py-3 rounded-2xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-300"
+                        className="px-2 sm:px-3 py-2.5 sm:py-3 rounded-2xl text-[10px] sm:text-sm font-bold uppercase tracking-wider transition-all duration-300"
                         style={{
                           background: status === s ? "rgba(212,175,55,0.15)" : "rgba(255,255,255,0.04)",
                           border: `1px solid ${status === s ? "rgba(212,175,55,0.4)" : "rgba(255,255,255,0.08)"}`,
@@ -558,7 +558,7 @@ export default function SoulmateInitialPredictorPage() {
 
                 {/* Input 4: Relationship Value */}
                 <div>
-                  <label className="block text-white/50 text-xs font-bold uppercase tracking-wider mb-2">
+                  <label className="block text-white/50 text-xs font-bold uppercase tracking-wider mb-1.5 sm:mb-2">
                     <Star className="w-3.5 h-3.5 inline mr-1.5" style={{ color: "#D4AF37" }} />
                     Biggest Relationship Value
                   </label>
@@ -567,7 +567,7 @@ export default function SoulmateInitialPredictorPage() {
                       <button
                         key={v}
                         onClick={() => setValue(v)}
-                        className="px-3 py-3 rounded-2xl text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-300"
+                        className="px-2 sm:px-3 py-2.5 sm:py-3 rounded-2xl text-[10px] sm:text-sm font-bold uppercase tracking-wider transition-all duration-300"
                         style={{
                           background: value === v ? "rgba(168,85,247,0.15)" : "rgba(255,255,255,0.04)",
                           border: `1px solid ${value === v ? "rgba(168,85,247,0.4)" : "rgba(255,255,255,0.08)"}`,
@@ -584,14 +584,14 @@ export default function SoulmateInitialPredictorPage() {
                 <button
                   onClick={handleBeginJourney}
                   disabled={!name.trim() || !birthDate || !status || !value}
-                  className="w-full inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full font-black tracking-[0.08em] uppercase text-sm transition-all duration-500 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:scale-100 mt-4"
+                  className="w-full inline-flex items-center justify-center gap-3 px-6 sm:px-8 h-[50px] sm:h-[56px] rounded-full font-black tracking-[0.08em] uppercase text-xs sm:text-sm transition-all duration-500 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:scale-100 mt-3 sm:mt-4"
                   style={{
                     background: "linear-gradient(135deg, #D4AF37, #A855F7)",
                     color: "#000",
                     boxShadow: "0 10px 30px rgba(212,175,55,0.25)",
                   }}
                 >
-                  <Sparkles className="w-5 h-5" />
+                  <Sparkles className="w-4 h-4 sm:w-5 sm:h-5" />
                   Begin Prediction Journey
                 </button>
               </div>
@@ -603,17 +603,17 @@ export default function SoulmateInitialPredictorPage() {
         {step === "loading" && (
           <section className="relative px-4 sm:px-6 lg:px-10 pb-20">
             <div className="max-w-7xl mx-auto">
-              <GlassCard className="p-10 sm:p-16 text-center">
+              <GlassCard className="p-8 sm:p-16 text-center">
                 {/* Animated cosmic circle */}
-                <div className="relative w-32 h-32 sm:w-40 sm:h-40 mx-auto mb-8">
+                <div className="relative w-28 h-28 sm:w-40 sm:h-40 mx-auto mb-6 sm:mb-8">
                   <div className="absolute inset-0 rounded-full animate-ping opacity-20" style={{ background: "rgba(212,175,55,0.3)" }} />
                   <div className="absolute inset-0 rounded-full animate-spin border-4 border-t-transparent" style={{ borderColor: "rgba(212,175,55,0.3) rgba(168,85,247,0.3) rgba(255,77,141,0.3) transparent", animationDuration: "3s" }} />
                   <div className="absolute inset-4 rounded-full flex items-center justify-center" style={{ background: "rgba(255,255,255,0.03)" }}>
-                    <Moon className="w-10 h-10 sm:w-12 sm:h-12" style={{ color: "#D4AF37" }} />
+                    <Moon className="w-8 h-8 sm:w-12 sm:h-12" style={{ color: "#D4AF37" }} />
                   </div>
                 </div>
 
-                <div className="space-y-4">
+                <div className="space-y-3 sm:space-y-4">
                   {loadingPhases.map((phase, idx) => (
                     <div
                       key={idx}
@@ -624,7 +624,7 @@ export default function SoulmateInitialPredictorPage() {
                       }}
                     >
                       <div
-                        className="w-8 h-8 rounded-full flex items-center justify-center text-sm"
+                        className="w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center text-xs sm:text-sm shrink-0"
                         style={{
                           background: idx <= loadingPhase ? "linear-gradient(135deg, #D4AF37, #A855F7)" : "rgba(255,255,255,0.05)",
                           color: idx <= loadingPhase ? "#000" : "rgba(255,255,255,0.3)",
@@ -632,14 +632,14 @@ export default function SoulmateInitialPredictorPage() {
                       >
                         {idx < loadingPhase ? "✓" : idx === loadingPhase ? "⟡" : "○"}
                       </div>
-                      <span className="font-bold text-sm" style={{ color: idx === loadingPhase ? "#fff" : idx < loadingPhase ? "rgba(212,175,55,0.7)" : "rgba(255,255,255,0.3)" }}>
+                      <span className="font-bold text-xs sm:text-sm" style={{ color: idx === loadingPhase ? "#fff" : idx < loadingPhase ? "rgba(212,175,55,0.7)" : "rgba(255,255,255,0.3)" }}>
                         {phase}{idx === loadingPhase && <LoadingDots />}
                       </span>
                     </div>
                   ))}
                 </div>
 
-                <p className="mt-8 text-xs" style={{ color: "rgba(212,175,55,0.6)" }}>Calculating cosmic alignment...</p>
+                <p className="mt-6 sm:mt-8 text-xs" style={{ color: "rgba(212,175,55,0.6)" }}>Calculating cosmic alignment...</p>
               </GlassCard>
             </div>
           </section>
@@ -647,24 +647,24 @@ export default function SoulmateInitialPredictorPage() {
 
         {/* ========== RESULT SECTION ========== */}
         {step === "result" && predictedInitial && (
-          <section ref={resultRef} className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20 scroll-mt-24">
-            <div className="max-w-7xl mx-auto space-y-8">
+          <section ref={resultRef} className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20 scroll-mt-20">
+            <div className="max-w-7xl mx-auto space-y-6 sm:space-y-8">
               {/* MAIN RESULT CARD */}
-              <GlassCard className="p-8 sm:p-12 md:p-16 text-center">
+              <GlassCard className="p-6 sm:p-12 md:p-16 text-center">
                 <CosmicBadge>Your Destiny Revealed</CosmicBadge>
 
                 {/* Initial Reveal */}
-                <div className="my-8 sm:my-12">
-                  <p className="text-xs font-bold uppercase tracking-[0.3em] mb-4" style={{ color: "rgba(212,175,55,0.6)" }}>
+                <div className="my-6 sm:my-12">
+                  <p className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.3em] mb-3 sm:mb-4" style={{ color: "rgba(212,175,55,0.6)" }}>
                     Your Soulmate Initial
                   </p>
                   <div className="relative inline-block" style={{ filter: showInitial ? "none" : "blur(20px)" }}>
                     {showInitial ? (
-                      <p className="text-[120px] sm:text-[180px] md:text-[220px] font-black leading-none bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent animate-pulse" style={{ textShadow: "0 0 60px rgba(212,175,55,0.3)" }}>
+                      <p className="text-[80px] sm:text-[140px] md:text-[180px] lg:text-[220px] font-black leading-none bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent animate-pulse" style={{ textShadow: "0 0 60px rgba(212,175,55,0.3)" }}>
                         {predictedInitial}
                       </p>
                     ) : (
-                      <p className="text-[120px] sm:text-[180px] md:text-[220px] font-black leading-none text-white/10">
+                      <p className="text-[80px] sm:text-[140px] md:text-[180px] lg:text-[220px] font-black leading-none text-white/10">
                         ?
                       </p>
                     )}
@@ -672,10 +672,10 @@ export default function SoulmateInitialPredictorPage() {
 
                   {showInitial && (
                     <div className="animate-fadeIn">
-                      <p className="text-lg sm:text-xl mt-4 font-light italic" style={{ color: "rgba(212,175,55,0.8)" }}>
+                      <p className="text-base sm:text-xl mt-3 sm:mt-4 font-light italic" style={{ color: "rgba(212,175,55,0.8)" }}>
                         ✦ A mysterious connection awaits ✦
                       </p>
-                      <p className="text-sm sm:text-base mt-2 text-white/50">
+                      <p className="text-sm sm:text-base mt-1 sm:mt-2 text-white/50">
                         Your predicted soulmate initial is <strong style={{ color: "#D4AF37" }}>{predictedInitial}</strong>.
                       </p>
                     </div>
@@ -684,15 +684,15 @@ export default function SoulmateInitialPredictorPage() {
 
                 {/* Compatibility Score */}
                 {showInitial && (
-                  <div className="animate-fadeIn mt-8 pt-8 border-t" style={{ borderColor: "rgba(255,255,255,0.05)" }}>
-                    <div className="inline-flex items-center gap-3 px-6 py-4 rounded-2xl backdrop-blur-xl" style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(212,175,55,0.15)" }}>
+                  <div className="animate-fadeIn mt-6 sm:mt-8 pt-6 sm:pt-8 border-t" style={{ borderColor: "rgba(255,255,255,0.05)" }}>
+                    <div className="inline-flex items-center gap-3 px-4 sm:px-6 py-3 sm:py-4 rounded-2xl backdrop-blur-xl" style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(212,175,55,0.15)" }}>
                       <div className="text-center">
                         <div className="flex items-center justify-center">
-                          <span className="text-4xl sm:text-5xl font-black bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
+                          <span className="text-3xl sm:text-5xl font-black bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
                             {compatibilityScore}%
                           </span>
                         </div>
-                        <p className="text-xs font-bold uppercase tracking-wider mt-1" style={{ color: "rgba(212,175,55,0.6)" }}>
+                        <p className="text-[10px] sm:text-xs font-bold uppercase tracking-wider mt-1" style={{ color: "rgba(212,175,55,0.6)" }}>
                           Cosmic Match Potential
                         </p>
                       </div>
@@ -703,10 +703,10 @@ export default function SoulmateInitialPredictorPage() {
 
               {/* SOULMATE PERSONALITY READING */}
               {showInitial && personalityData && (
-                <GlassCard className="p-8 sm:p-12">
-                  <div className="text-center mb-8">
+                <GlassCard className="p-6 sm:p-12">
+                  <div className="text-center mb-6 sm:mb-8">
                     <CosmicBadge>Soulmate Personality Reading</CosmicBadge>
-                    <h3 className="text-2xl sm:text-3xl font-black mt-4">
+                    <h3 className="text-xl sm:text-3xl font-black mt-3 sm:mt-4">
                       <span className="bg-gradient-to-r from-[#D4AF37] to-[#A855F7] bg-clip-text text-transparent">
                         Initial {predictedInitial} — {personalityData.emoji}
                       </span>
@@ -714,14 +714,14 @@ export default function SoulmateInitialPredictorPage() {
                   </div>
 
                   <div className="max-w-7xl mx-auto">
-                    <p className="text-white/70 text-sm sm:text-base leading-relaxed text-center mb-6">
+                    <p className="text-white/70 text-sm sm:text-base leading-relaxed text-center mb-4 sm:mb-6">
                       {personalityData.personality}
                     </p>
-                    <div className="flex flex-wrap justify-center gap-3">
+                    <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
                       {personalityData.traits.map((trait, idx) => (
                         <span
                           key={idx}
-                          className="px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider"
+                          className="px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider"
                           style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.2)", color: "#D4AF37" }}
                         >
                           {trait}
@@ -729,9 +729,9 @@ export default function SoulmateInitialPredictorPage() {
                       ))}
                     </div>
 
-                    <div className="mt-8 p-6 rounded-2xl" style={{ background: "rgba(168,85,247,0.05)", border: "1px solid rgba(168,85,247,0.1)" }}>
-                      <p className="text-xs font-bold uppercase tracking-wider mb-2" style={{ color: "#A855F7" }}>Romantic Energy</p>
-                      <p className="text-white/60 text-sm leading-relaxed">
+                    <div className="mt-6 sm:mt-8 p-4 sm:p-6 rounded-2xl" style={{ background: "rgba(168,85,247,0.05)", border: "1px solid rgba(168,85,247,0.1)" }}>
+                      <p className="text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1 sm:mb-2" style={{ color: "#A855F7" }}>Romantic Energy</p>
+                      <p className="text-white/60 text-xs sm:text-sm leading-relaxed">
                         Your future relationship may be built on trust, communication and emotional security. The energy of {predictedInitial} brings depth and meaning to your love journey.
                       </p>
                     </div>
@@ -741,16 +741,16 @@ export default function SoulmateInitialPredictorPage() {
 
               {/* SOULMATE ARCHETYPE */}
               {showInitial && (
-                <GlassCard className="p-8 sm:p-12">
-                  <div className="text-center mb-8">
+                <GlassCard className="p-6 sm:p-12">
+                  <div className="text-center mb-6 sm:mb-8">
                     <CosmicBadge>Soulmate Archetype</CosmicBadge>
                   </div>
-                  <div className="max-w-md mx-auto p-8 rounded-3xl text-center" style={{ background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.15)" }}>
-                    <span className="text-4xl sm:text-5xl block mb-4">{archetype.emoji}</span>
-                    <h4 className="text-xl sm:text-2xl font-black mb-3" style={{ color: "#D4AF37" }}>{archetype.name}</h4>
+                  <div className="max-w-md mx-auto p-6 sm:p-8 rounded-3xl text-center" style={{ background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.15)" }}>
+                    <span className="text-3xl sm:text-5xl block mb-3 sm:mb-4">{archetype.emoji}</span>
+                    <h4 className="text-lg sm:text-2xl font-black mb-2 sm:mb-3" style={{ color: "#D4AF37" }}>{archetype.name}</h4>
                     <div className="flex flex-wrap justify-center gap-2">
                       {archetype.traits.map((t, idx) => (
-                        <span key={idx} className="px-3 py-1 rounded-full text-xs font-medium" style={{ background: "rgba(255,255,255,0.05)", color: "rgba(255,255,255,0.7)" }}>
+                        <span key={idx} className="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-xs font-medium" style={{ background: "rgba(255,255,255,0.05)", color: "rgba(255,255,255,0.7)" }}>
                           {t}
                         </span>
                       ))}
@@ -761,42 +761,42 @@ export default function SoulmateInitialPredictorPage() {
 
               {/* LOVE DESTINY TIMELINE */}
               {showInitial && (
-                <GlassCard className="p-8 sm:p-12">
-                  <div className="text-center mb-8">
+                <GlassCard className="p-6 sm:p-12">
+                  <div className="text-center mb-6 sm:mb-8">
                     <CosmicBadge>Love Destiny Timeline</CosmicBadge>
                   </div>
                   <div className="max-w-md mx-auto space-y-0">
                     {TIMELINE_EVENTS.map((event, idx) => (
-                      <div key={idx} className="flex items-start gap-4">
+                      <div key={idx} className="flex items-start gap-3 sm:gap-4">
                         <div className="flex flex-col items-center">
-                          <div className="w-10 h-10 rounded-full flex items-center justify-center text-lg shrink-0" style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.2)" }}>
+                          <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center text-base sm:text-lg shrink-0" style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.2)" }}>
                             {event.icon}
                           </div>
                           {idx < TIMELINE_EVENTS.length - 1 && (
-                            <div className="w-[1px] h-8" style={{ background: "linear-gradient(to bottom, rgba(212,175,55,0.3), rgba(168,85,247,0.3))" }} />
+                            <div className="w-[1px] h-6 sm:h-8" style={{ background: "linear-gradient(to bottom, rgba(212,175,55,0.3), rgba(168,85,247,0.3))" }} />
                           )}
                         </div>
-                        <div className="py-2">
+                        <div className="py-1 sm:py-2">
                           <p className="font-bold text-sm sm:text-base text-white/80">{event.time}</p>
                         </div>
                       </div>
                     ))}
                   </div>
-                  <p className="text-center text-xs mt-6 text-white/40 italic">* For entertainment purposes only</p>
+                  <p className="text-center text-[10px] sm:text-xs mt-4 sm:mt-6 text-white/40 italic">* For entertainment purposes only</p>
                 </GlassCard>
               )}
 
               {/* COSMIC COMPATIBILITY INSIGHTS */}
               {showInitial && (
-                <GlassCard className="p-8 sm:p-12">
-                  <div className="text-center mb-8">
+                <GlassCard className="p-6 sm:p-12">
+                  <div className="text-center mb-6 sm:mb-8">
                     <CosmicBadge>Cosmic Compatibility Insights</CosmicBadge>
                   </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                     {COSMIC_INSIGHTS.map((insight, idx) => (
-                      <div key={idx} className="p-5 rounded-2xl text-center" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}>
-                        <p className="text-xs font-bold uppercase tracking-wider mb-2 text-white/40">{insight.label}</p>
-                        <p className="font-black text-lg" style={{ color: insight.color }}>{insight.value}</p>
+                      <div key={idx} className="p-4 sm:p-5 rounded-2xl text-center" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}>
+                        <p className="text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1 sm:mb-2 text-white/40">{insight.label}</p>
+                        <p className="font-black text-base sm:text-lg" style={{ color: insight.color }}>{insight.value}</p>
                       </div>
                     ))}
                   </div>
@@ -805,15 +805,15 @@ export default function SoulmateInitialPredictorPage() {
 
               {/* SOULMATE TRAITS */}
               {showInitial && (
-                <GlassCard className="p-8 sm:p-12">
-                  <div className="text-center mb-8">
+                <GlassCard className="p-6 sm:p-12">
+                  <div className="text-center mb-6 sm:mb-8">
                     <CosmicBadge>Soulmate Traits</CosmicBadge>
                   </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
                     {TRAITS.map((trait, idx) => (
-                      <div key={idx} className="p-4 rounded-2xl" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}>
-                        <p className="font-bold text-sm mb-1" style={{ color: "#D4AF37" }}>{trait.name}</p>
-                        <p className="text-xs text-white/50">{trait.desc}</p>
+                      <div key={idx} className="p-3 sm:p-4 rounded-2xl" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}>
+                        <p className="font-bold text-xs sm:text-sm mb-0.5 sm:mb-1" style={{ color: "#D4AF37" }}>{trait.name}</p>
+                        <p className="text-[10px] sm:text-xs text-white/50">{trait.desc}</p>
                       </div>
                     ))}
                   </div>
@@ -822,10 +822,10 @@ export default function SoulmateInitialPredictorPage() {
 
               {/* MYSTICAL DESTINY MESSAGE */}
               {showInitial && (
-                <GlassCard className="p-8 sm:p-12 text-center">
+                <GlassCard className="p-6 sm:p-12 text-center">
                   <CosmicBadge>Mystical Destiny Message</CosmicBadge>
-                  <div className="max-w-xl mx-auto mt-6 p-8 rounded-3xl" style={{ background: "rgba(212,175,55,0.04)", border: "1px solid rgba(212,175,55,0.1)" }}>
-                    <Quote className="w-8 h-8 mx-auto mb-4" style={{ color: "rgba(212,175,55,0.3)" }} />
+                  <div className="max-w-xl mx-auto mt-4 sm:mt-6 p-5 sm:p-8 rounded-3xl" style={{ background: "rgba(212,175,55,0.04)", border: "1px solid rgba(212,175,55,0.1)" }}>
+                    <Quote className="w-6 h-6 sm:w-8 sm:h-8 mx-auto mb-3 sm:mb-4" style={{ color: "rgba(212,175,55,0.3)" }} />
                     <p className="text-white/70 text-sm sm:text-base leading-relaxed italic">
                       {personalMessage}
                     </p>
@@ -835,43 +835,43 @@ export default function SoulmateInitialPredictorPage() {
 
               {/* SHARE SECTION */}
               {showInitial && (
-                <GlassCard className="p-8 sm:p-12 text-center">
+                <GlassCard className="p-6 sm:p-12 text-center">
                   <CosmicBadge>Share Your Result</CosmicBadge>
-                  <p className="text-white/50 text-sm mt-2 mb-6">
+                  <p className="text-white/50 text-xs sm:text-sm mt-1 sm:mt-2 mb-4 sm:mb-6">
                     My predicted soulmate initial is {predictedInitial} ✨
                   </p>
 
-                  <div className="flex flex-wrap items-center justify-center gap-3">
-                    <button onClick={() => handleShare("whatsapp")} className="inline-flex items-center justify-center gap-2 px-5 h-[44px] rounded-full font-bold text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(37,211,102,0.15)", border: "1px solid rgba(37,211,102,0.3)", color: "#25D366" }}>
-                      <Send className="w-4 h-4" />
+                  <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+                    <button onClick={() => handleShare("whatsapp")} className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 h-[38px] sm:h-[44px] rounded-full font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(37,211,102,0.15)", border: "1px solid rgba(37,211,102,0.3)", color: "#25D366" }}>
+                      <Send className="w-3 h-3 sm:w-4 sm:h-4" />
                       WhatsApp
                     </button>
-                    <button onClick={() => handleShare("facebook")} className="inline-flex items-center justify-center gap-2 px-5 h-[44px] rounded-full font-bold text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(59,89,152,0.15)", border: "1px solid rgba(59,89,152,0.3)", color: "#3B5998" }}>
-                      <Facebook className="w-4 h-4" />
+                    <button onClick={() => handleShare("facebook")} className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 h-[38px] sm:h-[44px] rounded-full font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(59,89,152,0.15)", border: "1px solid rgba(59,89,152,0.3)", color: "#3B5998" }}>
+                      <Facebook className="w-3 h-3 sm:w-4 sm:h-4" />
                       Facebook
                     </button>
-                    <button onClick={() => handleShare("twitter")} className="inline-flex items-center justify-center gap-2 px-5 h-[44px] rounded-full font-bold text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(29,161,242,0.15)", border: "1px solid rgba(29,161,242,0.3)", color: "#1DA1F2" }}>
-                      <Twitter className="w-4 h-4" />
+                    <button onClick={() => handleShare("twitter")} className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 h-[38px] sm:h-[44px] rounded-full font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(29,161,242,0.15)", border: "1px solid rgba(29,161,242,0.3)", color: "#1DA1F2" }}>
+                      <Twitter className="w-3 h-3 sm:w-4 sm:h-4" />
                       X
                     </button>
-                    <button onClick={() => handleShare("telegram")} className="inline-flex items-center justify-center gap-2 px-5 h-[44px] rounded-full font-bold text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(0,136,204,0.15)", border: "1px solid rgba(0,136,204,0.3)", color: "#0088CC" }}>
-                      <Send className="w-4 h-4" />
+                    <button onClick={() => handleShare("telegram")} className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 h-[38px] sm:h-[44px] rounded-full font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(0,136,204,0.15)", border: "1px solid rgba(0,136,204,0.3)", color: "#0088CC" }}>
+                      <Send className="w-3 h-3 sm:w-4 sm:h-4" />
                       Telegram
                     </button>
-                    <button onClick={() => handleShare()} className="inline-flex items-center justify-center gap-2 px-5 h-[44px] rounded-full font-bold text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(212,175,55,0.15)", border: "1px solid rgba(212,175,55,0.3)", color: "#D4AF37" }}>
-                      {copied ? <CheckCircle className="w-4 h-4" /> : <Link className="w-4 h-4" />}
+                    <button onClick={() => handleShare()} className="inline-flex items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-5 h-[38px] sm:h-[44px] rounded-full font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105" style={{ background: "rgba(212,175,55,0.15)", border: "1px solid rgba(212,175,55,0.3)", color: "#D4AF37" }}>
+                      {copied ? <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" /> : <Link className="w-3 h-3 sm:w-4 sm:h-4" />}
                       {copied ? "Copied!" : "Copy Link"}
                     </button>
                   </div>
 
                   {/* Reset Button */}
-                  <div className="mt-8 pt-6 border-t" style={{ borderColor: "rgba(255,255,255,0.05)" }}>
+                  <div className="mt-6 sm:mt-8 pt-4 sm:pt-6 border-t" style={{ borderColor: "rgba(255,255,255,0.05)" }}>
                     <button
                       onClick={resetAll}
-                      className="inline-flex items-center justify-center gap-2 px-8 h-[52px] rounded-full font-bold text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105"
+                      className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 h-[44px] sm:h-[52px] rounded-full font-bold text-[10px] sm:text-xs uppercase tracking-wider transition-all duration-300 hover:scale-105"
                       style={{ border: "1px solid rgba(255,255,255,0.15)", color: "rgba(255,255,255,0.7)" }}
                     >
-                      <RefreshCw className="w-4 h-4" />
+                      <RefreshCw className="w-3 h-3 sm:w-4 sm:h-4" />
                       Try Again
                     </button>
                   </div>
@@ -884,13 +884,13 @@ export default function SoulmateInitialPredictorPage() {
         {/* ========== SEO CONTENT SECTION 1 ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-12 md:p-16">
-              <h2 className="text-xl sm:text-3xl md:text-4xl font-black tracking-tight mb-6">
+            <GlassCard className="p-6 sm:p-12 md:p-16">
+              <h2 className="text-xl sm:text-3xl md:text-4xl font-black tracking-tight mb-4 sm:mb-6">
                 <span className="bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
                   What Is A Soulmate Initial Predictor?
                 </span>
               </h2>
-              <div className="space-y-4 text-xs sm:text-sm leading-relaxed text-white/50">
+              <div className="space-y-3 sm:space-y-4 text-xs sm:text-sm leading-relaxed text-white/50">
                 <p>A <strong className="text-white/80">Soulmate Initial Predictor</strong> is an entertaining and mystical tool designed to predict the first initial of your future soulmate. Unlike random letter generators, LoveVerse's <strong className="text-white/80">soulmate initial test</strong> creates a personalized destiny experience by analyzing the information you provide—your name, birth date, relationship status, and relationship values—to generate a uniquely meaningful prediction.</p>
                 
                 <p>This <strong className="text-white/80">future partner initial predictor</strong> combines cosmic-inspired algorithms with personality insights to deliver more than just a letter. It provides a complete <strong className="text-white/80">soulmate name predictor</strong> experience that includes personality readings, archetype analysis, love destiny timelines, cosmic compatibility insights, and mystical messages tailored to your predicted initial.</p>
@@ -900,7 +900,7 @@ export default function SoulmateInitialPredictorPage() {
                 <p>As a popular <strong className="text-white/80">soulmate quiz</strong> and <strong className="text-white/80">love prediction test</strong>, this tool taps into the universal curiosity about future relationships. Whether you're single and wondering who you might meet, in a relationship and curious about cosmic connections, or simply exploring for fun, the <strong className="text-white/80">romantic destiny quiz</strong> offers an engaging way to think about love and compatibility.</p>
                 
                 <p>The <strong className="text-white/80">future relationship predictor</strong> uses a multi-factor algorithm that considers:</p>
-                <ul className="space-y-2 pl-4">
+                <ul className="space-y-1.5 sm:space-y-2 pl-3 sm:pl-4">
                   {[
                     "Name energy and letter patterns that create unique vibrational signatures",
                     "Birth date influences based on cosmic and numerological principles",
@@ -908,15 +908,15 @@ export default function SoulmateInitialPredictorPage() {
                     "Personal values alignment that shapes the type of partner you attract",
                     "Archetypal patterns that reveal the fundamental nature of your soulmate connection",
                   ].map((item, i) => (
-                    <li key={i} className="flex items-start gap-2">
-                      <CheckCircle className="w-3.5 h-3.5 mt-0.5 shrink-0" style={{ color: "#D4AF37" }} />
+                    <li key={i} className="flex items-start gap-1.5 sm:gap-2">
+                      <CheckCircle className="w-3 h-3 sm:w-3.5 sm:h-3.5 mt-0.5 shrink-0" style={{ color: "#D4AF37" }} />
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
 
-                <div className="mt-6 p-5 rounded-2xl" style={{ background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.1)" }}>
-                  <p className="text-xs italic text-white/40">
+                <div className="mt-4 sm:mt-6 p-4 sm:p-5 rounded-2xl" style={{ background: "rgba(212,175,55,0.05)", border: "1px solid rgba(212,175,55,0.1)" }}>
+                  <p className="text-[10px] sm:text-xs italic text-white/40">
                     This predictor is designed for entertainment purposes only and should not be considered a scientific or psychic prediction. It's a fun way to explore the possibilities of love and connection.
                   </p>
                 </div>
@@ -928,13 +928,13 @@ export default function SoulmateInitialPredictorPage() {
         {/* ========== SEO CONTENT SECTION 2 ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-12 md:p-16">
-              <h2 className="text-xl sm:text-3xl md:text-4xl font-black tracking-tight mb-6">
+            <GlassCard className="p-6 sm:p-12 md:p-16">
+              <h2 className="text-xl sm:text-3xl md:text-4xl font-black tracking-tight mb-4 sm:mb-6">
                 <span className="bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
                   Why People Love Soulmate Predictions
                 </span>
               </h2>
-              <div className="space-y-4 text-xs sm:text-sm leading-relaxed text-white/50">
+              <div className="space-y-3 sm:space-y-4 text-xs sm:text-sm leading-relaxed text-white/50">
                 <p>There's something magical about the idea of discovering who your future partner might be. <strong className="text-white/80">Soulmate predictions</strong> tap into a universal human curiosity about love, connection, and destiny. Here's why millions of people around the world are drawn to tools like the <strong className="text-white/80">future partner test</strong> and <strong className="text-white/80">who is my soulmate</strong> experiences.</p>
 
                 <p><strong className="text-white/80">Curiosity and Hope:</strong> At the heart of every soulmate prediction tool is the beautiful human desire to understand our romantic future. The question <strong className="text-white/80">"who is my soulmate"</strong> is one of the most asked questions about love, and tools like our initial predictor provide a fun, engaging way to explore that curiosity.</p>
@@ -962,10 +962,10 @@ export default function SoulmateInitialPredictorPage() {
         {/* ========== FAQ SECTION ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-12 md:p-16">
+            <GlassCard className="p-6 sm:p-12 md:p-16">
               <SectionTitle>Frequently Asked Questions</SectionTitle>
 
-              <div className="space-y-3">
+              <div className="space-y-2 sm:space-y-3">
                 {[
                   { q: "Is the Soulmate Initial Predictor accurate?", a: "This tool is designed for entertainment and fun. The prediction is generated based on a creative algorithm that considers your name, birth date, relationship status, and values to create a personalized result. While it's not scientifically validated, many users find the insights surprisingly thoughtful and enjoy sharing their results with friends." },
                   { q: "How is the initial generated?", a: "The prediction uses a fun algorithm based on the information you provide. It combines name energy analysis, birth date numerology, relationship context, and personal values to calculate a personalized soulmate initial. Each factor contributes uniquely to create a result that feels tailored to you." },
@@ -982,10 +982,10 @@ export default function SoulmateInitialPredictorPage() {
                   >
                     <button
                       onClick={() => setActiveFaq(activeFaq === idx ? null : idx)}
-                      className="w-full flex items-center justify-between p-4 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
+                      className="w-full flex items-center justify-between p-3 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
                     >
-                      <span className="text-sm sm:text-base font-bold pr-4 text-white/70">{faq.q}</span>
-                      <span className="text-lg shrink-0 transition-transform duration-300" style={{ color: "#D4AF37", transform: activeFaq === idx ? "rotate(45deg)" : "rotate(0deg)" }}>
+                      <span className="text-xs sm:text-base font-bold pr-3 sm:pr-4 text-white/70">{faq.q}</span>
+                      <span className="text-base sm:text-lg shrink-0 transition-transform duration-300" style={{ color: "#D4AF37", transform: activeFaq === idx ? "rotate(45deg)" : "rotate(0deg)" }}>
                         +
                       </span>
                     </button>
@@ -993,7 +993,7 @@ export default function SoulmateInitialPredictorPage() {
                       className="overflow-hidden transition-all duration-300"
                       style={{ maxHeight: activeFaq === idx ? "300px" : "0px", opacity: activeFaq === idx ? 1 : 0 }}
                     >
-                      <p className="px-4 sm:px-6 pb-4 sm:pb-6 text-xs sm:text-sm leading-relaxed text-white/40">
+                      <p className="px-3 sm:px-6 pb-3 sm:pb-6 text-xs sm:text-sm leading-relaxed text-white/40">
                         {faq.a}
                       </p>
                     </div>
@@ -1007,9 +1007,9 @@ export default function SoulmateInitialPredictorPage() {
         {/* ========== RELATED TOOLS ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-8 sm:p-12">
+            <GlassCard className="p-6 sm:p-12">
               <SectionTitle>Related Love Tools</SectionTitle>
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-4">
                 {[
                   { name: "Soulmate Quiz", href: "/love-tools/soulmate-calculator", icon: "💖" },
                   { name: "Love Percentage Calculator", href: "/love-tools/love-percentage-calculator", icon: "💕" },
@@ -1024,11 +1024,11 @@ export default function SoulmateInitialPredictorPage() {
                   <a
                     key={idx}
                     href={tool.href}
-                    className="p-4 rounded-2xl text-center transition-all duration-300 hover:scale-105"
+                    className="p-3 sm:p-4 rounded-2xl text-center transition-all duration-300 hover:scale-105"
                     style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}
                   >
-                    <span className="text-2xl block mb-2">{tool.icon}</span>
-                    <span className="text-xs font-bold text-white/70">{tool.name}</span>
+                    <span className="text-xl sm:text-2xl block mb-1 sm:mb-2">{tool.icon}</span>
+                    <span className="text-[10px] sm:text-xs font-bold text-white/70">{tool.name}</span>
                   </a>
                 ))}
               </div>
@@ -1039,19 +1039,19 @@ export default function SoulmateInitialPredictorPage() {
         {/* ========== CTA ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-20">
           <div className="max-w-7xl mx-auto">
-            <div className="relative overflow-hidden rounded-3xl md:rounded-[48px] p-10 sm:p-16 md:p-20 text-center" style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1), rgba(168,85,247,0.08), rgba(212,175,55,0.05))", border: "1px solid rgba(212,175,55,0.1)" }}>
-              <div className="absolute -top-20 -right-20 w-60 h-60 sm:w-80 sm:h-80 rounded-full" style={{ background: "rgba(212,175,55,0.05)", filter: "blur(120px)" }} />
-              <div className="absolute -bottom-20 -left-20 w-60 h-60 sm:w-80 sm:h-80 rounded-full" style={{ background: "rgba(168,85,247,0.05)", filter: "blur(120px)" }} />
+            <div className="relative overflow-hidden rounded-3xl md:rounded-[48px] p-8 sm:p-16 md:p-20 text-center" style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1), rgba(168,85,247,0.08), rgba(212,175,55,0.05))", border: "1px solid rgba(212,175,55,0.1)" }}>
+              <div className="absolute -top-20 -right-20 w-40 sm:w-80 h-40 sm:h-80 rounded-full" style={{ background: "rgba(212,175,55,0.05)", filter: "blur(120px)" }} />
+              <div className="absolute -bottom-20 -left-20 w-40 sm:w-80 h-40 sm:h-80 rounded-full" style={{ background: "rgba(168,85,247,0.05)", filter: "blur(120px)" }} />
               <div className="relative z-10">
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full mx-auto mb-4 sm:mb-6 flex items-center justify-center" style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.2)" }}>
-                  <Moon className="w-8 h-8 sm:w-10 sm:h-10" style={{ color: "#D4AF37" }} />
+                <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full mx-auto mb-3 sm:mb-6 flex items-center justify-center" style={{ background: "rgba(212,175,55,0.1)", border: "1px solid rgba(212,175,55,0.2)" }}>
+                  <Moon className="w-6 h-6 sm:w-10 sm:h-10" style={{ color: "#D4AF37" }} />
                 </div>
-                <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight mb-3 sm:mb-4">
+                <h2 className="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight mb-2 sm:mb-4">
                   <span className="bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
                     Ready to Discover Your Destiny?
                   </span>
                 </h2>
-                <p className="text-white/50 text-xs sm:text-sm max-w-xl mx-auto mb-6 sm:mb-8">
+                <p className="text-white/50 text-xs sm:text-sm max-w-xl mx-auto mb-5 sm:mb-8">
                   Reveal your soulmate's initial and unlock a complete destiny reading. Free, private, and beautifully crafted.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
@@ -1060,16 +1060,16 @@ export default function SoulmateInitialPredictorPage() {
                       setStep("inputs");
                       setTimeout(() => document.getElementById("inputs-section")?.scrollIntoView({ behavior: "smooth" }), 100);
                     }}
-                    className="group inline-flex items-center gap-2 px-8 h-[52px] rounded-full font-bold uppercase tracking-[0.12em] text-sm transition-all duration-500 hover:scale-105"
+                    className="group inline-flex items-center gap-2 px-6 sm:px-8 h-[46px] sm:h-[52px] rounded-full font-bold uppercase tracking-[0.12em] text-[10px] sm:text-sm transition-all duration-500 hover:scale-105"
                     style={{ background: "linear-gradient(135deg, #D4AF37, #A855F7)", color: "#000", boxShadow: "0 10px 30px rgba(212,175,55,0.3)" }}
                   >
-                    <Sparkles className="w-4 h-4" />
+                    <Sparkles className="w-3 h-3 sm:w-4 sm:h-4" />
                     Reveal My Soulmate Initial
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                    <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4 transition-transform group-hover:translate-x-1" />
                   </button>
                   <a
                     href="/love-tools"
-                    className="inline-flex items-center gap-2 px-8 h-[52px] rounded-full font-bold uppercase tracking-[0.12em] text-sm transition-all duration-500 hover:scale-105"
+                    className="inline-flex items-center gap-2 px-6 sm:px-8 h-[46px] sm:h-[52px] rounded-full font-bold uppercase tracking-[0.12em] text-[10px] sm:text-sm transition-all duration-500 hover:scale-105"
                     style={{ border: "1px solid rgba(255,255,255,0.15)", color: "rgba(255,255,255,0.7)" }}
                   >
                     Explore All Tools

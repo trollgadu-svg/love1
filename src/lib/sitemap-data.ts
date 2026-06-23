@@ -227,6 +227,31 @@ export const wyrPages = [
   "/would-you-rather-new-couples",
 ];
 
+// ---------- LOVE LETTER PAGES ----------
+
+export const loveLetterPages = [
+  "/love-letters",
+  "/love-letters/love-letters-for-girlfriend",
+  "/love-letters/love-letters-for-boyfriend",
+  "/love-letters/love-letters-for-wife",
+  "/love-letters/love-letters-for-husband",
+  "/love-letters/long-love-letters",
+  "/love-letters/short-love-letters",
+  "/love-letters/romantic-love-letters",
+  "/love-letters/deep-love-letters",
+  "/love-letters/good-morning-love-letters",
+  "/love-letters/good-night-love-letters",
+  "/love-letters/missing-you-love-letters",
+  "/love-letters/apology-love-letters",
+  "/love-letters/anniversary-love-letters",
+  "/love-letters/birthday-love-letters",
+  "/love-letters/valentines-love-letters",
+  "/love-letters/long-distance-love-letters",
+  "/love-letters/first-love-letter",
+  "/love-letters/proposal-love-letters",
+  "/love-letter-generator",
+];
+
 // ---------- ATTACHMENT STYLE PAGES ----------
 export const attachmentStylePages = [
   "/attachment-style-test",

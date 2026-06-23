@@ -33,15 +33,24 @@ import {
   Check,
   Smartphone,
   Flame,
+  PartyPopper,
+  CalendarHeart,
+  Gift,
+  Clock,
+  Moon,
+  Sun,
+  AlertCircle,
+  CheckCircle2,
+  Sparkle,
 } from "lucide-react";
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
-/* ---------- COLOR SYSTEM ---------- */
+/* ---------- COLOR SYSTEM (Zodiac-inspired fuchsia/pink/amber) ---------- */
 const COLORS = {
-  bg: "#050816",
-  card: "#0F172A",
-  primary: "#A855F7",
+  bg: "#0B0A1A",
+  card: "#111827",
+  primary: "#D946EF",
   secondary: "#EC4899",
   accent: "#FBBF24",
   text: "#FFFFFF",
@@ -69,7 +78,7 @@ const ARCHETYPES: Archetype[] = [
     description: "Naturally confident and socially magnetic.",
     fullDescription: "You build attraction through natural confidence, social charisma, and playful energy. People are drawn to your warmth and magnetic presence. You know how to make others feel special and seen.",
     traits: ["Confident", "Social", "Energetic", "Magnetic"],
-    color: "#A855F7",
+    color: "#D946EF",
     match: ["playful", "mysterious"],
     strengthScores: { confidence: 95, humor: 80, emotionalDepth: 60, charm: 95, curiosity: 70, warmth: 75 },
   },
@@ -431,19 +440,26 @@ function CircularMeter({ percentage, color = COLORS.primary, size = 200, strokeW
 
   return (
     <div className="relative inline-flex items-center justify-center" style={{ width: size, height: size }}>
-      <svg width={size} height={size} className="transform -rotate-90 drop-shadow-[0_0_40px_rgba(168,85,247,0.3)]">
+      <svg width={size} height={size} className="transform -rotate-90 drop-shadow-[0_0_40px_rgba(217,70,239,0.3)]">
+        <defs>
+          <linearGradient id="flirtScoreGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stopColor="#D946EF" />
+            <stop offset="50%" stopColor="#EC4899" />
+            <stop offset="100%" stopColor="#FBBF24" />
+          </linearGradient>
+        </defs>
         <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke="rgba(255,255,255,0.05)" strokeWidth={strokeWidth} />
-        <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke={color} strokeWidth={strokeWidth} strokeLinecap="round" strokeDasharray={circumference} strokeDashoffset={animatedOffset} className="transition-all duration-[1500ms] ease-out" />
+        <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke="url(#flirtScoreGrad)" strokeWidth={strokeWidth} strokeLinecap="round" strokeDasharray={circumference} strokeDashoffset={animatedOffset} className="transition-all duration-[1500ms] ease-out" />
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
-        <span className="text-[28px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-white via-purple-200 to-pink-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(168,85,247,0.3)]">{displayPct}%</span>
+        <span className="text-[28px] sm:text-[48px] leading-none font-black bg-gradient-to-r from-fuchsia-200 via-pink-200 to-amber-200 bg-clip-text text-transparent drop-shadow-[0_0_15px_rgba(217,70,239,0.3)]">{displayPct}%</span>
         {label && <span className="text-white/60 text-[8px] sm:text-[10px] font-bold uppercase tracking-wider mt-0.5 sm:mt-1">{label}</span>}
       </div>
     </div>
   );
 }
 
-function GlassCard({ children, className = "", glowColor = "from-purple-500/10 via-pink-500/5 to-transparent" }: { children: ReactNode; className?: string; glowColor?: string }) {
+function GlassCard({ children, className = "", glowColor = "from-fuchsia-500/10 via-pink-500/5 to-transparent" }: { children: ReactNode; className?: string; glowColor?: string }) {
   return (
     <div className={`relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl shadow-[0_30px_80px_rgba(0,0,0,0.4)] ${className}`}>
       <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
@@ -485,7 +501,7 @@ function RadarChart({ scores, size = 240 }: { scores: Record<string, number>; si
   const gridLevels = [0.25, 0.5, 0.75, 1];
 
   return (
-    <svg width={size} height={size} className="drop-shadow-[0_0_30px_rgba(168,85,247,0.15)]">
+    <svg width={size} height={size} className="drop-shadow-[0_0_30px_rgba(217,70,239,0.15)]">
       {/* Grid */}
       {gridLevels.map((level, li) => {
         const pts = keys.map((_, i) => {
@@ -502,7 +518,7 @@ function RadarChart({ scores, size = 240 }: { scores: Record<string, number>; si
       {/* Data */}
       <polygon
         points={points.map(p => `${p.x},${p.y}`).join(" ")}
-        fill="rgba(168,85,247,0.15)"
+        fill="rgba(217,70,239,0.15)"
         stroke="url(#radarGrad)"
         strokeWidth={2}
       />
@@ -643,61 +659,61 @@ export default function FlirtingStyleQuizPage() {
           { "@type": "HowToStep", position: 3, name: "Get your results", text: "Receive your flirting personality type with detailed insights and analysis." },
         ],
       }) }} />
-      <main className="relative overflow-hidden min-h-screen text-white" style={{ background: `radial-gradient(circle at top,#0a1628_0%,${COLORS.bg}_35%,#020617_100%)` }}>
+      <main className="relative overflow-hidden min-h-screen text-white" style={{ background: `radial-gradient(circle at top,#312e81_0%,${COLORS.bg}_35%,#020617_100%)` }}>
         {/* Aurora background */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-[-20%] left-[-10%] w-[500px] sm:w-[800px] h-[500px] sm:h-[800px] bg-purple-500/5 blur-[150px] sm:blur-[200px] rounded-full animate-pulse-slow" />
+          <div className="absolute top-[-20%] left-[-10%] w-[500px] sm:w-[800px] h-[500px] sm:h-[800px] bg-fuchsia-500/5 blur-[150px] sm:blur-[200px] rounded-full animate-pulse-slow" />
           <div className="absolute bottom-[-20%] right-[-10%] w-[500px] sm:w-[800px] h-[500px] sm:h-[800px] bg-pink-500/5 blur-[150px] sm:blur-[200px] rounded-full animate-pulse-slow-delay" />
           <div className="absolute top-[40%] left-[50%] translate-x-[-50%] w-[400px] sm:w-[600px] h-[400px] sm:h-[600px] bg-amber-500/3 blur-[120px] sm:blur-[160px] rounded-full animate-pulse-slow" />
           
           <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%]" />
           <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-5 sm:h-5 text-white/10" />} className="top-[10%] right-[6%] hidden sm:block" />
           <FloatingElement icon={<Heart className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[25%] left-[12%] hidden sm:block" />
-          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-purple-300/20" />} className="top-[35%] right-[3%] hidden sm:block" />
+          <FloatingElement icon={<Gem className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-300/20" />} className="top-[35%] right-[3%] hidden sm:block" />
           <FloatingElement icon={<Feather className="w-3 h-3 sm:w-4 sm:h-4 text-white/10" />} className="top-[50%] left-[2%] hidden sm:block" />
-          <FloatingElement icon={<Infinity className="w-3 h-3 sm:w-4 sm:h-4 text-purple-300/20" />} className="top-[55%] right-[10%] hidden md:block" />
+          <FloatingElement icon={<Infinity className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-300/20" />} className="top-[55%] right-[10%] hidden md:block" />
           <FloatingElement icon={<Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-white/10" />} className="top-[65%] left-[20%] hidden sm:block" />
-          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-5 sm:h-5 text-purple-300/20 fill-purple-300/20" />} className="top-[70%] left-[8%] hidden sm:block" />
+          <FloatingElement icon={<Diamond className="w-3 h-3 sm:w-5 sm:h-5 text-fuchsia-300/20 fill-fuchsia-300/20" />} className="top-[70%] left-[8%] hidden sm:block" />
           <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[80%] right-[4%] hidden md:block" />
           <FloatingElement icon={<Wand2 className="w-3 h-3 sm:w-4 sm:h-4 text-white/10" />} className="top-[90%] left-[15%] hidden sm:block" />
         </div>
 
         {/* ─────── HERO SECTION ─────── */}
-        <section className="relative px-3 sm:px-6 lg:px-10 pt-20 sm:pt-28 lg:pt-36 pb-8 sm:pb-16">
-          <div className="max-w-7xl mx-auto text-center">
-            <div className="mb-4 sm:mb-8">
-              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-purple-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
-                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-purple-300/50" />
+        <section className="relative px-4 sm:px-6 lg:px-10 min-h-[90vh] sm:min-h-screen flex items-center" style={{ paddingTop: "80px" }}>
+          <div className="max-w-7xl mx-auto w-full text-center">
+            <div className="mb-3 sm:mb-6">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-fuchsia-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
+                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-fuchsia-300/50" />
                 Relationship Psychology Assessment
-                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-purple-300/50" />
+                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-fuchsia-300/50" />
               </div>
             </div>
 
-            <div className="mb-4 sm:mb-10">
-              <h1 className="text-[32px] xs:text-[36px] sm:text-[64px] lg:text-[80px] xl:text-[100px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
-                <span className="bg-gradient-to-r from-white via-purple-200 to-pink-200 bg-clip-text text-transparent">
+            <div className="mb-3 sm:mb-8">
+              <h1 className="text-[28px] sm:text-[56px] lg:text-[80px] xl:text-[100px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
+                <span className="bg-gradient-to-r from-fuchsia-200 via-pink-200 to-amber-200 bg-clip-text text-transparent">
                   Flirting Style
                 </span>
                 <br />
-                <span className="bg-gradient-to-r from-purple-300 via-pink-300 to-amber-200 bg-clip-text text-transparent mt-1 sm:mt-2 block">
+                <span className="bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent mt-1 sm:mt-2 block">
                   Quiz
                 </span>
               </h1>
-              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-4 px-2 sm:px-0">
                 Discover how you naturally create attraction,
                 <br className="hidden sm:block" />
                 build chemistry and connect with people.
               </p>
-              <p className="text-white/30 text-[12px] sm:text-sm leading-relaxed max-w-xl mx-auto mt-2 sm:mt-3 px-2">
+              <p className="text-white/30 text-[12px] sm:text-sm leading-relaxed max-w-xl mx-auto mt-1 sm:mt-2 px-2">
                 Your flirting style influences how you express interest, communicate attraction and develop romantic connections. Take this assessment to reveal your unique flirting personality.
               </p>
             </div>
 
             {/* Trust indicators */}
-            <div className="flex flex-wrap justify-center gap-3 sm:gap-6 mb-6 sm:mb-10">
+            <div className="flex flex-wrap justify-center gap-2 sm:gap-6 mb-4 sm:mb-8">
               {[
                 { text: "✓ Free Results", icon: <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4 text-emerald-400" /> },
-                { text: "✓ Psychology Inspired", icon: <Brain className="w-3 h-3 sm:w-4 sm:h-4 text-purple-400" /> },
+                { text: "✓ Psychology Inspired", icon: <Brain className="w-3 h-3 sm:w-4 sm:h-4 text-fuchsia-400" /> },
                 { text: "✓ Detailed Insights", icon: <Target className="w-3 h-3 sm:w-4 sm:h-4 text-pink-400" /> },
                 { text: "✓ Mobile Friendly", icon: <Smartphone className="w-3 h-3 sm:w-4 sm:h-4 text-amber-400" /> },
               ].map((item, i) => (
@@ -708,7 +724,7 @@ export default function FlirtingStyleQuizPage() {
               ))}
             </div>
 
-            <button onClick={() => setShowIntro(false)} className="inline-flex items-center justify-center gap-2 sm:gap-3 px-8 sm:px-12 h-[50px] sm:h-[64px] rounded-full bg-gradient-to-r from-purple-600 to-pink-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_40px_rgba(168,85,247,0.3)]">
+            <button onClick={() => setShowIntro(false)} className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-12 h-[46px] sm:h-[64px] rounded-full bg-gradient-to-r from-fuchsia-600 to-pink-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_40px_rgba(217,70,239,0.3)]">
               <Zap className="w-4 h-4 sm:w-5 sm:h-5" />
               Start Personality Assessment
             </button>
@@ -716,16 +732,16 @@ export default function FlirtingStyleQuizPage() {
         </section>
 
         {/* ─────── FLIRTING ARCHETYPES BENTO GRID ─────── */}
-        <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-8 sm:pb-20">
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
-              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-purple-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-4 sm:mb-6">
+              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-fuchsia-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-4 sm:mb-6">
                 <Compass className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
                 Flirting Archetypes
               </div>
               <h2 className="text-[24px] sm:text-[42px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3 sm:mb-4">
                 Discover Your{" "}
-                <span className="bg-gradient-to-r from-purple-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-fuchsia-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">
                   Flirting Personality
                 </span>
               </h2>
@@ -770,19 +786,19 @@ export default function FlirtingStyleQuizPage() {
         </section>
 
         {/* ─────── QUIZ EXPERIENCE ─────── */}
-        <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-8 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-4 sm:p-10" glowColor="from-purple-500/10 via-pink-500/5 to-amber-500/5">
+            <GlassCard className="p-4 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 /* ── RESULTS ── */
                 <div ref={resultRef} className="space-y-6 sm:space-y-10">
                   {/* Score */}
                   <div className="text-center">
-                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
                       <Sparkles className="w-3 h-3 sm:w-4 sm:h-4" />
                       Your Flirting Personality
                     </div>
-                    <div className="mb-3 sm:mb-4 scale-[0.85] sm:scale-100 origin-top">
+                    <div className="mb-3 sm:mb-4 flex justify-center">
                       <CircularMeter percentage={results.percentages[results.primaryArchetype.id]} color={results.primaryArchetype.color} size={160} />
                     </div>
                     <div className="inline-flex items-center gap-2 sm:gap-3 px-3 py-2 sm:px-6 sm:py-3 rounded-xl sm:rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.01] border border-white/[0.08] backdrop-blur-xl mb-3 sm:mb-4">
@@ -801,7 +817,7 @@ export default function FlirtingStyleQuizPage() {
 
                   {/* Signature Traits */}
                   <div className="text-center">
-                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4">
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4">
                       <Target className="w-3 h-3 sm:w-4 sm:h-4" />
                       Signature Traits
                     </div>
@@ -819,9 +835,9 @@ export default function FlirtingStyleQuizPage() {
                   </div>
 
                   {/* Personality Visualization */}
-                  <GlassCard className="p-4 sm:p-8" glowColor="from-purple-500/10 via-transparent to-transparent">
+                  <GlassCard className="p-4 sm:p-8" glowColor="from-fuchsia-500/10 via-transparent to-transparent">
                     <div className="text-center mb-4 sm:mb-6">
-                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
                         <Target className="w-3 h-3 sm:w-4 sm:h-4" />
                         Personality Visualization
                       </div>
@@ -834,7 +850,7 @@ export default function FlirtingStyleQuizPage() {
                   {/* Attraction Style Analysis */}
                   <div>
                     <div className="text-center mb-4 sm:mb-6">
-                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
                         <Compass className="w-3 h-3 sm:w-4 sm:h-4" />
                         Attraction Style Analysis
                       </div>
@@ -890,9 +906,9 @@ export default function FlirtingStyleQuizPage() {
                   </GlassCard>
 
                   {/* Other Types */}
-                  <GlassCard className="p-4 sm:p-8" glowColor="from-purple-500/8 via-pink-500/5 to-amber-500/5">
+                  <GlassCard className="p-4 sm:p-8" glowColor="from-fuchsia-500/8 via-pink-500/5 to-amber-500/5">
                     <div className="text-center mb-4 sm:mb-6">
-                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
                         <Users className="w-3 h-3 sm:w-4 sm:h-4" />
                         Other Flirting Archetypes
                       </div>
@@ -914,7 +930,7 @@ export default function FlirtingStyleQuizPage() {
                   </GlassCard>
 
                   {/* Growth Recommendations */}
-                  <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/8 via-purple-500/5 to-pink-500/5">
+                  <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/8 via-fuchsia-500/5 to-pink-500/5">
                     <div className="text-center mb-4 sm:mb-6">
                       <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
                         <Lightbulb className="w-3 h-3 sm:w-4 sm:h-4" />
@@ -929,7 +945,7 @@ export default function FlirtingStyleQuizPage() {
                         `Remember that authentic connection comes from being true to your natural style while remaining open to growth.`,
                       ].map((tip, i) => (
                         <div key={i} className="flex items-start gap-2 sm:gap-3 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl bg-white/[0.03] border border-white/[0.06]">
-                          <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-gradient-to-br from-purple-500 to-pink-400 flex items-center justify-center text-[10px] sm:text-xs text-white font-black shrink-0 mt-0.5">{i + 1}</span>
+                          <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-gradient-to-br from-fuchsia-500 to-pink-400 flex items-center justify-center text-[10px] sm:text-xs text-white font-black shrink-0 mt-0.5">{i + 1}</span>
                           <span className="text-white/60 text-xs sm:text-sm font-medium">{tip}</span>
                         </div>
                       ))}
@@ -937,16 +953,16 @@ export default function FlirtingStyleQuizPage() {
                   </GlassCard>
 
                   {/* Compatibility Matches */}
-                  <GlassCard className="p-4 sm:p-8" glowColor="from-purple-500/10 via-pink-500/5 to-amber-500/5">
+                  <GlassCard className="p-4 sm:p-8" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
                     <div className="text-center mb-4 sm:mb-6">
-                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
+                      <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
                         <Heart className="w-3 h-3 sm:w-4 sm:h-4" />
                         Compatibility Matches
                       </div>
                     </div>
                     <div className="space-y-3 sm:space-y-4">
-                      <div className="p-3 sm:p-5 rounded-xl sm:rounded-2xl bg-gradient-to-r from-purple-500/10 to-pink-500/10 border border-purple-500/20">
-                        <p className="text-[10px] sm:text-xs font-bold text-purple-300 uppercase tracking-wider mb-1">Best Match</p>
+                      <div className="p-3 sm:p-5 rounded-xl sm:rounded-2xl bg-gradient-to-r from-fuchsia-500/10 to-pink-500/10 border border-fuchsia-500/20">
+                        <p className="text-[10px] sm:text-xs font-bold text-fuchsia-300 uppercase tracking-wider mb-1">Best Match</p>
                         <p className="text-[14px] sm:text-lg font-black text-white">
                           {results.primaryArchetype.name} + {ARCHETYPES.find(a => a.id === results.primaryArchetype.match[0])?.name}
                         </p>
@@ -962,7 +978,7 @@ export default function FlirtingStyleQuizPage() {
 
                   {/* Share and Reset */}
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
-                    <button onClick={shareResult} className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full bg-gradient-to-r from-purple-500 to-pink-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(168,85,247,0.2)]">
+                    <button onClick={shareResult} className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full bg-gradient-to-r from-fuchsia-500 to-pink-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(217,70,239,0.2)]">
                       {copied ? <><Check className="w-3.5 h-3.5 sm:w-4 sm:h-4" />Copied!</> : <><Share2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />Share Result</>}
                     </button>
                     <button onClick={resetQuiz} className="inline-flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-10 h-[44px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300 w-full sm:w-auto">
@@ -972,16 +988,16 @@ export default function FlirtingStyleQuizPage() {
                   </div>
 
                   {/* Share Card */}
-                  <GlassCard className="p-5 sm:p-12 text-center" glowColor="from-purple-500/15 via-pink-500/10 to-amber-500/5">
-                    <p className="text-purple-300 text-[10px] sm:text-sm font-black tracking-[0.18em] sm:tracking-[0.25em] uppercase mb-3 sm:mb-6">
-                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-purple-300 mr-0.5 sm:mr-1" />
+                  <GlassCard className="p-5 sm:p-12 text-center" glowColor="from-fuchsia-500/15 via-pink-500/10 to-amber-500/5">
+                    <p className="text-fuchsia-300 text-[10px] sm:text-sm font-black tracking-[0.18em] sm:tracking-[0.25em] uppercase mb-3 sm:mb-6">
+                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-fuchsia-300 mr-0.5 sm:mr-1" />
                       LOVEVERSE
-                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-purple-300 ml-0.5 sm:ml-1" />
+                      <Diamond className="inline-block w-3 h-3 sm:w-4 sm:h-4 fill-fuchsia-300 ml-0.5 sm:ml-1" />
                     </p>
                     <p className="text-white/40 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-2 sm:mb-3">Flirting Style Quiz</p>
                     <div className="flex items-center justify-center gap-2 sm:gap-3 mb-2 sm:mb-4">
                       <span className="text-3xl sm:text-5xl">{results.primaryArchetype.emoji}</span>
-                      <p className="text-[32px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-purple-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">{results.percentages[results.primaryArchetype.id]}%</p>
+                      <p className="text-[32px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-fuchsia-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">{results.percentages[results.primaryArchetype.id]}%</p>
                     </div>
                     <div
                       className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-[11px] sm:text-sm font-bold mb-2 sm:mb-4"
@@ -995,13 +1011,13 @@ export default function FlirtingStyleQuizPage() {
               ) : showIntro ? (
                 /* ── INTRO ── */
                 <div className="text-center space-y-5 sm:space-y-8">
-                  <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-purple-600 to-pink-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(168,85,247,0.3)]">
+                  <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-fuchsia-600 to-pink-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
                     <Wand2 className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                   </div>
                   <div>
                     <h2 className="text-[20px] sm:text-[32px] font-black mb-3 sm:mb-4">
                       Discover Your{" "}
-                      <span className="bg-gradient-to-r from-purple-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">
+                      <span className="bg-gradient-to-r from-fuchsia-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">
                         Flirting Personality
                       </span>
                     </h2>
@@ -1024,7 +1040,7 @@ export default function FlirtingStyleQuizPage() {
                       </div>
                     ))}
                   </div>
-                  <button onClick={() => setShowIntro(false)} className="inline-flex items-center justify-center gap-2 sm:gap-3 px-8 sm:px-12 h-[50px] sm:h-[60px] rounded-full bg-gradient-to-r from-purple-600 to-pink-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(168,85,247,0.25)]">
+                  <button onClick={() => setShowIntro(false)} className="inline-flex items-center justify-center gap-2 sm:gap-3 px-8 sm:px-12 h-[50px] sm:h-[60px] rounded-full bg-gradient-to-r from-fuchsia-600 to-pink-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-xs sm:text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]">
                     <Zap className="w-4 h-4 sm:w-5 sm:h-5" />
                     Start Personality Assessment
                   </button>
@@ -1059,13 +1075,13 @@ export default function FlirtingStyleQuizPage() {
                       <button
                         key={idx}
                         onClick={() => handleAnswer(String(idx))}
-                        className="w-full text-left p-3 sm:p-5 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.08] hover:border-purple-500/30 active:scale-[0.98] group"
+                        className="w-full text-left p-3 sm:p-5 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.08] hover:border-fuchsia-500/30 active:scale-[0.98] group"
                       >
                         <div className="flex items-center gap-3 sm:gap-4">
-                          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/[0.05] border border-white/[0.08] flex items-center justify-center shrink-0 group-hover:border-purple-400/30 group-hover:bg-purple-500/10 transition-all duration-300">
-                            <span className="text-xs sm:text-sm font-bold text-white/40 group-hover:text-purple-300 transition-colors duration-300">{idx + 1}</span>
+                          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/[0.05] border border-white/[0.08] flex items-center justify-center shrink-0 group-hover:border-fuchsia-400/30 group-hover:bg-fuchsia-500/10 transition-all duration-300">
+                            <span className="text-xs sm:text-sm font-bold text-white/40 group-hover:text-fuchsia-300 transition-colors duration-300">{idx + 1}</span>
                           </div>
-                          <span className="block text-[14px] sm:text-lg font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-purple-200 group-hover:to-pink-200 transition-all duration-300">
+                          <span className="block text-[14px] sm:text-lg font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-fuchsia-200 group-hover:to-pink-200 transition-all duration-300">
                             {opt.text}
                           </span>
                         </div>
@@ -1092,9 +1108,9 @@ export default function FlirtingStyleQuizPage() {
         </section>
 
         {/* ─────── SEO SECTION: What Is A Flirting Style? ─────── */}
-        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-4 sm:p-14" glowColor="from-purple-500/5 via-transparent to-transparent">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">What Is A Flirting Style?</h2>
               <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
                 <p>A <strong className="text-white/80">flirting style</strong> is the unique way you naturally express romantic interest, build chemistry, and communicate attraction. It's influenced by your personality, communication habits, confidence levels, emotional intelligence, and social experiences. Understanding your flirting style is a powerful tool for improving your romantic connections and dating life.</p>
@@ -1109,7 +1125,7 @@ export default function FlirtingStyleQuizPage() {
         </section>
 
         {/* ─────── SEO SECTION: Different Types of Flirting Styles ─────── */}
-        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-pink-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">Different Types of Flirting Styles</h2>
@@ -1169,9 +1185,9 @@ export default function FlirtingStyleQuizPage() {
         </section>
 
         {/* ─────── WHAT YOUR FLIRTING STYLE SAYS ─────── */}
-        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-purple-500/5 to-pink-500/5">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-fuchsia-500/5 to-pink-500/5">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">What Your Flirting Style Says About You</h2>
               <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
                 <p>Your flirting style reveals fascinating insights about your personality, emotional intelligence, and relationship patterns. Understanding what your flirting style says about you can help you build more authentic connections and navigate romantic situations with greater self-awareness.</p>
@@ -1191,13 +1207,13 @@ export default function FlirtingStyleQuizPage() {
         </section>
 
         {/* ─────── FAQ ─────── */}
-        <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-6 sm:pb-20">
           <div className="max-w-7xl mx-auto">
-            <GlassCard className="p-4 sm:p-14" glowColor="from-purple-500/8 via-pink-500/5 to-amber-500/5">
+            <GlassCard className="p-4 sm:p-14" glowColor="from-fuchsia-500/8 via-pink-500/5 to-amber-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                   Frequently Asked{" "}
-                  <span className="bg-gradient-to-r from-purple-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">Questions</span>
+                  <span className="bg-gradient-to-r from-fuchsia-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">Questions</span>
                 </h2>
               </div>
               <div className="space-y-2 sm:space-y-3">
@@ -1208,7 +1224,7 @@ export default function FlirtingStyleQuizPage() {
                       className="w-full flex items-center justify-between p-3 sm:p-6 text-left hover:bg-white/[0.02] transition-all duration-300"
                     >
                       <span className="text-[13px] sm:text-base font-bold pr-3 sm:pr-4">{faq.q}</span>
-                      <ChevronDown className={`w-4 h-4 sm:w-5 sm:h-5 text-purple-400 shrink-0 transition-transform duration-300 ${openFaq === i ? "rotate-180" : ""}`} />
+                      <ChevronDown className={`w-4 h-4 sm:w-5 sm:h-5 text-fuchsia-400 shrink-0 transition-transform duration-300 ${openFaq === i ? "rotate-180" : ""}`} />
                     </button>
                     {openFaq === i && (
                       <div className="px-3 sm:px-6 pb-3 sm:pb-6">
@@ -1223,18 +1239,18 @@ export default function FlirtingStyleQuizPage() {
         </section>
 
         {/* ─────── RELATED TOOLS ─────── */}
-        <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-8 sm:pb-20">
           <div className="max-w-7xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" /></div>
-              <div className="absolute inset-0 bg-gradient-to-br from-purple-500/5 via-transparent to-pink-500/5" />
+              <div className="absolute inset-0 bg-gradient-to-br from-fuchsia-500/5 via-transparent to-pink-500/5" />
               <div className="relative z-[1]">
-                <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-purple-600 to-pink-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(168,85,247,0.3)]">
+                <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-fuchsia-600 to-pink-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
                   <Sparkles className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                 </div>
                 <h2 className="text-[24px] sm:text-[48px] leading-[1.1] tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                   Explore More{" "}
-                  <span className="bg-gradient-to-r from-purple-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">Love Tools</span>
+                  <span className="bg-gradient-to-r from-fuchsia-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">Love Tools</span>
                 </h2>
                 <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Discover more relationship tools to assess your connection, identify patterns, and build healthier partnerships.

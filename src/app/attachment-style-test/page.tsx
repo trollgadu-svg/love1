@@ -827,14 +827,14 @@ export default function AttachmentStyleTestPage() {
       <BreadcrumbSchemaMarkup />
 
       {/* ===== HERO SECTION ===== */}
-      <section className="relative min-h-screen flex items-center overflow-hidden">
+      <section className="relative min-h-[90vh] sm:min-h-screen flex items-center overflow-hidden" style={{ paddingTop: "72px" }}>
         {/* Background gradients */}
         <div className="absolute inset-0 bg-gradient-to-br from-[#0F172A] via-[#111827] to-[#1E293B]" />
         <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full bg-[#C6A969]/5 blur-[120px]" />
         <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] rounded-full bg-emerald-500/5 blur-[100px]" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 py-20 w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 py-0 sm:py-4 w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* LEFT: Typography */}
             <div>
               <motion.div
@@ -843,14 +843,14 @@ export default function AttachmentStyleTestPage() {
                 transition={{ duration: 0.8 }}
               >
                 <h1
-                  className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-4 sm:mb-6"
+                  className="text-[28px] sm:text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-3 sm:mb-4"
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
                   Discover Your{" "}
                   <span className="text-[#C6A969]">Attachment</span>{" "}
                   Style
                 </h1>
-                <p className="text-base sm:text-lg md:text-xl text-gray-300 max-w-lg mb-6 sm:mb-8 leading-relaxed">
+                <p className="text-sm sm:text-lg md:text-xl text-gray-300 max-w-lg mb-4 sm:mb-6 leading-relaxed">
                   Understand how you connect, love, trust, and build relationships
                   through a scientifically inspired attachment style assessment.
                 </p>
@@ -861,24 +861,24 @@ export default function AttachmentStyleTestPage() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.3 }}
-                className="flex flex-wrap gap-4 mb-10"
+                className="flex flex-wrap gap-3 sm:gap-4 mb-6 sm:mb-8"
               >
                 <button
                   onClick={() => {
                     setQuizStarted(true);
                     setTimeout(() => quizRef.current?.scrollIntoView({ behavior: "smooth" }), 100);
                   }}
-                  className="group relative px-8 py-4 bg-[#C6A969] text-[#0F172A] font-semibold rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-[#C6A969]/25 hover:scale-105"
+                  className="group relative px-6 sm:px-8 py-3 sm:py-4 bg-[#C6A969] text-[#0F172A] font-semibold rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-[#C6A969]/25 hover:scale-105 text-sm sm:text-base"
                 >
                   <span className="relative z-10 flex items-center gap-2">
                     Start Free Test
-                    <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                    <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 group-hover:translate-x-1 transition-transform" />
                   </span>
                   <div className="absolute inset-0 bg-gradient-to-r from-[#C6A969] to-[#d4b87a] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </button>
                 <a
                   href="#attachment-overview"
-                  className="px-8 py-4 border border-white/20 text-white font-medium rounded-xl hover:bg-white/5 transition-all duration-300 backdrop-blur-sm"
+                  className="px-6 sm:px-8 py-3 sm:py-4 border border-white/20 text-white font-medium rounded-xl hover:bg-white/5 transition-all duration-300 backdrop-blur-sm text-sm sm:text-base"
                 >
                   Learn Attachment Styles
                 </a>
@@ -889,17 +889,17 @@ export default function AttachmentStyleTestPage() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.6, delay: 0.6 }}
-                className="flex flex-wrap gap-3"
+                className="flex flex-wrap gap-2 sm:gap-3"
               >
-                <TrustBadge icon={<Clock className="w-4 h-4" />} text="5 Minute Assessment" />
-                <TrustBadge icon={<BarChart3 className="w-4 h-4" />} text="24 Questions" />
-                <TrustBadge icon={<Zap className="w-4 h-4" />} text="Instant Results" />
-                <TrustBadge icon={<Award className="w-4 h-4" />} text="100% Free" />
+                <TrustBadge icon={<Clock className="w-3 h-3 sm:w-4 sm:h-4" />} text="5 Min Assessment" />
+                <TrustBadge icon={<BarChart3 className="w-3 h-3 sm:w-4 sm:h-4" />} text="24 Questions" />
+                <TrustBadge icon={<Zap className="w-3 h-3 sm:w-4 sm:h-4" />} text="Instant Results" />
+                <TrustBadge icon={<Award className="w-3 h-3 sm:w-4 sm:h-4" />} text="100% Free" />
               </motion.div>
             </div>
 
             {/* RIGHT: Floating Glass Cards + Relationship Wheel */}
-            <div className="relative h-[500px] hidden lg:block">
+            <div className="relative h-[400px] lg:h-[500px] hidden lg:block">
               {/* Relationship Wheel */}
               <motion.div
                 initial={{ opacity: 0, scale: 0.8 }}

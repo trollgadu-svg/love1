@@ -1,71 +1,39 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title:
-    "Red Flag Test - Check Relationship Warning Signs | LoveVerse",
-
+  title: "Red Flag Test – Free Relationship Warning Signs Quiz | LoveVerse",
   description:
-    "Take the LoveVerse Red Flag Test to identify relationship warning signs, unhealthy patterns, communication issues, trust problems, and emotional compatibility challenges.",
-
+    "Take the free Red Flag Test to identify warning signs in your relationship. Discover unhealthy patterns, toxic behaviors, and relationship red flags with this insightful assessment.",
   keywords: [
     "red flag test",
     "relationship red flags",
-    "toxic relationship quiz",
-    "dating red flags",
+    "red flag quiz",
+    "toxic relationship test",
     "relationship warning signs",
-    "healthy relationship quiz",
-    "relationship assessment",
-    "am i in a toxic relationship",
-    "relationship compatibility test",
-    "relationship health check",
-    "green flags relationship",
-    "unhealthy relationship signs",
-    "relationship red flags quiz",
+    "unhealthy relationship quiz",
+    "red flags in relationships",
+    "relationship health test",
+    "dating red flags",
+    "free red flag test",
   ],
-
-  alternates: {
-    canonical:
-      "https://myloveverse.com/love-tools/red-flag-test",
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-  },
-
   openGraph: {
-    title:
-      "Red Flag Test - Check Relationship Warning Signs | LoveVerse",
-    description:
-      "Take the LoveVerse Red Flag Test to identify unhealthy patterns, communication issues, trust problems, and build a stronger connection.",
-    url:
-      "https://myloveverse.com/love-tools/red-flag-test",
-    siteName: "LoveVerse",
+    title: "Red Flag Test – Free Relationship Warning Signs Quiz",
+    description: "Take the free Red Flag Test to identify warning signs in your relationship.",
+    url: "https://myloveverse.com/love-tools/red-flag-test",
     type: "website",
-    images: [
-      {
-        url: "/og/red-flag-test.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Red Flag Test",
-      },
-    ],
+    siteName: "LoveVerse",
+    images: [{ url: "/og/love-tools.jpg", width: 1200, height: 630, alt: "LoveVerse Red Flag Test" }],
   },
-
   twitter: {
     card: "summary_large_image",
-    title:
-      "Red Flag Test | LoveVerse",
-    description:
-      "Take the LoveVerse Red Flag Test to identify relationship warning signs and unhealthy patterns.",
-    images: ["/og/red-flag-test.jpg"],
+    title: "Red Flag Test – Free Relationship Warning Signs Quiz",
+    description: "Take the free Red Flag Test to identify warning signs in your relationship.",
+    images: ["/og/love-tools.jpg"],
   },
+  alternates: { canonical: "https://myloveverse.com/love-tools/red-flag-test" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 };
 
-export default function RedFlagTestLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

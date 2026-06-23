@@ -1,65 +1,39 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Love Bombing Test - Are You Being Love Bombed? | LoveVerse",
-
+  title: "Love Bombing Test – Free Relationship Red Flag Detector | LoveVerse",
   description:
-    "Take the LoveVerse Love Bombing Test to identify signs of excessive affection, emotional manipulation, unhealthy attachment, and relationship warning signals. Discover whether your relationship is moving at a healthy pace.",
-
+    "Take the free Love Bombing Test to identify if you're experiencing love bombing in your relationship. Detect manipulation patterns, unhealthy intensity, and emotional red flags early.",
   keywords: [
     "love bombing test",
-    "am i being love bombed",
-    "love bombing signs",
     "love bombing quiz",
-    "love bombing relationship",
-    "relationship manipulation test",
-    "dating red flags",
-    "toxic relationship quiz",
-    "emotional manipulation signs",
-    "relationship warning signs",
-    "narcissistic love bombing",
-    "healthy relationship assessment",
+    "relationship red flags",
+    "love bombing detector",
+    "emotional manipulation test",
+    "love bombing signs",
+    "toxic relationship test",
+    "relationship health quiz",
+    "love bombing assessment",
+    "free love bombing test",
   ],
-
-  alternates: {
-    canonical: "https://myloveverse.com/love-tools/love-bombing-test",
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-  },
-
   openGraph: {
-    title: "Love Bombing Test - Are You Being Love Bombed? | LoveVerse",
-    description:
-      "Take the LoveVerse Love Bombing Test to identify signs of excessive affection, emotional manipulation, unhealthy attachment, and relationship warning signals.",
+    title: "Love Bombing Test – Free Relationship Red Flag Detector",
+    description: "Take the free Love Bombing Test to identify if you're experiencing love bombing in your relationship.",
     url: "https://myloveverse.com/love-tools/love-bombing-test",
-    siteName: "LoveVerse",
     type: "website",
-    images: [
-      {
-        url: "/og/love-bombing-test.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Love Bombing Test",
-      },
-    ],
+    siteName: "LoveVerse",
+    images: [{ url: "/og/love-tools.jpg", width: 1200, height: 630, alt: "LoveVerse Love Bombing Test" }],
   },
-
   twitter: {
     card: "summary_large_image",
-    title: "Love Bombing Test | LoveVerse",
-    description:
-      "Take the LoveVerse Love Bombing Test to identify signs of excessive affection and emotional manipulation.",
-    images: ["/og/love-bombing-test.jpg"],
+    title: "Love Bombing Test – Free Relationship Red Flag Detector",
+    description: "Take the free Love Bombing Test to identify if you're experiencing love bombing in your relationship.",
+    images: ["/og/love-tools.jpg"],
   },
+  alternates: { canonical: "https://myloveverse.com/love-tools/love-bombing-test" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 };
 
-export default function LoveBombingTestLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

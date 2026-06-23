@@ -73,7 +73,7 @@ const NAV_SECTIONS: NavSection[] = [
     subs: [],
   },
   {
-    label: "Love Stories",
+    label: "LoveVerse Stories",
     href: "/love-stories",
     icon: <BookHeart className="w-[18px] h-[18px]" />,
     subs: [
@@ -93,7 +93,53 @@ const NAV_SECTIONS: NavSection[] = [
     ],
   },
   {
-    label: "Love Quotes",
+    label: "Love Letters",
+    href: "/love-letters",
+    icon: <BookHeart className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "— For Her —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "For Girlfriend", href: "/love-letters/love-letters-for-girlfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "For Wife", href: "/love-letters/love-letters-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Letters", href: "/love-letters/romantic-love-letters", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      // For Him
+      { label: "— For Him —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "For Boyfriend", href: "/love-letters/love-letters-for-boyfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "For Husband", href: "/love-letters/love-letters-for-husband", icon: <UserPlus className="w-[15px] h-[15px]" /> },
+      // By Occasion
+      { label: "— By Occasion —", href: "#", icon: <CalendarHeart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Anniversary Letters", href: "/love-letters/anniversary-love-letters", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Birthday Letters", href: "/love-letters/birthday-love-letters", icon: <PartyPopper className="w-[15px] h-[15px]" /> },
+      { label: "Valentine's Letters", href: "/love-letters/valentines-love-letters", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Apology Letters", href: "/love-letters/apology-love-letters", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Proposal Letters", href: "/love-letters/proposal-love-letters", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      // By Time & Emotion
+      { label: "— By Time & Emotion —", href: "#", icon: <Sunrise className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Good Morning Letters", href: "/love-letters/good-morning-love-letters", icon: <Sunrise className="w-[15px] h-[15px]" /> },
+      { label: "Good Night Letters", href: "/love-letters/good-night-love-letters", icon: <Moon className="w-[15px] h-[15px]" /> },
+      { label: "Missing You Letters", href: "/love-letters/missing-you-love-letters", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Deep Love Letters", href: "/love-letters/deep-love-letters", icon: <Stars className="w-[15px] h-[15px]" /> },
+      // By Length
+      { label: "— By Length —", href: "#", icon: <Sparkle className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Long Love Letters", href: "/love-letters/long-love-letters", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Short Love Letters", href: "/love-letters/short-love-letters", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      // Special
+      { label: "— Special —", href: "#", icon: <Star className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Long Distance Letters", href: "/love-letters/long-distance-love-letters", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "First Love Letter", href: "/love-letters/first-love-letter", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "AI Letter Generator", href: "/love-letter-generator", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "AI Letter Generator",
+    href: "/love-letter-generator",
+    icon: <Sparkles className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "Create Love Letters", href: "/love-letter-generator", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Love Letter Examples", href: "/love-letters", icon: <BookHeart className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Quotes",
     href: "/quotes",
     icon: <Quote className="w-[18px] h-[18px]" />,
     subs: [
