@@ -129,7 +129,7 @@ const comparisonPages = [
   { title: "Goa vs Maldives Proposal", href: "/compare/goa-vs-maldives", summary: "Beach culture, value and nightlife versus private island luxury." },
   { title: "Kashmir vs Manali Proposal", href: "/compare/kashmir-vs-manali", summary: "Lakehouse luxury and alpine serenity compared with foothill adventure." },
 ];
-
+//ah
 const featuredDestinations = [
   { name: "Maldives", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400", href: "/travel/proposal-destinations/maldives-proposal-guide", label: "Editor's Pick" },
   { name: "Paris", image: "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1200", href: "/travel/proposal-destinations/paris-proposal-guide", label: "Most Romantic" },
