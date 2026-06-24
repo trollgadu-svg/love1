@@ -73,7 +73,7 @@ const NAV_SECTIONS: NavSection[] = [
     subs: [],
   },
   {
-    label: "LoveVerse Stories",
+    label: "Stories",
     href: "/love-stories",
     icon: <BookHeart className="w-[18px] h-[18px]" />,
     subs: [
@@ -93,7 +93,7 @@ const NAV_SECTIONS: NavSection[] = [
     ],
   },
   {
-    label: "Love Letters",
+    label: "Letters",
     href: "/love-letters",
     icon: <BookHeart className="w-[18px] h-[18px]" />,
     subs: [
