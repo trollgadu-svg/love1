@@ -132,7 +132,7 @@ export default function Under1000Page() {
         __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '35 Romantic Gifts Under ₹1,000 ($12) - LoveVerse Editorial 2026 Guide', description: 'Discover premium romantic gifts under ₹1,000 that feel luxurious and thoughtful. Curated by LoveVerse editors.', author: { '@type': 'Organization', name: 'LoveVerse' }, datePublished: '2026-01-01', dateModified: '2026-06-01' })
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: allGifts.map((gift, index) => ({ '@type': 'Product', position: index + 1, name: gift.title, offers: { '@type': 'Offer', price: gift.budget, priceCurrency: 'INR' } })) })
+        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: '35 Romantic Gifts Under ₹1,000 ($12) That Feel Premium and Thoughtful', description: 'Discover beautiful romantic gifts under ₹1,000 ($12) for girlfriends, boyfriends, and couples. Affordable luxury gift ideas with premium presentation.', numberOfItems: allGifts.length, itemListElement: allGifts.map((gift, index) => ({ '@type': 'ListItem', position: index + 1, name: gift.title })) })
       }} />
 
       {/* ===== 1. FRESH GREEN HERO ===== */}

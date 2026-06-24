@@ -144,7 +144,7 @@ export default function Under2000Page() {
         __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]', description: 'Discover premium romantic gifts under ₹2,000 ($24) for couples. Luxury gift ideas with exquisite presentation and lasting sentimental value.', author: { '@type': 'Organization', name: 'LoveVerse' }, datePublished: '2026-01-01', dateModified: '2026-06-01' })
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: allGifts.map((gift, index) => ({ '@type': 'Product', position: index + 1, name: gift.title, offers: { '@type': 'Offer', price: gift.budget, priceCurrency: 'INR' } })) })
+        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: '35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]', description: '35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.', numberOfItems: allGifts.length, itemListElement: allGifts.map((gift, index) => ({ '@type': 'ListItem', position: index + 1, name: gift.title })) })
       }} />
 
       {/* ===== 1. ROYAL PURPLE HERO ===== */}

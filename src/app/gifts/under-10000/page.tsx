@@ -172,9 +172,11 @@ export default function Under10000Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'ItemList',
+          name: '35+ Ultimate Luxury Gifts Under ₹10,000 ($120) for Girlfriend & Boyfriend [2026]',
+          description: 'Discover ultimate luxury romantic gifts under ₹10,000 ($120) featuring fine jewelry, exclusive watches, and bespoke experiences.',
+          numberOfItems: allGifts.length,
           itemListElement: allGifts.map((gift, index) => ({
-            '@type': 'Product', position: index + 1, name: gift.title,
-            offers: { '@type': 'Offer', price: gift.budget, priceCurrency: 'INR' }
+            '@type': 'ListItem', position: index + 1, name: gift.title
           }))
         })
       }} />

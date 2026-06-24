@@ -143,7 +143,7 @@ export default function Under5000Page() {
         __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '35+ Premium Romantic Gifts Under ₹5,000 ($60) [2026]', description: 'Discover premium romantic gifts under ₹5,000 ($60) for couples.', author: { '@type': 'Organization', name: 'LoveVerse' }, datePublished: '2026-01-01', dateModified: '2026-06-01' })
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: allGifts.map((g, i) => ({ '@type': 'Product', position: i + 1, name: g.title, offers: { '@type': 'Offer', price: g.budget, priceCurrency: 'INR' } })) })
+        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: '35+ Premium Romantic Gifts Under ₹5,000 ($60) [2026]', description: 'Discover premium romantic gifts under ₹5,000 ($60) for couples.', numberOfItems: allGifts.length, itemListElement: allGifts.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.title })) })
       }} />
 
       {/* ===== 1. NAVY HERO ===== */}
