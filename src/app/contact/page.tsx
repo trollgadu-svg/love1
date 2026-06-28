@@ -19,14 +19,8 @@ const contactInfo = [
   {
     icon: Star,
     label: "Partnerships",
-    value: "partnerships@loveverse.com",
-    link: "mailto:partnerships@loveverse.com",
-  },
-  {
-    icon: HeadphonesIcon,
-    label: "Support",
-    value: "help@loveverse.com",
-    link: "mailto:help@loveverse.com",
+    value: "myloveverse.business@gmail.com",
+    link: "mailto:myloveverse.business@gmail.com",
   },
   {
     icon: Clock,
