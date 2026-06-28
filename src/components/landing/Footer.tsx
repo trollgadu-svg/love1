@@ -71,7 +71,7 @@ export default function Footer() {
               <div className="mt-5 flex justify-center lg:justify-start gap-2">
 
                 <Link
-                  href="https://www.instagram.com/loveverseofficial_/"
+                  href="https://www.instagram.com/myloveverseofficial/"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Follow LoveVerse on Instagram"

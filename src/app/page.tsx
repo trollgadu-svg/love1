@@ -1,6 +1,8 @@
 import Navbar from "@/components/layout/Navbar";
 import LoveSidebar from "@/components/landing/LoveSidebar";
 import Hero from "@/components/landing/Hero";
+import LoveLetterGeneratorSection from "@/components/landing/LoveLetterGeneratorSection";
+
 import FeaturedCelebrationsSection from "@/components/featuredCelebrations/FeaturedCelebrationsSection";
 import HomeSurprises from "@/components/landing/HomeSurprises";
 import ProposalIdeasHomeSection from "@/components/landing/ProposalIdeasHomeSection";
@@ -25,14 +27,20 @@ export default function HomePage() {
 
         <LoveSidebar />
 
+        
+
         <Hero />
         <FeaturedCelebrationsSection />
 
         <HomeSurprises />
         <SurpriseMomentsSection />
 
+        <LoveLetterGeneratorSection />
+        <SectionDivider />
+
        <LoveStoriesSection/>
        <SectionDivider />
+
 
        <DateIdeasShowcase/>
        <SectionDivider/>

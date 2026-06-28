@@ -409,13 +409,13 @@ export default function LoveVerseIntroPage() {
           </div>
 
           <a
-            href="https://www.instagram.com/loveverseofficial_/"
+            href="https://www.instagram.com/myloveverseofficial/"
             target="_blank"
             rel="noreferrer"
             className="mt-6 sm:mt-8 inline-flex items-center gap-2 text-white/40 text-xs sm:text-sm hover:text-white/60 transition-colors"
           >
             <Instagram className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-            Instagram: <span className="text-white/60">@loveverseofficial_</span>
+            Instagram: <span className="text-white/60">@myloveverseofficial</span>
           </a>
         </div>
       </section>

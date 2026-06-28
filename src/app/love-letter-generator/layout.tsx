@@ -1,52 +1,51 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Love Letter Generator (2026) – Romantic Letters for Girlfriend, Boyfriend & Soulmate | LoveVerse",
+  title: "AI Love Letter Generator – Free Romantic Letter Writer for Every Relationship | LoveVerse",
   description:
-    "Generate personalized love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate, or long-distance partner. Create romantic, emotional, poetic and heartfelt letters instantly.",
-  keywords: [
-    "love letter generator",
-    "romantic letter generator",
-    "love letter for girlfriend",
-    "love letter for boyfriend",
-    "love letter for wife",
-    "love letter for husband",
-    "love letter for soulmate",
-    "love letter for crush",
-    "long distance love letter",
-    "romantic letter writer",
-    "love letter template",
-    "ai love letter",
-    "romantic message generator",
-    "handwritten love letter",
-    "personalized love letter",
-    "anniversary love letter",
-    "birthday love letter",
-    "apology love letter",
-    "valentine love letter",
-  ],
+    "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
   authors: [{ name: "LoveVerse" }],
   category: "Relationships",
+  creator: "LoveVerse",
+  publisher: "LoveVerse",
+  metadataBase: new URL("https://myloveverse.com"),
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
   },
   alternates: {
     canonical: "https://myloveverse.com/love-letter-generator",
   },
   openGraph: {
-    title: "Love Letter Generator (2026) | Romantic Letters for Girlfriend, Boyfriend & Soulmate | LoveVerse",
+    title: "AI Love Letter Generator – Free Romantic Letter for Girlfriend, Boyfriend & More | LoveVerse",
     description:
-      "Generate personalized love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate, or long-distance partner. Create romantic, emotional, poetic and heartfelt letters instantly.",
+      "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
     type: "website",
+    locale: "en_US",
     url: "https://myloveverse.com/love-letter-generator",
     siteName: "LoveVerse",
+    images: [
+      {
+        url: "https://myloveverse.com/og/love-letter-generator.webp",
+        width: 1200,
+        height: 630,
+        alt: "AI Love Letter Generator - Create Beautiful Romantic Letters Instantly",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Love Letter Generator (2026) | Romantic Letters for Girlfriend, Boyfriend & Soulmate | LoveVerse",
+    title: "AI Love Letter Generator – Free Romantic Letter for Every Relationship | LoveVerse",
     description:
-      "Generate personalized love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate, or long-distance partner. Create romantic, emotional, poetic and heartfelt letters instantly.",
+      "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
+    images: ["https://myloveverse.com/og/love-letter-generator.webp"],
   },
 };
 

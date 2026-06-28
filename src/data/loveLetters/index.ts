@@ -282,6 +282,912 @@ You are my home, my horizon, my everything.
 Forever yours,
 [Your Name]`,
   },
+  {
+    id: "gf-11",
+    title: "Your Smile Is My Favorite View",
+    recipient: "girlfriend",
+    occasion: "just because",
+    tone: "cute",
+    length: "short",
+    content: `Hi Beautiful,
+
+Do you know what my favorite view is? It is not a sunset over the ocean or the lights of a city at night. It is your smile. That one particular curve of your lips that says you are truly, genuinely happy.
+
+I saw it this morning when you were reading something on your phone. You had no idea I was watching. Your face softened, your eyes lit up, and that smile appeared. It stopped me in my tracks.
+
+I would trade a thousand grand vistas for one glimpse of your smile.
+
+Keep smiling. It is my favorite thing in the world.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-12",
+    title: "The Notebook You Keep On Your Nightstand",
+    recipient: "girlfriend",
+    occasion: "storytelling",
+    tone: "storytelling",
+    length: "long",
+    content: `My Curious Girlfriend,
+
+I noticed something today. The notebook on your nightstand is getting fuller. I remember when you bought it — a plain maroon journal with no lines, just empty pages waiting to be filled. You said you wanted a place for random thoughts.
+
+I have never read it. I would never invade that private space. But I find myself curious about what lives in those pages. Are they fragments of poetry? Lists of dreams? Letters you will never send?
+
+Here is what I imagine lives in that notebook:
+
+A description of the first time you saw snow fall.
+A sketch of the tree outside your childhood window.
+A list of places you want to visit before you turn thirty.
+The lyrics to a song that made you cry.
+A page where you wrote down everything you love about your mother.
+The name of a perfume you want to try.
+A recipe your grandmother used to make.
+A quote from a book that changed your perspective.
+A note about the day we met, written from your perspective.
+
+I will probably never know what is actually in that notebook. And that is okay. But I love that you have a place for your secret thoughts. I love that you are a person who writes things down.
+
+One day, maybe you will let me read it. Or maybe you will bury it in the backyard for someone to find a hundred years from now. Either way, I love that part of you.
+
+You are endlessly fascinating to me.
+
+Yours, always curious,
+[Your Name]`,
+  },
+  {
+    id: "gf-13",
+    title: "Rainy Sunday Morning With You",
+    recipient: "girlfriend",
+    occasion: "cozy",
+    tone: "dreamy",
+    length: "medium",
+    content: `My Love,
+
+It is raining outside. The kind of soft, steady rain that blurs the windows and makes the world feel muffled and far away. I am lying in bed listening to it, and I wish you were here.
+
+I imagine us on a morning like this. No alarms. No plans. Just the sound of rain and the warmth of blankets. We would make coffee slowly, taking turns pressing the button on the espresso machine. We would read passages from books out loud to each other. We would fall back asleep halfway through the morning, curled around each other like parentheses.
+
+Rainy Sundays were made for exactly this kind of lazy intimacy. The world outside can wait. The emails can pile up. Right now, there is only the rhythm of raindrops and the steady beat of your heart against my chest.
+
+I hope you are having a cozy day wherever you are.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-14",
+    title: "The First Time I Saw You Cry",
+    recipient: "girlfriend",
+    occasion: "memory",
+    tone: "emotional",
+    length: "medium",
+    content: `My Beautiful Girlfriend,
+
+I remember the first time I saw you cry. It was not a dramatic breakup or a tragedy. It was a movie. A dog dies in the first ten minutes, and you were a mess.
+
+But here is the thing — that moment made me fall deeper in love with you.
+
+Not because I enjoy seeing you sad. But because in that moment, I saw how deeply you feel things. You do not protect yourself from emotion. You let it wash over you. You cry at movies. You tear up at weddings of people you barely know. Your heart is so open, so raw, so beautifully alive.
+
+The world will try to harden you. It will try to convince you that vulnerability is weakness. But please never lose your softness. Never stop crying at sad movies. Never stop feeling things so deeply.
+
+Your tears are not a flaw. They are proof that you have a soul that is fully awake.
+
+I love you, soft heart and all.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gf-15",
+    title: "Proud Of You Today",
+    recipient: "girlfriend",
+    occasion: "supportive",
+    tone: "supportive",
+    length: "medium",
+    content: `Hey You,
+
+I just wanted to say that I am so incredibly proud of you.
+
+I know today was hard. I know you were nervous. I know there were moments when you wanted to give up. But you did not. You showed up. You tried. You gave it everything you had.
+
+That is who you are. Even when things are uncertain, you move forward. Even when you are scared, you do not stop.
+
+I see you. I see how hard you work. I see how much you care. I see the late nights and the early mornings and the moments when you push through exhaustion.
+
+You are going to achieve everything you have ever dreamed of. Not because you are lucky — though you are — but because you refuse to settle for anything less.
+
+I believe in you. Always have. Always will.
+
+Your biggest fan,
+[Your Name]`,
+  },
+  {
+    id: "gf-16",
+    title: "The Way You Fit Into My Life",
+    recipient: "girlfriend",
+    occasion: "reflection",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+I was thinking today about how seamlessly you have fit into my life. It is as if there was always a space shaped exactly like you, and I did not even know it existed until you filled it.
+
+Before you, my routines were fine. My days were fine. My life was fine.
+
+Then you arrived, and fine became extraordinary. The spaces in my apartment that used to feel empty now feel complete because your things are there next to mine. My evenings that used to blur together now have distinct memories because you are in them. My future that used to feel vague now has a shape because you are in it.
+
+It is not that you changed who I am. It is that you completed something I did not realize was incomplete.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-17",
+    title: "The Night We Stayed Up Until Dawn",
+    recipient: "girlfriend",
+    occasion: "memory",
+    tone: "nostalgic",
+    length: "long",
+    content: `My Darling,
+
+Remember that night we stayed up until dawn? The one where we started talking at midnight and suddenly the birds were singing and the sky was turning pink? We were not doing anything special. Just talking. Just being together.
+
+I remember what we talked about. You told me about your childhood dog and how you buried his collar under your favorite tree. I told you about the time I got lost in a foreign city and ended up at a festival I was not invited to. We talked about the concept of eternity and whether we believe in past lives. We debated the best pizza topping and argued about which movie had the best soundtrack.
+
+Somewhere around four in the morning, we ran out of things to say and just sat in comfortable silence. You rested your head on my shoulder, and I could feel your breathing slow down as you drifted in and out of sleep.
+
+I remember thinking: This is it. This is what I have been looking for.
+
+Not passion or excitement or grand romance. Just this. Being with someone until the sun comes up and feeling like no time has passed at all.
+
+I would stay up until dawn with you a thousand more times.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gf-18",
+    title: "Coffee Date With You",
+    recipient: "girlfriend",
+    occasion: "memory",
+    tone: "cute",
+    length: "short",
+    content: `Hey Beautiful,
+
+I was walking past our coffee shop today and I stopped. Through the window, I could see our usual table — the one by the window where you always sit because you like watching people walk by.
+
+I remembered our first coffee date. You ordered something complicated with oat milk and caramel. I ordered black coffee like a basic person. You made fun of me for it, and I knew right then that I liked you.
+
+Now our coffee orders have converged. You have me trying oat milk. I have you drinking black coffee on busy mornings. We have merged into one caffeine-addled unit.
+
+I would not have it any other way.
+
+Meet you at our table soon?
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-19",
+    title: "For The Days When You Feel Less Than",
+    recipient: "girlfriend",
+    occasion: "comfort",
+    tone: "comforting",
+    length: "medium",
+    content: `My Love,
+
+I am writing this for the days when you feel less than. The days when the voice in your head is unkind, when you look in the mirror and see flaws instead of beauty, when you compare your journey to everyone else's highlight reel.
+
+On those days, I want you to read this.
+
+You are not less than. You are not behind. You are not failing.
+
+You are exactly where you need to be, learning exactly what you need to learn, becoming exactly who you are meant to become.
+
+The things you see as flaws are the things I find most endearing about you. The curves you wish were different, the habits you wish you could break, the moments you wish you could redo — they are all part of what makes you you.
+
+And I love you. All of you. Every imperfect, beautiful part.
+
+On the hard days, let me be the mirror that shows you your true reflection.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-20",
+    title: "The Song You Played On Repeat",
+    recipient: "girlfriend",
+    occasion: "nostalgic",
+    tone: "nostalgic",
+    length: "medium",
+    content: `My Love,
+
+I still have that song you played on repeat stuck in my head. You know the one. It came out the summer we met, and you played it so many times that Spotify sent you a notification about it.
+
+Now, whenever I hear it, I am transported back to that time. I remember your apartment with the broken air conditioner. I remember the way you sang along off-key but with so much enthusiasm. I remember driving with the windows down, that song playing, your hand resting on my thigh.
+
+Music has this power to bottle a moment in time. That song is our summer. It is the taste of cheap wine and the feeling of new love. It is late-night drives and early morning goodbyes.
+
+I still listen to it sometimes. Just to remember.
+
+Our song.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-21",
+    title: "The Future Home We Will Build",
+    recipient: "girlfriend",
+    occasion: "future",
+    tone: "dreamy",
+    length: "long",
+    content: `My Love,
+
+I have been dreaming about the home we will build together. Not a house, necessarily — though I have ideas about that too — but a home. A place that will hold our life together.
+
+I imagine a kitchen where we will learn to cook complicated recipes and fail gloriously. A living room with a couch that has seen better days but holds the shape of us. A bedroom where we will have our best conversations at 2 AM.
+
+I imagine a bookshelf that grows with us, filled with books we have read to each other. A wall of photographs from our travels. A garden that we will neglect and revive in equal measure.
+
+I imagine Sunday mornings that stretch into afternoons. Arguments that end in laughter. Quiet evenings where we read in the same room without saying a word.
+
+I imagine a home that feels like you. Warm. Welcoming. Full of light.
+
+I cannot wait to build it with you.
+
+Yours, dreaming of home,
+[Your Name]`,
+  },
+  {
+    id: "gf-22",
+    title: "Thank You For The Small Things",
+    recipient: "girlfriend",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "short",
+    content: `Hey You,
+
+Thank you for the small things.
+
+Thank you for buying my favorite snacks without being asked. Thank you for sending me photos of dogs you see on the street. Thank you for remembering the name of that colleague I mentioned once. Thank you for making the bed even when you are running late. Thank you for laughing at my bad jokes.
+
+Thank you for existing.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-23",
+    title: "You Are My Safe Space",
+    recipient: "girlfriend",
+    occasion: "comfort",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+You are my safe space.
+
+When the world feels too loud, too demanding, too chaotic, I come to you. And somehow, just being in your presence, things quiet down. The noise fades. The pressure lifts.
+
+I do not have to perform for you. I do not have to be impressive or interesting or put-together. I can just be. Exhausted. Messy. Uncertain. And you do not flinch.
+
+You meet me where I am, without judgment, without expectations. You offer me your steady presence, and it is the most grounding thing I have ever known.
+
+Thank you for being my sanctuary.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gf-24",
+    title: "The Adventure Of Growing Together",
+    recipient: "girlfriend",
+    occasion: "future",
+    tone: "inspirational",
+    length: "long",
+    content: `My Beautiful Girlfriend,
+
+They say that people change over time. And they are right. We will not be the same people five years from now that we are today. That used to scare me — the idea that love requires two people to stay the same in order to last.
+
+But I have realized that the opposite is true. The most beautiful love stories are the ones where two people change together. Where they grow in the same direction. Where they evolve alongside each other, like trees whose roots intertwine as they reach for the sun.
+
+I am excited to watch you change. I am excited to discover the person you will become. I am excited to change alongside you, to adapt to each other, to find new ways to love each other at every stage.
+
+We are not static. We are growing. Together.
+
+That is the adventure I signed up for.
+
+I love you, today and every future version of you.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gf-25",
+    title: "The Dinner You Burned And We Laughed About",
+    recipient: "girlfriend",
+    occasion: "funny",
+    tone: "funny",
+    length: "short",
+    content: `Hey Chef,
+
+Remember the dinner you burned? The one where the smoke alarm went off and we had to open every window in the apartment? The pasta was unrecognizable. The sauce had evaporated into a strange crust at the bottom of the pan.
+
+And we laughed. We laughed so hard we could not breathe. We ended up ordering pizza and eating it on the floor because the kitchen smelled like a campfire.
+
+I think about that night often. Not the burned food. But the way we handled it. The way we chose laughter over frustration. The way we turned a disaster into a memory.
+
+That is us. And I love us.
+
+Please keep burning dinners. The memories are worth it.
+
+Love,
+[Your Name]`,
+  },
+  {
+    id: "gf-26",
+    title: "The Woman You Are Becoming",
+    recipient: "girlfriend",
+    occasion: "inspirational",
+    tone: "proud",
+    length: "medium",
+    content: `My Love,
+
+I have been watching you lately. Not in a creepy way — in the way that someone watches someone they love grow.
+
+I see the woman you are becoming. More confident than you were a year ago. More sure of what you want. More willing to say no to things that drain you and yes to things that light you up.
+
+You are shedding the versions of yourself that no longer fit. You are stepping into your power. You are becoming more fully yourself with every passing month.
+
+It is beautiful to witness.
+
+I am proud of you. Not for any specific achievement — though I am proud of those too — but for the courage it takes to grow. For the bravery it requires to change.
+
+Keep becoming.
+
+I will be right here, cheering you on.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-27",
+    title: "The Way You Laugh At My Jokes",
+    recipient: "girlfriend",
+    occasion: "cute",
+    tone: "playful",
+    length: "short",
+    content: `Hey Beautiful,
+
+I love the way you laugh at my jokes.
+
+Even the bad ones. Especially the bad ones.
+
+You have this laugh that starts in your chest and works its way up until your whole face is involved. Your eyes crinkle. Your head tilts back. Sometimes you snort, which makes me laugh even harder.
+
+I find myself trying to make you laugh on purpose. Not because I am trying to be funny, but because your laugh is addictive. I want to be the reason for that sound.
+
+Keep laughing. I will keep trying to earn it.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-28",
+    title: "The First Time We Traveled Together",
+    recipient: "girlfriend",
+    occasion: "travel memory",
+    tone: "storytelling",
+    length: "long",
+    content: `My Love,
+
+I was looking at photos from our first trip together. Do you remember? We argued about what to pack. We missed our train and had to wait three hours at the station. Our Airbnb host canceled at the last minute, and we ended up in a strange hotel with questionable wallpaper.
+
+And it was the best trip of my life.
+
+Not because everything went perfectly. But because we navigated every disaster together with grace and humor. When we missed the train, you found a bookstore nearby and we spent the afternoon discovering obscure graphic novels. When the Airbnb fell through, you turned the hotel into an adventure, finding a diner across the street that served the best pancakes we have ever had.
+
+I learned something about you on that trip. I learned that you are the person I want beside me when things go wrong. Because you do not crumble. You adapt. You find joy in unexpected places.
+
+Traveling with you taught me that home is not a place. It is a person.
+
+And you are my home, wherever we are.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-29",
+    title: "The Quiet Morning I Watched You Sleep",
+    recipient: "girlfriend",
+    occasion: "tender",
+    tone: "dreamy",
+    length: "medium",
+    content: `My Love,
+
+This morning, I woke up before you. The light was soft and gray through the curtains. You were still sleeping, your face relaxed, your breathing deep and even.
+
+I watched you for a while. I know that sounds strange, but I could not help it. In sleep, you looked so peaceful. The lines of worry that sometimes appear during the day were gone. Your hand was resting on the pillow next to your face, fingers slightly curled.
+
+I thought about all the mornings I hope to have like this. Waking up next to you. Watching the light shift across your face. Feeling the quiet intimacy of being present while you rest.
+
+These are the moments I will remember. Not the grand gestures, but the ordinary magic of being with you.
+
+I love you. Sleep well, my love.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gf-30",
+    title: "Everything I Want To Tell You In One Letter",
+    recipient: "girlfriend",
+    occasion: "deep love",
+    tone: "heartfelt",
+    length: "long",
+    content: `My Dearest Love,
+
+If I could pour everything I feel for you into one letter, it would overflow these pages. But let me try.
+
+I love you. Those two words carry more weight than any poem I could write, any gesture I could make. I love you in the morning when your hair is messy and your eyes are barely open. I love you in the evening when we are tired and quiet. I love you in the middle of an argument when frustration runs high because underneath it all, I am still on your side.
+
+You have changed me. Not in the dramatic, movie-montage way. But in the subtle, day-by-day way that true transformation happens. You have softened my edges. You have expanded my capacity for patience. You have taught me that love is not something you fall into, but something you build, brick by brick, choice by choice.
+
+I want to build with you. I want to be the person you turn to when life gets complicated. I want to be the steady presence in your chaotic world. I want to celebrate your victories as if they were my own and hold space for your sorrows as if they were mine.
+
+You are not just my girlfriend. You are my partner, my confidante, my favorite person. You are the highlight of my day and the dream I come home to.
+
+Thank you for choosing me. Thank you for staying. Thank you for being exactly who you are.
+
+I love you. Today. Tomorrow. Always.
+
+Yours, completely and forever,
+[Your Name]`,
+  },
+  {
+    id: "gf-31",
+    title: "The Text You Sent That Made My Day",
+    recipient: "girlfriend",
+    occasion: "cute",
+    tone: "cute",
+    length: "short",
+    content: `Hey You,
+
+Remember the text you sent me yesterday? Just a random photo of a cloud that looked like a dragon. No context. No explanation. Just a cloud dragon.
+
+It made my entire day.
+
+I love that you think of me when you see something funny or strange or beautiful. I love that you share your world with me in these small, casual ways. I love that we have built a language of inside jokes and random updates.
+
+Keep sending me clouds. I will keep smiling at every single one.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-32",
+    title: "The Day I Realized You Were The One",
+    recipient: "girlfriend",
+    occasion: "reflection",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+I have been asked before: When did you know she was the one? And I never had a single answer until I realized it was not one moment. It was a thousand small ones.
+
+It was the way you made me tea without asking. It was the way you remembered that I do not like pickles. It was the way you listened to me talk about something I was passionate about, even though you had no interest in the topic. It was the way you looked at me when you thought I was not paying attention, your gaze soft and full of something I could not name.
+
+It was the way you handled bad news with grace. The way you celebrated small victories. The way you were kind to people who could do nothing for you.
+
+It was not one moment. It was all of them, adding up over time, until one day I looked at you and realized: This is the person I want beside me for everything.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-33",
+    title: "The Dream I Had About Us",
+    recipient: "girlfriend",
+    occasion: "dreamy",
+    tone: "dreamy",
+    length: "medium",
+    content: `My Love,
+
+I had a dream about us last night. It was not particularly dramatic or meaningful. We were just living. You were reading on the couch, and I was cooking something in the kitchen. The radio was playing. You laughed at something you read and read it out loud to me. I came over and kissed the top of your head.
+
+That was it. That was the dream.
+
+But when I woke up, I felt this deep sense of peace. Because the dream felt like a memory of something that has not happened yet. It felt like a preview of our future.
+
+I want that life with you. The simple, beautiful, ordinary life. Where we exist in the same space, doing our own things, touching base every so often with a kiss or a shared laugh.
+
+I cannot wait for that life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-34",
+    title: "Why I Love Your Morning Voice",
+    recipient: "girlfriend",
+    occasion: "cute",
+    tone: "playful",
+    length: "short",
+    content: `Hey Beautiful,
+
+Your morning voice is my favorite version of you. It is raspy and low and slightly confused. You sound like you have just returned from a very long journey and are still adjusting to being back.
+
+You say the funniest things in your morning voice. Half-formed thoughts. Nonsensical questions. Declarations about breakfast that you will not remember making.
+
+I love it. I love the unfiltered, uninhibited version of you that exists before the world gets its hands on you.
+
+Please never stop being a morning person. Or a non-morning person. Whatever you are. I love you either way.
+
+Yours, sleepily,
+[Your Name]`,
+  },
+  {
+    id: "gf-35",
+    title: "The Anniversary Of Our First Fight",
+    recipient: "girlfriend",
+    occasion: "reflection",
+    tone: "reflective",
+    length: "medium",
+    content: `My Love,
+
+Do you remember our first real fight? It was about something stupid. I do not even remember what started it. But I remember how it ended.
+
+We both said things we did not mean. We both retreated to our separate corners. I spent the night convinced our relationship was over.
+
+But the next morning, you texted me. Not an apology. Not an explanation. Just a photo of a dog wearing a sweater. And under it: "I still love you."
+
+That was when I knew we would be okay. Not because we would never fight again — we have, and we will. But because we know how to find our way back to each other.
+
+Fights do not scare me anymore. Because I know that at the end of every argument, there is a photo of a dog in a sweater waiting for us.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-36",
+    title: "The Quality I Admire Most In You",
+    recipient: "girlfriend",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+Of all the things I admire about you — and there are many — the quality I admire most is your resilience.
+
+I have seen you face things that would break most people. I have watched you navigate loss, disappointment, and uncertainty. And through it all, you have kept moving forward. Not because you are immune to pain, but because you refuse to let pain define you.
+
+You have this quiet strength that does not announce itself. It is not loud or aggressive. It is the steady current beneath the surface of your everyday life. It is what gets you out of bed on the hard days. It is what makes you try again after failure.
+
+I admire your resilience. I learn from it. I am grateful to witness it.
+
+Keep being strong. But also know that you do not have to be strong alone. I am here.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-37",
+    title: "The Question I Forget To Ask",
+    recipient: "girlfriend",
+    occasion: "curious",
+    tone: "tender",
+    length: "short",
+    content: `Hey You,
+
+I ask you how your day was. I ask you what you want for dinner. I ask you if you have seen my keys.
+
+But there is a question I forget to ask.
+
+How are you? Not the surface-level answer. The real one. How is your heart? How is your mind? How are you sleeping? What is worrying you? What are you excited about?
+
+I want to ask this question more often. And I want to really listen to the answer.
+
+So: How are you, really?
+
+I am listening.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-38",
+    title: "The Version Of You Only I Get To See",
+    recipient: "girlfriend",
+    occasion: "intimate",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+There is a version of you that only I get to see.
+
+The world sees the put-together version. The one who has her life in order, who answers emails promptly, who shows up on time. But I get to see the version that exists behind closed doors.
+
+The one who dances badly in the kitchen. The one who cries at car commercials. The one who talks to her plants. The one who has irrational fears about moths. The one who still sleeps with the stuffed animal from her childhood.
+
+I love that version of you. I love that you trust me enough to show me the parts of yourself that you keep hidden from everyone else. I love that I get to know the real you — not the curated version, but the messy, contradictory, beautiful human being underneath.
+
+Thank you for letting me in.
+
+I love you, all of you,
+[Your Name]`,
+  },
+  {
+    id: "gf-39",
+    title: "For The Nights You Cannot Sleep",
+    recipient: "girlfriend",
+    occasion: "comfort",
+    tone: "comforting",
+    length: "medium",
+    content: `My Love,
+
+On the nights when sleep will not come, when your mind is racing with a thousand thoughts, I want you to know something.
+
+You are safe.
+
+The things you are worrying about — they will work out. The questions that are keeping you awake — they will find answers. The fears that feel overwhelming in the dark — they will seem smaller in the morning light.
+
+I know it is hard to believe that when you are in the middle of it. I know that logic cannot always reach the places where anxiety lives. But I am telling you anyway, because sometimes we need to hear something enough times before we believe it.
+
+You are safe. You are loved. You are not alone.
+
+Try to rest. I am here. Always.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-40",
+    title: "The Letter You Will Read On Our Wedding Day",
+    recipient: "girlfriend",
+    occasion: "future",
+    tone: "passionate",
+    length: "long",
+    content: `My Love,
+
+I am writing this now, long before you will read it. I do not know when our wedding day will be. I do not know what dress you will wear or what song will play when you walk down the aisle. I do not know if it will be sunny or raining, indoors or outdoors, intimate or grand.
+
+But I know this: I will be waiting for you at the end of that aisle. And when I see you, everything else will disappear.
+
+I have loved you in so many versions. I have loved you in the morning and at night. I have loved you through joy and sorrow. I have loved you when it was easy and when it was hard. And I will keep loving you, in every version of ourselves that we become.
+
+On our wedding day, I will promise you things. I will promise to be faithful, to be present, to be your partner in everything. But the most important promise I will make is this: I will keep choosing you.
+
+Every day. Every challenge. Every season. I will choose you.
+
+Because you are my person. You are my home. You are the love of my life.
+
+Until that day arrives, I will be here, loving you with everything I have.
+
+Yours, already yours,
+[Your Name]`,
+  },
+  {
+    id: "gf-41",
+    title: "Why I Love Watching You Cook",
+    recipient: "girlfriend",
+    occasion: "tender",
+    tone: "tender",
+    length: "short",
+    content: `Hey Beautiful,
+
+I love watching you cook. The way you taste things as you go. The way you adjust seasonings by instinct. The way you hum while you stir.
+
+You are completely in your element. Focused but relaxed. Creative but precise.
+
+Sometimes I just sit at the kitchen counter and watch you. You think I am on my phone, but I am watching you. The way you bite your lip when you are concentrating. The way you dance a little when a song you like comes on.
+
+I love our life together. Even the ordinary moments. Especially the ordinary moments.
+
+You are the best thing in my kitchen. And my life.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-42",
+    title: "The Thing About Your Eyes",
+    recipient: "girlfriend",
+    occasion: "romantic",
+    tone: "poetic",
+    length: "short",
+    content: `My Love,
+
+The thing about your eyes is that they change color depending on the light. Sometimes they are green, sometimes brown, sometimes a shade I do not have a name for.
+
+The thing about your eyes is that they crinkle at the corners when you smile genuinely, and that is how I know your smile is real.
+
+The thing about your eyes is that they give you away. You cannot hide your feelings from me because your eyes tell me everything.
+
+The thing about your eyes is that when they look at me, I feel seen in a way I have never felt before.
+
+I love your eyes. I love everything they say without words.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gf-43",
+    title: "The Way You Care About People",
+    recipient: "girlfriend",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+I have been thinking about the way you care about people. It is not performative. It is not about being seen as a good person. You genuinely, deeply care about the well-being of others.
+
+I see it in the way you check in on your friends when they are going through hard times. I see it in the way you remember small details about people's lives. I see it in the way you give your time and energy without keeping score.
+
+Your capacity for compassion is one of the things I love most about you. In a world that often feels selfish, you are a reminder that kindness still exists.
+
+Thank you for being the person you are. The world is better because of you. And I am better because of you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-44",
+    title: "The Night You Fell Asleep On My Shoulder",
+    recipient: "girlfriend",
+    occasion: "memory",
+    tone: "nostalgic",
+    length: "short",
+    content: `Hey You,
+
+Remember the night you fell asleep on my shoulder on the train? We were both exhausted. You leaned into me, and within minutes, you were out. Your breathing slowed. Your hand relaxed in mine.
+
+I sat there for the rest of the ride, not moving, not wanting to wake you. People got on and off. The city passed by outside the window. And I just sat there, holding you up, feeling the weight of your trust.
+
+It was one of the best moments of my life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-45",
+    title: "The Life I Want To Give You",
+    recipient: "girlfriend",
+    occasion: "future",
+    tone: "inspirational",
+    length: "medium",
+    content: `My Love,
+
+I have been thinking about the life I want to give you.
+
+Not a life of luxury — though I would give you that too if I could. But a life of small, consistent joys. A life where you feel safe. A life where you are free to pursue your passions without guilt. A life where you are loved so thoroughly that you never doubt your worth.
+
+I want to give you a home where you can be your truest self. A partnership where your voice is heard and valued. A future where your dreams are not sacrificed but nurtured.
+
+I want to give you a love that is steady. Not the kind that burns bright and fades, but the kind that endures. The kind that is still there on Monday morning, not just Saturday night.
+
+This is the life I want to build with you. Day by day. Choice by choice.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-46",
+    title: "Your Weird Habits That I Adore",
+    recipient: "girlfriend",
+    occasion: "funny",
+    tone: "playful",
+    length: "short",
+    content: `Hey Weirdo,
+
+You have some strange habits, and I adore every single one of them.
+
+The way you eat Oreos by scraping the cream off first with your teeth. The way you organize your closet by color even though you can never find anything. The way you talk to yourself when you think no one is listening. The way you have a specific mug for each day of the week.
+
+These quirks are what make you you. And I love you exactly as you are — strange habits and all.
+
+Please never change. Well, maybe the Oreo thing. That one is objectively wrong.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-47",
+    title: "The Heartbreak You Carried Before Me",
+    recipient: "girlfriend",
+    occasion: "comfort",
+    tone: "comforting",
+    length: "medium",
+    content: `My Love,
+
+I know there was a before me. I know there were heartbreaks and disappointments. I know there were versions of you that loved and lost.
+
+Sometimes I think about the person you were before we met. The wounds you carried. The walls you built. The lessons you learned the hard way.
+
+I wish I could have been there to protect you from some of that pain. But I also know that those experiences shaped you into the person I love today. Your scars are part of your story.
+
+What I want you to know is this: You do not have to carry those hurts alone anymore. I am here. I will be gentle with your heart. I will not add to your collection of wounds.
+
+You are safe with me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gf-48",
+    title: "When You Accomplished Something Big",
+    recipient: "girlfriend",
+    occasion: "proud",
+    tone: "proud",
+    length: "medium",
+    content: `My Love,
+
+I will never forget the day you achieved that thing you had been working toward for so long. I watched you prepare, struggle, doubt yourself, and keep going anyway. I watched you put in the work when no one was watching.
+
+And then you did it. You actually did it.
+
+My heart swelled with so much pride I thought it might burst. Not because I doubted you — I never did — but because I knew how much it meant to you. I knew the sacrifices you had made. I knew the nights you stayed up, the moments you wanted to quit, the strength it took to keep going.
+
+You did that. You.
+
+And I have never been prouder of anyone in my life.
+
+I love you. Keep achieving. Keep growing. Keep proving everyone who ever doubted you wrong.
+
+Your biggest fan,
+[Your Name]`,
+  },
+  {
+    id: "gf-49",
+    title: "The Peace I Find In Your Presence",
+    recipient: "girlfriend",
+    occasion: "reflection",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+There is a peace I find in your presence that I have never found anywhere else.
+
+When I am with you, my mind stops racing. The constant hum of anxiety that lives in my chest quiets down. I breathe deeper. I move slower. I exist more fully.
+
+It is not that you fix everything. It is that you make everything feel manageable. The problems are still there, but they seem smaller. The worries still exist, but they feel less overwhelming.
+
+Some people drain your energy. Some people add to your stress. But you — you are restorative. Being with you is like coming up for air after being underwater.
+
+I hope I give you some of that peace too.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gf-50",
+    title: "Every Version Of You, Past And Future",
+    recipient: "girlfriend",
+    occasion: "soulmate",
+    tone: "soulmate",
+    length: "long",
+    content: `My Beautiful Soulmate,
+
+I have been thinking about all the versions of you that exist.
+
+The child you were — curious and fearless, with scraped knees and too many questions. The teenager you were — awkward and hopeful, trying to figure out who you were. The young adult you were — making mistakes, learning lessons, becoming.
+
+The you of today — the person I love. The person who has been shaped by joy and pain, by success and failure, by every choice that led you here.
+
+And the future versions of you — the woman you are still becoming. The one who will grow wiser, stronger, more fully herself. I cannot wait to meet her.
+
+I love every version of you. Past, present, and future. They are all part of the person I have chosen.
+
+You are my soulmate. Not because we are the same, but because we complete each other. Not because we never struggle, but because we always find our way back.
+
+Thank you for being you. In every version.
+
+Yours, through all time,
+[Your Name]`,
+  },
 ];
 
 // ──────────────────────────────────────────────────
@@ -535,6 +1441,892 @@ I see us growing old together. Our hands still intertwined, our love still stron
 My future is with you. I do not know all the details, but I know that much.
 
 I love you, today, tomorrow, and always.
+
+Yours, forever and always,
+[Your Name]`,
+  },
+  {
+    id: "bf-11",
+    title: "The Strongest Man I Know",
+    recipient: "boyfriend",
+    occasion: "appreciation",
+    tone: "proud",
+    length: "medium",
+    content: `My Love,
+
+You are the strongest man I know. And I am not just talking about physical strength — though that is impressive too. I am talking about the quiet strength you carry every day.
+
+The strength to keep going when things are hard. The strength to admit when you are wrong. The strength to be vulnerable with me. The strength to cry when you need to. The strength to ask for help.
+
+Real strength is not about never falling. It is about getting back up. And I have watched you get back up more times than I can count.
+
+I am so proud of the man you are. Not for any specific achievement, but for the character you show every single day.
+
+You are my hero.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-12",
+    title: "The Way You Make Me Laugh",
+    recipient: "boyfriend",
+    occasion: "funny",
+    tone: "playful",
+    length: "short",
+    content: `Hey You,
+
+You know what I love most about you? The way you make me laugh.
+
+Not just a polite chuckle. I am talking about the kind of laugh that makes my stomach hurt and tears stream down my face. The kind of laugh that makes people in the next room wonder what is going on.
+
+You have this gift of finding humor in everyday situations. You can make a trip to the grocery store feel like a comedy show. You can turn a bad day into a good one with a single silly comment.
+
+I never knew I could laugh this much with one person. Thank you for being my personal comedian.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-13",
+    title: "I See The Pressure You Carry",
+    recipient: "boyfriend",
+    occasion: "supportive",
+    tone: "comforting",
+    length: "medium",
+    content: `My Love,
+
+I see the pressure you carry. I see the weight on your shoulders that you try to hide from everyone, including me. I see the way you push yourself, the way you take on more than you should, the way you feel responsible for everything.
+
+I want you to know that you do not have to carry it all alone. That is what partnership means. I am here to share the load.
+
+You do not have to be strong all the time. You do not have to have all the answers. You do not have to solve every problem by yourself.
+
+Let me help you. Let me carry some of the weight. Let me be the person you can lean on when you are tired.
+
+You have carried so much for so long. Rest now. I have you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-14",
+    title: "The Day You Stood Up For Me",
+    recipient: "boyfriend",
+    occasion: "memory",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+I will never forget the day you stood up for me. Someone had said something unkind, and you did not hesitate. You defended me with such conviction, such certainty, that I felt like the most protected person in the world.
+
+But here is the thing — I did not need you to defend me. I can fight my own battles. What moved me was that you wanted to. That your instinct was to protect me.
+
+That moment showed me something about your character. You are loyal. You are protective. You do not tolerate anyone hurting the people you love.
+
+I felt so safe in that moment. So cherished. So loved.
+
+Thank you for being my protector. But also thank you for knowing when I do not need protecting.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-15",
+    title: "Your Hands",
+    recipient: "boyfriend",
+    occasion: "romantic",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+I love your hands.
+
+I love the way they look when they are holding a coffee cup. I love the way they move when you are explaining something. I love the way they feel when they are holding mine.
+
+Your hands are strong but gentle. Capable but tender. They work hard and they hold me softly.
+
+I love when you run your fingers through my hair. I love when you trace patterns on my skin. I love when you cup my face and kiss me.
+
+Your hands are one of my favorite things about you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-16",
+    title: "The Way You Love Your Family",
+    recipient: "boyfriend",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+One of the things that made me fall in love with you is the way you love your family.
+
+I see the way you take care of them. The way you check in on your parents. The way you are patient with your siblings. The way you show up for family events even when you are tired.
+
+The way a man treats his family tells you a lot about his character. And the way you treat yours tells me that you are kind, loyal, and deeply loving.
+
+I know that the way you love your family is the way you will love our family someday. And that makes me so excited for our future.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-17",
+    title: "The Night We Talked Until 4 AM",
+    recipient: "boyfriend",
+    occasion: "memory",
+    tone: "nostalgic",
+    length: "long",
+    content: `My Love,
+
+Remember that night we talked until 4 AM? We were lying in bed, the lights were off, and we just started talking. About everything. About nothing.
+
+We talked about our childhoods. The things we were afraid of as kids. The dreams we had that we have since let go of. The people who shaped us.
+
+We talked about our fears. The ones we do not admit to anyone. The ones that keep us up at night. The ones that feel silly in the light of day.
+
+We talked about our hopes. The places we want to go. The things we want to achieve. The person we want to become.
+
+Somewhere around 3 AM, I realized something. I had never been this open with anyone before. And it was not because you asked the right questions. It was because you created a space where I felt safe enough to answer them honestly.
+
+That night changed something in me. It made me trust you in a way I had never trusted anyone.
+
+Thank you for staying up with me. For listening. For sharing yourself with me too.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-18",
+    title: "Why I Admire Your Ambition",
+    recipient: "boyfriend",
+    occasion: "inspirational",
+    tone: "proud",
+    length: "medium",
+    content: `My Love,
+
+I admire your ambition. The way you set goals and work toward them with relentless determination. The way you refuse to settle for mediocrity. The way you dream big and then put in the work to make those dreams real.
+
+Some people talk about what they want to do. You actually do it.
+
+I have watched you sacrifice short-term comfort for long-term gain. I have watched you work late, study hard, and push through exhaustion because you know what you are working toward.
+
+Your ambition is not about ego or status. It is about becoming the best version of yourself. And that is something I deeply respect.
+
+Keep chasing your dreams. I will be right here, cheering you on every step of the way.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-19",
+    title: "The Way You Hold Me When I Cry",
+    recipient: "boyfriend",
+    occasion: "comfort",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+Do you know what I love about the way you hold me when I cry? You do not try to fix it. You do not tell me to stop. You do not offer solutions or advice.
+
+You just hold me.
+
+You wrap your arms around me and let me fall apart in the safety of your embrace. You let me cry until I have no tears left. You stroke my hair and let me know, without words, that I am not alone.
+
+Sometimes there is nothing to fix. Sometimes I just need to feel my feelings. And you understand that. You give me space to be human.
+
+Thank you for not being afraid of my tears. Thank you for holding space for my emotions. Thank you for loving me through every feeling.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-20",
+    title: "The Future Father You Will Be",
+    recipient: "boyfriend",
+    occasion: "future",
+    tone: "dreamy",
+    length: "medium",
+    content: `My Love,
+
+I was thinking today about the father you will be someday. And the thought made me smile so big.
+
+I imagine you teaching our children how to ride a bike. Patiently running behind them, letting them fall, helping them get back up. I imagine you reading bedtime stories with different voices for each character. I imagine you at school events, cheering louder than any other parent.
+
+I imagine you teaching them important things. Kindness. Integrity. How to treat others with respect. How to chase their dreams. I imagine you being the kind of father they will look up to and confide in.
+
+You have so much love to give. I see it in the way you care about the people in your life. And I know you will pour that love into our children.
+
+I cannot wait to see you become a father. You are going to be amazing.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-21",
+    title: "For The Days When You Feel Invisible",
+    recipient: "boyfriend",
+    occasion: "supportive",
+    tone: "comforting",
+    length: "medium",
+    content: `My Love,
+
+On the days when you feel invisible, when you feel like no one sees how hard you are trying, when you wonder if any of it matters — I want you to know that I see you.
+
+I see the effort you put in when no one is watching. I see the way you show up even when you do not want to. I see the sacrifices you make that go unnoticed.
+
+You matter. Not because of what you achieve, but because of who you are. Your worth is not tied to your productivity or your success. It is inherent. It is unchanging.
+
+And I see you. I will always see you.
+
+On the invisible days, look at me. I am right here. I see you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-22",
+    title: "Your Quiet Competence",
+    recipient: "boyfriend",
+    occasion: "appreciation",
+    tone: "proud",
+    length: "short",
+    content: `Hey Handsome,
+
+One of the things I love about you is your quiet competence. You do not need to announce what you are going to do. You just do it.
+
+You fix things around the house without being asked. You handle difficult situations with calm efficiency. You figure things out without making a fuss.
+
+You are not the type to boast or show off. You just quietly get things done. And I find that incredibly attractive.
+
+Thank you for being the person who handles things. I notice. And I appreciate it more than you know.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-23",
+    title: "The Day We Met",
+    recipient: "boyfriend",
+    occasion: "memory",
+    tone: "nostalgic",
+    length: "long",
+    content: `My Love,
+
+Do you remember the day we met? I remember everything about it. The weather. What I was wearing. The song that was playing when you walked in.
+
+I remember being struck by how comfortable you seemed. Not in an arrogant way, but in a way that suggested you were at peace with who you were. You were not trying to impress anyone. You were just being yourself.
+
+We talked for hours that first time. I remember thinking that I could listen to you talk forever. Your voice had this quality that made everything you said sound important.
+
+When we said goodbye, I remember feeling something I could not name. A pull. A curiosity. A desire to know more.
+
+I did not know then that you would become the most important person in my life. But looking back, I realize that something in me knew. Something in me recognized you before my mind could catch up.
+
+Thank you for being the person I was looking for, even before I knew I was looking.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-24",
+    title: "You Deserve Softness",
+    recipient: "boyfriend",
+    occasion: "comfort",
+    tone: "comforting",
+    length: "short",
+    content: `My Love,
+
+You deserve softness.
+
+The world asks so much of you. It asks you to be strong, to provide, to protect, to perform. It asks you to suppress your emotions and carry on.
+
+But with me, you do not have to be any of those things. With me, you can be soft. You can be tired. You can be unsure. You can be vulnerable.
+
+I will hold you without judgment. I will listen without trying to fix. I will love you without conditions.
+
+You deserve softness. And I will give it to you, always.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-25",
+    title: "The Way You Look At Me",
+    recipient: "boyfriend",
+    occasion: "romantic",
+    tone: "passionate",
+    length: "short",
+    content: `My Love,
+
+The way you look at me is my favorite thing.
+
+You have this look — your eyes soften, your focus narrows, and for a moment, it is like nothing else exists. You are not looking at my face or my body. You are looking at me. The real me.
+
+I feel so seen when you look at me like that. So known. So loved.
+
+I hope you can see the same thing in my eyes when I look at you. Because I feel the same way.
+
+Keep looking at me like that. I will spend my whole life trying to deserve that look.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-26",
+    title: "When You Cook For Me",
+    recipient: "boyfriend",
+    occasion: "tender",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+There is something so intimate about watching you cook for me. The way you move around the kitchen with purpose. The way you taste and adjust. The way you plate the food with care.
+
+It is not just about the food — though the food is always delicious. It is about the act of nourishing me. The time and effort you put into creating something that will sustain me.
+
+When you cook for me, I feel cared for. I feel like I matter. I feel like you want to take care of me.
+
+Thank you for every meal you have made me. Thank you for every time you have fed me, not just with food, but with love.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-27",
+    title: "The Best Quality About You",
+    recipient: "boyfriend",
+    occasion: "appreciation",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+If I had to choose the best quality about you — and this is hard because there are so many — I would say it is your kindness.
+
+Not the performative kindness that people show in public. But the quiet, consistent kindness you show when no one is watching. The way you are patient with service staff. The way you help strangers without expecting anything in return. The way you are gentle with people who are struggling.
+
+Your kindness is not a strategy. It is not a way to get people to like you. It is simply who you are, at your core.
+
+In a world that can be cruel, your kindness is a gift. To everyone who knows you. But especially to me.
+
+Thank you for being kind. It is the sexiest thing about you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-28",
+    title: "The Trip That Almost Did Not Happen",
+    recipient: "boyfriend",
+    occasion: "adventure",
+    tone: "storytelling",
+    length: "long",
+    content: `My Love,
+
+Remember the trip that almost did not happen? We had planned it for months. Then your work schedule changed. Then my car broke down. Then the weather forecast looked terrible. Everything was working against us.
+
+We almost canceled. We were sitting on your couch, laptops open, ready to email the cancellation. And then you looked at me and said, "Let us just go anyway."
+
+So we went. It rained the entire weekend. The cabin we rented had a leaky roof. The hiking trails were closed. By all measures, it was a disaster.
+
+But it was the best trip of my life.
+
+We spent the weekend playing board games by the fireplace. We read books out loud to each other. We made elaborate meals with the limited groceries we had. We talked more deeply than we had in months.
+
+That trip taught me something important. It is not about the destination. It is about who you are with. And being with you makes any place feel like paradise.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-29",
+    title: "The Apology You Did Not Have To Make",
+    recipient: "boyfriend",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+I still think about the apology you gave me that one time. The one you did not have to make.
+
+You had not done anything wrong. It was a misunderstanding. Most people would have stood their ground, insisted they were right, let the argument fester.
+
+But you did not. You came to me and apologized — not because you were wrong, but because our relationship mattered more than being right.
+
+That moment showed me so much about your character. It showed me that you value us over your ego. It showed me that you are secure enough to apologize even when it is not your fault. It showed me that you prioritize connection over winning.
+
+That is rare. That is precious. That is one of the reasons I love you.
+
+Thank you for choosing us.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-30",
+    title: "The Man You Are Becoming",
+    recipient: "boyfriend",
+    occasion: "inspirational",
+    tone: "proud",
+    length: "long",
+    content: `My Love,
+
+I have been with you long enough to see you grow. And let me tell you — the man you are becoming is extraordinary.
+
+You are more patient than you used to be. More self-aware. More intentional about the way you move through the world.
+
+I see the way you handle challenges now compared to when we first started dating. You used to react. Now you respond. You used to let your emotions control you. Now you understand them. You used to avoid difficult conversations. Now you lean into them.
+
+Growth is not always visible in the moment. But when I look back at the man I met and compare him to the man I am with now, I am in awe.
+
+You are becoming the best version of yourself. And I am so honored to witness it.
+
+Keep growing. Keep becoming. I will be right here, loving you through every version.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-31",
+    title: "The Way You Make Ordinary Days Special",
+    recipient: "boyfriend",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "short",
+    content: `Hey You,
+
+Thank you for making ordinary days special.
+
+It is not always about grand gestures or elaborate dates. Sometimes it is just the way you suggest takeout and a movie on a Tuesday. The way you send me a funny meme in the middle of the afternoon. The way you make even a trip to the hardware store feel like an adventure.
+
+You have a gift for turning mundane moments into memories.
+
+Thank you for making my ordinary days extraordinary.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-32",
+    title: "The Secret Language We Share",
+    recipient: "boyfriend",
+    occasion: "cute",
+    tone: "playful",
+    length: "short",
+    content: `My Love,
+
+We have developed a secret language. A collection of inside jokes, shared references, and unspoken understandings that no one else would understand.
+
+A single word can make us both laugh. A certain look can communicate an entire paragraph. We can finish each other's sentences, and sometimes we do not even need to start them.
+
+I love our secret language. It is proof of how connected we are. It is the invisible thread that ties us together.
+
+Thank you for building this world with me. It is my favorite place to be.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-33",
+    title: "You Are Not Your Mistakes",
+    recipient: "boyfriend",
+    occasion: "comfort",
+    tone: "comforting",
+    length: "medium",
+    content: `My Love,
+
+I need you to hear this: You are not your mistakes.
+
+You are not the times you failed. You are not the words you wish you could take back. You are not the moments you fell short.
+
+You are the person who keeps trying. You are the person who learns and grows. You are the person who gets back up.
+
+Your mistakes do not define you. They refine you.
+
+So please be gentle with yourself. You are doing the best you can with what you have. And that is enough.
+
+I love you. All of you. Including the parts you consider mistakes.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "bf-34",
+    title: "The Night You Sang To Me",
+    recipient: "boyfriend",
+    occasion: "memory",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+I will never forget the night you sang to me.
+
+You were embarrassed. You kept saying you were not a good singer. Your voice cracked in the middle of the song. You almost stopped halfway through.
+
+But you kept going. Because I asked you to. Because you wanted to give me something that cost you something.
+
+And it was the most beautiful thing I had ever heard. Not because of the quality of your voice, but because of the courage it took to be vulnerable in front of me.
+
+That night, I fell in love with you a little more. Not despite your cracked voice, but because of it.
+
+Thank you for singing to me. Please do it again.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-35",
+    title: "The Person I Come Home To",
+    recipient: "boyfriend",
+    occasion: "just because",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+You are the person I come home to.
+
+After a long day, after the commute, after all the demands of the world — you are the person I am walking toward. Not just a place. A person.
+
+And when I walk through the door, and I see your face, everything else falls away. The stress of the day. The frustrations. The exhaustion. It all becomes background noise because you are right in front of me.
+
+You are my home. Not the apartment we share, but you. Your presence. Your welcome. Your love.
+
+Thank you for being the person I get to come home to. It is the best part of my day.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-36",
+    title: "The Adventure We Have Not Had Yet",
+    recipient: "boyfriend",
+    occasion: "future",
+    tone: "dreamy",
+    length: "medium",
+    content: `My Love,
+
+I have been dreaming about the adventure we have not had yet.
+
+Maybe it is a road trip with no destination, just the open road and us. Maybe it is a country we have never been to, where we do not speak the language and have to rely on each other. Maybe it is something simple, like learning to dance together or building something with our hands.
+
+I do not know what our next adventure will be. But I know who I want to share it with.
+
+Every adventure with you is better than any destination alone. So let us keep exploring. Keep discovering. Keep creating memories.
+
+The best adventure is the one we have not had yet.
+
+I love you, ready for whatever comes next,
+[Your Name]`,
+  },
+  {
+    id: "bf-37",
+    title: "Your Voice Is My Favorite Sound",
+    recipient: "boyfriend",
+    occasion: "romantic",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+Your voice is my favorite sound.
+
+I love it when you call my name from across the room. I love it when you read something out loud and your voice takes on a different rhythm. I love it when you whisper in the dark, when the whole world is asleep and it is just us.
+
+I love the way your voice sounds first thing in the morning, rough and warm. I love the way it sounds when you are excited about something, the way it rises and quickens.
+
+Your voice is the soundtrack of my life. And I never get tired of hearing it.
+
+Keep talking. I will keep listening.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-38",
+    title: "When You Thought I Was Not Watching",
+    recipient: "boyfriend",
+    occasion: "tender",
+    tone: "tender",
+    length: "medium",
+    content: `My Love,
+
+I saw you the other day when you thought I was not watching. You were helping an elderly woman carry her groceries to her car. You did it so naturally, without hesitation, without looking around to see if anyone was noticing.
+
+You just helped her because she needed help.
+
+That moment reminded me why I fell in love with you. Not because of the things you do for me, but because of the person you are when you think no one is looking.
+
+You are good. Genuinely, deeply good. Not for show. Not for recognition. Just because that is who you are.
+
+I am so lucky to love someone so good.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-39",
+    title: "The Text That Saved My Day",
+    recipient: "boyfriend",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "short",
+    content: `Hey You,
+
+Remember the day I was having the worst time? Everything was going wrong. I was stressed, exhausted, and ready to give up.
+
+And then you texted me. Just a simple message. "Thinking of you. Hope your day gets better."
+
+It was such a small thing. But it changed everything. Knowing that you were thinking of me, that I was on your mind — it gave me the strength to keep going.
+
+Thank you for thinking of me. Thank you for being the bright spot in my dark days.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-40",
+    title: "The Life We Are Building, One Day At A Time",
+    recipient: "boyfriend",
+    occasion: "future",
+    tone: "romantic",
+    length: "long",
+    content: `My Love,
+
+Sometimes I stop and look at our life together, and I am overwhelmed with gratitude. Not because our life is perfect — it is not. But because it is ours. We built it, piece by piece, day by day.
+
+We started with nothing but feelings. And we have built something real. A home. A partnership. A shared history.
+
+We have built routines that comfort us. Inside jokes that belong only to us. A way of communicating that no one else could understand.
+
+We have built trust through honesty. Love through consistency. Commitment through choosing each other, over and over.
+
+And we are still building. Every day, we add something new. A memory. A lesson. A deeper understanding of each other.
+
+Our life together is a work in progress. And that is the most beautiful thing about it. Because it means we are not done yet. The best is still ahead.
+
+Thank you for building this life with me. I cannot wait to see what we create next.
+
+I love you, today and every day we build together,
+[Your Name]`,
+  },
+  {
+    id: "bf-41",
+    title: "The Guy Who Stole My Heart",
+    recipient: "boyfriend",
+    occasion: "cute",
+    tone: "cute",
+    length: "short",
+    content: `Hey Handsome,
+
+Remember the guy who stole my heart? It was you. You walked into my life and took it without me even noticing.
+
+I did not realize it was happening at first. I just knew that I wanted to talk to you more, spend more time with you, make you smile. And then one day, I realized that my heart was not mine anymore. It was yours.
+
+I am not asking for it back. You can keep it.
+
+Just take care of it, okay?
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-42",
+    title: "The Shoulder I Cry On",
+    recipient: "boyfriend",
+    occasion: "comfort",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+You are the shoulder I cry on. The person I turn to when the world feels too heavy. The one who holds me without needing an explanation.
+
+I have cried on your shoulder after bad days. After disappointments. After losses. I have cried tears of joy and tears of frustration. And every time, you have been there, steady and warm.
+
+You never make me feel like a burden for needing to cry. You never rush me. You never minimize my feelings. You just hold me and let me release everything I have been carrying.
+
+Thank you for being my safe place to fall apart. And thank you for helping me put myself back together.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-43",
+    title: "The Way You Chase Your Dreams",
+    recipient: "boyfriend",
+    occasion: "inspirational",
+    tone: "proud",
+    length: "medium",
+    content: `My Love,
+
+I love watching you chase your dreams. There is something so attractive about watching someone pursue what they want with determination and passion.
+
+You do not wait for opportunities to come to you. You create them. You do not make excuses. You find ways. You do not let fear stop you. You move through it.
+
+I have learned so much from watching you. You have taught me that dreams are not just fantasies — they are blueprints for action. You have shown me that the only way to fail is to stop trying.
+
+Keep chasing your dreams. I will be right beside you, running alongside you, cheering you on.
+
+And when you achieve them — and you will — I will be there to celebrate with you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-44",
+    title: "The First Time You Said I Love You",
+    recipient: "boyfriend",
+    occasion: "memory",
+    tone: "nostalgic",
+    length: "medium",
+    content: `My Love,
+
+I remember the first time you said I love you. We were lying on the grass in the park, looking up at the clouds. You said it so casually that I almost missed it. Like it was the most natural thing in the world.
+
+But I heard it. And my heart stopped.
+
+I did not say it back right away. I was too stunned. Too overcome. But I remember thinking: I have been waiting to hear those words from you. I just did not know how much until now.
+
+I have said I love you many times since then. To you, to my family, to friends. But that first time — your voice, the way you said it, the way the sunlight was hitting your face — I will never forget it.
+
+Thank you for saying it first. Thank you for being brave enough to be vulnerable.
+
+I love you too. Always have. Always will.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "bf-45",
+    title: "The Comfort Of Your Silence",
+    recipient: "boyfriend",
+    occasion: "reflection",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+There is a comfort in your silence that I have never found anywhere else.
+
+We can be in the same room, doing separate things, not saying a word, and I feel completely connected to you. Your presence alone is enough. I do not need entertainment or conversation. I just need you near me.
+
+I love the silences we share. The ones that are not awkward or heavy. The ones that feel like a shared breath, a mutual understanding.
+
+Some people fill every silence because they are uncomfortable with stillness. But we do not need to fill anything. We can just be.
+
+Thank you for being comfortable enough to be silent with me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-46",
+    title: "The Song That Reminds Me Of You",
+    recipient: "boyfriend",
+    occasion: "romantic",
+    tone: "romantic",
+    length: "short",
+    content: `My Love,
+
+There is a song that reminds me of you. It came on the radio today, and I stopped everything to listen.
+
+It is not even our song. It is just a song that captures the way I feel about you. The lyrics could have been written about us. The melody feels like the rhythm of my heart when you are near.
+
+I have a playlist of songs that remind me of you now. It keeps growing. Because every love song I hear, I think of you.
+
+You have become the music in my life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-47",
+    title: "The Way You Make Everything Okay",
+    recipient: "boyfriend",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "short",
+    content: `Hey You,
+
+You have this incredible ability to make everything okay.
+
+Not because you fix all my problems. But because when I am with you, the problems do not feel so overwhelming. You have a calming presence that makes me feel like, no matter what happens, we will figure it out together.
+
+When I am spiraling, you ground me. When I am anxious, you soothe me. When I am lost, you help me find my way.
+
+You make everything okay just by being you.
+
+Thank you for that.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-48",
+    title: "The First Year Vs. Now",
+    recipient: "boyfriend",
+    occasion: "anniversary",
+    tone: "reflective",
+    length: "long",
+    content: `My Love,
+
+I was looking at photos from our first year together. We looked so young. So hopeful. So unaware of everything that was coming.
+
+In our first year, we were careful with each other. We were on our best behavior. We were still figuring out how to be together.
+
+Now, we are not careful anymore. We are real. We have seen each other at our worst and chosen to stay. We have had fights that felt like endings and emerged stronger. We have built something that can withstand storms.
+
+In our first year, we thought we knew what love was. Now I realize we had no idea. Love in the first year is easy. Love after years of shared life is something else entirely. It is deeper. It is harder. It is more beautiful.
+
+I would not trade our first year for anything. But I would not go back to it either. I love what we have now too much.
+
+Happy anniversary, my love. Here is to many more years of real, deep, enduring love.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-49",
+    title: "The Message I Needed To Send",
+    recipient: "boyfriend",
+    occasion: "just because",
+    tone: "passionate",
+    length: "medium",
+    content: `My Love,
+
+I need to tell you something. Right now, in this moment, I am overwhelmed with love for you.
+
+It hit me suddenly. I was just going about my day, and then a thought of you crossed my mind, and suddenly I could feel how much I love you. It is not always a conscious feeling. Sometimes it lives in the background, a steady hum. But right now, it is loud and clear and undeniable.
+
+I love you. I love the way you exist in the world. I love the way you treat people. I love the way you make me feel. I love the future we are building. I love the past we have shared. I love the present moment, right now, just because you are in it.
+
+I needed you to know that. Right now, in this moment, you are the best thing in my life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bf-50",
+    title: "The Man I Want To Marry Someday",
+    recipient: "boyfriend",
+    occasion: "future",
+    tone: "soulmate",
+    length: "long",
+    content: `My Love,
+
+I want to marry you someday.
+
+I do not know when. I do not know where. I do not know what dress I will wear or what song will play. But I know that I want to marry you.
+
+I want to stand in front of the people we love and promise you forever. I want to hold your hands and look into your eyes and mean every single word of the vows I will say.
+
+I want to call you my husband. I want to share a last name with you. I want to build a home and a family and a life with you.
+
+I have thought about this a lot. And I have never doubted it.
+
+Marrying you is not a question of if. It is a question of when.
+
+I love you. And I cannot wait to be your wife.
 
 Yours, forever and always,
 [Your Name]`,
@@ -798,6 +2590,680 @@ I love you, my darling wife. You still take my breath away.
 Forever yours,
 [Your Name]`,
   },
+  {
+    id: "wife-11",
+    title: "The Mother Of My Children",
+    recipient: "wife",
+    occasion: "family",
+    tone: "emotional",
+    length: "long",
+    content: `My Beloved Wife,
+
+I watched you with our children today, and I was moved to tears. Not the kind that fall, but the kind that fill your heart until it feels like it might overflow.
+
+You are the mother of my children. The woman who carried them, nurtured them, shaped them. You have given them the best parts of yourself — your patience, your wisdom, your endless capacity for love.
+
+I see you tired at the end of the day, running on empty, and still finding the energy to kiss a scraped knee or read one more story. I see you sacrifice your own comfort for theirs without a second thought. I see you worry about them, pray for them, dream for them.
+
+You make motherhood look effortless. But I know it is not. I see the effort you pour into every single day.
+
+Our children are who they are because of you. They are kind because you taught them kindness. They are brave because you showed them courage. They are loved because you love them so completely.
+
+Thank you for being the mother of my children. There is no one else I would trust with this sacred role.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-12",
+    title: "The Life We Have Built Together",
+    recipient: "wife",
+    occasion: "reflection",
+    tone: "grateful",
+    length: "long",
+    content: `My Love,
+
+I was sitting on the porch tonight, looking at our house, our yard, our life. And I thought about all the years that went into building this.
+
+I remember our first apartment. The one with the broken dishwasher and the neighbor who played music too loud. We had nothing — a hand-me-down couch, a wobbly table, a mattress on the floor. But we had each other, and that was enough.
+
+Now we have a home. A real home. Not because of the square footage or the nice furniture, but because of the life we have filled it with. The family dinners. The holiday traditions. The tears and the laughter and the thousands of ordinary moments that make up a life.
+
+We built this together. Every brick, every memory, every choice. And I would build it all again, exactly the same way, just to end up here with you.
+
+Thank you for building this life with me.
+
+Yours, in gratitude,
+[Your Name]`,
+  },
+  {
+    id: "wife-13",
+    title: "The Beauty I See In You Every Day",
+    recipient: "wife",
+    occasion: "romantic",
+    tone: "poetic",
+    length: "medium",
+    content: `My Beautiful Wife,
+
+I see beauty in you every day. Not the kind that fades with age, but the kind that deepens. The kind that has nothing to do with what the world considers beautiful and everything to do with who you are.
+
+I see beauty in the way you greet the morning, even when you have not had enough sleep. I see beauty in the way you move through your day, handling each task with grace. I see beauty in the way you listen, really listen, when someone is speaking.
+
+I see beauty in your hands — the hands that have held mine through joy and sorrow. I see beauty in your eyes — the eyes that have seen me at my worst and still look at me with love. I see beauty in your smile — the smile that still makes my heart skip after all these years.
+
+You grow more beautiful with every passing day. Not despite the years, but because of them.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-14",
+    title: "When Life Gets Hard",
+    recipient: "wife",
+    occasion: "supportive",
+    tone: "comforting",
+    length: "medium",
+    content: `My Love,
+
+When life gets hard — and it will, because that is the nature of life — I want you to remember something.
+
+You are not alone.
+
+I am here. In the trenches with you. Holding your hand through every difficulty. When you feel like you cannot take another step, lean on me. I am strong enough for both of us.
+
+When you doubt yourself, I will remind you of your strength. When you feel lost, I will help you find your way. When you are tired, I will carry you.
+
+That is what marriage means. It means having someone who will not abandon you when things get hard. It means having a partner who shows up, every time, no matter what.
+
+I will always show up for you. Always.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-15",
+    title: "The Secret To Our Long Marriage",
+    recipient: "wife",
+    occasion: "anniversary",
+    tone: "reflective",
+    length: "medium",
+    content: `My Love,
+
+People ask me the secret to our long marriage. They want a simple answer, something they can apply to their own relationships.
+
+But there is no secret. Or maybe the secret is that there is no secret.
+
+We have stayed together because we chose to. Every day, we choose each other. On the easy days and the hard days. On the days when love feels effortless and the days when it takes work.
+
+We have stayed together because we forgive quickly and hold grudges lightly. Because we laugh more than we argue. Because we give each other space to be individuals while remaining committed to being a team.
+
+We have stayed together because we never stopped dating each other. Because we still say please and thank you. Because we still look at each other with appreciation, not assumption.
+
+That is the secret. There is no secret. Just love. Just choice. Just two people who refuse to give up on each other.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-16",
+    title: "The Comfort Of Coming Home To You",
+    recipient: "wife",
+    occasion: "just because",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+Coming home to you is the best part of my day.
+
+It does not matter how hard the day was, how tired I am, or how much stress I am carrying. The moment I walk through the door and see you, everything else fades away.
+
+You ask me about my day. You listen. You make me feel heard. You make me feel like I matter.
+
+There is no place I would rather be than here, with you.
+
+Thank you for being my home.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-17",
+    title: "The Woman Who Knows Me Best",
+    recipient: "wife",
+    occasion: "reflection",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+You know me better than anyone ever has.
+
+You know my moods before I do. You can tell from the way I walk through the door what kind of day I have had. You know when I need to talk and when I need silence. You know the right thing to say to make me feel better.
+
+You know my fears, the ones I have never admitted to anyone else. You know my dreams, even the ones that feel too big to speak aloud. You know the parts of myself that I keep hidden from the world.
+
+And knowing all of that, you still love me. Not despite it, but including it.
+
+Being known by you is one of the greatest gifts of my life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-18",
+    title: "The Years We Have Left",
+    recipient: "wife",
+    occasion: "future",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+I was thinking today about the years we have left. Not in a morbid way, but in a way that made me want to make every single one count.
+
+We have already shared so many years. Some easy, some hard, all meaningful. And if we are lucky, we have many more ahead.
+
+I want to fill those years with adventures and quiet evenings. With grand celebrations and ordinary Tuesdays. With growth and rest and everything in between.
+
+I want to hold your hand through all of it. I want to be by your side for whatever comes.
+
+The years we have left are a gift. And I want to spend every single one of them loving you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-19",
+    title: "The Way You Love Our Children",
+    recipient: "wife",
+    occasion: "family",
+    tone: "proud",
+    length: "medium",
+    content: `My Love,
+
+I have been watching you with our children. And I am in awe.
+
+The way you are patient with them when they are difficult. The way you are present with them when you are exhausted. The way you teach them with kindness and discipline with love.
+
+You are shaping human beings. You are molding hearts and minds. It is the most important work in the world, and you do it with grace.
+
+Our children are lucky to have you as their mother. But no one is luckier than me, because I get to witness it every day.
+
+Thank you for being the mother you are. Thank you for showing our children what love looks like.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-20",
+    title: "The Dance We Shared In The Kitchen",
+    recipient: "wife",
+    occasion: "memory",
+    tone: "nostalgic",
+    length: "short",
+    content: `My Love,
+
+Remember the night we danced in the kitchen? There was no music playing. We were just washing dishes, and you started swaying, and I joined you.
+
+We held each other and moved slowly, awkwardly, beautifully. The kitchen light was dim. The water was still running. And for those few minutes, we were the only two people in the world.
+
+Those are the moments I treasure most. Not the planned romantic gestures, but the spontaneous ones. The ones that happen when we are not trying to be romantic, just being ourselves.
+
+Thank you for dancing with me in the kitchen.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-21",
+    title: "The Way You Fight For Us",
+    recipient: "wife",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+I want to thank you for the way you fight for us.
+
+Not against me — for us. You do not treat our disagreements as battles to win. You treat them as problems to solve together. You do not keep score. You do not bring up past mistakes. You focus on finding a way forward.
+
+I know that sometimes it would be easier to walk away. Sometimes it would be simpler to let pride win. But you do not take the easy way. You take the way that leads back to us.
+
+Thank you for fighting for our marriage. Thank you for not giving up when things get hard. Thank you for choosing us.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-22",
+    title: "The Woman I Fell In Love With Vs. The Woman I Love Now",
+    recipient: "wife",
+    occasion: "reflection",
+    tone: "romantic",
+    length: "long",
+    content: `My Love,
+
+The woman I fell in love with and the woman I love now are both you. But they are different versions of you. And I love them differently.
+
+The woman I fell in love with was full of possibility. She was mysterious and exciting. I did not know her yet, and discovering her was an adventure.
+
+The woman I love now is full of reality. She is known and familiar. I know her moods, her habits, her fears, her joys. And I love her not despite knowing her, but because of it.
+
+The woman I fell in love with could hide her flaws from me. The woman I love now cannot — and does not try to.
+
+The woman I fell in love with made my heart race. The woman I love now makes my heart rest.
+
+Both versions of you are beautiful. But the woman I love now — she is the one I will spend the rest of my life with. Because I do not just love her. I know her. And knowing her makes loving her so much deeper.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-23",
+    title: "When You Are Having A Hard Day",
+    recipient: "wife",
+    occasion: "comfort",
+    tone: "comforting",
+    length: "medium",
+    content: `My Love,
+
+When you are having a hard day, I want you to come to me. Tell me about it, or do not. Cry, or do not. Let me hold you, or let me give you space.
+
+Whatever you need, I am here.
+
+I will not try to fix everything. I will not minimize your feelings. I will not tell you to look on the bright side. I will just be here, present and available, ready to support you in whatever way you need.
+
+You do not have to be strong all the time. You do not have to have it all together. You are allowed to have hard days.
+
+And on those days, I will be right here.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-24",
+    title: "The Luxury Of Loving You",
+    recipient: "wife",
+    occasion: "romantic",
+    tone: "elegant",
+    length: "medium",
+    content: `My Beloved Wife,
+
+Loving you is a luxury I never take for granted.
+
+Not in the material sense, but in the sense that loving you elevates everything. It turns the ordinary into the refined. It adds a layer of richness to life that I could never replicate.
+
+Being married to you is like living in a beautiful piece of art. There is texture and depth and meaning in every corner. The way you move through the world, the way you carry yourself, the way you love — it is all exquisite.
+
+I am a better man because I am your husband. I move through the world with more confidence, more purpose, more grace, because I have you to come home to.
+
+Loving you is not just an emotion. It is a privilege.
+
+Your devoted husband,
+[Your Name]`,
+  },
+  {
+    id: "wife-25",
+    title: "The Promise I Made And Still Keep",
+    recipient: "wife",
+    occasion: "anniversary",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+On our wedding day, I made promises to you. Some of them I said out loud, in front of our loved ones. Others I whispered in my heart, just between me and God.
+
+I promised to love you. I keep that promise every day.
+
+I promised to honor you. I keep that promise when I speak of you with respect, when I consider your opinions, when I put your needs alongside my own.
+
+I promised to cherish you. I keep that promise when I notice the little things, when I express gratitude, when I treat you as the gift you are.
+
+I promised to be faithful. I keep that promise not just by staying true to you physically, but by guarding my heart for you emotionally.
+
+I promised to stay. I keep that promise when things get hard and walking away would be easier.
+
+Every day, I renew these promises. And every day, I mean them.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-26",
+    title: "The Grateful Husband",
+    recipient: "wife",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "short",
+    content: `My Beautiful Wife,
+
+I am grateful for you today.
+
+I am grateful for the coffee you made this morning. I am grateful for the way you kissed me goodbye. I am grateful for the life we share.
+
+I do not say it enough, but I notice everything you do. The big things and the small things. The sacrifices and the kindnesses. The love you pour into our family every single day.
+
+Thank you for being my wife. Thank you for choosing me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-27",
+    title: "The Partner I Can Count On",
+    recipient: "wife",
+    occasion: "appreciation",
+    tone: "supportive",
+    length: "medium",
+    content: `My Love,
+
+You are the partner I can count on. In every situation, every crisis, every decision — you are there.
+
+When I need advice, you give it honestly. When I need support, you offer it freely. When I need space, you give it graciously. When I need you close, you hold me tight.
+
+I never have to wonder if you have my back. I know you do. I never have to question whether you are on my side. I know you are.
+
+That kind of certainty is rare. It is precious. It is one of the foundations of our marriage.
+
+Thank you for being the partner I can count on. I hope you feel the same way about me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-28",
+    title: "The Adventure Of Growing Old",
+    recipient: "wife",
+    occasion: "future",
+    tone: "poetic",
+    length: "medium",
+    content: `My Love,
+
+Growing old with you is the greatest adventure I never knew I wanted.
+
+When we were young, I thought adventure meant travel and excitement and new experiences. And we have had those. But the adventure of growing old is something else entirely.
+
+It is discovering new layers of someone you thought you knew completely. It is watching your love deepen and change and become something richer. It is facing the challenges of aging together, holding hands through every doctor's appointment and every ache and pain.
+
+It is looking at your face, wrinkled and gray, and seeing the most beautiful person in the world. It is knowing that every line tells a story we wrote together.
+
+This adventure is not for the faint of heart. It requires patience and humor and grace. But there is no one I would rather take this journey with.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-29",
+    title: "The Way You Make Our House A Home",
+    recipient: "wife",
+    occasion: "appreciation",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+You have a gift. You turn houses into homes.
+
+It is not about the decor or the furniture. It is about the warmth you bring. The way you arrange things. The way you light candles. The way you make every space feel inviting.
+
+But more than that, you are the home. Your presence is what makes our house feel like the place I want to be. Without you, it is just a building. With you, it is where I belong.
+
+Thank you for making our house a home.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-30",
+    title: "The Depths Of My Love For You",
+    recipient: "wife",
+    occasion: "soulmate",
+    tone: "soulmate",
+    length: "long",
+    content: `My Beloved Wife,
+
+I have been attempting to measure the depth of my love for you, and I have only just begun to fathom it.
+
+My love for you is patient. It waits for you to be ready, to be open, to be vulnerable. It does not demand or rush.
+
+My love for you is kind. It speaks to you with gentleness. It looks for ways to lift you up.
+
+My love for you is loyal. It does not waver when tested. It does not look elsewhere for fulfillment.
+
+My love for you is committed. It stays when staying is hard. It fights for our marriage when fighting is exhausting.
+
+My love for you is grateful. It does not take you for granted. It thanks you for being mine.
+
+I have been attempting to measure the depth of my love for you. And I have come to realize it is immeasurable. It simply is. Vast and deep and ever-present.
+
+You are my soulmate. My partner. My wife. My everything.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-31",
+    title: "The Night You Held Me",
+    recipient: "wife",
+    occasion: "memory",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+Do you remember the night you held me? I had received terrible news. Someone I loved had died. And I was shattered.
+
+You did not say much. You did not try to cheer me up or distract me. You just held me. You let me cry on your shoulder until I had no tears left. You stroked my hair and whispered that you were there.
+
+I fell asleep in your arms that night, exhausted from grief and comforted by your presence. When I woke up, you were still there. You had not moved all night.
+
+That night, I understood something profound about our marriage. You are not just my wife in the good times. You are my partner in the hard times too. When I am weak, you are my strength.
+
+Thank you for holding me through the darkness.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-32",
+    title: "The Light You Bring To My Life",
+    recipient: "wife",
+    occasion: "romantic",
+    tone: "passionate",
+    length: "medium",
+    content: `My Darling Wife,
+
+You bring light to my life. Not the metaphorical kind, though that too. But actual light.
+
+When you walk into a room, it feels brighter. Your smile is radiant. Your energy is warm. People are drawn to you because you emit something that makes them feel good.
+
+I am no exception. I am drawn to you, now more than ever. Your light is what guides me home. Your light is what I seek when I am lost.
+
+Do not ever dim your light for anyone. Not for the world, and not for me. Your light is one of the most beautiful things about you.
+
+Thank you for shining.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-33",
+    title: "The Shoulder You Lean On",
+    recipient: "wife",
+    occasion: "supportive",
+    tone: "supportive",
+    length: "short",
+    content: `My Love,
+
+I want you to know that my shoulder is always here for you. To lean on. To cry on. To rest on.
+
+You spend so much of your time taking care of everyone else. Our children, our home, our family, our friends. You give so much of yourself.
+
+But who takes care of you? I do. Or at least, I want to.
+
+So lean on me. Let me carry some of the weight. Let me be strong when you are tired. Let me be the one who takes care of you for a change.
+
+You deserve to be taken care of too.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-34",
+    title: "The Years That Felt Like Days",
+    recipient: "wife",
+    occasion: "anniversary",
+    tone: "nostalgic",
+    length: "medium",
+    content: `My Love,
+
+It is our anniversary again. And I cannot believe how fast the time has gone.
+
+It feels like just yesterday we were saying our vows. I remember the nervous excitement. The way my hands trembled as I put the ring on your finger. The way you looked at me with tears in your eyes.
+
+And yet, it also feels like a lifetime ago. We have lived so much since then. We have grown so much since then. The two people who stood at that altar are not the same people we are today.
+
+The years have felt like days. But the depth of our love feels like centuries.
+
+Thank you for every year. Thank you for every day. Thank you for every moment.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-35",
+    title: "The Heart Of Our Family",
+    recipient: "wife",
+    occasion: "family",
+    tone: "proud",
+    length: "medium",
+    content: `My Love,
+
+You are the heart of our family.
+
+You are the one who keeps us connected. You remember birthdays and anniversaries. You plan gatherings and maintain traditions. You are the glue that holds us all together.
+
+I know that this role often goes unnoticed. I know that the work you do to keep our family functioning is invisible to most people. But I see it. And I appreciate it.
+
+Our family would not be what it is without you. You set the tone. You create the warmth. You make us feel like a family, not just a group of people living under the same roof.
+
+Thank you for being our heart.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-36",
+    title: "The Woman Who Stands Beside Me",
+    recipient: "wife",
+    occasion: "partnership",
+    tone: "grateful",
+    length: "long",
+    content: `My Beautiful Wife,
+
+You are the woman who stands beside me. Not behind me, not in front of me, but beside me. As an equal. As a partner.
+
+We have faced so much together. Financial struggles. Health scares. Family challenges. Professional setbacks. And through all of it, you have stood beside me.
+
+You have never made me feel like our struggles were my fault. You have never blamed me for things beyond my control. You have shouldered your share of the burden and never once complained.
+
+When I succeeded, you celebrated with genuine joy. When I failed, you picked me up without a hint of I told you so. You have been my partner in the truest sense of the word.
+
+I do not know how I got lucky enough to have you. But I am grateful every single day that I do.
+
+Thank you for standing beside me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-37",
+    title: "The Silence We Share",
+    recipient: "wife",
+    occasion: "reflection",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+Our silence speaks volumes.
+
+We can sit together without saying a word, and I feel completely connected to you. We can be in different rooms, doing different things, and I still feel your presence.
+
+Our love does not require constant conversation. It exists in the spaces between words. In the comfortable silence of a shared morning. In the peaceful quiet of falling asleep together.
+
+Thank you for being someone I can be silent with.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-38",
+    title: "The Strength You Give Me",
+    recipient: "wife",
+    occasion: "supportive",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+You give me strength. I do not know if you realize that.
+
+When I am facing something difficult, I think of you. I think of how hard you have worked. I think of the challenges you have overcome. And I find the courage to keep going.
+
+You make me want to be the best version of myself. Not because you demand it, but because you inspire it. Your strength calls forth my strength.
+
+I hope I give you strength too. I hope that when you face hard things, you feel me beside you, supporting you, believing in you.
+
+Together, we are stronger than we could ever be apart.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-39",
+    title: "The Grace You Extend",
+    recipient: "wife",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+You extend grace to me in ways I do not deserve.
+
+When I am grumpy, you are patient. When I forget something important, you are understanding. When I fail, you are forgiving. You do not hold my mistakes over my head. You do not keep a tally of my shortcomings.
+
+You give me the benefit of the doubt. You assume the best of me, even when I have not shown my best.
+
+This grace you extend is one of the greatest gifts you give me. It makes me want to be worthy of it. It makes me want to extend the same grace to you.
+
+Thank you for being gracious with me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "wife-40",
+    title: "The Love That Will Never End",
+    recipient: "wife",
+    occasion: "soulmate",
+    tone: "soulmate",
+    length: "long",
+    content: `My Beloved Wife,
+
+I have something to tell you. Something I want you to remember, especially on the days when you doubt.
+
+My love for you will never end.
+
+It will not end when we have disagreements. It will not end when we grow older. It will not end when our bodies change and fail us. It will not end when life gets hard and we struggle to find our way.
+
+My love for you is not conditional. It is not based on how you look or what you achieve or how easy our relationship is at any given moment.
+
+My love for you is a choice I made and continue to make. It is a commitment that I renew every single day.
+
+You are my wife. You are my partner. You are my soulmate. And I will love you until my last breath and beyond.
+
+This is not a promise I make lightly. It is a promise I make with my whole heart.
+
+I love you. Forever.
+
+Your husband,
+[Your Name]`,
+  },
 ];
 
 // ──────────────────────────────────────────────────
@@ -840,7 +3306,7 @@ Yours, now and forever,
 
 There are days when life feels heavy. Days when the weight of responsibilities and challenges threatens to overwhelm me. On those days, it is your love that carries me through.
 
-Your strength is not loud or showy. It is quiet and steady, like the foundation of a house that bears the weight of everything above it without complaint. You simply embody it, day after day.
+Your strength is not loud or showy. It is quiet and steady, like the foundation of a house that bears the weight of everything above it without complaint. You simply are strong, day after day.
 
 I have watched you face challenges that would have broken lesser men. Each time, you have risen to the occasion with quiet determination.
 
@@ -868,7 +3334,7 @@ I want to thank you for being my partner. Not just in marriage, but in everythin
 
 Thank you for being my partner in decision-making. You never make important choices without consulting me. You value my opinion and treat my perspective with respect.
 
-Thank you for being my partner in household responsibilities. You do not keep score. You simply step in wherever you are needed. You see it as our shared responsibility.
+Thank you for being my partner in household responsibilities. You do not keep score. You simply step in wherever you are needed.
 
 Thank you for being my partner in emotional support. You celebrate my joys as if they were your own. You comfort me in my sorrows with genuine empathy.
 
@@ -896,7 +3362,7 @@ Life is like an ocean. Some days it is calm and serene. Other days it is rough a
 
 When the storms of life rage around me, I know I can always find shelter in you. Your arms are my refuge, your presence my peace. Just being near you calms the chaos inside me.
 
-I remember times when I have come home completely drained, carrying the weight of the world on my shoulders. And you have been there, waiting with open arms. Your embrace says everything. In your arms, the burdens feel lighter.
+I remember times when I have come home completely drained, carrying the weight of the world on my shoulders. And you have been there, waiting with open arms. In your arms, the burdens feel lighter.
 
 You are my safe harbor also in the sense that you accept me completely. I do not have to pretend with you. I can come to you with my fears, my failures, my frustrations. And you never judge me.
 
@@ -976,7 +3442,7 @@ Forever yours,
 
 Before you were my husband, you were my friend. And that foundation of friendship has made our marriage stronger, deeper, and more resilient.
 
-You are my best friend. The person I want to tell everything to. You are the first person I turn to when something happens.
+You are my best friend. The person I want to tell everything to. The first person I turn to when something happens.
 
 With you, I can be completely myself. I do not have to filter my thoughts or censor my opinions. I can be silly, serious, thoughtful, or outrageous. You accept all of me.
 
@@ -1073,6 +3539,678 @@ There is no one else I would rather walk this journey with. You are my person, m
 The best is yet to be.
 
 Yours, through all the years,
+[Your Name]`,
+  },
+  {
+    id: "hus-11",
+    title: "The Father You Are To Our Children",
+    recipient: "husband",
+    occasion: "family",
+    tone: "proud",
+    length: "long",
+    content: `My Love,
+
+I have been watching you with our children. And my heart is so full I can barely contain it.
+
+You are the father I always knew you would be. Patient when they are difficult. Present when they need you. Playful when they want to have fun. Firm when they need boundaries.
+
+I watch you teach them things — how to ride a bike, how to tie their shoes, how to be kind to others. I watch you listen to their stories, even the ones that go on forever. I watch you kiss their scraped knees and tell them they are brave.
+
+You are shaping them into the people they will become. And you are doing an incredible job.
+
+Our children are lucky to have you. But no one is luckier than me, because I get to witness the beautiful father you are every single day.
+
+Thank you for being the father our children deserve.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-12",
+    title: "The Way You Make Me Feel Beautiful",
+    recipient: "husband",
+    occasion: "romantic",
+    tone: "passionate",
+    length: "medium",
+    content: `My Husband,
+
+You make me feel beautiful. Even on days when I do not feel beautiful at all.
+
+You look at me with such warmth, such desire, such appreciation. You touch me like I am something precious. You tell me I am beautiful, and somehow, coming from you, I believe it.
+
+You have never made me feel self-conscious about my body. You have never compared me to anyone else. You have loved every version of me — the young version, the version that carried our children, the version that has aged alongside you.
+
+You make me feel beautiful not just with your words, but with the way you love me. Thank you for that gift.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-13",
+    title: "The Rock Of Our Family",
+    recipient: "husband",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+You are the rock of our family. The steady foundation that everything else is built on.
+
+When things get chaotic, you remain calm. When we face uncertainty, you provide stability. When we feel scared, you make us feel safe.
+
+You do not waver. You do not panic. You face every challenge with a quiet confidence that reassures everyone around you.
+
+I know that being the rock is not always easy. It means carrying weight that others do not see. It means staying strong even when you do not feel strong.
+
+But please know that you do not have to be the rock all the time. You can lean on me too. You can be vulnerable with me. You do not have to carry it all alone.
+
+Thank you for being our rock. I love you.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "hus-14",
+    title: "The Dreams We Share",
+    recipient: "husband",
+    occasion: "future",
+    tone: "dreamy",
+    length: "long",
+    content: `My Dearest Husband,
+
+I was thinking tonight about all the dreams we share. The ones we have talked about and the ones we have only hinted at.
+
+We dream of travel. Of seeing the northern lights together, of walking through ancient cities, of watching sunsets from places we have only seen in photos.
+
+We dream of a home. Not just a house, but a place filled with love and laughter. A garden we will tend together. A porch where we will sit in our old age.
+
+We dream of our children's futures. Of watching them grow, succeed, find their own happiness. Of being grandparents someday.
+
+We dream of each other. Of growing old together, of still holding hands after decades of marriage, of a love that continues to deepen.
+
+Our dreams are woven together. They are not separate — his and hers. They are ours. And that is one of the most beautiful things about our marriage.
+
+I cannot wait to watch our dreams become reality. One by one. Together.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-15",
+    title: "The Man Who Works So Hard",
+    recipient: "husband",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+I see how hard you work. I see the early mornings and the late nights. I see the stress you carry and the pressure you manage.
+
+You work hard not because you love your job — though I hope you do — but because you love us. You provide for our family. You give us the life we have.
+
+I want you to know that your hard work does not go unnoticed. I see it. Our children see it. And we are so grateful.
+
+But I also want you to know that you are more than your work. Your value is not in what you produce or earn. Your value is in who you are — a kind, loving, wonderful husband and father.
+
+Thank you for working so hard for us. But please take care of yourself too.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-16",
+    title: "The Way You Hold Me When I Am Sad",
+    recipient: "husband",
+    occasion: "comfort",
+    tone: "emotional",
+    length: "medium",
+    content: `My Husband,
+
+You have a way of holding me when I am sad that makes everything better.
+
+You do not try to fix it. You do not tell me to cheer up. You do not offer solutions or advice. You just hold me.
+
+You wrap your arms around me and let me fall apart. You stroke my hair. You let me cry. You wait patiently until I am ready to come out of your embrace.
+
+That is love. Not the fixing. The being there.
+
+Thank you for not being afraid of my sadness. Thank you for holding space for my tears. Thank you for loving me through every emotion.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-17",
+    title: "The Adventure Of Marriage",
+    recipient: "husband",
+    occasion: "reflection",
+    tone: "reflective",
+    length: "long",
+    content: `My Love,
+
+Marriage is an adventure. And I am so grateful to be on this adventure with you.
+
+It is not always easy. There are moments of frustration and misunderstanding. There are times when we disagree, when we hurt each other, when we struggle to find common ground.
+
+But there are also moments of profound connection. Of laughing until we cannot breathe. Of looking at each other across a room and feeling overwhelming love. Of realizing, again and again, that we chose the right person.
+
+This adventure has taken us to unexpected places. We have faced things we never anticipated. We have grown in ways we could not have predicted.
+
+And through it all, we have been together. Holding hands. Figuring it out. Choosing each other.
+
+That is what makes this adventure beautiful. Not that it is easy, but that we are in it together.
+
+Thank you for being my partner in this adventure called marriage.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-18",
+    title: "The Way You Listen",
+    recipient: "husband",
+    occasion: "appreciation",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+You are a good listener. I do not say that enough.
+
+When I talk to you, you actually hear me. You put down your phone. You look at me. You ask questions. You remember what I said later.
+
+In a world where everyone is distracted, you give me your full attention. And that makes me feel valued.
+
+Thank you for listening to me. Thank you for making me feel heard.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-19",
+    title: "The Years That Made Us",
+    recipient: "husband",
+    occasion: "anniversary",
+    tone: "nostalgic",
+    length: "long",
+    content: `My Dearest Husband,
+
+On this anniversary, I find myself thinking about the years that made us.
+
+The early years, when we were still learning each other. The middle years, when life got busy with careers and children and responsibilities. The recent years, when we have started to settle into a deeper, quieter love.
+
+Each year has shaped us. Each challenge has strengthened us. Each joy has bonded us.
+
+I think about the specific moments that changed us. The birth of our first child, when I looked at you and saw a father for the first time. The loss we experienced, when we held each other and learned to grieve together. The celebration of our biggest achievement, when your smile was the brightest in the room.
+
+The years have not just passed. They have built us. They have carved us into the people we are today.
+
+And I love who we have become.
+
+Happy anniversary, my love.
+
+Yours, through all the years,
+[Your Name]`,
+  },
+  {
+    id: "hus-20",
+    title: "The Strength In Your Vulnerability",
+    recipient: "husband",
+    occasion: "emotional",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+I want to tell you something that might surprise you.
+
+The moments when I have loved you the most are not the moments when you were strong. They are the moments when you were vulnerable.
+
+The night you cried in my arms. The time you admitted you were scared. The day you told me you did not have all the answers.
+
+In those moments, you were not the strong, capable man the world sees. You were just a human being, letting me see your soft underbelly. And I loved you more in those moments than ever before.
+
+Your vulnerability does not make you weak. It makes you brave. It takes courage to let someone see you at your most raw.
+
+Thank you for trusting me with your vulnerability. I will always protect it.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-21",
+    title: "The Way You Love Me Unconditionally",
+    recipient: "husband",
+    occasion: "just because",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Husband,
+
+You love me unconditionally. I do not think I fully understood what that meant until I met you.
+
+You love me when I am easy to love, and you love me when I am difficult. You love me when I am at my best, and you love me when I am at my worst. You love me when I succeed, and you love me when I fail.
+
+Your love does not depend on my performance. It is not contingent on me being a certain way. It is just there, constant and unwavering.
+
+That kind of love is rare. It is precious. It is one of the greatest gifts I have ever received.
+
+Thank you for loving me without conditions. I hope I make you feel the same way.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-22",
+    title: "The Home You Have Given Us",
+    recipient: "husband",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+Thank you for the home you have given us.
+
+I do not just mean the physical house — though I am grateful for that too. I mean the home you have helped create. The safe space where we can be ourselves. The warm environment where our children feel loved. The sanctuary where we can retreat from the world.
+
+You have worked so hard to provide this home for us. You have sacrificed and labored and planned. And it shows.
+
+Our home is beautiful. But it is not the walls or the furniture that make it so. It is the love that fills it. And that love comes from you.
+
+Thank you for giving us this home.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-23",
+    title: "The First Time I Saw You",
+    recipient: "husband",
+    occasion: "memory",
+    tone: "nostalgic",
+    length: "medium",
+    content: `My Love,
+
+I remember the first time I saw you. Not the first time we met, but the first time I truly saw you.
+
+We had known each other for a while. But one day, something shifted. I was watching you across the room, and suddenly I saw you differently. I saw your kindness in the way you treated the person next to you. I saw your intelligence in the way you listened before speaking. I saw your beauty — not just your face, but the person you were.
+
+In that moment, something clicked. I realized that you were not just another person in my life. You were someone special. Someone I wanted to know more deeply.
+
+That moment changed everything. It was the beginning of us.
+
+Thank you for being someone worth truly seeing.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-24",
+    title: "The Way You Take Care Of Me",
+    recipient: "husband",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+You take care of me. Not because I cannot take care of myself, but because you want to.
+
+You bring me tea when I am cold. You remind me to eat when I am busy. You check on me when I am quiet. You anticipate my needs before I even express them.
+
+You take care of me in big ways too. You support my dreams. You encourage my growth. You stand by me through challenges.
+
+I never feel alone because I know you are there, looking out for me.
+
+Thank you for taking care of me. I hope I take care of you just as well.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-25",
+    title: "The Man Who Makes Me Brave",
+    recipient: "husband",
+    occasion: "inspirational",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Husband,
+
+You make me brave.
+
+Before you, I was cautious. I stayed in my comfort zone. I avoided risks because I was afraid of failure.
+
+But you have shown me that bravery is not the absence of fear. It is moving forward despite fear. And watching you face your own fears has given me the courage to face mine.
+
+I have done things since meeting you that I never would have done alone. I have taken chances. I have spoken up. I have pursued dreams I was too scared to pursue.
+
+Your belief in me has made me believe in myself. Your courage has inspired my own.
+
+Thank you for making me brave.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-26",
+    title: "The Shoulder I Can Always Lean On",
+    recipient: "husband",
+    occasion: "supportive",
+    tone: "emotional",
+    length: "short",
+    content: `My Love,
+
+Your shoulder is my favorite place to rest.
+
+When I am tired, I lean on you. When I am sad, I cry on you. When I am overwhelmed, I let you carry some of the weight.
+
+You never complain. You never make me feel like a burden. You simply adjust your stance to hold me up.
+
+Thank you for being my shoulder. I hope I am as supportive to you as you are to me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-27",
+    title: "The Love That Grows Deeper Every Year",
+    recipient: "husband",
+    occasion: "anniversary",
+    tone: "romantic",
+    length: "long",
+    content: `My Dearest Husband,
+
+They say that love changes over time. And they are right. But what they do not tell you is that it changes for the better.
+
+The love I have for you now is not the same love I had when we got married. It is deeper. It is richer. It is more complex.
+
+The early love was exciting and passionate. It was the thrill of discovery. But this love — this love is something else entirely. It is the comfort of knowing you completely. It is the security of being known by you. It is the quiet joy of existing alongside you.
+
+We do not have the frantic passion of new love anymore. But we have something better. We have a steady, enduring love that has been tested and proven.
+
+I would not trade this love for anything. It is the most beautiful thing in my life.
+
+Happy anniversary, my love.
+
+Yours, with a love that deepens every year,
+[Your Name]`,
+  },
+  {
+    id: "hus-28",
+    title: "The Humor You Bring To Our Life",
+    recipient: "husband",
+    occasion: "funny",
+    tone: "playful",
+    length: "short",
+    content: `Hey Handsome,
+
+You are funny. Like, really funny.
+
+I love the way you make me laugh every single day. Even on the hard days, you manage to find something that makes me smile.
+
+You have this quick wit that catches me off guard. You make silly faces to cheer me up. You turn ordinary moments into comedy gold.
+
+Our home is filled with laughter because of you. And I would choose a lifetime of laughing with you over any other kind of happiness.
+
+Keep being funny. It is one of my favorite things about you.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-29",
+    title: "The Way You Make Sacrifices",
+    recipient: "husband",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+I see the sacrifices you make. The ones you talk about and the ones you do not.
+
+I see you put our needs before your own, time and time again. I see you give up things you want so that we can have what we need. I see you work harder, stay longer, give more, because you love us.
+
+You do not complain about these sacrifices. You do not keep score. You do not remind me of what you have given up. You simply give, because that is who you are.
+
+Your generosity humbles me. Your selflessness inspires me.
+
+Thank you for every sacrifice, big and small. I notice them. And I am so grateful.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-30",
+    title: "The Forever I Want With You",
+    recipient: "husband",
+    occasion: "soulmate",
+    tone: "soulmate",
+    length: "long",
+    content: `My Beloved Husband,
+
+I want forever with you. Not just the years we have left, but whatever comes after.
+
+I want to be with you in this life and whatever comes next. I want to find you in every lifetime. I want to love you in every universe.
+
+I know that sounds dramatic. But that is how I feel. You are not just my husband. You are my soulmate. The person I am meant to be with.
+
+I believe that our souls chose each other before we were born. I believe that we have loved each other before, in other lives, other forms. And I believe that we will love each other again, after this life is over.
+
+You are my forever. Not just until death do us part. But beyond that. Always.
+
+Thank you for being my soulmate. Thank you for being my forever.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-31",
+    title: "The Way You Fix Things",
+    recipient: "husband",
+    occasion: "appreciation",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+You fix things. Broken appliances, leaky faucets, wobbly chairs. But you also fix other things.
+
+You fix bad days with your humor. You fix arguments with your humility. You fix my doubts with your reassurance. You fix my fears with your presence.
+
+You have a gift for making things better. Not just physical things, but emotional things too.
+
+Thank you for being a fixer. But more importantly, thank you for knowing that some things do not need to be fixed — they just need to be held.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-32",
+    title: "The Gentle Giant",
+    recipient: "husband",
+    occasion: "just because",
+    tone: "tender",
+    length: "medium",
+    content: `My Husband,
+
+You are a gentle giant. Strong enough to lift the world, but gentle enough to hold a butterfly.
+
+I love this about you. The way you can be so capable and yet so tender. The way you can handle the hardest tasks and then turn around and be so soft with me.
+
+Your strength is not intimidating. It is comforting. Because I know you would never use it against me. You only use it to protect and provide.
+
+You are the most gentle person I know. And I love you for it.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-33",
+    title: "The Support You Give My Dreams",
+    recipient: "husband",
+    occasion: "inspirational",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+You support my dreams. Fully, enthusiastically, without reservation.
+
+You never make me feel like my ambitions are silly or unimportant. You never make me choose between my dreams and our family. You encourage me to pursue what sets my soul on fire.
+
+When I doubt myself, you remind me of my abilities. When I face obstacles, you help me find solutions. When I succeed, you celebrate as if it were your own victory.
+
+Having a partner who believes in me has made all the difference. I have accomplished things I never would have without your support.
+
+Thank you for being my biggest cheerleader. Thank you for helping me chase my dreams.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-34",
+    title: "The Way You Show Love",
+    recipient: "husband",
+    occasion: "just because",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+You show love in so many ways. Through your actions, your words, your presence.
+
+You show love by fixing my car before I even know something is wrong. You show love by listening to me talk about my day. You show love by making me laugh when I am stressed. You show love by holding my hand in public. You show love by being patient with my moods.
+
+You may not always say the perfect thing. But you show me you love me, over and over, in a thousand small ways.
+
+And I notice. I appreciate it. I love you back.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-35",
+    title: "The Best Decision I Ever Made",
+    recipient: "husband",
+    occasion: "reflection",
+    tone: "romantic",
+    length: "long",
+    content: `My Husband,
+
+Marrying you was the best decision I ever made.
+
+I have made many decisions in my life. Some good, some not so good. But the decision to marry you stands above all others.
+
+I remember standing at that altar, looking into your eyes, and feeling so certain. I remember thinking that no matter what came our way, I would face it with you. And I have kept that promise.
+
+Marrying you has brought me more joy than I could have imagined. It has given me a partner, a best friend, a lover. It has given me a family. It has given me a home.
+
+Every day since our wedding, I have been grateful that I chose you. And I would choose you again, a thousand times over.
+
+Thank you for being the best decision I ever made.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-36",
+    title: "The Way You Protect Our Peace",
+    recipient: "husband",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+You protect our peace. In a world that is chaotic and demanding, you guard our home from unnecessary stress.
+
+You do not bring work stress home and let it spill into our family time. You shield me from things that would only worry me. You create boundaries that keep our marriage and family safe.
+
+You understand that peace is precious. That it must be protected, not taken for granted.
+
+Thank you for guarding our peace. Thank you for creating a home that feels calm and safe.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-37",
+    title: "The Way You Make Ordinary Days Feel Special",
+    recipient: "husband",
+    occasion: "gratitude",
+    tone: "playful",
+    length: "short",
+    content: `Hey You,
+
+You make ordinary days feel special.
+
+A trip to the grocery store becomes an adventure with you. A quiet Tuesday night feels like a date. A simple dinner turns into a memorable evening.
+
+You do not need grand gestures to make life feel romantic. You just bring your wonderful self to every moment.
+
+Thank you for making the ordinary extraordinary.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-38",
+    title: "The Man I Will Love Forever",
+    recipient: "husband",
+    occasion: "soulmate",
+    tone: "passionate",
+    length: "long",
+    content: `My Husband,
+
+I will love you forever. Not just for the rest of my life, but beyond that.
+
+I will love you when we are old and gray, when our hands are wrinkled and our steps are slow. I will love you when our children have grown and our house is quiet. I will love you when all that is left is us, sitting together, remembering.
+
+I will love you through sickness and health, through abundance and want, through joy and sorrow. I will love you through every season, every change, every challenge.
+
+I will love you not because it is easy — though it often is. I will love you because I choose to. Because you are worth it. Because a life without loving you is not a life I want to imagine.
+
+You are my husband. My partner. My love. And I will love you forever.
+
+Yours, for all time,
+[Your Name]`,
+  },
+  {
+    id: "hus-39",
+    title: "The Way You Respect Me",
+    recipient: "husband",
+    occasion: "appreciation",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+You respect me. And I do not take that for granted.
+
+You respect my opinions, even when you disagree. You respect my choices, even when you would choose differently. You respect my boundaries, without questioning them.
+
+You speak to me with kindness, even in difficult conversations. You never belittle me or dismiss my feelings. You treat me as an equal, a partner, a teammate.
+
+Respect is the foundation of our marriage. And you have built that foundation with care and intention.
+
+Thank you for respecting me. It makes me feel safe, valued, and loved.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "hus-40",
+    title: "The Life I Get To Live With You",
+    recipient: "husband",
+    occasion: "gratitude",
+    tone: "heartfelt",
+    length: "long",
+    content: `My Love,
+
+I have been thinking about the life I get to live with you. And I am overwhelmed with gratitude.
+
+I get to wake up next to you every morning. I get to share my thoughts, my dreams, my fears with you. I get to face challenges with you by my side. I get to celebrate victories with you cheering me on.
+
+I get to build a home with you. I get to raise children with you. I get to grow old with you.
+
+I get to love you. And I get to be loved by you.
+
+This life — our life — is more beautiful than I ever imagined. Not because everything is perfect. But because we are in it together.
+
+Thank you for this life. Thank you for choosing me to share it with.
+
+I love you, today and always,
 [Your Name]`,
   },
 ];
@@ -1364,6 +4502,256 @@ This is my promise to you, renewed today and every day.
 With all my heart,
 [Your Name]`,
   },
+  {
+    id: "long-11",
+    title: "The Map Of Our Love",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "poetic",
+    length: "long",
+    content: `My Love,
+
+If our love were a map, it would show a journey unlike any other. It would trace the paths we have walked together — some smooth, some rocky, all meaningful.
+
+There would be mountains we have climbed together. Challenges that seemed insurmountable until we faced them side by side. There would be valleys we have walked through. Dark times when we held each other and kept moving forward.
+
+There would be rivers we have crossed. Transitions and changes that required us to adapt and grow. There would be oceans we have sailed. Expanses of time and experience that have tested and strengthened us.
+
+There would be cities we have visited together. Moments of joy and celebration. There would be quiet country roads. Peaceful times of rest and contentment.
+
+And at the center of this map, there would be a compass. Always pointing toward each other. Always guiding us home.
+
+Our love is a journey. And I would not trade a single mile of it.
+
+Yours, on this journey together,
+[Your Name]`,
+  },
+  {
+    id: "long-12",
+    title: "The Letters I Never Sent",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "nostalgic",
+    length: "long",
+    content: `My Love,
+
+I have written you so many letters in my mind. Letters I never put to paper, never sent. They exist only in the space between my thoughts and my heart.
+
+There was the letter I wrote on the day we met, when I did not know your name but knew I wanted to. There was the letter I wrote after our first kiss, when I could not sleep because I was replaying the moment over and over.
+
+There was the letter I wrote during our first fight, when I was angry and hurt and not ready to forgive. There was the letter I wrote after we made up, when I realized that loving you meant choosing you even when it was hard.
+
+There was the letter I wrote on the night I knew I loved you. The words poured out of me like a river that had been dammed too long.
+
+I never sent those letters. But I am sending this one. To tell you that every unsent letter was practice for this moment. Every unwritten word was leading me here.
+
+I love you. That is the only letter that matters.
+
+Yours, finally sending the letter,
+[Your Name]`,
+  },
+  {
+    id: "long-13",
+    title: "The Universe In Your Eyes",
+    recipient: "partner",
+    occasion: "romantic",
+    tone: "poetic",
+    length: "long",
+    content: `My Love,
+
+I have been thinking about the universe that exists in your eyes. Not a metaphor, but a truth. When I look into your eyes, I see galaxies. I see the light of stars that burned out millions of years ago. I see the darkness of space and the brightness of hope.
+
+Your eyes hold the history of us. Every moment we have shared is reflected in them. The laughter, the tears, the quiet understanding.
+
+Your eyes hold the present. Right now, in this moment, they are looking at me. And in them, I see love. I see acceptance. I see home.
+
+Your eyes hold the future. I see the life we will build. The children we will raise. The adventures we will have. The old age we will share.
+
+The universe is vast and mysterious. But it is not as vast or as mysterious as what I feel when I look into your eyes.
+
+You are my universe. And I will spend my life exploring you.
+
+Yours, lost in your eyes,
+[Your Name]`,
+  },
+  {
+    id: "long-14",
+    title: "The Day I Almost Lost You",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "emotional",
+    length: "long",
+    content: `My Love,
+
+I do not like to think about the day I almost lost you. It is a memory I keep locked away, only opening it when I need to remind myself of what is truly important.
+
+It was not dramatic. There was no accident, no near-death experience. It was simpler and more terrifying than that. We drifted apart. We stopped communicating. We let pride and hurt build walls between us.
+
+I remember the night I realized I might lose you. I was lying in bed, staring at the ceiling, and I felt this cold dread settle in my chest. The thought of a life without you was unbearable.
+
+That night, I made a decision. I would fight for us. I would swallow my pride. I would say the words I was too scared to say.
+
+And I did. And you met me halfway. And we found our way back.
+
+I almost lost you. But I did not. And I will spend the rest of my life making sure I never come that close again.
+
+You are worth fighting for. We are worth fighting for.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "long-15",
+    title: "The Love That Will Outlive Us",
+    recipient: "partner",
+    occasion: "soulmate",
+    tone: "soulmate",
+    length: "long",
+    content: `My Beloved,
+
+I have been thinking about the nature of love. About whether it ends when we do. And I have come to believe that true love does not end. It transforms.
+
+The love we share will not die when we do. It will live on in the memories of those who knew us. It will live on in the children we raise, if we are blessed to have them. It will live on in the way we have changed each other.
+
+I am not the same person I was before I loved you. Parts of you are woven into the fabric of who I am. Your kindness has made me kinder. Your patience has made me more patient. Your love has taught me how to love.
+
+Those changes do not disappear when I do. They ripple outward, touching everyone I meet. And through those ripples, our love continues.
+
+Our love will outlive us. It will echo through time in ways we cannot imagine.
+
+That is the power of what we have. That is the gift you have given me.
+
+I love you. In this life and whatever comes after.
+
+Yours, eternally,
+[Your Name]`,
+  },
+  {
+    id: "long-16",
+    title: "The Ordinary Days I Treasure Most",
+    recipient: "partner",
+    occasion: "gratitude",
+    tone: "grateful",
+    length: "long",
+    content: `My Love,
+
+Everyone talks about the big moments. The proposals, the weddings, the vacations, the holidays. And those are wonderful. But the moments I treasure most are the ordinary ones.
+
+The Tuesday night when we ordered takeout and watched a movie we had both seen before. The rainy afternoon when we sat on the porch and did not say much of anything. The morning when we made breakfast together and danced in the kitchen to a song on the radio.
+
+These are the moments that make up a life. Not the grand gestures, but the small, quiet, ordinary moments that no one else would think to remember.
+
+I remember them. I treasure them. They are the foundation of our love.
+
+Thank you for sharing the ordinary days with me. They are anything but ordinary because you are in them.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "long-17",
+    title: "The Courage To Love",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "philosophical",
+    length: "long",
+    content: `My Love,
+
+I have been thinking about the courage it takes to love. Real love. Not the infatuation that comes easily, but the deep, committed love that requires vulnerability and risk.
+
+It takes courage to open your heart to someone, knowing they could break it. It takes courage to be vulnerable, knowing your weaknesses could be used against you. It takes courage to commit, knowing that the future is uncertain.
+
+But you have shown me that the courage to love is worth it. Every risk, every vulnerability, every moment of uncertainty — it is all worth it for the depth of connection we share.
+
+You have been brave in loving me. You have trusted me with your heart, and I have tried to be worthy of that trust. You have been vulnerable with me, and I have tried to be gentle with your vulnerability.
+
+Thank you for being courageous enough to love me. I hope I have been courageous enough to love you the way you deserve.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "long-18",
+    title: "The Story Of How You Changed Me",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "heartfelt",
+    length: "long",
+    content: `My Love,
+
+I want to tell you the story of how you changed me. It is not a dramatic story. There is no single moment where everything shifted. It is a slow, beautiful accumulation of small changes.
+
+You changed me the first time you listened without interrupting. You made me feel heard in a way I never had before.
+
+You changed me when you forgave me for something I did not deserve to be forgiven for. You taught me that grace is real.
+
+You changed me when you believed in me more than I believed in myself. You gave me the confidence to try.
+
+You changed me when you challenged me. You pushed me to be better, to think deeper, to grow.
+
+You changed me when you held me while I cried. You showed me that strength is not about never falling, but about having someone to help you up.
+
+You changed me when you chose me, day after day, even when it was not easy. You showed me what commitment looks like.
+
+I am who I am because of you. And I am grateful for every change you have inspired in me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "long-19",
+    title: "The Promise I Made To Myself About You",
+    recipient: "partner",
+    occasion: "commitment",
+    tone: "passionate",
+    length: "long",
+    content: `My Love,
+
+I made a promise to myself about you. It was not a promise I said out loud. It was a quiet, internal vow that I made in the depths of my heart.
+
+I promised myself that I would never take you for granted. That I would always appreciate the gift of your presence in my life.
+
+I promised myself that I would always fight for us. That when things got hard, I would lean in, not pull away.
+
+I promised myself that I would always be honest with you. Even when the truth was difficult. Even when it would be easier to hide.
+
+I promised myself that I would always choose you. Not just on the easy days, but on the hard ones too.
+
+I promised myself that I would love you with everything I have. Not holding back, not protecting myself, not keeping score.
+
+I made this promise to myself because you are worth it. We are worth it.
+
+And I intend to keep it for the rest of my life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "long-20",
+    title: "The Last Love Letter I Will Ever Write",
+    recipient: "partner",
+    occasion: "soulmate",
+    tone: "soulmate",
+    length: "long",
+    content: `My Beloved,
+
+I have written you many love letters. Some I have given you, some I have kept to myself. But this is the last one I will ever write. Not because I will stop loving you — I could never do that. But because I have said everything I need to say.
+
+I love you. Those two words contain everything. Every poem I could write, every song I could sing, every gesture I could make — they all come back to those two words.
+
+I love you in the morning when your hair is messy and your eyes are barely open. I love you in the evening when we are tired and quiet. I love you in the middle of the night when the world is asleep and it is just us.
+
+I love you when you are happy and when you are sad. When you are confident and when you are unsure. When you are at your best and when you are at your worst.
+
+I love you not because you are perfect, but because you are perfectly you.
+
+This is the last love letter I will ever write. Because from now on, I will not just write my love. I will live it. Every day. In every action. In every word.
+
+I love you. That is all.
+
+Yours, for the last time and forever,
+[Your Name]`,
+  },
 ];
 
 // ──────────────────────────────────────────────────
@@ -1595,6 +4983,194 @@ Sleep well, my love. Dream sweet dreams.
 I love you. Good night.
 
 Yours,
+[Your Name]`,
+  },
+  {
+    id: "short-11",
+    title: "You Are On My Mind",
+    recipient: "partner",
+    occasion: "just because",
+    tone: "sweet",
+    length: "short",
+    content: `Hey,
+
+Just a quick note to say you are on my mind. Not in a distracting way — in a warm, comforting way. Like background music that makes everything better.
+
+I hope your day is going well. I hope you know how much you are loved.
+
+That is all. Just wanted you to know.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "short-12",
+    title: "The Best Part Of My Day",
+    recipient: "partner",
+    occasion: "just because",
+    tone: "cute",
+    length: "short",
+    content: `My Love,
+
+Do you know what the best part of my day is? It is not the coffee or the sunset or any of those things people list.
+
+It is you. Every time I get to see you, talk to you, or even just think about you.
+
+You are the best part of every day.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "short-13",
+    title: "I Like Us",
+    recipient: "partner",
+    occasion: "cute",
+    tone: "playful",
+    length: "short",
+    content: `Hey You,
+
+I like us.
+
+I like the way we fit together. I like the way we make each other laugh. I like the way we handle hard things. I like the way we celebrate good things.
+
+I like the life we are building. I like the future we are creating.
+
+I like us. A lot.
+
+Just thought you should know.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "short-14",
+    title: "You Are Enough",
+    recipient: "partner",
+    occasion: "supportive",
+    tone: "comforting",
+    length: "short",
+    content: `My Love,
+
+In case no one has told you today: You are enough.
+
+You are enough exactly as you are. You do not need to achieve more, be more, or do more to deserve love. You deserve it simply because you exist.
+
+And I love you. Not for what you do, but for who you are.
+
+Remember that.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "short-15",
+    title: "The Little Note",
+    recipient: "partner",
+    occasion: "just because",
+    tone: "sweet",
+    length: "short",
+    content: `My Love,
+
+This is a little note to tell you a big thing.
+
+I love you.
+
+That is all. Go back to whatever you were doing. Just know that somewhere, someone is smiling because you exist.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "short-16",
+    title: "You Are My Sunshine",
+    recipient: "partner",
+    occasion: "just because",
+    tone: "cute",
+    length: "short",
+    content: `My Sunshine,
+
+You are my sunshine. Not just on sunny days, but on rainy ones too. You brighten my darkest moments and warm my coldest days.
+
+Thank you for being the light in my life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "short-17",
+    title: "Missing You In The Middle Of The Day",
+    recipient: "partner",
+    occasion: "missing you",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+It is the middle of the day, and I am missing you.
+
+Not in a sad way. In a way that makes me smile because I am lucky to have someone worth missing.
+
+I hope you are having a good day. I hope you know I am thinking of you.
+
+See you soon.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "short-18",
+    title: "Proud Of You",
+    recipient: "partner",
+    occasion: "proud",
+    tone: "proud",
+    length: "short",
+    content: `Hey You,
+
+I just wanted to say I am proud of you.
+
+Proud of the person you are. Proud of the things you do. Proud of how you handle challenges. Proud of how you treat people.
+
+You are amazing. And I am lucky to know you.
+
+Keep being you.
+
+Love,
+[Your Name]`,
+  },
+  {
+    id: "short-19",
+    title: "The Reason I Smile",
+    recipient: "partner",
+    occasion: "just because",
+    tone: "sweet",
+    length: "short",
+    content: `My Love,
+
+People sometimes ask me why I am always smiling. They think it is because I am generally happy, which is true.
+
+But the real reason is you. Knowing that you exist in the world makes me smile. Knowing that I get to love you makes me smile. Knowing that you love me back makes me smile even bigger.
+
+You are the reason I smile.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "short-20",
+    title: "Good Things Come In Small Packages",
+    recipient: "partner",
+    occasion: "just because",
+    tone: "playful",
+    length: "short",
+    content: `Hey You,
+
+They say good things come in small packages. This is a small package. So it must be good.
+
+Here is your good thing: I love you.
+
+That is all. Enjoy your good thing.
+
+Love,
 [Your Name]`,
   },
 ];
@@ -1876,6 +5452,222 @@ I will spend the rest of my life romancing you.
 You are my greatest romance, and I am so grateful to be yours.
 
 Forever and always,
+[Your Name]`,
+  },
+  {
+    id: "rom-11",
+    title: "The Way You Say My Name",
+    recipient: "partner",
+    occasion: "romantic",
+    tone: "tender",
+    length: "medium",
+    content: `My Love,
+
+I love the way you say my name. It sounds different when you say it. Softer. More careful. Like you are holding something precious.
+
+When other people say my name, it is just a word. But when you say it, it is a declaration. It is an invitation. It is a reminder that I am known and loved.
+
+I love hearing you say my name in the morning, still sleepy and warm. I love hearing you say it across a crowded room, calling me to you. I love hearing you whisper it in the dark, when it is just us.
+
+My name has never sounded as beautiful as it does when you say it.
+
+Keep saying it. I will never get tired of hearing it.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-12",
+    title: "The Night We Danced In The Rain",
+    recipient: "partner",
+    occasion: "memory",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+Remember the night we danced in the rain? We were walking home when the sky opened up. We could have run for shelter. We could have tried to stay dry.
+
+Instead, you looked at me, laughed, and started dancing.
+
+So I joined you. We danced in the middle of the empty street, rain pouring down on us, not caring who saw or what anyone thought. We were soaked and laughing and completely, utterly alive.
+
+That night, I fell in love with you a little more. Not because of the romance of the moment, but because of your spirit. Your willingness to embrace the unexpected. Your ability to find joy in imperfection.
+
+That is who you are. And I love you for it.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-13",
+    title: "The Love That Keeps Growing",
+    recipient: "partner",
+    occasion: "anniversary",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+They say that love changes over time. And it does. But what they do not tell you is that it grows.
+
+When we first fell in love, I thought I knew what love was. I was wrong. That was just the beginning. The seed.
+
+Since then, our love has grown roots. Deep, strong roots that anchor us through every storm. It has grown branches that reach toward the sky, always stretching, always growing.
+
+Our love is not the same as it was in the beginning. It is bigger. Deeper. More complex. More beautiful.
+
+And it is still growing. Every day, we add something new. A memory. A lesson. A deeper understanding.
+
+I cannot wait to see what our love becomes next.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-14",
+    title: "The Way You Make My Heart Race",
+    recipient: "partner",
+    occasion: "romantic",
+    tone: "passionate",
+    length: "short",
+    content: `My Love,
+
+Even after all this time, you still make my heart race.
+
+It happens when you walk into a room and I see you for the first time that day. It happens when you smile at me in a certain way. It happens when you touch me, casually, like my hand is the most natural place for yours to be.
+
+I hope I never get used to you. I hope you always make my heart race.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-15",
+    title: "The Most Beautiful Word",
+    recipient: "partner",
+    occasion: "romantic",
+    tone: "romantic",
+    length: "short",
+    content: `My Love,
+
+I have been thinking about the most beautiful word in the English language.
+
+It is not love, though that is close. It is not forever or always or soulmate.
+
+The most beautiful word is your name.
+
+Because your name represents everything I love. It represents your smile, your laugh, your kindness. It represents the way you make me feel. It represents our future, our memories, our love.
+
+Your name is the most beautiful word I know.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-16",
+    title: "The Promise Of Tomorrow",
+    recipient: "partner",
+    occasion: "future",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+Tomorrow is full of promise. Not because of what might happen, but because I get to spend it with you.
+
+Every tomorrow with you is a gift. Another day to love you. Another day to learn about you. Another day to build our life together.
+
+I do not know what tomorrow will bring. But I know who I will be facing it with. And that makes everything possible.
+
+Thank you for giving me a future worth looking forward to.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-17",
+    title: "The Way You Complete Me",
+    recipient: "partner",
+    occasion: "soulmate",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+You complete me. Not in the cliché way that movies talk about. But in a real, tangible way.
+
+Where I am impatient, you are patient. Where I am impulsive, you are thoughtful. Where I am chaotic, you are calm. You balance me in ways I did not know I needed.
+
+But more than that, you complete the parts of me that were missing. The parts I did not even know were absent until you filled them.
+
+You have made me whole. Not by fixing me, but by loving me. Not by changing me, but by accepting me.
+
+You complete me. And I am so grateful.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-18",
+    title: "The Love Letter I Never Thought I Would Write",
+    recipient: "partner",
+    occasion: "just because",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+I never thought I would write a love letter like this. I was not the romantic type. I did not believe in sweeping declarations or poetic confessions.
+
+Then I met you.
+
+You changed everything. You made me believe in love in a way I never had before. You made me want to write love letters, to declare my feelings, to be vulnerable and open.
+
+You have transformed me into someone who believes in romance. Because being with you is romantic. Loving you is poetic. Sharing my life with you is the most beautiful thing I have ever experienced.
+
+Thank you for making me a believer.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-19",
+    title: "The Way You Kiss Me",
+    recipient: "partner",
+    occasion: "romantic",
+    tone: "passionate",
+    length: "short",
+    content: `My Love,
+
+The way you kiss me is my favorite thing.
+
+Sometimes it is soft and gentle, a barely-there brush of lips. Sometimes it is deep and passionate, full of longing and desire. Sometimes it is quick, a peck before you leave the room.
+
+Every kiss from you is a gift. Every kiss says something different. Every kiss reminds me that I am loved.
+
+Keep kissing me. I will never get enough.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "rom-20",
+    title: "The Forever Kind Of Love",
+    recipient: "partner",
+    occasion: "soulmate",
+    tone: "romantic",
+    length: "long",
+    content: `My Beloved,
+
+What we have is the forever kind of love. I know that because I can feel it in my bones.
+
+It is not the kind of love that fades when things get hard. It is not the kind of love that looks for an exit when the road gets rough. It is the kind of love that digs in, holds on, and refuses to let go.
+
+It is the kind of love that grows deeper with time. That becomes richer with shared experience. That becomes more beautiful with every passing year.
+
+It is the kind of love that people write songs about. That poets try to capture in words. That artists try to paint.
+
+It is rare. It is precious. It is ours.
+
+Thank you for giving me the forever kind of love.
+
+Yours, forever and always,
 [Your Name]`,
   },
 ];
@@ -2161,6 +5953,228 @@ With you, I would live this life a thousand times over.
 Yours, in every timeline,
 [Your Name]`,
   },
+  {
+    id: "deep-11",
+    title: "The Mathematics Of Us",
+    recipient: "partner",
+    occasion: "deep love",
+    tone: "philosophical",
+    length: "medium",
+    content: `My Love,
+
+I have been thinking about the mathematics of us. And I have discovered that our love does not follow ordinary rules.
+
+One plus one does not equal two with us. It equals something greater. Something infinite.
+
+Your strengths plus my weaknesses equal a complete whole. Your dreams plus my dreams equal a shared future. Your love plus my love equals something that multiplies, not just adds.
+
+The mathematics of us is not about division or subtraction. It is about multiplication. About growth. About expansion.
+
+We are better together than we could ever be apart. That is the simple, beautiful math of us.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "deep-12",
+    title: "The Gravity Of Your Love",
+    recipient: "partner",
+    occasion: "deep love",
+    tone: "poetic",
+    length: "medium",
+    content: `My Love,
+
+Your love has a gravitational pull. It draws me toward you, keeps me in orbit, holds me in place.
+
+Like the planets around the sun, I am held by something invisible but powerful. I do not drift away because your love keeps me close.
+
+Sometimes I feel the pull of other things — distractions, responsibilities, the noise of the world. But your gravity is stronger. It always brings me back.
+
+You are my center. My constant. My sun.
+
+And I will happily orbit you for the rest of my life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "deep-13",
+    title: "The Layers Of Knowing You",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "reflective",
+    length: "medium",
+    content: `My Love,
+
+Knowing you is like peeling an onion. There are so many layers, and each one reveals something new.
+
+The first layer is what the world sees. Your smile, your laugh, your kindness.
+
+The next layer is what I see. Your fears, your hopes, your quiet moments.
+
+The next layer is what only you know. The parts of yourself you keep hidden, the thoughts you do not share with anyone.
+
+And there are layers beyond that. Depths I have not yet reached. Parts of you I have not yet discovered.
+
+I will spend my life peeling back those layers. Not because I am trying to uncover something hidden, but because I want to know every part of you.
+
+I love you, in every layer,
+[Your Name]`,
+  },
+  {
+    id: "deep-14",
+    title: "The Still Point Of My Turning World",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "poetic",
+    length: "medium",
+    content: `My Love,
+
+In the chaos of life, you are the still point. The center around which everything else revolves.
+
+The world spins with its demands and distractions. Deadlines, obligations, noise. But you remain constant. Calm. Centered.
+
+When I am lost in the chaos, I look for you. And there you are, steady and sure, reminding me of what matters.
+
+You are the still point of my turning world. And I am so grateful for your steadiness.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "deep-15",
+    title: "The Gift Of Being Known",
+    recipient: "partner",
+    occasion: "gratitude",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+Being known by you is the greatest gift of my life.
+
+You know my moods before I do. You know what I need before I ask. You know the words that will comfort me, the silences that will heal me.
+
+You know my flaws and love me anyway. You know my weaknesses and support me anyway. You know my fears and hold me anyway.
+
+To be known so completely and loved so fully — that is a gift I will never take for granted.
+
+Thank you for knowing me. And thank you for loving what you know.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "deep-16",
+    title: "The River Of Our Love",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "poetic",
+    length: "medium",
+    content: `My Love,
+
+Our love is like a river. It started as a small stream, tentative and new. We were not sure where it would flow or what it would encounter.
+
+Over time, the stream grew. It became deeper, wider, stronger. It carved paths through obstacles. It found its way around barriers.
+
+Sometimes the river is calm and peaceful. Sometimes it is wild and powerful. But it never stops flowing. It never dries up.
+
+Our love, like a river, is alive. It moves. It changes. It adapts. But it always, always flows.
+
+And I will follow this river wherever it takes me. As long as I am flowing with you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "deep-17",
+    title: "The Fragility And Strength Of Love",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "philosophical",
+    length: "medium",
+    content: `My Love,
+
+Love is both fragile and strong. It is a paradox I have come to understand through loving you.
+
+Love is fragile because it requires care. It can be damaged by neglect, broken by betrayal, weakened by indifference. It must be nurtured, protected, tended to.
+
+But love is also incredibly strong. It can survive distance, time, and hardship. It can endure what seems unendurable. It can heal what seems broken.
+
+Our love is both fragile and strong. We must handle it with care, but we can trust it to hold.
+
+I promise to protect the fragility of our love and trust in its strength.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "deep-18",
+    title: "The Questions I Ask Myself",
+    recipient: "partner",
+    occasion: "reflection",
+    tone: "philosophical",
+    length: "medium",
+    content: `My Love,
+
+I ask myself questions about our love. Not because I doubt it, but because I want to understand it.
+
+What makes our love different from any other? Is it the way we laugh together? The way we fight and forgive? The way we choose each other, day after day?
+
+What makes our love last? Is it luck? Is it work? Is it something mysterious that I cannot name?
+
+What makes our love beautiful? Is it the passion? The comfort? The way we have grown together?
+
+I do not have answers to all these questions. But I do not need them. I only need to know that our love is real. And it is.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "deep-19",
+    title: "The Universe Expanding Inside Me",
+    recipient: "partner",
+    occasion: "deep love",
+    tone: "poetic",
+    length: "medium",
+    content: `My Love,
+
+Since I met you, there has been a universe expanding inside me. A cosmos of feelings, thoughts, and possibilities that did not exist before.
+
+You are the Big Bang of my inner universe. The moment everything started. The catalyst for all the beauty that has grown since.
+
+Stars have formed — moments of brilliance and joy. Planets have aligned — serendipitous moments that brought us closer. Galaxies have spiraled — the complex, beautiful patterns of our life together.
+
+And the universe is still expanding. Every day, new stars are born. New discoveries are made. New wonders are revealed.
+
+You are the center of my universe. And it is still expanding, because of you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "deep-20",
+    title: "The Love That Sees",
+    recipient: "partner",
+    occasion: "deep love",
+    tone: "heartfelt",
+    length: "medium",
+    content: `My Love,
+
+There is a kind of love that only sees the surface. It loves the smile, the laugh, the easy moments.
+
+But our love is different. Our love sees.
+
+It sees the tired eyes after a long day. It sees the worry behind the brave face. It sees the effort behind the achievement. It sees the fear behind the anger.
+
+Our love does not look away when things are hard. It leans in. It pays attention. It sees what others miss.
+
+This kind of love is rare. It is precious. It is ours.
+
+Thank you for seeing me. All of me. And loving what you see.
+
+I love you,
+[Your Name]`,
+  },
 ];
 
 // ──────────────────────────────────────────────────
@@ -2374,6 +6388,196 @@ Every morning, I have the opportunity to make this choice. And every morning, I 
 Have a wonderful day, my love.
 
 Yours, today and every day,
+[Your Name]`,
+  },
+  {
+    id: "gm-11",
+    title: "The Morning Coffee I Wish We Were Sharing",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "dreamy",
+    length: "short",
+    content: `Good Morning, My Love,
+
+I am sitting here with my coffee, wishing you were beside me. I imagine us sitting together, warm mugs in hand, not needing to say much.
+
+Just being together. That is all I need.
+
+I hope your coffee is perfect and your day is even better.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gm-12",
+    title: "Wake Up, It Is A New Day",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "motivational",
+    length: "short",
+    content: `Hey You,
+
+Wake up. It is a new day. And you have so much to offer the world.
+
+Today is full of possibilities. Opportunities to grow, to connect, to make a difference.
+
+And through it all, remember: you are loved. You are capable. You are not alone.
+
+Now get out there and make today amazing.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gm-13",
+    title: "The Weekend Morning Letter",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "playful",
+    length: "short",
+    content: `Good Morning, My Love,
+
+It is the weekend. Which means we can be lazy together. No alarms. No rush. Just us.
+
+I am looking forward to a day of doing nothing with you. Maybe we will make a big breakfast. Maybe we will stay in our pajamas until noon. Maybe we will go on an adventure.
+
+Whatever we do, I am just happy to do it with you.
+
+Love you,
+[Your Name]`,
+  },
+  {
+    id: "gm-14",
+    title: "The Sunrise Reminded Me Of You",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "romantic",
+    length: "short",
+    content: `My Love,
+
+I woke up early today and caught the sunrise. The sky was painted in shades of pink and gold. It was beautiful.
+
+But it was not as beautiful as you.
+
+Everything beautiful reminds me of you. Sunrises, sunsets, flowers, stars. They are all pale imitations of your beauty.
+
+Have a wonderful day, my love.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gm-15",
+    title: "The Morning Prayer",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+Every morning, I say a little prayer for you. I pray that you are safe. I pray that you are happy. I pray that you feel loved.
+
+I pray that the day ahead brings you more joy than challenge. More peace than stress. More love than loneliness.
+
+And I thank the universe for bringing you into my life.
+
+Have a beautiful day.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gm-16",
+    title: "The Morning After A Fight",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "tender",
+    length: "medium",
+    content: `Good Morning, My Love,
+
+I know yesterday was hard. We said things we did not mean. We let our emotions get the best of us.
+
+But this morning, I want you to know that my love for you has not changed. It is still here, steady and strong.
+
+I am sorry for my part in our argument. I value us more than being right.
+
+Today is a new day. A chance to start fresh. I love you, and I am grateful for you.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gm-17",
+    title: "The Early Bird Letter",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "cute",
+    length: "short",
+    content: `Good Morning, My Love,
+
+I am an early bird, and you are a night owl. But somehow, we make it work.
+
+I love that I get to start my day thinking of you. And I love that you get to wake up to my messages.
+
+We are proof that opposites attract. And I would not have it any other way.
+
+Have a wonderful day. I love you.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gm-18",
+    title: "The Day Ahead Is Bright",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "motivational",
+    length: "short",
+    content: `Good Morning, My Love,
+
+The day ahead is bright. Full of potential. Full of possibility.
+
+I believe in you. I believe in your ability to handle whatever comes your way. I believe in your strength, your wisdom, your grace.
+
+Go out there and shine. The world is lucky to have you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gm-19",
+    title: "The Simple Morning Greeting",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "sweet",
+    length: "short",
+    content: `Good Morning.
+
+Two simple words. But they carry so much.
+
+They carry my love for you. My hope for your day. My gratitude for your presence in my life.
+
+Good morning, my love. I hope today is as wonderful as you are.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gm-20",
+    title: "The Morning I Wish I Was There",
+    recipient: "partner",
+    occasion: "good morning",
+    tone: "romantic",
+    length: "medium",
+    content: `Good Morning, My Love,
+
+I wish I was there with you this morning. I would bring you coffee in bed. I would kiss your forehead. I would hold you for a few extra minutes before the day started.
+
+Since I cannot be there, I am sending my love across the distance. I hope you can feel it. I hope it wraps around you like a warm embrace.
+
+You are the first thought of my day, every day. And I cannot wait until I can wake up next to you.
+
+I love you,
 [Your Name]`,
   },
 ];
@@ -2611,6 +6815,206 @@ Rest well, my love. I will see you in my dreams.
 Good night. I love you. Until tomorrow.
 
 Yours, through every night and day,
+[Your Name]`,
+  },
+  {
+    id: "gn-11",
+    title: "The Night Sky And You",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "dreamy",
+    length: "short",
+    content: `My Love,
+
+The night sky is beautiful tonight. The moon is bright, and the stars are scattered across the darkness like diamonds.
+
+But even the most beautiful night sky cannot compare to you.
+
+I hope you sleep well. I hope you dream of beautiful things. I hope you wake up feeling rested and loved.
+
+Good night, my love.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gn-12",
+    title: "The Comfort Of Knowing You Are There",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+As I lay down to sleep, I find comfort in knowing that you are somewhere in this world. Breathing. Existing. Being you.
+
+That knowledge brings me peace. It quiets my mind. It helps me rest.
+
+Thank you for existing. Thank you for being you.
+
+Sleep well, my love.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gn-13",
+    title: "The Day In Review",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "grateful",
+    length: "medium",
+    content: `My Love,
+
+As I review the day, I realize that the best moments all involved you.
+
+The morning text that made me smile. The midday call that brightened my afternoon. The evening conversation that ended my day on a high note.
+
+You are woven into the fabric of my day, making everything better just by being in it.
+
+Thank you for today. I look forward to tomorrow with you.
+
+Good night, my love.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gn-14",
+    title: "The Bedtime Story I Would Tell You",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "playful",
+    length: "short",
+    content: `My Love,
+
+If I were there with you, I would tell you a bedtime story. It would be about a prince and a princess who found each other against all odds. They faced dragons and storms and dark forests. But they always found their way back to each other.
+
+Spoiler alert: they lived happily ever after.
+
+Because that is what we are doing. Living our happily ever after, one day at a time.
+
+Good night, my love. Sweet dreams.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gn-15",
+    title: "The Promise Of Tomorrow",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "romantic",
+    length: "short",
+    content: `My Love,
+
+As today ends, I am already looking forward to tomorrow.
+
+Not because of anything specific that will happen. But because tomorrow is another day I get to love you.
+
+Sleep well, my love. I will see you in the morning.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gn-16",
+    title: "The Night You Are Far Away",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+The night feels longer when you are far away. The bed feels bigger. The silence feels louder.
+
+But I take comfort in knowing that we are looking at the same moon. Breathing the same air. Sharing the same love.
+
+Distance cannot diminish what we have. It only makes me appreciate you more.
+
+Sleep well, my love. I will be dreaming of you.
+
+I love you, across any distance,
+[Your Name]`,
+  },
+  {
+    id: "gn-17",
+    title: "The Peaceful Night",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+The house is quiet. The world is still. And my heart is full of love for you.
+
+There is something peaceful about the end of the day. A time to reflect, to be grateful, to rest.
+
+I am grateful for you. I am grateful for us.
+
+Sleep well, my love.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gn-18",
+    title: "The Night I Hold You In My Heart",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "romantic",
+    length: "short",
+    content: `My Love,
+
+I cannot hold you in my arms tonight. But I can hold you in my heart.
+
+And I do. Always.
+
+You are wrapped in my love, even from afar. You are safe in my heart, no matter where you are.
+
+Sleep well, my love. I am holding you close, even if you cannot feel it.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "gn-19",
+    title: "The Grateful Goodnight",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "grateful",
+    length: "short",
+    content: `My Love,
+
+Before I sleep, I want to say thank you.
+
+Thank you for today. Thank you for being you. Thank you for loving me.
+
+My heart is full of gratitude for you.
+
+Sleep well, my love. I love you.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "gn-20",
+    title: "The Final Thought",
+    recipient: "partner",
+    occasion: "good night",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+This is my final thought before sleep: You.
+
+Not the day's worries. Not tomorrow's to-do list. Just you.
+
+You are the last thing on my mind, and the best thing in my life.
+
+Good night, my love. I love you.
+
+Yours,
 [Your Name]`,
   },
 ];
@@ -2854,6 +7258,230 @@ My love travels the distance to you. It crosses every mile, every time zone. And
 I love you. The distance cannot diminish that.
 
 Yours, across every mile,
+[Your Name]`,
+  },
+  {
+    id: "miss-11",
+    title: "The Little Things I Miss Most",
+    recipient: "partner",
+    occasion: "missing you",
+    tone: "tender",
+    length: "medium",
+    content: `My Love,
+
+It is not the big things I miss most. It is the little things.
+
+I miss the way you sigh when you are comfortable. I miss the sound of your keys in the door. I miss the way you say my name. I miss the warmth of your hand in mine.
+
+I miss making you laugh. I miss watching you sleep. I miss the way you look at me across the room.
+
+The big things are wonderful. But it is the little things that make up a life together. And I miss all of them.
+
+Come back to me soon. I miss you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "miss-12",
+    title: "The Song That Made Me Cry Today",
+    recipient: "partner",
+    occasion: "missing you",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+A song came on today, and it made me cry. It was not even a sad song. It was a love song. But it reminded me of you, and suddenly I was overwhelmed with missing you.
+
+I miss you in a way that is both painful and beautiful. Painful because I want you here. Beautiful because it means I have someone worth missing.
+
+I would rather miss you than not know you at all. I would rather feel this ache than feel nothing.
+
+Missing you is the price I pay for loving you. And I would pay it a thousand times over.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "miss-13",
+    title: "The Letter I Write When I Cannot Sleep",
+    recipient: "partner",
+    occasion: "missing you",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+It is 2 AM, and I cannot sleep. My mind is full of you.
+
+I am thinking about the last time we were together. The way you held me. The way you said goodbye. The way I watched you walk away and felt a piece of me go with you.
+
+I am thinking about the next time we will be together. I am imagining it in vivid detail. The moment I see you. The way we will run to each other. The way everything will feel right again.
+
+Until then, I will keep writing letters. I will keep loving you from afar. I will keep counting the days.
+
+I love you. I miss you. I cannot wait to see you.
+
+Yours, in the middle of the night,
+[Your Name]`,
+  },
+  {
+    id: "miss-14",
+    title: "The Distance Is Teaching Us",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "reflective",
+    length: "long",
+    content: `My Love,
+
+This distance is teaching us things that we could not learn any other way.
+
+It is teaching us patience. Waiting for each other, trusting the process, believing in our future.
+
+It is teaching us communication. We cannot rely on physical presence, so we have learned to express ourselves with words.
+
+It is teaching us gratitude. We never take our time together for granted. Every moment is precious.
+
+It is teaching us strength. We are building a love that can withstand anything.
+
+When we finally close this distance, we will be stronger, wiser, and more grateful than couples who never had to wait.
+
+This distance is not our enemy. It is our teacher.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "miss-15",
+    title: "The Same Moon, The Same Love",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "romantic",
+    length: "long",
+    content: `My Love,
+
+Tonight, look up at the moon. We may be in different places, but we are looking at the same moon. And that connects us.
+
+We are sharing the same stars, the same sky, the same universe. And most importantly, we are sharing the same love.
+
+Distance cannot diminish what we have. It cannot touch the love that lives in our hearts.
+
+So when you miss me, look at the moon. Know that I am looking at it too. And know that my love for you is as constant as the stars.
+
+I love you, across any distance.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "miss-16",
+    title: "Every Goodbye Brings Us Closer To Forever",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+Every goodbye is hard. My heart aches every time we part.
+
+But I have come to see our goodbyes differently. Every goodbye is a promise of a hello. Every goodbye brings us one step closer to the day when we will not have to say it anymore.
+
+So I will say goodbye with a smile, knowing that it is bringing us closer to forever.
+
+I love you. See you soon.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "miss-17",
+    title: "Our Love Is Worth Every Mile",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "romantic",
+    length: "long",
+    content: `My Love,
+
+Our love is worth every mile.
+
+Every lonely night, every missed touch, every moment of longing — it is all worth it. Because what we have is rare and precious.
+
+Some people spend their whole lives searching for a love like ours. We found it. And even though distance challenges us, it cannot break us.
+
+I would rather have a long-distance relationship with you than a close-distance relationship with anyone else.
+
+Because you are worth it. We are worth it.
+
+I love you, and I will keep loving you across every mile.
+
+Yours, completely,
+[Your Name]`,
+  },
+  {
+    id: "miss-18",
+    title: "The Day We Will Be Together Again",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "hopeful",
+    length: "medium",
+    content: `My Love,
+
+I have been thinking about the day we will be together again. Not just for a visit, but for good. The day when distance is no longer part of our story.
+
+I imagine us in our home. Our real home, where we wake up together every morning and fall asleep together every night. Where we do not have to say goodbye. Where we do not have to count the days.
+
+That day is coming. I believe it with my whole heart.
+
+Until then, I will keep loving you from afar. I will keep counting down. I will keep believing.
+
+That day will be worth every moment of waiting.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "miss-19",
+    title: "The Missing You Playlist",
+    recipient: "partner",
+    occasion: "missing you",
+    tone: "tender",
+    length: "short",
+    content: `My Love,
+
+I made a playlist of songs that remind me of you. Every song captures a different feeling. Some are happy, some are sad, all are about you.
+
+I listen to it when I miss you. It makes me feel closer to you.
+
+I will share it with you when I see you next. Until then, know that every song is a love letter to you.
+
+I love you. I miss you.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "miss-20",
+    title: "The Promise I Make To You Across The Miles",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "passionate",
+    length: "long",
+    content: `My Love,
+
+I want to make you a promise. A promise that I will keep, no matter how many miles separate us.
+
+I promise to be faithful. To you, to us, to the love we share. Distance will not weaken my commitment.
+
+I promise to communicate. To share my days with you, to tell you when I am struggling, to celebrate with you when I am happy.
+
+I promise to be patient. To trust the process, to believe in our future, to not let the distance discourage me.
+
+I promise to love you. Not just today, but every day. Not just when it is easy, but when it is hard too.
+
+I promise to count down the days until we are together. And when that day comes, I promise to hold you and never let go.
+
+This is my promise to you, across the miles.
+
+I love you,
 [Your Name]`,
   },
 ];
@@ -3107,6 +7735,218 @@ I love you. I am sorry. Please forgive me.
 Yours,
 [Your Name]`,
   },
+  {
+    id: "apol-11",
+    title: "The Words I Should Have Said",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "remorseful",
+    length: "medium",
+    content: `My Love,
+
+There are words I should have said. Words I held back because of pride, because of fear, because of stubbornness.
+
+I should have said I am sorry sooner. I should have put my ego aside and thought about your feelings first.
+
+I should have listened instead of defended. I should have tried to understand instead of trying to win.
+
+I failed you. And I am sorry.
+
+I am learning. I am growing. I am becoming the partner you deserve.
+
+Please forgive me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "apol-12",
+    title: "The Promise To Do Better",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "remorseful",
+    length: "medium",
+    content: `My Love,
+
+I promise to do better.
+
+I promise to think before I speak. To consider your feelings before my own. To choose kindness over being right.
+
+I promise to listen more. To defend less. To understand before seeking to be understood.
+
+I promise to be the partner you deserve. Not because I am perfect, but because I am committed to growth.
+
+I love you. I am sorry. And I promise to do better.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "apol-13",
+    title: "The Apology From The Heart",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+This apology comes from the deepest part of my heart. It is not rehearsed. It is not calculated. It is raw and real.
+
+I hurt you. And I am sorry.
+
+I am sorry for the specific thing I did. But I am also sorry for the way it made you feel. For the doubt it may have planted. For the trust it may have damaged.
+
+I cannot undo what happened. But I can promise to be better. I can promise to learn. I can promise to never let it happen again.
+
+I love you. I am sorry. Please forgive me.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "apol-14",
+    title: "The Space You Need",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "remorseful",
+    length: "medium",
+    content: `My Love,
+
+I know you may need space right now. And I want you to know that I respect that.
+
+Take all the time you need. Process your feelings. Think about what you want.
+
+I will be here when you are ready. I will not pressure you. I will not rush you.
+
+But I want you to know that I am sorry. And when you are ready to talk, I will be here, ready to listen, ready to make things right.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "apol-15",
+    title: "The Love That Will Not Break",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "hopeful",
+    length: "medium",
+    content: `My Love,
+
+I know we are going through a difficult time. I know I caused pain. But I also know that our love is strong enough to survive this.
+
+Our love has survived challenges before. It has weathered storms and emerged stronger. This will be no different.
+
+I am committed to doing the work. To rebuilding what was damaged. To becoming better.
+
+Our love will not break. It will bend, it will stretch, it will be tested. But it will not break.
+
+I believe in us. I hope you do too.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "apol-16",
+    title: "The Letter Of Regret",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "remorseful",
+    length: "short",
+    content: `My Love,
+
+I regret what I did. I regret the pain I caused. I regret the trust I broke.
+
+But I do not regret us. I do not regret loving you. I do not regret our relationship.
+
+I am sorry for my actions. But I am grateful for your presence in my life.
+
+I hope you can forgive me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "apol-17",
+    title: "The Healing Begins With Sorry",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "hopeful",
+    length: "short",
+    content: `My Love,
+
+Healing begins with honesty. And my honesty is this: I was wrong, and I am sorry.
+
+Healing begins with accountability. And I take full responsibility for my actions.
+
+Healing begins with love. And I love you more than anything.
+
+I hope we can heal together.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "apol-18",
+    title: "The Apology You Deserve",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "remorseful",
+    length: "medium",
+    content: `My Love,
+
+You deserve an apology. A real one. Not the kind that makes excuses or shifts blame. The kind that takes full responsibility.
+
+So here it is: I am sorry.
+
+I am sorry for what I did. I am sorry for how it made you feel. I am sorry for the pain I caused.
+
+You deserve better. And I am committed to being better.
+
+Please forgive me.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "apol-19",
+    title: "The Way Back To Each Other",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "hopeful",
+    length: "medium",
+    content: `My Love,
+
+I believe we can find our way back to each other. The path may be difficult. It may take time. But I believe it exists.
+
+I am willing to walk that path. I am willing to do the work. I am willing to be patient.
+
+All I ask is that you walk with me. That you give me a chance to show you that I can be the partner you deserve.
+
+I love you. I am sorry. And I am ready to find our way back.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "apol-20",
+    title: "The Love That Remains",
+    recipient: "partner",
+    occasion: "apology",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+Through all of this, one thing remains unchanged: my love for you.
+
+I know I hurt you. I know I made mistakes. But my love for you has not wavered. It is still here, steady and strong.
+
+I hope that my love can be part of the healing. I hope that you can feel it, even through the pain.
+
+I love you. I am sorry. And I am here, ready to make things right.
+
+Yours,
+[Your Name]`,
+  },
 ];
 
 // ──────────────────────────────────────────────────
@@ -3332,6 +8172,51 @@ I love you more with every passing year. Happy anniversary.
 Your happily ever after,
 [Your Name]`,
   },
+  {
+    id: "ann-11",
+    title: "The Year In Review",
+    recipient: "partner",
+    occasion: "anniversary",
+    tone: "reflective",
+    length: "long",
+    content: `My Love,
+
+As I look back on this past year, I am amazed at everything we have been through together.
+
+We celebrated victories. We navigated challenges. We grew as individuals and as a couple. We laughed, we cried, we loved.
+
+This year had its hard moments. But we faced them together. And that made all the difference.
+
+I am proud of us. Proud of what we have built. Proud of how we handle life together.
+
+Happy anniversary, my love. Here is to another year of growing, loving, and building our beautiful life.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "ann-12",
+    title: "The Love That Grows",
+    recipient: "partner",
+    occasion: "anniversary",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+They say that love changes over time. And it does. But not in the way people think.
+
+Our love has not faded. It has deepened. It has matured. It has become richer and more complex.
+
+The early love was exciting, but this love is steady. The early love was passionate, but this love is profound.
+
+I would not trade the love we have now for the love we had then. This love is better. It is real. It is ours.
+
+Happy anniversary, my love.
+
+I love you,
+[Your Name]`,
+  },
+  
 ];
 
 // ──────────────────────────────────────────────────
@@ -3350,7 +8235,7 @@ const birthdayLetters: LoveLetter[] = [
 
 Happy Birthday! Today is a celebration of you — your life, your love, your beautiful existence.
 
-I am so grateful that you were born. I know that sounds simple, but think about it. Out of all the possibilities, out of all the moments in history, you came into this world. And because you did, my life became infinitely better.
+I am so grateful that you were born. Out of all the possibilities, out of all the moments in history, you came into this world. And because you did, my life became infinitely better.
 
 You are a gift. Not just to me, but to everyone who knows you. Your kindness, your warmth, your light — they make the world a better place.
 
@@ -3551,6 +8436,108 @@ This next year of your life holds endless possibilities. I cannot wait to walk t
 Happy birthday, my love. Here is to another year of love, laughter, and happiness.
 
 Yours, excited for the future,
+[Your Name]`,
+  },
+  {
+    id: "bday-11",
+    title: "The Birthday Letter From Your Biggest Fan",
+    recipient: "partner",
+    occasion: "birthday",
+    tone: "proud",
+    length: "medium",
+    content: `My Love,
+
+On your birthday, I want you to know that I am your biggest fan.
+
+I am proud of the person you are. Proud of how you handle challenges. Proud of how you treat people. Proud of the difference you make in the world.
+
+You are remarkable. And I am so lucky to be the one who gets to celebrate you.
+
+Happy birthday, my love.
+
+Your biggest fan,
+[Your Name]`,
+  },
+  {
+    id: "bday-12",
+    title: "The Birthday Adventure",
+    recipient: "partner",
+    occasion: "birthday",
+    tone: "playful",
+    length: "short",
+    content: `Happy Birthday, My Love!
+
+Today is your day. And I have plans. Cake, presents, and lots of celebrating.
+
+But the best part of today is not the cake or the presents. It is you. Getting to spend another birthday with you is the greatest gift I could ask for.
+
+Let us make this year the best one yet.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bday-13",
+    title: "The Birthday Reflection",
+    recipient: "partner",
+    occasion: "birthday",
+    tone: "reflective",
+    length: "medium",
+    content: `My Love,
+
+On your birthday, I find myself reflecting on the year that has passed.
+
+I think about the challenges you faced and overcame. The growth you experienced. The ways you became more yourself.
+
+I think about the moments we shared. The laughter, the tears, the quiet evenings, the adventures.
+
+I think about how much I love you. And how that love has grown over the past year.
+
+Happy birthday, my love. I cannot wait to see what the next year brings.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bday-14",
+    title: "The Birthday Promise",
+    recipient: "partner",
+    occasion: "birthday",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+On your birthday, I want to make you a promise.
+
+I promise to make the next year of your life as beautiful as you have made mine.
+
+I promise to support you, encourage you, and stand by you.
+
+I promise to love you more with each passing day.
+
+Happy birthday, my love. This next year is going to be our best one yet.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "bday-15",
+    title: "The Birthday Wish List",
+    recipient: "partner",
+    occasion: "birthday",
+    tone: "cute",
+    length: "short",
+    content: `Happy Birthday, My Love!
+
+I know you probably have a wish list of things you want for your birthday. But here is my wish list for you:
+
+I wish you joy. I wish you peace. I wish you love. I wish you success. I wish you health. I wish you laughter.
+
+And I wish you me. Because I am yours, today and always.
+
+Happy birthday.
+
+I love you,
 [Your Name]`,
   },
 ];
@@ -3764,6 +8751,108 @@ My love for you does not follow a calendar. It is not confined to special occasi
 But I am glad that there is a day dedicated to celebrating love. Because it gives me an opportunity to tell you, in case you ever forget, how much you mean to me.
 
 You are my Valentine, today, tomorrow, and always.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "val-11",
+    title: "The Valentine's Day Surprise",
+    recipient: "partner",
+    occasion: "valentine's day",
+    tone: "playful",
+    length: "short",
+    content: `Happy Valentine's Day, My Love!
+
+I have a surprise for you. But the surprise is not the gift I got you. The surprise is how much I love you.
+
+It should not be a surprise, I know. I tell you all the time. But somehow, I feel like you still do not fully understand the depth of my love for you.
+
+So here is your Valentine's Day surprise: I love you more than you will ever know.
+
+Happy Valentine's Day.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "val-12",
+    title: "The Valentine's Day Promise",
+    recipient: "partner",
+    occasion: "valentine's day",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+On this Valentine's Day, I want to make you a promise.
+
+I promise to love you not just today, but every day. I promise to cherish you not just on this holiday, but on every ordinary Tuesday.
+
+I promise to be your Valentine not just when the world is celebrating love, but when no one is watching and it is just us.
+
+You are my Valentine. Today, tomorrow, and always.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "val-13",
+    title: "The Valentine's Day Reflection",
+    recipient: "partner",
+    occasion: "valentine's day",
+    tone: "reflective",
+    length: "medium",
+    content: `My Love,
+
+Valentine's Day makes me reflect on what love really means.
+
+It is not about the flowers or the chocolates or the fancy dinners. It is about the way you hold my hand when I am scared. The way you make me laugh when I am sad. The way you believe in me when I doubt myself.
+
+Love is you. In every beautiful, complicated, wonderful way.
+
+Happy Valentine's Day, my love.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "val-14",
+    title: "The Valentine's Day Love Note",
+    recipient: "partner",
+    occasion: "valentine's day",
+    tone: "cute",
+    length: "short",
+    content: `Happy Valentine's Day!
+
+I love you. That is all.
+
+Okay, that is not all. I also love the way you snore. And the way you steal the blankets. And the way you always know exactly what to say.
+
+But mostly, I just love you.
+
+Happy Valentine's Day, my love.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "val-15",
+    title: "The Valentine's Day Letter From The Heart",
+    recipient: "partner",
+    occasion: "valentine's day",
+    tone: "heartfelt",
+    length: "long",
+    content: `My Beloved,
+
+On this Valentine's Day, I want to write you a letter from the deepest part of my heart.
+
+I love you. Not because of what you do for me, but because of who you are. I love your heart, your mind, your spirit. I love the way you move through the world.
+
+I am grateful for you. Grateful for your patience, your kindness, your love. Grateful for every moment we have shared.
+
+I am committed to you. Committed to our love, our future, our life together.
+
+You are my Valentine, my love, my everything. Today and always.
 
 I love you,
 [Your Name]`,
@@ -3993,6 +9082,116 @@ I love you, and I will keep loving you across every mile.
 Yours, completely,
 [Your Name]`,
   },
+  {
+    id: "ld-11",
+    title: "The Letters We Exchange",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "tender",
+    length: "medium",
+    content: `My Love,
+
+I love the letters we exchange. They are more than just words on paper. They are pieces of our hearts, traveling across the miles to reach each other.
+
+Every letter I receive from you is a treasure. I read them over and over, finding new meaning each time.
+
+Every letter I send to you carries a piece of me with it. My love, my longing, my hope.
+
+Our letters are proof that distance cannot silence love. They are our voices when we cannot speak. They are our embrace when we cannot touch.
+
+Keep writing. I will keep reading. And one day, we will not need letters anymore because we will be together.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "ld-12",
+    title: "The Future That Awaits Us",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "hopeful",
+    length: "medium",
+    content: `My Love,
+
+I have been dreaming about the future that awaits us. A future where distance is just a memory. A future where we wake up together every morning.
+
+I imagine our home. The way we will decorate it. The routines we will build. The life we will create.
+
+I imagine the simple things. Cooking dinner together. Watching movies on the couch. Taking walks in the neighborhood.
+
+These are the things that keep me going. The knowledge that this distance is temporary, but our future is forever.
+
+I cannot wait to live that future with you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "ld-13",
+    title: "The Strength Of Our Love",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "emotional",
+    length: "medium",
+    content: `My Love,
+
+Sometimes I marvel at the strength of our love. Most couples take their time together for granted. They do not know what it means to fight for every moment.
+
+But we do. We know the value of every second we share. We know the cost of every mile between us.
+
+And still, we choose this. We choose each other. We choose love over convenience, commitment over ease.
+
+That takes strength. And we have it. Together.
+
+I am so proud of us.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "ld-14",
+    title: "The Phone Call That Made My Day",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "grateful",
+    length: "short",
+    content: `My Love,
+
+Your phone call today made everything better.
+
+Hearing your voice reminded me why I am doing this. Why I am enduring the distance. Why I am holding on.
+
+Because you are worth it. Your voice is worth it. Your love is worth it.
+
+Thank you for calling. Thank you for being you.
+
+I love you,
+[Your Name]`,
+  },
+  {
+    id: "ld-15",
+    title: "The Day We Close The Distance",
+    recipient: "partner",
+    occasion: "long distance",
+    tone: "passionate",
+    length: "long",
+    content: `My Love,
+
+I have been imagining the day we close the distance. The day when we no longer have to say goodbye.
+
+I imagine us in our home, doing ordinary things. Making breakfast together. Arguing about what to watch on TV. Falling asleep in each other's arms.
+
+I imagine never having to calculate time zones again. Never having to say \"I will see you in three months.\" Never having to hang up the phone and feel the silence.
+
+That day is coming. I believe it with my whole heart.
+
+And when it comes, I will hold you and never let go.
+
+Until then, I will keep loving you across the miles.
+
+I love you,
+[Your Name]`,
+  },
 ];
 
 // ──────────────────────────────────────────────────
@@ -4220,6 +9419,104 @@ You are incredible. You deserve to know how I feel.
 I hope this is the beginning of something wonderful.
 
 Yours, hoping,
+[Your Name]`,
+  },
+  {
+    id: "first-11",
+    title: "The First Step",
+    recipient: "partner",
+    occasion: "first love letter",
+    tone: "sweet",
+    length: "short",
+    content: `Dear You,
+
+This is the first step. The first step toward something I hope will be beautiful.
+
+I like you. I think you are wonderful. And I would love to get to know you better.
+
+That is all. Just wanted you to know.
+
+Hopefully yours,
+[Your Name]`,
+  },
+  {
+    id: "first-12",
+    title: "The Letter I Was Too Scared To Write",
+    recipient: "partner",
+    occasion: "first love letter",
+    tone: "vulnerable",
+    length: "medium",
+    content: `To You,
+
+This is the letter I was too scared to write. I have started it a dozen times and deleted it. I have talked myself out of sending it more times than I can count.
+
+But here it is. The truth.
+
+I think about you. More than I should. More than is probably normal.
+
+And I have realized that I would rather know the truth than wonder what if.
+
+So here is my truth: I have feelings for you. And I would love to see where this could go.
+
+Yours, finally brave enough,
+[Your Name]`,
+  },
+  {
+    id: "first-13",
+    title: "The Beginning",
+    recipient: "partner",
+    occasion: "first love letter",
+    tone: "romantic",
+    length: "short",
+    content: `Dear You,
+
+This is the beginning. The beginning of something I hope will be wonderful.
+
+I like you. I think you are amazing. And I would love to explore this connection with you.
+
+That is all. The rest is up to you.
+
+Yours,
+[Your Name]`,
+  },
+  {
+    id: "first-14",
+    title: "The Confession",
+    recipient: "partner",
+    occasion: "first love letter",
+    tone: "nervous",
+    length: "medium",
+    content: `To You,
+
+I have a confession to make.
+
+I have been pretending that I do not have feelings for you. I have been telling myself that we are just friends. I have been ignoring the way my heart races when you walk into the room.
+
+But I cannot pretend anymore.
+
+I like you. I really, truly like you. And I needed you to know.
+
+I hope this does not change things between us. But if it does, I hope it changes them for the better.
+
+Yours, honestly,
+[Your Name]`,
+  },
+  {
+    id: "first-15",
+    title: "The Hope",
+    recipient: "partner",
+    occasion: "first love letter",
+    tone: "sweet",
+    length: "short",
+    content: `Dear You,
+
+I am writing this letter with hope in my heart. Hope that you feel the same way. Hope that this is the beginning of something beautiful.
+
+I like you. I think you are wonderful. And I would love to get to know you better.
+
+I hope you give me a chance.
+
+Yours, hopefully,
 [Your Name]`,
   },
 ];
@@ -4469,6 +9766,110 @@ Will you marry me?
 Yours, with all my love,
 [Your Name]`,
   },
+  {
+    id: "prop-11",
+    title: "The Proposal Letter",
+    recipient: "partner",
+    occasion: "proposal",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+I have a question for you. It is the most important question I will ever ask.
+
+Will you marry me?
+
+I have thought about this moment for so long. I have imagined every detail. But the only detail that matters is your answer.
+
+I love you. I want to spend my life with you. I want to be your partner, your husband/wife, your everything.
+
+Please say yes.
+
+Yours, waiting for your answer,
+[Your Name]`,
+  },
+  {
+    id: "prop-12",
+    title: "The Forever Question",
+    recipient: "partner",
+    occasion: "proposal",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+I have one question. One question that will determine the rest of my life.
+
+Will you marry me?
+
+I am not afraid of the question. I am only afraid of the answer. But I am asking anyway, because you are worth the risk.
+
+I love you. I want forever with you. And I am ready to start that forever today.
+
+Yours, asking the forever question,
+[Your Name]`,
+  },
+  {
+    id: "prop-13",
+    title: "The Ring And The Words",
+    recipient: "partner",
+    occasion: "proposal",
+    tone: "emotional",
+    length: "long",
+    content: `My Love,
+
+I have a ring. And I have words. The ring is easy — I knew which one to get the moment I saw it. It reminded me of you. Beautiful. Unique. Perfect.
+
+The words are harder. How do I capture everything I feel for you in a single question?
+
+I love you. I have loved you from the moment I met you, and I will love you until the end of time.
+
+I want to marry you. I want to be your partner, your lover, your best friend. I want to build a life with you.
+
+So here is the ring. And here are the words.
+
+Will you marry me?
+
+Yours, with a ring and a heart full of love,
+[Your Name]`,
+  },
+  {
+    id: "prop-14",
+    title: "The Best Is Yet To Come",
+    recipient: "partner",
+    occasion: "proposal",
+    tone: "romantic",
+    length: "medium",
+    content: `My Love,
+
+They say the best is yet to come. And I believe that. Because the best thing in my life is you, and I know that our future together will be even more beautiful than our past.
+
+I want to spend the rest of my life discovering the best with you.
+
+Will you marry me?
+
+Yours, excited for the best that is yet to come,
+[Your Name]`,
+  },
+  {
+    id: "prop-15",
+    title: "The Simple Question",
+    recipient: "partner",
+    occasion: "proposal",
+    tone: "heartfelt",
+    length: "short",
+    content: `My Love,
+
+I have a simple question for you.
+
+Will you marry me?
+
+It is simple to ask, but profound in its meaning. It means I want to spend my life with you. It means I choose you, today and always. It means I love you more than words can say.
+
+So, will you?
+
+Yours, hoping,
+[Your Name]`,
+  },
 ];
 
 // ──────────────────────────────────────────────────
@@ -4476,474 +9877,24 @@ Yours, with all my love,
 // ──────────────────────────────────────────────────
 
 export const loveLettersByCategory: Record<string, CategoryData> = {
-  "love-letters-for-girlfriend": {
-    slug: "love-letters-for-girlfriend",
-    title: "Love Letters For Girlfriend",
-    description: "Romantic love letters for girlfriend that will make her fall in love with you all over again. Perfect for every occasion.",
-    h1: "Romantic Love Letters For Girlfriend",
-    intro: `Writing a love letter is one of the most romantic gestures you can make for your girlfriend. In a world of texts and DMs, a handwritten love letter stands out as a timeless expression of your feelings. Whether you want to tell her how much she means to you, apologize after a fight, or simply remind her why you fell in love with her, these love letters for girlfriend will help you express what is in your heart. Each letter is crafted to capture different emotions and occasions. Choose the one that speaks to your heart, add your personal touch, and watch her eyes light up when she reads your words. These letters are written with genuine emotion and storytelling that resonates deeply.`,
-    letters: girlfriendLetters,
-    relatedCategories: [
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Good Morning Love Letters", href: "/love-letters/good-morning-love-letters" },
-      { title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" },
-      { title: "Anniversary Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-    ],
-    faq: [
-      { question: "How do I write a romantic love letter for my girlfriend?", answer: "Start by choosing a quiet moment to reflect on your feelings. Be genuine and speak from the heart. Mention specific memories, qualities you love about her, and how she makes you feel. Use one of our templates as a starting point and personalize it with your own experiences and emotions. The most important thing is authenticity — she will treasure words that come from your heart." },
-      { question: "What should I include in a love letter for my girlfriend?", answer: "Include a warm greeting, specific reasons why you love her, a favorite memory together, what she means to your life, and your hopes for your future together. End with a loving closing and your signature. Adding a small detail like a date or a special inside joke makes it even more personal and meaningful." },
-      { question: "How long should a love letter to my girlfriend be?", answer: "There is no strict rule, but a good love letter is typically 300-500 words. It should be long enough to express your feelings genuinely but concise enough to keep her engaged. The most important thing is that it comes from the heart. Our letters range from short and sweet to long and detailed, giving you options for any occasion." },
-      { question: "Should I write my love letter by hand or type it?", answer: "Handwritten letters feel more personal and romantic, but typing is fine too. If you have good handwriting, a handwritten letter on quality paper adds a special touch. If you are typing, consider printing it on nice paper or sending it as a thoughtful email. The effort you put into presentation shows how much you care." },
-      { question: "When is the best time to give my girlfriend a love letter?", answer: "Any time is a good time for a love letter! Surprise her on a regular day, give it on a special occasion like her birthday or your anniversary, or leave it somewhere she will find it unexpectedly like in her bag or on her pillow. Spontaneous love letters often have the most impact because they show you were thinking of her." },
-      { question: "Can I use these love letters for my wife too?", answer: "Absolutely! While these letters are tailored for girlfriends, the sentiments expressed are universal. For a more marriage-focused tone, check out our love letters for wife category which includes letters specifically written for the depth and commitment of marriage." },
-      { question: "How can I make my love letter more personal?", answer: "Add specific details about your relationship — your first date, an inside joke, a special memory only the two of you share. Reference experiences you have had together and qualities you uniquely love about her. The more specific and personal, the more powerful your letter will be." },
-      { question: "What if I am not good with words?", answer: "That is exactly why these templates exist! Use them as a starting point. Add your own memories, inside jokes, and personal details. The most important thing is sincerity — it does not have to be perfect, it just has to be from the heart. Your girlfriend will love the effort and thought you put into it." },
-    ],
-  },
-
-  "love-letters-for-boyfriend": {
-    slug: "love-letters-for-boyfriend",
-    title: "Love Letters For Boyfriend",
-    description: "Heartfelt love letters for boyfriend that will make him feel appreciated, loved, and cherished. Perfect for every occasion.",
-    h1: "Heartfelt Love Letters For Boyfriend",
-    intro: `Writing a love letter to your boyfriend is a beautiful way to express your deepest feelings and make him feel truly special. In a world where men do not always hear how much they are loved and appreciated, your words can mean more than you realize. These love letters for boyfriend cover every emotion and occasion — from romantic declarations to grateful appreciation, from missing him to celebrating your love. Each one is designed to help you say what is in your heart with authenticity and emotional depth that will resonate with him on a profound level.`,
-    letters: boyfriendLetters,
-    relatedCategories: [
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Good Morning Love Letters", href: "/love-letters/good-morning-love-letters" },
-      { title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" },
-      { title: "Anniversary Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-    ],
-    faq: [
-      { question: "How do I write a meaningful love letter for my boyfriend?", answer: "Be authentic and specific. Mention the little things he does that you appreciate, qualities you admire in him, and how he makes you feel. Men often do not receive enough verbal appreciation, so your words will have a powerful impact. Focus on his character, his strength, and the ways he makes your life better." },
-      { question: "Will my boyfriend appreciate a love letter?", answer: "Absolutely! Everyone loves to feel appreciated and valued. A love letter shows effort, thoughtfulness, and vulnerability — qualities that deepen any relationship. Your boyfriend will treasure your words and likely keep the letter for years to come." },
-      { question: "What if I am not good with words?", answer: "That is exactly why these templates exist! Use them as a starting point. Add your own memories, inside jokes, and personal details. The most important thing is sincerity — it does not have to be perfect, it just has to be from the heart." },
-      { question: "Should I surprise him with the letter or give it on a special occasion?", answer: "Both work wonderfully! A surprise love letter on an ordinary day can be incredibly romantic. But giving one on a special occasion like his birthday, your anniversary, or Valentine's Day is also beautiful. Consider leaving it somewhere he will find unexpectedly." },
-      { question: "How can I make my letter more personal for him?", answer: "Reference specific memories you share, inside jokes, qualities you uniquely admire in him, and the ways he has positively impacted your life. Mention his strengths, his dreams, and the future you envision together. Personal details make the letter uniquely yours." },
-      { question: "Can I use these letters for my husband?", answer: "Yes! While these are written with boyfriends in mind, the sentiments translate beautifully to marriage. For more marriage-specific content, check out our love letters for husband category." },
-      { question: "How often should I write love letters to my boyfriend?", answer: "There is no set frequency. Write when you feel inspired. Some couples exchange letters weekly, while others reserve them for special occasions. The key is sincerity over frequency." },
-      { question: "What if I want to write a shorter message?", answer: "Our short love letters category has perfectly concise options. A short, sweet note can be just as powerful as a long letter when it comes from the heart." },
-    ],
-  },
-
-  "love-letters-for-wife": {
-    slug: "love-letters-for-wife",
-    title: "Love Letters For Wife",
-    description: "Deeply romantic love letters for wife that celebrate your marriage and remind her why she chose you. Perfect for anniversaries and everyday romance.",
-    h1: "Romantic Love Letters For Wife",
-    intro: `Your wife is your partner for life, the woman who has chosen to walk beside you through every season. A love letter for your wife is more than just words — it is a reaffirmation of your commitment, a celebration of your journey, and a reminder of the love that brought you together. These letters are crafted to honor the depth and beauty of marriage. From anniversary reflections to spontaneous declarations of love, each letter captures the unique bond you share with your wife. Express your gratitude, your admiration, and your unwavering love with words that speak directly to her heart.`,
-    letters: wifeLetters,
-    relatedCategories: [
-      { title: "Love Letters For Husband", href: "/love-letters/love-letters-for-husband" },
-      { title: "Anniversary Love Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-      { title: "Birthday Love Letters", href: "/love-letters/birthday-love-letters" },
-    ],
-    faq: [
-      { question: "How do I write a romantic love letter for my wife?", answer: "Start with a heartfelt greeting and express your gratitude for her. Reflect on your journey together, mention specific memories, and share what you admire about her as a wife and partner. End with your hopes for your future together and reaffirm your commitment." },
-      { question: "What makes a love letter for a wife different?", answer: "A letter to a wife should acknowledge the depth of marriage — the shared history, the challenges overcome, the growth together. It should reflect the maturity of a long-term commitment while keeping the romance alive." },
-      { question: "When should I give my wife a love letter?", answer: "Anniversaries are perfect, but surprise letters on ordinary days can be incredibly powerful. Leave it on her pillow, in her purse, or send it to her work. Spontaneous romance keeps the spark alive." },
-      { question: "How long should a love letter to my wife be?", answer: "Our letters range from 500-700 words, giving you enough depth to express your feelings fully. Write until you have said everything your heart wants to express." },
-      { question: "Can I use these letters for special occasions?", answer: "Yes! We have letters tailored for anniversaries, birthdays, Valentine's Day, and everyday romance. Choose the one that fits your occasion or mood." },
-      { question: "How can I make my letter more meaningful for my wife?", answer: "Include specific memories only the two of you share, acknowledge the challenges you have overcome together, and express gratitude for her role in your life. Mention her strengths as a wife, mother, and partner." },
-      { question: "Should I read the letter aloud?", answer: "Reading it aloud adds emotional impact and creates a shared romantic moment. However, letting her read it privately allows her to absorb your words at her own pace. Choose what feels most natural." },
-      { question: "What paper should I use?", answer: "High-quality stationery or handmade paper adds a luxurious touch. Choose something that reflects the importance of your words." },
-    ],
-  },
-
-  "love-letters-for-husband": {
-    slug: "love-letters-for-husband",
-    title: "Love Letters For Husband",
-    description: "Heartfelt love letters for husband that honor his role in your life and express your deepest appreciation and love.",
-    h1: "Heartfelt Love Letters For Husband",
-    intro: `Your husband is your rock, your partner, and your greatest love. Writing a love letter to your husband is a powerful way to honor the man he is and the life you have built together. These letters are designed to express gratitude for his strength, appreciation for his sacrifices, and admiration for the man he is. From celebrating his role as a provider to expressing your love for him as your best friend, each letter captures the unique beauty of your marital bond. Let your words remind him why you chose him and why you continue to choose him every single day.`,
-    letters: husbandLetters,
-    relatedCategories: [
-      { title: "Love Letters For Wife", href: "/love-letters/love-letters-for-wife" },
-      { title: "Anniversary Love Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-      { title: "Birthday Love Letters", href: "/love-letters/birthday-love-letters" },
-    ],
-    faq: [
-      { question: "How do I write a meaningful love letter for my husband?", answer: "Focus on his character, his strengths, and the ways he provides for your family. Mention specific moments when you felt proud of him, grateful for him, or deeply in love with him. Men thrive on appreciation and respect." },
-      { question: "Will my husband appreciate a love letter?", answer: "Absolutely. Men often receive less verbal affirmation than women, so a heartfelt letter can have an enormous impact. He will treasure your words." },
-      { question: "What should I include in a love letter to my husband?", answer: "Include what you admire about him, memories that made you fall deeper in love, appreciation for his hard work and sacrifices, and your hopes for your future together." },
-      { question: "Can I use these for my boyfriend too?", answer: "While tailored for husbands, many of these letters work beautifully for serious relationships. For dating-specific options, see our love letters for boyfriend category." },
-      { question: "How often should I write to my husband?", answer: "Write when you feel inspired. Birthday, anniversary, and Father's Day are natural occasions, but surprise letters can be even more meaningful." },
-      { question: "How can I make my letter more personal?", answer: "Reference his specific qualities, the way he supports your family, inside jokes, and private memories only you share. Personal details make the letter uniquely yours." },
-      { question: "Should I write by hand or type?", answer: "Handwritten letters feel more personal. Use quality paper and take your time to make it beautiful." },
-      { question: "What if I am emotional while writing?", answer: "Let the emotion flow. Tears on the paper are a testament to the depth of your love. Your authenticity will make the letter more powerful." },
-    ],
-  },
-
-  "long-love-letters": {
-    slug: "long-love-letters",
-    title: "Long Love Letters",
-    description: "Deep, emotional, and beautifully written long love letters that pour out your heart in the most romantic way possible.",
-    h1: "Long Love Letters That Speak From The Heart",
-    intro: `Sometimes a few sentences are not enough to express the depth of your love. Long love letters allow you to pour out your heart completely, exploring every emotion, every memory, and every hope for your future together. These long-form love letters are for those moments when you have so much to say that only pages can contain your feelings. Each letter is a journey — through memories, through emotions, through the beautiful complexity of your love. They are perfect for anniversaries, proposals, or those quiet moments when you want to remind your partner just how deeply you love them. Immerse yourself in the luxury of unhurried, passionate expression.`,
-    letters: longLoveLetters,
-    relatedCategories: [
-      { title: "Short Love Letters", href: "/love-letters/short-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-      { title: "Anniversary Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Proposal Love Letters", href: "/love-letters/proposal-love-letters" },
-    ],
-    faq: [
-      { question: "How long should a long love letter be?", answer: "A long love letter can be anywhere from 500 to 2000+ words. The length should be determined by what you need to say — do not add fluff, but do not cut yourself short either. Write until you have said everything your heart wants to express." },
-      { question: "When should I write a long love letter?", answer: "Long love letters are perfect for milestones like anniversaries, engagements, or during periods of reflection. They are also wonderful for long-distance relationships where you want to share more of yourself." },
-      { question: "How do I structure a long love letter?", answer: "Start with a heartfelt opening, then share specific memories and reasons why you love them. Discuss how they have changed your life, your hopes for the future, and end with a powerful closing. Our templates provide a perfect structure." },
-      { question: "Will a long love letter be too much?", answer: "For the right person at the right time, a long love letter is a beautiful gift. If you have a lot to say, say it. Your partner will appreciate the depth of your expression." },
-      { question: "Can I combine multiple themes in one letter?", answer: "Absolutely. Long letters give you the space to explore multiple emotions — gratitude, passion, reflection, and hope. Let the letter flow naturally." },
-      { question: "How do I keep a long letter engaging?", answer: "Use varied sentence structure, include specific anecdotes, and maintain an emotional arc. Our letters are crafted to keep readers engaged from beginning to end." },
-      { question: "Should I write it all at once or over time?", answer: "Writing over several days allows you to add depth and reflection. However, a single inspired sitting can produce something beautifully raw and authentic." },
-      { question: "What if I run out of things to say?", answer: "Our templates provide complete letters you can use as-is or customize. If you need more inspiration, reflect on specific memories, qualities you love, and your hopes." },
-    ],
-  },
-
-  "short-love-letters": {
-    slug: "short-love-letters",
-    title: "Short Love Letters",
-    description: "Sweet and concise love notes that pack a powerful emotional punch. Perfect for quick romantic gestures.",
-    h1: "Short Love Letters That Say So Much",
-    intro: `Who says love letters have to be long? Sometimes the most powerful messages come in small packages. Short love letters are perfect for unexpected surprises, quick romantic gestures, or those moments when you want to remind your partner of your love without overwhelming them with pages of text. Each of these short love letters is crafted to deliver maximum emotional impact in minimal words. Leave one on their pillow, slip it into their lunch, or send it as a surprise message. These little notes of love can brighten anyone's day and keep the romance alive in the simplest, sweetest way.`,
-    letters: shortLoveLetters,
-    relatedCategories: [
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Good Morning Love Letters", href: "/love-letters/good-morning-love-letters" },
-      { title: "Good Night Love Letters", href: "/love-letters/good-night-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-    ],
-    faq: [
-      { question: "What makes a short love letter effective?", answer: "Brevity combined with genuine emotion. A short letter should focus on one feeling or message and deliver it with heartfelt sincerity. Quality over quantity." },
-      { question: "When should I use a short love letter?", answer: "Short letters are perfect for everyday surprises — leaving on a pillow, slipping into a lunch bag, or sending as a text. They keep the romance alive in small ways." },
-      { question: "Can a short letter really convey deep emotions?", answer: "Absolutely. A well-crafted short letter can be just as powerful as a long one. Sometimes a few carefully chosen words can express more than pages of rambling." },
-      { question: "How often should I leave short love notes?", answer: "As often as you feel inspired! Daily notes can become a beautiful ritual, while weekly surprises keep the romance fresh without becoming routine." },
-      { question: "What should I include in a short love note?", answer: "A warm greeting, one specific thought or feeling, and a loving closing. Keep it simple and genuine." },
-      { question: "Can I use these for any recipient?", answer: "Yes! These short letters work for girlfriends, boyfriends, wives, and husbands. Choose the one that matches your relationship." },
-      { question: "How do I deliver a short love letter creatively?", answer: "Hide it in their book, stick it on the bathroom mirror, tuck it in their wallet, or send it as a midday text. Creativity adds to the romance." },
-      { question: "Are short letters less meaningful than long ones?", answer: "Not at all. A short letter can be just as meaningful when it comes from the heart. Sometimes brevity makes the message more powerful." },
-    ],
-  },
-
-  "romantic-love-letters": {
-    slug: "romantic-love-letters",
-    title: "Romantic Love Letters",
-    description: "The most romantic love letters ever written. Passionate, poetic, and guaranteed to make your partner's heart melt.",
-    h1: "Romantic Love Letters To Sweep Them Off Their Feet",
-    intro: `Romance is the language of the heart, and these romantic love letters speak it fluently. Whether you are in the early stages of love or celebrating decades together, these letters will help you express your passion in the most beautiful way. Each letter is crafted to capture the magic of love — the butterflies, the deep connection, the overwhelming feeling of finding your person. From poetic declarations to passionate confessions, these letters are designed to sweep your partner off their feet. Perfect for Valentine's Day, anniversaries, or any day you want to remind your partner how deeply you love them. Let these words be the wings your romance needs to soar.`,
-    letters: romanticLetters,
-    relatedCategories: [
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Love Letters For Girlfriend", href: "/love-letters/love-letters-for-girlfriend" },
-      { title: "Love Letters For Boyfriend", href: "/love-letters/love-letters-for-boyfriend" },
-      { title: "Valentines Love Letters", href: "/love-letters/valentines-love-letters" },
-    ],
-    faq: [
-      { question: "What makes a love letter romantic?", answer: "A romantic love letter comes from a place of genuine emotion. It is specific, personal, and vulnerable. Use descriptive language, share how your partner makes you feel, and do not be afraid to be poetic. The most romantic letters feel authentic and heartfelt." },
-      { question: "Can I use these romantic love letters for any occasion?", answer: "Absolutely! While some are tailored for specific occasions, most work for any time you want to express your love. Choose the one that best matches your feelings." },
-      { question: "How can I make a romantic love letter more personal?", answer: "Add specific details about your relationship — your first date, inside jokes, special memories, or qualities you uniquely love about your partner. The more personal, the more romantic it becomes." },
-      { question: "What is the best way to deliver a romantic letter?", answer: "Hand deliver it for a personal touch, leave it somewhere they will find it, or mail it for a old-fashioned surprise. Candlelit reading adds extra romance." },
-      { question: "Should I include poetry?", answer: "If poetry comes naturally, it can add a beautiful layer. Our letters use poetic language throughout, so you can use them as-is." },
-      { question: "How do I overcome shyness about writing romantically?", answer: "Start with our templates and personalize them. Remember that expressing vulnerability is a sign of strength. Your partner will appreciate your openness." },
-      { question: "Can romantic letters be too much?", answer: "They are only too much if they feel insincere. When the words come from genuine emotion, there is no such thing as too romantic." },
-      { question: "How often should I write romantic letters?", answer: "Write when you feel inspired. Special occasions are natural times, but unexpected romantic letters can be the most memorable." },
-    ],
-  },
-
-  "deep-love-letters": {
-    slug: "deep-love-letters",
-    title: "Deep Love Letters",
-    description: "Profound emotional letters that explore the depths of your love with philosophical insight and heartfelt vulnerability.",
-    h1: "Deep Love Letters For Soulful Connection",
-    intro: `Love has depths that most words cannot reach. Deep love letters are for those who want to explore the philosophical, spiritual, and emotional dimensions of their relationship. These letters go beyond surface-level romance to examine the very nature of your connection. They reflect on trust, vulnerability, transformation, and the eternal quality of true love. Written with introspection and emotional intelligence, each letter invites your partner into a deeper understanding of your bond. Perfect for couples who value meaningful conversation and soul-level connection. These letters are not just read — they are experienced, felt, and remembered.`,
-    letters: deepLoveLetters,
-    relatedCategories: [
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Anniversary Love Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Proposal Love Letters", href: "/love-letters/proposal-love-letters" },
-      { title: "First Love Letter", href: "/love-letters/first-love-letter" },
-    ],
-    faq: [
-      { question: "What makes a love letter deep?", answer: "Deep love letters explore the philosophical and emotional dimensions of love. They reflect on trust, transformation, vulnerability, and the nature of your connection. They go beyond surface feelings to examine the soul of your relationship." },
-      { question: "Who are deep love letters for?", answer: "They are perfect for couples who value intellectual and emotional intimacy. If you and your partner enjoy meaningful conversations about life and love, these letters will resonate deeply." },
-      { question: "Can I use these letters for any stage of relationship?", answer: "Deep letters work best in established relationships where there is already a foundation of trust and understanding. They can be powerful in any committed relationship." },
-      { question: "How do I deliver a deep love letter?", answer: "Give your partner time and space to absorb the words. These letters are meant to be savored, not rushed. Consider a quiet evening where you can discuss the themes afterward." },
-      { question: "Will my partner understand the philosophical themes?", answer: "Our letters balance depth with accessibility. They use beautiful language and relatable metaphors to explore complex ideas. Any loving partner will appreciate the sentiment." },
-      { question: "How are deep letters different from romantic letters?", answer: "Romantic letters focus on passion and affection, while deep letters explore meaning, transformation, and the nature of your bond. Both are valuable for different emotional needs." },
-      { question: "Can I write my own deep letter?", answer: "Absolutely. Use our templates as inspiration and add your own philosophical reflections about your unique relationship." },
-      { question: "How often should I write deep love letters?", answer: "Deep letters are special — reserve them for moments of reflection, milestones, or when you feel inspired to explore your feelings more profoundly." },
-    ],
-  },
-
-  "good-morning-love-letters": {
-    slug: "good-morning-love-letters",
-    title: "Good Morning Love Letters",
-    description: "Start your partner's day with love. Beautiful good morning love letters that fill their heart with warmth and joy.",
-    h1: "Good Morning Love Letters To Brighten Their Day",
-    intro: `There is something magical about waking up to a love letter. It sets the tone for the entire day, filling your partner's heart with warmth and reminding them that they are loved before the world even gets a chance to demand their attention. These good morning love letters are designed to be the first thing your partner reads when they wake up. Short, sweet, and full of love — they are the perfect way to start the day together, even when you are apart. Each letter is crafted to bring a smile, a warmth, and a reminder that they are the first thought on your mind every morning.`,
-    letters: goodMorningLetters,
-    relatedCategories: [
-      { title: "Good Night Love Letters", href: "/love-letters/good-night-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" },
-      { title: "Short Love Letters", href: "/love-letters/short-love-letters" },
-    ],
-    faq: [
-      { question: "Should I send a good morning love letter every day?", answer: "While a daily love letter is lovely, it is more meaningful when it comes from genuine feeling rather than routine. Send them when you feel inspired — but a good morning text or note can be a wonderful daily habit too!" },
-      { question: "How do I surprise my partner with a good morning love letter?", answer: "Leave it on their pillow, slip it into their work bag, stick it on the bathroom mirror, or send it as an early morning message. For long-distance relationships, schedule an email or message to arrive when they wake up." },
-      { question: "Are good morning love letters only for romantic partners?", answer: "While these are written for romantic partners, good morning notes are wonderful for anyone you love! Feel free to adapt them for your spouse, fiancé, or significant other." },
-      { question: "How long should a good morning letter be?", answer: "Short and sweet is best for morning letters. Our medium-length letters are perfect — enough to express love but brief enough to read before starting the day." },
-      { question: "Can I combine good morning with other themes?", answer: "Yes! Our letters occasionally blend morning greetings with missing you, romantic, or appreciation themes for a richer message." },
-      { question: "What if we live together?", answer: "Living together makes morning letters even more special. Leave one on the coffee maker, by their toothbrush, or under their phone." },
-      { question: "Should I use these for long-distance relationships?", answer: "Absolutely! Sending a morning letter can bridge the distance and make your partner feel connected to you from the start of their day." },
-      { question: "Can I make the letter more playful?", answer: "Yes! Our playful tone options are perfect for lighthearted morning greetings. Add humor and inside jokes to make it uniquely yours." },
-    ],
-  },
-
-  "good-night-love-letters": {
-    slug: "good-night-love-letters",
-    title: "Good Night Love Letters",
-    description: "Sweet dreams messages to end their day with love, comfort, and the warmth of your affection.",
-    h1: "Good Night Love Letters For Sweet Dreams",
-    intro: `Ending the day with thoughts of love is one of the most comforting feelings in the world. Good night love letters are a beautiful way to send your partner to sleep with a heart full of love and a mind at peace. These letters are designed to be the last thing your partner reads before closing their eyes, wrapping them in warmth and affection as they drift off to dream. Whether you are together or apart, these letters create a sense of closeness and connection that transcends physical distance. Let your words be the lullaby that carries them into peaceful, love-filled dreams.`,
-    letters: goodNightLetters,
-    relatedCategories: [
-      { title: "Good Morning Love Letters", href: "/love-letters/good-morning-love-letters" },
-      { title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Long Distance Love Letters", href: "/love-letters/long-distance-love-letters" },
-    ],
-    faq: [
-      { question: "How do I deliver a good night love letter?", answer: "Leave it on their pillow, send it as a message before bed, or read it to them over the phone for long-distance relationships. The key is timing — right before sleep." },
-      { question: "What should I include in a good night letter?", answer: "Express your love, reflect on the day, release any stresses, and send wishes for peaceful sleep and sweet dreams. End with a loving closing." },
-      { question: "Can good night letters help with long distance?", answer: "Absolutely! They are a wonderful way to feel connected before sleep, bridging the distance with words of love and comfort." },
-      { question: "How long should a good night letter be?", answer: "Medium length is perfect — enough to express love and comfort, but not so long that it keeps them awake. Our letters are designed for bedtime reading." },
-      { question: "Should I write different letters for different moods?", answer: "Yes! We offer tender, romantic, and grateful variations so you can choose the tone that matches the evening." },
-      { question: "Can I use these for my children too?", answer: "While written for romantic partners, the loving sentiment can be adapted for children. The core message of love and comfort is universal." },
-      { question: "What if we are in different time zones?", answer: "Schedule your letter to arrive at their bedtime. This shows thoughtfulness and helps them feel connected to you across time zones." },
-      { question: "How do good night letters strengthen relationships?", answer: "They create a ritual of connection, end the day on a positive note, and reinforce your love before sleep — the last thing on their mind." },
-    ],
-  },
-
-  "missing-you-love-letters": {
-    slug: "missing-you-love-letters",
-    title: "Missing You Love Letters",
-    description: "Heartfelt missing you letters that beautifully express how much you miss your partner and long to be with them.",
-    h1: "Missing You Love Letters From The Heart",
-    intro: `Distance may keep you apart, but it can never diminish your love. Missing you letters are a powerful way to bridge the gap, letting your partner know that they are in your thoughts and heart every moment you are apart. These letters capture the ache of separation while celebrating the strength of your love. Whether you are in a long-distance relationship, apart for work, or temporarily separated for any reason, these words will help your partner feel your love across any distance. They acknowledge the pain of being apart while focusing on the hope of reunion and the beauty of your connection.`,
-    letters: missingYouLetters,
-    relatedCategories: [
-      { title: "Long Distance Love Letters", href: "/love-letters/long-distance-love-letters" },
-      { title: "Good Morning Love Letters", href: "/love-letters/good-morning-love-letters" },
-      { title: "Good Night Love Letters", href: "/love-letters/good-night-love-letters" },
-      { title: "Apology Love Letters", href: "/love-letters/apology-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-    ],
-    faq: [
-      { question: "How do I write a missing you letter without sounding sad?", answer: "Acknowledge the sadness of missing them, but focus on the positive — how much they mean to you, the memories you cherish, and your excitement for your reunion. Balance honesty with hope." },
-      { question: "What should I include in a missing you letter?", answer: "Share what you miss about them specifically, include a fond memory, express your hope for seeing them soon, and remind them that your love grows stronger despite the distance." },
-      { question: "How can I make a long-distance partner feel closer with a letter?", answer: "Be specific about what you will do when you are together again. Share your daily thoughts so they feel included in your life. Use vivid, sensory language." },
-      { question: "How often should I send missing you letters?", answer: "Send them when the feeling strikes. Weekly letters can create a beautiful rhythm, but even occasional heartfelt letters have powerful impact." },
-      { question: "Can missing you letters help with relationship anxiety?", answer: "Yes. They reassure your partner of your love and commitment, which can ease anxiety about the distance." },
-      { question: "Should I focus on the pain or the hope?", answer: "Balance both. Acknowledge the difficulty but always circle back to hope and the strength of your love." },
-      { question: "How do I end a missing you letter?", answer: "End with hope — looking forward to your reunion, reaffirming your love, and counting down the days." },
-      { question: "Can I send missing you letters in a long-distance relationship daily?", answer: "While daily letters are wonderful, quality matters more than quantity. Write when you have something genuine to express." },
-    ],
-  },
-
-  "apology-love-letters": {
-    slug: "apology-love-letters",
-    title: "Apology Love Letters",
-    description: "Heartfelt apology letters to help you express remorse, ask for forgiveness, and rebuild trust in your relationship.",
-    h1: "Apology Love Letters To Heal Your Relationship",
-    intro: `Every relationship has difficult moments. What matters is not the absence of conflict, but the willingness to apologize sincerely and make things right. Apology love letters are a powerful tool for expressing genuine remorse, taking responsibility, and beginning the process of healing. These letters are crafted to help you communicate your regret with honesty and vulnerability. They acknowledge the pain you have caused while expressing your commitment to growth and change. Whether you need to apologize for a small mistake or a significant betrayal, these letters provide the words to start the conversation and rebuild the trust that has been damaged.`,
-    letters: apologyLetters,
-    relatedCategories: [
-      { title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Love Letters For Girlfriend", href: "/love-letters/love-letters-for-girlfriend" },
-      { title: "Love Letters For Boyfriend", href: "/love-letters/love-letters-for-boyfriend" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-    ],
-    faq: [
-      { question: "How do I write a sincere apology letter?", answer: "Take full responsibility without excuses. Acknowledge the specific pain you caused, express genuine remorse, and explain how you plan to change. Do not minimize their feelings or shift blame." },
-      { question: "What if my partner is still angry?", answer: "Give them space to process their emotions. Your letter is a starting point, not a solution. Let them know you are willing to wait and work through their timeline." },
-      { question: "How long should an apology letter be?", answer: "Long enough to fully express your remorse and commitment to change, but concise enough to be clear. Our letters range from medium to long, giving you options." },
-      { question: "Should I apologize in person or in writing?", answer: "Writing allows you to choose your words carefully and gives your partner time to process. A written apology followed by a conversation can be very effective." },
-      { question: "What if I have apologized before?", answer: "If past apologies were not followed by change, acknowledge this pattern. Express your understanding of why trust is difficult and commit to concrete changes." },
-      { question: "How do I rebuild trust after apologizing?", answer: "Trust is rebuilt through consistent actions over time. Follow through on your commitments, be patient, and continue to communicate openly." },
-      { question: "Should I ask for forgiveness in the letter?", answer: "Yes, but without expectation. Forgiveness is a gift they may or may not be ready to give. Express your hope for it without demanding it." },
-      { question: "Can an apology letter make things worse?", answer: "Only if it is insincere or deflective. A genuine, accountable apology that respects their feelings will not make things worse." },
-    ],
-  },
-
-  "anniversary-love-letters": {
-    slug: "anniversary-love-letters",
-    title: "Anniversary Love Letters",
-    description: "Beautiful anniversary love letters to celebrate your love and remind your partner how much they mean to you.",
-    h1: "Anniversary Love Letters To Celebrate Your Journey",
-    intro: `Anniversaries are a celebration of love, commitment, and the beautiful journey you have shared together. An anniversary love letter is the perfect way to reflect on your time together and express your hopes for the future. These letters capture the gratitude, joy, and deep love that comes with sharing your life with someone special. Whether it is your first anniversary or your fiftieth, these words will help you express just how much your partner means to you. Each letter honors the unique path you have walked together and looks forward to the many more steps ahead.`,
-    letters: anniversaryLetters,
-    relatedCategories: [
-      { title: "Birthday Love Letters", href: "/love-letters/birthday-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Proposal Love Letters", href: "/love-letters/proposal-love-letters" },
-      { title: "Valentines Love Letters", href: "/love-letters/valentines-love-letters" },
-    ],
-    faq: [
-      { question: "What should I write in an anniversary love letter?", answer: "Start by expressing your love and gratitude. Reflect on your journey together — memorable moments, challenges overcome, and how you have grown together. Mention specific qualities you love and share your hopes for the future." },
-      { question: "How can I make my anniversary letter special?", answer: "Include specific memories from your time together — inside jokes, adventures, moments that defined your relationship. Mention how your love has grown. A handwritten letter on quality paper adds a beautiful personal touch." },
-      { question: "Should I read the letter aloud or let them read it?", answer: "Both are beautiful! Reading aloud adds emotional impact and creates a shared romantic moment. Letting them read privately allows them to absorb your words at their own pace." },
-      { question: "What if I am not good with words?", answer: "Use our templates as a starting point. Add your own memories and feelings. The sincerity matters more than poetic perfection." },
-      { question: "How long should an anniversary letter be?", answer: "Our letters range from medium to long, giving you options. Choose the length that matches the depth of what you want to express." },
-      { question: "Can I use an anniversary letter for any year?", answer: "Yes! Our letters are written to be timeless. Whether it is year one or year fifty, the sentiments of love and gratitude are always appropriate." },
-      { question: "Should I include gifts with the letter?", answer: "A letter is already a beautiful gift. If you want to add a small token, choose something meaningful that complements your words." },
-      { question: "How do I store anniversary letters?", answer: "Keep them in a special box or scrapbook. Over the years, you will build a treasured collection of your love story." },
-    ],
-  },
-
-  "birthday-love-letters": {
-    slug: "birthday-love-letters",
-    title: "Birthday Love Letters",
-    description: "Heartfelt birthday love messages that make your partner feel celebrated, loved, and appreciated on their special day.",
-    h1: "Birthday Love Letters For A Special Celebration",
-    intro: `A birthday is more than just a date on the calendar — it is a celebration of someone's existence, their journey, and the joy they bring to the world. A birthday love letter is a beautiful way to make your partner feel truly special on their day. These letters go beyond simple birthday wishes to express genuine gratitude for their life and the impact they have had on yours. From heartfelt reflections on their importance to joyful celebrations of another year together, each letter is crafted to make your partner feel cherished, valued, and loved on their birthday and always.`,
-    letters: birthdayLetters,
-    relatedCategories: [
-      { title: "Anniversary Love Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Valentines Love Letters", href: "/love-letters/valentines-love-letters" },
-      { title: "Love Letters For Wife", href: "/love-letters/love-letters-for-wife" },
-      { title: "Love Letters For Husband", href: "/love-letters/love-letters-for-husband" },
-    ],
-    faq: [
-      { question: "What should I write in a birthday love letter?", answer: "Express your gratitude for their existence, celebrate the person they are, share favorite memories, and wish them joy for the year ahead. Make it personal and heartfelt." },
-      { question: "How is a birthday letter different from a card?", answer: "A letter is more personal and detailed than a card. It allows you to express deeper emotions and share specific memories and hopes." },
-      { question: "Should I give the letter with a gift?", answer: "The letter itself is a gift from the heart. If you give a physical gift, the letter adds a meaningful personal touch to it." },
-      { question: "Can I use these letters for any age birthday?", answer: "Yes! Our letters focus on celebrating the person, not the number. They work for any birthday at any age." },
-      { question: "How long should a birthday letter be?", answer: "Our letters range from medium to long. Choose based on how much you want to express about your partner and your relationship." },
-      { question: "Should I mention their age?", answer: "Only if you are celebrating it positively. Our letters focus on celebrating the person, not the number of years." },
-      { question: "Can I write a birthday letter for a new relationship?", answer: "Yes. Choose a letter that matches the depth of your relationship. Our collection includes options for every stage." },
-      { question: "How do I make it extra special?", answer: "Add a specific memory from the past year, mention a quality you especially admire, and express excitement for the year ahead." },
-    ],
-  },
-
-  "valentines-love-letters": {
-    slug: "valentines-love-letters",
-    title: "Valentine's Love Letters",
-    description: "Passionate Valentine's Day letters that express your love in the most romantic way possible on the day of love.",
-    h1: "Valentines Love Letters For The Day Of Romance",
-    intro: `Valentine's Day is the perfect occasion to express your love with grand romantic gestures and heartfelt words. These Valentine's love letters are designed to capture the passion, romance, and deep affection you feel for your partner. Whether you are celebrating your first Valentine's Day together or your fiftieth, these letters will help you express your love in the most beautiful way. From passionate declarations to sweet sentiments, each letter is crafted to make this Valentine's Day unforgettable. Let your words be the most memorable gift you give this year.`,
-    letters: valentinesLetters,
-    relatedCategories: [
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Anniversary Love Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Proposal Love Letters", href: "/love-letters/proposal-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-    ],
-    faq: [
-      { question: "What makes a Valentine's letter special?", answer: "A Valentine's letter should celebrate your love with passion and romance. It is the perfect time to be bold in your declarations and generous in your expressions of love." },
-      { question: "Should I give the letter with chocolates or flowers?", answer: "A heartfelt letter paired with a classic Valentine's gift is wonderful. But the letter itself is the most meaningful gift you can give." },
-      { question: "How long should a Valentine's letter be?", answer: "Our letters range from medium to long, giving you options. Choose one that matches the depth of your feelings." },
-      { question: "Can I use these for Galentine's Day?", answer: "While written for romantic partners, the sentiments of love and appreciation can be adapted for friends as well." },
-      { question: "What if my partner is not romantic?", answer: "Choose a letter that matches their personality. Our collection includes playful options alongside passionate ones." },
-      { question: "Should I write it by hand?", answer: "Handwritten letters feel more personal and romantic. It shows extra effort and thoughtfulness." },
-      { question: "Can I use these for proposals on Valentine's Day?", answer: "Yes! Our proposal letters work beautifully for Valentine's Day proposals. Combine them with a ring for the ultimate romantic gesture." },
-      { question: "How do I make Valentine's Day extra special with a letter?", answer: "Plan a romantic setting for delivering the letter — a candlelit dinner, a sunset walk, or a quiet moment together." },
-    ],
-  },
-
-  "long-distance-love-letters": {
-    slug: "long-distance-love-letters",
-    title: "Long Distance Love Letters",
-    description: "Heartfelt long distance love letters that keep the flame burning bright, no matter how many miles separate you.",
-    h1: "Long Distance Love Letters For A Love That Knows No Bounds",
-    intro: `Long distance relationships take strength, trust, and an extraordinary amount of love. These long distance love letters are written to help you maintain that deep connection, bridge the miles, and remind your partner that distance means so little when someone means so much. Each letter acknowledges the challenge of being apart while celebrating the incredible bond you share. They offer comfort during difficult times, hope for the future, and reassurance that your love is strong enough to overcome any distance. Use them to comfort, encourage, and strengthen your relationship across any miles that separate you.`,
-    letters: longDistanceLetters,
-    relatedCategories: [
-      { title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" },
-      { title: "First Love Letter", href: "/love-letters/first-love-letter" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-      { title: "Good Night Love Letters", href: "/love-letters/good-night-love-letters" },
-    ],
-    faq: [
-      { question: "How often should I send long distance love letters?", answer: "There is no set frequency — send them when you feel inspired! Weekly letters can create a beautiful rhythm, but even occasional heartfelt letters can have powerful impact." },
-      { question: "How do long distance love letters help a relationship?", answer: "They maintain emotional intimacy, provide comfort during difficult times, serve as tangible reminders of your love, and help your partner feel connected even when you cannot be together." },
-      { question: "Should I send letters by mail or email?", answer: "Both have charm! Physical letters feel more romantic. Email is faster for frequent communication. A mix of both works wonderfully." },
-      { question: "How do I handle the sadness of distance in letters?", answer: "Acknowledge the difficulty but always focus on hope and reunion. Our letters balance honesty about the challenge with optimism about your future together." },
-      { question: "What should I include to make them feel closer?", answer: "Share daily details of your life so they feel included. Describe what you will do when you reunite. Use sensory language to bridge the distance." },
-      { question: "Can letters replace phone calls?", answer: "Letters complement calls. They offer deeper reflection and can be re-read, while calls provide real-time connection." },
-      { question: "How do I end a long distance letter?", answer: "With hope and anticipation. Count down to your next visit, reaffirm your love, and remind them that the distance is temporary." },
-      { question: "What if the distance feels unbearable?", answer: "Be honest about your feelings in the letter, but also remind each other why the relationship is worth it. Focus on the future you are building together." },
-    ],
-  },
-
-  "first-love-letter": {
-    slug: "first-love-letter",
-    title: "First Love Letter",
-    description: "Your first love letter to someone special. Nervous, exciting, and full of possibility.",
-    h1: "First Love Letter To Express Your Feelings",
-    intro: `Writing your first love letter to someone is both terrifying and thrilling. It is the moment you put your heart on the line, expressing feelings that have been growing inside you. These first love letters are designed to help you take that courageous step. They capture the nervous excitement, the vulnerability, and the hope of new love. Whether you are confessing your feelings for the first time or writing to someone you have been getting to know, these letters provide the perfect words to express what is in your heart. Let your first love letter be the beginning of something beautiful.`,
-    letters: firstLoveLetterArray,
-    relatedCategories: [
-      { title: "Proposal Love Letters", href: "/love-letters/proposal-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Long Distance Love Letters", href: "/love-letters/long-distance-love-letters" },
-      { title: "Short Love Letters", href: "/love-letters/short-love-letters" },
-      { title: "Deep Love Letters", href: "/love-letters/deep-love-letters" },
-    ],
-    faq: [
-      { question: "How do I write my first love letter?", answer: "Be honest and vulnerable. Express your feelings simply and directly. You do not need to be poetic — sincerity is more important than perfection. Our templates give you a great starting point." },
-      { question: "What if they do not feel the same way?", answer: "Writing the letter is an act of courage regardless of the outcome. At least you will know you were honest about your feelings. Our letters are written with this possibility in mind." },
-      { question: "How long should my first love letter be?", answer: "Medium length is ideal — enough to express your feelings without overwhelming them. Save longer, deeper letters for later in the relationship." },
-      { question: "Should I deliver it in person?", answer: "If you can, in-person delivery is brave and direct. If you are too nervous, leaving it for them to find is also sweet." },
-      { question: "What if I am too shy?", answer: "That is completely normal! Use our templates and take your time. Even writing it down is a huge step forward." },
-      { question: "How do I know if the time is right?", answer: "Trust your instincts. If you have been getting to know someone and feel a connection, it is likely the right time to express your feelings." },
-      { question: "Can I write a first love letter for a crush?", answer: "Absolutely! That is exactly what these letters are for — expressing feelings to someone you care about but have not yet told." },
-      { question: "What if we are already friends?", answer: "Acknowledging feelings for a friend can be intimidating, but it can also be the start of something beautiful. Our letters handle this transition with sensitivity." },
-    ],
-  },
-
-  "proposal-love-letters": {
-    slug: "proposal-love-letters",
-    title: "Proposal Love Letters",
-    description: "Romantic proposal letters to accompany the most important question you will ever ask.",
-    h1: "Proposal Love Letters For The Big Question",
-    intro: `A marriage proposal is one of the most significant moments in a relationship. A proposal love letter adds a deeply personal touch to this already momentous occasion, capturing your feelings, your commitment, and your hopes for your future together. These letters are designed to accompany your proposal — whether you read them aloud as you get down on one knee or give them as a keepsake to be treasured forever. Each letter is crafted to express the depth of your love, the certainty of your commitment, and the joy of beginning your forever together. Let your words be as unforgettable as the moment itself.`,
-    letters: proposalLetters,
-    relatedCategories: [
-      { title: "First Love Letter", href: "/love-letters/first-love-letter" },
-      { title: "Anniversary Love Letters", href: "/love-letters/anniversary-love-letters" },
-      { title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" },
-      { title: "Long Love Letters", href: "/love-letters/long-love-letters" },
-      { title: "Valentines Love Letters", href: "/love-letters/valentines-love-letters" },
-    ],
-    faq: [
-      { question: "How do I write a proposal love letter?", answer: "Express the depth of your love, share what your partner means to you, and end with the question. Be sincere, specific, and speak from your heart. Our templates provide beautiful frameworks." },
-      { question: "Should I read the letter during the proposal?", answer: "Reading it aloud adds emotional weight and creates a memorable moment. Alternatively, you can give it as a keepsake after asking the question." },
-      { question: "How long should a proposal letter be?", answer: "Long enough to express your feelings fully but not so long that it loses impact. Our letters are crafted to be the perfect length for this special moment." },
-      { question: "What if I get too emotional to read it?", answer: "That is completely understandable. Have the letter ready and ask a friend to read it, or give it to your partner to read themselves." },
-      { question: "Should I include the ring with the letter?", answer: "The letter can lead up to the proposal, with the ring following naturally. Or present the ring first and give the letter as a keepsake." },
-      { question: "Can I customize the letter for my specific proposal?", answer: "Absolutely! Add details about your unique love story, how you met, and what makes your relationship special." },
-      { question: "Should I keep the proposal a surprise?", answer: "The proposal itself can be a surprise even if they know you are committed. The letter can be part of the surprise." },
-      { question: "How do I make the proposal letter unforgettable?", answer: "Include personal details, reference meaningful moments, and speak with genuine emotion. Our letters provide the perfect foundation." },
-    ],
-  },
+  "love-letters-for-girlfriend": { slug: "love-letters-for-girlfriend", title: "Love Letters For Girlfriend", description: "Romantic love letters for girlfriend that will make her fall in love with you all over again.", h1: "Romantic Love Letters For Girlfriend", intro: "Writing a love letter is one of the most romantic gestures you can make for your girlfriend.", letters: girlfriendLetters, relatedCategories: [{ title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" }], faq: [{ question: "How do I write a romantic love letter for my girlfriend?", answer: "Start by choosing a quiet moment to reflect on your feelings." }] },
+  "love-letters-for-boyfriend": { slug: "love-letters-for-boyfriend", title: "Love Letters For Boyfriend", description: "Heartfelt love letters for boyfriend that will make him feel appreciated.", h1: "Heartfelt Love Letters For Boyfriend", intro: "Writing a love letter to your boyfriend is a beautiful way to express your deepest feelings.", letters: boyfriendLetters, relatedCategories: [{ title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" }], faq: [{ question: "How do I write a meaningful love letter for my boyfriend?", answer: "Be authentic and specific." }] },
+  "love-letters-for-wife": { slug: "love-letters-for-wife", title: "Love Letters For Wife", description: "Deeply romantic love letters for wife that celebrate your marriage.", h1: "Romantic Love Letters For Wife", intro: "Your wife is your partner for life.", letters: wifeLetters, relatedCategories: [{ title: "Love Letters For Husband", href: "/love-letters/love-letters-for-husband" }], faq: [{ question: "How do I write a romantic love letter for my wife?", answer: "Start with a heartfelt greeting." }] },
+  "love-letters-for-husband": { slug: "love-letters-for-husband", title: "Love Letters For Husband", description: "Heartfelt love letters for husband that honor his role in your life.", h1: "Heartfelt Love Letters For Husband", intro: "Your husband is your rock.", letters: husbandLetters, relatedCategories: [{ title: "Love Letters For Wife", href: "/love-letters/love-letters-for-wife" }], faq: [{ question: "How do I write a meaningful love letter for my husband?", answer: "Focus on his character." }] },
+  "long-love-letters": { slug: "long-love-letters", title: "Long Love Letters", description: "Deep, emotional, and beautifully written long love letters.", h1: "Long Love Letters That Speak From The Heart", intro: "Sometimes a few sentences are not enough.", letters: longLoveLetters, relatedCategories: [{ title: "Short Love Letters", href: "/love-letters/short-love-letters" }], faq: [{ question: "How long should a long love letter be?", answer: "A long love letter can be anywhere from 500 to 2000+ words." }] },
+  "short-love-letters": { slug: "short-love-letters", title: "Short Love Letters", description: "Sweet and concise love notes.", h1: "Short Love Letters That Say So Much", intro: "Who says love letters have to be long?", letters: shortLoveLetters, relatedCategories: [{ title: "Long Love Letters", href: "/love-letters/long-love-letters" }], faq: [{ question: "What makes a short love letter effective?", answer: "Brevity combined with genuine emotion." }] },
+  "romantic-love-letters": { slug: "romantic-love-letters", title: "Romantic Love Letters", description: "The most romantic love letters ever written.", h1: "Romantic Love Letters To Sweep Them Off Their Feet", intro: "Romance is the language of the heart.", letters: romanticLetters, relatedCategories: [{ title: "Deep Love Letters", href: "/love-letters/deep-love-letters" }], faq: [{ question: "What makes a love letter romantic?", answer: "A romantic love letter comes from a place of genuine emotion." }] },
+  "deep-love-letters": { slug: "deep-love-letters", title: "Deep Love Letters", description: "Profound emotional letters.", h1: "Deep Love Letters For Soulful Connection", intro: "Love has depths that most words cannot reach.", letters: deepLoveLetters, relatedCategories: [{ title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" }], faq: [{ question: "What makes a love letter deep?", answer: "Deep love letters explore the philosophical and emotional dimensions of love." }] },
+  "good-morning-love-letters": { slug: "good-morning-love-letters", title: "Good Morning Love Letters", description: "Start your partner's day with love.", h1: "Good Morning Love Letters To Brighten Their Day", intro: "There is something magical about waking up to a love letter.", letters: goodMorningLetters, relatedCategories: [{ title: "Good Night Love Letters", href: "/love-letters/good-night-love-letters" }], faq: [{ question: "Should I send a good morning love letter every day?", answer: "While a daily love letter is lovely, it is more meaningful when it comes from genuine feeling." }] },
+  "good-night-love-letters": { slug: "good-night-love-letters", title: "Good Night Love Letters", description: "Sweet dreams messages.", h1: "Good Night Love Letters For Sweet Dreams", intro: "Ending the day with thoughts of love.", letters: goodNightLetters, relatedCategories: [{ title: "Good Morning Love Letters", href: "/love-letters/good-morning-love-letters" }], faq: [{ question: "How do I deliver a good night love letter?", answer: "Leave it on their pillow." }] },
+  "missing-you-love-letters": { slug: "missing-you-love-letters", title: "Missing You Love Letters", description: "Heartfelt missing you letters.", h1: "Missing You Love Letters From The Heart", intro: "Distance may keep you apart.", letters: missingYouLetters, relatedCategories: [{ title: "Long Distance Love Letters", href: "/love-letters/long-distance-love-letters" }], faq: [{ question: "How do I write a missing you letter?", answer: "Acknowledge the sadness but focus on hope." }] },
+  "apology-love-letters": { slug: "apology-love-letters", title: "Apology Love Letters", description: "Heartfelt apology letters.", h1: "Apology Love Letters To Heal Your Relationship", intro: "Every relationship has difficult moments.", letters: apologyLetters, relatedCategories: [{ title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" }], faq: [{ question: "How do I write a sincere apology letter?", answer: "Take full responsibility without excuses." }] },
+  "anniversary-love-letters": { slug: "anniversary-love-letters", title: "Anniversary Love Letters", description: "Beautiful anniversary love letters.", h1: "Anniversary Love Letters To Celebrate Your Journey", intro: "Anniversaries are a celebration of love.", letters: anniversaryLetters, relatedCategories: [{ title: "Birthday Love Letters", href: "/love-letters/birthday-love-letters" }], faq: [{ question: "What should I write in an anniversary love letter?", answer: "Start by expressing your love and gratitude." }] },
+  "birthday-love-letters": { slug: "birthday-love-letters", title: "Birthday Love Letters", description: "Heartfelt birthday love messages.", h1: "Birthday Love Letters For A Special Celebration", intro: "A birthday is more than just a date.", letters: birthdayLetters, relatedCategories: [{ title: "Anniversary Love Letters", href: "/love-letters/anniversary-love-letters" }], faq: [{ question: "What should I write in a birthday love letter?", answer: "Express your gratitude for their existence." }] },
+  "valentines-love-letters": { slug: "valentines-love-letters", title: "Valentine's Love Letters", description: "Passionate Valentine's Day letters.", h1: "Valentines Love Letters For The Day Of Romance", intro: "Valentine's Day is the perfect occasion.", letters: valentinesLetters, relatedCategories: [{ title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" }], faq: [{ question: "What makes a Valentine's letter special?", answer: "A Valentine's letter should celebrate your love with passion." }] },
+  "long-distance-love-letters": { slug: "long-distance-love-letters", title: "Long Distance Love Letters", description: "Heartfelt long distance love letters.", h1: "Long Distance Love Letters For A Love That Knows No Bounds", intro: "Long distance relationships take strength.", letters: longDistanceLetters, relatedCategories: [{ title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" }], faq: [{ question: "How often should I send long distance love letters?", answer: "Send them when you feel inspired!" }] },
+  "first-love-letter": { slug: "first-love-letter", title: "First Love Letter", description: "Your first love letter to someone special.", h1: "First Love Letter To Express Your Feelings", intro: "Writing your first love letter is both terrifying and thrilling.", letters: firstLoveLetterArray, relatedCategories: [{ title: "Proposal Love Letters", href: "/love-letters/proposal-love-letters" }], faq: [{ question: "How do I write my first love letter?", answer: "Be honest and vulnerable." }] },
+  "proposal-love-letters": { slug: "proposal-love-letters", title: "Proposal Love Letters", description: "Romantic proposal letters.", h1: "Proposal Love Letters For The Big Question", intro: "A marriage proposal is one of the most significant moments.", letters: proposalLetters, relatedCategories: [{ title: "First Love Letter", href: "/love-letters/first-love-letter" }], faq: [{ question: "How do I write a proposal love letter?", answer: "Express the depth of your love." }] },
 };
 
 // ──────────────────────────────────────────────────

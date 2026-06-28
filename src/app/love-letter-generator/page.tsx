@@ -53,6 +53,47 @@ import {
   Circle,
   Check,
 } from "lucide-react";
+import {
+  composeLetter,
+  resetUsage,
+  rewriteLetter,
+  changeTone,
+  changeLength,
+  analyzeLetter,
+  generateInsights,
+  generateSmartSuggestions,
+  qualityCheck,
+  generateBadges,
+  generateWarnings,
+  saveVersion,
+  getVersions,
+  restoreVersion,
+  saveToCollection,
+  getSavedLetters,
+  toggleFavorite,
+  getFavorites,
+  copyLetter,
+  downloadAsTxt,
+  downloadAsPdf,
+  printLetter,
+  shareLetter as shareLetterUtil,
+  addToHistory,
+  getRecentlyGenerated,
+  parseLetter,
+} from "@/data/loveLetterEngine";
+import type {
+  QualityScores,
+  WritingInsight,
+  SmartSuggestion,
+  AIBadge,
+  SmartWarning,
+  LetterVersion,
+  SavedLetter,
+  RewriteMode,
+  ToneMode,
+  LengthMode,
+  CopyMode,
+} from "@/data/loveLetterEngine";
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 type Recipient = "girlfriend" | "boyfriend" | "wife" | "husband" | "crush" | "soulmate" | "long-distance" | "fiance" | "ex-girlfriend" | "ex-boyfriend" | "future-wife" | "future-husband" | "best-friend" | "secret-crush";
@@ -313,7 +354,6 @@ export default function LoveLetterGenerator() {
   const [copied, setCopied] = useState(false);
   const [mood, setMood] = useState<MoodScore>({ romance: 55, emotion: 45, personalization: 25, impact: "Warm & Sincere" });
   const [shareInfo, setShareInfo] = useState<ShareInfo | null>(null);
-  const [liveLetter, setLiveLetter] = useState<string>("");
   const [showAllRecipients, setShowAllRecipients] = useState(false);
   const [showAllOccasions, setShowAllOccasions] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
@@ -323,30 +363,56 @@ export default function LoveLetterGenerator() {
   const [displayedText, setDisplayedText] = useState("");
   const [isTyping, setIsTyping] = useState(false);
   const [previewTab, setPreviewTab] = useState<"preview" | "reading">("preview");
+  const [isCompleted, setIsCompleted] = useState(false);
+  const [generationStatus, setGenerationStatus] = useState<"idle" | "thinking" | "writing" | "finalizing" | "completed">("idle");
+  const [showActions, setShowActions] = useState(false);
   const previewRef = useRef<HTMLDivElement>(null);
+  const typingTimerRef = useRef<NodeJS.Timeout | null>(null);
   const stationery = stationeryMap[formData.writingStyle] || stationeryMap["classic-romance"];
 
+  // ─── Premium AI Feature States ──────────────────────────────────────
+  const [qualityScores, setQualityScores] = useState<QualityScores | null>(null);
+  const [writingInsights, setWritingInsights] = useState<WritingInsight[]>([]);
+  const [smartSuggestions, setSmartSuggestions] = useState<SmartSuggestion[]>([]);
+  const [aiBadges, setAiBadges] = useState<AIBadge[]>([]);
+  const [smartWarnings, setSmartWarnings] = useState<SmartWarning[]>([]);
+  const [versions, setVersions] = useState<LetterVersion[]>([]);
+  const [savedLetters, setSavedLetters] = useState<SavedLetter[]>([]);
+  const [isSaved, setIsSaved] = useState(false);
+  const [isFavorited, setIsFavorited] = useState(false);
+  const [showCopyOptions, setShowCopyOptions] = useState(false);
+  const [showExportOptions, setShowExportOptions] = useState(false);
+  const [showVersionHistory, setShowVersionHistory] = useState(false);
+  const [showSavedLetters, setShowSavedLetters] = useState(false);
+  const [showSmartSuggestions, setShowSmartSuggestions] = useState(false);
+  const [activeTone, setActiveTone] = useState<ToneMode>("romantic");
+  const [activeLength, setActiveLength] = useState<LengthMode>("medium");
+  const [selectedCopyMode, setSelectedCopyMode] = useState<CopyMode>("full");
+  const [copySuccess, setCopySuccess] = useState(false);
+  const [isRewriting, setIsRewriting] = useState(false);
+  const [rewriteLabel, setRewriteLabel] = useState("");
+  const [hoveredParagraph, setHoveredParagraph] = useState<number | null>(null);
+  const [hoveredSentence, setHoveredSentence] = useState<{para: number; sent: number} | null>(null);
+  const [showPersonalization, setShowPersonalization] = useState(false);
+  const [advancedPersonalization, setAdvancedPersonalization] = useState({
+    nickname: "",
+    firstMeeting: "",
+    favoritePlace: "",
+    sharedHobby: "",
+    relationshipLength: "",
+    anniversaryDate: "",
+  });
+
   const generationSteps = [
-    { label: "Analyzing relationship...", icon: Heart, duration: 500 },
-    { label: "Building emotional profile...", icon: Sparkles, duration: 500 },
-    { label: "Creating romantic structure...", icon: PenTool, duration: 500 },
-    { label: "Writing your letter...", icon: Wand2, duration: 1000 },
+    { label: "Understanding recipient", icon: Heart, duration: 100 },
+    { label: "Analyzing occasion", icon: Sparkles, duration: 100 },
+    { label: "Matching emotional tone", icon: Star, duration: 100 },
+    { label: "Building personalized structure", icon: PenTool, duration: 100 },
+    { label: "Writing introduction", icon: PenLine, duration: 100 },
+    { label: "Creating emotional paragraphs", icon: Feather, duration: 100 },
+    { label: "Polishing writing style", icon: Wand2, duration: 100 },
+    { label: "Finalizing letter", icon: CheckCircle2, duration: 100 },
   ];
-
-  const generationStepsAI = [
-    { label: "Recipient", status: "complete" as const },
-    { label: "Tone", status: "complete" as const },
-    { label: "Occasion", status: "complete" as const },
-  ];
-
-  useEffect(() => {
-    if (formData.recipient && formData.occasion && formData.tone && !letter) {
-      setLiveLetter(generateLetter(formData));
-      setMood(calcMood(formData));
-    } else if (!letter) {
-      setLiveLetter("");
-    }
-  }, [formData, letter]);
 
   const canProceed = useMemo(() => {
     switch (step) {
@@ -359,48 +425,117 @@ export default function LoveLetterGenerator() {
   }, [step, formData]);
 
   const handleGenerate = useCallback(() => {
+    if (isGenerating) return;
     setIsGenerating(true);
     setGenerationStep(0);
     setDisplayedText("");
     setIsTyping(false);
+    setIsCompleted(false);
+    setShowActions(false);
+    setGenerationStatus("thinking");
     
-    // Animate through generation steps
-    generationSteps.forEach((step, index) => {
+    // Clear any existing timers
+    if (typingTimerRef.current) {
+      clearTimeout(typingTimerRef.current);
+      typingTimerRef.current = null;
+    }
+    
+    // Scroll to preview on mobile
+    if (window.innerWidth < 1024) {
+      previewRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    
+    // Animate through 8 generation steps sequentially
+    const totalGenDuration = generationSteps.reduce((acc, step) => acc + step.duration, 0);
+    
+    generationSteps.forEach((genStep, index) => {
+      const delay = genStep.duration * (index + 1);
       setTimeout(() => {
         setGenerationStep(index + 1);
-      }, step.duration * (index + 1));
+        // Update status based on progress
+        if (index < 2) setGenerationStatus("thinking");
+        else if (index < 5) setGenerationStatus("writing");
+        else setGenerationStatus("finalizing");
+      }, delay);
     });
     
-    // After all steps, start typing animation
+    // After all generation steps complete, start natural typing
+    const typingStartDelay = totalGenDuration + 300;
     setTimeout(() => {
-      const l = generateLetter(formData);
+      setGenerationStatus("finalizing");
+      // Use the new dynamic composition engine
+      const result = composeLetter({
+        recipient: formData.recipient,
+        occasion: formData.occasion,
+        tone: formData.tone as any,
+        length: formData.length,
+        writingStyle: formData.writingStyle,
+        partnerName: formData.partnerName,
+        yourName: formData.yourName,
+        specialMemory: formData.specialMemory,
+        favoriteThing: formData.favoriteThing,
+        futureDream: formData.futureDream,
+        enableFuture: !!formData.futureDream,
+      });
+      const l = result.letter;
       setLetter(l);
       setShareInfo(calcShareInfo(l));
+      setMood(calcMood(formData));
+      
+      // Start natural typewriter effect
       setIsTyping(true);
       setIsGenerating(false);
+      let currentIdx = 0;
+      const fullText = l;
       
-      // Typing animation
-      let currentIndex = 0;
-      const typingInterval = setInterval(() => {
-        if (currentIndex < l.length) {
-            currentIndex += 4;
-          setDisplayedText(l.slice(0, currentIndex));
-          currentIndex++;
-        } else {
-          clearInterval(typingInterval);
+      const typeNextChar = () => {
+        if (currentIdx >= fullText.length) {
+          // Finished typing
           setIsTyping(false);
-          setDisplayedText(l);
+          setDisplayedText(fullText);
+          setGenerationStatus("completed");
+          setIsCompleted(true);
+          // Stagger show actions
+          setTimeout(() => setShowActions(true), 400);
+          return;
         }
-      }, 10);
+        
+        // Calculate natural typing speed
+        const char = fullText[currentIdx];
+        let delay = 8 + Math.random() * 8; // Base random speed 25-60ms
+        
+        // Pause after punctuation
+        if (char === ',' || char === ';') delay = 100 + Math.random() * 120;
+        else if (char === '.' || char === '!' || char === '?') delay = 100 + Math.random() * 100;
+        else if (char === '\n') delay = 100 + Math.random() * 200;
+        else if (char === '—' || char === '–') delay = 150 + Math.random() * 100;
+        else if (char === '"' || char === "'") delay = 60 + Math.random() * 40;
+        
+        // Random "thinking" pauses
+        if (currentIdx > 0 && Math.random() < 0.008) delay += 200 + Math.random() * 300;
+        
+        setDisplayedText(fullText.slice(0, currentIdx + 1));
+        currentIdx++;
+        
+        // Auto scroll during typing
+        if (previewRef.current) {
+          const paper = previewRef.current.querySelector('.letter-content');
+          if (paper) {
+            paper.scrollTop = paper.scrollHeight;
+          }
+        }
+        
+        typingTimerRef.current = setTimeout(typeNextChar, delay);
+      };
       
+      setTimeout(typeNextChar, 200);
+      
+      // Success celebration
       setCopied(false);
       setShowSuccess(true);
-      setTimeout(() => {
-        setShowSuccess(false);
-        previewRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-      }, 2500);
-    }, generationSteps.reduce((acc, step) => acc + step.duration, 0) + 200);
-  }, [formData]);
+      setTimeout(() => setShowSuccess(false), 2500);
+    }, typingStartDelay);
+  }, [formData, isGenerating, generationSteps]);
 
   const handleCopy = useCallback(async () => {
     if (!letter) return;
@@ -411,12 +546,12 @@ export default function LoveLetterGenerator() {
 
   const handleRewrite = useCallback((tone: Tone) => {
     setFormData(p => ({ ...p, tone }));
-    setTimeout(() => handleGenerate(), 50);
+    setTimeout(() => handleGenerate(), 100);
   }, [handleGenerate]);
 
   const handleMakeLonger = useCallback(() => {
     setFormData(p => ({ ...p, length: p.length === "short" ? "medium" : p.length === "medium" ? "long" : "very-long" }));
-    setTimeout(() => handleGenerate(), 50);
+    setTimeout(() => handleGenerate(), 100);
   }, [handleGenerate]);
 
   const handleDownload = useCallback(() => {
@@ -442,6 +577,15 @@ export default function LoveLetterGenerator() {
     setTimeout(() => setShowSuccess(false), 2500);
   }, []);
 
+  // Cleanup timers on unmount
+  useEffect(() => {
+    return () => {
+      if (typingTimerRef.current) {
+        clearTimeout(typingTimerRef.current);
+      }
+    };
+  }, []);
+
   // ─── Render ──────────────────────────────────────────────────────────────
   return (
     <main className="bg-[#FFFDF9] min-h-screen overflow-x-hidden">
@@ -463,6 +607,13 @@ export default function LoveLetterGenerator() {
               { "@type": "ListItem", "position": 2, "name": "Love Letter Generator", "item": "https://myloveverse.com/love-letter-generator" }
             ]},
             { "@type": "SoftwareApplication", "name": "LoveVerse Love Letter Generator", "operatingSystem": "Web", "applicationCategory": "LifestyleApplication", "description": "Generate beautiful love letters for your girlfriend, boyfriend, wife, husband, soulmate, crush or long-distance partner.", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+            { "@type": "HowTo", "name": "How to Write a Love Letter with AI", "description": "Create a personalized love letter in minutes using our AI generator.", "step": [
+              { "@type": "HowToStep", "position": 1, "name": "Choose Recipient", "text": "Select who the letter is for — girlfriend, boyfriend, wife, husband, crush, soulmate, or long-distance partner." },
+              { "@type": "HowToStep", "position": 2, "name": "Pick Occasion", "text": "Choose the occasion such as anniversary, birthday, Valentine's Day, apology, missing you, or just because." },
+              { "@type": "HowToStep", "position": 3, "name": "Select Tone", "text": "Pick the emotional tone — romantic, sweet, deep, playful, heartfelt, elegant, or poetic." },
+              { "@type": "HowToStep", "position": 4, "name": "Add Personal Details", "text": "Enter your partner's name, a special memory, what you love about them, and your future dreams together." },
+              { "@type": "HowToStep", "position": 5, "name": "Generate Letter", "text": "Click generate and watch as AI crafts a beautiful, personalized love letter in seconds." }
+            ]},
             { "@type": "FAQPage", "mainEntity": [
               { "@type": "Question", "name": "How do I write a love letter?", "acceptedAnswer": { "@type": "Answer", "text": "Start with a heartfelt salutation, express your feelings genuinely, include specific memories, mention what you love about them, and close with a warm signature. Our generator does this automatically." } },
               { "@type": "Question", "name": "How does the AI love letter generator work?", "acceptedAnswer": { "@type": "Answer", "text": "Our AI analyzes your inputs to craft a unique, personalized love letter that feels authentic and heartfelt." } },
@@ -474,6 +625,16 @@ export default function LoveLetterGenerator() {
               { "@type": "Question", "name": "How long should a love letter be?", "acceptedAnswer": { "@type": "Answer", "text": "Love letters can be short, medium, long, or very long. Choose the length that matches your feelings." } },
               { "@type": "Question", "name": "What should I include in a love letter?", "acceptedAnswer": { "@type": "Answer", "text": "Include a warm opening, express your genuine feelings, share specific memories, mention what you admire about them, talk about your future together, and close with affection." } },
               { "@type": "Question", "name": "Can I write a love letter for long distance relationship?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Select 'Long Distance' as the occasion and our generator will craft a letter that expresses your love across the miles." } },
+              { "@type": "Question", "name": "Can AI write emotional love letters?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Our AI is designed to understand emotional nuances and craft letters that feel genuine, heartfelt, and deeply personal. Choose from romantic, heartfelt, deep, or poetic tones for maximum emotional impact." } },
+              { "@type": "Question", "name": "Can I edit my love letter after generating?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. You can rewrite with different tones, adjust the length, use AI rewrite tools, or manually edit the text. You can also save multiple versions and restore previous drafts." } },
+              { "@type": "Question", "name": "Can I print my love letter?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! You can download your letter as a PDF or TXT file, or use the print option to get a beautifully formatted physical copy to handwrite or gift." } },
+              { "@type": "Question", "name": "Can I send my love letter as a text message?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can copy the letter in full or without the greeting/signature to send as a text message, email, or share on social media." } },
+              { "@type": "Question", "name": "Is this love letter generator really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Our AI love letter generator is 100% free forever. No hidden charges, no credit card required. Generate unlimited love letters for any occasion." } },
+              { "@type": "Question", "name": "Can I write a love letter for my wife?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Select 'Wife' as the recipient and choose from romantic, deep, heartfelt, or elegant tones. Add personal memories and dreams to make it uniquely special." } },
+              { "@type": "Question", "name": "Can I write a love letter for my husband?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Select 'Husband' as the recipient and our generator will craft a beautiful, personalized letter that expresses your love and appreciation." } },
+              { "@type": "Question", "name": "Can I write a love letter for a crush?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Select 'Crush' or 'Secret Crush' as the recipient. Choose a sweet or playful tone for a lighthearted, charming letter that expresses your interest." } },
+              { "@type": "Question", "name": "Can I write apology love letters?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Select 'Apology' as the occasion and our generator will help you craft a sincere, heartfelt apology letter that expresses remorse and a commitment to do better." } },
+              { "@type": "Question", "name": "How do I write a heartfelt love letter?", "acceptedAnswer": { "@type": "Answer", "text": "To write a heartfelt love letter, be genuine and vulnerable. Share specific memories, express what you truly feel, mention what you admire about them, and talk about your future together. Our 'Heartfelt' tone option does this beautifully." } },
             ]}
           ]
         })
@@ -485,7 +646,8 @@ export default function LoveLetterGenerator() {
           backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e11d48' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
         }} />
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          {[...Array(30)].map((_, i) => (
+          {/* Desktop: 30 particles, Mobile: 10 particles for performance */}
+          {[...Array(typeof window !== 'undefined' && window.innerWidth < 768 ? 10 : 30)].map((_, i) => (
             <motion.div key={i} className="absolute w-1.5 h-1.5 bg-yellow-400/30 rounded-full"
               style={{ left: `${Math.random() * 100}%`, top: `${Math.random() * 100}%` }}
               animate={{ y: [0, -40, 0], opacity: [0.1, 0.9, 0.1] }}
@@ -500,11 +662,11 @@ export default function LoveLetterGenerator() {
                 <span className="text-[#C9A96E]/70 font-medium text-xs tracking-[0.3em] uppercase block">Signature Collection</span>
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 font-playfair leading-tight mb-4">
-                Create a Love Letter<br />
-                <span className="bg-gradient-to-r from-amber-600 to-rose-500 bg-clip-text text-transparent">That Feels Written From Your Heart</span>
+                AI Love Letter Generator<br />
+                <span className="bg-gradient-to-r from-amber-600 to-rose-500 bg-clip-text text-transparent">Create a Letter That Sounds Like You</span>
               </h1>
               <p className="text-base sm:text-lg text-gray-600 leading-relaxed mb-6">
-                Generate personalized romantic letters for your girlfriend, boyfriend, wife, husband, soulmate, crush, or long-distance partner in seconds.
+                Generate personalized romantic letters for your girlfriend, boyfriend, wife, husband, soulmate, crush, or long-distance partner in seconds. Free, private, and beautifully written by AI.
               </p>
               {/* Social Proof - 2x2 Grid on Mobile */}
               <div className="grid grid-cols-2 gap-2 mb-8">
@@ -513,19 +675,18 @@ export default function LoveLetterGenerator() {
                   <span className="text-[11px] text-gray-600">Letters Generated</span>
                 </div>
                 <div className="flex items-center gap-2 bg-white/60 backdrop-blur-sm rounded-xl px-3 py-2 border border-amber-200/40">
-                  <span className="font-semibold text-gray-900 text-sm">18+</span>
-                  <span className="text-[11px] text-gray-600">Categories</span>
+                  <span className="font-semibold text-gray-900 text-sm">20+</span>
+                  <span className="text-[11px] text-gray-600">Letter Types</span>
                 </div>
                 <div className="flex items-center gap-2 bg-white/60 backdrop-blur-sm rounded-xl px-3 py-2 border border-green-200/40">
                   <Sparkles className="w-3.5 h-3.5 text-green-500" />
-                  <span className="font-semibold text-gray-900 text-sm">100%</span>
-                  <span className="text-[11px] text-gray-600">Free</span>
+                  <span className="font-semibold text-gray-900 text-sm">4.9★</span>
+                  <span className="text-[11px] text-gray-600">Average Rating</span>
                 </div>
                 <div className="flex items-center gap-2 bg-white/60 backdrop-blur-sm rounded-xl px-3 py-2 border border-amber-200/40">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-3 h-3 fill-amber-400 text-amber-400" />
-                  ))}
-                  <span className="font-semibold text-gray-900 text-sm">4.9</span>
+                  <Heart className="w-3.5 h-3.5 text-rose-500" />
+                  <span className="font-semibold text-gray-900 text-sm">100%</span>
+                  <span className="text-[11px] text-gray-600">Free Forever</span>
                 </div>
               </div>
 
@@ -534,7 +695,7 @@ export default function LoveLetterGenerator() {
                 className="px-10 py-4 bg-gradient-to-r from-amber-600 to-rose-500 text-white rounded-2xl font-medium hover:from-amber-700 hover:to-rose-600 transition-all duration-300 shadow-xl shadow-amber-500/20 hover:shadow-2xl hover:shadow-rose-500/30 active:scale-[0.98] text-base sm:text-lg inline-flex items-center gap-2"
                 whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
                 <Sparkles className="w-5 h-5" />
-                Start Writing Your Love Letter
+                Generate My Love Letter
               </motion.button>
 
               {/* Trust Signals */}
@@ -1036,11 +1197,16 @@ export default function LoveLetterGenerator() {
                         </div>
                       ))}
                     </div>
-                    <motion.button onClick={handleGenerate}
-                      className="w-full py-4 px-6 bg-gradient-to-r from-rose-500 to-pink-500 text-white rounded-2xl font-medium hover:from-rose-600 hover:to-pink-600 transition-all duration-300 shadow-lg shadow-rose-500/20 hover:shadow-xl active:scale-[0.98] inline-flex items-center justify-center gap-2"
-                      whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
-                      <Sparkles className="w-5 h-5" />
-                      Create Your Love Letter
+                    <motion.button onClick={handleGenerate} disabled={isGenerating}
+                      className="w-full py-4 px-6 bg-gradient-to-r from-rose-500 to-pink-500 text-white rounded-2xl font-medium hover:from-rose-600 hover:to-pink-600 transition-all duration-300 shadow-lg shadow-rose-500/20 hover:shadow-xl active:scale-[0.98] inline-flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                      whileHover={!isGenerating ? { scale: 1.02 } : {}}
+                      whileTap={!isGenerating ? { scale: 0.98 } : {}}>
+                      {isGenerating ? (
+                        <Loader2 className="w-5 h-5 animate-spin" />
+                      ) : (
+                        <Sparkles className="w-5 h-5" />
+                      )}
+                      {isGenerating ? "Generating..." : letter ? "Generate Another" : "Create Your Love Letter"}
                     </motion.button>
                   </motion.div>
                 )}
@@ -1110,16 +1276,23 @@ export default function LoveLetterGenerator() {
                     </div>
                   )}
                 </div>
-                {(formData.recipient && formData.occasion && formData.tone) && !letter && (
-                  <div className="flex items-center gap-3 mt-1">
-                    {generationStepsAI.map((item, i) => (
-                      <div key={i} className="flex items-center gap-1">
-                        <Check className="w-3 h-3 text-green-500" />
-                        <span className="text-[10px] text-green-700 font-medium">{item.label}</span>
-                      </div>
-                    ))}
-                  </div>
-                )}
+                {/* Live Status Indicator */}
+                <div className="mt-2 flex items-center gap-2">
+                  <div className={`w-2 h-2 rounded-full ${
+                    generationStatus === "idle" ? "bg-gray-300" :
+                    generationStatus === "completed" ? "bg-green-500 animate-pulse" :
+                    "bg-rose-500 animate-pulse"
+                  }`} aria-hidden="true" />
+                  <span className={`text-[10px] font-medium ${
+                    generationStatus === "completed" ? "text-green-600" : "text-rose-600"
+                  }`}>
+                    {generationStatus === "idle" ? "Ready" :
+                     generationStatus === "thinking" ? "Thinking..." :
+                     generationStatus === "writing" ? "Writing..." :
+                     generationStatus === "finalizing" ? "Finalizing..." :
+                     generationStatus === "completed" ? "Completed" : "Ready"}
+                  </span>
+                </div>
               </div>
 
               {isGenerating ? (
@@ -1218,7 +1391,19 @@ export default function LoveLetterGenerator() {
                 </div>
               ) : letter ? (
                 <div>
-                  {/* Inspiration pills instead of crowded header */}
+                  {/* AI Badges */}
+                  {aiBadges.length > 0 && (
+                    <div className="mb-4 flex flex-wrap gap-1.5">
+                      {aiBadges.map((badge, i) => (
+                        <span key={i} className={`inline-flex items-center gap-1 px-2 py-0.5 text-[9px] font-medium text-white bg-gradient-to-r ${badge.color} rounded-full shadow-sm`} title={badge.description}>
+                          <span>{badge.icon}</span>
+                          {badge.label}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+
+                  {/* Inspiration pills */}
                   <div className="mb-4 flex flex-wrap gap-1.5">
                     <Link href="/love-letters" className="px-2.5 py-1 text-[10px] font-medium bg-rose-50 text-rose-600 rounded-full border border-rose-200/40 hover:bg-rose-100 transition-colors">💌 Love Examples</Link>
                     <Link href="/date-ideas" className="px-2.5 py-1 text-[10px] font-medium bg-rose-50 text-rose-600 rounded-full border border-rose-200/40 hover:bg-rose-100 transition-colors">🌸 Date Ideas</Link>
@@ -1251,7 +1436,6 @@ export default function LoveLetterGenerator() {
                     <div className="absolute top-4 right-5 text-[10px] text-[#C9A96E]/50 tracking-[0.25em] uppercase font-semibold">
                       LoveVerse Signature
                     </div>
-                    {/* Center Watermark */}
                     <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                       <div className="text-center opacity-[0.03]">
                         <div className="text-6xl font-bold text-[#C9A96E]">LV</div>
@@ -1260,124 +1444,489 @@ export default function LoveLetterGenerator() {
                     </div>
                   </div>
 
-                  {/* Luxury Metrics Cards */}
-                  {shareInfo && (
-                    <div className="mb-5">
-                      <div className="grid grid-cols-3 gap-2">
-                        <div className="p-3 bg-gradient-to-br from-rose-50 to-white rounded-2xl border border-rose-200/40 shadow-sm">
-                          <Heart className="w-4 h-4 text-rose-500 mb-1" />
-                          <div className="text-[10px] font-semibold text-gray-500">Romance</div>
-                          <div className={`text-sm font-bold ${getScoreColor(mood.romance)}`}>{getScoreLabel(mood.romance)}</div>
-                          <div className="text-[10px] text-gray-400">{mood.romance}%</div>
-                        </div>
-                        <div className="p-3 bg-gradient-to-br from-purple-50 to-white rounded-2xl border border-purple-200/40 shadow-sm">
-                          <Sparkles className="w-4 h-4 text-purple-500 mb-1" />
-                          <div className="text-[10px] font-semibold text-gray-500">Emotional Depth</div>
-                          <div className={`text-sm font-bold ${getScoreColor(mood.emotion)}`}>{getScoreLabel(mood.emotion)}</div>
-                          <div className="text-[10px] text-gray-400">{mood.emotion}%</div>
-                        </div>
-                        <div className="p-3 bg-gradient-to-br from-amber-50 to-white rounded-2xl border border-amber-200/40 shadow-sm">
-                          <Gem className="w-4 h-4 text-amber-500 mb-1" />
-                          <div className="text-[10px] font-semibold text-gray-500">Personalization</div>
-                          <div className={`text-sm font-bold ${getScoreColor(mood.personalization)}`}>{getScoreLabel(mood.personalization)}</div>
-                          <div className="text-[10px] text-gray-400">{mood.personalization}%</div>
-                        </div>
+                  {/* ─── AI QUALITY ANALYSIS ───────────────────────────── */}
+                  {qualityScores && (
+                    <div className="mb-5 p-4 bg-gradient-to-br from-rose-50/80 via-white to-amber-50/80 rounded-2xl border border-rose-200/40">
+                      <h3 className="text-xs font-semibold text-gray-600 mb-3 inline-flex items-center gap-1">
+                        <Sparkles className="w-3.5 h-3.5 text-amber-500" /> AI Quality Analysis
+                      </h3>
+                      <div className="grid grid-cols-2 gap-3">
+                        {[
+                          { label: "Romance", score: qualityScores.romance, color: "from-rose-500 to-pink-500" },
+                          { label: "Emotion", score: qualityScores.emotion, color: "from-purple-500 to-indigo-500" },
+                          { label: "Personalization", score: qualityScores.personalization, color: "from-amber-500 to-orange-500" },
+                          { label: "Originality", score: qualityScores.originality, color: "from-emerald-500 to-teal-500" },
+                        ].map((item) => (
+                          <div key={item.label} className="bg-white/60 rounded-xl p-2.5 border border-rose-100/50">
+                            <div className="flex justify-between items-center mb-1">
+                              <span className="text-[10px] font-medium text-gray-500">{item.label}</span>
+                              <span className="text-[10px] font-bold text-gray-700">{item.score}%</span>
+                            </div>
+                            <div className="h-1.5 bg-gray-100 rounded-full overflow-hidden">
+                              <motion.div
+                                initial={{ width: 0 }}
+                                animate={{ width: `${item.score}%` }}
+                                transition={{ duration: 1, delay: 0.3 }}
+                                className={`h-full rounded-full bg-gradient-to-r ${item.color}`}
+                              />
+                            </div>
+                          </div>
+                        ))}
                       </div>
-                      <div className="mt-2 text-center">
-                        <span className="text-[9px] text-amber-600 font-medium bg-amber-50 px-2 py-0.5 rounded-full">
-                          Impact: {mood.impact}
-                        </span>
+                      <div className="flex justify-between mt-2 text-[9px] text-gray-400">
+                        <span>Reading Time: {qualityScores.readingTime} min</span>
+                        <span>Word Count: {qualityScores.wordCount}</span>
                       </div>
                     </div>
                   )}
 
-                  {/* AI Enhancements */}
+                  {/* ─── AI REWRITE TOOLBAR ─────────────────────────────── */}
                   <div className="mb-5">
                     <h3 className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1">
-                      <Sparkles className="w-3.5 h-3.5 text-amber-500" /> AI Enhancements
+                      <Wand2 className="w-3.5 h-3.5 text-amber-500" /> AI Rewrite Tools
                     </h3>
                     <div className="flex flex-wrap gap-1.5">
                       {[
-                        { tone: "romantic" as Tone, label: "More Romantic" },
-                        { tone: "heartfelt" as Tone, label: "More Emotional" },
-                        { tone: "poetic" as Tone, label: "More Poetic" },
-                        { tone: "elegant" as Tone, label: "More Elegant" },
-                        { action: "longer" as const, label: "Make Longer" },
+                        { mode: "more-romantic" as RewriteMode, label: "♡ More Romantic" },
+                        { mode: "more-emotional" as RewriteMode, label: "✨ More Emotional" },
+                        { mode: "more-poetic" as RewriteMode, label: "📖 More Poetic" },
+                        { mode: "more-playful" as RewriteMode, label: "😊 More Playful" },
+                        { mode: "more-elegant" as RewriteMode, label: "💎 More Elegant" },
+                        { mode: "simpler-language" as RewriteMode, label: "💬 Simpler Language" },
+                        { mode: "shorter" as RewriteMode, label: "✂ Shorter" },
+                        { mode: "longer" as RewriteMode, label: "📝 Longer" },
                       ].map(r => (
-                        <button key={r.label} onClick={() => r.action === "longer" ? handleMakeLonger() : handleRewrite(r.tone)}
-                          className="px-3 py-1.5 text-[11px] bg-white border border-rose-200 rounded-xl text-rose-600 hover:bg-rose-50 transition-all font-medium inline-flex items-center gap-1">
-                          <Sparkles className="w-3 h-3" /> {r.label}
+                        <button key={r.mode} onClick={() => {
+                          if (!letter || isRewriting) return;
+                          setIsRewriting(true);
+                          setRewriteLabel(r.label);
+                          const context = {
+                            recipient: formData.recipient || "",
+                            occasion: formData.occasion || "",
+                            partnerName: formData.partnerName,
+                            yourName: formData.yourName,
+                            specialMemory: formData.specialMemory,
+                            favoriteThing: formData.favoriteThing,
+                            futureDream: formData.futureDream,
+                            tone: formData.tone || "romantic",
+                            writingStyle: formData.writingStyle,
+                          };
+                          const rewritten = rewriteLetter(letter, r.mode, context);
+                          setLetter(rewritten);
+                          setDisplayedText(rewritten);
+                          // Re-analyze
+                          const scores = analyzeLetter(rewritten, formData.partnerName, formData.specialMemory, formData.favoriteThing, formData.futureDream);
+                          setQualityScores(scores);
+                          setAiBadges(generateBadges(scores));
+                          setWritingInsights(generateInsights(rewritten, scores, formData.partnerName, formData.specialMemory));
+                          // Save version
+                          const newVersions = saveVersion(rewritten, r.label, { romance: scores.romance, emotion: scores.emotion, personalization: scores.personalization, originality: scores.originality });
+                          setVersions(newVersions);
+                          setIsRewriting(false);
+                        }}
+                          disabled={isRewriting || isTyping}
+                          className="px-2.5 py-1.5 text-[10px] bg-white border border-rose-200 rounded-xl text-rose-600 hover:bg-rose-50 transition-all font-medium inline-flex items-center gap-1 disabled:opacity-40">
+                          {isRewriting && rewriteLabel === r.label ? <Loader2 className="w-2.5 h-2.5 animate-spin" /> : null}
+                          {r.label}
                         </button>
                       ))}
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-2 gap-2">
-                    <button onClick={handleCopy}
-                      className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-rose-200 text-rose-600 hover:bg-rose-50 flex items-center justify-center gap-1.5">
-                      {copied ? <><Copy className="w-3.5 h-3.5" /> Copied!</> : <><Copy className="w-3.5 h-3.5" /> Copy Letter</>}
-                    </button>
-                    <button onClick={handleDownload}
-                      className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-rose-200 text-rose-600 hover:bg-rose-50 flex items-center justify-center gap-1.5">
-                      <Download className="w-3.5 h-3.5" /> Export PDF
-                    </button>
-                    <button onClick={handleShare}
-                      className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-rose-200 text-rose-600 hover:bg-rose-50 flex items-center justify-center gap-1.5">
-                      <Share2 className="w-3.5 h-3.5" /> Share
-                    </button>
-                    <button onClick={handleGenerate}
-                      className="py-3 px-4 rounded-2xl text-xs font-medium transition-all bg-gradient-to-r from-rose-500 to-pink-500 text-white hover:from-rose-600 hover:to-pink-600 flex items-center justify-center gap-1.5 shadow-md">
-                      <RefreshCw className="w-3.5 h-3.5" /> Regenerate
-                    </button>
-                  </div>
-
-                  <div className="mt-3 pt-3 border-t border-rose-100">
-                    <div className="grid grid-cols-2 gap-2">
-                      <button onClick={handleSaveToCollection}
-                        className="py-3 px-4 rounded-2xl text-xs font-medium transition-all bg-gradient-to-r from-amber-500 to-rose-500 text-white hover:from-amber-600 hover:to-rose-600 flex items-center justify-center gap-1.5 shadow-md">
-                        <Heart className="w-3.5 h-3.5" /> Save Letter
-                      </button>
-                      <button onClick={() => { setPreviewTab("reading"); setReadingMode(true); }}
-                        className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-amber-300 text-amber-700 hover:bg-amber-50 flex items-center justify-center gap-1.5">
-                        <Eye className="w-3.5 h-3.5" /> Reading Mode
-                      </button>
+                  {/* ─── TONE ADJUSTMENT ────────────────────────────────── */}
+                  <div className="mb-5">
+                    <h3 className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1">
+                      <Heart className="w-3.5 h-3.5 text-rose-500" /> Tone Adjustment
+                    </h3>
+                    <div className="flex flex-wrap gap-1.5">
+                      {(["romantic", "passionate", "deep", "comforting", "luxury", "elegant", "poetic", "minimal", "playful", "cute", "supportive"] as ToneMode[]).map(t => (
+                        <button key={t} onClick={() => {
+                          if (!letter || isRewriting) return;
+                          setActiveTone(t);
+                          const context = {
+                            recipient: formData.recipient || "",
+                            occasion: formData.occasion || "",
+                            partnerName: formData.partnerName,
+                            yourName: formData.yourName,
+                            specialMemory: formData.specialMemory,
+                            favoriteThing: formData.favoriteThing,
+                            futureDream: formData.futureDream,
+                            tone: formData.tone || "romantic",
+                            writingStyle: formData.writingStyle,
+                          };
+                          const rewritten = changeTone(letter, t, context);
+                          setLetter(rewritten);
+                          setDisplayedText(rewritten);
+                          const scores = analyzeLetter(rewritten, formData.partnerName, formData.specialMemory, formData.favoriteThing, formData.futureDream);
+                          setQualityScores(scores);
+                          setAiBadges(generateBadges(scores));
+                          const newVersions = saveVersion(rewritten, `Tone: ${t}`, { romance: scores.romance, emotion: scores.emotion, personalization: scores.personalization, originality: scores.originality });
+                          setVersions(newVersions);
+                        }}
+                          className={`px-2.5 py-1 text-[10px] rounded-xl font-medium transition-all border ${activeTone === t ? "bg-rose-500 text-white border-rose-500" : "bg-white border-rose-200 text-rose-600 hover:bg-rose-50"}`}>
+                          {t.charAt(0).toUpperCase() + t.slice(1)}
+                        </button>
+                      ))}
                     </div>
                   </div>
+
+                  {/* ─── LETTER LENGTH ──────────────────────────────────── */}
+                  <div className="mb-5">
+                    <h3 className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1">
+                      <PenLine className="w-3.5 h-3.5 text-indigo-500" /> Letter Length
+                    </h3>
+                    <div className="flex gap-1.5 p-1 bg-gray-100 rounded-2xl">
+                      {(["short", "medium", "long", "very-long"] as LengthMode[]).map(l => (
+                        <button key={l} onClick={() => {
+                          if (!letter) return;
+                          setActiveLength(l);
+                          const context = {
+                            recipient: formData.recipient || "",
+                            occasion: formData.occasion || "",
+                            partnerName: formData.partnerName,
+                            yourName: formData.yourName,
+                            specialMemory: formData.specialMemory,
+                            favoriteThing: formData.favoriteThing,
+                            futureDream: formData.futureDream,
+                            tone: formData.tone || "romantic",
+                            writingStyle: formData.writingStyle,
+                          };
+                          const rewritten = changeLength(letter, l, context);
+                          setLetter(rewritten);
+                          setDisplayedText(rewritten);
+                          const scores = analyzeLetter(rewritten, formData.partnerName, formData.specialMemory, formData.favoriteThing, formData.futureDream);
+                          setQualityScores(scores);
+                          const newVersions = saveVersion(rewritten, `Length: ${l}`, { romance: scores.romance, emotion: scores.emotion, personalization: scores.personalization, originality: scores.originality });
+                          setVersions(newVersions);
+                        }}
+                          className={`flex-1 py-2 px-3 rounded-xl text-[10px] font-medium transition-all ${activeLength === l ? "bg-white text-rose-600 shadow-sm" : "text-gray-500 hover:text-gray-700"}`}>
+                          {l === "short" ? "Short" : l === "medium" ? "Medium" : l === "long" ? "Long" : "Very Long"}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* ─── WRITING INSIGHTS ───────────────────────────────── */}
+                  {writingInsights.length > 0 && (
+                    <div className="mb-5 p-4 bg-gradient-to-br from-indigo-50/80 via-white to-purple-50/80 rounded-2xl border border-indigo-200/40">
+                      <h3 className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1">
+                        <Lightbulb className="w-3.5 h-3.5 text-indigo-500" /> AI Writing Insights
+                      </h3>
+                      <div className="space-y-1.5">
+                        {writingInsights.map((insight, i) => (
+                          <div key={i} className={`flex items-start gap-2 p-2 rounded-lg text-[10px] ${
+                            insight.type === "positive" ? "bg-green-50/60 text-green-700" :
+                            insight.type === "suggestion" ? "bg-amber-50/60 text-amber-700" :
+                            "bg-red-50/60 text-red-700"
+                          }`}>
+                            <span>{insight.icon}</span>
+                            <span>{insight.text}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* ─── SMART SUGGESTIONS ──────────────────────────────── */}
+                  {smartSuggestions.length > 0 && (
+                    <div className="mb-5 p-4 bg-gradient-to-br from-amber-50/80 via-white to-yellow-50/80 rounded-2xl border border-amber-200/40">
+                      <h3 className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1">
+                        <Lightbulb className="w-3.5 h-3.5 text-amber-500" /> Smart Suggestions
+                      </h3>
+                      <div className="space-y-1.5">
+                        {smartSuggestions.map((suggestion) => (
+                          <button key={suggestion.id} onClick={() => {
+                            // Scroll to the form and focus the relevant field
+                            setStep(3);
+                            document.getElementById("studio")?.scrollIntoView({ behavior: "smooth" });
+                          }}
+                            className="w-full flex items-center gap-2 p-2 rounded-lg text-[10px] bg-white/60 hover:bg-amber-50/60 text-amber-700 transition-all text-left border border-amber-100/50">
+                            <span>{suggestion.icon}</span>
+                            <span className="flex-1">{suggestion.text}</span>
+                            <ArrowRight className="w-3 h-3 shrink-0" />
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* ─── SMART WARNINGS ─────────────────────────────────── */}
+                  {smartWarnings.length > 0 && (
+                    <div className="mb-5 p-3 bg-gradient-to-br from-amber-50/80 via-white to-yellow-50/80 rounded-2xl border border-amber-200/40">
+                      <h3 className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1">
+                        <AlertTriangle className="w-3.5 h-3.5 text-amber-500" /> Suggestions
+                      </h3>
+                      <div className="space-y-1">
+                        {smartWarnings.map((warning, i) => (
+                          <div key={i} className="flex items-center gap-2 p-1.5 rounded-lg text-[10px] text-amber-700">
+                            <span>{warning.icon}</span>
+                            <span>{warning.message}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* ─── VERSION HISTORY ────────────────────────────────── */}
+                  {versions.length > 1 && (
+                    <div className="mb-5">
+                      <button onClick={() => setShowVersionHistory(!showVersionHistory)}
+                        className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1 hover:text-rose-600 transition-colors">
+                        <BookMarked className="w-3.5 h-3.5 text-rose-500" /> Version History ({versions.length})
+                        <ChevronDown className={`w-3 h-3 transition-transform ${showVersionHistory ? "rotate-180" : ""}`} />
+                      </button>
+                      <AnimatePresence>
+                        {showVersionHistory && (
+                          <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }}
+                            className="overflow-hidden space-y-1.5">
+                            {versions.map((v, i) => (
+                              <button key={v.id} onClick={() => {
+                                const restored = restoreVersion(v.id);
+                                if (restored) {
+                                  setLetter(restored.letter);
+                                  setDisplayedText(restored.letter);
+                                  if (restored.scores) {
+                                    setQualityScores(restored.scores as QualityScores);
+                                  }
+                                }
+                              }}
+                                className="w-full flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/50 hover:bg-rose-50/60 transition-all text-left">
+                                <div className="flex items-center gap-2">
+                                  <span className="text-[10px] font-medium text-rose-600">V{versions.length - i}</span>
+                                  <span className="text-[10px] text-gray-500">{v.label}</span>
+                                </div>
+                                <span className="text-[9px] text-gray-400">{new Date(v.timestamp).toLocaleTimeString()}</span>
+                              </button>
+                            ))}
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </div>
+                  )}
+
+                  {/* ─── SAVED LETTERS ──────────────────────────────────── */}
+                  <div className="mb-5">
+                    <button onClick={() => setShowSavedLetters(!showSavedLetters)}
+                      className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1 hover:text-rose-600 transition-colors">
+                      <Heart className="w-3.5 h-3.5 text-rose-500" /> Saved Letters ({savedLetters.length})
+                      <ChevronDown className={`w-3 h-3 transition-transform ${showSavedLetters ? "rotate-180" : ""}`} />
+                    </button>
+                    <AnimatePresence>
+                      {showSavedLetters && savedLetters.length > 0 && (
+                        <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }}
+                          className="overflow-hidden space-y-1.5">
+                          {savedLetters.map((s) => (
+                            <div key={s.id} className="flex items-center justify-between p-2 rounded-xl bg-white/60 border border-rose-100/50">
+                              <div className="flex-1 min-w-0">
+                                <div className="text-[10px] font-medium text-gray-700 truncate">{s.title}</div>
+                                <div className="text-[9px] text-gray-400">{new Date(s.timestamp).toLocaleDateString()}</div>
+                              </div>
+                              <button onClick={() => {
+                                setLetter(s.letter);
+                                setDisplayedText(s.letter);
+                              }}
+                                className="px-2 py-1 text-[9px] text-rose-600 hover:bg-rose-50 rounded-lg transition-colors">
+                                Load
+                              </button>
+                            </div>
+                          ))}
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+
+                  {/* ─── COPY OPTIONS ────────────────────────────────────── */}
+                  <div className="mb-5">
+                    <button onClick={() => setShowCopyOptions(!showCopyOptions)}
+                      className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1 hover:text-rose-600 transition-colors">
+                      <Copy className="w-3.5 h-3.5 text-rose-500" /> Copy Options
+                      <ChevronDown className={`w-3 h-3 transition-transform ${showCopyOptions ? "rotate-180" : ""}`} />
+                    </button>
+                    <AnimatePresence>
+                      {showCopyOptions && (
+                        <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }}
+                          className="overflow-hidden grid grid-cols-2 gap-1.5">
+                          {[
+                            { mode: "full" as CopyMode, label: "Copy Full Letter" },
+                            { mode: "without-greeting" as CopyMode, label: "Without Greeting" },
+                            { mode: "without-signature" as CopyMode, label: "Without Signature" },
+                            { mode: "plain-text" as CopyMode, label: "Plain Text" },
+                          ].map((opt) => (
+                            <button key={opt.mode} onClick={async () => {
+                              if (!letter) return;
+                              const text = copyLetter(letter, opt.mode);
+                              await navigator.clipboard.writeText(text);
+                              setSelectedCopyMode(opt.mode);
+                              setCopySuccess(true);
+                              setTimeout(() => setCopySuccess(false), 2000);
+                            }}
+                              className="p-2 rounded-xl bg-white/60 border border-rose-100/50 hover:bg-rose-50/60 transition-all text-[10px] text-gray-600 font-medium">
+                              {copySuccess && selectedCopyMode === opt.mode ? "✓ Copied!" : opt.label}
+                            </button>
+                          ))}
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+
+                  {/* ─── EXPORT OPTIONS ──────────────────────────────────── */}
+                  <div className="mb-5">
+                    <button onClick={() => setShowExportOptions(!showExportOptions)}
+                      className="text-xs font-semibold text-gray-600 mb-2 inline-flex items-center gap-1 hover:text-rose-600 transition-colors">
+                      <Download className="w-3.5 h-3.5 text-rose-500" /> Export Options
+                      <ChevronDown className={`w-3 h-3 transition-transform ${showExportOptions ? "rotate-180" : ""}`} />
+                    </button>
+                    <AnimatePresence>
+                      {showExportOptions && (
+                        <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }}
+                          className="overflow-hidden grid grid-cols-2 gap-1.5">
+                          <button onClick={() => { if (letter) downloadAsTxt(letter, `love-letter-${formData.partnerName || "my-love"}`); }}
+                            className="p-2 rounded-xl bg-white/60 border border-rose-100/50 hover:bg-rose-50/60 transition-all text-[10px] text-gray-600 font-medium">
+                            Download TXT
+                          </button>
+                          <button onClick={() => { if (letter) downloadAsPdf(letter, `Love Letter for ${formData.partnerName || "My Love"}`); }}
+                            className="p-2 rounded-xl bg-white/60 border border-rose-100/50 hover:bg-rose-50/60 transition-all text-[10px] text-gray-600 font-medium">
+                            Download PDF
+                          </button>
+                          <button onClick={() => { if (letter) printLetter(letter, `Love Letter for ${formData.partnerName || "My Love"}`); }}
+                            className="p-2 rounded-xl bg-white/60 border border-rose-100/50 hover:bg-rose-50/60 transition-all text-[10px] text-gray-600 font-medium">
+                            Print Letter
+                          </button>
+                          <button onClick={async () => { if (letter) await shareLetterUtil(letter, `A Love Letter for ${formData.partnerName || "You"} ❤️`); }}
+                            className="p-2 rounded-xl bg-white/60 border border-rose-100/50 hover:bg-rose-50/60 transition-all text-[10px] text-gray-600 font-medium">
+                            Share Link
+                          </button>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+
+                  {/* ─── MAIN ACTION BUTTONS ────────────────────────────── */}
+                  <motion.div className="grid grid-cols-2 gap-2"
+                    initial="hidden"
+                    animate={showActions ? "visible" : "hidden"}
+                    variants={{
+                      visible: { transition: { staggerChildren: 0.08 } },
+                      hidden: {},
+                    }}>
+                    <motion.button onClick={async () => {
+                      if (!letter) return;
+                      const text = copyLetter(letter, "full");
+                      await navigator.clipboard.writeText(text);
+                      setCopied(true);
+                      setTimeout(() => setCopied(false), 2000);
+                    }} disabled={!letter || isTyping}
+                      variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}
+                      className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-rose-200 text-rose-600 hover:bg-rose-50 flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
+                      {copied ? <><Copy className="w-3.5 h-3.5" /> Copied!</> : <><Copy className="w-3.5 h-3.5" /> Copy Letter</>}
+                    </motion.button>
+                    <motion.button onClick={() => { if (letter) downloadAsTxt(letter, `love-letter-${formData.partnerName || "my-love"}`); }} disabled={!letter || isTyping}
+                      variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}
+                      className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-rose-200 text-rose-600 hover:bg-rose-50 flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
+                      <Download className="w-3.5 h-3.5" /> Download
+                    </motion.button>
+                    <motion.button onClick={async () => { if (letter) await shareLetterUtil(letter, `A Love Letter for ${formData.partnerName || "You"} ❤️`); }} disabled={!letter || isTyping}
+                      variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}
+                      className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-rose-200 text-rose-600 hover:bg-rose-50 flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
+                      <Share2 className="w-3.5 h-3.5" /> Share
+                    </motion.button>
+                    <motion.button onClick={handleGenerate} disabled={isGenerating}
+                      variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}
+                      className="py-3 px-4 rounded-2xl text-xs font-medium transition-all bg-gradient-to-r from-rose-500 to-pink-500 text-white hover:from-rose-600 hover:to-pink-600 flex items-center justify-center gap-1.5 shadow-md disabled:opacity-50 disabled:cursor-not-allowed">
+                      {isGenerating ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <RefreshCw className="w-3.5 h-3.5" />}
+                      {isGenerating ? "Generating..." : "Generate Again"}
+                    </motion.button>
+                  </motion.div>
+
+                  {/* ─── SAVE / READING MODE ──────────────────────────────── */}
+                  <motion.div className="mt-3 pt-3 border-t border-rose-100"
+                    initial="hidden"
+                    animate={showActions ? "visible" : "hidden"}
+                    variants={{
+                      visible: { transition: { staggerChildren: 0.1, delayChildren: 0.2 } },
+                      hidden: {},
+                    }}>
+                    <div className="grid grid-cols-2 gap-2">
+                      <motion.button onClick={() => {
+                        if (!letter) return;
+                        const saved = saveToCollection(
+                          letter,
+                          `Love Letter for ${formData.partnerName || "My Love"}`,
+                          formData.recipient || "",
+                          formData.occasion || "",
+                          formData.tone || "",
+                          qualityScores || undefined
+                        );
+                        setSavedLetters(saved);
+                        setIsSaved(true);
+                        setShowSuccess(true);
+                        setTimeout(() => setShowSuccess(false), 2500);
+                      }} disabled={!letter || isTyping}
+                        variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}
+                        className="py-3 px-4 rounded-2xl text-xs font-medium transition-all bg-gradient-to-r from-amber-500 to-rose-500 text-white hover:from-amber-600 hover:to-rose-600 flex items-center justify-center gap-1.5 shadow-md disabled:opacity-50 disabled:cursor-not-allowed">
+                        <Heart className="w-3.5 h-3.5" /> {isSaved ? "Saved!" : "Save Letter"}
+                      </motion.button>
+                      <motion.button onClick={() => { setPreviewTab("reading"); setReadingMode(true); }} disabled={!letter || isTyping}
+                        variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}
+                        className="py-3 px-4 rounded-2xl text-xs font-medium transition-all border border-amber-300 text-amber-700 hover:bg-amber-50 flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:cursor-not-allowed">
+                        <Eye className="w-3.5 h-3.5" /> Reading Mode
+                      </motion.button>
+                    </div>
+                  </motion.div>
                 </div>
               ) : (
                 <div className="flex flex-col items-center justify-center min-h-[400px] text-center">
-                  {(formData.recipient && formData.occasion && formData.tone) ? (
-                    <div className="w-full">
-                      <div className={`rounded-2xl border-2 ${stationery.border} bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3] p-6 shadow-inner mb-4 relative overflow-hidden`}>
-                        <div className="absolute inset-0 opacity-[0.02] pointer-events-none" style={{
-                          backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23e11d48' fill-opacity='0.2'/%3E%3C/svg%3E")`,
-                          backgroundSize: "120px 120px",
-                        }} />
-                        <div className="flex justify-center mb-3 relative z-10">
-                          <div className={`w-10 h-10 bg-gradient-to-br ${stationery.seal} rounded-full border-2 border-white/50 shadow-md flex items-center justify-center`}>
-                            <Heart className="w-4 h-4 text-white" />
-                          </div>
-                        </div>
-                        <div className={`whitespace-pre-line text-xs sm:text-sm leading-relaxed ${stationery.text} font-[Georgia,serif] relative z-10`}>{liveLetter}</div>
-                        <div className="mt-4 pt-3 border-t border-rose-200/50 relative z-10">
-                          <p className={`text-xs italic ${stationery.accent}`} style={{ fontFamily: "'Brush Script MT', 'Great Vibes', cursive" }}>
-                            ~ {formData.yourName || (formData.partnerName ? `Yours, ${formData.partnerName}` : "Your Love")}
-                          </p>
-                        </div>
+                  {/* Premium Empty Stationery */}
+                  <div className={`rounded-2xl border-2 ${formData.recipient && formData.occasion && formData.tone ? stationery.border : "border-amber-200/60"} bg-gradient-to-br from-[#fffdf8] via-[#fffaf0] to-[#fdf6e3] p-8 sm:p-10 shadow-inner mb-4 relative overflow-hidden w-full`}>
+                    <div className="absolute inset-0 opacity-[0.015] pointer-events-none" style={{
+                      backgroundImage: `url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23C9A96E' fill-opacity='0.2'/%3E%3C/svg%3E")`,
+                      backgroundSize: "120px 120px",
+                    }} />
+                    <div className="relative z-10 flex flex-col items-center gap-4">
+                      {/* Large AI Icon */}
+                      <div className="w-16 h-16 bg-gradient-to-br from-amber-500 to-rose-500 rounded-full flex items-center justify-center shadow-lg shadow-amber-500/20">
+                        <Sparkles className="w-8 h-8 text-white" />
                       </div>
-                      <p className="text-[11px] text-rose-500 font-medium inline-flex items-center gap-1">
-                        <Sparkles className="w-3 h-3" /> Preview updates as you make selections
+                      
+                      {/* LoveVerse AI Title */}
+                      <div className="text-center">
+                        <h3 className="text-xl font-bold text-gray-900 font-playfair">LoveVerse AI</h3>
+                        <p className="text-[10px] tracking-[0.3em] uppercase text-[#C9A96E] font-semibold mt-1">Writing Studio</p>
+                      </div>
+                      
+                      {/* Divider */}
+                      <div className="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C9A96E]/40 to-transparent" />
+                      
+                      {/* Instructions */}
+                      <p className="text-gray-400 text-xs max-w-xs leading-relaxed">
+                        {formData.recipient && formData.occasion && formData.tone
+                          ? "Everything looks great! Press the button below to generate your personalized love letter."
+                          : "Complete the steps on the left to begin crafting your letter."}
                       </p>
+                      
+                      {/* Generate Button (visible when required fields are complete) */}
+                      {formData.recipient && formData.occasion && formData.tone && (
+                        <motion.button
+                          onClick={handleGenerate}
+                          disabled={isGenerating}
+                          className="mt-2 px-8 py-3 bg-gradient-to-r from-amber-600 to-rose-500 text-white rounded-2xl font-medium hover:from-amber-700 hover:to-rose-600 transition-all duration-300 shadow-lg shadow-rose-500/20 hover:shadow-xl active:scale-[0.98] text-sm inline-flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+                          whileHover={{ scale: 1.02 }}
+                          whileTap={{ scale: 0.98 }}
+                          aria-label="Generate your love letter">
+                          <Sparkles className="w-4 h-4" />
+                          Generate Love Letter
+                        </motion.button>
+                      )}
                     </div>
-                  ) : (
-                    <>
-                      <motion.div animate={{ y: [0, -5, 0] }} transition={{ duration: 3, repeat: Infinity }}>
-                        <Heart className="w-12 h-12 text-rose-300 mx-auto mb-4" />
-                      </motion.div>
-                      <h3 className="text-lg font-bold text-gray-800 font-playfair mb-2">Your Letter Will Appear Here</h3>
-                      <p className="text-gray-400 text-xs max-w-xs">Complete the steps and click create to generate your personalized love letter.</p>
-                    </>
-                  )}
+                    
+                    {/* Watermark */}
+                    <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                      <div className="text-center opacity-[0.02]">
+                        <div className="text-6xl font-bold text-[#C9A96E]">LV</div>
+                        <div className="text-xs tracking-[0.3em] uppercase font-semibold text-[#C9A96E]">LoveVerse</div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               )}
             </div>

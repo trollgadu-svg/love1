@@ -23,7 +23,7 @@ export const honeymoonDestinations: TravelDestination[] = [
 
   bestTime: "November - April",
 
-  budget: "$$$$",
+  budget: "₹6,00,000 - ₹25,00,000+ / $7,000 - $30,000+",
 
   seoTitle:
     "Maldives Honeymoon Guide | LoveVerse",
@@ -283,7 +283,7 @@ privacy and magic of the Maldives.
 
   bestTime: "April - October",
 
-  budget: "$$$",
+  budget: "₹2,50,000 - ₹8,00,000 / $3,000 - $10,000",
 
   seoTitle:
     "Bali Honeymoon Guide | Romantic Bali Travel Guide | LoveVerse",
@@ -562,7 +562,7 @@ Bali remains one of the most rewarding honeymoon destinations in the world.
 
   bestTime: "May - September",
 
-  budget: "$$$$",
+  budget: "₹5,00,000 - ₹20,00,000+ / $6,000 - $25,000+",
 
   seoTitle:
     "Switzerland Honeymoon Guide | Romantic Switzerland Travel Guide | LoveVerse",
@@ -868,7 +868,7 @@ Switzerland remains one of the finest honeymoon destinations on Earth.
 
   bestTime: "May - September",
 
-  budget: "$$$",
+  budget: "₹3,00,000 - ₹12,00,000+ / $3,500 - $15,000+",
 
   seoTitle:
     "Santorini Honeymoon Guide | Romantic Greece Travel Guide | LoveVerse",
@@ -1182,7 +1182,7 @@ few destinations can rival the magic of Santorini.
 
   bestTime: "March - October",
 
-  budget: "$$",
+  budget: "₹1,00,000 - ₹5,00,000 / $1,200 - $6,000",
 
   seoTitle:
     "Kashmir Honeymoon Guide | Romantic Kashmir Travel Guide | LoveVerse",
@@ -1497,7 +1497,7 @@ Kashmir truly lives up to its reputation as Paradise on Earth.
 
   bestTime: "October - March",
 
-  budget: "$$",
+  budget: "₹80,000 - ₹4,00,000 / $1,000 - $5,000",
 
   seoTitle:
     "Kerala Honeymoon Guide | Romantic Kerala Travel Guide | LoveVerse",
@@ -1815,7 +1815,7 @@ Kerala remains one of India's finest honeymoon destinations.
 
   bestTime: "November - March",
 
-  budget: "$$$$",
+  budget: "₹4,00,000 - ₹18,00,000+ / $5,000 - $22,000+",
 
   seoTitle:
     "Dubai Honeymoon Guide | Romantic Dubai Travel Guide | LoveVerse",
@@ -2139,7 +2139,7 @@ The memories created here will remain part of your love story for years to come.
 
   bestTime: "November - April",
 
-  budget: "$$",
+  budget: "₹1,50,000 - ₹6,00,000 / $1,800 - $7,000",
 
   seoTitle:
     "Thailand Honeymoon Guide | Romantic Thailand Travel Guide | LoveVerse",
@@ -2453,7 +2453,7 @@ The memories created here will stay with you long after the journey ends.
 
   bestTime: "April - June & September - October",
 
-  budget: "$4,000 - $30,000+",
+  budget: "₹3,50,000 - ₹25,00,000+ / $4,000 - $30,000+",
 
   seoTitle:
     "Paris Honeymoon Guide | Romantic Paris Trip For Couples | LoveVerse",
@@ -2817,7 +2817,7 @@ And that is why it remains the world's most iconic honeymoon destination.
 
   bestTime: "October - March",
 
-  budget: "₹1,20,000 - ₹12,00,000+",
+  budget: "₹1,20,000 - ₹12,00,000+ / $1,500 - $15,000+",
 
   seoTitle:
     "Udaipur Honeymoon Guide | Romantic Udaipur Trip For Couples | LoveVerse",
@@ -3047,7 +3047,7 @@ Ultra Luxury Honeymoon:
 
   bestTime: "November - March",
 
-  budget: "₹80,000 - ₹8,00,000+",
+  budget: "₹80,000 - ₹8,00,000+ / $1,000 - $10,000+",
 
   seoTitle:
     "Goa Honeymoon Guide | Romantic Goa Trip For Couples | LoveVerse",
@@ -3405,7 +3405,7 @@ And long after the trip ends, the memories of your first adventure together as a
 
   bestTime: "September - March",
 
-  budget: "₹90,000 - ₹7,00,000+",
+  budget: "₹90,000 - ₹7,00,000+ / $1,100 - $8,500+",
 
   seoTitle:
     "Munnar Honeymoon Guide | Romantic Munnar Trip For Couples | LoveVerse",
@@ -3755,7 +3755,7 @@ And years from now, when you look back on the beginning of your married life, th
 
   bestTime: "October - June",
 
-  budget: "₹1,00,000 - ₹10,00,000+",
+  budget: "₹1,00,000 - ₹10,00,000+ / $1,200 - $12,000+",
 
   seoTitle:
     "Manali Honeymoon Guide | Romantic Manali Trip For Couples | LoveVerse",

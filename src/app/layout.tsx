@@ -45,6 +45,26 @@ export const metadata: Metadata = {
   },
   description:
     "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",
+  applicationName: "LoveVerse",
+  creator: "LoveVerse",
+  publisher: "LoveVerse",
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/about",
+    },
+  ],
+  referrer: "origin-when-cross-origin",
+  appleWebApp: {
+    capable: true,
+    title: "LoveVerse",
+    statusBarStyle: "default",
+  },
+  formatDetection: {
+    telephone: false,
+    email: false,
+    address: false,
+  },
 
   icons: {
     icon: "/favicon.png",
@@ -53,6 +73,9 @@ export const metadata: Metadata = {
 
   keywords: [
     "romantic proposal ideas",
+    "loveverse",
+    "myloveverse",
+    "love website",
     "love proposal website",
     "romantic surprise for girlfriend",
     "love calculator",
@@ -152,8 +175,22 @@ export default function RootLayout({
               url: "https://myloveverse.com",
               logo: "https://myloveverse.com/LoveVerse.png",
               description: "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",
+              foundingDate: "2026",
+              brand: {
+                "@type": "Brand",
+                name: "LoveVerse",
+                sameAs: [
+                  "https://instagram.com/myloveverseofficial",
+                ],
+              },
+              email: "loveverse.support@gmail.com",
+              contactPoint: {
+                "@type": "ContactPoint",
+                contactType: "customer service",
+                availableLanguage: ["English","Telugu","Hindi"],
+              },
               sameAs: [
-                "https://instagram.com/loveverseofficial_",
+                "https://instagram.com/myloveverseofficial",
               ],
             }),
           }}
@@ -172,6 +209,22 @@ export default function RootLayout({
                 "query-input": "required name=search_term_string",
               },
             }),
+          }}
+        />
+
+        {/* GOOGLE TAG (gtag.js) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-EHG2B1TK40"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-EHG2B1TK40');
+            `,
           }}
         />
       </head>

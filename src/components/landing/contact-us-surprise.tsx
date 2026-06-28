@@ -111,7 +111,7 @@ export default function ContactSurprisePage() {
                 </a>
 
                 <a
-                  href="https://www.instagram.com/loveverseofficial_/"
+                  href="https://www.instagram.com/myloveverseofficial/"
                   target="_blank"
                   rel="noreferrer"
                   className="group inline-flex w-full max-w-[340px] sm:w-auto items-center justify-center gap-3 px-8 sm:px-12 h-[64px] rounded-full border border-pink-100 bg-white text-[#09122C] font-black tracking-[0.12em] uppercase hover:bg-pink-50 transition-all duration-300 shadow-sm"

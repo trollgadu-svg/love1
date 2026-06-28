@@ -261,6 +261,55 @@ export const attachmentStylePages = [
   "/attachment-style/fearful-avoidant",
 ];
 
+// ---------- MESSAGE PAGES ----------
+
+export const messagePages = [
+  "/messages",
+  "/messages/good-morning-messages",
+  "/messages/good-night-messages",
+  "/messages/love-messages",
+  "/messages/romantic-messages",
+  "/messages/miss-you-messages",
+  "/messages/thinking-of-you-messages",
+  "/messages/sorry-messages",
+  "/messages/apology-messages",
+  "/messages/thank-you-love-messages",
+  "/messages/appreciation-messages",
+  "/messages/long-distance-messages",
+  "/messages/anniversary-messages",
+  "/messages/wedding-anniversary-messages",
+  "/messages/birthday-messages-for-boyfriend",
+  "/messages/birthday-messages-for-girlfriend",
+  "/messages/birthday-messages-for-husband",
+  "/messages/birthday-messages-for-wife",
+  "/messages/proposal-messages",
+  "/messages/engagement-messages",
+  "/messages/valentine-messages",
+  "/messages/wedding-wishes",
+  "/messages/marriage-wishes",
+  "/messages/relationship-messages",
+  "/messages/flirty-text-messages",
+  "/messages/cute-text-messages",
+  "/messages/emotional-love-messages",
+  "/messages/deep-love-messages",
+  "/messages/soulmate-messages",
+  "/messages/i-love-you-messages",
+  "/messages/good-luck-messages",
+  "/messages/breakup-messages",
+  "/messages/get-well-soon-love-messages",
+  "/messages/congratulations-messages",
+  "/messages/christmas-love-messages",
+  "/messages/new-year-love-messages",
+  "/messages/morning-texts-for-her",
+  "/messages/morning-texts-for-him",
+  "/messages/night-texts-for-her",
+  "/messages/night-texts-for-him",
+  "/messages/paragraphs-for-boyfriend",
+  "/messages/paragraphs-for-girlfriend",
+  "/messages/paragraphs-for-husband",
+  "/messages/paragraphs-for-wife",
+];
+
 // ---------- STATIC / PUBLIC PAGES ----------
 
 export const staticPagePaths = [

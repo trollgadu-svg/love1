@@ -23,7 +23,7 @@ export const romanticDestinations: TravelDestination[] = [
 
   bestTime: "April - June",
 
-  budget: "$$$$",
+  budget: "₹3,00,000 - ₹12,00,000+ / $3,500 - $15,000+",
 
   seoTitle:
     "Paris For Couples | Ultimate Romantic Paris Travel Guide | LoveVerse",
@@ -347,7 +347,7 @@ few destinations can rival the magic of Paris.
 
   bestTime: "May - September",
 
-  budget: "$$$",
+  budget: "₹2,00,000 - ₹8,00,000 / $2,500 - $10,000",
 
   seoTitle:
     "Santorini Romance Guide | Romantic Travel Guide For Couples | LoveVerse",
@@ -665,7 +665,7 @@ Santorini remains one of the most magical destinations in the world.
 
   bestTime: "April - June",
 
-  budget: "$$$",
+  budget: "₹1,80,000 - ₹5,00,000 / $2,000 - $6,000",
 
   seoTitle:
     "Venice For Couples | Ultimate Romantic Venice Travel Guide | LoveVerse",
@@ -986,7 +986,7 @@ Venice continues to be one of the finest destinations on Earth.
 
   bestTime: "March - April / October - November",
 
-  budget: "$$$",
+  budget: "₹1,50,000 - ₹5,00,000 / $1,800 - $6,000",
 
   seoTitle:
     "Kyoto Romance Guide | Romantic Japan Travel Guide | LoveVerse",
@@ -1223,7 +1223,7 @@ Kyoto offers a romance that lingers long after the journey ends.
 
   bestTime: "May - September",
 
-  budget: "$$$",
+  budget: "₹1,00,000 - ₹4,00,000 / $1,200 - $5,000",
 
   seoTitle:
     "Prague Romance Guide | Romantic European City Travel Guide | LoveVerse",
@@ -1445,7 +1445,7 @@ and memories that last long after the journey ends.
 
   bestTime: "May - December",
 
-  budget: "$$$$",
+  budget: "₹3,00,000 - ₹10,00,000 / $3,500 - $12,000",
 
   seoTitle:
     "Mauritius Romance Guide | Romantic Island Escape For Couples | LoveVerse",
@@ -1668,7 +1668,7 @@ Mauritius is a destination that feels deeply romantic.
 
   bestTime: "October - March",
 
-  budget: "$$",
+  budget: "₹80,000 - ₹3,00,000 / $1,000 - $3,500",
 
   seoTitle:
     "Udaipur Romance Guide | Most Romantic City In India | LoveVerse",
@@ -2002,7 +2002,7 @@ few places can rival the timeless magic of Udaipur.
 
   bestTime: "October - June",
 
-  budget: "$$",
+  budget: "₹70,000 - ₹2,50,000 / $850 - $3,000",
 
   seoTitle:
     "Ooty Romance Guide | Romantic Places In Ooty For Couples | LoveVerse",
@@ -2327,7 +2327,7 @@ Ooty gently steals your heart.
 
   bestTime: "November - April",
 
-  budget: "$$$",
+  budget: "₹1,20,000 - ₹5,00,000 / $1,500 - $6,000",
 
   seoTitle:
     "Andaman Islands For Couples | Romantic Andaman Travel Guide | LoveVerse",
@@ -2724,7 +2724,7 @@ For couples seeking tropical beauty without leaving India, few destinations comp
 
   bestTime: "May - October",
 
-  budget: "$$$$$",
+  budget: "₹5,00,000 - ₹20,00,000+ / $6,000 - $25,000+",
 
   seoTitle:
     "Bora Bora For Couples | Ultimate Bora Bora Romance Guide | LoveVerse",
@@ -3074,7 +3074,7 @@ Bora Bora is remembered forever.
 
   bestTime: "April - October",
 
-  budget: "$$$",
+  budget: "₹1,50,000 - ₹6,00,000 / $1,800 - $7,000",
 
   seoTitle:
     "Bali For Couples | Ultimate Romantic Bali Travel Guide | LoveVerse",
@@ -3489,7 +3489,7 @@ remembered and loved forever.
 
   bestTime: "November - April",
 
-  budget: "$$$$$",
+  budget: "₹4,50,000 - ₹18,00,000+ / $5,500 - $22,000+",
 
   seoTitle:
     "Maldives Honeymoon Guide | Ultimate Romantic Maldives Travel Guide | LoveVerse",
@@ -3893,7 +3893,7 @@ The Maldives feels like paradise itself.
 
   bestTime: "April - October",
 
-  budget: "$$$$",
+  budget: "₹70,000 - ₹2,50,000 / $850 - $3,000",
 
   averageCoupleBudget:
     "$3,500 - $8,000 USD for 5-7 days",
@@ -4187,7 +4187,7 @@ Whatever you choose, the setting will remain unforgettable: a place where luxury
 
   bestTime: "April - October",
 
-  budget: "$$$$",
+  budget: "₹2,50,000 - ₹8,00,000 / $3,000 - $10,000",
 
   averageCoupleBudget:
     "$4,000 - $10,000 USD for 5-7 days",
@@ -4739,7 +4739,7 @@ The Amalfi Coast is unforgettable.
 
   bestTime: "March - October",
 
-  budget: "₹₹₹",
+  budget: "₹1,20,000 - ₹5,00,000 / $1,500 - $6,000",
 
   averageCoupleBudget:
 "₹40,000 - ₹1,50,000",
@@ -5005,7 +5005,7 @@ It is one of India's greatest love stories.
 
   bestTime: "September - March",
 
-  budget: "₹₹",
+  budget: "₹80,000 - ₹3,00,000 / $1,000 - $3,500",
 
   averageCoupleBudget:
     "₹20,000 - ₹80,000",
@@ -5507,7 +5507,7 @@ Munnar stays in your heart forever.
 
   bestTime: "Year Round",
 
-  budget: "₹",
+  budget: "₹50,000 - ₹2,00,000 / $600 - $2,500",
 
   averageCoupleBudget:
     "₹0 - ₹10,000",

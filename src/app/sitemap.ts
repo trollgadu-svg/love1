@@ -13,6 +13,7 @@ import {
   attachmentStylePages,
   loveToolPages,
   loveLetterPages,
+  messagePages,
 } from "@/lib/sitemap-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -126,6 +127,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: url === "/love-letters" ? 0.9 : url === "/love-letter-generator" ? 0.85 : 0.8,
   }));
 
+  const messages = messagePages.map((url: string) => ({
+    url: `${baseUrl}${url}`,
+    lastModified: new Date(),
+    changeFrequency: "weekly" as const,
+    priority: url === "/messages" ? 0.9 : 0.8,
+  }));
+
   const sitemapUrls = [
     ...staticPages,
     ...proposals,
@@ -140,6 +148,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...attachmentStyle,
     ...loveTools,
     ...loveLetters,
+    ...messages,
   ];
 
   return Array.from(

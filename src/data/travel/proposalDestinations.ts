@@ -22,7 +22,7 @@ export const proposalDestinations: TravelDestination[] = [
 
   bestTime: "April - June & September - October",
 
-  budget: "$2,500 - $5,000",
+  budget: "₹2,00,000 - ₹4,00,000 / $2,500 - $5,000",
 
   seoTitle:
     "Paris Proposal Guide | Best Places To Propose In Paris | LoveVerse",
@@ -614,7 +614,7 @@ And that is why it remains one of the most beloved proposal destinations in the 
 
   bestTime: "April - June & September - October",
 
-  budget: "$3,000 - $30,000+",
+  budget: "₹2,50,000 - ₹25,00,000+ / $3,000 - $30,000+",
 
   seoTitle:
     "Santorini Proposal Guide | Best Places To Propose In Santorini | LoveVerse",
@@ -959,7 +959,7 @@ For couples seeking beauty, elegance and romance, Santorini remains one of the w
 
   bestTime: "November - April",
 
-  budget: "$3,000 - $50,000+",
+  budget: "₹2,50,000 - ₹40,00,000+ / $3,000 - $50,000+",
 
   seoTitle:
     "Maldives Proposal Guide | Best Places To Propose In Maldives | LoveVerse",
@@ -1705,7 +1705,7 @@ And there may be no better place to begin forever.
 
   bestTime: "April - October",
 
-  budget: "$2,500 - $40,000+",
+  budget: "₹2,00,000 - ₹32,00,000+ / $2,500 - $40,000+",
 
   seoTitle:
     "Bali Proposal Guide | Best Places To Propose In Bali | LoveVerse",
@@ -2048,7 +2048,7 @@ And that is why it remains one of the world's most beloved proposal destinations
 
   bestTime: "November - March",
 
-  budget: "$3,000 - $75,000+",
+  budget: "₹2,50,000 - ₹60,00,000+ / $3,000 - $75,000+",
 
   seoTitle:
     "Dubai Proposal Guide | Best Places To Propose In Dubai | LoveVerse",
@@ -2372,7 +2372,7 @@ That is the magic of Dubai.
 
   bestTime: "March - June & September - November",
 
-  budget: "$1,500 - $20,000+",
+  budget: "₹1,20,000 - ₹16,00,000+ / $1,500 - $20,000+",
 
   seoTitle:
     "Kashmir Proposal Guide | Best Places To Propose In Kashmir | LoveVerse",
@@ -2697,7 +2697,7 @@ And that memory will always belong to Kashmir.
 
   bestTime: "October - March",
 
-  budget: "$1,500 - $25,000+",
+  budget: "₹1,20,000 - ₹20,00,000+ / $1,500 - $25,000+",
 
   seoTitle:
     "Udaipur Proposal Guide | Best Places To Propose In Udaipur | LoveVerse",
@@ -3019,7 +3019,7 @@ And years from now, when you think about the moment your partner said yes, Udaip
 
   bestTime: "November - March",
 
-  budget: "$1,000 - $20,000+",
+  budget: "₹80,000 - ₹16,00,000+ / $1,000 - $20,000+",
 
   seoTitle:
     "Goa Proposal Guide | Best Places To Propose In Goa | LoveVerse",
@@ -3381,7 +3381,7 @@ And that is what makes this destination so special.
 
   bestTime: "October - June",
 
-  budget: "$800 - $15,000+",
+  budget: "₹65,000 - ₹12,00,000+ / $800 - $15,000+",
 
   seoTitle:
     "Ooty Proposal Guide | Best Places To Propose In Ooty | LoveVerse",
@@ -3708,7 +3708,7 @@ Years from now, when you remember the moment your partner said yes, the misty hi
 
   bestTime: "September - March",
 
-  budget: "$1,000 - $18,000+",
+  budget: "₹80,000 - ₹14,00,000+ / $1,000 - $18,000+",
 
   seoTitle:
     "Munnar Proposal Guide | Best Places To Propose In Munnar | LoveVerse",
@@ -4059,7 +4059,7 @@ That is the magic of Munnar.
 
   bestTime: "October - June",
 
-  budget: "$1,200 - $25,000+",
+  budget: "₹1,00,000 - ₹20,00,000+ / $1,200 - $25,000+",
 
   seoTitle:
     "Manali Proposal Guide | Best Places To Propose In Manali | LoveVerse",
@@ -4398,7 +4398,7 @@ And that is the magic of Manali.
 
   bestTime: "October - March",
 
-  budget: "$1,200 - $20,000+",
+  budget: "₹1,00,000 - ₹16,00,000+ / $1,200 - $20,000+",
 
   seoTitle:
     "Alleppey Proposal Guide | Best Places To Propose In Alleppey | LoveVerse",
@@ -4740,7 +4740,7 @@ And that is the magic of Alleppey.
 
   bestTime: "October - April",
 
-  budget: "$1,000 - $18,000+",
+  budget: "₹80,000 - ₹14,00,000+ / $1,000 - $18,000+",
 
   seoTitle:
     "Coorg Proposal Guide | Best Places To Propose In Coorg | LoveVerse",
