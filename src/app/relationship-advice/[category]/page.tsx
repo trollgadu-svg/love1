@@ -295,7 +295,7 @@ export default async function CategoryPage({ params }: Props) {
               <Link href={`/relationship-advice/${slug}`} className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-white/10 bg-white/5 text-white font-semibold hover:bg-white/10 transition-all duration-300 backdrop-blur-sm">
                 Explore {category.name} Guides
               </Link>
-              <Link href="/relationship-advice" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-purple-500/20 bg-purple-500/5 text-purple-400 font-semibold hover:bg-purple-500/10 transition-all duration-300">
+              <Link href="/relationship-advisor" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-purple-500/20 bg-purple-500/5 text-purple-400 font-semibold hover:bg-purple-500/10 transition-all duration-300">
                 Ask AI Advisor
               </Link>
             </div>

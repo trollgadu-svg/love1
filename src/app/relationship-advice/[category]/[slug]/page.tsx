@@ -156,7 +156,7 @@ export default async function ArticlePage({ params }: Props) {
             </p>
           </div>
           <Link
-            href="/relationship-advice"
+            href="/relationship-advisor"
             className="inline-flex min-h-12 items-center justify-center rounded-xl bg-white px-6 py-3 font-semibold text-slate-950 shadow-lg shadow-purple-500/20 transition-all hover:bg-rose-100"
           >
             Try AI Coach

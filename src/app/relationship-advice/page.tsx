@@ -759,7 +759,7 @@ export default function RelationshipAdviceHomePage() {
                 relationship-trained AI — available 24/7, completely private.
               </p>
               <Link
-                href="/relationship-advice"
+                href="/relationship-advisor"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-blue-500 text-white font-semibold hover:from-purple-400 hover:to-blue-400 transition-all duration-300 shadow-lg shadow-purple-500/25"
               >
                 Ask AI Advisor
