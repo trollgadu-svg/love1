@@ -936,7 +936,7 @@ export default function RelationshipAdviceHomePage() {
                 Start Reading
               </Link>
               <Link
-                href="/love-letter-generator"
+                href="/relationship-advisor"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-purple-500/20 bg-purple-500/5 text-purple-400 font-semibold hover:bg-purple-500/10 transition-all duration-300"
               >
                 Ask AI Advisor

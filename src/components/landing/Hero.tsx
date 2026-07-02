@@ -30,47 +30,57 @@ const colors = {
   charcoal: "#2C2330",
 };
 
-/* ---------- AMBIENT LIGHT MOVEMENT ---------- */
-function AmbientLight() {
+/* ---------- LUXURY LIGHT LAYER ---------- */
+function LuxuryLightLayer() {
   return (
     <div className="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+      {/* Glow 1: Blush — top left */}
       <motion.div
-        className="absolute top-[-100px] left-1/2 -translate-x-1/2 w-[500px] sm:w-[700px] h-[450px] sm:h-[600px] rounded-full"
+        className="absolute top-[-120px] left-[-80px] w-[500px] sm:w-[650px] h-[500px] sm:h-[650px] rounded-full"
         style={{
-          background: `radial-gradient(ellipse, ${colors.luxuryRose}44 0%, ${colors.luxuryRose}11 35%, transparent 65%)`,
+          background: `radial-gradient(circle, rgba(255,143,181,0.10) 0%, transparent 70%)`,
         }}
         animate={{
-          x: [0, 20, -15, 0],
-          y: [0, -15, 8, 0],
+          x: [0, 30, -20, 10, 0],
+          y: [0, -20, 15, -10, 0],
         }}
-        transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
+        transition={{ duration: 22, repeat: Infinity, ease: "easeInOut" }}
       />
+      {/* Glow 2: White light — top right */}
       <motion.div
-        className="absolute top-[-60px] left-[-160px] w-[350px] sm:w-[450px] h-[350px] sm:h-[450px] rounded-full"
+        className="absolute top-[-80px] right-[-60px] w-[400px] sm:w-[550px] h-[400px] sm:h-[550px] rounded-full"
         style={{
-          background: `radial-gradient(ellipse, rgba(255,249,248,0.8) 0%, rgba(255,249,248,0.2) 35%, transparent 65%)`,
+          background: `radial-gradient(circle, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.15) 30%, transparent 65%)`,
         }}
         animate={{
-          x: [0, -15, 10, 0],
-          y: [0, 10, -8, 0],
+          x: [0, -25, 15, -5, 0],
+          y: [0, 15, -25, 5, 0],
         }}
-        transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
+        transition={{ duration: 20, repeat: Infinity, ease: "easeInOut" }}
       />
+      {/* Glow 3: Pink light — bottom */}
       <motion.div
-        className="absolute top-[25%] right-[-160px] w-[300px] sm:w-[420px] h-[300px] sm:h-[420px] rounded-full"
+        className="absolute bottom-[-100px] left-[20%] w-[450px] sm:w-[580px] h-[350px] sm:h-[450px] rounded-full"
         style={{
-          background: `radial-gradient(ellipse, ${colors.dustyRose}33 0%, ${colors.dustyRose}0d 40%, transparent 70%)`,
+          background: `radial-gradient(circle, rgba(255,170,210,0.08) 0%, transparent 60%)`,
         }}
-        animate={{ scale: [1, 1.06, 1], opacity: [0.12, 0.2, 0.12] }}
-        transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
+        animate={{
+          x: [0, 15, -25, 10, 0],
+          y: [0, -10, 20, -15, 0],
+        }}
+        transition={{ duration: 24, repeat: Infinity, ease: "easeInOut" }}
       />
+      {/* Glow 4: Pearl light — center-right */}
       <motion.div
-        className="absolute bottom-[-80px] left-[15%] w-[350px] sm:w-[500px] h-[250px] sm:h-[350px] rounded-full"
+        className="absolute top-[30%] right-[10%] w-[350px] sm:w-[450px] h-[350px] sm:h-[450px] rounded-full"
         style={{
-          background: `radial-gradient(ellipse, ${colors.deepBurgundy}1a 0%, transparent 55%)`,
+          background: `radial-gradient(circle, rgba(255,245,240,0.06) 0%, transparent 60%)`,
         }}
-        animate={{ opacity: [0.04, 0.08, 0.04] }}
-        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+        animate={{
+          x: [0, -15, 20, -10, 0],
+          y: [0, 15, -10, 5, 0],
+        }}
+        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
       />
     </div>
   );
@@ -259,10 +269,10 @@ export default function Hero() {
     <section
       ref={sectionRef}
       className="relative overflow-hidden min-h-screen pt-20 sm:pt-24 lg:pt-32 pb-0"
-      style={{ backgroundColor: colors.warmIvory }}
+      style={{ background: "linear-gradient(180deg, #FFFDFE 0%, #FFF9FB 50%, #FFFFFF 100%)" }}
     >
-      {/* Ambient light + noise texture */}
-      <AmbientLight />
+      {/* Luxury light layer + noise texture */}
+      <LuxuryLightLayer />
       <NoiseTexture />
 
       {/* Content with gentle parallax */}
@@ -446,7 +456,7 @@ export default function Hero() {
               >
                 <Image src="/proposal.png" alt="LoveVerse proposal page" fill className="object-cover object-top" priority />
                 {/* Fade at bottom */}
-                <div className="absolute bottom-0 left-0 right-0 h-24 pointer-events-none" style={{ background: `linear-gradient(to top, ${colors.warmIvory}, transparent)` }} />
+                <div className="absolute bottom-0 left-0 right-0 h-24 pointer-events-none" style={{ background: "linear-gradient(to top, #FFFFFF, transparent)" }} />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/4 via-transparent to-white/4" />
                 {/* YES / NO buttons */}
                 <div className="absolute top-[58%] sm:top-[56%] left-1/2 -translate-x-1/2 flex items-center gap-2 sm:gap-5 z-20">
@@ -606,7 +616,7 @@ export default function Hero() {
 
               {/* Fade at bottom of preview */}
               <div className="absolute bottom-0 left-0 right-0 h-32 pointer-events-none z-10"
-                style={{ background: `linear-gradient(to top, ${colors.warmIvory}, transparent)` }}
+                style={{ background: "linear-gradient(to top, #FFFFFF, transparent)" }}
               />
 
               <div className="relative lg:h-[500px] xl:h-[560px] 2xl:h-[600px] w-full">
