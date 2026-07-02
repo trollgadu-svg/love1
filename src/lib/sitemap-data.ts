@@ -32,6 +32,7 @@ import { romanticLoveStories } from "@/app/love-stories/data/romanticLoveStories
 import { soulmateStories } from "@/app/love-stories/data/soulmateStories";
 import { collegeLoveStories } from "@/app/love-stories/data/collegeLoveStories";
 import { longDistanceStories } from "@/app/love-stories/data/longDistanceStories";
+import { getAllArticles, getAllCategories } from "@/modules/relationship/data";
 
 const QUOTES_PER_PAGE = 40;
 
@@ -207,6 +208,16 @@ export const loveToolPages = [
   "/love-tools/soulmate-initial-predictor",
 ];
 
+// ---------- RELATIONSHIP ADVICE PAGES ----------
+
+export const relationshipAdvicePages = [
+  "/relationship-advice",
+  ...getAllCategories().map((category) => `/relationship-advice/${category.slug}`),
+  ...getAllArticles().map(
+    (article) => `/relationship-advice/${article.category.slug}/${article.slug}`
+  ),
+];
+
 // ---------- GAME PAGES ----------
 
 export const gamePages = [
@@ -324,4 +335,5 @@ export const staticPagePaths = [
   "/sitemap",
   "/share-your-story",
   "/contact-us-surprise",
+  "/relationship-advisor",
 ];

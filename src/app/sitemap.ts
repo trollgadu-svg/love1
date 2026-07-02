@@ -12,6 +12,7 @@ import {
   wyrPages,
   attachmentStylePages,
   loveToolPages,
+  relationshipAdvicePages,
   loveLetterPages,
   messagePages,
 } from "@/lib/sitemap-data";
@@ -32,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/robots.txt": 0.3,
     "/share-your-story": 0.6,
     "/contact-us-surprise": 0.6,
+    "/relationship-advisor": 0.9,
   };
 
   const staticPages: MetadataRoute.Sitemap = staticPagePaths.map(
@@ -120,6 +122,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: url === "/love-tools" ? 0.9 : 0.8,
   }));
 
+  const relationshipAdvice = relationshipAdvicePages.map((url: string) => ({
+    url: `${baseUrl}${url}`,
+    lastModified: new Date(),
+    changeFrequency: "weekly" as const,
+    priority: url === "/relationship-advice" ? 0.9 : 0.8,
+  }));
+
   const loveLetters = loveLetterPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
     lastModified: new Date(),
@@ -147,6 +156,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...wyr,
     ...attachmentStyle,
     ...loveTools,
+    ...relationshipAdvice,
     ...loveLetters,
     ...messages,
   ];

@@ -47,6 +47,7 @@ import {
   Tent,
   PartyPopper,
   Music,
+  MessageSquare,
 } from "lucide-react";
 import Image from "next/image";
 
@@ -66,11 +67,88 @@ interface NavSection {
 }
 
 const NAV_SECTIONS: NavSection[] = [
-  {
+  
+    {
     label: "Home",
     href: "/",
     icon: <Home className="w-[18px] h-[18px]" />,
     subs: [],
+  },
+
+  {
+    label: "Relationship Hub",
+    href: "/relationship-advice",
+    icon: <HeartHandshake className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "— Communication —", href: "#", icon: <MessageSquare className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "How to Save a Relationship", href: "/relationship-advice/communication/how-to-save-a-relationship", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "How to Stop Fighting", href: "/relationship-advice/communication/how-to-stop-fighting", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "How to Be a Better Partner", href: "/relationship-advice/communication/how-to-be-a-better-partner", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Communication Tips", href: "/relationship-advice/communication/relationship-communication-tips", icon: <MessageSquare className="w-[15px] h-[15px]" /> },
+      // Breakups & Healing
+      { label: "— Breakups & Healing —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "How to Get Over a Breakup", href: "/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide", icon: <Sunrise className="w-[15px] h-[15px]" /> },
+      // Trust & Apology
+      { label: "— Trust & Apology —", href: "#", icon: <HeartHandshake className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "How to Build Trust", href: "/relationship-advice/trust/how-to-build-trust", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "How to Apologize", href: "/relationship-advice/trust/how-to-apologize", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      // Love & Attraction
+      { label: "— Love & Attraction —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "How to Know If You're in Love", href: "/relationship-advice/love-and-attraction/how-to-know-if-you-are-in-love", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      // Emotional Intimacy
+      { label: "— Emotional Intimacy —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "How to Make Someone Feel Loved", href: "/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved", icon: <Heart className="w-[15px] h-[15px]" /> },
+      // Healthy Relationships
+      { label: "— Healthy Relationships —", href: "#", icon: <CheckCircle className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Is My Relationship Healthy?", href: "/relationship-advice/healthy-relationships/is-my-relationship-healthy", icon: <CheckCircle className="w-[15px] h-[15px]" /> },
+      { label: "Relationship Goals", href: "/relationship-advice/healthy-relationships/relationship-goals", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "All Relationship Advice", href: "/relationship-advice", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+    ],
+  },
+ {
+    label: "LoveVerse AI",
+    href: "/relationship-advisor",
+    icon: <Sparkles className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "— AI Tools —", href: "#", icon: <Sparkles className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "AI Love Letter Generator", href: "/love-letter-generator", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Relationship Advisor AI", href: "/relationship-advisor", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+    ],
+  },
+   {
+    label: "Love Tools",
+    href: "/love-tools",
+    icon: <Calculator className="w-[18px] h-[18px]" />,
+    subs: [
+      // Overview
+      { label: "— Overview —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "All Love Tools", href: "/love-tools", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      // Categories
+      { label: "— By Category —", href: "#", icon: <Star className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Compatibility Tests", href: "/love-tools/categories/compatibility-tests", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Relationship Health", href: "/love-tools/categories/relationship-health", icon: <CheckCircle className="w-[15px] h-[15px]" /> },
+      { label: "Love Quizzes", href: "/love-tools/categories/quizzes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Compatibility Calculators", href: "/love-tools/categories/compatibility-calculators", icon: <Moon className="w-[15px] h-[15px]" /> },
+      { label: "Crush Compatibility Test", href: "/love-tools/crush-compatibility-test", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Marriage Compatibility Test", href: "/love-tools/marriage-compatibility-test", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      { label: "Love Percentage Calculator", href: "/love-tools/love-percentage-calculator", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "First Kiss Calculator", href: "/love-tools/first-kiss-calculator", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Flirting Style Quiz", href: "/love-tools/flirting-style-quiz", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Soulmate Initial Predictor", href: "/love-tools/soulmate-initial-predictor", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      // Attachment Style
+      { label: "— Attachment Style —", href: "#", icon: <GraduationCap className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Attachment Style Test", href: "/attachment-style-test", icon: <GraduationCap className="w-[15px] h-[15px]" /> },
+      // Would You Rather Games
+      { label: "— Would You Rather —", href: "#", icon: <Sparkles className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Would You Rather", href: "/would-you-rather-couples", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Edition", href: "/would-you-rather-couples-romantic", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Funny Edition", href: "/would-you-rather-couples-funny", icon: <Smile className="w-[15px] h-[15px]" /> },
+      { label: "Deep Edition", href: "/would-you-rather-couples-deep", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance Edition", href: "/would-you-rather-couples-long-distance", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Married Edition", href: "/would-you-rather-couples-married", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "New Couples Edition", href: "/would-you-rather-new-couples", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Spicy Edition", href: "/would-you-rather-couples-spicy", icon: <Flame className="w-[15px] h-[15px]" /> },
+    ],
   },
   {
     label: "Stories",
@@ -126,100 +204,9 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "— Special —", href: "#", icon: <Star className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Long Distance Letters", href: "/love-letters/long-distance-love-letters", icon: <MapPin className="w-[15px] h-[15px]" /> },
       { label: "First Love Letter", href: "/love-letters/first-love-letter", icon: <Stars className="w-[15px] h-[15px]" /> },
-      { label: "AI Letter Generator", href: "/love-letter-generator", icon: <Sparkles className="w-[15px] h-[15px]" /> },
     ],
   },
-  {
-    label: "AI Letter Generator",
-    href: "/love-letter-generator",
-    icon: <Sparkles className="w-[18px] h-[18px]" />,
-    subs: [
-      { label: "Create Love Letters", href: "/love-letter-generator", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      { label: "Love Letter Examples", href: "/love-letters", icon: <BookHeart className="w-[15px] h-[15px]" /> },
-    ],
-  },
-  {
-    label: "Quotes",
-    href: "/quotes",
-    icon: <Quote className="w-[18px] h-[18px]" />,
-    subs: [
-      { label: "— Most Loved —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Anniversary Quotes", href: "/quotes/anniversary-quotes", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
-      { label: "Cute Love Quotes", href: "/quotes/cute-love-quotes", icon: <Candy className="w-[15px] h-[15px]" /> },
-      { label: "Romantic Love Quotes", href: "/quotes/romantic-love-quotes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
-      { label: "Heart Touching Quotes", href: "/quotes/heart-touching-love-quotes", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
-      // Relationships
-      { label: "— Relationships —", href: "#", icon: <Users className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Relationship Quotes", href: "/quotes/relationship-quotes", icon: <Users className="w-[15px] h-[15px]" /> },
-      { label: "Quotes for Husband", href: "/quotes/quotes-for-husband", icon: <UserPlus className="w-[15px] h-[15px]" /> },
-      { label: "Quotes for Wife", href: "/quotes/quotes-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
-      { label: "Marriage Quotes", href: "/quotes/marriage-quotes", icon: <Heart className="w-[15px] h-[15px]" /> },
-      // Feelings
-      { label: "— Feelings —", href: "#", icon: <Sunrise className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Good Morning Quotes", href: "/quotes/good-morning-love-quotes", icon: <Sunrise className="w-[15px] h-[15px]" /> },
-      { label: "Love Proposal Quotes", href: "/quotes/love-proposal-quotes", icon: <Gem className="w-[15px] h-[15px]" /> },
-      { label: "I Love You Quotes", href: "/quotes/i-love-you-quotes", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      { label: "Missing You Quotes", href: "/quotes/missing-you-quotes", icon: <MapPin className="w-[15px] h-[15px]" /> },
-      // Deep & Emotional
-      { label: "— Deep & Emotional —", href: "#", icon: <Moon className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Deep Love Quotes", href: "/quotes/deep-love-quotes", icon: <Stars className="w-[15px] h-[15px]" /> },
-      { label: "Sad Love Quotes", href: "/quotes/sad-love-quotes", icon: <Frown className="w-[15px] h-[15px]" /> },
-      { label: "Long Distance Quotes", href: "/quotes/long-distance-love-quotes", icon: <MapPin className="w-[15px] h-[15px]" /> },
-      { label: "Soulmate Quotes", href: "/quotes/soulmate-quotes", icon: <Infinity className="w-[15px] h-[15px]" /> },
-      { label: "Short Love Quotes", href: "/quotes/short-love-quotes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
-      // Social & Fun
-      { label: "— Social & Fun —", href: "#", icon: <PartyPopper className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Instagram Captions", href: "/quotes/instagram-captions", icon: <Stars className="w-[15px] h-[15px]" /> },
-      { label: "Instagram Anniversary Captions", href: "/quotes/instagram-anniversary-captions", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
-      { label: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Friendship Love Quotes", href: "/quotes/friendship-love-quotes", icon: <Users className="w-[15px] h-[15px]" /> },
-      { label: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes", icon: <Smile className="w-[15px] h-[15px]" /> },
-    ],
-  },
-  {
-    label: "Messages",
-    href: "/messages",
-    icon: <Heart className="w-[18px] h-[18px]" />,
-    subs: [
-      { label: "— Morning & Night —", href: "#", icon: <Sunrise className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Good Morning Messages", href: "/messages/good-morning-messages", icon: <Sunrise className="w-[15px] h-[15px]" /> },
-      { label: "Good Night Messages", href: "/messages/good-night-messages", icon: <Moon className="w-[15px] h-[15px]" /> },
-      { label: "Morning Texts for Her", href: "/messages/morning-texts-for-her", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Morning Texts for Him", href: "/messages/morning-texts-for-him", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Night Texts for Her", href: "/messages/night-texts-for-her", icon: <Moon className="w-[15px] h-[15px]" /> },
-      { label: "Night Texts for Him", href: "/messages/night-texts-for-him", icon: <Moon className="w-[15px] h-[15px]" /> },
-      // Love & Romance
-      { label: "— Love & Romance —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Love Messages", href: "/messages/love-messages", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Romantic Messages", href: "/messages/romantic-messages", icon: <Sparkle className="w-[15px] h-[15px]" /> },
-      { label: "I Love You Messages", href: "/messages/i-love-you-messages", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      { label: "Cute Text Messages", href: "/messages/cute-text-messages", icon: <Candy className="w-[15px] h-[15px]" /> },
-      { label: "Flirty Text Messages", href: "/messages/flirty-text-messages", icon: <Smile className="w-[15px] h-[15px]" /> },
-      // Occasions
-      { label: "— Occasions —", href: "#", icon: <CalendarHeart className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Anniversary Messages", href: "/messages/anniversary-messages", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
-      { label: "Birthday Messages", href: "/messages/birthday-messages-for-girlfriend", icon: <PartyPopper className="w-[15px] h-[15px]" /> },
-      { label: "Proposal Messages", href: "/messages/proposal-messages", icon: <Diamond className="w-[15px] h-[15px]" /> },
-      { label: "Valentine Messages", href: "/messages/valentine-messages", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Christmas Love Messages", href: "/messages/christmas-love-messages", icon: <Stars className="w-[15px] h-[15px]" /> },
-      { label: "New Year Messages", href: "/messages/new-year-love-messages", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      // Emotional
-      { label: "— Emotional —", href: "#", icon: <Moon className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Emotional Love Messages", href: "/messages/emotional-love-messages", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Deep Love Messages", href: "/messages/deep-love-messages", icon: <Stars className="w-[15px] h-[15px]" /> },
-      { label: "Soulmate Messages", href: "/messages/soulmate-messages", icon: <Infinity className="w-[15px] h-[15px]" /> },
-      { label: "Miss You Messages", href: "/messages/miss-you-messages", icon: <MapPin className="w-[15px] h-[15px]" /> },
-      { label: "Sorry & Apology", href: "/messages/sorry-messages", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
-      { label: "Long Distance", href: "/messages/long-distance-messages", icon: <MapPin className="w-[15px] h-[15px]" /> },
-      { label: "Breakup Messages", href: "/messages/breakup-messages", icon: <Frown className="w-[15px] h-[15px]" /> },
-      // Paragraphs
-      { label: "— Paragraphs —", href: "#", icon: <BookHeart className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Paragraphs for Boyfriend", href: "/messages/paragraphs-for-boyfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Paragraphs for Girlfriend", href: "/messages/paragraphs-for-girlfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Paragraphs for Husband", href: "/messages/paragraphs-for-husband", icon: <Users className="w-[15px] h-[15px]" /> },
-      { label: "Paragraphs for Wife", href: "/messages/paragraphs-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
-    ],
-  },
+ 
   {
     label: "Date Ideas",
     href: "/date-ideas",
@@ -335,39 +322,87 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "Destination Proposals", href: "/proposal-ideas/destination-proposals", icon: <Plane className="w-[15px] h-[15px]" /> },
     ],
   },
-  {
-    label: "Love Tools",
-    href: "/love-tools",
-    icon: <Calculator className="w-[18px] h-[18px]" />,
+ 
+   {
+    label: "Messages",
+    href: "/messages",
+    icon: <Heart className="w-[18px] h-[18px]" />,
     subs: [
-      // Overview
-      { label: "— Overview —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "All Love Tools", href: "/love-tools", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      // Categories
-      { label: "— By Category —", href: "#", icon: <Star className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Compatibility Tests", href: "/love-tools/categories/compatibility-tests", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
-      { label: "Relationship Health", href: "/love-tools/categories/relationship-health", icon: <CheckCircle className="w-[15px] h-[15px]" /> },
-      { label: "Love Quizzes", href: "/love-tools/categories/quizzes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
-      { label: "Compatibility Calculators", href: "/love-tools/categories/compatibility-calculators", icon: <Moon className="w-[15px] h-[15px]" /> },
-      { label: "Crush Compatibility Test", href: "/love-tools/crush-compatibility-test", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Marriage Compatibility Test", href: "/love-tools/marriage-compatibility-test", icon: <Diamond className="w-[15px] h-[15px]" /> },
-      { label: "Love Percentage Calculator", href: "/love-tools/love-percentage-calculator", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "First Kiss Calculator", href: "/love-tools/first-kiss-calculator", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Flirting Style Quiz", href: "/love-tools/flirting-style-quiz", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      { label: "Soulmate Initial Predictor", href: "/love-tools/soulmate-initial-predictor", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      // Attachment Style
-      { label: "— Attachment Style —", href: "#", icon: <GraduationCap className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Attachment Style Test", href: "/attachment-style-test", icon: <GraduationCap className="w-[15px] h-[15px]" /> },
-      // Would You Rather Games
-      { label: "— Would You Rather —", href: "#", icon: <Sparkles className="w-[15px] h-[15px]" />, isGroupHeader: true },
-      { label: "Would You Rather", href: "/would-you-rather-couples", icon: <Sparkles className="w-[15px] h-[15px]" /> },
-      { label: "Romantic Edition", href: "/would-you-rather-couples-romantic", icon: <Heart className="w-[15px] h-[15px]" /> },
-      { label: "Funny Edition", href: "/would-you-rather-couples-funny", icon: <Smile className="w-[15px] h-[15px]" /> },
-      { label: "Deep Edition", href: "/would-you-rather-couples-deep", icon: <Sparkle className="w-[15px] h-[15px]" /> },
-      { label: "Long Distance Edition", href: "/would-you-rather-couples-long-distance", icon: <MapPin className="w-[15px] h-[15px]" /> },
-      { label: "Married Edition", href: "/would-you-rather-couples-married", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
-      { label: "New Couples Edition", href: "/would-you-rather-new-couples", icon: <Stars className="w-[15px] h-[15px]" /> },
-      { label: "Spicy Edition", href: "/would-you-rather-couples-spicy", icon: <Flame className="w-[15px] h-[15px]" /> },
+      { label: "— Morning & Night —", href: "#", icon: <Sunrise className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Good Morning Messages", href: "/messages/good-morning-messages", icon: <Sunrise className="w-[15px] h-[15px]" /> },
+      { label: "Good Night Messages", href: "/messages/good-night-messages", icon: <Moon className="w-[15px] h-[15px]" /> },
+      { label: "Morning Texts for Her", href: "/messages/morning-texts-for-her", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Morning Texts for Him", href: "/messages/morning-texts-for-him", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Night Texts for Her", href: "/messages/night-texts-for-her", icon: <Moon className="w-[15px] h-[15px]" /> },
+      { label: "Night Texts for Him", href: "/messages/night-texts-for-him", icon: <Moon className="w-[15px] h-[15px]" /> },
+      // Love & Romance
+      { label: "— Love & Romance —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Love Messages", href: "/messages/love-messages", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Messages", href: "/messages/romantic-messages", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "I Love You Messages", href: "/messages/i-love-you-messages", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Cute Text Messages", href: "/messages/cute-text-messages", icon: <Candy className="w-[15px] h-[15px]" /> },
+      { label: "Flirty Text Messages", href: "/messages/flirty-text-messages", icon: <Smile className="w-[15px] h-[15px]" /> },
+      // Occasions
+      { label: "— Occasions —", href: "#", icon: <CalendarHeart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Anniversary Messages", href: "/messages/anniversary-messages", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Birthday Messages", href: "/messages/birthday-messages-for-girlfriend", icon: <PartyPopper className="w-[15px] h-[15px]" /> },
+      { label: "Proposal Messages", href: "/messages/proposal-messages", icon: <Diamond className="w-[15px] h-[15px]" /> },
+      { label: "Valentine Messages", href: "/messages/valentine-messages", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Christmas Love Messages", href: "/messages/christmas-love-messages", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "New Year Messages", href: "/messages/new-year-love-messages", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      // Emotional
+      { label: "— Emotional —", href: "#", icon: <Moon className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Emotional Love Messages", href: "/messages/emotional-love-messages", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Deep Love Messages", href: "/messages/deep-love-messages", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Soulmate Messages", href: "/messages/soulmate-messages", icon: <Infinity className="w-[15px] h-[15px]" /> },
+      { label: "Miss You Messages", href: "/messages/miss-you-messages", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Sorry & Apology", href: "/messages/sorry-messages", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance", href: "/messages/long-distance-messages", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Breakup Messages", href: "/messages/breakup-messages", icon: <Frown className="w-[15px] h-[15px]" /> },
+      // Paragraphs
+      { label: "— Paragraphs —", href: "#", icon: <BookHeart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Paragraphs for Boyfriend", href: "/messages/paragraphs-for-boyfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Paragraphs for Girlfriend", href: "/messages/paragraphs-for-girlfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Paragraphs for Husband", href: "/messages/paragraphs-for-husband", icon: <Users className="w-[15px] h-[15px]" /> },
+      { label: "Paragraphs for Wife", href: "/messages/paragraphs-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
+    ],
+  },
+  {
+    label: "Quotes",
+    href: "/quotes",
+    icon: <Quote className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "— Most Loved —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Anniversary Quotes", href: "/quotes/anniversary-quotes", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Cute Love Quotes", href: "/quotes/cute-love-quotes", icon: <Candy className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Love Quotes", href: "/quotes/romantic-love-quotes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Heart Touching Quotes", href: "/quotes/heart-touching-love-quotes", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
+      // Relationships
+      { label: "— Relationships —", href: "#", icon: <Users className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Relationship Quotes", href: "/quotes/relationship-quotes", icon: <Users className="w-[15px] h-[15px]" /> },
+      { label: "Quotes for Husband", href: "/quotes/quotes-for-husband", icon: <UserPlus className="w-[15px] h-[15px]" /> },
+      { label: "Quotes for Wife", href: "/quotes/quotes-for-wife", icon: <CircleUser className="w-[15px] h-[15px]" /> },
+      { label: "Marriage Quotes", href: "/quotes/marriage-quotes", icon: <Heart className="w-[15px] h-[15px]" /> },
+      // Feelings
+      { label: "— Feelings —", href: "#", icon: <Sunrise className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Good Morning Quotes", href: "/quotes/good-morning-love-quotes", icon: <Sunrise className="w-[15px] h-[15px]" /> },
+      { label: "Love Proposal Quotes", href: "/quotes/love-proposal-quotes", icon: <Gem className="w-[15px] h-[15px]" /> },
+      { label: "I Love You Quotes", href: "/quotes/i-love-you-quotes", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Missing You Quotes", href: "/quotes/missing-you-quotes", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      // Deep & Emotional
+      { label: "— Deep & Emotional —", href: "#", icon: <Moon className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Deep Love Quotes", href: "/quotes/deep-love-quotes", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Sad Love Quotes", href: "/quotes/sad-love-quotes", icon: <Frown className="w-[15px] h-[15px]" /> },
+      { label: "Long Distance Quotes", href: "/quotes/long-distance-love-quotes", icon: <MapPin className="w-[15px] h-[15px]" /> },
+      { label: "Soulmate Quotes", href: "/quotes/soulmate-quotes", icon: <Infinity className="w-[15px] h-[15px]" /> },
+      { label: "Short Love Quotes", href: "/quotes/short-love-quotes", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      // Social & Fun
+      { label: "— Social & Fun —", href: "#", icon: <PartyPopper className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Instagram Captions", href: "/quotes/instagram-captions", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Instagram Anniversary Captions", href: "/quotes/instagram-anniversary-captions", icon: <CalendarHeart className="w-[15px] h-[15px]" /> },
+      { label: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Friendship Love Quotes", href: "/quotes/friendship-love-quotes", icon: <Users className="w-[15px] h-[15px]" /> },
+      { label: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes", icon: <Smile className="w-[15px] h-[15px]" /> },
     ],
   },
 ];

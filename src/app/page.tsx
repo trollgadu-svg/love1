@@ -16,6 +16,7 @@ import SectionDivider from "@/components/common/SectionDivider";
 import DateIdeasShowcase from "@/components/landing/DateIdeasShowcase";
 import GiftIdeasShowcase from "@/components/landing/GiftIdeasShowcase";
 import TravelShowcase from "@/components/landing/TravelShowcase";
+import { RelationshipHubSection } from "@/modules/home/components/RelationshipHub/RelationshipHubSection";
 export default function HomePage() {
   return (
     <main className="min-h-screen relative overflow-hidden">
@@ -34,6 +35,9 @@ export default function HomePage() {
 
         <HomeSurprises />
         <SurpriseMomentsSection />
+
+          {/* Relationship Advice Hub Section */}
+        <RelationshipHubSection />
 
         <LoveLetterGeneratorSection />
         <SectionDivider />
@@ -59,6 +63,9 @@ export default function HomePage() {
         <SectionDivider />
 
         <QuotesPreviewSection/>
+
+      
+       
 
         <FinalCTASection />
         <SectionDivider />

@@ -1,6 +1,6 @@
 export interface FeaturedCelebration {
   id: number;
-  type: "Proposal" | "Anniversary" | "Birthday" | "Love Dedication" | "Engagement" | "Milestone";
+  type: "Proposal" | "Anniversary" | "Proposal"| "Birthday" | "Love Dedication" | "Engagement" | "Milestone" | "Secret Message" | "Other";
   title: string;
   couple: string;
   description: string;
@@ -41,7 +41,7 @@ export const featuredCelebrations: FeaturedCelebration[] = [
   {
     id: 1,
     type: "Proposal",
-    title: "She Said Yes Under The Paris Stars",
+    title: "She Said Yes Finally!",
     couple: "Sai ❤️ Deepu",
     description:
       "A breathtaking rooftop proposal at sunset, surrounded by fairy lights, fresh florals, and an unforgettable symphony of emotions. Featured as LoveVerse's premium celebration of the week. Every detail was curated to create a magical moment that will be remembered forever — from the handwritten letter to the custom melody playing as she walked in.",
@@ -52,7 +52,7 @@ export const featuredCelebrations: FeaturedCelebration[] = [
       "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781416973/WhatsApp_Image_2026-06-14_at_11.29.48_AM_nxrncq.jpg",
       "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781416973/WhatsApp_Image_2026-06-14_at_11.29.49_AM_zjqjtk.jpg",
     ],
-    videos: ["https://res.cloudinary.com/dsxxjksi2/video/upload/v1779089806/Screen_Recording_2026-01-29_142917_quki20.mp4"],
+    videos: [],
     date: "Featured Today",
 
     // Premium Badges
@@ -69,7 +69,7 @@ export const featuredCelebrations: FeaturedCelebration[] = [
 
     // Duration
     duration: "7 Days",
-    featuredUntil: "2026-06-24T23:59:59Z",
+    featuredUntil: "2026-07-07T23:59:59Z",
     remainingSeconds: 604800,
 
     // Trust
@@ -83,17 +83,17 @@ export const featuredCelebrations: FeaturedCelebration[] = [
   },
   {
     id: 2,
-    type: "Anniversary",
-    title: "Five Beautiful Years of Forever",
-    couple: "Rahul ❤️ Priya",
+    type: "Proposal",
+    title: "Ananomous Proposal from Gvp College Rushikonda Vizag",
+    couple: "Pradeep ❤️ Supriya",
     description:
-      "A luxury candlelit anniversary celebration with family, friends, and a love that grows stronger with every passing moment. Honored with LoveVerse Verified Celebration status. The evening featured a private garden dinner, a live acoustic performance of their wedding song, and a heartfelt toast that moved everyone to tears.",
+      "Ee message ni prapancham chustundi... kani deeni artham poorthiga ardham chesukogalige okkate vyakti nuvve. Naa hrudayam nundi vachina prati maata nee kosame.",
     featured: true,
-    coverImage: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80",
+    coverImage: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783015627/resized_ben-white-tX4-tYibILg-unsplash_bzwbro.webp",
     gallery: [
-      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80",
-      "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=800&q=80",
-      "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=800&q=80",
+      "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783015627/resized_leo_visions-hqUkno6qO9Q-unsplash_1_zvijnq.webp",
+      "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783015627/resized_marija-zaric-TbPbCoDrmKE-unsplash_qvha7t.webp",
+      "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783015627/resized_gift-habeshaw-Fs_c9Dh4BZU-unsplash_1_dagbc3.webp",
     ],
     videos: [],
     date: "Featured Today",
@@ -103,14 +103,14 @@ export const featuredCelebrations: FeaturedCelebration[] = [
     premiumPlacement: true,
     verifiedCelebration: true,
 
-    fromName: "Rahul",
-    toName: "Priya",
-    dedicationMessage: "Five years ago I found my home in your heart. Today I celebrate every laugh, every tear, and every beautiful moment that led us here. Thank you for being my greatest adventure.",
+    fromName: "Pradeep",
+    toName: "Supriya",
+    dedicationMessage: "Hi nv ante nak chala istam, ee vishyam ni daggaraki vachi cheppalani enni sarlu prayatninchina nak dairyam saripoledu. Nen ninnu ela dooram nunchi chusthune brathike galanu. But nik ee vishyam cheppakundane dooram aipotha emo ani bayamesi eppudu cheppesthunna. I love you Sony. You are the only reason I live. Manam frds grp tho eppudu kalisina nen ninnu matrame chusthanu. Nv frd la natho unde vidhanam ante nak chala istam. Na problem antha nen propose chesthe ekkada ninnu chuskune avakasam pothado ani. Kani esari enduko anipinchindi, koththa frd em kadu kada entha kangaru padadaniki, na manadulo mata cheppi chuddam ani. Ninnu chinnappati nunchi manchi frd lagane chusa. But eppudu ochesavo telidu kani straight ga na heart loki vachesav. Ninnu thappa evarni uhinchukolekapothunna Ee okka mata ni pai nak unna prema mothani telapagaladani nen anukovatledu but I need to tell you that I love you so much",
     dedicationType: "From",
 
-    duration: "3 Days",
-    featuredUntil: "2026-06-20T23:59:59Z",
-    remainingSeconds: 259200,
+    duration: "7 Days",
+    featuredUntil: "2026-07-07T23:59:59Z",
+    remainingSeconds: 604800,
 
     celebrationTag: "Verified Celebration",
     audience: "5.5K+ views worldwide",
@@ -119,7 +119,7 @@ export const featuredCelebrations: FeaturedCelebration[] = [
     verificationBadge: true,
     placementStatus: "Featured",
   },
-  {
+ /* {
     id: 3,
     type: "Birthday",
     title: "The Surprise She Never Expected",
@@ -156,6 +156,7 @@ export const featuredCelebrations: FeaturedCelebration[] = [
     verificationBadge: false,
     placementStatus: "Active",
   },
+  */
 ];
 
 // Admin sections config - easily editable, scalable

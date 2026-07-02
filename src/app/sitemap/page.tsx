@@ -5,13 +5,34 @@ import { ArrowRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Sitemap | LoveVerse",
   description:
-    "Browse all major LoveVerse pages including proposal ideas, love quotes, romantic stories, games, and legal pages.",
+    "Browse all major LoveVerse pages including relationship advice, proposal ideas, love quotes, romantic stories, games, and legal pages.",
+  alternates: {
+    canonical: "https://myloveverse.com/sitemap",
+  },
+  openGraph: {
+    title: "Sitemap | LoveVerse",
+    description:
+      "Browse all major LoveVerse pages including relationship advice, proposal ideas, love quotes, romantic stories, games, and legal pages.",
+    type: "website",
+    locale: "en_US",
+    siteName: "LoveVerse",
+    url: "https://myloveverse.com/sitemap",
+    images: [{ url: "/og/loveverse-og.jpg", width: 1200, height: 630, alt: "LoveVerse" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sitemap | LoveVerse",
+    description:
+      "Browse all major LoveVerse pages including relationship advice, proposal ideas, love quotes, romantic stories, games, and legal pages.",
+    images: ["/og/loveverse-og.jpg"],
+  },
 };
 
 const sections = [
   {
     title: "Romantic Content",
     links: [
+      { name: "Relationship Advice", href: "/relationship-advice" },
       { name: "Proposal Ideas", href: "/proposal-ideas/page/1"},
       { name: "Love Quotes", href: "/quotes" },
       { name: "Love Stories", href: "/love-stories" },
@@ -19,26 +40,7 @@ const sections = [
       { name: "Couple Quiz Challenge", href: "/love-games/couple-quiz" },
       { name: "Soulmate Calculator", href: "/love-tools/soulmate-calculator" },
     ],
-  
-  openGraph: {
-    title: metadata.title || undefined,
-    description: metadata.description || undefined,
-    type: "website",
-    locale: "en_US",
-    siteName: "LoveVerse",
-    url: "https://myloveverse.com/sitemap",
-    images: [{ url: "/og/loveverse-og.jpg", width: 1200, height: 630, alt: "LoveVerse" }],
   },
-    twitter: {
-    card: "summary_large_image",
-    title: metadata.title || undefined,
-    description: metadata.description || undefined,
-    images: ["/og/loveverse-og.jpg"],
-  },
-    alternates: {
-    canonical: "https://myloveverse.com/sitemap",
-  },
-},
   {
     title: "Company",
     links: [
