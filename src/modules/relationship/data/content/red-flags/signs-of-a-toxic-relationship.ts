@@ -25,8 +25,8 @@ const article: Article = {
   category: category("red-flags"),
   author: getAuthor("dr-elena-rivera"),
   publishedAt: "2026-07-01",
-  updatedAt: "2026-07-01",
-  readingTime: 0,
+  updatedAt: "2026-07-04",
+  readingTime: 28,
   featuredImage:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782841093/resized_dollar-gill-SvY5FMKdBCk-unsplash_srr1sk.webp",
   images: [],
@@ -54,7 +54,7 @@ const article: Article = {
       answer:
         "A toxic relationship is characterised by consistent patterns of control, disrespect, manipulation, and emotional harm. Key warning signs include feeling drained or anxious after interacting, walking on eggshells, being blamed for everything, having your boundaries ignored, being isolated from loved ones, experiencing emotional or verbal abuse, and feeling like you have lost yourself. If these patterns are consistent, the relationship is toxic and needs serious attention — or may need to end.",
       detailedAnswer:
-        "Toxicity in relationships is not about occasional conflict or difficult periods — every relationship has those. Toxicity is about consistent, recurring patterns of behaviour that harm one or both partners' mental health, self-esteem, and wellbeing. These patterns include emotional abuse (criticism, contempt, blame), manipulation (guilt-tripping, gaslighting, playing the victim), controlling behaviour (monitoring, dictating, restricting), isolation (cutting you off from friends and family), and a fundamental lack of respect for your autonomy and boundaries. One of the most insidious aspects of toxic relationships is that they often develop gradually — the behaviour starts small and escalates over time, making it harder to recognise and leave. If you are wondering whether your relationship is toxic, pay attention to how you feel most of the time. Do you feel safe, respected, and free to be yourself? Or do you feel anxious, drained, controlled, and small? Your feelings are valid data. Trust them.",
+        "Toxicity in relationships is not about occasional conflict or difficult periods — every relationship has those. Toxicity is about consistent, recurring patterns of behaviour that harm one or both partners' mental health, self-esteem, and wellbeing. These patterns include emotional abuse (criticism, contempt, blame), manipulation (guilt-tripping, gaslighting, playing the victim), controlling behaviour (monitoring, dictating, restricting), isolation (cutting you off from friends and family), and a fundamental lack of respect for your autonomy and boundaries. One of the most insidious aspects of toxic relationships is that they often develop gradually — the behaviour starts small and escalates over time, making it harder to recognise and leave. If you are wondering whether your relationship is toxic, pay attention to how you feel most of the time. Your feelings are valid data — trust them.",
     },
     keyTakeaways: [
       "Toxicity is about consistent patterns of harm, not occasional conflict.",
@@ -100,19 +100,19 @@ const article: Article = {
             id: "sign-4",
             title: "4. You Feel Drained After Interactions",
             content:
-              "Instead of feeling energised or connected after spending time together, you feel exhausted, anxious, or emotionally depleted. The relationship takes more than it gives.",
+              "Instead of feeling energised or connected after spending time together, you feel exhausted, anxious, or emotionally depleted. The relationship takes more than it gives — this is emotional exhaustion, not simply feeling lonely.",
           },
           {
             id: "sign-5",
             title: "5. You Are Constantly Criticised",
             content:
-              "Nothing you do is good enough. Your partner criticises your appearance, your choices, your work, your friendships, and your personality. Criticism is constant, not constructive.",
+              "Nothing you do is good enough. Your partner criticises your choices, your work, your opinions — constantly finding fault with what you do rather than who you are. This is about your actions, not your worth.",
           },
           {
             id: "sign-6",
             title: "6. Your Partner Plays the Victim",
             content:
-              "Even when they hurt you, they find a way to become the victim. They deflect responsibility, highlight their own suffering, and make you feel guilty for being hurt.",
+              "Even when they hurt you, they find a way to become the victim. They deflect responsibility, highlight their own suffering, and make you feel guilty for being hurt. This deflects blame rather than making you carry their emotions.",
           },
           {
             id: "sign-7",
@@ -124,7 +124,7 @@ const article: Article = {
             id: "sign-8",
             title: "8. You Feel Controlled",
             content:
-              "Your partner controls aspects of your life — what you wear, who you see, where you go, how you spend money. Decisions are not made together; they are dictated.",
+              "Your partner controls aspects of your life — what you wear, who you see, where you go, how you spend money, and your schedule. They demand to know where you are at all times and require constant check-ins. Decisions are not made together; they are dictated.",
           },
           {
             id: "sign-9",
@@ -142,7 +142,7 @@ const article: Article = {
             id: "sign-11",
             title: "11. You Are Belittled or Humiliated",
             content:
-              "Your partner makes fun of you, puts you down in front of others, or dismisses your achievements and feelings. You feel smaller and less confident than you used to be.",
+              "Your partner makes fun of you, puts you down in front of others, or dismisses your achievements and feelings. While criticism targets your actions, belittling attacks your worth as a person — you feel smaller and less confident than you used to be.",
           },
           {
             id: "sign-12",
@@ -172,7 +172,7 @@ const article: Article = {
             id: "sign-16",
             title: "16. You Feel Responsible for Their Emotions",
             content:
-              "You feel like you have to manage your partner's mood, keep them happy, and avoid upsetting them. Their emotional state feels like your responsibility.",
+              "You feel like you have to manage your partner's mood, keep them happy, and avoid upsetting them. While playing the victim deflects blame, this sign is about you actively carrying the emotional labour of regulating their feelings.",
           },
           {
             id: "sign-17",
@@ -208,7 +208,7 @@ const article: Article = {
             id: "sign-22",
             title: "22. You Feel Lonely in the Relationship",
             content:
-              "Despite being in a relationship, you feel deeply alone. There is no emotional connection, no sense of partnership, no feeling of being seen or understood.",
+              "Despite being in a relationship, you feel deeply alone. While feeling drained is about emotional exhaustion, feeling lonely is about the absence of connection — you are together but not truly seen or understood.",
           },
           {
             id: "sign-23",
@@ -235,12 +235,6 @@ const article: Article = {
               "Friends and family say you seem different — less confident, more anxious, withdrawn. You may not recognise yourself compared to who you were before the relationship.",
           },
           {
-            id: "sign-27",
-            title: "27. Your Partner Dictates Your Schedule",
-            content:
-              "They demand to know where you are at all times, get angry when you are late, or require you to check in constantly. Your time is controlled.",
-          },
-          {
             id: "sign-28",
             title: "28. You Feel Hopeless About Change",
             content:
@@ -264,31 +258,31 @@ const article: Article = {
         id: "emotional-abuse",
         title: "Emotional Abuse: The Hidden Wound",
         content:
-          "Emotional abuse is a pattern of behaviour that attacks your self-worth, confidence, and emotional wellbeing. It is often harder to recognise than physical abuse because the wounds are invisible, but the damage is just as real.\n\nCommon forms of emotional abuse:\n- Constant criticism and put-downs\n- Humiliation and public embarrassment\n- Blaming you for everything\n- Dismissing your feelings ('You are too sensitive')\n- Withholding affection as punishment\n- Comparing you unfavourably to others\n- Making you feel crazy or unstable\n\nEmotional abuse erodes your sense of self over time. You may not even notice it happening because it is gradual, but one day you look in the mirror and do not recognise the person staring back. If any of these patterns sound familiar, the relationship is toxic and you deserve support.",
+          "Emotional abuse is a pattern of behaviour that attacks your self-worth, confidence, and emotional wellbeing. It is often harder to recognise than physical abuse because the wounds are invisible, but the damage is just as real.\n\nCommon forms of emotional abuse:\n- Constant criticism and put-downs\n- Humiliation and public embarrassment\n- Blaming you for everything\n- Dismissing your feelings ('You are too sensitive')\n- Withholding affection as punishment\n- Comparing you unfavourably to others\n- Making you feel crazy or unstable",
       },
       {
         id: "manipulation",
         title: "Manipulation: When Love Becomes a Weapon",
         content:
-          "Manipulation in relationships involves using tactics to control or influence your partner's behaviour, emotions, or decisions for your own benefit. It is a form of emotional abuse that undermines your autonomy.\n\nCommon manipulation tactics:\n- Guilt-tripping: 'If you loved me, you would...'\n- Playing the victim: Making you feel sorry for them when you are the one who was hurt\n- Love bombing: Overwhelming affection that creates dependency, then withdrawal\n- Moving goalposts: Changing expectations so you can never succeed\n- Triangulation: Bringing a third person into the dynamic to make you jealous or insecure\n- Future faking: Making grand promises about the future to keep you invested\n\nManipulation is hard to recognise because it often feels like love — especially love bombing, which can feel intoxicating. But genuine love does not use control tactics. Genuine love respects your freedom to choose.",
+          "Manipulation in relationships involves using tactics to control or influence your partner's behaviour, emotions, or decisions for your own benefit. It is a form of emotional abuse that undermines your autonomy.\n\nCommon manipulation tactics:\n- Guilt-tripping: 'If you loved me, you would...'\n- Playing the victim: Making you feel sorry for them when you are the one who was hurt\n- Love bombing: Overwhelming affection that creates dependency, then withdrawal\n- Moving goalposts: Changing expectations so you can never succeed\n- Triangulation: Bringing a third person into the dynamic to make you jealous or insecure\n- Future faking: Making grand promises about the future to keep you invested\n\nHealthy relationships never rely on manipulation.",
       },
       {
         id: "gaslighting",
         title: "Gaslighting: When You Question Your Own Reality",
         content:
-          "Gaslighting is a specific form of psychological manipulation where your partner makes you question your own perception of reality. It is one of the most insidious toxic behaviours because it attacks your ability to trust yourself.\n\nCommon gaslighting phrases:\n- 'That never happened.'\n- 'You are being crazy.'\n- 'You are imagining things.'\n- 'You are too sensitive.'\n- 'I was just joking, you cannot take a joke.'\n- 'Everyone agrees with me, not you.'\n- 'I do not know what you are talking about.'\n\nGaslighting makes you doubt your memory, your perception, and eventually your sanity. You find yourself apologising, second-guessing, and feeling confused. If this sounds familiar, your relationship is toxic. Your reality is valid — do not let anyone convince you otherwise.",
+          "Gaslighting is a specific form of psychological manipulation where your partner makes you question your own perception of reality. It is one of the most insidious toxic behaviours because it attacks your ability to trust yourself.\n\nCommon gaslighting phrases:\n- 'That never happened.'\n- 'You are being crazy.'\n- 'You are imagining things.'\n- 'You are too sensitive.'\n- 'I was just joking, you cannot take a joke.'\n- 'Everyone agrees with me, not you.'\n- 'I do not know what you are talking about.'\n\nGaslighting makes you doubt your memory, perception, and sanity. If you constantly apologise and second-guess yourself, your reality is valid — do not let anyone convince you otherwise.",
       },
       {
         id: "control",
         title: "Control: The Need to Dominate",
         content:
-          "Controlling behaviour is about power. Your partner seeks to dominate your choices, your time, your relationships, and your identity.\n\nForms of controlling behaviour:\n- Monitoring your location and communication\n- Dictating what you wear, eat, or do\n- Making decisions without your input\n- Controlling finances or access to money\n- Restricting your access to transportation\n- Demanding to know your schedule at all times\n- Deciding who you can and cannot see\n\nControl is not love. Love wants you to be free and whole. Control wants you to be manageable and dependent. If your partner controls you, the relationship is toxic regardless of what they say about love.",
+          "Controlling behaviour is about power. Your partner seeks to dominate your choices, your time, your relationships, and your identity.\n\nForms of controlling behaviour:\n- Monitoring your location and communication\n- Dictating what you wear, eat, or do\n- Making decisions without your input\n- Controlling finances or access to money\n- Restricting your access to transportation\n- Demanding to know your schedule at all times\n- Deciding who you can and cannot see\n\nControl is not love — love wants you free, control wants you dependent.",
       },
       {
         id: "isolation",
         title: "Isolation: Cutting You Off from Support",
         content:
-          "Isolation is a common tactic in toxic relationships. Your partner gradually cuts you off from the people and activities that sustain you, making you more dependent on them.\n\nHow isolation happens:\n- They create conflict around your friendships and family\n- They make you feel guilty for spending time with others\n- They demand all your free time and attention\n- They criticise your friends and family\n- They make it difficult or unpleasant to maintain outside connections\n- They move you away from your support network\n\nIsolation is dangerous because it removes your support system, making it harder to recognise the toxicity and even harder to leave. If you have lost touch with friends and family since starting this relationship, pay attention.",
+          "Isolation is a common tactic in toxic relationships. Your partner gradually cuts you off from the people and activities that sustain you, making you more dependent on them.\n\nHow isolation happens:\n- They create conflict around your friendships and family\n- They make you feel guilty for spending time with others\n- They demand all your free time and attention\n- They criticise your friends and family\n- They make it difficult or unpleasant to maintain outside connections\n- They move you away from your support network\n\nIsolation removes your support system, making toxicity harder to recognise and even harder to leave. If you have lost touch with loved ones since starting this relationship, pay attention.",
       },
       {
         id: "examples",
@@ -300,13 +294,19 @@ const article: Article = {
         id: "when-to-leave",
         title: "When to Leave a Toxic Relationship",
         content:
-          "Deciding to leave a toxic relationship is deeply personal and often difficult, especially if you have been together for a long time or if manipulation has made you doubt yourself. However, certain situations require leaving for your safety and wellbeing:\n\n- Physical violence or threats of violence — leave and seek help immediately\n- Consistent emotional abuse that erodes your self-worth\n- Refusal to change despite repeated conversations\n- Your mental or physical health is declining\n- You have lost your sense of self\n- Your children are being affected by the toxicity\n- You feel hope has died and the relationship is only harm\n\nLeaving is not failure. Staying in a relationship that consistently harms you is not strength — it is survival. There is strength in recognising when something is not healthy and choosing yourself.",
+          "Deciding to leave a toxic relationship is deeply personal and often difficult, especially if you have been together for a long time or if manipulation has made you doubt yourself. However, certain situations require leaving for your safety and wellbeing:\n\n- Physical violence or threats of violence — leave and seek help immediately\n- Consistent emotional abuse that erodes your self-worth\n- Refusal to change despite repeated conversations\n- Your mental or physical health is declining\n- You have lost your sense of self\n- Your children are being affected by the toxicity\n- You feel hope has died and the relationship is only harm",
+      },
+      {
+        id: "why-leaving-is-difficult",
+        title: "Why Leaving a Toxic Relationship Is So Difficult",
+        content:
+          "Several factors make leaving a toxic relationship profoundly difficult:\n\n- Trauma bonds: Intermittent kindness mixed with abuse creates powerful emotional attachments, similar to addiction.\n- Hope for change: You remember who they were at the beginning and believe that person can return.\n- Fear of being alone: The thought of starting over can feel more terrifying than staying.\n- Financial dependence: Shared finances, housing, or the fear of economic instability can trap you.\n- Children and shared responsibilities: Co-parenting, family obligations, and practical logistics make leaving feel impossible.\n- Isolation: They have systematically removed your support network, leaving you with nowhere to turn.\n\nThese barriers are real, but difficulty leaving does not mean the relationship is healthy — it means the toxicity has done its work. Recognising these forces is the first step toward reclaiming your freedom.",
       },
       {
         id: "getting-help",
         title: "Getting Help: Resources and Next Steps",
         content:
-          "If you recognise signs of toxicity in your relationship, here are steps you can take:\n\n1. Talk to someone you trust. Isolation keeps toxicity hidden. Sharing with a trusted friend, family member, or therapist can help you gain clarity.\n\n2. Contact a helpline. Organisations like the National Domestic Violence Hotline (1-800-799-7233) offer confidential support, safety planning, and resources. You do not need to be in physical danger to call — emotional abuse is valid.\n\n3. Consider individual therapy. A therapist can help you process what is happening, rebuild your self-esteem, and plan your next steps.\n\n4. Create a safety plan. If you decide to leave, plan carefully — especially if there is a risk of escalation. Save money, gather important documents, and identify where you can go.\n\n5. Know that you deserve better. Toxicity is not your fault. You did not cause it, and you cannot fix it alone. The only person you can control is yourself. Choosing your wellbeing is not selfish — it is necessary.",
+          "If you recognise signs of toxicity in your relationship, here are steps you can take:\n\n1. Talk to someone you trust. Isolation keeps toxicity hidden. Sharing with a trusted friend, family member, or therapist can help you gain clarity.\n\n2. Contact a helpline. Organisations like the National Domestic Violence Hotline (1-800-799-7233) offer confidential support, safety planning, and resources. You do not need to be in physical danger to call — emotional abuse is valid.\n\n3. Consider individual therapy. A therapist can help you process what is happening, rebuild your self-esteem, and plan your next steps.\n\n4. Create a safety plan. If you decide to leave, plan carefully — especially if there is a risk of escalation. Save money, gather important documents, and identify where you can go.",
       },
     ],
     expertTips: [
@@ -356,6 +356,18 @@ const article: Article = {
           ["Accountability", "Blaming, deflecting, playing victim", "Owning mistakes, apologising genuinely, changing behaviour"],
           ["Support", "Jealousy of success, undermining confidence", "Celebrating wins, encouraging growth, believing in each other"],
           ["Safety", "Walking on eggshells, fear of reactions", "Feeling calm, relaxed, and safe to be yourself"],
+        ],
+      },
+      {
+        id: "table-toxic-communication",
+        caption: "Toxic communication vs. healthy communication",
+        headers: ["Toxic Communication", "Healthy Communication"],
+        rows: [
+          ["Silent treatment — withdrawing all communication as punishment", "Respectful space — 'I need some time to process, let's talk later'"],
+          ["Gaslighting — denying reality, making you question your perception", "Validation — 'I see your perspective, even if I see it differently'"],
+          ["Blame — 'This is all your fault'", "Accountability — 'I contributed to this problem, let's fix it together'"],
+          ["Criticism — attacking character ('You are so lazy')", "Constructive feedback — addressing behaviour ('I feel frustrated when chores are left undone')"],
+          ["Control — 'You cannot do that' or 'You have to ask me first'", "Respect — 'Do what feels right for you, I trust your judgment'"],
         ],
       },
     ],
@@ -434,7 +446,7 @@ const article: Article = {
       },
     ],
     summary:
-      "Toxic relationships are defined by consistent patterns of control, disrespect, manipulation, and emotional harm. The 30 warning signs in this guide — from walking on eggshells to physical intimidation — can help you recognise whether your relationship falls into this category. Remember that toxicity exists on a spectrum, and even 'mild' toxicity can cause significant harm over time. If you recognise these patterns in your relationship, the most important thing you can do is reach out for support. Talk to a trusted friend, contact a helpline, or start therapy. You do not need to prove the relationship is toxic to leave — if it consistently harms you, that is enough. You deserve a relationship where you feel safe, respected, and free to be yourself. You deserve love that is calm, consistent, and kind. And you deserve the support to find the strength to choose yourself. Help is available, and you are not alone.",
+      "Toxic relationships are defined by consistent patterns of control, disrespect, manipulation, and emotional harm. The 30 warning signs in this guide — from walking on eggshells to physical intimidation — can help you recognise whether your relationship falls into this category. Toxicity exists on a spectrum, and even 'mild' patterns can cause significant harm over time. If you recognise these signs, the most important step is reaching out for support. You do not need to prove the relationship is toxic to leave — if it consistently harms you, that is enough. Safety, respect, and autonomy are not negotiable. Contact a helpline, speak to a therapist, or confide in someone you trust. Help is available, and you are not alone.",
     checklist: [
       { id: "tox-c1", text: "I feel safe being myself in this relationship", checked: false },
       { id: "tox-c2", text: "My boundaries are respected without pushback", checked: false },

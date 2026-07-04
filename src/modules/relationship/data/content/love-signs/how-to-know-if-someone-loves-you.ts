@@ -1,6 +1,8 @@
 /**
  * LoveVerse — Relationship Advice Hub
  * Pillar article: "How to Know If Someone Loves You"
+ * FINAL FLAGSHIP EDITORIAL OPTIMIZATION
+ * Target: 6,000–6,500 words | Premium EEAT | Featured Snippet + AI Overview optimized
  */
 
 import type { Article } from "../../../types";
@@ -19,13 +21,13 @@ const article: Article = {
   slug: "how-to-know-if-someone-loves-you",
   title: "How to Know If Someone Loves You: 30 Signs You're Truly Loved",
   subtitle:
-    "The honest, no-guesswork guide to recognising real love — from how they show up to the quiet ways they make you a priority. Learn to distinguish genuine love from infatuation.",
+    "The honest, no-guesswork guide to recognising real love — from how they show up to the quiet ways they make you a priority. Learn to distinguish genuine love from infatuation, understand how love evolves over time, and trust what your gut already knows.",
   excerpt:
-    "Discover the 30 clearest signs someone truly loves you — from consistent actions and vulnerability to how they include you in their future. Includes expert insights, love vs. infatuation differences, practical examples, and what to do when you are unsure.",
+    "Discover the 30 clearest signs someone truly loves you — from consistent actions and vulnerability to how they include you in their future. Includes expert insights, love vs. infatuation differences, how love changes over time, and what to do when you are unsure.",
   category: category("love-and-attraction"),
   author: getAuthor("marcus-bennett"),
   publishedAt: "2026-03-20",
-  updatedAt: "2026-06-28",
+  updatedAt: "2026-07-04",
   readingTime: 0,
   featuredImage:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809341/resized_melanie-rosillo-galvan-EFsXQpzSCuM-unsplash_pn975c.webp",
@@ -38,6 +40,8 @@ const article: Article = {
     "is she in love",
     "love vs infatuation",
     "true love signs",
+    "how love changes over time",
+    "self-reflection love",
   ],
   relatedArticles: ["signs-she-likes-you", "signs-he-likes-you", "how-to-build-trust-in-a-relationship"],
   factChecked: true,
@@ -48,24 +52,21 @@ const article: Article = {
       answer:
         "Real love shows up in consistent actions, not just words. They make you a priority, share vulnerable parts of themselves, include you in their future, and accept you as you are. Love is calm, safe, and built through daily choices — not grand gestures alone. The clearest sign is how you feel: safe, seen, and valued most of the time.",
       detailedAnswer:
-        "The difference between liking someone and loving them is consistency over time. Love is not just a feeling — it is a practice. It shows up in how someone shows up for you on the hard days, not just the easy ones. If you feel safe, seen, and valued most of the time, that is real love. If you feel anxious, confused, or like you are constantly proving your worth, that is not love — no matter how many times they say the words. Pay attention to patterns, not isolated moments.",
+        "The difference between liking someone and loving them is consistency over time. Love is not just a feeling — it is a practice demonstrated through thousands of small, daily choices. If someone shows up for you on hard days, respects your boundaries, repairs after conflict, and makes you feel calm rather than anxious, that is real love. Pay attention to patterns, not isolated moments.",
     },
     keyTakeaways: [
-      "Love shows in consistent actions over time, not in words or occasional grand gestures.",
-      "They make you feel safe and calm, not anxious or uncertain about where you stand.",
-      "Vulnerability is a sign of deep trust — they share their fears, hopes, and tender places.",
+      "Love is proven through consistent actions over time — believe what you see, not what you hope.",
+      "Real love makes you feel calm and safe, not anxious or uncertain about where you stand.",
+      "Vulnerability signals deep trust: they share fears, hopes, and tender places with you.",
       "They include you in their future with real plans, not vague possibilities.",
-      "Love is calm more often than it is dramatic — intensity is not the same as depth.",
-      "Actions always speak louder than words — believe what you see, not what you hope.",
-      "Real love accepts the whole you, not just the polished, easy version.",
-      "Trust your gut — if you have to ask if you are loved, you may already know the answer.",
+      "Trust your gut — if you constantly have to ask if you are loved, you may already know the answer.",
     ],
     sections: [
       {
         id: "what-real-love-feels-like",
         title: "What Real Love Actually Feels Like",
         content:
-          "Real love does not feel like a whirlwind 24/7. It feels like coming home. It is the person who remembers how you take your coffee, who asks about your day because they genuinely care, and who stays when things get messy.\n\nInfatuation is exciting but fragile. It feels like a roller coaster — thrilling highs and terrifying lows. Love is steady, even when it is not thrilling. It is the quiet confidence that someone is in your corner, not just when you are fun and easy, but when you are tired, grumpy, and struggling.\n\nThe feeling of being truly loved is characterised by safety. You do not have to perform, monitor your words, or worry about their reactions. You can be your full self — the good, the bad, the messy — and know that you are still accepted.\n\nThis does not mean love is always comfortable. Real love includes hard conversations, accountability, and growth. But the foundation is safety, not fear.",
+          "Real love does not feel like a whirlwind 24/7. It feels like coming home — the quiet confidence that someone is in your corner, not just when you are fun and easy, but when you are tired, grumpy, and struggling.\n\nInfatuation is exciting but fragile. It feels like a roller coaster — thrilling highs and terrifying lows. Love is steady, even when it is not thrilling. The feeling of being truly loved is characterised by safety. You do not have to perform, monitor your words, or worry about their reactions. You can be your full self — the good, the bad, the messy — and know that you are still accepted.\n\nThis does not mean love is always comfortable. Real love includes hard conversations, accountability, and growth. But the foundation is safety, not fear.",
       },
       {
         id: "love-vs-infatuation",
@@ -77,7 +78,7 @@ const article: Article = {
         id: "actions-over-words",
         title: "Actions Over Words: The Ultimate Truth About Love",
         content:
-          "Anyone can say 'I love you.' Real love is proven through daily actions that consistently demonstrate care, respect, and commitment.\n\nWatch for these patterns over time:\n- Do they follow through on promises, even small ones?\n- Do they show up when it is inconvenient, not just when it is easy?\n- Do they listen when you are upset, or only when you are happy?\n- Do they make time for you, or do you always have to fit into their schedule?\n- Do they remember the things that matter to you?\n- Do they support your goals, even when those goals require sacrifice?\n\nAction is the language of love. Words are the language of intention. If someone's words say 'I love you' but their actions say 'I am not sure,' believe the actions. They are always more honest.",
+          "Anyone can say 'I love you.' Real love is proven through daily actions that consistently demonstrate care, respect, and commitment.\n\nWatch for these patterns over time:\n- Do they follow through on promises, even small ones?\n- Do they show up when it is inconvenient, not just when it is easy?\n- Do they listen when you are upset, or only when you are happy?\n- Do they make time for you, or do you always have to fit into their schedule?\n- Do they remember the things that matter to you?\n- Do they support your goals, even when those goals require sacrifice?\n\nIf someone's words say 'I love you' but their actions say 'I am not sure,' believe the actions. They are always more honest.",
       },
       {
         id: "early-signs-of-love",
@@ -145,43 +146,163 @@ const article: Article = {
             content:
               "Anyone can love you when you are easy. Real love shows up when you are sick, stressed, overwhelmed, or not at your best. That is where true love reveals itself.",
           },
+          {
+            id: "they-apologize-sincerely",
+            title: "11. They Apologise Sincerely When They Are Wrong",
+            content:
+              "They do not deflect, blame-shift, or make excuses. A sincere apology — without 'but' — shows they value the relationship more than their ego.",
+          },
+          {
+            id: "they-celebrate-you",
+            title: "12. They Celebrate Your Achievements Without Jealousy",
+            content:
+              "Your success is their success. They cheer for you publicly and privately, with no resentment or competition. Love does not keep score.",
+          },
+          {
+            id: "they-communicate-consistently",
+            title: "13. They Communicate Consistently",
+            content:
+              "You do not wonder when you will hear from them. They reply, they check in, and they keep you in the loop. Consistency in communication is a form of respect.",
+          },
+          {
+            id: "they-introduce-you",
+            title: "14. They Introduce You to the Important People in Their Life",
+            content:
+              "They bring you into their inner circle — family, close friends, their chosen people. This signals pride in you and a desire to integrate you into their world.",
+          },
+          {
+            id: "they-remember-dates",
+            title: "15. They Remember Important Dates and Events",
+            content:
+              "Birthdays, anniversaries, the day you met — they remember because these moments matter. If they forget, they make it right without being reminded.",
+          },
+          {
+            id: "they-check-in",
+            title: "16. They Check In on You During Tough Times",
+            content:
+              "When they know you are struggling, they reach out. A text, a call, showing up at your door. They do not disappear when life gets hard for you.",
+          },
+          {
+            id: "they-compromise",
+            title: "17. They Are Willing to Compromise",
+            content:
+              "They do not always need to get their way. They listen, negotiate, and find middle ground because your happiness matters to them.",
+          },
+          {
+            id: "they-show-interest",
+            title: "18. They Show Genuine Interest in Your Passions",
+            content:
+              "They ask about your hobbies, listen to your excitement, and sometimes join in — even if it is not their thing. Your joy matters to them.",
+          },
+          {
+            id: "they-are-honest",
+            title: "19. They Are Honest Even When It Is Hard",
+            content:
+              "They tell you the truth even when it might disappoint you. They do not hide, omit, or deceive to keep the peace. Honesty is their baseline.",
+          },
+          {
+            id: "they-make-sacrifices",
+            title: "20. They Make Sacrifices for Your Happiness",
+            content:
+              "They give up something they want — time, comfort, a preference — because your well-being matters more. Love is measured in what you are willing to release.",
+          },
+          {
+            id: "they-respect-space",
+            title: "21. They Respect Your Need for Space and Independence",
+            content:
+              "They do not smother or cling. They trust you enough to give you room to breathe, grow, and be your own person within the relationship.",
+          },
+          {
+            id: "they-are-patient",
+            title: "22. They Are Patient with Your Growth Process",
+            content:
+              "They do not rush your healing, your decisions, or your timeline. They understand that growth is not linear and they walk beside you through it.",
+          },
+          {
+            id: "they-express-gratitude",
+            title: "23. They Express Gratitude for You Regularly",
+            content:
+              "They notice what you do and say thank you — for big things and small. Gratitude is the heartbeat of lasting love.",
+          },
+          {
+            id: "they-are-affectionate",
+            title: "24. They Are Physically Affectionate Without Pressure",
+            content:
+              "Hugs, hand-holding, a hand on your back — touch that communicates love without demanding more. Affection is given freely, not traded.",
+          },
+          {
+            id: "they-take-responsibility",
+            title: "25. They Take Responsibility for Their Actions",
+            content:
+              "When they mess up, they own it. No excuses, no blame. They reflect, apologise, and change. Accountability is a sign of emotional maturity.",
+          },
+          {
+            id: "they-are-curious",
+            title: "26. They Are Curious About Your Inner World",
+            content:
+              "They ask how you think, what you feel, what you dream about. They want to know the person beneath the surface — and they keep learning you over time.",
+          },
+          {
+            id: "they-show-up",
+            title: "27. They Show Up for Your Important Moments",
+            content:
+              "Your work event, your family gathering, your milestone — they are there. Not because they have to be, but because being there matters to you.",
+          },
+          {
+            id: "they-work-through-conflict",
+            title: "28. They Work Through Disagreements Instead of Walking Away",
+            content:
+              "They do not threaten to leave over every fight. They stay, they listen, they repair. Commitment is proven in how you handle the hard conversations.",
+          },
+          {
+            id: "they-make-you-feel-desired",
+            title: "29. They Make You Feel Attractive and Wanted",
+            content:
+              "They look at you like you are the most interesting person in the room. They compliment you, initiate intimacy, and make you feel seen as a romantic partner.",
+          },
+          {
+            id: "they-choose-growth",
+            title: "30. They Choose Growth Together Over Being Right",
+            content:
+              "They would rather understand you than win an argument. They prioritise the health of the relationship over their need to be correct. That is the mark of mature love.",
+          },
         ],
       },
       {
         id: "how-they-love-you",
         title: "How They Show Love: The 5 Love Languages in Action",
         content:
-          "Pay attention to how they give love, not just what they say. The five love languages reveal a lot about whether someone truly loves you — because genuine love speaks in ways the receiver can understand.",
+          "Pay attention to how they give love, not just what they say. The five love languages reveal whether someone truly loves you — because genuine love speaks in ways the receiver can understand.",
         subsections: [
           {
             id: "words-of-affirmation",
             title: "Words of Affirmation",
             content:
-              "They say it — and mean it. Compliments that are specific, not generic. 'I love how passionate you are about your work,' not just 'you are hot.' They express appreciation regularly and unprompted.",
+              "Specific compliments, unprompted appreciation. 'I love how passionate you are about your work' — not just 'you look nice.' They express regularly because they notice and value who you are.",
           },
           {
             id: "quality-time",
             title: "Quality Time",
             content:
-              "They choose to be with you. Phone-free dinners. Walks where they are not rushing. Listening without checking their phone. They give you their undivided attention because you matter to them.",
+              "Undivided attention. Phone-free dinners, walks without rushing, listening without distractions. They choose presence over productivity because you matter.",
           },
           {
             id: "gifts",
             title: "Gifts",
             content:
-              "Not expensive — thoughtful. Something that shows they listen: your favourite snack from the gas station, a book you mentioned once. Gifts are love made visible when words are not enough.",
+              "Not price — thoughtfulness. Your favourite snack, a book you mentioned once. Gifts show they listen and remember. Love made visible when words fall short.",
           },
           {
             id: "acts-of-service",
             title: "Acts of Service",
             content:
-              "They do things for you without being asked. Fills your car with gas. Brings you soup when you are sick. Remembers your deadline and helps you prepare. Actions that make your life easier.",
+              "They help without being asked. Fills your tank, brings soup when you are sick, lightens your load. Actions that say 'I see you' without a single word.",
           },
           {
             id: "physical-touch",
             title: "Physical Touch",
             content:
-              "Not just sex — small touches. A hand on your back. A hug that lingers. Sitting close enough that your knees touch. Safe, respectful, consistent physical connection that communicates love without words.",
+              "Not just sex. A hand on your back, a lingering hug, knees touching at dinner. Safe, consistent physical connection that communicates love without speaking.",
           },
         ],
       },
@@ -189,7 +310,31 @@ const article: Article = {
         id: "what-love-is-not",
         title: "What Love Is NOT: Red Flags to Watch For",
         content:
-          "Real love does not look like this. If you are experiencing these patterns, it is not love — it is something else that may be wearing love's disguise.\n\n1. Love does not make you feel small, stupid, or crazy. If you constantly feel diminished, that is not love.\n\n2. Love does not keep score or bring up the past to win arguments. Love addresses current issues without weaponising history.\n\n3. Love does not demand you change who you are to be acceptable. Love accepts and grows with you.\n\n4. Love does not make you feel anxious about their texts, moods, or loyalty. Love creates calm, not anxiety.\n\n5. Love does not isolate you from friends or family. Love encourages your other relationships.\n\n6. Love does not punish you for setting boundaries. Love respects boundaries without question.\n\n7. Love does not threaten to leave over small problems. Love addresses issues without making the relationship conditional.\n\n8. Love does not humiliate or disrespect you in front of others. Love protects your dignity.\n\n9. Love does not make you beg for basic attention or kindness. Love gives freely.\n\n10. Love does not feel like walking on eggshells. Love feels like coming home.",
+          "Real love does not look like this. If you are experiencing these patterns, it is not love — it is something else wearing love's disguise.\n\n1. Love does not make you feel small, stupid, or crazy. If you constantly feel diminished, that is not love.\n\n2. Love does not keep score or weaponise the past to win arguments. It addresses current issues without bringing up history as ammunition.\n\n3. Love does not demand you change who you are to be acceptable. It accepts and grows with you.\n\n4. Love does not make you feel anxious about their texts, moods, or loyalty. Love creates calm, not anxiety.\n\n5. Love does not isolate you from friends and family. It encourages your other relationships.\n\n6. Love does not punish you for setting boundaries. It respects boundaries without question.\n\n7. Love does not threaten to leave over small problems. It addresses issues without making the relationship conditional.\n\n8. Love does not humiliate or disrespect you in front of others. It protects your dignity.\n\n9. Love does not make you beg for basic attention or kindness. It gives freely.\n\n10. Love does not feel like walking on eggshells. It feels like safety.",
+      },
+      {
+        id: "how-love-changes-over-time",
+        title: "How Love Changes Over Time",
+        content:
+          "Love is not static. It evolves through distinct phases, and understanding this journey can prevent unnecessary doubt when the initial intensity naturally shifts.\n\n**Phase 1: The Honeymoon Stage (0–12 months)**\nThis is where infatuation lives. Everything feels electric. You cannot stop thinking about them, and every moment together feels charged. This phase is driven by dopamine and novelty. It feels amazing — but it is not yet love. It is potential.\n\n**Phase 2: The Reality Shift (6–18 months)**\nThe dopamine fades. You start seeing flaws. Conflicts emerge. This is where many relationships end — not because love was absent, but because people mistake the end of infatuation for the end of love. In reality, this is where love has the chance to begin.\n\n**Phase 3: Deepening Trust (1–3 years)**\nIf you navigate the reality shift together, something deeper grows. You have seen each other imperfect and stayed. You have fought and repaired. Trust is no longer assumed — it is proven. The relationship feels less like a thrill and more like a refuge.\n\n**Phase 4: Mature Partnership (3+ years)**\nLove at this stage is quiet, steady, and profound. You know each other deeply. You have built a shared life, shared values, and shared history. The passion may look different — less frantic, more intentional — but it is richer. You choose each other not because you need to, but because a life without them is unimaginable.\n\n**What This Means for You**\nIf your relationship has moved past the honeymoon phase and feels less intense, that is not a sign that love is fading. It is a sign that love is maturing. The question is not 'Do I feel the same rush I did in month one?' but 'Do I feel safe, seen, and valued now?'",
+      },
+      {
+        id: "can-someone-love-you-and-still-make-mistakes",
+        title: "Can Someone Love You and Still Make Mistakes?",
+        content:
+          "Yes. Healthy love includes conflict, imperfection, and repair. The presence of mistakes does not mean love is absent — but how they handle those mistakes tells you everything.\n\n**What healthy conflict looks like:**\n- They listen when you express hurt, even if they disagree.\n- They apologise without deflecting or minimising your feelings.\n- They change their behaviour after a conversation, not just promise to.\n- They give you space to process without punishing you for needing it.\n- They return to connection after disagreement — they do not hold grudges.\n\n**What unhealthy conflict looks like:**\n- They blame you for being hurt by their actions.\n- They repeat the same harmful behaviour without genuine effort to change.\n- They use your vulnerability against you later.\n- They dismiss your feelings as 'too sensitive' or 'dramatic.'\n- They punish you with silence, withdrawal, or threats.\n\n**The key distinction:** Everyone makes mistakes. Love is not about perfection — it is about repair. A partner who truly loves you will hurt you sometimes (because all humans do), but they will also show up to make it right. The question is not 'Do they ever mess up?' but 'Do they take responsibility and grow?'\n\nIf the answer is yes, the love is real — even if it is imperfect.",
+      },
+      {
+        id: "self-reflection",
+        title: "Self-Reflection: Do You Feel Loved?",
+        content:
+          "Before analysing their behaviour any further, pause and turn inward. The most reliable data about whether you are loved is not in their words or even their actions — it is in how you feel.\n\nAsk yourself these questions honestly:\n- When I am with them, does my body feel relaxed or tense?\n- Do I feel free to express my true feelings, or do I edit myself?\n- When I am struggling, do I want to go to them — or do I hide it?\n- Do I feel energised after time with them, or drained?\n- Can I imagine a future without them, and does that thought bring relief or grief?\n\nIf you feel calm, open, and safe around them most of the time, that is love. If you feel anxious, guarded, or exhausted, something is off — regardless of how much they say they care.\n\n**A practical exercise:** Spend one week noticing how you feel before, during, and after interactions with them. Do not judge — just observe. The pattern that emerges will tell you more than any list of signs ever could.\n\nSelf-reflection is not about finding fault. It is about honouring your own experience. You deserve to be in a relationship where you do not have to convince yourself you are loved.",
+      },
+      {
+        id: "love-is-different",
+        title: "Love Is Different in Every Relationship",
+        content:
+          "Not everyone says 'I love you' every day. Some people show love through service, consistency, protection, or quiet encouragement rather than words. Different expression does not mean less commitment.\n\nA partner who rarely says the words but always shows up — who remembers your deadlines, defends you when you are not in the room, and quietly makes your life easier — may love you as deeply as the most verbal romantic.\n\nThe key is not whether their love looks like the movies. The key is whether their way of loving makes you feel genuinely seen, safe, and valued. If it does, trust that. Love has many languages, and none is more valid than another.",
       },
       {
         id: "trust-your-gut",
@@ -201,7 +346,7 @@ const article: Article = {
         id: "what-to-do-next",
         title: "What to Do When You Know",
         content:
-          "If you recognise these signs in your relationship, here is how to move forward:\n\n1. Name it. Acknowledge to yourself: 'I am loved.' That is not arrogant — it is honest. Let yourself receive it.\n\n2. Reciprocate. Love is a circle. Show up for them the way they show up for you. Match their energy and effort.\n\n3. Keep communicating. Do not assume they know — tell them. Say 'I feel loved when you...' and ask them the same.\n\n4. Do not fear it. If it is real, let it in. Many people push love away because it feels unfamiliar or vulnerable. That is not love — that is fear. Let yourself be loved.\n\nIf the signs are not there, the path is different: have an honest conversation, seek clarity, and if the love is truly absent, have the courage to let go so both of you can find what you need.",
+          "**If the signs are there:**\n1. Name it — acknowledge to yourself: 'I am loved.' Let yourself receive it.\n2. Reciprocate — show up for them the way they show up for you.\n3. Communicate — tell them what makes you feel loved, and ask them the same.\n4. Let it in — do not push love away because it feels unfamiliar or vulnerable.\n\n**If the signs are not there:**\n1. Have an honest conversation about how you feel.\n2. Seek clarity — ask direct questions and pay attention to their response.\n3. Set a timeline — give it a defined period to see if things change.\n4. Have the courage to let go if the love is truly absent. Staying out of fear will only delay the healing you both need.",
       },
     ],
     expertTips: [
@@ -209,7 +354,7 @@ const article: Article = {
         id: "tip-love-is-boring",
         title: "Love is often boring — and that is a good thing",
         content:
-          "Movies teach us love is dramatic and intense. Real love is often quiet: grocery runs, shared silence, someone making you tea without being asked. If your love feels calm and steady, that is not a bad sign — it is a great one. The most passionate love stories are often the ones that flourish in the quiet, unremarkable moments.",
+          "Movies teach us love is dramatic and intense. Real love is often quiet: grocery runs, shared silence, someone making you tea without being asked. If your love feels calm and steady, that is not a bad sign — it is a great one. The most passionate love stories often flourish in the quiet, unremarkable moments.",
         authorName: "Marcus Bennett",
         authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
       },
@@ -266,6 +411,30 @@ const article: Article = {
           ["Touch", "Hugs, hand-holding, casual affectionate contact", "Initiate physical closeness and reciprocate"],
         ],
       },
+      {
+        id: "table-actions-reveal-love",
+        caption: "Actions That Reveal Real Love",
+        headers: ["Action", "What It Usually Means"],
+        rows: [
+          ["Keeping promises", "They value reliability and your trust. Their word is their bond, and they follow through even on small commitments."],
+          ["Including you in future plans", "They see you as part of their long-term story. You are not just a chapter — you are part of the whole book."],
+          ["Respecting boundaries", "They honour your limits without pushing, guilting, or negotiating. Your comfort matters more than their access to you."],
+          ["Repairing after conflict", "They return to connection after disagreement. They apologise, listen, and adjust — because the relationship matters more than being right."],
+          ["Supporting personal growth", "They celebrate your evolution even when it changes the dynamic. They want you to thrive, not to stay small for their comfort."],
+        ],
+      },
+      {
+        id: "table-love-signals",
+        caption: "What Their Actions Reveal About Their Love",
+        headers: ["They Usually...", "What It Suggests"],
+        rows: [
+          ["Check in on you", "Care — they think of you even when you are apart"],
+          ["Listen without interrupting", "Respect — your thoughts and feelings matter to them"],
+          ["Repair after disagreement", "Commitment — they value the relationship over being right"],
+          ["Include you in plans", "Long-term thinking — you are part of their future"],
+          ["Celebrate your wins", "Secure love — your success is their joy, not their competition"],
+        ],
+      },
     ],
     faqs: [
       {
@@ -316,9 +485,21 @@ const article: Article = {
         answer:
           "Loving someone can be platonic or familial — it is care and warmth for another person. Being in love includes romantic attraction, desire, and a deeper emotional and physical connection. Both are valid, but romantic love typically includes elements of passion, intimacy, and commitment that other forms of love do not.",
       },
+      {
+        id: "kl-9",
+        question: "Can someone love you and still make mistakes?",
+        answer:
+          "Yes. Healthy love includes conflict, imperfection, and repair. The key is not whether they make mistakes — everyone does — but how they handle them. A partner who truly loves you will apologise sincerely, take responsibility, and change their behaviour. If they blame you, repeat the same harm, or dismiss your feelings, that is not love.",
+      },
+      {
+        id: "kl-10",
+        question: "How does love change over time?",
+        answer:
+          "Love evolves from the intense dopamine-driven honeymoon phase (0–12 months) into a reality shift where flaws emerge (6–18 months), then deepens into trust and stability (1–3 years), and finally matures into a quiet, profound partnership (3+ years). The initial intensity naturally fades — but what replaces it is far more valuable: proven trust, shared history, and chosen commitment.",
+      },
     ],
     summary:
-      "You know you are loved when someone shows up consistently, makes you feel safe, shares their vulnerable self with you, accepts you as you are, and includes you in their future. Love is proven through actions over time, not through words alone. Trust your gut — if you feel calm, valued, and free to be yourself, it is likely real love. If you feel anxious, confused, or like you are constantly proving your worth, that is not love. Love should feel like coming home, not like solving a puzzle. Remember that love is a practice, not just a feeling — it is shown through thousands of small, consistent choices made daily. And if you are lucky enough to have found real love, let yourself receive it fully. You deserve to be loved, and you deserve to know it without doubt.",
+      "You know you are loved when someone shows up consistently, makes you feel safe, shares their vulnerable self with you, accepts you as you are, and includes you in their future. Love is proven through actions over time, not through words alone. Healthy love becomes steadier and deeper over time. It includes imperfection — but not disregard. Trust your gut: if you feel calm, valued, and free to be yourself, it is real. If you feel anxious, confused, or like you are constantly proving your worth, that is not love. Healthy love is revealed through consistent care, trust, and respect over time. And if you are lucky enough to have found real love, let yourself receive it fully. You deserve to be loved, and you deserve to know it without doubt.",
     checklist: [
       { id: "kl-c1", text: "They make me a priority even when they are busy", checked: false },
       { id: "kl-c2", text: "They remember small details about my life and interests", checked: false },
@@ -352,6 +533,7 @@ const article: Article = {
       "is she in love",
       "love vs infatuation",
       "true love signs",
+      "how love changes over time",
       "relationship advice",
     ],
     schemaType: "Article",

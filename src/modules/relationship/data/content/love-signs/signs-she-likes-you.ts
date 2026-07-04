@@ -47,14 +47,13 @@ const article: Article = {
       answer:
         "The clearest signs she likes you are consistent, positive attention: she initiates contact, remembers small details about your life, finds reasons to be near you, and shows relaxed, open body language. Interest shows up in what people do — not just what they say — over time. Look for patterns, not isolated moments.",
       detailedAnswer:
-        "Attraction is rarely a single grand gesture. It lives in repeated small choices: a text that asks how your meeting went, a laugh that comes a little too quickly, a willingness to change plans to see you. The strongest signal is not one thing — it is the pattern. When a woman likes you, you will see it in rhythm, not in fireworks. The mistake most people make is looking for one overwhelming sign. Real attraction is usually a growing pattern of small, consistent actions that say: you matter to me.",
+        "Attraction is rarely a single grand gesture. It lives in repeated small choices: a text that asks how your meeting went, a laugh that comes a little too quickly, a willingness to change plans to see you. The strongest signal is the rhythm of consistent, thoughtful actions over several weeks — not one dramatic moment.",
     },
     keyTakeaways: [
-      "Consistency matters more than intensity — look for patterns over several weeks.",
+      "Look for patterns over weeks, not intensity in a single moment — consistency reveals genuine interest.",
       "She will make time for you even when she is busy — priority is a powerful signal.",
-      "Body language and proximity are often more honest than words — watch what she does, not just what she says.",
-      "How she talks about you to others reveals how she feels about you.",
-      "The safest way to know is to observe patterns over several weeks, not jump to conclusions.",
+      "Body language and proximity often reveal attraction more honestly than words.",
+      "How she talks about you to others reflects how she feels about you.",
       "Reciprocate her energy — matched effort builds connection; mismatched effort creates confusion.",
       "If you are unsure, clarity delivered kindly is always better than endless guessing.",
       "Trust your gut — if it feels like she is interested, she probably is.",
@@ -64,13 +63,13 @@ const article: Article = {
         id: "what-attraction-looks-like",
         title: "What Attraction Actually Looks Like",
         content:
-          "Attraction is not a performance. It is a quiet, repeated choice to prioritise someone. When a woman likes you, you will see it in rhythm — not in fireworks.\n\nThe mistake most people make is looking for one overwhelming sign. Real attraction is usually a growing pattern of small, consistent actions that say: you matter to me. It is not about one intense conversation or one lingering look. It is about the accumulation of many small moments that, together, tell a clear story.\n\nUnderstanding what genuine attraction looks like helps you avoid two common traps: mistaking friendliness for romantic interest, and missing real interest because you were looking for something more dramatic. Attraction is often subtle, but it is consistent.",
+          "Attraction is not a performance. It is a quiet, repeated choice to prioritise someone. When a woman likes you, you will see it in rhythm — not in fireworks.\n\nThe mistake most people make is looking for one overwhelming sign. Real attraction is usually a growing pattern of small, consistent actions that say: you matter to me. It is not about one intense conversation or one lingering look. It is the accumulation of many small moments that, together, tell a clear story.\n\nUnderstanding what genuine attraction looks like helps you avoid two common traps: mistaking friendliness for romantic interest, and missing real interest because you were looking for something more dramatic. Attraction is often subtle, but it is consistent.",
       },
       {
         id: "why-reading-signs-is-hard",
         title: "Why Reading Signals Is Difficult",
         content:
-          "Social media, dating apps, and mixed messages have made signals harder to read than ever. Many people have learned to hide attraction behind distance, irony, or busyness. Some are genuinely shy. Others are waiting for clearer signals from you before they show their hand.\n\nBut genuine interest still leaves traces. The key is to stop looking for certainty in a single moment and start reading the story across many interactions. One enthusiastic conversation does not mean she likes you. But a pattern of consistent warmth, inclusion, and attention over several weeks almost certainly does.\n\nAnother challenge is that friendliness and romantic interest can look similar, especially early on. A friendly person may laugh at your jokes, remember details, and ask questions — all signs that could also indicate romantic interest. The difference lies in consistency, intensity, and context.",
+          "Social media, dating apps, and mixed messages have made signals harder to read than ever. Many people have learned to hide attraction behind distance, irony, or busyness. Some are genuinely shy. Others are waiting for clearer signals from you before they show their hand.\n\nA friendly person may laugh at your jokes, remember details, and ask questions — all signs that could also indicate romantic interest. The difference lies in consistency, intensity, and context: interest grows over time and usually includes small, specific efforts that go beyond general kindness. Friendly people are friendly with everyone; interested people treat you differently. The key is to stop looking for certainty in a single moment and start reading the story across many interactions.",
       },
       {
         id: "the-early-signs",
@@ -114,13 +113,13 @@ const article: Article = {
         id: "the-body-language-signs",
         title: "Body Language Signs She Likes You",
         content:
-          "Research in social psychology consistently shows that nonverbal cues often reveal attraction more accurately than words. Look for these reliable signals.",
+          "Research in social psychology consistently shows that nonverbal cues often reveal attraction more accurately than words.",
         subsections: [
           {
             id: "maintains-eye-contact",
             title: "1. Sustained but Soft Eye Contact",
             content:
-              "She holds your gaze a little longer than necessary — and softens her expression while doing it. Avoidance can mean discomfort, but comfortable, warm eye contact signals attraction and interest.",
+              "She holds your gaze a little longer than necessary — and softens her expression while doing it. Comfortable, warm eye contact like this signals attraction and interest.",
           },
           {
             id: "mirrors-your-movements",
@@ -132,19 +131,19 @@ const article: Article = {
             id: "orients-toward-you",
             title: "3. Her Body Points Toward You",
             content:
-              "Even in a crowded room, her feet, torso, and shoulders orient in your direction. We turn toward what interests us. If her body is facing you, her attention is on you.",
+              "Even in a crowded room, her feet, torso, and shoulders orient in your direction. If her body is facing you, her attention is on you.",
           },
           {
             id: "subtle-touching",
             title: "4. Subtle, Light Touching",
             content:
-              "A brush on the arm, a playful nudge, or a hand on your shoulder. These small touches lower barriers and create closeness. They are a way of testing physical connection.",
+              "A brush on the arm, a playful nudge, or a hand on your shoulder. These are a way of testing physical connection and creating closeness.",
           },
           {
             id: "preens-or-adjusts-appearance",
             title: "5. She Preens or Adjusts Her Appearance Around You",
             content:
-              "Fixing her hair, smoothing her clothes, or sitting up a little taller are unconscious courtship signals. She wants to present her best self to you.",
+              "Fixing her hair, smoothing her clothes, or sitting up a little taller are unconscious courtship signals — she wants to present her best self to you.",
           },
         ],
       },
@@ -156,15 +155,15 @@ const article: Article = {
         subsections: [
           {
             id: "long-messages",
-            title: "1. Long, Detailed Messages",
+            title: "1. Long, Thoughtful Messages",
             content:
-              "Short replies can be polite; long, thoughtful messages show investment. If she is writing paragraphs about her day, she wants you to know her. Effort in texting mirrors interest.",
+              "Short replies can be polite; long, detailed messages show investment. If she is writing paragraphs about her day, she wants you to know her. Effort in texting mirrors interest.",
           },
           {
             id: "uses-emojis-and-personality",
             title: "2. Emojis and Personality in Her Texts",
             content:
-              "Emojis, inside jokes, and playful banter show she is not treating you like a stranger. The tone of her texts mirrors the comfort she feels. Personality in text is a sign of investment.",
+              "Emojis, inside jokes, and playful banter show she is not treating you like a stranger. Personality in text is a sign of investment — she feels comfortable being herself with you.",
           },
           {
             id: "asks-follow-up-questions",
@@ -173,16 +172,16 @@ const article: Article = {
               "You mention a work trip; she asks how it went the next day. She is tracking your life because it matters to her. Follow-up questions are one of the clearest signs of genuine interest.",
           },
           {
-            id: "double-texting",
-            title: "4. Double-Texting Is Not Clinginess — It Is Comfort",
+            id: "late-night-and-comfort-texts",
+            title: "4. Late-Night Conversations and Easy Communication",
             content:
-              "Sending two messages in a row means she feels safe enough to overshare a little. That safety is a good sign. It means she is not overthinking her communication with you.",
+              "When she stays up talking to you or sends long voice notes, she is giving you her time and attention when she could be resting. Sending two messages in a row without overthinking means she feels safe enough to be natural with you — both are strong signs of comfort and deeper interest.",
           },
           {
-            id: "late-night-convos",
-            title: "5. Late-Night, Longer Conversations",
+            id: "responds-quickly",
+            title: "5. Quick, Engaged Responses",
             content:
-              "When she stays up talking to you or sends long voice notes, she is giving you something precious: her time and attention when she could be resting. Late-night conversations often signal deeper interest.",
+              "If she responds promptly and engages in the back-and-forth, she is prioritising the conversation. Consistent responsiveness shows she wants to keep the connection alive.",
           },
         ],
       },
@@ -190,7 +189,7 @@ const article: Article = {
         id: "how-she-includes-you",
         title: "How She Includes You in Her Life",
         content:
-          "Inclusion is one of the strongest signals of genuine interest. If she is weaving you into her world, she is not just passing time — she is building something with you.",
+          "Inclusion is one of the strongest signals of genuine interest. If she is weaving you into her world, she is not just passing time — she is building something.",
         subsections: [
           {
             id: "introduces-you-friends",
@@ -222,7 +221,7 @@ const article: Article = {
         id: "deeper-feelings-signs",
         title: "Signs She Is Developing Deeper Feelings",
         content:
-          "These signals suggest she is moving from casual interest to something more meaningful and lasting.",
+          "These signals suggest she is moving from casual interest to something more meaningful.",
         subsections: [
           {
             id: "gets-soft-around-you",
@@ -251,16 +250,34 @@ const article: Article = {
         ],
       },
       {
+        id: "mixed-signals",
+        title: "Mixed Signals: When Her Actions Don't Match Her Words",
+        content:
+          "What happens when she seems interested but her behaviour keeps shifting? Mixed signals may mean she is unsure, conflicted, or not as invested as you hope.\n\n<b>Frequent texting but avoiding plans.</b> Chatting regularly is a positive sign, but if she consistently deflects or cancels when you suggest meeting, her interest may be superficial. Words cost nothing; showing up requires commitment.\n\n<b>Flirting then disappearing.</b> Some people enjoy the validation of romantic attention without wanting a real connection. If she flirts warmly for a few days and then goes quiet for a week, the inconsistency itself is your answer.\n\n<b>Warm in private, distant in public.</b> If she is affectionate one-on-one but avoids you in group settings, she may not be ready to be seen with you — or she is compartmentalising the connection.\n\nWhen the pattern stays chaotic over several weeks, trust what the inconsistency tells you. Genuine interest is consistent across contexts.",
+      },
+      {
+        id: "is-she-waiting-for-you",
+        title: "Is She Waiting for You to Make the First Move?",
+        content:
+          "Sometimes she is interested but holding back. Here is why — and why taking a respectful step forward can create clarity.\n\n<b>Fear of rejection.</b> She may worry that showing her hand too soon could lead to embarrassment. Many women wait for clearer signals before risking vulnerability.\n\n<b>Wanting clearer signals.</b> If your own interest has been ambiguous, she may be mirroring that caution. She might be wondering the same things about you.\n\n<b>Cultural or personal differences in dating styles.</b> Some backgrounds encourage women to let men lead. This is not lack of interest — it is a learned approach to dating.\n\n<b>Why respectful initiative can create clarity.</b> A simple, direct expression — 'I really enjoy spending time with you' — gives her room to respond honestly. Respectful initiative demonstrates confidence without pressure.",
+      },
+      {
+        id: "taking-things-slowly",
+        title: "When She Likes You But Is Taking Things Slowly",
+        content:
+          "Not every interested woman moves at the same pace. Slower progress does not automatically mean low interest. Here is what might be behind the caution.\n\n<b>Healing from past relationships.</b> If she has been hurt before, she may need more time to feel safe. Her caution is about her history, not her feelings for you.\n\n<b>Wanting to build trust first.</b> Some people need a foundation of emotional safety before they open up. This is a sign of emotional maturity, not disinterest.\n\n<b>Different dating pace.</b> She may prefer a slower, more intentional approach to dating. Rushing can feel disrespectful to someone who values gradual connection.\n\n<b>Busy life circumstances.</b> Work, family, or personal commitments may limit how much energy she can invest early on. If she stays in touch and shows up when she can, the interest is still there.\n\nWhen progress is slow but consistent, give it space. The pace of a connection matters less than its direction.",
+      },
+      {
         id: "subtle-vs-obvious",
         title: "Subtle Signs vs. Obvious Signs",
         content:
-          "Not every sign arrives in neon letters. Some of the most reliable signals are quiet.\n\nA woman who likes you might not declare it loudly — but she will show up reliably, remember the things that matter to you, and choose to spend her limited time with you. If you are unsure, give it three to four weeks of observation. Patterns always tell the truth.\n\nThe most obvious signs — direct flirting, physical initiation, verbal declarations — are great when they happen, but their absence does not mean disinterest. Some women are more reserved, especially early on. Look for the quiet consistency beneath the surface.",
+          "Not every sign arrives in neon letters. Some of the most reliable signals are quiet.\n\nA woman who likes you might not declare it loudly — but she will show up reliably, remember the things that matter to you, and choose to spend her limited time with you.\n\nThe most obvious signs — direct flirting, physical initiation, verbal declarations — are great when they happen, but their absence does not mean disinterest. Some women are more reserved, especially early on. Look for the quiet consistency beneath the surface.",
       },
       {
         id: "what-to-do-next",
         title: "What to Do When You Notice the Signs",
         content:
-          "Reading the signs is only half the work. Acting on them with clarity and respect is what moves things forward.\n\nStart by reciprocating. If she is initiating, meet her with equal warmth. If she is sharing, share back. Create space for honest conversation. Matched effort is the foundation of growing connection.\n\nWhen the time feels right — not to pressure her, but to clarify — say something simple and direct: 'I really enjoy spending time with you.' That gives her room to respond honestly without a heavy 'big conversation' moment.\n\nIf you are unsure whether the signs are there, the kindest thing you can do for both of you is to seek clarity. A respectful expression of interest, even if it is not reciprocated, is always better than endless uncertainty.",
+          "Reading the signs is only half the work. Acting on them with clarity and respect is what moves things forward.\n\nStart by reciprocating. If she is initiating, meet her with equal warmth. If she is sharing, share back. Create space for honest conversation. Matched effort is the foundation of growing connection.\n\nWhen the time feels right — not to pressure her, but to clarify — say something simple and direct: 'I really enjoy spending time with you.' That gives her room to respond honestly.\n\nIf you are unsure whether the signs are there, the kindest thing you can do for both of you is to seek clarity. A respectful expression of interest, even if it is not reciprocated, is always better than endless uncertainty.",
       },
     ],
     expertTips: [
@@ -268,31 +285,31 @@ const article: Article = {
         id: "tip-patterns-matter",
         title: "Look for patterns, not moments",
         content:
-          "One enthusiastic conversation does not mean she likes you. But a pattern of consistent warmth, inclusion, and attention over several weeks almost certainly does. Do not get caught up in analysing single interactions. Step back and look at the overall trajectory.",
+          "One enthusiastic conversation does not mean she likes you. But a pattern of consistent warmth, inclusion, and attention over several weeks almost certainly does. Step back and look at the overall trajectory before drawing conclusions.",
         authorName: "Marcus Bennett",
         authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
       },
       {
         id: "tip-respond-in-kind",
-        title: "Respond in kind, not in kind",
+        title: "Match her energy without playing games",
         content:
-          "Reciprocate the level of warmth she shows. If she sends long messages, reply with equal depth. If she makes plans, show up reliably. Mismatched effort is the fastest way to cool attraction. Match her energy without playing games.",
+          "Reciprocate the level of warmth she shows. If she sends long messages, reply with equal depth. If she makes plans, show up reliably. Mismatched effort is the fastest way to cool attraction.",
         authorName: "Marcus Bennett",
         authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
       },
       {
         id: "tip-dont-overthink",
-        title: "Do not overthink — clarity is kind",
+        title: "Clarity is kind — for both of you",
         content:
-          "If you have been seeing signs for several weeks and are still unsure, the kindest thing you can do is seek clarity. A simple, respectful expression of interest is better than weeks of guessing. Rejection is uncomfortable; uncertainty is exhausting.",
+          "If you have been seeing signs for several weeks and are still unsure, seek clarity. A simple, respectful expression of interest is better than weeks of guessing. Rejection is uncomfortable; uncertainty is exhausting.",
         authorName: "Marcus Bennett",
         authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
       },
       {
-        id: "tip-actions-speak",
-        title: "Actions always speak louder than words",
+        id: "tip-trust-actions",
+        title: "Trust what she does over what she says",
         content:
-          "Pay attention to what she does, not just what she says. Words can be polite or friendly. Actions reveal true interest. Does she make time for you? Does she remember what you say? Does she initiate contact? Those are the signals that matter.",
+          "Words can be polite or friendly. Actions reveal true interest. Does she make time for you? Does she remember what you say? Does she initiate contact? Those are the signals that matter most.",
         authorName: "Marcus Bennett",
         authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
       },
@@ -315,13 +332,24 @@ const article: Article = {
           ["Makes future plans with you", "Yes", "Possible"],
         ],
       },
+      {
+        id: "table-strong-vs-weak",
+        caption: "Strong Signals vs Weak Signals",
+        headers: ["Strong Signals of Interest", "Weak Signals of Interest"],
+        rows: [
+          ["Initiates plans and follows through", "Likes social media posts but does not engage further"],
+          ["Introduces you to her close friends", "Gives random compliments without depth"],
+          ["Follows up on things you mentioned", "Sends occasional replies with no momentum"],
+          ["Makes future plans with you", "Engages in brief flirting but nothing more"],
+        ],
+      },
     ],
     faqs: [
       {
         id: "s-faq-1",
         question: "What if she is just a friendly person?",
         answer:
-          "Friendly people can show many of these signs. The difference lies in consistency, intensity, and context: interest grows over time and usually includes small, specific efforts that go beyond general kindness. When in doubt, watch the pattern rather than one moment. Friendly people are friendly with everyone; interested people treat you differently.",
+          "Friendly people are friendly with everyone; interested people treat you differently. Watch for specific efforts — remembering your details, initiating contact, making time — that she does not do for everyone. The pattern, not any single gesture, reveals the difference.",
       },
       {
         id: "s-faq-2",
@@ -363,11 +391,11 @@ const article: Article = {
         id: "s-faq-8",
         question: "What is the most reliable sign she likes me?",
         answer:
-          "The most reliable sign is consistent effort over time. If she makes time for you, initiates contact, remembers details, and includes you in her life — those patterns, sustained over weeks, are the strongest indicators of genuine interest.",
+          "Sustained effort over time. If she makes time for you, initiates contact, remembers details, and includes you in her life — those patterns, repeated over weeks, are the strongest indicators of genuine interest.",
       },
     ],
     summary:
-      "The clearest signs she likes you are consistent small choices: initiating contact, remembering your life, making time for you, and showing relaxed, open body language. Read patterns over weeks, not moments, and respond with equal warmth and clarity. The most reliable sign is not any single gesture but the overall pattern of consistent attention and effort. If you are unsure, give it time and observe. And when you feel ready, seek clarity with kindness — it is always better than wondering. Remember that genuine interest is demonstrated through actions, not just words. Trust what you see over time, trust your gut, and do not be afraid to take a respectful step forward when the signs are there.",
+      "The most reliable signal of genuine interest is not any single gesture — it is the quiet, repeated choice to prioritise someone. She initiates. She remembers. She shows up. She includes you in her world. When you see that pattern, meet it with warmth. When the pattern is unclear, give it time. And when you are ready, speak with honesty and respect. The strongest connections are built not on decoding every signal, but on the courage to move forward when the direction is clear.",
     checklist: [
       { id: "s-c1", text: "She initiates contact regularly, not just responds", checked: false },
       { id: "s-c2", text: "She remembers small details about my life", checked: false },

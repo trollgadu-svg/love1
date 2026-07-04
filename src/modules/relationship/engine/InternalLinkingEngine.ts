@@ -1,4 +1,5 @@
 import { Article, Category } from "@/modules/relationship/types";
+import { loveTools } from "@/data/loveTools";
 
 export interface ArticleLinks {
   related: Article[];
@@ -9,6 +10,7 @@ export interface ArticleLinks {
   differentCategory: Article[];
   previous?: Article;
   next?: Article;
+  relationshipTools?: typeof loveTools;
 }
 
 export interface LinkContext {
@@ -81,6 +83,11 @@ export function getArticleContextLinks(article: Article, allArticles: Article[])
     categories: [],
   });
 
+  // Get relationship tools (red-flag-test, green-flag-test, etc.)
+  const relationshipTools = loveTools.filter((tool) =>
+    ['red-flag-test', 'green-flag-test', 'toxic-relationship-test', 'relationship-compatibility-test'].includes(tool.id)
+  );
+
   return {
     related: links.related,
     popular: links.popular,
@@ -88,6 +95,7 @@ export function getArticleContextLinks(article: Article, allArticles: Article[])
     newest: links.newest,
     previous: links.previous,
     next: links.next,
+    relationshipTools,
   };
 }
 

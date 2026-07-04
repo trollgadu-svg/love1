@@ -56,9 +56,7 @@ const article: Article = {
       "Take responsibility for your part, even when it is hard and uncomfortable.",
       "Repair through consistent action over time, not through words or promises alone.",
       "A fixed relationship can be stronger than before — repair builds skills you did not have.",
-      "Professional help is not a sign of failure; it is a sign of commitment.",
       "Stop destructive patterns before trying to build new ones — you cannot build on broken ground.",
-      "Healing takes time — expect months, not weeks, for meaningful change.",
     ],
     sections: [
       {
@@ -71,13 +69,13 @@ const article: Article = {
         id: "diagnose-first",
         title: "Diagnose Before You Treat: Find the Real Problem",
         content:
-          "Most couples jump to solutions before understanding the problem. 'We should communicate more' is useless if the real issue is unmet needs, different values, or accumulated resentment.\n\nStart with honest diagnosis. Sit down together and answer these five questions:\n\n1. What are we actually fighting about? Separate the surface issue from the deeper pattern. You may be fighting about dishes, but the real issue may be feeling unappreciated or carrying an unequal load.\n\n2. When did this start? Was there a specific event, or has it been building gradually? Understanding the origin helps you address the root rather than the symptoms.\n\n3. What have we already tried? If you have tried talking, fighting, avoiding, and nothing has changed, you need a different approach — not more of the same.\n\n4. What are we both avoiding saying? The most important conversation is often the one you are both avoiding. Name it. The thing you are afraid to say is probably the thing that needs to be said most.\n\n5. Is this a compatibility issue or a skill issue? Compatibility issues are about fundamental values, life goals, or needs that may not align. Skill issues are about communication, conflict resolution, or emotional regulation — skills that can be learned.\n\nReal-life example: Priya and Marcus kept fighting about money. In therapy, they discovered the real issue was not about spending — it was about trust and control. Priya grew up in a home where money was used as a control tool. Marcus grew up in scarcity and felt anxious about any spending. Once they understood the deeper story, they could address the real problem instead of fighting about receipts.",
+          "Most couples jump to solutions before understanding the problem. 'We should communicate more' is useless if the real issue is unmet needs, different values, or accumulated resentment.\n\nStart with honest diagnosis. Sit down together and answer these five questions:\n\n1. What are we actually fighting about? Separate the surface issue from the deeper pattern. You may be fighting about dishes, but the real issue may be feeling unappreciated or carrying an unequal load.\n\n2. When did this start? A specific event or gradual buildup? Trace the origin to address the root, not the symptoms.\n\n3. What have we already tried? If talking, fighting, and avoiding have all failed, you need a new approach — not more of the same.\n\n4. What are we both avoiding saying? The conversation you are both dodging is usually the one that matters most. Name it.\n\n5. Is this a compatibility issue or a skill issue? Compatibility issues are about fundamental values, life goals, or needs that may not align. Skill issues are about communication, conflict resolution, or emotional regulation — skills that can be learned.\n\nReal-life example: Priya and Marcus kept fighting about money. In therapy, they discovered the real issue was not about spending — it was about trust and control. Priya grew up in a home where money was used as a control tool. Marcus grew up in scarcity and felt anxious about any spending. Once they understood the deeper story, they could address the real problem instead of fighting about receipts.",
       },
       {
         id: "have-the-hard-conversation",
         title: "Have the Hard Conversation (Together)",
         content:
-          "You need one honest, structured conversation to lay everything out. This is not about winning or being right — it is about finally telling the truth so you can start healing.\n\nFollow these rules for the conversation:\n\n1. Both people must be willing to listen, not just speak. If you are planning your rebuttal while your partner is talking, you are not ready for this conversation.\n\n2. No interruptions. Each person gets uninterrupted time to share their experience. Use a timer if needed — five minutes each, no cross-talk.\n\n3. Use I-statements, not accusations. 'I feel lonely when we do not talk at dinner' instead of 'You never talk to me.'\n\n4. Name the core issue, not just today's fight. 'I think the real problem is that we have stopped prioritising each other' is more useful than 'You were late again.'\n\n5. Ask questions to understand, not to trap. 'Help me understand why this matters to you' is curiosity. 'Why would you think that?' is an attack.\n\nThis conversation may be painful. That is okay. Pain is part of repair. The goal is not to feel better immediately — it is to finally be honest so you can start fixing what is actually broken.",
+          "You need one structured conversation to lay everything out. This is not about winning — it is about finally telling the truth so you can start healing.\n\nFollow these rules:\n\n1. Both people must be willing to listen, not just speak. If you are planning your rebuttal while your partner is talking, you are not ready.\n\n2. No interruptions. Each person gets uninterrupted time to share their experience. Use a timer if needed — five minutes each, no cross-talk.\n\n3. Use I-statements, not accusations. 'I feel lonely when we do not talk at dinner' instead of 'You never talk to me.'\n\n4. Name the core issue, not just today's fight. 'I think the real problem is that we have stopped prioritising each other' is more useful than 'You were late again.'\n\n5. Ask questions to understand, not to trap. 'Help me understand why this matters to you' is curiosity. 'Why would you think that?' is an attack.\n\nThis conversation may be painful. That is okay. Pain is part of repair. The goal is not to feel better immediately — it is to finally be honest so you can start fixing what is actually broken.",
       },
       {
         id: "take-responsibility",
@@ -95,19 +93,19 @@ const article: Article = {
         id: "rebuild-slowly",
         title: "Rebuild Slowly, Not All at Once",
         content:
-          "You would not run a marathon the day after surgery. Relationship repair is the same — you need to rebuild gradually, starting with small, positive interactions that create a new foundation.\n\nStart with these small rebuilding practices:\n\n- A daily check-in with phones away — 10 minutes of genuine conversation about how you are both doing.\n\n- Small acts of kindness — making coffee, sending a thoughtful text, handling a chore your partner hates.\n\n- Regular 'state of the union' conversations — weekly check-ins where you discuss what is working and what needs attention.\n\n- Shared activities that rebuild positive association — cooking together, walking, watching a show, playing a game.\n\n- Physical affection without expectation — hugs, hand-holding, sitting close without it needing to lead to sex.\n\nThese small deposits build a new foundation over time. Think of it as filling a trust bank account. Every positive interaction is a deposit. Every criticism, dismissal, or broken promise is a withdrawal. You need many more deposits than withdrawals to rebuild a healthy balance.\n\nReal-life example: After months of conflict, David and Sarah committed to one small practice: every evening, they would share one thing they appreciated about each other that day. It felt awkward at first. But after three weeks, they noticed the atmosphere in their home had shifted. The appreciation practice created space for other positive interactions to grow.",
+          "You would not run a marathon the day after surgery. Relationship repair is the same — you need to rebuild gradually, starting with small, positive interactions that create a new foundation.\n\nStart with these small rebuilding practices:\n\n- Daily and weekly check-ins — 10 minutes of genuine conversation with phones away each day, plus a weekly 'state of the union' to discuss what is working and what needs attention.\n\n- Small acts of kindness — making coffee, sending a thoughtful text, handling a chore your partner hates.\n\n- Shared activities that rebuild positive association — cooking together, walking, watching a show, playing a game.\n\n- Physical affection without expectation — hugs, hand-holding, sitting close without it needing to lead to sex.\n\nThese small deposits build a new foundation over time. Think of it as filling a trust bank account. Every positive interaction is a deposit. Every criticism, dismissal, or broken promise is a withdrawal. You need many more deposits than withdrawals to rebuild a healthy balance.\n\nReal-life example: After months of conflict, David and Sarah shared one thing they appreciated about each other every evening. It felt awkward at first, but within three weeks the atmosphere in their home had shifted. The appreciation practice created space for other positive interactions to grow.",
       },
       {
         id: "rebuild-trust",
         title: "Rebuild Trust Through Action, Not Promises",
         content:
-          "Trust is rebuilt by doing what you say you will do — consistently, over months, not days. Words are cheap. Changed behaviour over time is the only currency of trust repair.\n\nIf trust was broken through infidelity, lying, financial deception, or betrayal:\n\n- Full transparency for as long as the hurt partner needs it. Share passwords, location, schedule — proactively, not when asked.\n\n- No secrets. Complete openness about where you are, who you are with, and what you are doing.\n\n- Consistent reliability. Show up when you say you will. Do what you say you will do. Every time.\n\n- Professional help. Individual and couples therapy to process the hurt and address underlying issues.\n\n- Patience. The hurt partner sets the timeline. Do not rush them. Do not ask 'Are we there yet?'\n\nDon't say 'Trust me.' Show them, repeatedly, through consistent action over time. Trust is not restored by one grand gesture — it is restored by a hundred small, reliable moments.",
+          "Trust is rebuilt by doing what you say you will do — consistently, over months, not days. Words are cheap. Changed behaviour over time is the only currency of trust repair.\n\nIf trust was broken through infidelity, lying, financial deception, or betrayal:\n\n- Full transparency for as long as the hurt partner needs it. Share passwords, location, schedule — proactively, not when asked.\n\n- No secrets. Complete openness about where you are, who you are with, and what you are doing.\n\n- Consistent reliability. Show up when you say you will. Do what you say you will do. Every time.\n\n- Professional help. Individual and couples therapy to process the hurt and address underlying issues.\n\n- Patience. The hurt partner sets the timeline. Do not rush them. Do not ask 'Are we there yet?'\n\nDon't say 'Trust me.' Show them, repeatedly, through consistent action. Trust is not restored by a grand gesture — it is restored by a hundred small, reliable moments.",
       },
       {
         id: "let-go-of-the-past",
         title: "Let Go of the Past — or It Will Destroy the Future",
         content:
-          "Once accountability has been taken and amends have been made, you cannot keep bringing up past mistakes to win future fights. This is one of the hardest parts of relationship repair, but it is essential.\n\nIf you are the one who was hurt:\n- Forgive on your timeline, not theirs. Forgiveness cannot be rushed.\n- Forgiveness does not mean forgetting — it means not using the past as a weapon.\n- Be honest about what you still need to feel safe.\n- Give your partner credit for genuine change when they show it.\n\nIf you are the one who caused the hurt:\n- Do not rush their forgiveness. It is earned, not demanded.\n- Keep earning trust even after they start trusting you again.\n- Do not ask 'How long do I have to keep apologising?' — the answer is 'As long as it takes.'\n- Accept that some consequences of your actions may be permanent.\n\nLetting go of the past does not mean pretending it did not happen. It means choosing to build a future that is not controlled by what went wrong before.",
+          "Once accountability has been taken and amends have been made, you cannot keep bringing up past mistakes to win future fights. This is one of the hardest parts of relationship repair, but it is essential.\n\nIf you were hurt:\n- Forgive on your timeline, not theirs. Forgiveness cannot be rushed, and it does not mean forgetting — it means not using the past as a weapon.\n- Be honest about what you still need to feel safe. Give your partner credit for genuine change when they show it.\n\nIf you caused the hurt:\n- Do not rush their forgiveness. Keep earning trust even after they start trusting you again.\n- Do not ask 'How long do I have to keep apologising?' — the answer is 'As long as it takes.'\n- Accept that some consequences of your actions may be permanent.\n\nLetting go of the past does not mean pretending it did not happen. It means choosing to build a future that is not controlled by what went wrong before.",
       },
       {
         id: "create-new-patterns",
@@ -122,6 +120,18 @@ const article: Article = {
           "Even as you repair, you will still have conflicts. The difference is how you handle them. These ground rules keep fights from undoing your progress:\n\n1. No name-calling, sarcasm, or mockery. Contempt destroys connection faster than anything else.\n\n2. No bringing up past mistakes to win the current fight. The past is context, not ammunition.\n\n3. No threats of breakup over solvable problems. This introduces existential fear into a manageable issue.\n\n4. No generalizations: 'You always...' and 'You never...' are almost always wrong and always unhelpful.\n\n5. No phone scrolling or checking devices during the conversation. Give your partner your full attention.\n\n6. No assumptions — ask before accusing. 'What did you mean when you said that?' is better than 'I know what you meant.'\n\n7. No scorekeeping. Stop counting who did what and focus on solving the problem together.\n\n8. No physical intimidation or destruction. If anger escalates to this point, take a break immediately and seek professional help.",
       },
       {
+        id: "after-one-fight",
+        title: "Repairing After One Major Fight",
+        content:
+          "Sometimes a single conflict — a harsh betrayal, an explosive argument, or a moment of profound disrespect — can damage a relationship as deeply as ongoing patterns. The path back is different from general repair because the wound is acute, not cumulative.\n\nFirst, cool off. Do not try to resolve anything when either of you is still flooded with adrenaline. Take at least a few hours — sometimes a full day — before speaking. Agree on when you will return to the conversation.\n\nWhen you do talk, lead with responsibility. Instead of explaining why you reacted that way, start with what you own. 'I hurt you, and I am sorry' is more powerful than any justification.\n\nRepairing emotional safety means showing, not telling, that you are safe to be vulnerable with. Listen without defending. Acknowledge the impact of your actions without minimising it.\n\nReconnect instead of avoiding. The impulse after a major fight is to withdraw — fight it. Reach out. Sit together. A single fight does not define your relationship. How you repair from it does.",
+      },
+      {
+        id: "when-its-healthier-to-let-go",
+        title: "When It Is Healthier to Let Go Than Keep Repairing",
+        content:
+          "Relationship repair is not always the right choice. Some situations require letting go to protect your safety and wellbeing. Ongoing abuse — whether physical, emotional, or verbal — makes repair impossible because the foundation of safety is missing. Coercive control, where one partner dictates the other's choices, movements, or relationships, is not a problem to be fixed within the relationship; it requires intervention and often separation. Repeated manipulation, such as gaslighting or consistent dishonesty, erodes the trust needed for any repair work to take hold. And if your partner refuses to change despite sustained effort, clear conversations, and professional support, you may be trying alone. Repair requires two willing people. One person carrying the weight indefinitely is not commitment — it is self-abandonment.",
+      },
+      {
         id: "when-to-get-help",
         title: "When to Get Professional Help",
         content:
@@ -131,7 +141,7 @@ const article: Article = {
         id: "maintaining-progress",
         title: "Maintaining Progress: How to Keep Your Relationship Healthy Long-Term",
         content:
-          "Fixing a relationship is not a one-time event — it is an ongoing practice. The skills you develop during repair need to be maintained for the long term.\n\nMaintenance practices for a healthy relationship:\n- Continue regular check-ins even when things are going well.\n- Address small issues before they become big problems.\n- Keep expressing appreciation and gratitude regularly.\n- Protect your connection rituals — date nights, quality time, shared activities.\n- Stay curious about each other — people change, and you need to keep learning each other.\n- Seek help early if you feel patterns starting to slip.\n\nThe couples who stay strong long-term are not the ones who never have problems. They are the ones who have built the skills to handle problems together.",
+          "Maintenance practices for a healthy relationship:\n- Continue regular check-ins even when things are going well.\n- Address small issues before they become big problems.\n- Keep expressing appreciation and gratitude regularly.\n- Protect your connection rituals — date nights, quality time, shared activities.\n- Stay curious about each other — people change, and you need to keep learning each other.\n- Seek help early if you feel patterns starting to slip.\n\nThe couples who stay strong long-term are not the ones who never have problems. They are the ones who have built the skills to handle problems together.",
       },
     ],
     expertTips: [
@@ -203,13 +213,25 @@ const article: Article = {
           ["Maintenance", "Regular check-ins and continued effort", "Lifelong practice"],
         ],
       },
+      {
+        id: "table-healthy-vs-unhealthy",
+        caption: "Healthy Relationship Repair vs Unhealthy Repair",
+        headers: ["Healthy Repair", "Unhealthy Repair"],
+        rows: [
+          ["Accountability — owning your part without deflection", "Blame — pointing fingers and justifying your behaviour"],
+          ["Listening — seeking to understand the other's experience", "Defensiveness — explaining why you were right"],
+          ["Consistent behaviour — showing change through daily actions", "Empty promises — saying the right words without follow-through"],
+          ["Patience — respecting the other person's timeline for healing", "Pressure — demanding forgiveness and asking 'Are we there yet?'"],
+          ["Teamwork — we versus the problem", "Scorekeeping — tallying who did what and who owes whom"],
+        ],
+      },
     ],
     faqs: [
       {
         id: "fr-1",
         question: "How long does it take to fix a relationship?",
         answer:
-          "There is no set timeline, but initial repair typically takes weeks to months, while deep healing takes 6-12 months. The key is forward momentum — if you are both putting in work and seeing small improvements, you are on track. Be patient with the process and celebrate small wins along the way.",
+          "There is no set timeline, but initial repair typically takes weeks to months, while deep healing takes 6-12 months. The key is forward momentum — if you are both putting in work and seeing small improvements, you are on track.",
       },
       {
         id: "fr-2",
@@ -221,7 +243,7 @@ const article: Article = {
         id: "fr-3",
         question: "Can you fix a relationship after cheating?",
         answer:
-          "Yes, but it requires genuine remorse, full transparency, rebuilding trust through consistent action, and often professional help. The person who was betrayed sets the timeline. It is possible but takes years, not weeks. Many couples successfully rebuild after infidelity, but both partners must be fully committed to the process.",
+          "Yes, but it requires genuine remorse, full transparency, and rebuilding trust through consistent action over years, not weeks. The person who was betrayed sets the timeline. Professional help is almost always necessary. Many couples successfully rebuild after infidelity, but both partners must be fully committed.",
       },
       {
         id: "fr-4",
@@ -239,7 +261,7 @@ const article: Article = {
         id: "fr-6",
         question: "How do we know if we are making progress?",
         answer:
-          "Signs of progress include: conflicts are less frequent and less intense, you repair faster after disagreements, you feel more hopeful about the future, you are having more positive interactions than negative ones, and you can talk about difficult topics without everything escalating. If you are not sure, ask your partner how they feel the repair is going.",
+          "Signs of progress include: conflicts are less frequent and less intense, you repair faster after disagreements, you feel more hopeful about the future, you are having more positive interactions than negative ones, and you can talk about difficult topics without everything escalating.",
       },
       {
         id: "fr-7",
@@ -251,11 +273,11 @@ const article: Article = {
         id: "fr-8",
         question: "Can a relationship be fixed if only one person changes?",
         answer:
-          "Sometimes. When one person changes their behaviour, it can shift the entire dynamic. But lasting repair usually requires both partners to be engaged. If you are the only one doing the work, you may improve the relationship temporarily, but you will likely burn out. Both people need to be invested for sustainable change.",
+          "Sometimes. When one person changes their behaviour, it can shift the entire dynamic. But lasting repair usually requires both partners to be engaged. If you are the only one doing the work, you may improve the relationship temporarily, but you will likely burn out.",
       },
     ],
     summary:
-      "Fixing a relationship requires both people wanting to change, honest diagnosis of the real problem, accountability without blame, and consistent action over time. Stop destructive patterns first, then rebuild trust through reliable behaviour, and finally create new, positive patterns together. The process takes time — months, not weeks — and professional support significantly increases the chances of success. A fixed relationship is not one that never had problems; it is one that learned from its problems and became stronger because of them. If you are both willing to do the work, healing is possible. And if you have tried everything and nothing has changed, it is okay to let go. Sometimes the most loving choice is to release each other with grace.",
+      "Fixing a relationship requires mutual commitment, honest diagnosis of the real problem, and accountability without blame. Stop destructive patterns first, then rebuild trust through consistent behaviour over time, and finally create new, positive patterns together. The process takes months, not weeks, and professional support significantly improves the chances of success. A fixed relationship is not one that never had problems — it is one that learned from them and became stronger. If you are both willing to do the work, healing is possible. And if you have tried everything and nothing has changed, it is okay to let go with grace.",
     checklist: [
       { id: "fr-c1", text: "Both of us genuinely want to fix this relationship", checked: false },
       { id: "fr-c2", text: "We have named the real problem, not just the surface symptoms", checked: false },

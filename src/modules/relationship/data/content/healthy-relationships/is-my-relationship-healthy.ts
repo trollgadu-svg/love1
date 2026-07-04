@@ -109,13 +109,13 @@ const article: Article = {
         id: "trust",
         title: "Trust: The Bedrock of a Healthy Relationship",
         content:
-          "Trust is the foundation upon which everything else is built. Without trust, there can be no genuine intimacy, safety, or connection.\n\nTrust in a healthy relationship means:\n- You believe your partner has your best interests at heart.\n- You trust their word — they do what they say they will do.\n- You feel secure in the relationship, not constantly worried about betrayal.\n- You do not feel the need to monitor, check, or verify.\n- You can be vulnerable because you trust they will handle your vulnerability with care.\n- You trust them with your secrets, fears, and weaknesses.\n\nTrust is built through:\n- Consistency over time — small, reliable actions accumulate.\n- Honesty, even when it is uncomfortable.\n- Keeping promises and following through.\n- Being transparent about your life, feelings, and choices.\n- Showing up when it matters.\n- Repairing trust when it is broken through accountability and changed behavior.\n\nIf trust is damaged, it can be rebuilt — but it requires consistent effort over time from the person who broke it, and patience from the person who was hurt.",
+          "Trust is the foundation upon which everything else is built. Without trust, there can be no genuine intimacy, safety, or connection.\n\nTrust in a healthy relationship means:\n- You believe your partner has your best interests at heart.\n- You trust their word — they do what they say they will do.\n- You feel secure in the relationship, not constantly worried about betrayal.\n- You do not feel the need to monitor, check, or verify.\n- You can be vulnerable because you trust they will handle your vulnerability with care.\n- You trust them with your secrets, fears, and weaknesses.\n\nTrust is built through:\n- Consistency over time — small, reliable actions accumulate.\n- Honesty, even when it is uncomfortable.\n- Following through on commitments and showing up when it matters.\n- Being transparent about your life, feelings, and choices.\n- Repairing trust when it is broken through accountability and changed behavior.\n\nIf trust is damaged, it can be rebuilt — but it requires consistent effort over time from the person who broke it, and patience from the person who was hurt.",
       },
       {
         id: "respect",
         title: "Respect: How You Treat Each Other Matters",
         content:
-          "Respect is the active practice of valuing your partner as a whole person — their feelings, opinions, boundaries, and autonomy.\n\nRespect in a healthy relationship means:\n- You value their opinions even when you disagree.\n- You honor their boundaries without pushing or guilting.\n- You speak to them with kindness, even during conflict.\n- You consider their needs and feelings in your decisions.\n- You do not mock, belittle, or dismiss their concerns.\n- You respect their time, energy, and autonomy.\n- You respect their relationships with friends and family.\n- You respect their need for alone time and independence.\n\nDisrespect looks like:\n- Interrupting, talking over, or dismissing.\n- Name-calling, insults, or put-downs.\n- Ignoring or violating boundaries.\n- Making decisions that affect both of you without consultation.\n- Treating their time as less valuable than yours.\n- Dismissing their feelings as 'overreacting' or 'too sensitive.'\n\nRespect is non-negotiable in a healthy relationship. If respect is consistently absent, the relationship cannot be healthy.",
+          "Respect is the active practice of valuing your partner as a whole person — their feelings, opinions, boundaries, and autonomy.\n\nRespect in a healthy relationship means:\n- You value their opinions even when you disagree.\n- You honor their boundaries without pushing or guilting.\n- You speak to them with kindness, even during conflict.\n- You consider their needs and feelings in your decisions.\n- You do not mock, belittle, or dismiss their concerns.\n- You respect their time, energy, autonomy, and relationships.\n\nDisrespect looks like:\n- Interrupting, talking over, or dismissing.\n- Name-calling, insults, or put-downs.\n- Ignoring or violating boundaries.\n- Making decisions that affect both of you without consultation.\n- Treating their time as less valuable than yours.\n- Dismissing their feelings as 'overreacting' or 'too sensitive.'\n\nRespect is non-negotiable in a healthy relationship. If respect is consistently absent, the relationship cannot be healthy.",
       },
       {
         id: "boundaries",
@@ -141,11 +141,23 @@ const article: Article = {
         content:
           "A healthy relationship supports both individual growth and shared growth. You do not have to choose between being your own person and being a partner — a healthy relationship allows both.\n\nIndividual growth in a healthy relationship:\n- You pursue your own goals, career, hobbies, and interests.\n- You maintain friendships and relationships outside the partnership.\n- You continue to develop as a person.\n- Your partner encourages your growth, even when it is inconvenient.\n- You have time and space for self-reflection and self-care.\n\nShared growth in a healthy relationship:\n- You build shared goals and dreams together.\n- You create traditions and rituals that belong to you as a couple.\n- You learn and grow together — through books, courses, therapy, or experiences.\n- You navigate life transitions as a team.\n- You evolve together, adapting to each other's changes over time.\n\nA healthy relationship is not two people who stay the same — it is two people who grow together, supporting each other's evolution while building a shared life.",
       },
-      {
+{
         id: "daily-habits",
         title: "Daily Habits of Healthy Couples",
         content:
-          "Relationship health is built through daily habits, not grand gestures. These small, consistent practices create a strong foundation.\n\nMorning connection: A hug, a kind word, or a shared moment before starting the day.\n\nCheck-ins: A brief conversation about how you are both doing — not just logistics, but feelings.\n\nAppreciation: Noticing and expressing gratitude for the small things your partner does.\n\nQuality time: Undistracted time together, even if it is just 20 minutes.\n\nPhysical affection: Hugs, kisses, hand-holding, and touch that is not always about sex.\n\nKindness: Small acts of consideration — making coffee, sending a thoughtful text, handling a chore.\n\nRepair: Addressing small hurts before they become big resentments.\n\nGratitude: Ending the day by sharing something you appreciated about each other.\n\nThese habits take minutes but create a relationship culture of connection, appreciation, and care.",
+          "Relationship health is built through daily micro-moments of connection. These evidence-based practices create lasting bond strength:\n\nMorning connection (2 minutes): A genuine hug or kind word before the day begins.\n\nDaily check-in (10 minutes): Brief conversation about feelings — not just logistics.\n\nAppreciation (1 minute): Acknowledge one small thing your partner did today.\n\nUndistracted quality time (20 minutes): Phones down, full presence, shared activity.\n\nPhysical affection (5 minutes): Hugs, holding hands, or non-sexual touch.\n\nSmall kindness: One considerate act — coffee, chore, or thoughtful text.\n\nRepair before resentment: Address small hurts within 24 hours.\n\nEvening gratitude (2 minutes): Share one thing you appreciated about each other.\n\nGottman's research shows that couples averaging 5 positive interactions for every 1 negative interaction maintain relationship stability. These habits create that positive foundation.",
+      },
+      {
+        id: "relationship-health-changes-over-time",
+        title: "Relationship Health Changes Over Time",
+        content:
+          "Relationship health is not a fixed score — it shifts across life stages. Some months feel stronger; some feel harder. Temporary struggles do not equal an unhealthy relationship. Patterns matter more than isolated bad days.\n\nHealthy relationships naturally evolve through different life stages, each with unique challenges and opportunities. What looks healthy in dating differs from marriage or parenting.\n\nDating phase (0-2 years):\n- Health focus: Building trust, testing compatibility, establishing boundaries.\n- Key marker: Excitement and curiosity outweigh anxiety and control.\n- Common challenge: Managing expectations vs. reality as infatuation fades.\n\nSerious relationship (2-5 years):\n- Health focus: Integrating lives, addressing core values alignment, building shared identity.\n- Key marker: Comfort being yourselves while maintaining spark and growth.\n- Common challenge: Balancing independence with increasing interdependence.\n\nMarriage/commitment phase (5+ years):\n- Health focus: Sustaining intimacy, managing external stress, creating shared purpose.\n- Key marker: Partnership feels stronger than individual sum.\n- Common challenge: Preventing stagnation while honoring commitments.\n\nParenting stage (when applicable):\n- Health focus: Team parenting, maintaining couple connection, modeling healthy dynamics.\n- Key marker: Still seeing each other as partners, not just co-parents.\n- Common challenge: Time scarcity and sleep deprivation affecting connection.\n\nMajor transitions:\n- Career changes: Requires renegotiation of roles and expectations.\n- Health issues: Tests compassion, patience, and adaptability.\n- Loss/grief: Demands emotional presence and mutual support.\n- Financial stress: Reveals coping patterns and values alignment.\n\nHealthy relationships adapt their definition of health across phases — security vs. novelty, predictability vs. spontaneity, stability vs. growth. The constant is mutual respect and intentional effort.",
+      },
+      {
+        id: "when-to-seek-professional-help",
+        title: "When to Seek Professional Help",
+        content:
+          "Professional support is not just for crisis — early intervention prevents deterioration and accelerates growth. Consider counseling when:\n\nEarly support (prevention):\n- Communication feels stuck or repetitive despite effort.\n- You want structured guidance for navigating transitions.\n- Both partners value expert input on recurring disagreements.\n- You seek preventive maintenance like couples check-ups.\n\nCouples therapy benefits:\n- Provides neutral territory for difficult conversations.\n- Introduces evidence-based communication tools.\n- Identifies blind spots each partner cannot see alone.\n- Strengthens connection before problems deepen.\n\nWarning signs requiring support:\n- Same conflict repeats without resolution.\n- Trust broken and repair stalled.\n- Emotional disconnection persists.\n- Contempt or criticism dominates interactions.\n- One or both partners feel hopeless.\n\nProfessional types:\n- Pre-marital counseling: Before commitment for foundation building.\n- Couples therapy: For relationship challenges (Gottman Method, EFT).\n- Individual therapy: For personal patterns affecting relationships.\n- Sex therapy: For intimacy concerns.\n\nThe strongest couples seek help proactively — not because they are broken, but because they value growth.",
       },
       {
         id: "common-mistakes",
@@ -242,6 +254,23 @@ const article: Article = {
           ["Evening gratitude", "2 minutes", "Ends day on positive note"],
         ],
       },
+      {
+        id: "table-healthy-vs-perfect",
+        caption: "Healthy relationship vs. perfect relationship comparison",
+        headers: ["Aspect", "Healthy Relationship", "Perfect Relationship (Myth)"],
+        rows: [
+          ["Conflict", "Arguments happen, resolved constructively", "No disagreements ever"],
+          ["Growth", "Partners change and adapt together", "People stay static and unchanging"],
+          ["Expectations", "Realistic, flexible", "Unrealistic, rigid"],
+          ["Communication", "Sometimes difficult but honest", "Effortless and always smooth"],
+          ["Intimacy", "Deepens over time with effort", "Instant and constant"],
+          ["Boundaries", "Respected and negotiated", "Never needed, no individuality"],
+          ["Effort", "Constant maintenance and repair", "Requires none, falls into place"],
+          ["Time together", "Balanced with individual needs", "Always together, no independence"],
+          ["Sex", "Varies in frequency and quality", "Perfect and constant"],
+          ["Trust", "Built and rebuilt through actions", "Assumed without work"],
+        ],
+      },
     ],
     faqs: [
       {
@@ -328,45 +357,9 @@ const article: Article = {
         answer:
           "Financial issues are one of the most common sources of relationship stress. Healthy couples communicate openly about money, have shared financial goals, respect each other's spending habits, and work as a team on financial decisions. Financial transparency and teamwork are signs of a healthy relationship.",
       },
-      {
-        id: "rh-faq-15",
-        question: "What if we have different love languages?",
-        answer:
-          "Different love languages are normal and can be managed with awareness and effort. The key is that both people learn to express love in the way their partner receives it best, not just in their own preferred style. This requires communication, flexibility, and intentionality.",
-      },
-      {
-        id: "rh-faq-16",
-        question: "How do I know if I am staying for the wrong reasons?",
-        answer:
-          "You may be staying for the wrong reasons if: you are afraid of being alone, you feel obligated or guilty, you have invested so much time that you feel you cannot leave, you are hoping things will change without evidence, or you are staying for the children or other external reasons. A healthy relationship is a choice, not an obligation.",
-      },
-      {
-        id: "rh-faq-17",
-        question: "Can a relationship be too independent?",
-        answer:
-          "Yes. While independence is healthy, too much independence can lead to emotional distance and a lack of connection. A healthy relationship balances independence with interdependence — you maintain your own life while also building a shared life together. If you feel more like roommates than partners, the balance may be off.",
-      },
-      {
-        id: "rh-faq-18",
-        question: "How do life transitions affect relationship health?",
-        answer:
-          "Major life transitions — moving, career changes, having children, health issues, loss — can strain even the healthiest relationships. The key is how you navigate them together. Healthy couples communicate openly during transitions, support each other through the stress, and make time for connection even when life is chaotic.",
-      },
-      {
-        id: "rh-faq-19",
-        question: "What is the difference between a healthy relationship and a perfect one?",
-        answer:
-          "A perfect relationship does not exist. A healthy relationship has problems, disagreements, and difficult periods — but the people in it handle these challenges with respect, care, and teamwork. Perfection is not the goal. Health, resilience, and mutual growth are.",
-      },
-      {
-        id: "rh-faq-20",
-        question: "When should I seek professional help for my relationship?",
-        answer:
-          "Seek help when: you have the same fight repeatedly with no resolution, communication has broken down, trust has been broken, you feel emotionally disconnected, you are considering separation, the relationship is affecting your mental health, or you have tried to improve things on your own and nothing has changed. Early intervention is more effective than crisis intervention.",
-      },
     ],
     summary:
-      "A healthy relationship is built on mutual respect, trust, honest communication, emotional safety, and shared growth. It is not about perfection — every relationship has challenges — but about how you handle those challenges together. The most reliable measure of relationship health is how you feel most of the time: safe, respected, valued, and free to be yourself. Use the signs, warning flags, and self-assessment in this guide to evaluate where your relationship stands. If you identify areas that need improvement, know that relationship health can be strengthened when both partners are willing to do the work. And if you recognize significant warning signs, trust your instincts and seek support. Your relationship should add to your life, not diminish it.",
+      "Healthy relationships are built through trust, respect, communication, and consistent daily effort. Use this guide to identify strengths, work on weaker areas, and remember that relationship health is not about perfection — it is about growing together over time.\n\nKey insight: Health emerges from how you handle normal relationship challenges, not from their absence. The stages section shows how priorities shift from dating trust-building to marriage sustainability to parenting teamwork. Professional support accelerates growth when used early, not just during crisis.\n\nYour next step: Complete the self-assessment, identify 2-3 improvement areas, implement daily habits for 30 days, then reassess. Small consistent changes compound into lasting relationship transformation.",
     checklist: [
       { id: "rh-c1", text: "I feel safe being my authentic self with my partner", checked: false },
       { id: "rh-c2", text: "We communicate openly about both good and difficult topics", checked: false },

@@ -25,8 +25,8 @@ const article: Article = {
   category: category("relationship-health"),
   author: getAuthor("dr-elena-rivera"),
   publishedAt: "2026-07-01",
-  updatedAt: "2026-07-01",
-  readingTime: 0,
+  updatedAt: "2026-07-05",
+  readingTime: 28,
   featuredImage:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782841110/resized_pexels-sahinsezerdincer-5751708_xv0hlk.webp",
   images: [],
@@ -54,7 +54,7 @@ const article: Article = {
       answer:
         "A healthy relationship is built on mutual respect, trust, honest communication, emotional safety, and shared values. Both partners feel seen, heard, and valued. Conflict is handled constructively. Boundaries are respected. Individual growth is encouraged alongside shared growth. And both people consistently choose each other — not out of obligation, but out of genuine love and commitment.",
       detailedAnswer:
-        "A healthy relationship is not one without problems — it is one where problems are handled with care, respect, and teamwork. The key indicators of relationship health span multiple dimensions: communication is open and honest, trust is built through consistent reliability, respect is maintained even during conflict, emotional and physical intimacy are nurtured, boundaries are honoured, personal growth is supported, shared values provide alignment, and both partners feel safe being their authentic selves. No relationship excels in all areas all the time — health is about the overall pattern, not perfection. Use the 40 signs in this checklist to evaluate where your relationship is thriving and where there is room for growth.",
+        "A healthy relationship is not one without problems — it is one where problems are handled with care, respect, and teamwork. The key indicators span multiple dimensions: communication is open and honest, trust is built through consistent reliability, respect is maintained even during conflict, emotional and physical intimacy are nurtured, boundaries are honoured, personal growth is supported, shared values provide alignment, and each partner feels safe being their authentic self. No relationship excels in all areas all the time — health is about the overall pattern, not perfection. Use the 40 signs in this checklist to evaluate where your relationship is thriving and where there is room for growth.",
     },
     keyTakeaways: [
       "A healthy relationship is defined by how you handle challenges, not by the absence of problems.",
@@ -76,55 +76,67 @@ const article: Article = {
         id: "communication",
         title: "Communication: The Foundation of Relationship Health",
         content:
-          "Healthy communication is the single most important indicator of relationship wellbeing. Without it, every other area suffers.\n\nSigns of healthy communication:\n- You can talk about difficult topics without fear of retaliation\n- You listen to understand, not just to respond\n- You use 'I feel' statements instead of blame\n- You address issues early, before they become big problems\n- You can disagree respectfully without personal attacks\n- You apologise sincerely when you hurt each other\n- You feel heard and understood most of the time\n- You can discuss finances, family, intimacy, and future plans openly\n\nIf communication in your relationship consistently feels safe, open, and productive, that is a strong sign of health. If you find yourselves avoiding important conversations or feeling unheard, that is an area to work on.",
+          "Healthy communication is the single most important indicator of relationship wellbeing. Without it, every other area suffers.\n\nSigns of healthy communication:\n- You can talk about difficult topics without fear of retaliation\n- You listen to understand, not just to respond\n- You use 'I feel' statements instead of blame\n- You address issues early, before they become big problems\n- You can disagree respectfully without personal attacks\n- You apologise sincerely when you hurt each other\n- You feel heard and understood most of the time\n- You can discuss finances, family, intimacy, and future plans openly\n\nTakeaway: If communication in your relationship consistently feels safe, open, and productive, that is a strong sign of health. If you find yourselves avoiding important conversations or feeling unheard, that is the first area to prioritise.",
       },
       {
         id: "trust",
         title: "Trust: The Bedrock of Connection",
         content:
-          "Trust is not just about fidelity — it is about feeling safe, secure, and confident in your partner's reliability and integrity.\n\nSigns of healthy trust:\n- You trust your partner's word — they do what they say they will do\n- You feel secure, not anxious, about the relationship\n- You do not feel the need to check their phone or whereabouts constantly\n- You believe in their good intentions, even during disagreements\n- They are transparent about their life, feelings, and challenges\n- You can rely on them to show up when they say they will\n- Trust has been built through consistent actions over time\n- When trust is broken, both partners work to rebuild it\n\nTrust is built through thousands of small, consistent actions. If you feel secure and can count on your partner, your relationship has a strong foundation.",
+          "Trust is not just about fidelity — it is about feeling safe, secure, and confident in your partner's integrity.\n\nSigns of healthy trust:\n- You trust your partner's word — they do what they say they will do\n- You feel secure, not anxious, about the relationship\n- You do not feel the need to check their phone or whereabouts constantly\n- You believe in their good intentions, even during disagreements\n- They are transparent about their life, feelings, and challenges\n- You can rely on them to show up when they say they will\n- Trust has been built through consistent actions over time\n- When trust is broken, both partners work to rebuild it\n\nTakeaway: If you feel secure and trust each other's word, your relationship has a strong foundation. When trust is damaged, recovery requires time, transparency, and renewed consistency.",
       },
       {
         id: "respect",
         title: "Respect: The Non-Negotiable",
         content:
-          "Respect means valuing your partner as a whole person — their opinions, boundaries, dreams, and autonomy.\n\nSigns of healthy respect:\n- You value each other's opinions even when you disagree\n- You honour each other's boundaries without pushing back\n- You speak to each other kindly, especially during conflict\n- You do not belittle, mock, or dismiss each other's feelings\n- You support each other's goals and dreams\n- You treat each other as equals\n- You respect each other's need for space and independence\n- You never use contempt, sarcasm, or name-calling\n\nRespect is tested most during conflict. If you can disagree without disrespect, your relationship has a crucial foundation of health.",
+          "Respect means valuing your partner as a whole person — their opinions, boundaries, dreams, and autonomy.\n\nSigns of healthy respect:\n- You value each other's opinions even when you disagree\n- You honour each other's boundaries without pushing back\n- You speak to each other kindly, especially during conflict\n- You do not belittle, mock, or dismiss each other's feelings\n- You support each other's goals and dreams\n- You treat each other as equals\n- You respect each other's need for space and independence\n- You never use contempt, sarcasm, or name-calling\n\nTakeaway: Respect is tested most during conflict. If you can disagree without disrespect, your relationship has a crucial foundation of health.",
       },
       {
         id: "emotional-intimacy",
         title: "Emotional Intimacy: Feeling Seen and Known",
         content:
-          "Emotional intimacy is the feeling of being deeply known and accepted by your partner. It is the foundation for all other forms of intimacy.\n\nSigns of healthy emotional intimacy:\n- You can be vulnerable without fear of judgment\n- You share your fears, insecurities, and dreams openly\n- Your partner knows the real you — not just the curated version\n- You feel emotionally safe to express your true feelings\n- You check in with each other about how you are really doing\n- You celebrate each other's emotional victories and support through struggles\n- You can cry in front of each other without feeling weak\n- Emotional connection is prioritised, not neglected\n\nEmotional intimacy requires vulnerability, and vulnerability requires safety. If you feel safe being your full self with your partner, your emotional intimacy is strong.",
+          "Emotional intimacy is the feeling of being deeply known and accepted by your partner. It is the foundation for all other forms of intimacy.\n\nSigns of healthy emotional intimacy:\n- You can be vulnerable without fear of judgment\n- You share your fears, insecurities, and dreams openly\n- Your partner knows the real you — not just the curated version\n- You feel emotionally safe to express your true feelings\n- You check in with each other about how you are really doing\n- You celebrate each other's emotional victories and support through struggles\n- You can cry in front of each other without feeling weak\n- Emotional connection is prioritised, not neglected\n\nTakeaway: If you feel safe being your full self with your partner, your emotional intimacy is strong. That safety is the ground all other intimacy grows from.",
       },
       {
         id: "boundaries",
         title: "Boundaries: Protecting Individuality Within Partnership",
         content:
-          "Healthy boundaries are essential for relationship health. They protect each person's autonomy while maintaining closeness.\n\nSigns of healthy boundaries:\n- You can say no without guilt or fear\n- Your partner respects your need for alone time\n- You maintain individual friendships and interests\n- You do not feel responsible for your partner's emotions\n- You can disagree without feeling threatened\n- Your partner respects your digital privacy\n- You communicate your limits clearly and kindly\n- Boundaries are seen as healthy, not as rejection\n\nBoundaries are not walls — they are guidelines that help both partners feel safe and respected. If boundaries are honoured, the relationship can thrive.",
+          "Healthy boundaries are essential for relationship health. They protect each person's autonomy while maintaining closeness.\n\nSigns of healthy boundaries:\n- You can say no without guilt or fear\n- Your partner respects your need for alone time\n- You maintain individual friendships and interests\n- You do not feel responsible for your partner's emotions\n- You can disagree without feeling threatened\n- Your partner respects your digital privacy\n- You communicate your limits clearly and kindly\n- Boundaries are seen as healthy, not as rejection\n\nTakeaway: Boundaries are not walls — they are guidelines that help each partner feel safe and respected. If boundaries are honoured, the relationship can thrive.",
       },
       {
         id: "conflict-resolution",
         title: "Conflict Resolution: Turning Disagreements into Growth",
         content:
-          "Every relationship has conflict. The difference between healthy and unhealthy relationships is not the presence of conflict — it is how conflict is handled.\n\nSigns of healthy conflict resolution:\n- You address issues early, before resentment builds\n- You fight fair — no name-calling, blame, or contempt\n- You listen to understand, not to win\n- You apologise genuinely when you are wrong\n- You repair quickly after conflict\n- You focus on the issue, not attacking each other\n- You take breaks when emotions are too high\n- Conflicts lead to greater understanding, not greater distance\n\nHealthy couples do not avoid conflict — they navigate it with respect and use it as an opportunity to deepen their understanding of each other.",
+          "Every relationship has conflict. The difference between healthy and unhealthy relationships is not the presence of conflict — it is how conflict is handled.\n\nSigns of healthy conflict resolution:\n- You address issues early, before resentment builds\n- You fight fair — no name-calling, blame, or contempt\n- You listen to understand, not to win\n- You apologise genuinely when you are wrong\n- You repair quickly after conflict\n- You focus on the issue, not attacking each other\n- You take breaks when emotions are too high\n- Conflicts lead to greater understanding, not greater distance\n\nTakeaway: Healthy couples do not avoid conflict — they navigate it with respect and use it as an opportunity to deepen their understanding of each other.",
       },
       {
         id: "shared-values",
         title: "Shared Values: Aligning on What Matters Most",
         content:
-          "While opposites can attract, long-term relationship health requires alignment on core values.\n\nSigns of healthy shared values:\n- You agree on fundamental values like honesty, family, and integrity\n- Your life goals are compatible\n- You share similar views on finances and money management\n- Your approaches to parenting (if applicable) are aligned\n- You agree on the role of religion or spirituality in your lives\n- Your views on commitment and fidelity match\n- You have a shared vision for your future together\n- You respect each other's differences on non-core issues\n\nShared values create a sense of partnership and direction. When your core values align, daily decisions and long-term planning feel natural and collaborative.",
+          "While opposites can attract, long-term relationship health requires alignment on core values.\n\nSigns of healthy shared values:\n- You agree on fundamental values like honesty, family, and integrity\n- Your life goals are compatible\n- You share similar views on finances, parenting, and religion or spirituality\n- Your approaches to commitment and fidelity match\n- You have a shared vision for your future together\n- You make major life decisions collaboratively\n- You respect each other's differences on non-core issues\n\nTakeaway: Shared values create a sense of partnership and direction. When your core values align, daily decisions and long-term planning feel natural and collaborative.",
       },
       {
         id: "individual-growth",
         title: "Individual Growth: Thriving as Individuals and as a Couple",
         content:
-          "A healthy relationship is made of two healthy individuals. Supporting each other's personal growth is a sign of relationship health.\n\nSigns of healthy individual growth:\n- You encourage each other's personal goals and dreams\n- You maintain your own hobbies and friendships\n- You have a sense of identity separate from the relationship\n- Your partner celebrates your successes without jealousy\n- You feel free to change and grow without fear of losing the relationship\n- Personal growth is seen as enriching the relationship, not threatening it\n- You bring new experiences and perspectives back to each other\n- You are both committed to self-improvement\n\nThe healthiest relationships are between two whole people who choose to share their lives, not two half-people who need each other to feel complete.",
+          "A healthy relationship is made of two healthy individuals. Supporting each other's personal growth is a sign of relationship health.\n\nSigns of healthy individual growth:\n- You encourage each other's personal goals and dreams\n- You maintain your own hobbies and friendships\n- You have a sense of identity separate from the relationship\n- Your partner celebrates your successes without jealousy\n- You feel free to change and grow without fear of losing the relationship\n- Personal growth is seen as enriching the relationship, not threatening it\n- You bring new experiences and perspectives back to each other\n- You are both committed to self-improvement\n\nTakeaway: The healthiest relationships are between two whole people who choose to share their lives, not two half-people who need each other to feel complete.",
+      },
+      {
+        id: "healthy-relationship-myths",
+        title: "Healthy Relationship Myths",
+        content:
+          "Even well-meaning couples can fall for myths that set unrealistic expectations:\n\n- Myth: Healthy couples never argue. Reality: Every couple disagrees; healthy couples handle disagreements with respect and repair afterwards.\n- Myth: Love alone is enough. Reality: Love is essential, but relationships also need trust, communication, boundaries, and intentional effort.\n- Myth: Jealousy proves love. Reality: Occasional jealousy is normal, but chronic jealousy signals insecurity, not devotion.\n- Myth: Your partner should meet every emotional need. Reality: No single person can fulfil all needs; maintaining friendships and personal outlets strengthens the relationship.\n- Myth: Healthy relationships require no work. Reality: Every partnership needs attention, maintenance, and course-correction — just like any other meaningful pursuit.\n\nLetting go of these myths frees the couple to focus on what actually builds lasting health: honest communication, earned trust, mutual respect, and daily intentionality.",
       },
       {
         id: "checklist",
         title: "Complete 40-Point Healthy Relationship Checklist",
         content:
           "Use this checklist to evaluate the health of your relationship. Be honest with yourself. No relationship will have all 40 — this is a tool for reflection and growth, not judgment.",
+      },
+      {
+        id: "monthly-check-in",
+        title: "Monthly Relationship Health Check-In",
+        content:
+          "Proactive relationship maintenance prevents small cracks from becoming deep fractures. Set aside 15–20 minutes each month to sit together and reflect on these questions:\n\n- What are we doing well right now?\n- What has felt difficult recently?\n- Do you feel heard and understood by me?\n- Do you feel appreciated in our relationship?\n- What can we improve together?\n- What is one thing I can do better this month?\n\nNeither partner should dominate the conversation. Listen fully before responding. The goal is not to fix a crisis — it is to keep your connection tuned and resilient. Couples who check in regularly report higher satisfaction and catch misalignments before they escalate.",
       },
     ],
     expertTips: [
@@ -140,7 +152,7 @@ const article: Article = {
         id: "tip-both",
         title: "Both partners must be invested",
         content:
-          "A healthy relationship requires both partners to be committed to the relationship's wellbeing. If only one person is doing the work, reading the articles, and trying to improve, the relationship will not thrive regardless of how many checklist items are checked. Relationship health is a shared responsibility.",
+          "A healthy relationship requires both people to be committed to its wellbeing. If only one person is doing the work, reading the articles, and trying to improve, the relationship will not thrive regardless of how many checklist items are checked. Relationship health is a shared responsibility.",
         authorName: "Dr. Elena Rivera",
         authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
       },
@@ -148,7 +160,7 @@ const article: Article = {
         id: "tip-growth",
         title: "Health is a journey, not a destination",
         content:
-          "No relationship is perfectly healthy all the time. Every couple goes through seasons where communication is harder, intimacy is lower, or conflict is more frequent. The goal is not perfection — it is the ability to recognise when things are off and to course-correct together. Growth mindset is the most important factor in long-term relationship health.",
+          "No relationship is perfectly healthy all the time. Every couple goes through seasons where communication is harder, intimacy is lower, or conflict is more frequent. The goal is not perfection — it is the ability to recognise when things are off and to course-correct together. A growth mindset is the most important factor in long-term relationship health.",
         authorName: "Dr. Elena Rivera",
         authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
       },
@@ -175,6 +187,18 @@ const article: Article = {
           ["Growth", "Support individual goals and personal development", "Lose yourself in the relationship or discourage growth"],
           ["Respect", "Speak kindly even during disagreements", "Use sarcasm, contempt, or dismissive language"],
           ["Appreciation", "Express gratitude daily for specific things", "Take each other for granted or assume they know"],
+        ],
+      },
+      {
+        id: "table-healthy-vs-unhealthy-habits",
+        caption: "Healthy Daily Habits vs Unhealthy Daily Habits",
+        headers: ["Aspect", "Healthy Daily Habits", "Unhealthy Daily Habits"],
+        rows: [
+          ["Listening vs Interrupting", "Listening with full attention and curiosity", "Interrupting, multitasking, or planning your response while they speak"],
+          ["Appreciation vs Taking for Granted", "Expressing gratitude for small gestures daily", "Assuming they know you care and rarely saying thank you"],
+          ["Repairing vs Avoiding Conflict", "Addressing tensions early and repairing after disagreements", "Stonewalling, letting resentment build, or sweeping issues under the rug"],
+          ["Respecting vs Ignoring Boundaries", "Stating limits clearly and honouring each other's needs", "Pushing past stated boundaries or guilting each other for having them"],
+          ["Supporting vs Threatening Growth", "Celebrating personal development and encouraging new pursuits", "Feeling threatened by success or discouraging independent interests"],
         ],
       },
     ],
@@ -237,7 +261,7 @@ const article: Article = {
         id: "hrc-faq-10",
         question: "What if my partner disagrees with my assessment of our relationship?",
         answer:
-          "Different perceptions of relationship health are common and important to explore. Neither of you is necessarily wrong — you may just be experiencing the relationship differently. Use this as an opportunity for conversation: 'Help me understand what you see differently.' Consider couples therapy if you cannot find common ground.",
+          "Different perceptions of relationship health are common and important to explore. Neither partner is necessarily wrong — you may just be experiencing the relationship differently. Use this as an opportunity for conversation: 'Help me understand what you see differently.' Consider couples therapy if you cannot find common ground.",
       },
       {
         id: "hrc-faq-11",
@@ -253,7 +277,7 @@ const article: Article = {
       },
     ],
     summary:
-      "A healthy relationship is not defined by the absence of problems — it is defined by how problems are handled. The 40 signs in this checklist cover the essential dimensions of relationship health: communication, trust, respect, emotional intimacy, boundaries, conflict resolution, shared values, and individual growth. No relationship excels in all areas all the time. The goal is not perfection but awareness — recognising where you are thriving and where there is room for growth. Use this checklist not as a pass/fail test, but as a tool for reflection and conversation with your partner. If you identify areas that need attention, approach them with curiosity rather than judgment. And remember that relationship health is a shared responsibility — both partners must be invested in growth for the relationship to thrive. Whether you checked 10 items or 35, the most important thing is that you are paying attention and committed to building a love that is healthy, real, and lasting.",
+      "A healthy relationship is not defined by the absence of problems — it is defined by how those problems are handled. The 40 signs in this checklist cover the essential dimensions of relationship health: communication, trust, respect, emotional intimacy, boundaries, conflict resolution, shared values, and individual growth. No relationship excels in all areas all the time. The goal is not perfection but awareness — recognising where you are thriving and where there is room to grow.\n\nUse this checklist not as a pass/fail test, but as a tool for reflection and conversation with your partner. If you identify areas that need attention, approach them with curiosity rather than judgment. And remember: relationship health is a shared responsibility. Both partners must be invested in growth for the relationship to thrive.\n\nWhether you checked 10 items or 35, what matters most is that you keep showing up for each other. A healthy relationship is not a destination you reach once — it is a living practice of honest communication, earned trust, mutual respect, and shared growth that you renew every single day.",
     checklist: [
       { id: "hrc-c1", text: "We communicate openly and honestly about our feelings", checked: false },
       { id: "hrc-c2", text: "We listen to each other with genuine attention and curiosity", checked: false },

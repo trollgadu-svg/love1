@@ -1,6 +1,7 @@
 /**
  * LoveVerse — Relationship Advice Hub
  * Pillar article: "Signs He Likes You"
+ * Flagship Editorial Optimization — Premium EEAT
  */
 
 import type { Article } from "../../../types";
@@ -17,15 +18,16 @@ function category(slug: string) {
 const article: Article = {
   id: "signs-he-likes-you",
   slug: "signs-he-likes-you",
-  title: "30 Signs He Likes You: How to Tell a Guy Is Interested in You",
+  title:
+    "30 Signs He Likes You: How to Tell a Guy Is Interested in You",
   subtitle:
-    "The honest guide to reading his signals — from early texting habits to deeper emotional cues. Learn to distinguish genuine interest from friendliness.",
+    "The definitive guide to reading his signals — from early texting habits and body language to the quiet signs he is developing deeper feelings. Learn to distinguish genuine romantic interest from friendly behaviour.",
   excerpt:
     "Learn the 30 clearest signs he likes you — from how he texts and shows up to the quiet ways he starts including you in his life. Includes expert tips, comparison tables, red-flag distinctions, and what to do next when you notice the signs.",
   category: category("dating-tips"),
   author: getAuthor("marcus-bennett"),
   publishedAt: "2026-04-16",
-  updatedAt: "2026-06-28",
+  updatedAt: "2026-07-04",
   readingTime: 0,
   featuredImage:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781803264/resized_cooper-gu-Awuv-Uuvv7o-unsplash_yeqib6.webp",
@@ -38,7 +40,11 @@ const article: Article = {
     "crush signs",
     "male attraction signs",
   ],
-  relatedArticles: ["signs-she-likes-you", "how-to-know-if-someone-loves-you", "first-date-questions"],
+  relatedArticles: [
+    "signs-she-likes-you",
+    "how-to-know-if-someone-loves-you",
+    "first-date-questions",
+  ],
   factChecked: true,
   factCheckedBy: "LoveVerse Relationship Editorial Team",
   content: {
@@ -52,9 +58,8 @@ const article: Article = {
     keyTakeaways: [
       "Consistency is a stronger signal than intensity — look for patterns over several weeks.",
       "He will make time for you even when his schedule is tight — priority is a powerful signal.",
-      "His body language and proximity often reveal more than his words.",
+      "His body language and proximity often reveal more than his words — actions speak louder than declarations.",
       "How he introduces you to others says a lot about how he sees you.",
-      "Observe patterns over several weeks before drawing conclusions.",
       "Reciprocate his effort — matched energy builds connection; mismatched effort creates confusion.",
       "If you are unsure, clarity delivered kindly is always better than endless guessing.",
       "Trust your gut — if it feels like he is interested, he probably is.",
@@ -64,13 +69,13 @@ const article: Article = {
         id: "what-male-attraction-looks-like",
         title: "What Male Attraction Actually Looks Like",
         content:
-          "Men show attraction in ways that often look like small, practical actions. He might not say 'I like you' in a grand gesture, but he will show up reliably, remember your deadlines, and offer help without being asked.\n\nThe mistake most people make is waiting for a dramatic declaration. Real attraction is usually quiet, consistent, and built through repeated small choices. It is not about one romantic moment but about the accumulation of many small, consistent actions that say: you matter to me.\n\nUnderstanding how male attraction typically manifests helps you avoid two common traps: mistaking friendliness for romantic interest, and missing genuine interest because you were looking for something more obvious.",
+          "Men show attraction through small, practical actions — showing up reliably, remembering your deadlines, offering help without being asked. The mistake most people make is waiting for a dramatic declaration. Real attraction is quiet, built through repeated small choices that say: you matter to me.\n\nUnderstanding this helps you avoid two traps: mistaking friendliness for romantic interest, and missing genuine interest because you were looking for something more obvious.",
       },
       {
         id: "why-reading-his-signals-is-hard",
         title: "Why Reading His Signals Is Difficult",
         content:
-          "Social expectations teach many men to hide interest behind distance, humour, or busyness. Some have learned that being direct can feel risky, so they communicate through action instead of words.\n\nThe key is to stop listening for what he says and start reading what he does — consistently, over time. A man who likes you may not send obvious signals. He may show his interest through reliability, helpfulness, and attention to details.\n\nAnother challenge is that friendliness and romantic interest can look similar, especially early on. A friendly man may hold doors, ask questions, and be attentive — all signs that could also indicate romantic interest. The difference lies in consistency, intensity, and context. Does he treat you differently than he treats others?",
+          "Social expectations teach many men to hide interest behind distance, humour, or busyness. Being direct can feel risky, so they communicate through action instead of words. The key is to stop listening for what he says and start reading what he does — consistently, over time.\n\nFriendliness and romantic interest can look similar early on. A friendly man may hold doors, ask questions, and be attentive. The difference lies in consistency, intensity, and context. Does he treat you differently than he treats others?",
       },
       {
         id: "early-signs-he-likes-you",
@@ -85,10 +90,10 @@ const article: Article = {
               "He texts first, calls unexpectedly, or sends you something that reminded him of you. When a man likes you, he thinks of you and acts on it. If you are always the one starting conversations, that is a different signal.",
           },
           {
-            id: "he-remembers-details",
-            title: "2. He Remembers Details About You",
+            id: "he-remembers-and-follows-up",
+            title: "2. He Remembers Details and Follows Up",
             content:
-              "He recalls your meeting times, your favourite snack, or how your weekend went. Attention is a form of respect. When someone remembers the small things, it means you are on their mind.",
+              "He recalls what you said — your meeting times, your favourite snack, a stressful deadline — and follows up later to see how it went. Attention is a form of respect; follow-through is proof of genuine care. When someone remembers the small things and acts on them, you are on his mind in a meaningful way.",
           },
           {
             id: "he-laughs-and-engages",
@@ -102,12 +107,6 @@ const article: Article = {
             content:
               "He rearranges his schedule, stays later than planned, or makes weekend space for you. Busy people make time for what matters. If he is making space in his life for you, that is a strong signal.",
           },
-          {
-            id: "he-asks-about-your-life",
-            title: "5. He Asks About Your Life",
-            content:
-              "He wants to know what you care about, where you spend your time, and what makes you happy. Curiosity is interest in disguise. A man who asks about your world is a man who wants to be part of it.",
-          },
         ],
       },
       {
@@ -120,7 +119,7 @@ const article: Article = {
             id: "sustained-eye-contact",
             title: "1. Sustained, Grounded Eye Contact",
             content:
-              "He holds your gaze without looking away quickly, and his expression is relaxed rather than intense. Comfortable eye contact signals confidence and interest. Avoidance or darting eyes may signal nervousness.",
+              "He holds your gaze without looking away quickly, and his expression is relaxed rather than intense. Comfortable eye contact signals confidence and interest.",
           },
           {
             id: "leans-in",
@@ -138,13 +137,13 @@ const article: Article = {
             id: "gentle-touching",
             title: "4. Light, Respectful Touching",
             content:
-              "A brief touch on the arm, a playful nudge, or a hand on your shoulder when he laughs. These touches lower distance and create closeness. They are a way of testing physical connection.",
+              "A brief touch on the arm, a playful nudge, or a hand on your shoulder when he laughs. These touches lower distance and create closeness, testing physical connection without pressure.",
           },
           {
             id: "mirroring",
             title: "5. Subtle Mirroring of Your Energy",
             content:
-              "He matches your tone, pace, or energy without realising it. Mirroring happens naturally when people are in sync and feel connected. It is an unconscious sign of rapport.",
+              "He matches your tone, pace, or energy without realising it. Mirroring happens naturally when people are in sync and feel connected.",
           },
         ],
       },
@@ -167,22 +166,16 @@ const article: Article = {
               "Using your name creates closeness. If he inserts your name naturally into texts, he is creating a sense of intimacy and personal connection.",
           },
           {
-            id: "he-asks-follow-ups",
-            title: "3. He Asks Follow-Up Questions",
-            content:
-              "You mention a work deadline; he asks how it went later. He is tracking your life because he cares about the outcome. Follow-up questions are one of the clearest signs of genuine interest.",
-          },
-          {
             id: "he-sends-memes",
-            title: "4. He Sends You Things That Remind Him of You",
+            title: "3. He Sends You Things That Remind Him of You",
             content:
               "Memes, songs, reels, or articles — these small shares say 'I was thinking of you' without using those exact words. They are a modern love language.",
           },
           {
-            id: "he-keeps-conversations-going",
-            title: "5. He Keeps the Conversation Going",
+            id: "he-asks-follow-ups-and-keeps-going",
+            title: "4. He Asks Follow-Up Questions and Keeps the Conversation Going",
             content:
-              "Instead of one-word replies, he adds questions and follow-ups. He wants the interaction to continue. If he is investing energy in keeping the conversation alive, that is a clear sign of interest.",
+              "Instead of one-word replies, he adds questions and creates threads that extend the conversation. You mention a work deadline; he asks how it went later. He is tracking your life because he cares about the outcome. When a man invests energy in keeping the conversation alive — by referencing past details and building on them — he is showing sustained, genuine interest.",
           },
         ],
       },
@@ -254,7 +247,83 @@ const article: Article = {
         id: "quiet-vs-loud-signs",
         title: "Quiet Signs vs. Loud Signs",
         content:
-          "Not every man shows interest with grand gestures. Some of the strongest signals are quiet: a steady text thread, remembering your coffee order, showing up when he said he would.\n\nIf you are unsure, look for consistency over three to four weeks. Patterns tell the truth. The most obvious signs — direct flirting, verbal declarations, grand romantic gestures — are great when they happen, but their absence does not mean disinterest. Some men are more reserved, especially early on.\n\nLook for the quiet consistency beneath the surface. Does he show up reliably? Does he remember what you say? Does he make time for you even when he is busy? Those are the signals that truly matter.",
+          "Not every man shows interest with grand gestures. Some of the strongest signals are quiet: a steady text thread, remembering your coffee order, showing up when he said he would.\n\nIf you are unsure, look for consistency over three to four weeks. Patterns tell the truth. Direct flirting, verbal declarations, and grand romantic gestures are great when they happen, but their absence does not mean disinterest. Some men are more reserved, especially early on.\n\nLook beyond the surface. Does he remember what you say and make time for you even when he is busy? Those quiet signals often carry more weight than any grand gesture.",
+      },
+      {
+        id: "signs-he-is-nervous-around-you",
+        title: "Signs He Is Nervous Around You",
+        content:
+          "Nervousness around someone you are attracted to is normal — and often revealing. When a man likes you, his body and mind may react before he can compose himself. These signals can coexist with genuine attraction and are worth recognising as signs of feeling, not flaws.",
+        subsections: [
+          {
+            id: "fidgeting",
+            title: "1. Fidgeting or Restless Hands",
+            content:
+              "He taps his fingers, adjusts his collar, or fidgets with objects around him. This restlessness comes from heightened nervous energy — his body responding to your presence before he can calm it.",
+          },
+          {
+            id: "stumbling-over-words",
+            title: "2. Stumbling Over Words",
+            content:
+              "He hesitates, trips over sentences, or loses his train of thought mid-conversation. A smooth talker who suddenly fumbles around you is showing that you affect him. His brain is prioritising processing you over perfect speech.",
+          },
+          {
+            id: "blushing",
+            title: "3. Blushing or Flushed Cheeks",
+            content:
+              "A sudden warmth in his face or ears when you interact is a physiological response linked to self-consciousness and heightened attention. He cannot control it, which makes it one of the most honest signals of attraction available.",
+          },
+          {
+            id: "awkward-humor",
+            title: "4. Awkward or Self-Deprecating Humour",
+            content:
+              "He makes jokes that land unevenly or pokes gentle fun at himself. This is his way of testing your reaction and building connection without risking direct vulnerability.",
+          },
+          {
+            id: "overthinking-messages",
+            title: "5. Overthinking His Messages",
+            content:
+              "He takes a long time to reply to simple texts, then sends a carefully worded response. He may apologise for the delay or over-explain himself. This hesitation comes from wanting to say the exact right thing.",
+          },
+        ],
+      },
+      {
+        id: "likes-you-but-not-ready",
+        title: "Signs He Likes You But Isn't Ready for a Relationship",
+        content:
+          "Attraction and relationship readiness are not the same thing. A man can genuinely like you while being unable to offer a committed partnership. Recognising this difference protects you from internalising his limitations as your shortcomings. His feelings may be real, but timing, history, and emotional capacity all matter. Here is what to watch for.",
+        subsections: [
+          {
+            id: "unresolved-past",
+            title: "1. Unresolved Past Relationships",
+            content:
+              "He talks about an ex frequently, references past relationship trauma, or admits he is 'not over someone.' His heart may be open to you but still tangled in previous history. He needs closure before he can fully move forward.",
+          },
+          {
+            id: "emotional-unavailability",
+            title: "2. Emotional Unavailability",
+            content:
+              "He enjoys your company, initiates contact, and seems interested — but pulls away when conversations turn emotional or intimate. He may deflect serious topics with humour or change the subject. He likes having you around on a surface level but struggles to let you in deeper.",
+          },
+          {
+            id: "life-circumstances",
+            title: "3. Conflicting Life Circumstances",
+            content:
+              "He is going through a career transition, a family crisis, a relocation, or a major personal challenge. He may genuinely care for you but feel he cannot show up the way a relationship requires. His distance may reflect circumstance, not his feelings for you.",
+          },
+          {
+            id: "commitment-fears",
+            title: "4. Commitment Fears",
+            content:
+              "He shows warmth and consistency in private but avoids labels, future talk, or meeting your friends and family. Commitment fear often stems from past hurt or attachment style rather than a lack of interest. If his actions say 'I care' while his words say 'I cannot,' recognise the split for what it is: attraction that has not yet found the courage to commit.",
+          },
+        ],
+      },
+      {
+        id: "mixed-signals",
+        title: "Mixed Signals: When His Actions Don't Match His Words",
+        content:
+          "Sometimes a man says the right things but his behaviour tells a different story. Mixed signals are confusing because they create hope without reliability.\n\nInconsistent texting — long, engaged conversations followed by days of silence — suggests fluctuating interest rather than genuine investment. Avoiding plans or cancelling last minute repeatedly signals that you are not a priority, regardless of what he says. Hot-and-cold behaviour — warm one week, distant the next — often reflects internal conflict or divided attention rather than genuine feelings for you.\n\nThe rule is simple: consistent actions matter more than promises. A man who wants you will show up, not just talk about showing up. When words and actions conflict, always trust the actions.",
       },
       {
         id: "what-to-do-next",
@@ -296,6 +365,22 @@ const article: Article = {
         authorName: "Marcus Bennett",
         authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
       },
+      {
+        id: "tip-nervousness-vs-disinterest",
+        title: "Nervousness is not the opposite of interest — it is often proof of it",
+        content:
+          "When a man stumbles over his words or fidgets around you, do not confuse his nerves for disinterest. Nervousness signals that you affect him. The key is to distinguish anxious energy from avoidant behaviour. Anxiety wants connection but fears it; disinterest simply does not care.",
+        authorName: "Marcus Bennett",
+        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+      },
+      {
+        id: "tip-attraction-vs-readiness",
+        title: "Do not confuse attraction with readiness",
+        content:
+          "He can genuinely like you and still be unable to offer a relationship. His past may be unresolved, his life circumstances may be overwhelming, or he may simply not be ready. Recognise the difference: his feelings for you may be real, but timing matters. Protect your heart by looking for both attraction and availability.",
+        authorName: "Marcus Bennett",
+        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+      },
     ],
     tables: [
       {
@@ -313,6 +398,29 @@ const article: Article = {
           ["Asks about your weekend", "Possible", "Likely"],
           ["Initiates physical touch", "Yes", "Rarely"],
           ["Makes future plans with you", "Yes", "Possible"],
+        ],
+      },
+      {
+        id: "table-strong-vs-weak",
+        caption: "Strong Signals vs Weak Signals",
+        headers: ["Strong Signal", "Weak Signal"],
+        rows: [
+          [
+            "He makes future plans with you — trips, events, shared milestones",
+            "He likes your social media posts but does not initiate real conversations",
+          ],
+          [
+            "He shows consistent effort over weeks — reliable, predictable, present",
+            "He gives occasional attention in bursts, then disappears for days",
+          ],
+          [
+            "He introduces you to his close friends and family",
+            "He gives random compliments but avoids integrating you into his life",
+          ],
+          [
+            "He communicates reliably and responds thoughtfully at reasonable hours",
+            "He only texts late at night and keeps conversations shallow or short",
+          ],
         ],
       },
     ],
@@ -365,9 +473,27 @@ const article: Article = {
         answer:
           "The most reliable sign is consistent effort over time. If he makes time for you, initiates contact, remembers details, and includes you in his life — those patterns, sustained over weeks, are the strongest indicators of genuine interest. Consistency always trumps intensity.",
       },
+      {
+        id: "h-faq-9",
+        question: "Why does he act nervous around me?",
+        answer:
+          "Nervousness often signals that you affect him. Fidgeting, stumbling over words, blushing, or awkward humour are common signs of attraction-related anxiety. These reactions mean he cares about your impression of him. The key is to distinguish nervous interest from disinterest — and nervousness is usually proof of the former.",
+      },
+      {
+        id: "h-faq-10",
+        question: "Can he like me but not want a relationship?",
+        answer:
+          "Yes. Attraction and readiness are separate things. He may genuinely care for you while being held back by unresolved past relationships, emotional unavailability, life circumstances, or commitment fears. His feelings can be real even if he cannot act on them in the way you deserve. Recognising this difference helps you avoid taking his limitations personally.",
+      },
+      {
+        id: "h-faq-11",
+        question: "What should I do when he sends mixed signals?",
+        answer:
+          "Mixed signals — inconsistent texting, avoiding plans, hot-and-cold behaviour — usually mean fluctuating interest or internal conflict. The most reliable response is to stop overanalysing and start observing patterns. When words and actions conflict, trust the actions. If the inconsistency continues, consider having an honest conversation about what you are looking for.",
+      },
     ],
     summary:
-      "The clearest signs he likes you are consistent small choices: initiating contact, remembering your life, making time for you, and showing relaxed, attentive body language. Read patterns over weeks, respond with equal warmth, and choose clarity when the moment feels right. The most reliable sign is not any single gesture but the overall pattern of consistent attention and effort. If you are unsure, give it time and observe. And when you feel ready, seek clarity with kindness — it is always better than wondering. Remember that many men show interest through actions rather than words. Trust what you see over time, trust your gut, and do not be afraid to take a respectful step forward when the signs are there. Genuine interest is demonstrated, not just declared.",
+      "The signs that matter most are rarely loud. They live in the small, repeated choices a man makes: showing up reliably, remembering your life, including you in his world, and letting you see his vulnerable side. Nervousness — the fidgeting, the stumbled words — often confirms that you affect him. But attraction alone is not enough. A man can like you and still not be ready for what that means. Recognising the difference between interest and availability is one of the most protective skills you can develop. Trust patterns over moments, trust your gut, and when the moment feels right, choose clarity over waiting.",
     checklist: [
       { id: "h-c1", text: "He initiates contact regularly, not just responds", checked: false },
       { id: "h-c2", text: "He remembers small details about my life", checked: false },
@@ -381,14 +507,17 @@ const article: Article = {
       { id: "h-c10", text: "He shares vulnerable parts of himself with me", checked: false },
       { id: "h-c11", text: "He includes me in his future plans", checked: false },
       { id: "h-c12", text: "His actions consistently match his words", checked: false },
+      { id: "h-c13", text: "He shows nervous signs around me (fidgeting, stumbling, blushing)", checked: false },
+      { id: "h-c14", text: "I can tell the difference between his attraction and his readiness for a relationship", checked: false },
     ],
   },
   seo: {
     title:
       "30 Signs He Likes You: How to Tell a Guy Is Interested in You (2026)",
     description:
-      "Learn the 30 clearest signs he likes you — from texting habits and body language to how he includes you in his life. Expert dating advice from LoveVerse relationship coaches.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/signs-he-likes-you",
+      "Learn the 30 clearest signs he likes you — from texting habits and body language to nervous signals and the difference between attraction and readiness. Expert dating advice from LoveVerse relationship coaches.",
+    canonical:
+      "https://myloveverse.com/relationship-advice/dating-tips/signs-he-likes-you",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Signs he likes you guide with 30 signals",
     keywords: [
