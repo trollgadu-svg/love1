@@ -84,7 +84,7 @@ export const featuredCelebrations: FeaturedCelebration[] = [
   {
     id: 2,
     type: "Proposal",
-    title: "Ananomous Proposal from Gvp College Rushikonda Vizag",
+    title: "Anonymous Proposal from Gvp College Rushikonda Vizag",
     couple: "Pradeep ❤️ Supriya",
     description:
       "Ee message ni prapancham chustundi... kani deeni artham poorthiga ardham chesukogalige okkate vyakti nuvve. Naa hrudayam nundi vachina prati maata nee kosame.",

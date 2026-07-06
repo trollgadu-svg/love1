@@ -454,7 +454,7 @@ export default function Hero() {
               <div className="relative h-[420px] sm:h-[520px] overflow-hidden rounded-[28px]"
                 style={{ backgroundColor: colors.pearlWhite, boxShadow: `0 2px 12px ${colors.luxuryRose}0d, 0 0 0 1px ${colors.dustyRose}11` }}
               >
-                <Image src="/proposal.png" alt="LoveVerse proposal page" fill className="object-cover object-top" priority />
+                <Image src="/proposal.png" alt="LoveVerse proposal page" fill className="object-cover object-top" priority sizes="(max-width: 1024px) 100vw, 50vw" />
                 {/* Fade at bottom */}
                 <div className="absolute bottom-0 left-0 right-0 h-24 pointer-events-none" style={{ background: "linear-gradient(to top, #FFFFFF, transparent)" }} />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/4 via-transparent to-white/4" />
@@ -620,7 +620,7 @@ export default function Hero() {
               />
 
               <div className="relative lg:h-[500px] xl:h-[560px] 2xl:h-[600px] w-full">
-                <Image src="/proposal.png" alt="LoveVerse proposal page" fill className="object-cover object-top" priority />
+                <Image src="/proposal.png" alt="LoveVerse proposal page" fill className="object-cover object-top" priority sizes="(max-width: 1024px) 100vw, 50vw" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/4 via-transparent to-white/4" />
 
                 {/* Subtle cursor */}

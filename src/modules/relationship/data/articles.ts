@@ -59,6 +59,9 @@ import howToMakeSomeoneFeelLoved from "./content/emotional-intimacy/how-to-make-
 import relationshipGoals from "./content/healthy-relationships/relationship-goals";
 import howToBeABetterPartner from "./content/communication/how-to-be-a-better-partner";
 
+/* Phase 11 — Premium Pillar Articles (July 2026) */
+import howToDealWithJealousy from "./content/trust/how-to-deal-with-jealousy-in-a-relationship";
+
 export const articles: Article[] = [
   relationshipRedFlags,
   greenFlagsHealthyRelationship,
@@ -102,4 +105,6 @@ howToStopOverthinkingInARelationship,
   howToMakeSomeoneFeelLoved,
   relationshipGoals,
   howToBeABetterPartner,
+  /* Phase 11 */
+  howToDealWithJealousy,
 ];

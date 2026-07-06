@@ -17,61 +17,42 @@ import DateIdeasShowcase from "@/components/landing/DateIdeasShowcase";
 import GiftIdeasShowcase from "@/components/landing/GiftIdeasShowcase";
 import TravelShowcase from "@/components/landing/TravelShowcase";
 import { RelationshipHubSection } from "@/modules/home/components/RelationshipHub/RelationshipHubSection";
+import LuxurySurpriseSection from "@/components/home/LuxurySurpriseSection";
+
 export default function HomePage() {
   return (
     <main className="min-h-screen relative overflow-hidden">
-
       {/* SPACE BELOW FIXED NAVBAR */}
       <div className="h-[3px]" />
 
       <div className="relative">
-
         <LoveSidebar />
 
-        
-
         <Hero />
+        {/* <LuxurySurpriseSection /> */}
         <FeaturedCelebrationsSection />
-
         <HomeSurprises />
         <SurpriseMomentsSection />
-
-          {/* Relationship Advice Hub Section */}
+        
         <RelationshipHubSection />
-
         <LoveLetterGeneratorSection />
         <SectionDivider />
-
-       <LoveStoriesSection/>
-       <SectionDivider />
-
-
-       <DateIdeasShowcase/>
-       <SectionDivider/>
-
-       <GiftIdeasShowcase/>
-       <SectionDivider />
-
-       <TravelShowcase/>
-        <SectionDivider/>
-
+        <LoveStoriesSection />
+        <SectionDivider />
+        <DateIdeasShowcase />
+        <SectionDivider />
+        <GiftIdeasShowcase />
+        <SectionDivider />
+        <TravelShowcase />
+        <SectionDivider />
         <ProposalIdeasHomeSection />
         <SectionDivider />
-
-        
-         <RelationshipToolsSection />
+        <RelationshipToolsSection />
         <SectionDivider />
-
-        <QuotesPreviewSection/>
-
-      
-       
-
+        <QuotesPreviewSection />
         <FinalCTASection />
         <SectionDivider />
-
       </div>
-
     </main>
   );
 }
