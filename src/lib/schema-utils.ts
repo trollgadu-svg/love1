@@ -212,6 +212,28 @@ export function itemListWithItemsSchema(params: {
   };
 }
 
+/**
+ * CollectionPage Schema for content collections like question lists
+ */
+export function collectionPageSchema(params: {
+  name: string;
+  description: string;
+  url: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: params.name,
+    description: params.description,
+    url: `${SITE_URL}${params.url}`,
+    mainEntity: {
+      "@type": "ItemList",
+      name: params.name,
+      description: params.description,
+    },
+  };
+}
+
 export function getBreadcrumbs(pathname: string) {
   const parts = pathname.split("/").filter(Boolean);
   const items: Array<{ name: string; url: string }> = [

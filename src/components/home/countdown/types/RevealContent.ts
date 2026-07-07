@@ -19,6 +19,8 @@ export interface RevealContent {
   letter?: {
     subject?: string;
     content: string;
+    signature?: string;
+    author?: string;
   };
   /** Optional memory cards */
   memoryCards?: MemoryCard[];

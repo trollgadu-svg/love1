@@ -29,10 +29,8 @@ export default function HomePage() {
         <LoveSidebar />
 
         <Hero />
-
-        
-        {/* <LuxurySurpriseSection /> */}
-        <FeaturedCelebrationsSection />
+         <LuxurySurpriseSection /> 
+       { /* <FeaturedCelebrationsSection /> */ }
         <HomeSurprises />
         <SurpriseMomentsSection />
         

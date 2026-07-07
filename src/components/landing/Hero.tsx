@@ -20,7 +20,7 @@ import {
   Sparkle,
 } from "lucide-react";
 
-/* ========== DESIGN TOKENS ========== */
+/* ========== CINEMATIC DESIGN TOKENS ========== */
 const colors = {
   luxuryRose: "#C44F78",
   deepBurgundy: "#7D314C",
@@ -28,59 +28,67 @@ const colors = {
   warmIvory: "#FFF9F8",
   pearlWhite: "#FFFDFB",
   charcoal: "#2C2330",
+  champagneGold: "#C9A84C",
+  warmBlush: "#FCE8EE",
 };
 
-/* ---------- LUXURY LIGHT LAYER ---------- */
+/* Luxury cubic-bezier easings */
+const CINEMATIC_EASE = [0.65, 0, 0.35, 1] as const;
+const GOLDEN_EASE = [0.25, 0.46, 0.45, 0.94] as const;
+const LUXURY_EASE = [0.16, 1, 0.3, 1] as const;
+
+/* ---------- CINEMATIC LIGHT LAYER ---------- */
 function LuxuryLightLayer() {
   return (
     <div className="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
-      {/* Glow 1: Blush — top left */}
+      {/* Key light - warm champagne top-left */}
       <motion.div
-        className="absolute top-[-120px] left-[-80px] w-[500px] sm:w-[650px] h-[500px] sm:h-[650px] rounded-full"
+        className="absolute top-[-140px] left-[-100px] w-[600px] sm:w-[750px] h-[600px] sm:h-[750px] rounded-full"
         style={{
-          background: `radial-gradient(circle, rgba(255,143,181,0.10) 0%, transparent 70%)`,
+          background: `radial-gradient(circle, rgba(201,168,76,0.08) 0%, rgba(255,143,181,0.04) 40%, transparent 70%)`,
         }}
         animate={{
-          x: [0, 30, -20, 10, 0],
-          y: [0, -20, 15, -10, 0],
+          x: [0, 35, -25, 12, 0],
+          y: [0, -24, 18, -12, 0],
         }}
-        transition={{ duration: 22, repeat: Infinity, ease: "easeInOut" }}
+        transition={{ duration: 26, repeat: Infinity, ease: "easeInOut" }}
       />
-      {/* Glow 2: White light — top right */}
+      {/* Fill light - warm white top-right */}
       <motion.div
-        className="absolute top-[-80px] right-[-60px] w-[400px] sm:w-[550px] h-[400px] sm:h-[550px] rounded-full"
+        className="absolute top-[-100px] right-[-80px] w-[500px] sm:w-[650px] h-[500px] sm:h-[650px] rounded-full"
         style={{
-          background: `radial-gradient(circle, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0.15) 30%, transparent 65%)`,
+          background: `radial-gradient(circle, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0.1) 25%, transparent 60%)`,
         }}
         animate={{
-          x: [0, -25, 15, -5, 0],
-          y: [0, 15, -25, 5, 0],
-        }}
-        transition={{ duration: 20, repeat: Infinity, ease: "easeInOut" }}
-      />
-      {/* Glow 3: Pink light — bottom */}
-      <motion.div
-        className="absolute bottom-[-100px] left-[20%] w-[450px] sm:w-[580px] h-[350px] sm:h-[450px] rounded-full"
-        style={{
-          background: `radial-gradient(circle, rgba(255,170,210,0.08) 0%, transparent 60%)`,
-        }}
-        animate={{
-          x: [0, 15, -25, 10, 0],
-          y: [0, -10, 20, -15, 0],
+          x: [0, -30, 18, -8, 0],
+          y: [0, 18, -28, 8, 0],
         }}
         transition={{ duration: 24, repeat: Infinity, ease: "easeInOut" }}
       />
-      {/* Glow 4: Pearl light — center-right */}
+      {/* Backlight - soft rose bottom */}
       <motion.div
-        className="absolute top-[30%] right-[10%] w-[350px] sm:w-[450px] h-[350px] sm:h-[450px] rounded-full"
+        className="absolute bottom-[-120px] left-[25%] w-[500px] sm:w-[650px] h-[400px] sm:h-[500px] rounded-full"
         style={{
-          background: `radial-gradient(circle, rgba(255,245,240,0.06) 0%, transparent 60%)`,
+          background: `radial-gradient(circle, rgba(196,79,120,0.06) 0%, transparent 60%)`,
         }}
         animate={{
-          x: [0, -15, 20, -10, 0],
-          y: [0, 15, -10, 5, 0],
+          x: [0, 20, -30, 12, 0],
+          y: [0, -12, 24, -18, 0],
         }}
-        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
+        transition={{ duration: 28, repeat: Infinity, ease: "easeInOut" }}
+      />
+      {/* Edge light - gold accent */}
+      <motion.div
+        className="absolute top-[20%] right-[5%] w-[300px] sm:w-[400px] h-[300px] sm:h-[400px] rounded-full"
+        style={{
+          background: `radial-gradient(circle, rgba(201,168,76,0.04) 0%, transparent 60%)`,
+        }}
+        animate={{
+          x: [0, -18, 22, -12, 0],
+          y: [0, 18, -12, 6, 0],
+          opacity: [0.4, 0.7, 0.4, 0.6, 0.4],
+        }}
+        transition={{ duration: 20, repeat: Infinity, ease: "easeInOut" }}
       />
     </div>
   );

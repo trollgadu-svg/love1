@@ -14,9 +14,11 @@ export const springs = {
 export const easings = {
   LUXURY: [0.25, 0.46, 0.45, 0.94] as [number, number, number, number],
   SMOOTH: [0.16, 1, 0.3, 1] as [number, number, number, number],
+  CINEMATIC: [0.65, 0, 0.35, 1] as [number, number, number, number],
   GENTLE_OUT: [0, 0.55, 0.45, 1] as [number, number, number, number],
   SLOW_IN: [0.55, 0, 1, 0.45] as [number, number, number, number],
   BOUNCE: [0.34, 1.56, 0.64, 1] as [number, number, number, number],
+  GOLDEN: [0.4, 0, 0.2, 1] as [number, number, number, number],
 } as const;
 
 /** Duration presets */
@@ -28,6 +30,7 @@ export const durations = {
   SLOW: 1,
   REVEAL: 1.2,
   BLOOM: 1.5,
+  CINEMATIC: 2.0,
 } as const;
 
 /** Opacity presets */
@@ -64,6 +67,8 @@ export const motionPresets = {
   luxury: { type: "tween", duration: durations.LUXURY, ease: easings.LUXURY },
   hero: { type: "tween", duration: durations.REVEAL, ease: easings.SMOOTH },
   reveal: { type: "tween", duration: durations.REVEAL, ease: easings.SMOOTH },
+  cinematic: { type: "tween", duration: durations.CINEMATIC, ease: easings.CINEMATIC },
+  golden: { type: "tween", duration: durations.SLOW, ease: easings.GOLDEN },
   hover: springs.FAST,
   exit: { type: "tween", duration: durations.FAST, ease: easings.LUXURY },
 } satisfies Record<string, Transition>;
@@ -84,6 +89,11 @@ export const luxuryVariants = {
     visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: motionPresets.reveal },
     exit: { opacity: 0, y: -yOffset.MEDIUM, filter: "blur(8px)", transition: motionPresets.exit },
   },
+  cinematic: {
+    hidden: { opacity: 0, y: yOffset.LARGE, scale: 0.97, filter: "blur(12px)" },
+    visible: { opacity: 1, y: 0, scale: 1, filter: "blur(0px)", transition: motionPresets.cinematic },
+    exit: { opacity: 0, y: -yOffset.LARGE, scale: 0.97, filter: "blur(12px)", transition: motionPresets.exit },
+  },
 } as const;
 
 export const luxuryInteractions = {
@@ -94,5 +104,53 @@ export const luxuryInteractions = {
   },
   tap: {
     scale: scale.MICRO,
+  },
+} as const;
+
+/** Micro-motion animation targets for subtle ambient movement */
+export const microAnimations = {
+  float: { y: [0, -4, 0], transition: { duration: 4, repeat: Infinity, ease: "easeInOut" } },
+  breathe: { scale: [1, 1.015, 1], transition: { duration: 3.5, repeat: Infinity, ease: "easeInOut" } },
+  pulse: { opacity: [0.5, 0.8, 0.5], transition: { duration: 2.5, repeat: Infinity, ease: "easeInOut" } },
+  drift: { x: [0, 2, 0], transition: { duration: 5, repeat: Infinity, ease: "easeInOut" } },
+  flicker: { opacity: [0.4, 0.7, 0.3, 0.6, 0.4], transition: { duration: 2, repeat: Infinity, ease: "easeInOut" } },
+} as const;
+
+/** Cinematic camera preset */
+export const cameraMotions = {
+  slowPush: {
+    scale: [1, 1.02],
+    transition: { duration: 6, repeat: Infinity, ease: "easeInOut" },
+  },
+  gentlePan: {
+    x: [0, -8, 0],
+    transition: { duration: 8, repeat: Infinity, ease: "easeInOut" },
+  },
+  breath: {
+    y: [0, -3, 0],
+    scale: [1, 1.003, 1],
+    transition: { duration: 5, repeat: Infinity, ease: "easeInOut" },
+  },
+} as const;
+
+/** Scene transition variants */
+export const sceneTransitions = {
+  crossfade: {
+    initial: { opacity: 0, filter: "blur(16px)" },
+    animate: { opacity: 1, filter: "blur(0px)" },
+    exit: { opacity: 0, filter: "blur(12px)" },
+    transition: { duration: 0.9, ease: easings.CINEMATIC },
+  },
+  depthShift: {
+    initial: { opacity: 0, scale: 1.05, filter: "blur(20px)" },
+    animate: { opacity: 1, scale: 1, filter: "blur(0px)" },
+    exit: { opacity: 0, scale: 0.95, filter: "blur(14px)" },
+    transition: { duration: 1.1, ease: easings.CINEMATIC },
+  },
+  lightBloom: {
+    initial: { opacity: 0, filter: "brightness(2) blur(24px)" },
+    animate: { opacity: 1, filter: "brightness(1) blur(0px)" },
+    exit: { opacity: 0, filter: "brightness(1.5) blur(16px)" },
+    transition: { duration: 1.2, ease: easings.CINEMATIC },
   },
 } as const;

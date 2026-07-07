@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title:
-    "Zodiac Compatibility Calculator - Check Love Match & Astrology Compatibility | LoveVerse",
+  title: "Free Zodiac Compatibility Calculator | LoveVerse",
 
   description:
-    "Calculate zodiac compatibility using birth dates, sun signs, moon signs, and rising signs. Discover love compatibility, soulmate matches, marriage potential, trust, communication, and romance insights.",
+    "Use our free zodiac compatibility calculator by birth date to discover your astrology love match. Get soulmate insights, moon sign, rising sign, and relationship compatibility scores instantly.",
 
   keywords: [
     "zodiac compatibility calculator",
@@ -28,6 +27,22 @@ export const metadata: Metadata = {
     "zodiac signs compatibility",
     "romantic zodiac compatibility",
     "couple zodiac compatibility",
+    "birth chart compatibility",
+    "zodiac soulmate",
+    "partner compatibility",
+    "element compatibility zodiac",
+    "fire sign compatibility",
+    "earth sign compatibility",
+    "air sign compatibility",
+    "water sign compatibility",
+    "zodiac love match",
+    "astrology love match",
+    "zodiac relationship compatibility",
+    "free zodiac compatibility",
+    "sun moon rising compatibility",
+    "compatible zodiac signs",
+    "astrological compatibility",
+    "zodiac love compatibility",
   ],
 
   alternates: {
@@ -38,13 +53,30 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+    },
+  ],
+
+  creator: "LoveVerse",
+  publisher: "LoveVerse",
+
+  category: "Relationships",
+
   openGraph: {
-    title:
-      "Zodiac Compatibility Calculator | LoveVerse",
+    title: "Free Zodiac Compatibility Calculator | LoveVerse",
     description:
-      "Discover your cosmic love match using zodiac signs, moon signs, and rising signs.",
+      "Use our free zodiac compatibility calculator by birth date to discover your astrology love match. Get soulmate insights, moon sign, rising sign, and relationship compatibility scores instantly.",
     url:
       "https://myloveverse.com/love-tools/zodiac-compatibility-calculator",
     siteName: "LoveVerse",
@@ -54,18 +86,13 @@ export const metadata: Metadata = {
         url: "/og/zodiac-compatibility.jpg",
         width: 1200,
         height: 630,
-        alt: "Zodiac Compatibility Calculator",
+        alt: "LoveVerse Zodiac Compatibility Calculator showing personalized love compatibility results",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title:
-      "Zodiac Compatibility Calculator | LoveVerse",
-    description:
-      "Calculate zodiac love compatibility and discover your soulmate match.",
-    images: ["/og/zodiac-compatibility.jpg"],
   },
 };
 

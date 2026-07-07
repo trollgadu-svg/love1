@@ -62,6 +62,15 @@ import howToBeABetterPartner from "./content/communication/how-to-be-a-better-pa
 /* Phase 11 — Premium Pillar Articles (July 2026) */
 import howToDealWithJealousy from "./content/trust/how-to-deal-with-jealousy-in-a-relationship";
 
+/* Phase 12 — Premium Pillar Articles (July 2026) */
+import firstDateTips from "./content/dating-tips/first-date-tips";
+
+/* Phase 13 — Premium Pillar Articles (July 2026) */
+import whatToTalkAboutOnAFIrstDate from "./content/dating-tips/what-to-talk-about-on-a-first-date";
+
+/* Phase 14 — Premium Pillar Articles (July 2026) */
+import noContactRule from "./content/breakups/no-contact-rule";
+
 export const articles: Article[] = [
   relationshipRedFlags,
   greenFlagsHealthyRelationship,
@@ -107,4 +116,11 @@ howToStopOverthinkingInARelationship,
   howToBeABetterPartner,
   /* Phase 11 */
   howToDealWithJealousy,
+  /* Phase 12 */
+  firstDateTips,
+  /* Phase 13 */
+  whatToTalkAboutOnAFIrstDate,
+  /* Phase 14 */
+  noContactRule,
 ];
+

@@ -83,6 +83,8 @@ export default function SurpriseSection() {
       ? {
           subject: config.letter.title,
           content: config.letter.content,
+          signature: config.letter.signature,
+          author: config.letter.author,
         }
       : undefined,
   };

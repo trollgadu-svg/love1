@@ -1,29 +1,58 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
+
   title:
-    "Toxic Relationship Test - Is Your Relationship Healthy or Toxic? | LoveVerse",
+    "Free Toxic Relationship Test | Is Your Relationship Healthy? | LoveVerse",
 
   description:
-    "Take the LoveVerse Toxic Relationship Test to identify unhealthy relationship patterns, emotional manipulation, control issues, communication problems, and warning signs of a toxic relationship.",
+    "Take LoveVerse's free Toxic Relationship Test to identify unhealthy relationship patterns, emotional manipulation, controlling behaviors, communication issues, and relationship red flags with instant personalized results.",
 
   keywords: [
     "toxic relationship test",
-    "am i in a toxic relationship",
     "toxic relationship quiz",
+    "am i in a toxic relationship",
     "relationship toxicity test",
-    "unhealthy relationship signs",
-    "toxic partner signs",
-    "emotional abuse quiz",
-    "relationship red flags",
-    "controlling relationship signs",
     "healthy vs toxic relationship",
     "relationship health assessment",
-    "toxic relationship quiz",
-    "relationship warning signs",
-    "am i being toxic in my relationship",
     "relationship health test",
+    "relationship warning signs",
+    "relationship red flags",
+    "toxic partner signs",
+    "controlling relationship signs",
+    "emotional abuse quiz",
+    "gaslighting test",
+    "love bombing signs",
+    "relationship assessment",
+    "relationship evaluation",
+    "toxic partner test",
+    "relationship score",
+    "emotional manipulation",
+    "healthy relationship quiz",
+    "am i being toxic in my relationship",
+    "relationship safety",
+    "relationship self assessment",
+    "relationship behavior test",
+    "healthy relationship signs",
+    "relationship check",
+    "partner behavior quiz",
+    "emotional safety in relationships",
+    "relationship counselling guide",
+    "relationship advice",
   ],
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+    },
+  ],
+
+  creator: "LoveVerse",
+
+  publisher: "LoveVerse",
+
+  category: "Relationship Tools",
 
   alternates: {
     canonical:
@@ -33,33 +62,50 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 
   openGraph: {
     title:
-      "Toxic Relationship Test - Is Your Relationship Healthy or Toxic? | LoveVerse",
+      "Free Toxic Relationship Test | LoveVerse",
+
     description:
-      "Take the LoveVerse Toxic Relationship Test to identify unhealthy relationship patterns, emotional manipulation, control issues, communication problems, and warning signs of a toxic relationship.",
+      "Take our free Toxic Relationship Test to discover unhealthy relationship patterns, emotional manipulation, communication issues, and personalized relationship insights.",
+
     url:
       "https://myloveverse.com/love-tools/toxic-relationship-test",
+
     siteName: "LoveVerse",
+
+    locale: "en_US",
+
     type: "website",
+
     images: [
       {
         url: "/og/toxic-relationship-test.jpg",
         width: 1200,
         height: 630,
-        alt: "Toxic Relationship Test",
+        alt: "LoveVerse Toxic Relationship Test showing relationship health analysis",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
+
     title:
-      "Toxic Relationship Test | LoveVerse",
+      "Free Toxic Relationship Test | LoveVerse",
+
     description:
-      "Take the LoveVerse Toxic Relationship Test to identify unhealthy relationship patterns, emotional manipulation, and control issues.",
+      "Take our free Toxic Relationship Test and receive instant personalized insights into your relationship health and warning signs.",
+
     images: ["/og/toxic-relationship-test.jpg"],
   },
 };

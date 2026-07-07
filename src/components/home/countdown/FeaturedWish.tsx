@@ -64,7 +64,7 @@ export default function FeaturedWish({ wish }: FeaturedWishProps) {
         </div>
 
         <div className="flex-1">
-          <h4 className="text-base font-bold mb-1" style={{ color: WARM_WHITE }}>
+          <h4 className="text-base font-bold mb-1 m-0" style={{ color: WARM_WHITE }}>
             {wish.name}
           </h4>
           <span className="text-[11px]" style={{ color: "rgba(245,240,235,0.5)" }}>

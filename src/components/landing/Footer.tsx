@@ -105,6 +105,27 @@ export default function Footer() {
 
                 <div className="flex flex-col gap-3">
 
+                   <Link
+                    href="/relationship-advice"
+                    className="text-sm text-white/60 hover:text-pink-400 transition"
+                  >
+                    RelationShip Hub
+                  </Link>
+
+                   <Link
+                    href="/love-tools"
+                    className="text-sm text-white/60 hover:text-pink-400 transition"
+                  >
+                    Love Tools
+                  </Link>
+                     
+                      <Link
+                    href="/love-letters"
+                    className="text-sm text-white/60 hover:text-pink-400 transition"
+                  >
+                    Love Letter
+                  </Link>
+                  
                   <Link
                     href="/proposal-ideas"
                     className="text-sm text-white/60 hover:text-pink-400 transition"
@@ -119,12 +140,6 @@ export default function Footer() {
                     Love Quotes
                   </Link>
 
-                  <Link
-                    href="/love-games"
-                    className="text-sm text-white/60 hover:text-pink-400 transition"
-                  >
-                    Love Games
-                  </Link>
 
                   <Link
                     href="/love-stories"

@@ -17,7 +17,8 @@ import RevealParticles from "./RevealParticles";
 import SectionGlow from "./SectionGlow";
 import { useRevealSequence } from "./hooks/useRevealSequence";
 import { RevealPhase } from "./types/RevealState";
-import { GOLD_BORDER, GOLD_GLOW, LUXURY_GOLD, WARM_WHITE } from "./constants";
+import { GOLD_BORDER, GOLD_GLOW, LUXURY_GOLD, WARM_WHITE, CAMERA_BREATH, MICRO_MOTIONS, LUXURY_EASING, CINEMATIC_EASING } from "./constants";
+import { sceneTransitions, cameraMotions, microAnimations } from "./constants/motionPresets";
 import type { RevealContent as RevealContentData } from "./types/RevealContent";
 import LoveLetterEnvelope from "./LoveLetterEnvelope";
 import type { MediaCollection } from "./types/MediaItem";
@@ -518,7 +519,7 @@ function MemoryStage({
             </div>
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <h4 className="text-sm font-semibold text-white">{wish.name}</h4>
+                <h4 className="text-sm font-semibold m-0 text-white">{wish.name}</h4>
                 <span className="text-[10px] uppercase tracking-[0.18em] text-white/35">
                   {wish.relationship}
                 </span>

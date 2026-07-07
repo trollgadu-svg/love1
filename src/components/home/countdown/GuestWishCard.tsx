@@ -67,7 +67,7 @@ export default function GuestWishCard({ wish, isExpanded, onToggleExpand, index 
         {/* Content */}
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-1">
-            <h4 className="text-sm font-semibold" style={{ color: WARM_WHITE }}>
+            <h4 className="text-sm font-semibold m-0" style={{ color: WARM_WHITE }}>
               {wish.name}
             </h4>
             <span className="text-[10px]" style={{ color: "rgba(245,240,235,0.4)" }}>

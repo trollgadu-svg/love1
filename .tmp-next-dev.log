@@ -11,3 +11,5 @@ Creating turbopack project { dir: 'C:\\Users\\saiww\\loveverse-frontend', testMo
  GET / 200 in 15.6s (next.js: 2.6s, application-code: 12.9s)
 ✓ Finished filesystem cache database compaction in 31.1s
 ✓ Finished filesystem cache database compaction in 12.6s
+✓ Compiled in 19.4s
+✓ Compiled in 3s
