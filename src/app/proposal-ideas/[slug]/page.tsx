@@ -1,8 +1,8 @@
 import { proposalIdeas } from "@/data/proposalIdeas";
 import type { ProposalIdea } from "@/data/proposalIdeas";
 
-import Image from "next/image";
 import Link from "next/link";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 import { ArrowRight, Heart, Clock } from "lucide-react";
 import ProposalDestinations from "@/components/proposal/ProposalDestinations";
@@ -243,13 +243,12 @@ Decorations should support the mood without overwhelming the moment. Focus on on
       <div className="relative mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
         {/* ===== HERO ===== */}
         <div className="relative h-[320px] sm:h-[400px] lg:h-[460px] overflow-hidden bg-[#F6EEE7]">
-          <Image
+          <SmartImage
             src={proposal.image}
             alt={proposal.title}
-            fill
-            sizes="100vw"
-            priority
             className="object-cover"
+            priority
+            variant="hero"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/80 via-[#171717]/20 to-transparent" />
           <div className="absolute inset-0 flex items-center justify-center">
@@ -320,12 +319,11 @@ Decorations should support the mood without overwhelming the moment. Focus on on
 
             {/* ===== LARGE IMAGE BREAK ===== */}
             <div className="mt-20 h-[400px] sm:h-[500px] lg:h-[550px] overflow-hidden bg-[#F6EEE7]">
-              <Image
+              <SmartImage
                 src={galleryImages[1] ?? proposal.image}
                 alt={proposal.title}
-                width={1200}
-                height={800}
                 className="h-full w-full object-cover"
+                aspectRatio="16/9"
               />
             </div>
 
@@ -352,14 +350,14 @@ Decorations should support the mood without overwhelming the moment. Focus on on
             <section className="mt-20">
               <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
                 <div className="relative h-[500px] overflow-hidden bg-[#F6EEE7]">
-                  <Image src={galleryImages[0]} alt={proposal.title} fill sizes="(min-width: 1024px) 600px, 100vw" className="object-cover" />
+                  <SmartImage src={galleryImages[0]} alt={proposal.title} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 600px, 100vw" />
                 </div>
                 <div className="grid gap-4">
                   <div className="relative h-[240px] overflow-hidden bg-[#F6EEE7]">
-                    <Image src={galleryImages[2] ?? galleryImages[0]} alt={`${proposal.title} detail`} fill sizes="(min-width: 1024px) 300px, 100vw" className="object-cover" />
+                    <SmartImage src={galleryImages[2] ?? galleryImages[0]} alt={`${proposal.title} detail`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 300px, 100vw" />
                   </div>
                   <div className="relative h-[240px] overflow-hidden bg-[#F6EEE7]">
-                    <Image src={galleryImages[3] ?? galleryImages[0]} alt={`${proposal.title} moment`} fill sizes="(min-width: 1024px) 300px, 100vw" className="object-cover" />
+                    <SmartImage src={galleryImages[3] ?? galleryImages[0]} alt={`${proposal.title} moment`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 300px, 100vw" />
                   </div>
                 </div>
               </div>
@@ -599,12 +597,12 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                     className="group block"
                   >
                     <div className="aspect-[4/5] overflow-hidden bg-[#F6EEE7]">
-                      <Image
+                      <SmartImage
                         src={item.image}
                         alt={item.title}
+                        className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
                         width={400}
                         height={500}
-                        className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
                       />
                     </div>
                     <div className="mt-5 space-y-2">

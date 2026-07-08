@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
-  title: 'Best Anniversary Gifts (2026): Romantic & Meaningful Ideas | LoveVerse',
+  title: 'Best Anniversary Gifts : Romantic & Meaningful Ideas | LoveVerse',
   description: 'Celebrate your relationship milestone with the best anniversary gifts. From luxury experiences to personalized keepsakes — curated gifts for wife, husband, and every love story.',
   keywords: 'anniversary gifts, best anniversary gifts, romantic anniversary gifts, anniversary gift ideas for wife, anniversary gifts for husband, luxury anniversary gifts, personalized anniversary gifts',
   openGraph: {

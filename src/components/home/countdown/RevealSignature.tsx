@@ -13,18 +13,19 @@ export default function RevealSignature({ text, visible }: RevealSignatureProps)
 
   return (
     <motion.div
-      className="pt-4"
-      initial={{ opacity: 0, y: 10 }}
+      className="flex items-center gap-3"
+      initial={{ opacity: 0, y: 12 }}
       animate={
         visible
           ? { opacity: 1, y: 0 }
-          : { opacity: 0, y: 10 }
+          : { opacity: 0, y: 12 }
       }
-      transition={{ duration: 0.6, ease: "easeOut" }}
+      transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
     >
+      <span className="h-px w-8" style={{ background: `linear-gradient(90deg, ${LUXURY_GOLD}, transparent)` }} />
       <span
-        className="font-serif text-lg italic tracking-wide"
-        style={{ color: `${LUXURY_GOLD}CC` }}
+        className="font-serif text-base italic tracking-wider"
+        style={{ color: LUXURY_GOLD }}
       >
         {text}
       </span>

@@ -1,46 +1,68 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
+
   title: "500+ Short Anniversary Captions | LoveVerse",
-  description: "Discover short anniversary captions, sweet love sayings, brief romantic messages and small forever wishes perfect for Instagram, cards and quick love notes.",
-  keywords: [
-    "short anniversary captions",
-    "sweet anniversary sayings",
-    "short love quotes",
-    "brief anniversary messages",
-    "small anniversary wishes",
-    "short romantic captions",
-    "Instagram anniversary captions",
-    "cute short love quotes",
-    "quick love messages",
-    "anniversary caption ideas",
-  ],
+
+  description:
+    "Browse 500+ short anniversary captions, romantic love captions, sweet anniversary wishes, Instagram captions, and heartfelt messages for every milestone.",
+
   alternates: {
-    canonical: "https://myloveverse.com/quotes/short-anniversary-captions",
+    canonical:
+      "https://myloveverse.com/quotes/short-anniversary-captions",
   },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+      "max-snippet": -1,
+    },
+  },
+
   openGraph: {
-    title: "500+ Short Anniversary Captions | LoveVerse",
-    description: "Short anniversary captions, sweet love sayings, brief romantic messages and small forever wishes for Instagram, cards and quick love notes.",
-    url: "https://myloveverse.com/quotes/short-anniversary-captions",
+    title:
+      "500+ Short Anniversary Captions | LoveVerse",
+
+    description:
+      "Discover 500+ short anniversary captions, romantic love sayings, cute Instagram captions, and heartfelt anniversary wishes.",
+
+    url:
+      "https://myloveverse.com/quotes/short-anniversary-captions",
+
     siteName: "LoveVerse",
+
+    locale: "en_US",
+
+    type: "website",
+
     images: [
       {
-        url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop",
+        url: "https://myloveverse.com/images/short-anniversary-captions-og.jpg",
         width: 1200,
         height: 630,
-        alt: "Short Anniversary Captions by LoveVerse",
+        alt: "500+ Short Anniversary Captions | LoveVerse",
       },
     ],
-    locale: "en_US",
-    type: "website",
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "500+ Short Anniversary Captions | LoveVerse",
-    description: "Short anniversary captions, sweet love sayings, brief romantic messages and small forever wishes.",
+
+    title:
+      "500+ Short Anniversary Captions | LoveVerse",
+
+    description:
+      "Find romantic short anniversary captions, Instagram captions, and sweet anniversary wishes for every celebration.",
+
     images: [
-      "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop",
+      "https://myloveverse.com/images/short-anniversary-captions-og.jpg",
     ],
   },
 };

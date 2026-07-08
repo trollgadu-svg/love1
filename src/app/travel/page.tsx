@@ -1,9 +1,9 @@
-import Image from 'next/image';
 import { romanticDestinations } from "@/data/travel/romanticDestinations";
 import { honeymoonDestinations } from "@/data/travel/honeymoonDestinations";
 import { proposalDestinations } from "@/data/travel/proposalDestinations";
 import Link from "next/link";
 import Script from "next/script";
+import { SmartImage } from "@/components/ui/SmartImage";
 import {
   Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
   Gem, ArrowRight, Mountain, Building2, Sailboat,
@@ -226,11 +226,12 @@ export default function TravelPage() {
         {/* ─────── HERO ─────── */}
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0">
-            <Image
+            <SmartImage
               src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310086/mike-swigunski-k9Zeq6EH_bk-unsplash_dxflcv.jpg"
               alt="Romantic Travel Destinations"
-              fill className="object-cover scale-105"
+              className="object-cover scale-105"
               priority
+              sizes="100vw"
             />
           </div>
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/60 to-black/90" />
@@ -316,7 +317,12 @@ export default function TravelPage() {
               className="group relative overflow-hidden rounded-2xl md:rounded-3xl bg-slate-900"
             >
               <div className="relative aspect-[3/4]">
-                <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310673/johnny-africa-_ZX0S27D3fw-unsplash_wpbblo.jpg" alt="Romantic Destinations" fill className="object-cover transition-all duration-700 group-hover:scale-110" />
+                <SmartImage
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310673/johnny-africa-_ZX0S27D3fw-unsplash_wpbblo.jpg"
+                  alt="Romantic Destinations"
+                  className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="3/4"
+                />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
               <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-amber-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -333,7 +339,12 @@ export default function TravelPage() {
               className="group relative overflow-hidden rounded-2xl md:rounded-3xl bg-slate-900"
             >
               <div className="relative aspect-[3/4]">
-                <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310082/alexey-turenkov-bWJiSZjIgTM-unsplash_gqvkxt.jpg" alt="Honeymoon Destinations" fill className="object-cover transition-all duration-700 group-hover:scale-110" />
+                <SmartImage
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310082/alexey-turenkov-bWJiSZjIgTM-unsplash_gqvkxt.jpg"
+                  alt="Honeymoon Destinations"
+                  className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="3/4"
+                />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
               <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-amber-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -350,7 +361,12 @@ export default function TravelPage() {
               className="group relative overflow-hidden rounded-2xl md:rounded-3xl bg-slate-900"
             >
               <div className="relative aspect-[3/4]">
-                <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947430/martin-krchnacek-OyoaCpMCR0U-unsplash_dnq6ms.jpg" alt="Proposal Destinations" fill className="object-cover transition-all duration-700 group-hover:scale-110" />
+                <SmartImage
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947430/martin-krchnacek-OyoaCpMCR0U-unsplash_dnq6ms.jpg"
+                  alt="Proposal Destinations"
+                  className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="3/4"
+                />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
               <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-amber-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -381,7 +397,12 @@ export default function TravelPage() {
                 className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900"
               >
                 <div className="relative aspect-[4/5] sm:aspect-[4/3]">
-                  <Image src={dest.image} alt={dest.title} fill className="object-cover transition-all duration-700 group-hover:scale-110" />
+                  <SmartImage
+                    src={dest.image}
+                    alt={dest.title}
+                    className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                    aspectRatio="4/5"
+                  />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-3 md:p-5">
@@ -422,11 +443,11 @@ export default function TravelPage() {
                   className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900"
                 >
                   <div className="relative aspect-[4/5]">
-                    <Image
+                    <SmartImage
                       src={destination.image}
                       alt={`${destination.title}, ${destination.country}`}
-                      fill
-                      className="object-cover transition-all duration-700 group-hover:scale-110"
+                      className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                      aspectRatio="4/5"
                     />
                   </div>
                   <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
@@ -632,11 +653,11 @@ export default function TravelPage() {
               className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900"
             >
               <div className="relative aspect-[16/9]">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg"
                   alt="Paris vs Santorini"
-                  fill
-                  className="object-cover transition-all duration-700 group-hover:scale-110"
+                  className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="16/9"
                 />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
@@ -656,11 +677,11 @@ export default function TravelPage() {
               className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900"
             >
               <div className="relative aspect-[16/9]">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310399/naman-jaswani-Xpwj1j1HX34-unsplash_clcaj5.jpg"
                   alt="Maldives vs Bali"
-                  fill
-                  className="object-cover transition-all duration-700 group-hover:scale-110"
+                  className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="16/9"
                 />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
@@ -680,11 +701,11 @@ export default function TravelPage() {
               className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900"
             >
               <div className="relative aspect-[16/9]">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310085/nikos-zacharoulis-O2wgGEZVvA4-unsplash_kxn8ok.jpg"
                   alt="Goa vs Maldives"
-                  fill
-                  className="object-cover transition-all duration-700 group-hover:scale-110"
+                  className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="16/9"
                 />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
@@ -704,11 +725,11 @@ export default function TravelPage() {
               className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900"
             >
               <div className="relative aspect-[16/9]">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780984410/naweedey-XHG0uFAlEGM-unsplash_gc4dnt.jpg"
                   alt="Kashmir vs Manali"
-                  fill
-                  className="object-cover transition-all duration-700 group-hover:scale-110"
+                  className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="16/9"
                 />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />

@@ -1,8 +1,8 @@
 
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { TravelDestination } from "@/types/travel";
 import {
   ArrowRight,
@@ -50,19 +50,12 @@ export default function TravelCard({
         <div className="relative overflow-hidden">
 
           <div className="relative w-full h-48 sm:h-52 md:h-72 lg:h-80 overflow-hidden">
-            <Image
+            <SmartImage
               src={destination.image}
               alt={`Romantic travel in ${destination.title}, ${destination.country}`}
-              fill
+              className="w-full h-full object-cover transition duration-1000 group-hover:scale-110"
+              aspectRatio="4/3"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-              className="
-                w-full
-                h-full
-                object-cover
-                transition
-                duration-1000
-                group-hover:scale-110
-              "
             />
           </div>
 

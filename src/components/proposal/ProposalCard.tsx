@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { ArrowRight, Clock } from "lucide-react";
 import type { ProposalIdea } from "@/data/proposalIdeas";
@@ -17,12 +17,12 @@ export default function ProposalCard({ item }: ProposalCardProps) {
     >
       {/* IMAGE */}
       <div className="aspect-[4/5] overflow-hidden bg-[#F6EEE7]">
-        <Image
+        <SmartImage
           src={item.image}
           alt={item.title}
+          className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
           width={800}
           height={1000}
-          className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
         />
       </div>
 

@@ -1,45 +1,72 @@
 // src/app/quotes/instagram-captions/page.tsx
-import { Metadata } from "next";
+
+import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 
 export const metadata: Metadata = {
-  title: "500+ Romantic Instagram Captions | LoveVerse",
-  description: "Discover Instagram captions for love, romantic social media quotes, beautiful couple captions, hashtag-ready love messages, and stunning caption ideas for your posts.",
-  keywords: [
-    "Instagram captions",
-    "Instagram quotes",
-    "love captions for Instagram",
-    "romantic Instagram quotes",
-    "couple captions",
-    "Instagram love messages",
-    "social media love captions",
-    "romantic captions for Instagram",
-    "Instagram couple quotes",
-  ],
+  metadataBase: new URL("https://myloveverse.com"),
+
+  title:
+    "500+ Instagram Captions for Couples, Love & Romance | LoveVerse",
+
+  description:
+    "Browse 500+ Instagram captions for couples, love, romance, anniversaries, selfies, long-distance relationships, and heartfelt moments. Find the perfect caption for every post.",
+
   alternates: {
-    canonical: "https://myloveverse.com/quotes/instagram-captions",
+    canonical:
+      "https://myloveverse.com/quotes/instagram-captions",
   },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+      "max-snippet": -1,
+    },
+  },
+
   openGraph: {
-    title: "500+ Romantic Instagram Captions | LoveVerse",
-    description: "Instagram captions for love, romantic social media quotes, beautiful couple captions, hashtag-ready love messages, and stunning caption ideas for your posts.",
-    url: "https://myloveverse.com/quotes/instagram-captions",
+    title:
+      "500+ Instagram Captions for Couples, Love & Romance | LoveVerse",
+
+    description:
+      "Discover romantic Instagram captions, couple captions, cute love captions, selfie captions, anniversary captions, and beautiful words for every special moment.",
+
+    url:
+      "https://myloveverse.com/quotes/instagram-captions",
+
     siteName: "LoveVerse",
+
+    locale: "en_US",
+
+    type: "website",
+
     images: [
       {
-        url: "https://images.unsplash.com/photo-1552058544-f2b08422138a?w=1200&h=630&fit=crop",
+        url: "https://myloveverse.com/images/instagram-captions-og.jpg",
         width: 1200,
         height: 630,
-        alt: "Instagram Captions by LoveVerse",
+        alt: "500+ Instagram Captions for Couples, Love & Romance | LoveVerse",
       },
     ],
-    locale: "en_US",
-    type: "website",
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "500+ Romantic Instagram Captions | LoveVerse",
-    description: "Instagram captions for love and romantic couple posts.",
-    images: ["https://images.unsplash.com/photo-1552058544-f2b08422138a?w=1200&h=630&fit=crop"],
+
+    title:
+      "500+ Instagram Captions for Couples, Love & Romance | LoveVerse",
+
+    description:
+      "Explore romantic Instagram captions, couple captions, cute love captions, and heartfelt messages perfect for every post.",
+
+    images: [
+      "https://myloveverse.com/images/instagram-captions-og.jpg",
+    ],
   },
 };
 

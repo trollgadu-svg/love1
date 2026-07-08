@@ -52,7 +52,7 @@ export const defaultSurprise = {
   countdown: {
     enabled: true,
     /** Use ISO format. If no offset is included, timezone is applied for known zones. */
-    date: "2026-07-05T22:55:00.000",
+    date: "2026-07-08T23:30:00.000",
     timezone: "Asia/Kolkata",
   },
 

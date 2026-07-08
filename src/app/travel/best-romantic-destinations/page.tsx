@@ -1,6 +1,6 @@
 ﻿import Link from "next/link";
-import Image from "next/image";
 import Script from "next/script";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { Metadata } from "next";
 import {
   Heart, Sparkles, Gem, Plane, Ship, Wine, PartyPopper,
@@ -283,11 +283,12 @@ export default function BestRomanticDestinationsPage() {
         {/* ─────── HERO ─────── */}
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0">
-            <Image
+            <SmartImage
               src="https://images.unsplash.com/photo-1543832926-1b638b59d9c7?q=80&w=2000&auto=format&fit=crop"
               alt="Best Romantic Destinations"
-              fill className="object-cover scale-105"
+              className="object-cover scale-105"
               priority
+              sizes="100vw"
             />
           </div>
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/60 to-black/90" />
@@ -391,7 +392,12 @@ export default function BestRomanticDestinationsPage() {
             {detailedBreakdown.map((d) => (
               <Link key={d.name} href={d.href} className="group relative overflow-hidden rounded-2xl md:rounded-3xl bg-slate-900">
                 <div className="relative h-56 md:h-72 overflow-hidden">
-                  <Image src={d.image} alt={d.alt} fill sizes="(max-width: 1024px) 100vw, 400px" className="object-cover transition-all duration-700 group-hover:scale-110" />
+                  <SmartImage
+                    src={d.image}
+                    alt={d.alt}
+                    className="object-cover transition-all duration-700 group-hover:scale-110"
+                    aspectRatio="4/3"
+                  />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-5 md:p-7">
@@ -553,7 +559,12 @@ export default function BestRomanticDestinationsPage() {
             {countrySections.map((c) => (
               <div key={c.id} className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900">
                 <div className="relative h-40 md:h-48 overflow-hidden">
-                  <Image src={c.image} alt={c.title} fill className="object-cover transition-all duration-700 group-hover:scale-110" />
+                  <SmartImage
+                    src={c.image}
+                    alt={c.title}
+                    className="object-cover transition-all duration-700 group-hover:scale-110"
+                    aspectRatio="16/9"
+                  />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-4 md:p-6">

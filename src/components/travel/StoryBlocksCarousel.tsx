@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 interface StoryBlock {
   id: string;
@@ -27,7 +27,12 @@ export default function StoryBlocksCarousel({ stories }: { stories: StoryBlock[]
       {stories.slice(0, visibleCount).map((story) => (
         <div key={story.id} className="group overflow-hidden rounded-3xl sm:rounded-[40px] border border-slate-200/10 bg-white shadow-[0_20px_60px_rgba(15,23,42,0.06)] transition hover:-translate-y-1 hover:shadow-[0_30px_90px_rgba(15,23,42,0.12)]">
           <div className="relative h-64 sm:h-80 overflow-hidden">
-            <Image src={story.image} alt={story.name} fill sizes="(min-width: 1024px) 500px, 100vw" className="object-cover transition duration-700 group-hover:scale-105" />
+            <SmartImage
+              src={story.image}
+              alt={story.name}
+              className="object-cover transition duration-700 group-hover:scale-105"
+              aspectRatio="16/9"
+            />
           </div>
           <div className="p-4 sm:p-6 lg:p-8">
             <span className="text-xs sm:text-sm uppercase tracking-[0.35em] text-[#D4AF37]">{story.label}</span>

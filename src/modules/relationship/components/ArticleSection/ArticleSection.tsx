@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { ElementType } from "react";
 import {
   AlertTriangle,
   ArrowRight,
@@ -83,7 +82,14 @@ export function ArticleSection({
   ...section
 }: ArticleSectionProps) {
   const anchorId = id || (title ? slugify(title) : undefined);
-  const Heading = `h${Math.min(depth + 2, 6)}` as ElementType;
+  const headingClass = [
+    "font-bold text-white tracking-normal leading-tight",
+    depth === 0
+      ? "text-3xl sm:text-4xl"
+      : depth === 1
+        ? "text-2xl sm:text-3xl"
+        : "text-xl sm:text-2xl",
+  ].join(" ");
   const nestedSections = getArray<RichSection>(section.subsections).concat(
     getArray<RichSection>(section.sections)
   );
@@ -99,18 +105,17 @@ export function ArticleSection({
       {title && (
         <div className={depth === 0 ? "mb-6 sm:mb-8" : "mb-4 sm:mb-5"}>
           <div className="mb-3 h-px w-full bg-gradient-to-r from-rose-400/40 via-white/10 to-transparent" />
-          <Heading
-            className={[
-              "font-bold text-white tracking-normal leading-tight",
-              depth === 0
-                ? "text-3xl sm:text-4xl"
-                : depth === 1
-                  ? "text-2xl sm:text-3xl"
-                  : "text-xl sm:text-2xl",
-            ].join(" ")}
-          >
-            {title}
-          </Heading>
+          {depth === 0 ? (
+            <h2 className={headingClass}>{title}</h2>
+          ) : depth === 1 ? (
+            <h3 className={headingClass}>{title}</h3>
+          ) : depth === 2 ? (
+            <h4 className={headingClass}>{title}</h4>
+          ) : depth === 3 ? (
+            <h5 className={headingClass}>{title}</h5>
+          ) : (
+            <h6 className={headingClass}>{title}</h6>
+          )}
         </div>
       )}
 
@@ -193,15 +198,20 @@ function parseRichText(content: string) {
     const heading = /^(#{2,6})\s+(.+)$/.exec(line);
     if (heading) {
       const level = Math.min(heading[1].length, 6);
-      const Heading = `h${level}` as ElementType;
-      nodes.push(
-        <Heading
-          key={`heading-${index}`}
-          id={slugify(heading[2])}
-          className="scroll-mt-28 pt-3 text-2xl sm:text-3xl font-bold text-white leading-tight"
-          dangerouslySetInnerHTML={{ __html: inlineMarkup(heading[2]) }}
-        />
-      );
+      const headingClass = "scroll-mt-28 pt-3 text-2xl sm:text-3xl font-bold text-white leading-tight";
+      const headingContent = inlineMarkup(heading[2]);
+      const headingId = slugify(heading[2]);
+      if (level === 2) {
+        nodes.push(<h2 key={`heading-${index}`} id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />);
+      } else if (level === 3) {
+        nodes.push(<h3 key={`heading-${index}`} id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />);
+      } else if (level === 4) {
+        nodes.push(<h4 key={`heading-${index}`} id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />);
+      } else if (level === 5) {
+        nodes.push(<h5 key={`heading-${index}`} id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />);
+      } else {
+        nodes.push(<h6 key={`heading-${index}`} id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />);
+      }
       index += 1;
       continue;
     }
@@ -311,14 +321,21 @@ function RichBlock({ block }: { block: RichRecord }) {
   if (type === "heading") {
     const text = getText(block, ["title", "text"]);
     const level = Math.min(Number(block.level) || 3, 6);
-    const Heading = `h${Math.max(level, 2)}` as ElementType;
-    return (
-      <Heading
-        id={slugify(text)}
-        className="scroll-mt-28 pt-3 text-2xl font-bold text-white"
-        dangerouslySetInnerHTML={{ __html: inlineMarkup(text) }}
-      />
-    );
+    const effectiveLevel = Math.max(level, 2);
+    const headingClass = "scroll-mt-28 pt-3 text-2xl font-bold text-white";
+    const headingContent = inlineMarkup(text);
+    const headingId = slugify(text);
+    if (effectiveLevel === 2) {
+      return <h2 id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />;
+    } else if (effectiveLevel === 3) {
+      return <h3 id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />;
+    } else if (effectiveLevel === 4) {
+      return <h4 id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />;
+    } else if (effectiveLevel === 5) {
+      return <h5 id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />;
+    } else {
+      return <h6 id={headingId} className={headingClass} dangerouslySetInnerHTML={{ __html: headingContent }} />;
+    }
   }
 
   if (["paragraph", "text", "markdown"].includes(type)) {

@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 interface EditorialStoryContentProps {
   story: any;
@@ -72,12 +72,12 @@ export default function EditorialStoryContent({ story }: EditorialStoryContentPr
               {/* FEATURE IMAGE */}
               {section.image && (
                 <div className="relative h-[250px] sm:h-[350px] lg:h-[420px] overflow-hidden mb-10 sm:mb-14">
-                  <Image
+                  <SmartImage
                     src={section.image}
                     alt={section.title}
-                    fill
-                    sizes="100vw"
                     className="object-cover"
+                    aspectRatio="4/3"
+                    sizes="100vw"
                   />
                 </div>
               )}

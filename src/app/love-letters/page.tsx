@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { loveLetterCategories } from "@/data/loveLetters";
 import {
   Heart,

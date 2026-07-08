@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 
 interface FeaturedStoryProps {
@@ -19,12 +19,12 @@ export default function FeaturedStory({ story }: FeaturedStoryProps) {
         <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-10 sm:gap-12 lg:gap-16 mt-8 items-center">
           {/* IMAGE */}
           <div className="relative h-[350px] sm:h-[450px] lg:h-[500px] overflow-hidden">
-            <Image
+            <SmartImage
               src={story.image}
               alt={story.title}
-              fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
+              priority
+              variant="hero"
             />
           </div>
 

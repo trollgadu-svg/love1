@@ -3,7 +3,7 @@ import { Metadata } from "next";
 import { Heart, Star, ArrowRight, Plane, Camera, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Best Honeymoon Destinations In The World (2026) | LoveVerse",
+  title: "Best Honeymoon Destinations In The World | LoveVerse",
   description:
     "Discover the world's most romantic honeymoon destinations including Maldives, Paris, Bali, Santorini and more. Complete honeymoon travel guide for couples.",
   metadataBase: new URL("https://myloveverse.com"),

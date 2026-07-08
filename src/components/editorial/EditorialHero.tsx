@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { Clock3 } from "lucide-react";
 
 interface EditorialHeroProps {
@@ -12,13 +12,12 @@ export default function EditorialHero({ story }: EditorialHeroProps) {
     <section className="relative bg-[#FFFDF9] min-h-[80vh] sm:min-h-screen flex items-end overflow-hidden">
       {/* LARGE BACKGROUND IMAGE */}
       <div className="absolute inset-0">
-        <Image
+        <SmartImage
           src={story.image}
           alt={story.title}
-          fill
-          sizes="100vw"
           className="object-cover"
           priority
+          variant="hero"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/90 via-[#171717]/40 to-[#171717]/10" />
       </div>

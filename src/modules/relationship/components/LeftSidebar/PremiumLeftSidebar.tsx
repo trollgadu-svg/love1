@@ -156,6 +156,7 @@ function ProgressRing({ value }: { value: number }) {
           strokeLinecap="round"
           fill="none"
           strokeDasharray={circumference}
+          strokeDashoffset={circumference}
           animate={{ strokeDashoffset: dashOffset }}
           transition={{ duration: 0.35, ease: "easeOut" }}
         />

@@ -1,71 +1,70 @@
 // src/app/quotes/heart-touching-love-quotes/page.tsx
 
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
+
   title:
-    "500+ Heart Touching Love Quotes | LoveVerse",
+    "500+ Heart Touching Love Quotes & Emotional Romantic Messages | LoveVerse",
 
   description:
-    "Discover emotional heart touching love quotes, deep romantic feelings, unforgettable relationship words and soulful emotional messages for couples deeply in love.",
-
-  keywords: [
-    "heart touching love quotes",
-    "deep emotional love quotes",
-    "romantic emotional sayings",
-    "soul touching relationship quotes",
-    "deep love captions",
-    "emotional romantic messages",
-    "heartfelt love quotes",
-    "true love sayings",
-    "relationship feelings quotes",
-    "unforgettable love words",
-  ],
+    "Browse 500+ heart touching love quotes, deep emotional love messages, romantic relationship quotes, heartfelt sayings, and beautiful words to express your deepest feelings.",
 
   alternates: {
     canonical:
       "https://myloveverse.com/quotes/heart-touching-love-quotes",
   },
 
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+      "max-snippet": -1,
+    },
+  },
+
   openGraph: {
     title:
-      "500+ Heart Touching Love Quotes | LoveVerse",
+      "500+ Heart Touching Love Quotes & Emotional Romantic Messages | LoveVerse",
 
     description:
-      "Deep emotional love quotes, romantic relationship sayings and unforgettable heartfelt messages for couples deeply in love.",
+      "Discover heartfelt love quotes, emotional romantic messages, deep relationship sayings, touching couple quotes, and meaningful words for every stage of love.",
 
     url:
       "https://myloveverse.com/quotes/heart-touching-love-quotes",
 
     siteName: "LoveVerse",
 
+    locale: "en_US",
+
+    type: "website",
+
     images: [
       {
         url:
           "https://myloveverse.com/images/heart-touching-og.jpg",
-
         width: 1200,
         height: 630,
-
         alt:
-          "Heart Touching Love Quotes by LoveVerse",
+          "500+ Heart Touching Love Quotes & Emotional Romantic Messages | LoveVerse",
       },
     ],
-
-    locale: "en_US",
-
-    type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
 
     title:
-      "500+ Heart Touching Love Quotes | LoveVerse",
+      "500+ Heart Touching Love Quotes & Emotional Romantic Messages | LoveVerse",
 
     description:
-      "Deep emotional love quotes, unforgettable romantic feelings and heartfelt relationship captions.",
+      "Explore heart touching love quotes, deep emotional messages, romantic relationship sayings, and heartfelt words for someone special.",
 
     images: [
       "https://myloveverse.com/images/heart-touching-og.jpg",
@@ -74,7 +73,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  redirect(
-    "/quotes/heart-touching-love-quotes/1"
-  );
+  redirect("/quotes/heart-touching-love-quotes/1");
 }

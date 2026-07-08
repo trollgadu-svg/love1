@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 
 const destinations = [
@@ -48,12 +48,12 @@ export default function RomanticDestinations() {
               className="group block"
             >
               <div className="relative h-[250px] sm:h-[320px] lg:h-[380px] overflow-hidden">
-                <Image
+                <SmartImage
                   src={dest.image}
                   alt={dest.name}
-                  fill
-                  sizes="100vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-1000"
+                  aspectRatio="4/3"
+                  sizes="100vw"
                 />
                 <div className="absolute inset-0 bg-[#171717]/40 group-hover:bg-[#171717]/30 transition-colors duration-700" />
 

@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
+import { SmartImage } from "@/components/ui/SmartImage";
 import FAQAccordion from '../../components/gifts/FAQAccordion';
 import { Gift, ArrowRight, ChevronRight } from 'lucide-react';
 
@@ -163,14 +163,7 @@ export default function GiftsPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
-      {
-        '@type': 'WebPage',
-        '@id': 'https://myloveverse.com/gifts',
-        url: 'https://myloveverse.com/gifts',
-        name: 'Luxury Romantic Gifts & Gift Ideas | LoveVerse',
-        description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, Valentine\'s Day, luxury and personalized gifts.',
-        inLanguage: 'en-US',
-      },
+      { '@type': 'WebPage', '@id': 'https://myloveverse.com/gifts', url: 'https://myloveverse.com/gifts', name: 'Luxury Romantic Gifts & Gift Ideas | LoveVerse', description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, Valentine\'s Day, luxury and personalized gifts.', inLanguage: 'en-US' },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' }] },
       { '@type': 'Organization', name: 'LoveVerse', url: 'https://myloveverse.com' },
       { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
@@ -182,7 +175,7 @@ export default function GiftsPage() {
       {/* ===== HERO ===== */}
       <section className="relative isolate overflow-hidden min-h-screen flex items-center">
         <div className="absolute inset-0 -z-10">
-          <Image src={images.hero} alt="Editorial luxury gift styling" fill className="object-cover" priority />
+          <SmartImage src={images.hero} alt="Editorial luxury gift styling" className="object-cover" priority variant="hero" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
@@ -209,7 +202,7 @@ export default function GiftsPage() {
 
       <SectionDivider />
 
-      {/* ===== FEATURED COLLECTIONS (4 cards only) ===== */}
+      {/* ===== FEATURED COLLECTIONS ===== */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
@@ -226,7 +219,7 @@ export default function GiftsPage() {
             ].map((cat, i) => (
               <Link key={i} href={cat.href} className="group block rounded-[32px] overflow-hidden bg-white shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-1">
                 <div className="relative aspect-[4/5] sm:aspect-[4/3] overflow-hidden">
-                  <Image src={cat.image} alt={cat.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                  <SmartImage src={cat.image} alt={cat.title} className="object-cover transition-transform duration-700 group-hover:scale-110" aspectRatio="4/5" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 lg:p-8">
                     <span className="inline-block text-xs uppercase tracking-[0.2em] text-pink-300 bg-black/30 backdrop-blur-sm px-3 py-1 rounded-full mb-3">{cat.tag}</span>
@@ -250,7 +243,7 @@ export default function GiftsPage() {
 
       <SectionDivider />
 
-      {/* ===== THE LOVERVERSE DIFFERENCE (Alternating editorial layout) ===== */}
+      {/* ===== THE LOVERVERSE DIFFERENCE ===== */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-14">
@@ -268,7 +261,7 @@ export default function GiftsPage() {
                   <p className="mt-6 text-gray-600 text-base sm:text-lg leading-relaxed max-w-xl">{item.text}</p>
                 </div>
                 <div className={`${i % 2 === 1 ? 'lg:col-start-1' : ''} relative overflow-hidden rounded-[32px] shadow-xl aspect-[4/5] sm:min-h-[500px]`}>
-                  <Image src={item.image} alt={item.heading} fill className="object-cover" />
+                  <SmartImage src={item.image} alt={item.heading} className="object-cover" aspectRatio="4/5" />
                 </div>
               </div>
             ))}
@@ -317,7 +310,7 @@ export default function GiftsPage() {
                     <p className="mt-8 text-gray-700 italic">{section.conclusion}</p>
                   </div>
                   <div className={`${inverted ? 'lg:col-start-1' : ''} relative overflow-hidden rounded-[32px] bg-slate-950 shadow-xl aspect-[4/5] sm:min-h-[550px]`}>
-                    <Image src={image.src} alt={image.alt} fill className="object-cover" />
+                    <SmartImage src={image.src} alt={image.alt} className="object-cover" aspectRatio="4/5" />
                   </div>
                 </article>
               );
@@ -343,7 +336,7 @@ export default function GiftsPage() {
             ].map((story, i) => (
               <div key={i} className="group rounded-[32px] overflow-hidden bg-white shadow-xl hover:shadow-2xl transition-all duration-500">
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <Image src={story.image} alt={story.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                  <SmartImage src={story.image} alt={story.title} className="object-cover transition-transform duration-700 group-hover:scale-110" aspectRatio="4/3" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                 </div>
                 <div className="p-5 sm:p-6 lg:p-8">
@@ -357,7 +350,7 @@ export default function GiftsPage() {
         </div>
       </section>
 
-      {/* ===== EDITOR'S FAVORITES (Large images w-[450px]) ===== */}
+      {/* ===== EDITOR'S FAVORITES ===== */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
@@ -375,7 +368,7 @@ export default function GiftsPage() {
             ].map((item, i) => (
               <div key={i} className="group flex-shrink-0 w-[320px] sm:w-[450px] snap-start rounded-[32px] overflow-hidden bg-white shadow-xl hover:shadow-2xl transition-all duration-500">
                 <div className="relative aspect-[4/5] overflow-hidden">
-                  <Image src={item.image} alt={item.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                  <SmartImage src={item.image} alt={item.title} className="object-cover transition-transform duration-700 group-hover:scale-110" aspectRatio="4/5" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 lg:p-8">
                     <h3 className="text-xl sm:text-2xl font-bold text-white">{item.title}</h3>
@@ -388,7 +381,7 @@ export default function GiftsPage() {
         </div>
       </section>
 
-      {/* ===== OCCASION SECTION WITH IMAGES ===== */}
+      {/* ===== OCCASION SECTION ===== */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
@@ -408,7 +401,7 @@ export default function GiftsPage() {
             ].map((item, i) => (
               <Link key={i} href={item.href} className="group block rounded-3xl overflow-hidden bg-white shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-1">
                 <div className="relative h-48 overflow-hidden">
-                  <Image src={item.image} alt={item.title} fill className="object-cover transition-transform duration-500 group-hover:scale-110" />
+                  <SmartImage src={item.image} alt={item.title} className="object-cover transition-transform duration-500 group-hover:scale-110" aspectRatio="4/3" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                 </div>
                 <div className="p-5">
@@ -421,7 +414,7 @@ export default function GiftsPage() {
         </div>
       </section>
 
-      {/* ===== REAL LOVE STORIES ===== */}
+      {/* ===== STORIES SECTION ===== */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
@@ -436,7 +429,7 @@ export default function GiftsPage() {
             ].map((story, i) => (
               <Link key={i} href="#" className="group grid lg:grid-cols-[300px_1fr] rounded-[28px] overflow-hidden bg-white border border-gray-100 hover:shadow-xl transition-all duration-300">
                 <div className="relative h-[200px] sm:h-[300px] lg:h-full min-h-[200px] overflow-hidden">
-                  <Image src={editorialImgs[i % editorialImgs.length].src} alt={story.title} fill className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <SmartImage src={editorialImgs[i % editorialImgs.length].src} alt={story.title} className="object-cover transition-transform duration-500 group-hover:scale-105" aspectRatio="4/3" />
                 </div>
                 <div className="p-5 sm:p-6 lg:p-8 flex flex-col justify-center">
                   <div className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-2">{`Story ${i + 1}`}</div>
@@ -450,7 +443,7 @@ export default function GiftsPage() {
         </div>
       </section>
 
-      {/* ===== RELATIONSHIP TIMELINE (True editorial timeline) ===== */}
+      {/* ===== RELATIONSHIP TIMELINE ===== */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
@@ -458,7 +451,6 @@ export default function GiftsPage() {
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">A Love Story Timeline</h2>
           </div>
           <div className="relative">
-            {/* Vertical timeline line (mobile) / Horizontal (desktop) */}
             <div className="hidden lg:block absolute top-8 left-0 right-0 h-0.5 bg-pink-200" />
             <div className="grid grid-cols-1 lg:grid-cols-6 gap-8 lg:gap-0 lg:relative">
               {[
@@ -489,7 +481,7 @@ export default function GiftsPage() {
         </div>
       </section>
 
-      {/* ===== TRENDING + SEO SECTIONS (Combined) ===== */}
+      {/* ===== TRENDING ===== */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
@@ -507,7 +499,7 @@ export default function GiftsPage() {
             ].map((item, i) => (
               <div key={i} className="group block rounded-3xl overflow-hidden bg-white shadow-lg hover:shadow-2xl transition-all duration-500">
                 <div className="relative h-48 overflow-hidden">
-                  <Image src={item.image} alt={item.title} fill className="object-cover transition-transform duration-500 group-hover:scale-110" />
+                  <SmartImage src={item.image} alt={item.title} className="object-cover transition-transform duration-500 group-hover:scale-110" aspectRatio="4/3" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                 </div>
                 <div className="p-5">
@@ -520,7 +512,7 @@ export default function GiftsPage() {
         </div>
       </section>
 
-      {/* ===== SEO GRID (Personality + Stage + Age + Profession) ===== */}
+      {/* ===== SEO GRID ===== */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
@@ -567,7 +559,7 @@ export default function GiftsPage() {
         <div className="mx-auto max-w-7xl">
           <div className="relative overflow-hidden rounded-[40px] bg-slate-950">
             <div className="absolute inset-0">
-              <Image src={images.img1} alt="Editorial luxury gift styling" fill className="object-cover opacity-80" />
+              <SmartImage src={images.img1} alt="Editorial luxury gift styling" className="object-cover opacity-80" variant="featured" />
             </div>
             <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-transparent" />
             <div className="relative px-5 sm:px-12 sm:py-16 lg:px-16 py-10">
@@ -584,12 +576,12 @@ export default function GiftsPage() {
         </div>
       </section>
 
-      {/* ===== PREMIUM CTA SECTION ===== */}
+      {/* ===== PREMIUM CTA ===== */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="relative overflow-hidden rounded-[40px] min-h-[400px] sm:min-h-[500px] flex items-center">
             <div className="absolute inset-0">
-              <Image src={images.cta} alt="Continue your love story" fill className="object-cover" />
+              <SmartImage src={images.cta} alt="Continue your love story" className="object-cover" variant="hero" />
             </div>
             <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent" />
             <div className="relative px-6 sm:px-12 lg:px-16 py-12 sm:py-16 max-w-xl">
@@ -615,7 +607,7 @@ export default function GiftsPage() {
         </div>
       </section>
 
-      {/* ===== BUDGET SECTION (Moved lower) ===== */}
+      {/* ===== BUDGET SECTION ===== */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">

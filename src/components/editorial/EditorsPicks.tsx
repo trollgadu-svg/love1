@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { Clock3 } from "lucide-react";
 
@@ -33,12 +33,12 @@ export default function EditorsPicks({ stories }: EditorsPicksProps) {
             >
               {/* IMAGE */}
               <div className="relative h-[260px] sm:h-[320px] lg:h-[380px] overflow-hidden mb-5">
-                <Image
+                <SmartImage
                   src={story.image}
                   alt={story.title}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-1000"
+                  aspectRatio="4/3"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
               </div>
 

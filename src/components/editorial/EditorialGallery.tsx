@@ -1,10 +1,12 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 interface GalleryImage {
   src: string;
   alt: string;
+  width?: number;
+  height?: number;
 }
 
 interface EditorialGalleryProps {
@@ -12,53 +14,25 @@ interface EditorialGalleryProps {
 }
 
 export default function EditorialGallery({ images }: EditorialGalleryProps) {
-  if (images.length < 3) return null;
-
   return (
-    <section className="bg-[#FFFDF9] py-20 sm:py-28 lg:py-32 px-6 sm:px-12 lg:px-20">
-      <div className="max-w-[1400px] mx-auto">
-        {/* HEADER */}
-        <div className="mb-10 sm:mb-14">
-          <span className="text-[#B76E79] text-[11px] sm:text-[13px] font-bold tracking-[0.2em] uppercase font-[Poppins]">
-            Gallery
-          </span>
-          <h2
-            className="text-[#171717] text-[32px] sm:text-[42px] lg:text-[52px] leading-[0.95] tracking-[-0.03em] font-black mt-3"
-            style={{ fontFamily: "'Playfair Display', serif" }}
-          >
-            Moments captured
-          </h2>
-        </div>
-
-        {/* GRID: 1.5fr 1fr */}
-        <div className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-3 sm:gap-4">
-          {/* LARGE LANDSCAPE */}
-          <div className="relative h-[320px] sm:h-[400px] lg:h-[500px] overflow-hidden">
-            <Image
-              src={images[0].src}
-              alt={images[0].alt}
-              fill
-              sizes="(max-width: 1024px) 100vw, 60vw"
-              className="object-cover hover:scale-105 transition-transform duration-1000"
+    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-3 lg:gap-4">
+      {images.map((img, index) => (
+        <div
+          key={index}
+          className={`relative overflow-hidden ${
+            index === 0 ? "col-span-2 row-span-2" : ""
+          }`}
+        >
+          <div className={`relative ${index === 0 ? "h-[300px] sm:h-[400px] lg:h-[500px]" : "h-[150px] sm:h-[190px] lg:h-[240px]"} overflow-hidden`}>
+            <SmartImage
+              src={img.src}
+              alt={img.alt || "Gallery image"}
+              className="object-cover hover:scale-105 transition-transform duration-700"
+              aspectRatio={index === 0 ? "3/4" : "4/3"}
             />
           </div>
-
-          {/* SMALL PORTRAITS */}
-          <div className="grid grid-cols-2 lg:grid-cols-1 gap-3 sm:gap-4">
-            {images.slice(1, 3).map((img, index) => (
-              <div key={index} className="relative h-[150px] sm:h-[190px] lg:h-[240px] overflow-hidden">
-                <Image
-                  src={img.src}
-                  alt={img.alt}
-                  fill
-                  sizes="(max-width: 1024px) 50vw, 20vw"
-                  className="object-cover hover:scale-105 transition-transform duration-1000"
-                />
-              </div>
-            ))}
-          </div>
         </div>
-      </div>
-    </section>
+      ))}
+    </div>
   );
 }

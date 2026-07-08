@@ -1,46 +1,73 @@
-import { Metadata } from "next";
+// src/app/quotes/funny-anniversary-quotes/page.tsx
+
+import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 
 export const metadata: Metadata = {
-  title: "500+ Funny Anniversary Quotes | LoveVerse",
-  description: "Discover funny anniversary quotes, hilarious marriage sayings, humorous love messages and witty anniversary captions for couples who love to laugh together.",
-  keywords: [
-    "funny anniversary quotes",
-    "hilarious marriage quotes",
-    "humorous anniversary wishes",
-    "funny marriage sayings",
-    "witty anniversary captions",
-    "funny couple quotes",
-    "silly anniversary messages",
-    "humorous love quotes",
-    "funny husband wife quotes",
-    "anniversary jokes",
-  ],
+  metadataBase: new URL("https://myloveverse.com"),
+
+  title:
+    "500+ Funny Anniversary Quotes, Wishes & Captions | LoveVerse",
+
+  description:
+    "Browse 500+ funny anniversary quotes, hilarious anniversary wishes, witty marriage sayings, humorous couple captions, and laugh-out-loud messages for husbands, wives, and couples celebrating together.",
+
   alternates: {
-    canonical: "https://myloveverse.com/quotes/funny-anniversary-quotes",
+    canonical:
+      "https://myloveverse.com/quotes/funny-anniversary-quotes",
   },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+      "max-snippet": -1,
+    },
+  },
+
   openGraph: {
-    title: "500+ Funny Anniversary Quotes | LoveVerse",
-    description: "Funny anniversary quotes, hilarious marriage sayings, humorous love messages and witty anniversary captions for couples who love to laugh together.",
-    url: "https://myloveverse.com/quotes/funny-anniversary-quotes",
+    title:
+      "500+ Funny Anniversary Quotes, Wishes & Captions | LoveVerse",
+
+    description:
+      "Discover hilarious anniversary quotes, funny marriage jokes, witty couple captions, humorous love messages, and anniversary wishes guaranteed to make couples smile.",
+
+    url:
+      "https://myloveverse.com/quotes/funny-anniversary-quotes",
+
     siteName: "LoveVerse",
+
+    locale: "en_US",
+
+    type: "website",
+
     images: [
       {
-        url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop",
+        url:
+          "https://myloveverse.com/images/funny-anniversary-quotes-og.jpg",
         width: 1200,
         height: 630,
-        alt: "Funny Anniversary Quotes by LoveVerse",
+        alt:
+          "500+ Funny Anniversary Quotes, Wishes & Captions | LoveVerse",
       },
     ],
-    locale: "en_US",
-    type: "website",
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "500+ Funny Anniversary Quotes | LoveVerse",
-    description: "Funny anniversary quotes, hilarious marriage sayings, humorous love messages and witty anniversary captions.",
+
+    title:
+      "500+ Funny Anniversary Quotes, Wishes & Captions | LoveVerse",
+
+    description:
+      "Explore funny anniversary quotes, witty marriage sayings, humorous love messages, and hilarious captions for every anniversary celebration.",
+
     images: [
-      "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop",
+      "https://myloveverse.com/images/funny-anniversary-quotes-og.jpg",
     ],
   },
 };

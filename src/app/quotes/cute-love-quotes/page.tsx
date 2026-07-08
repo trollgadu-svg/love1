@@ -1,26 +1,38 @@
 // src/app/quotes/cute-love-quotes/page.tsx
 
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
+
   title:
-    "500+ Cute Love Quotes | LoveVerse",
+    "500+ Cute Love Quotes, Sweet Romantic Messages & Captions | LoveVerse",
 
   description:
-    "Discover adorable romantic quotes, sweet relationship captions, emotional couple messages and cute love sayings written for couples deeply in love.",
+    "Browse 500+ cute love quotes, sweet romantic messages, adorable couple captions, heartfelt relationship sayings, flirty texts, and beautiful words to make your loved one smile.",
 
   keywords: [
     "cute love quotes",
-    "adorable relationship quotes",
-    "sweet couple captions",
-    "cute romantic sayings",
-    "relationship messages",
+    "cute romantic quotes",
+    "sweet love quotes",
+    "adorable love quotes",
     "cute couple quotes",
-    "romantic captions",
-    "love sayings",
+    "romantic messages",
+    "love captions",
+    "relationship quotes",
     "heart touching love quotes",
-    "sweet romantic messages",
+    "true love quotes",
+    "love messages",
+    "cute relationship captions",
+    "love sayings",
+    "romantic captions",
+    "cute quotes for girlfriend",
+    "cute quotes for boyfriend",
+    "sweet relationship messages",
+    "flirty love quotes",
+    "cute soulmate quotes",
+    "couple captions",
   ],
 
   alternates: {
@@ -28,44 +40,54 @@ export const metadata: Metadata = {
       "https://myloveverse.com/quotes/cute-love-quotes",
   },
 
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+      "max-snippet": -1,
+    },
+  },
+
   openGraph: {
     title:
-      "500+ Cute Love Quotes | LoveVerse",
+      "500+ Cute Love Quotes, Sweet Romantic Messages & Captions | LoveVerse",
 
     description:
-      "Adorable romantic quotes, sweet relationship captions and emotional couple messages for people deeply in love.",
+      "Discover cute love quotes, romantic messages, adorable relationship captions, sweet couple sayings, and heartfelt words to express your love.",
 
     url:
       "https://myloveverse.com/quotes/cute-love-quotes",
 
     siteName: "LoveVerse",
 
+    locale: "en_US",
+
+    type: "website",
+
     images: [
       {
         url:
           "https://myloveverse.com/images/cute-love-og.jpg",
-
         width: 1200,
         height: 630,
-
         alt:
-          "Cute Love Quotes by LoveVerse",
+          "500+ Cute Love Quotes, Sweet Romantic Messages & Captions | LoveVerse",
       },
     ],
-
-    locale: "en_US",
-
-    type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
 
     title:
-      "500+ Cute Love Quotes | LoveVerse",
+      "500+ Cute Love Quotes, Sweet Romantic Messages & Captions | LoveVerse",
 
     description:
-      "Sweet romantic quotes, adorable relationship captions and emotional couple sayings.",
+      "Explore cute love quotes, sweet romantic messages, adorable couple captions, and heartfelt relationship sayings.",
 
     images: [
       "https://myloveverse.com/images/cute-love-og.jpg",
@@ -74,7 +96,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  redirect(
-    "/quotes/cute-love-quotes/1"
-  );
+  redirect("/quotes/cute-love-quotes/1");
 }

@@ -3,6 +3,7 @@
 import { useRef, useMemo, useCallback, useEffect, useState } from "react";
 import { motion, useScroll, useTransform, LazyMotion, domAnimation, AnimatePresence } from "framer-motion";
 import { Download, RotateCcw, Share2 } from "lucide-react";
+import dynamic from "next/dynamic";
 import BackgroundGlow from "./BackgroundGlow";
 import FloatingParticles from "./FloatingParticles";
 import LuxuryGift from "./LuxuryGift";
@@ -15,6 +16,21 @@ import LuxuryGiftDoors from "./LuxuryGiftDoors";
 import LuxuryLightBloom from "./LuxuryLightBloom";
 import RevealParticles from "./RevealParticles";
 import SectionGlow from "./SectionGlow";
+
+const LazyThreeGift = dynamic(() => import("./LazyThreeGift"), {
+  ssr: false,
+  loading: () => (
+    <div className="w-full h-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px] flex items-center justify-center">
+      <div
+        className="w-12 h-12 rounded-full animate-spin"
+        style={{
+          border: "2px solid rgba(201,168,76,0.15)",
+          borderTopColor: "#C9A84C",
+        }}
+      />
+    </div>
+  ),
+});
 import { useRevealSequence } from "./hooks/useRevealSequence";
 import { RevealPhase } from "./types/RevealState";
 import { GOLD_BORDER, GOLD_GLOW, LUXURY_GOLD, WARM_WHITE, CAMERA_BREATH, MICRO_MOTIONS, LUXURY_EASING, CINEMATIC_EASING } from "./constants";
@@ -64,60 +80,86 @@ type MemorySceneId = "photo" | "letter" | "video" | "wishes" | "timeline" | "gal
 interface MemoryScene {
   id: MemorySceneId;
   label: string;
+  emotionalLabel: string;
   eyebrow: string;
+  subtitle: string;
   title: string;
   durationMs: number;
+  /** Cinematic mood for scene lighting */
+  mood: "warm" | "golden" | "cool" | "intimate" | "celebratory";
 }
 
+/* Cinematic scene definitions with emotional storytelling titles */
 const MEMORY_SCENES: MemoryScene[] = [
   {
     id: "photo",
     label: "Photo",
-    eyebrow: "01 Memory Stage",
-    title: "The first frame",
+    emotionalLabel: "A Precious Memory",
+    eyebrow: "Chapter I",
+    subtitle: "The first time I saw you",
+    title: "A Precious Memory",
     durationMs: 5000,
+    mood: "warm",
   },
   {
     id: "letter",
     label: "Letter",
-    eyebrow: "02 Love Letter",
-    title: "The words unfold",
+    emotionalLabel: "Words From My Heart",
+    eyebrow: "Chapter II",
+    subtitle: "What I've always wanted to say",
+    title: "Words From My Heart",
     durationMs: 15000,
+    mood: "intimate",
   },
   {
     id: "video",
     label: "Video",
-    eyebrow: "03 Moving Memory",
-    title: "The photo becomes motion",
+    emotionalLabel: "A Memory Comes Alive",
+    eyebrow: "Chapter III",
+    subtitle: "The moment becomes motion",
+    title: "A Memory Comes Alive",
     durationMs: 0,
+    mood: "golden",
   },
   {
     id: "wishes",
     label: "Wishes",
-    eyebrow: "04 Guest Wishes",
-    title: "Love arrives from everyone",
+    emotionalLabel: "Voices Of Love",
+    eyebrow: "Chapter IV",
+    subtitle: "Love arrives from everyone",
+    title: "Voices Of Love",
     durationMs: 20000,
+    mood: "warm",
   },
   {
     id: "timeline",
     label: "Timeline",
-    eyebrow: "05 Journey",
-    title: "The story finds its rhythm",
+    emotionalLabel: "Our Journey",
+    eyebrow: "Chapter V",
+    subtitle: "The story finds its rhythm",
+    title: "Our Journey",
     durationMs: 20000,
+    mood: "golden",
   },
   {
     id: "gallery",
     label: "Gallery",
-    eyebrow: "06 Gallery",
-    title: "A keepsake of moments",
+    emotionalLabel: "A Keepsake of Moments",
+    eyebrow: "Chapter VI",
+    subtitle: "Fragments of forever",
+    title: "A Keepsake of Moments",
     durationMs: 15000,
+    mood: "celebratory",
   },
   {
     id: "finish",
     label: "Finish",
-    eyebrow: "07 Final Message",
-    title: "A little forever",
+    emotionalLabel: "Forever Begins Here",
+    eyebrow: "Epilogue",
+    subtitle: "A little forever",
+    title: "Forever Begins Here",
     durationMs: 8000,
+    mood: "golden",
   },
 ];
 
@@ -157,7 +199,7 @@ function MemoryStage({
   const sceneRail = useMemo(
     () => [
       { label: "Gift", sceneIndex: null },
-      ...MEMORY_SCENES.map((scene, index) => ({ label: scene.label, sceneIndex: index })),
+      ...MEMORY_SCENES.map((scene, index) => ({ label: scene.emotionalLabel, sceneIndex: index })),
     ],
     []
   );
@@ -171,6 +213,7 @@ function MemoryStage({
     setActiveIndex((current) => Math.min(current + 1, MEMORY_SCENES.length - 1));
   }, []);
 
+  // Offscreen detection with pause/resume
   useEffect(() => {
     const stage = stageRef.current;
     if (!stage) return;
@@ -186,6 +229,19 @@ function MemoryStage({
     return () => observer.disconnect();
   }, []);
 
+  // Pause/resume video when offscreen
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video || activeScene.id !== "video") return;
+
+    if (isStageVisible) {
+      void video.play().catch(() => undefined);
+    } else {
+      video.pause();
+    }
+  }, [activeScene.id, isStageVisible]);
+
+  // Scene timer with pause/resume support
   useEffect(() => {
     remainingMsRef.current = activeScene.durationMs;
     timerStartedAtRef.current = null;
@@ -218,6 +274,7 @@ function MemoryStage({
     };
   }, [activeIndex, activeScene.durationMs, activeScene.id, advanceScene, isStageVisible]);
 
+  // Gallery rotation with offscreen pause
   useEffect(() => {
     if (!isStageVisible || activeScene.id !== "gallery" || gallery.length <= 1) return;
 
@@ -227,17 +284,6 @@ function MemoryStage({
 
     return () => window.clearInterval(interval);
   }, [activeScene.id, gallery.length, isStageVisible]);
-
-  useEffect(() => {
-    const video = videoRef.current;
-    if (!video || activeScene.id !== "video") return;
-
-    if (isStageVisible) {
-      void video.play().catch(() => undefined);
-    } else {
-      video.pause();
-    }
-  }, [activeScene.id, isStageVisible]);
 
   const goToScene = (index: number) => {
     remainingMsRef.current = MEMORY_SCENES[index]?.durationMs ?? null;
@@ -267,6 +313,48 @@ function MemoryStage({
     setActiveIndex(0);
     setGalleryIndex(0);
   };
+
+  /* ===== CINEMATIC MOOD-BASED LIGHTING ===== */
+  const sceneLighting = useMemo(() => {
+    switch (activeScene.mood) {
+      case "warm":
+        return {
+          ambient: "rgba(201,168,76,0.18)",
+          accent: "rgba(255,220,150,0.12)",
+          vignette: "rgba(0,0,0,0.58)",
+        };
+      case "golden":
+        return {
+          ambient: "rgba(201,168,76,0.22)",
+          accent: "rgba(255,248,222,0.16)",
+          vignette: "rgba(0,0,0,0.54)",
+        };
+      case "intimate":
+        return {
+          ambient: "rgba(183,110,121,0.14)",
+          accent: "rgba(255,236,182,0.14)",
+          vignette: "rgba(0,0,0,0.62)",
+        };
+      case "cool":
+        return {
+          ambient: "rgba(92,123,180,0.12)",
+          accent: "rgba(201,168,76,0.12)",
+          vignette: "rgba(0,0,0,0.66)",
+        };
+      case "celebratory":
+        return {
+          ambient: "rgba(201,168,76,0.24)",
+          accent: "rgba(255,244,214,0.18)",
+          vignette: "rgba(0,0,0,0.5)",
+        };
+      default:
+        return {
+          ambient: "rgba(201,168,76,0.15)",
+          accent: "rgba(255,255,255,0.08)",
+          vignette: "rgba(0,0,0,0.58)",
+        };
+    }
+  }, [activeScene.mood]);
 
   const renderPhotoFrame = () => (
     <motion.div
@@ -471,7 +559,7 @@ function MemoryStage({
           <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(115deg,transparent_0%,rgba(255,255,255,0.1)_44%,transparent_60%)] opacity-35" />
           <div className="pointer-events-none absolute bottom-5 left-5 right-5 sm:bottom-6 sm:left-6 sm:right-6">
             <p className="text-xs uppercase tracking-[0.28em]" style={{ color: LUXURY_GOLD }}>
-              Moving Memory
+              A Memory Comes Alive
             </p>
             {featuredVideo.title && <h3 className="mt-2 font-serif text-2xl text-white">{featuredVideo.title}</h3>}
           </div>
@@ -564,12 +652,12 @@ function MemoryStage({
     ].filter((action) => action.show);
 
     return (
-      <div className="mt-7 flex flex-wrap gap-3">
+      <div className="mt-10 flex flex-wrap gap-3">
         {actions.map((action, index) => (
           <motion.button
             key={action.label}
             type="button"
-            className="inline-flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C]/70"
+            className="inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A84C]/70"
             style={
               index === 0
                 ? {
@@ -583,7 +671,7 @@ function MemoryStage({
                   }
             }
             onClick={action.onClick}
-            whileHover={{ y: -2 }}
+            whileHover={{ y: -3, boxShadow: "0 8px 28px rgba(201,168,76,0.35)" }}
             whileTap={{ scale: 0.98 }}
           >
             <action.icon size={15} />
@@ -613,12 +701,32 @@ function MemoryStage({
     if (activeScene.id === "finish") {
       return (
         <div>
-          <p className="font-serif text-2xl leading-snug text-white sm:text-3xl">
+          {/* Cinematic divider */}
+          <motion.div
+            className="w-16 h-px mb-6"
+            style={{ background: `linear-gradient(90deg, ${LUXURY_GOLD}, transparent)` }}
+            initial={{ scaleX: 0, opacity: 0 }}
+            animate={{ scaleX: 1, opacity: 1 }}
+            transition={{ duration: 1.2, ease: "easeInOut" }}
+          />
+          {/* Closing quote with slow reveal */}
+          <motion.p
+            className="font-serif text-2xl leading-snug text-white sm:text-3xl"
+            initial={{ opacity: 0, y: 20, filter: "blur(10px)" }}
+            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
+          >
             {closingQuote?.text || "Every memory becomes more beautiful when it is shared with you."}
-          </p>
-          <p className="mt-5 text-sm uppercase tracking-[0.24em]" style={{ color: LUXURY_GOLD }}>
+          </motion.p>
+          <motion.p
+            className="mt-6 text-sm uppercase tracking-[0.28em]"
+            style={{ color: LUXURY_GOLD }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 1, delay: 0.8 }}
+          >
             {closingQuote?.signature || "- LoveVerse"}
-          </p>
+          </motion.p>
           {renderFinishActions()}
         </div>
       );
@@ -660,23 +768,63 @@ function MemoryStage({
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ duration: 0.85, ease: "easeOut" }}
     >
+      {/* Scene-specific cinematic lighting */}
       <div
         className="absolute inset-0 pointer-events-none opacity-80"
         style={{
-          background:
-            "radial-gradient(circle at 14% 18%, rgba(201,168,76,0.18), transparent 30%), radial-gradient(circle at 86% 74%, rgba(183,110,121,0.12), transparent 34%)",
+          background: `
+            radial-gradient(circle at 24% 22%, ${sceneLighting.ambient}, transparent 38%),
+            radial-gradient(circle at 76% 78%, ${sceneLighting.accent}, transparent 42%),
+            radial-gradient(circle at 50% 50%, rgba(255,220,150,0.03), transparent 60%)
+          `,
+        }}
+      />
+
+      {/* Vignette overlay for cinematic depth */}
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{
+          background: `radial-gradient(ellipse at center, transparent 55%, ${sceneLighting.vignette} 100%)`,
         }}
       />
 
       <div className="relative mb-6 flex flex-col gap-6 sm:mb-8 lg:gap-7">
         <div className="px-1 sm:px-2 lg:px-3">
           <div>
-            <p className="text-xs uppercase tracking-[0.28em]" style={{ color: LUXURY_GOLD }}>
-              Memory Stage
-            </p>
-            <h2 className="mt-2 font-serif text-2xl text-white sm:text-3xl">
-              {activeScene.title}
-            </h2>
+            {/* Cinematic chapter eyebrow */}
+            <motion.p
+              className="text-xs uppercase tracking-[0.32em] font-light"
+              style={{ color: `${LUXURY_GOLD}AA` }}
+              key={`eyebrow-${activeScene.id}`}
+              initial={{ opacity: 0, y: -6 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, ease: "easeOut" }}
+            >
+              {activeScene.eyebrow}
+            </motion.p>
+            {/* Emotional scene title */}
+            <motion.h2
+              className="mt-2 font-serif text-2xl text-white sm:text-3xl"
+              key={`title-${activeScene.id}`}
+              initial={{ opacity: 0, y: 8, filter: "blur(6px)" }}
+              animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+              transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+            >
+              {activeScene.emotionalLabel}
+            </motion.h2>
+            {/* Scene subtitle */}
+            {activeScene.subtitle && (
+              <motion.p
+                className="mt-1 text-sm font-light tracking-wide"
+                style={{ color: "rgba(245,240,235,0.5)" }}
+                key={`subtitle-${activeScene.id}`}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.6, delay: 0.3 }}
+              >
+                {activeScene.subtitle}
+              </motion.p>
+            )}
           </div>
         </div>
 
@@ -765,7 +913,7 @@ function MemoryStage({
                       />
                     </motion.span>
                     <span
-                      className="w-full truncate text-center text-[9px] font-semibold uppercase tracking-[0.12em] sm:text-[10px] md:text-[11px]"
+                      className="w-full truncate text-center text-[9px] font-semibold uppercase tracking-[0.08em] sm:text-[10px] md:text-[11px]"
                       style={{
                         color: isCurrent ? WARM_WHITE : isComplete ? LUXURY_GOLD : "rgba(245,240,235,0.34)",
                       }}
@@ -794,6 +942,7 @@ function MemoryStage({
         </div>
       </div>
 
+      {/* Main content grid with crossfade transitions */}
       <div className="relative grid gap-5 sm:gap-6 lg:min-h-[560px] lg:grid-cols-[minmax(0,1.08fr)_minmax(360px,0.92fr)]">
         <div className="relative min-h-[320px] sm:min-h-[420px] lg:min-h-full">
           <AnimatePresence mode="wait">
@@ -803,7 +952,7 @@ function MemoryStage({
               initial={{ opacity: 0, scale: 0.985, filter: "blur(14px)" }}
               animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
               exit={{ opacity: 0, scale: 1.012, filter: "blur(12px)" }}
-              transition={{ duration: 0.72, ease: "easeOut" }}
+              transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             >
               {renderMedia()}
             </motion.div>
@@ -829,7 +978,7 @@ function MemoryStage({
               initial={{ opacity: 0, y: 18, filter: "blur(10px)" }}
               animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
               exit={{ opacity: 0, y: -12, filter: "blur(8px)" }}
-              transition={{ duration: 0.58, ease: "easeOut" }}
+              transition={{ duration: 0.58, ease: [0.16, 1, 0.3, 1] }}
             >
               {renderStory()}
             </motion.div>

@@ -12,7 +12,7 @@ interface MemoryTabsProps {
   availableTabs: MemoryTab[];
 }
 
-const tabConfig: Record<MemoryTab, { label: string; icon: React.ElementType }> = {
+const tabConfig: Record<MemoryTab, { label: string; icon: React.ComponentType<{ size?: number; className?: string }> }> = {
   gallery: { label: "Gallery", icon: Image },
   timeline: { label: "Timeline", icon: Calendar },
   videos: { label: "Videos", icon: Play },
@@ -26,7 +26,7 @@ export default function MemoryTabs({ activeTab, onTabChange, availableTabs }: Me
       <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
         {availableTabs.map((tab) => {
           const config = tabConfig[tab];
-          const Icon = config.icon;
+          const IconComponent = config.icon;
           const isActive = activeTab === tab;
           return (
             <motion.button
@@ -52,7 +52,7 @@ export default function MemoryTabs({ activeTab, onTabChange, availableTabs }: Me
                   transition={motionPresets.hover}
                 />
               )}
-              <Icon size={14} className="relative z-10" />
+              <IconComponent size={14} className="relative z-10" />
               <span className="relative z-10">{config.label}</span>
             </motion.button>
           );

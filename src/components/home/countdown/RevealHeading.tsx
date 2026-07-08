@@ -21,11 +21,11 @@ export default function RevealHeading({
   namesVisible,
 }: RevealHeadingProps) {
   return (
-    <div className="flex flex-col items-center lg:items-start gap-3">
+    <div className="flex flex-col items-center lg:items-start gap-4">
       {/* Badge */}
       {badge && (
         <motion.div
-          className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full"
+          className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full"
           style={{
             backgroundColor: "rgba(201, 168, 76, 0.08)",
             border: "1px solid rgba(201, 168, 76, 0.2)",
@@ -39,7 +39,7 @@ export default function RevealHeading({
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <span
-            className="text-[11px] font-semibold tracking-[0.08em] uppercase"
+            className="text-[10px] font-semibold tracking-[0.12em] uppercase"
             style={{ color: LUXURY_GOLD }}
           >
             {badge}
@@ -47,25 +47,37 @@ export default function RevealHeading({
         </motion.div>
       )}
 
-      {/* Title */}
-      <motion.h2
-        className="font-serif text-[clamp(1.8rem,4vw,3rem)] font-bold leading-[1.1] tracking-tight"
-        style={{ color: WARM_WHITE }}
-        initial={{ opacity: 0, y: 20 }}
-        animate={
-          titleVisible
-            ? { opacity: 1, y: 0 }
-            : { opacity: 0, y: 20 }
-        }
-        transition={{ duration: 0.8, ease: "easeOut" }}
-      >
-        {title}
-      </motion.h2>
+      {/* Title - editorial serif with refined spacing */}
+      <div className="relative">
+        <motion.h2
+          className="font-serif text-[clamp(1.8rem,5vw,3.2rem)] font-bold leading-[1.08] tracking-tight"
+          style={{ color: WARM_WHITE }}
+          initial={{ opacity: 0, y: 20 }}
+          animate={
+            titleVisible
+              ? { opacity: 1, y: 0 }
+              : { opacity: 0, y: 20 }
+          }
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+        >
+          {title}
+        </motion.h2>
+        {/* Subtle underline accent */}
+        <motion.div
+          className="absolute -bottom-2 left-0 h-px"
+          style={{
+            background: `linear-gradient(90deg, ${LUXURY_GOLD}, transparent)`,
+          }}
+          initial={{ width: "0%" }}
+          animate={titleVisible ? { width: "40%" } : { width: "0%" }}
+          transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
+        />
+      </div>
 
       {/* Couple Names */}
       {coupleNames && (
         <motion.div
-          className="flex items-center gap-2"
+          className="flex items-center gap-3 mt-1"
           initial={{ opacity: 0, y: 15, scale: 0.95 }}
           animate={
             namesVisible
@@ -74,12 +86,14 @@ export default function RevealHeading({
           }
           transition={{ duration: 0.7, ease: "easeOut" }}
         >
+          <span className="h-px w-6" style={{ background: LUXURY_GOLD }} />
           <span
-            className="font-serif text-xl sm:text-2xl font-light tracking-wide"
+            className="font-serif text-lg sm:text-xl font-light tracking-wider"
             style={{ color: `${LUXURY_GOLD}CC` }}
           >
             {coupleNames}
           </span>
+          <span className="h-px w-6" style={{ background: LUXURY_GOLD }} />
         </motion.div>
       )}
     </div>

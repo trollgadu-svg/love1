@@ -1,19 +1,18 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 export default function EditorialHomeHero() {
   return (
     <section className="relative min-h-screen flex items-end overflow-hidden bg-[#171717]">
       {/* BACKGROUND IMAGE */}
       <div className="absolute inset-0">
-        <Image
+        <SmartImage
           src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781890580/pexels-borishamer-13983807_zqkaqr.jpg"
           alt="LoveVerse"
-          fill
-          sizes="100vw"
           className="object-cover"
           priority
+          variant="hero"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#171717] via-[#171717]/60 to-[#171717]/20" />
       </div>

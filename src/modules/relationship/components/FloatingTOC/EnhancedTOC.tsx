@@ -12,6 +12,7 @@ interface EnhancedTOCProps {
 export function EnhancedTOC({ items, compact = false }: EnhancedTOCProps) {
   const [activeId, setActiveId] = useState("");
   const [progress, setProgress] = useState(0);
+  const [completedCount, setCompletedCount] = useState(0);
   const flatItems = useMemo(() => flattenToc(items), [items]);
 
   const handleScroll = useCallback(() => {
@@ -37,16 +38,17 @@ export function EnhancedTOC({ items, compact = false }: EnhancedTOCProps) {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [handleScroll]);
 
+  useEffect(() => {
+    const count = flatItems.filter((item) => {
+      const el = document.getElementById(item.id);
+      return el ? el.getBoundingClientRect().top < 128 : false;
+    }).length;
+    setCompletedCount(count);
+  }, [flatItems, activeId]);
+
   if (!flatItems.length) return null;
 
-  const completedCount =
-    typeof document === "undefined"
-      ? 0
-      : flatItems.filter((item) => {
-          const el = document.getElementById(item.id);
-          return el ? el.getBoundingClientRect().top < 128 : false;
-        }).length;
-  const overallPercent = Math.round((completedCount / flatItems.length) * 100);
+  const overallPercent = flatItems.length > 0 ? Math.round((completedCount / flatItems.length) * 100) : 0;
 
   return (
     <div className={compact ? "space-y-3" : "space-y-4"}>

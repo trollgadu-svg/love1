@@ -1,5 +1,5 @@
-import Image from 'next/image';
 import Link from "next/link";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Script from "next/script";
 import { Metadata } from "next";
 import {
@@ -214,11 +214,12 @@ export default function Page() {
         {/* ─────── HERO ─────── */}
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0">
-            <Image
+            <SmartImage
               src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310086/mike-swigunski-k9Zeq6EH_bk-unsplash_dxflcv.jpg"
               alt="Maldives vs Bali - Honeymoon Comparison"
-              fill className="object-cover scale-105"
+              className="object-cover scale-105"
               priority
+              sizes="100vw"
             />
           </div>
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/60 to-black/90" />
@@ -322,12 +323,12 @@ export default function Page() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-6">
             <article className="group relative overflow-hidden rounded-2xl md:rounded-3xl bg-slate-900">
               <div className="relative h-64 md:h-80 overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310091/rayyu-maldives-xPsFXsbXJRg-unsplash_w0mffo.jpg"
                   alt="Maldives overwater villa honeymoon"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="4/3"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
@@ -339,12 +340,12 @@ export default function Page() {
             </article>
             <article className="group relative overflow-hidden rounded-2xl md:rounded-3xl bg-slate-900">
               <div className="relative h-64 md:h-80 overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg"
                   alt="Bali temple honeymoon"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover transition-all duration-700 group-hover:scale-110"
+                  aspectRatio="4/3"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
                 />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
@@ -665,7 +666,7 @@ export default function Page() {
                 className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900"
               >
                 <div className="relative aspect-[16/9]">
-                  <Image src={item.image} alt={item.label} fill className="object-cover transition-all duration-700 group-hover:scale-110" />
+                  <SmartImage src={item.image} alt={item.label} className="object-cover transition-all duration-700 group-hover:scale-110" aspectRatio="16/9" />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-4 md:p-5">

@@ -1,5 +1,5 @@
-﻿import Image from 'next/image';
-import { dateIdeas } from "@/data/dateIdeas";
+﻿import { dateIdeas } from "@/data/dateIdeas";
+import { SmartImage } from "@/components/ui/SmartImage";
 import DateIdeasGrid from "@/components/dateIdeas/DateIdeasGrid";
 import Link from "next/link";
 import Script from "next/script";
@@ -149,11 +149,13 @@ export default function DateIdeasPage() {
         {/* ─────── HERO ─────── */}
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0">
-            <Image
+            <SmartImage
               src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2000&auto=format&fit=crop"
-              alt="Romantic Date Ideas"
-              fill className="object-cover scale-105"
+              alt="Romantic Date Ideas For Couples"
+              className="object-cover scale-105"
               priority
+              sizes="100vw"
+              variant="hero"
             />
           </div>
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/60 to-black/90" />
@@ -238,7 +240,7 @@ export default function DateIdeasPage() {
                 className="group relative overflow-hidden rounded-2xl md:rounded-3xl bg-slate-900"
               >
                 <div className="relative aspect-[3/4]">
-                  <Image src={card.image} alt={card.title} fill className="object-cover transition-all duration-700 group-hover:scale-110" />
+                  <SmartImage src={card.image} alt={card.title} className="object-cover transition-all duration-700 group-hover:scale-110" aspectRatio="3/4" />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
                 <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-amber-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -297,7 +299,7 @@ export default function DateIdeasPage() {
                 className="group relative overflow-hidden rounded-xl md:rounded-2xl bg-slate-900"
               >
                 <div className="relative aspect-[4/5] sm:aspect-[4/3]">
-                  <Image src={idea.image} alt={idea.title} fill className="object-cover transition-all duration-700 group-hover:scale-110" />
+                  <SmartImage src={idea.image} alt={idea.title} className="object-cover transition-all duration-700 group-hover:scale-110" aspectRatio="4/5" />
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-3 md:p-5">

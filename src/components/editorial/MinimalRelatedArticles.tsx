@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { Clock3 } from "lucide-react";
 
@@ -46,12 +46,12 @@ export default function MinimalRelatedArticles({
             >
               {/* IMAGE */}
               <div className="relative h-[240px] sm:h-[300px] lg:h-[360px] overflow-hidden mb-5">
-                <Image
+                <SmartImage
                   src={article.image}
                   alt={article.title}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover group-hover:scale-105 transition-transform duration-1000"
+                  aspectRatio="4/3"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
               </div>
 
