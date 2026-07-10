@@ -1,7 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
-
+import { SmartImage } from '@/components/ui/SmartImage';
 const pageUrl = 'https://myloveverse.com/gifts/experience-gifts-for-couples';
 
 export const metadata: Metadata = {
@@ -230,14 +229,15 @@ export default function ExperienceGiftsForCouplesPage() {
       {/* ===== HERO ===== */}
       <section className="relative overflow-hidden bg-[#111111] min-h-[85vh] flex items-center justify-center px-4 sm:px-6 lg:px-8">
         <div className="absolute inset-0">
-          <Image
+          <SmartImage
             src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=1920"
             alt="Luxury experience gifts for couples - romantic escapes and adventures by LoveVerse"
             fill
             className="object-cover"
             priority
             sizes="100vw"
-          />
+          variant="hero"
+        />
           <div className="absolute inset-0 bg-gradient-to-r from-[#111111]/90 via-[#111111]/70 to-[#111111]/50" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/60 via-transparent to-[#111111]/40" />
         </div>
@@ -337,7 +337,7 @@ export default function ExperienceGiftsForCouplesPage() {
               </div>
             </div>
             <div className="relative h-80 sm:h-96 lg:h-[500px] overflow-hidden rounded-[32px] bg-[#111111]">
-              <Image
+              <SmartImage
                 src="https://images.unsplash.com/photo-1518893883800-45cd0954574b?q=80&w=800"
                 alt="Romantic couple sharing an experience gift - luxury sunset moment"
                 fill
@@ -447,7 +447,7 @@ export default function ExperienceGiftsForCouplesPage() {
             ].map((item) => (
               <div key={item.title} className="group relative overflow-hidden rounded-[24px] bg-[#111111]">
                 <div className="relative h-56 w-full sm:h-64">
-                  <Image
+                  <SmartImage
                     src={item.src}
                     alt={item.alt}
                     fill
@@ -529,7 +529,7 @@ export default function ExperienceGiftsForCouplesPage() {
             ].map((item) => (
               <div key={item.title} className="group relative overflow-hidden rounded-[24px] bg-[#111111]">
                 <div className="relative h-56 w-full sm:h-64">
-                  <Image
+                  <SmartImage
                     src={item.src}
                     alt={item.alt}
                     fill
@@ -685,7 +685,7 @@ export default function ExperienceGiftsForCouplesPage() {
             ].map((item) => (
               <div key={item.title} className="group relative overflow-hidden rounded-[24px] bg-[#111111]">
                 <div className="relative h-56 w-full sm:h-64">
-                  <Image
+                  <SmartImage
                     src={item.src}
                     alt={item.alt}
                     fill
@@ -725,7 +725,7 @@ export default function ExperienceGiftsForCouplesPage() {
                 className="grid gap-8 lg:grid-cols-[1fr,1.2fr] lg:items-center"
               >
                 <div className="relative h-64 sm:h-80 lg:h-[400px] overflow-hidden rounded-[32px] bg-[#111111] order-last lg:order-first">
-                  <Image
+                  <SmartImage
                     src={story.image}
                     alt={`${story.title} - LoveVerse couple story`}
                     fill
@@ -820,7 +820,7 @@ export default function ExperienceGiftsForCouplesPage() {
             ].map((item) => (
               <div key={item.title} className="group relative overflow-hidden rounded-[24px] bg-[#111111]">
                 <div className="relative h-64 w-full sm:h-80">
-                  <Image
+                  <SmartImage
                     src={item.src}
                     alt={item.alt}
                     fill

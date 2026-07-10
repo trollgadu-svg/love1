@@ -116,7 +116,6 @@ const footerHubLinks = [
     { title: "Honeymoon Destinations", href: "/travel/honeymoon-destinations" },
     { title: "Proposal Destinations", href: "/travel/proposal-destinations" },
     { title: "Travel Date Ideas", href: "/date-ideas/travel-date-ideas" },
-    { title: "Romantic Getaways", href: "/travel/romantic-destinations" },
     { title: "Paris Guide", href: "/travel/paris-for-couples" },
     { title: "Maldives Guide", href: "/travel/maldives-honeymoon-guide" },
     { title: "Bali Guide", href: "/travel/bali-romantic-guide" },

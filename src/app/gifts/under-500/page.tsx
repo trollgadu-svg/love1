@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import Image from 'next/image';
+import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, ArrowRight, Star, Sparkles, TrendingUp, Calendar, ChevronRight, Award, BookOpen, Quote, Search, MapPin, Clock, Sun } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
@@ -371,7 +371,9 @@ export default function Under500Page() {
             </div>
             <div className="order-1 lg:order-2 relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl h-[300px] sm:h-[400px] lg:h-[550px]">
-                <Image src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=600&h=700&fit=crop" alt="Gifts for girlfriend" fill className="object-cover" />
+                <SmartImage src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=600&h=700&fit=crop" alt="Gifts for girlfriend" fill className="object-cover"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-amber-950/60 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-xl">
                   <div className="flex items-center gap-2 mb-2">
@@ -393,7 +395,9 @@ export default function Under500Page() {
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <div className="relative">
               <div className="relative rounded-3xl overflow-hidden shadow-2xl h-[300px] sm:h-[400px] lg:h-[550px]">
-                <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000955/jens-kreuter-PKnn-nXCNhs-unsplash_ckxrkq.jpg" alt="Gifts for boyfriend" fill className="object-cover" />
+                <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000955/jens-kreuter-PKnn-nXCNhs-unsplash_ckxrkq.jpg" alt="Gifts for boyfriend" fill className="object-cover"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-amber-950/60 via-transparent to-transparent" />
                 <div className="absolute top-4 right-4 bg-amber-400 text-gray-900 rounded-xl px-4 py-2 shadow-xl flex items-center gap-2">
                   <Star className="h-4 w-4 fill-current" />

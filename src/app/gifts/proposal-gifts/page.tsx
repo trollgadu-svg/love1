@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { SmartImage } from '@/components/ui/SmartImage';
 import { Metadata } from 'next';
 import Link from 'next/link';
 
@@ -184,14 +184,15 @@ export default function ProposalGiftsPage() {
       {/* ===== HERO ===== */}
       <section className="relative overflow-hidden bg-[#111111] px-4 py-20 sm:px-6 lg:px-8 lg:py-32">
         <div className="absolute inset-0 opacity-20">
-          <Image
+          <SmartImage
             src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200"
             alt=""
             fill
             className="object-cover"
             priority
             sizes="100vw"
-          />
+          variant="hero"
+        />
         </div>
         <div className="relative mx-auto max-w-7xl">
           <div className="mx-auto max-w-7xl text-center">
@@ -274,7 +275,7 @@ export default function ProposalGiftsPage() {
                 className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
               >
                 <div className="relative h-64 w-full overflow-hidden sm:h-80 md:h-96">
-                  <Image
+                  <SmartImage
                     src={item.image}
                     alt={`${item.title} proposal destination`}
                     fill
@@ -489,7 +490,7 @@ export default function ProposalGiftsPage() {
               className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
             >
               <div className="relative h-80 w-full md:h-[500px]">
-                <Image
+                <SmartImage
                   src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200"
                   alt="Paris proposal under the Eiffel Tower"
                   fill
@@ -517,7 +518,7 @@ export default function ProposalGiftsPage() {
                 className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
               >
                 <div className="relative h-56 w-full md:h-60">
-                  <Image
+                  <SmartImage
                     src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1200"
                     alt="Romantic proposal with love letter"
                     fill
@@ -538,7 +539,7 @@ export default function ProposalGiftsPage() {
                 className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
               >
                 <div className="relative h-56 w-full md:h-60">
-                  <Image
+                  <SmartImage
                     src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?q=80&w=1200"
                     alt="Sunset proposal on a yacht"
                     fill
@@ -586,7 +587,7 @@ export default function ProposalGiftsPage() {
                 className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
               >
                 <div className="relative h-72 w-full">
-                  <Image
+                  <SmartImage
                     src={item.image}
                     alt={`${item.title} proposal style`}
                     fill
@@ -646,7 +647,7 @@ export default function ProposalGiftsPage() {
                 className="group overflow-hidden rounded-[32px] bg-white transition-all hover:-translate-y-1"
               >
                 <div className="relative h-56 w-full md:h-72">
-                  <Image
+                  <SmartImage
                     src={destination.image}
                     alt={`${destination.label} proposal destination`}
                     fill
@@ -711,7 +712,7 @@ export default function ProposalGiftsPage() {
                 className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
               >
                 <div className="relative h-72 w-full">
-                  <Image
+                  <SmartImage
                     src={item.image}
                     alt={`${item.title} proposal gifts`}
                     fill

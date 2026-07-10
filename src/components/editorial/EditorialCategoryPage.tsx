@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { Clock3, Heart } from "lucide-react";
 import { useState } from "react";
@@ -98,12 +98,13 @@ export default function EditorialCategoryPage({
       {/* 1. HERO */}
       <section className="relative min-h-[60vh] sm:min-h-[70vh] flex items-end overflow-hidden bg-[#171717]">
         <div className="absolute inset-0">
-          <Image
+          <SmartImage
             src={heroImage}
             alt={title}
             fill
             sizes="100vw"
             className="object-cover"
+            variant="hero"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#171717] via-[#171717]/60 to-[#171717]/20" />
@@ -135,12 +136,13 @@ export default function EditorialCategoryPage({
             </span>
             <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-10 sm:gap-12 lg:gap-16 mt-8 items-center">
               <div className="relative h-[300px] sm:h-[400px] lg:h-[480px] overflow-hidden">
-                <Image
+                <SmartImage
                   src={firstStory.image}
                   alt={firstStory.title}
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
+                  variant="featured"
                 />
               </div>
               <div>
@@ -196,12 +198,13 @@ export default function EditorialCategoryPage({
                 className="group block"
               >
                 <div className="relative h-[240px] sm:h-[300px] lg:h-[360px] overflow-hidden mb-5">
-                  <Image
+                  <SmartImage
                     src={story.image}
                     alt={story.title}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-1000"
+                    variant="card"
                   />
                 </div>
                 <div className="flex items-center gap-2 text-[#5A5552] mb-2">
@@ -245,12 +248,13 @@ export default function EditorialCategoryPage({
                 className="group block"
               >
                 <div className="relative h-[200px] sm:h-[250px] lg:h-[300px] overflow-hidden mb-4">
-                  <Image
+                  <SmartImage
                     src={story.image}
                     alt={story.title}
                     fill
                     sizes="(max-width: 768px) 100vw, 25vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-1000"
+                    variant="card"
                   />
                 </div>
                 <h3
@@ -350,7 +354,7 @@ export default function EditorialCategoryPage({
             ].map((dest, i) => (
               <Link key={i} href={dest.slug} className="group block">
                 <div className="relative h-[220px] sm:h-[280px] lg:h-[340px] overflow-hidden">
-                  <Image src={dest.image} alt={dest.name} fill sizes="100vw" className="object-cover group-hover:scale-105 transition-transform duration-1000" />
+                  <SmartImage src={dest.image} alt={dest.name} fill sizes="100vw" className="object-cover group-hover:scale-105 transition-transform duration-1000" variant="card" />
                   <div className="absolute inset-0 bg-[#171717]/40" />
                   <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-10 lg:p-12">
                     <h3 className="text-white text-[36px] sm:text-[48px] lg:text-[60px] leading-[0.9] tracking-[-0.03em] font-black" style={{ fontFamily: "'Playfair Display', serif" }}>{dest.name}</h3>

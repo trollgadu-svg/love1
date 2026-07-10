@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -214,7 +214,7 @@ export default function ProposalDestinations({ category }: ProposalDestinationsP
           >
             {/* IMAGE */}
             <div className="w-[80px] h-[80px] sm:w-[100px] sm:h-[100px] shrink-0 overflow-hidden bg-[#F6EEE7]">
-              <Image
+              <SmartImage
                 src={dest.image}
                 alt={dest.name}
                 width={100}

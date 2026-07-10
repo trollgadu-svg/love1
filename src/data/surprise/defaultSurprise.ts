@@ -52,7 +52,7 @@ export const defaultSurprise = {
   countdown: {
     enabled: true,
     /** Use ISO format. If no offset is included, timezone is applied for known zones. */
-    date: "2026-07-08T23:30:00.000",
+    date: "2026-07-11T01:45:00.000",
     timezone: "Asia/Kolkata",
   },
 
@@ -92,11 +92,11 @@ export const defaultSurprise = {
   /*  BACKGROUND MUSIC                                                   */
   /* ------------------------------------------------------------------ */
   music: {
-    enabled: true,
-    autoplayAfterInteraction: true,
-    loop: true,
+    enabled: false,
+    autoplayAfterInteraction: false,
+    loop: false,
     volume: 0.5,
-    src: "/audio/surprise-background.mp3",
+    src: "",
   },
 
   /* ------------------------------------------------------------------ */

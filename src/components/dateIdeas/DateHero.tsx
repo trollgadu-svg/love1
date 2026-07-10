@@ -1,15 +1,17 @@
-﻿import Image from "next/image";
+﻿import { SmartImage } from "@/components/ui/SmartImage";
 
 export default function DateHero() {
   return (
     <section className="relative min-h-[90vh] sm:min-h-[100vh] overflow-hidden text-white">
       <div className="absolute inset-0">
-        <Image
-          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2000&auto=format&fit=crop"
+        <SmartImage
+          src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811624/resized_andre-jackson-IXLS59CTgDE-unsplash_vkw8xd.webp"
           alt="Luxury romantic date experience"
           fill
           sizes="100vw"
           className="object-cover"
+          variant="hero"
+          priority
         />
       </div>
 

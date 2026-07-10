@@ -9,6 +9,7 @@ interface SmartImageProps {
   alt: string;
   width?: number;
   height?: number;
+  fill?: boolean;
   className?: string;
   priority?: boolean;
   sizes?: string;
@@ -72,6 +73,7 @@ export function SmartImage({
   alt,
   width,
   height,
+  fill,
   className = '',
   priority = false,
   sizes,
@@ -81,22 +83,21 @@ export function SmartImage({
 }: SmartImageProps) {
   const config = VARIANT_CONFIG[variant];
 
-  // ── HERO / PRIORITY: use next/image ──
-  if (priority) {
+  // ── HERO / PRIORITY: use next/image (skip for Cloudinary URLs, or when no dimensions) ──
+  if (priority && !isCloudinaryUrl(src) && (fill || (width && height))) {
     const heroWidths = VARIANT_CONFIG.hero.widths;
     const heroSrc = transformCloudinaryUrl(src, `f_auto,q_auto,c_limit,w_${heroWidths[heroWidths.length - 1]}`);
 
-    if (width && height) {
+    if (fill) {
       return (
         <Image
           src={heroSrc}
           alt={alt}
-          width={width}
-          height={height}
+          fill
           className={className}
           priority
           fetchPriority="high"
-          sizes={sizes || '100vw'}
+          sizes={sizes || "100vw"}
           quality={config.quality}
           referrerPolicy={referrerPolicy as any}
         />
@@ -107,11 +108,12 @@ export function SmartImage({
       <Image
         src={heroSrc}
         alt={alt}
-        fill
+        width={width}
+        height={height}
         className={className}
         priority
         fetchPriority="high"
-        sizes={sizes || '100vw'}
+        sizes={sizes || "100vw"}
         quality={config.quality}
         referrerPolicy={referrerPolicy as any}
       />
@@ -119,8 +121,12 @@ export function SmartImage({
   }
 
   // ── DECORATIVE / LAZY: native <img> with srcSet ──
-  const srcSet = generateSrcSet(src, config.widths);
-  const defaultWidth = config.widths[config.widths.length - 1];
+  const widths =
+    variant === "hero"
+      ? VARIANT_CONFIG.hero.widths
+      : config.widths;
+  const srcSet = generateSrcSet(src, widths);
+  const defaultWidth = widths[widths.length - 1];
   const defaultSrc = transformCloudinaryUrl(src, `f_auto,q_auto,c_limit,w_${defaultWidth}`);
 
   return (
@@ -130,17 +136,24 @@ export function SmartImage({
       srcSet={srcSet || undefined}
       sizes={
         sizes ??
-        '(max-width:768px) 100vw, (max-width:1200px) 50vw, 33vw'
+        (variant === "hero"
+          ? "100vw"
+          : "(max-width:768px) 100vw, (max-width:1200px) 50vw, 33vw")
       }
       width={width || undefined}
       height={height || undefined}
-      loading="lazy"
-      decoding="async"
+      loading={variant === "hero" ? "eager" : "lazy"}
+      fetchPriority={variant === "hero" ? "high" : "auto"}
+      decoding={variant === "hero" ? "sync" : "async"}
       className={className}
       referrerPolicy={referrerPolicy as any}
       style={
         aspectRatio
-          ? { aspectRatio, width: '100%', height: 'auto' }
+          ? {
+              aspectRatio,
+              width: "100%",
+              ...(variant !== "hero" && { height: "auto" }),
+            }
           : undefined
       }
     />

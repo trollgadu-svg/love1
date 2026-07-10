@@ -6,14 +6,10 @@ import { Download, RotateCcw, Share2 } from "lucide-react";
 import dynamic from "next/dynamic";
 import BackgroundGlow from "./BackgroundGlow";
 import FloatingParticles from "./FloatingParticles";
-import LuxuryGift from "./LuxuryGift";
 import LuxuryBadge from "./LuxuryBadge";
 import CountdownTimer from "./CountdownTimer";
 import CountdownCTA from "./CountdownCTA";
 import TrustBadges from "./TrustBadges";
-import LuxuryRibbon from "./LuxuryRibbon";
-import LuxuryGiftDoors from "./LuxuryGiftDoors";
-import LuxuryLightBloom from "./LuxuryLightBloom";
 import RevealParticles from "./RevealParticles";
 import SectionGlow from "./SectionGlow";
 
@@ -1028,6 +1024,9 @@ export default function CountdownSection({
     reveal.phase === RevealPhase.LIGHT_BLOOM ||
     reveal.phase === RevealPhase.READY_FOR_PHASE_2B;
 
+  // This is just used to trigger the MemoryStage; the 3D gift handles phases internally
+  void isBoxOpen;
+
   const mediaCollection: MediaCollection = useMemo(
     () => ({
       videos: media?.videos || [],
@@ -1118,76 +1117,12 @@ export default function CountdownSection({
                 exit={{ opacity: 0, y: -20, filter: "blur(10px)" }}
                 transition={{ duration: 0.5 }}
               >
-                {/* LEFT - Luxury Gift */}
+                {/* LEFT - 3D Gift Scene */}
                 <motion.div
                   className="order-2 lg:order-1 relative"
                   variants={fadeSlideUp}
                 >
-                  <div className="relative">
-                    {/* Standard gift box (shown before reveal) */}
-                    {!isRevealing && <LuxuryGift />}
-
-                    {/* Awakening gift box (during reveal phases) */}
-                    {isRevealing && (
-                      <motion.div
-                        className="relative flex items-center justify-center w-full h-full min-h-[300px] sm:min-h-[400px] lg:min-h-[500px]"
-                        animate={
-                          reveal.phase === RevealPhase.BOX_AWAKENING
-                            ? {
-                                scale: [1, 1.02, 1],
-                                rotate: [-0.5, 0.5, 0],
-                              }
-                            : isBoxOpen
-                            ? { scale: 1, rotate: 0 }
-                            : {}
-                        }
-                        transition={{ duration: 2, ease: "easeInOut" }}
-                      >
-                        {/* Pedestal glow */}
-                        <motion.div
-                          className="absolute bottom-[15%] w-[200px] h-[60px] rounded-full"
-                          style={{
-                            background: `radial-gradient(ellipse, rgba(201, 168, 76, 0.3) 0%, transparent 70%)`,
-                          }}
-                          animate={{
-                            scale: [1, 1.15, 1],
-                            opacity: [0.5, 0.9, 0.5],
-                          }}
-                          transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-                        />
-
-                        {/* Gift box with doors */}
-                        <motion.div
-                          className="relative w-[160px] h-[140px] sm:w-[200px] sm:h-[175px]"
-                          animate={
-                            reveal.phase === RevealPhase.BOX_AWAKENING
-                              ? {
-                                  scale: [1, 1.02, 1],
-                                }
-                              : {}
-                          }
-                          transition={{ duration: 2, ease: "easeInOut" }}
-                        >
-                          <LuxuryGiftDoors phase={reveal.phase}>
-                            <LuxuryLightBloom phase={reveal.phase} />
-                          </LuxuryGiftDoors>
-
-                          {/* Ribbon overlay */}
-                          <LuxuryRibbon phase={reveal.phase} />
-                        </motion.div>
-
-                        {/* Soft reflection */}
-                        <motion.div
-                          className="absolute -bottom-8 left-1/2 -translate-x-1/2 w-[140px] h-[20px] rounded-full"
-                          style={{
-                            background: `radial-gradient(ellipse, rgba(201, 168, 76, 0.15) 0%, transparent 70%)`,
-                          }}
-                          animate={{ opacity: isBoxOpen ? 0.8 : 0.3 }}
-                          transition={{ duration: 1 }}
-                        />
-                      </motion.div>
-                    )}
-                  </div>
+                  <LazyThreeGift phase={reveal.phase} />
                 </motion.div>
 
                 {/* RIGHT - Content */}

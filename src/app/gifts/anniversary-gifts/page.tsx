@@ -1,7 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
-
+import { SmartImage } from '@/components/ui/SmartImage';
 export const metadata: Metadata = {
   title: 'Best Anniversary Gifts : Romantic & Meaningful Ideas | LoveVerse',
   description: 'Celebrate your relationship milestone with the best anniversary gifts. From luxury experiences to personalized keepsakes — curated gifts for wife, husband, and every love story.',
@@ -85,13 +84,14 @@ export default function AnniversaryGiftsPage() {
       {/* HERO — Full-width image, dark overlay    */}
       {/* ─────────────────────────────────────── */}
       <section className="relative h-[90vh] min-h-[600px]">
-        <Image
+        <SmartImage
           src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116427/pablo-heimplatz-ZODcBkEohk8-unsplash_lyfljx.jpg"
           alt="Anniversary celebration"
           fill
           className="object-cover"
           priority
           sizes="100vw"
+          variant="hero"
         />
         <div className="absolute inset-0 bg-black/50" />
 
@@ -133,7 +133,7 @@ export default function AnniversaryGiftsPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-12 gap-4 auto-rows-[280px] md:auto-rows-[400px]">
             <div className="relative col-span-12 md:col-span-7 row-span-1 rounded-[28px] overflow-hidden">
-              <Image
+              <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116427/pexels-jill-burrow-6636027_codmuj.jpg"
                 alt="Romantic anniversary flowers"
                 fill
@@ -143,7 +143,7 @@ export default function AnniversaryGiftsPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
             </div>
             <div className="relative col-span-12 md:col-span-5 row-span-1 rounded-[28px] overflow-hidden">
-              <Image
+              <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781977770/veronika-martinelli-gqzHugD7epc-unsplash_c2vhgo.jpg"
                 alt="Romantic anniversary dinner"
                 fill
@@ -153,7 +153,7 @@ export default function AnniversaryGiftsPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
             </div>
             <div className="relative col-span-12 sm:col-span-4 row-span-1 rounded-[28px] overflow-hidden">
-              <Image
+              <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811626/resized_leo_visions-hqUkno6qO9Q-unsplash_jhmbi9.webp"
                 alt="Anniversary travel"
                 fill
@@ -162,7 +162,7 @@ export default function AnniversaryGiftsPage() {
               />
             </div>
             <div className="relative col-span-12 sm:col-span-4 row-span-1 rounded-[28px] overflow-hidden">
-              <Image
+              <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg"
                 alt="Paris anniversary escape"
                 fill
@@ -171,7 +171,7 @@ export default function AnniversaryGiftsPage() {
               />
             </div>
             <div className="relative col-span-12 sm:col-span-4 row-span-1 rounded-[28px] overflow-hidden">
-              <Image
+              <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941518/nopparuj-lamaikul-5rRWneZHerU-unsplash_na1jbe.jpg"
                 alt="Signature collection"
                 fill
@@ -204,7 +204,7 @@ export default function AnniversaryGiftsPage() {
             {/* Story 1 - The Rooftop Dance */}
             <article className="grid gap-8 md:gap-12 lg:grid-cols-12 lg:items-center">
               <div className="relative h-[450px] md:h-[550px] lg:col-span-7 rounded-[28px] overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932088/vows-on-the-move-p0vZplFhKYI-unsplash_sq5daj.jpg"
                   alt="The Night We Danced Under City Lights"
                   fill
@@ -246,7 +246,7 @@ export default function AnniversaryGiftsPage() {
                 </Link>
               </div>
               <div className="relative h-[450px] md:h-[550px] lg:col-span-7 rounded-[28px] overflow-hidden order-1 lg:order-2">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg"
                   alt="Candlelit Keepsake Moment"
                   fill
@@ -264,7 +264,7 @@ export default function AnniversaryGiftsPage() {
             {/* Story 3 - Destination */}
             <article className="grid gap-8 md:gap-12 lg:grid-cols-12 lg:items-center">
               <div className="relative h-[450px] md:h-[550px] lg:col-span-7 rounded-[28px] overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/valentina-kondrasyuk-z_xjvBFgjRw-unsplash_o64k3t.jpg"
                   alt="Destination Story"
                   fill
@@ -548,7 +548,7 @@ export default function AnniversaryGiftsPage() {
           <div className="grid md:grid-cols-2 gap-8">
             <article className="group rounded-[32px] overflow-hidden bg-stone-50 shadow-lg hover:shadow-2xl transition-all">
               <div className="relative h-[400px] overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg"
                   alt="Paris Anniversary Escape"
                   fill
@@ -573,7 +573,7 @@ export default function AnniversaryGiftsPage() {
 
             <article className="group rounded-[32px] overflow-hidden bg-stone-50 shadow-lg hover:shadow-2xl transition-all">
               <div className="relative h-[400px] overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811261/resized_serey-kim-Wo1UT4GNuBE-unsplash_guhzce.webp"
                   alt="Private Rooftop Reveal"
                   fill
@@ -598,7 +598,7 @@ export default function AnniversaryGiftsPage() {
 
             <article className="group rounded-[32px] overflow-hidden bg-stone-50 shadow-lg hover:shadow-2xl transition-all">
               <div className="relative h-[400px] overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808874/resized_thought-catalog-r9RmKAe65to-unsplash_pvpigq.webp"
                   alt="Custom Memory Book"
                   fill
@@ -623,7 +623,7 @@ export default function AnniversaryGiftsPage() {
 
             <article className="group rounded-[32px] overflow-hidden bg-stone-50 shadow-lg hover:shadow-2xl transition-all">
               <div className="relative h-[400px] overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-pavel-danilyuk-9143831_ac6mxw.webp"
                   alt="Custom Star Map"
                   fill
@@ -671,7 +671,7 @@ export default function AnniversaryGiftsPage() {
             ].map((item, idx) => (
               <div key={idx} className="rounded-[28px] border border-gray-200 bg-white overflow-hidden shadow-sm hover:shadow-xl transition-all group">
                 <div className="relative h-64 overflow-hidden">
-                  <Image
+                  <SmartImage
                     src={item.img}
                     alt={item.heading}
                     fill
@@ -777,7 +777,7 @@ export default function AnniversaryGiftsPage() {
       {/* LUXURY CTA — Dark mode with huge image   */}
       {/* ─────────────────────────────────────── */}
       <section className="relative h-[500px] md:h-[600px] overflow-hidden">
-        <Image
+        <SmartImage
           src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-2_fgcbli.webp"
           alt="Discover more love stories"
           fill

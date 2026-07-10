@@ -10,7 +10,7 @@ export const honeymoonDestinations: TravelDestination[] = [
   country: "Maldives",
 
   image:
-    "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310091/rayyu-maldives-xPsFXsbXJRg-unsplash_w0mffo.jpg",
 
   excerpt:
     "Private villas, turquoise lagoons and unforgettable luxury honeymoon experiences.",
@@ -32,12 +32,11 @@ export const honeymoonDestinations: TravelDestination[] = [
     "Plan the ultimate Maldives honeymoon with luxury resorts, romantic experiences, travel tips and unforgettable island adventures.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310091/rayyu-maldives-xPsFXsbXJRg-unsplash_w0mffo.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310086/mike-swigunski-k9Zeq6EH_bk-unsplash_dxflcv.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310085/nikos-zacharoulis-O2wgGEZVvA4-unsplash_kxn8ok.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941518/nopparuj-lamaikul-5rRWneZHerU-unsplash_na1jbe.jpg",
   ],
 
   highlights: [
@@ -97,13 +96,13 @@ export const honeymoonDestinations: TravelDestination[] = [
       name: "The St. Regis Maldives",
       description:
         "World-class service and extraordinary honeymoon experiences.",
-      priceRange: "$$$$$"
+      priceRange: "$500-$1500"
     },
     {
       name: "Joali Maldives",
       description:
         "Luxury art-inspired resort with unforgettable ocean views.",
-      priceRange: "$$$$$"
+      priceRange: "$500=$2000"
     }
   ],
 
@@ -270,7 +269,7 @@ privacy and magic of the Maldives.
   country: "Indonesia",
 
   image:
-    "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg",
 
   excerpt:
     "Tropical romance, luxury villas, jungle retreats and unforgettable honeymoon experiences in the Island of the Gods.",
@@ -292,12 +291,10 @@ privacy and magic of the Maldives.
     "Discover luxury resorts, private villas, romantic experiences and the ultimate Bali honeymoon itinerary for couples.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1600",
-    "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?q=80&w=1600",
-    "https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?q=80&w=1600",
-    "https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577435/resized_harry-kessell-eE2trMn-6a0-unsplash_qwsvmk.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577436/resized_niklas-weiss--2WlTWZLnRc-unsplash_bmm1hd.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577435/resized_alfiano-sutianto-exFdOWkYBQw-unsplash_1_l8nsxq.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg",
   ],
 
   highlights: [
@@ -549,7 +546,7 @@ Bali remains one of the most rewarding honeymoon destinations in the world.
   country: "Switzerland",
 
   image:
-    "https://images.unsplash.com/photo-1527668752968-14dc70a27c95?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577737/resized_ricardo-gomez-angel-Qgph3PrfOFY-unsplash_kyhh15.webp",
 
   excerpt:
     "Snow-capped mountains, luxury train journeys, charming alpine villages and unforgettable romantic experiences in one of the world's most beautiful honeymoon destinations.",
@@ -571,13 +568,12 @@ Bali remains one of the most rewarding honeymoon destinations in the world.
     "Discover the ultimate Switzerland honeymoon guide featuring luxury resorts, mountain adventures, romantic train journeys and unforgettable alpine experiences.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1527668752968-14dc70a27c95?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600"
-  ],
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577736/resized_leila-azevedo-o6UVPje41Lg-unsplash_apmqve.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577736/resized_andreas-m--xu5FvpWvSk-unsplash_mo4f3x.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577735/resized_henrique-ferreira-6p-I-X-sPUY-unsplash_gp1lhm.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577735/resized_patrick-robert-doyle-eb8dmXNOGP4-unsplash_l0bsdu.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577735/resized_tron-le-aAn-_iTks4E-unsplash_rodefi.webp",
+    ],
 
   highlights: [
     {
@@ -636,21 +632,21 @@ Bali remains one of the most rewarding honeymoon destinations in the world.
       name: "Badrutt's Palace Hotel",
       description:
         "Legendary luxury hotel in St. Moritz offering exceptional service and alpine elegance.",
-      priceRange: "$$$$$"
+      priceRange: "$100-$300"
     },
 
     {
       name: "The Chedi Andermatt",
       description:
         "One of Switzerland's finest luxury mountain resorts.",
-      priceRange: "$$$$$"
+      priceRange: "$150-$300"
     },
 
     {
       name: "Victoria Jungfrau Grand Hotel",
       description:
         "Historic luxury hotel located in the heart of Interlaken.",
-      priceRange: "$$$$$"
+      priceRange: "$150-$300"
     }
   ],
 
@@ -855,7 +851,7 @@ Switzerland remains one of the finest honeymoon destinations on Earth.
   country: "Greece",
 
   image:
-    "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781076409/pexels-diego-f-parra-33199-15532995_viqiq8.jpg",
 
   excerpt:
     "Iconic sunsets, whitewashed villages, luxury cliffside suites and unforgettable Mediterranean romance in one of the world's most famous honeymoon destinations.",
@@ -877,12 +873,10 @@ Switzerland remains one of the finest honeymoon destinations on Earth.
     "Discover the ultimate Santorini honeymoon guide featuring luxury hotels, romantic sunsets, cliffside villages and unforgettable Mediterranean experiences.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1600",
-    "https://images.unsplash.com/photo-1469796466635-455ede028aca?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600",
-    "https://images.unsplash.com/photo-1527631746610-bca00a040d60?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578137/resized_james-ting-6N2mSJsKTtA-unsplash_roit9b.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578138/resized_alejandro-gonzlaez-bomAA5xYJE0-unsplash_lrgstl.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578137/resized_jonas-Y4Tn1J25qVA-unsplash_lgc7yr.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578137/resized_andreas-m-bBohrVpmm8o-unsplash_s8pn4r.webp",
   ],
 
   highlights: [
@@ -942,21 +936,21 @@ Switzerland remains one of the finest honeymoon destinations on Earth.
       name: "Canaves Oia Suites",
       description:
         "One of Santorini's most luxurious cliffside hotels with breathtaking sunset views.",
-      priceRange: "$$$$$"
+      priceRange: "$150-$200"
     },
 
     {
       name: "Katikies Santorini",
       description:
         "Elegant luxury suites overlooking the famous caldera.",
-      priceRange: "$$$$$"
+      priceRange: "$50-$200"
     },
 
     {
       name: "Grace Hotel Santorini",
       description:
         "World-class service, infinity pools and unforgettable romantic experiences.",
-      priceRange: "$$$$$"
+      priceRange: "$50-$300"
     }
   ],
 
@@ -1170,7 +1164,7 @@ few destinations can rival the magic of Santorini.
   country: "India",
 
   image:
-"https://plus.unsplash.com/premium_photo-1697730277839-440df1a4415f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8a2FzaG1pcnxlbnwwfHwwfHx8MA%3D%3D",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310399/naman-jaswani-Xpwj1j1HX34-unsplash_clcaj5.jpg",
   excerpt:
     "Snow-covered mountains, breathtaking valleys, romantic houseboats and unforgettable experiences make Kashmir one of India's most magical honeymoon destinations.",
 
@@ -1191,12 +1185,11 @@ few destinations can rival the magic of Santorini.
     "Discover the ultimate Kashmir honeymoon guide featuring Srinagar houseboats, Gulmarg adventures, romantic valleys, luxury stays and unforgettable experiences.",
 
   gallery: [
-    "https://plus.unsplash.com/premium_photo-1697730277839-440df1a4415f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8a2FzaG1pcnxlbnwwfHwwfHx8MA%3D%3D",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780984410/naweedey-XHG0uFAlEGM-unsplash_gc4dnt.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578427/resized_divya-agrawal-VV0fF4EoZaI-unsplash_qzkx91.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578427/resized_arif-khan-4hr8MStXT7s-unsplash_b87rg0.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578427/resized_divya-agrawal-qa8VhqvJGIo-unsplash_ie4fqo.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578426/resized_imad-clicks-DsST40JDEoc-unsplash_hecue1.webp",
   ],
 
   highlights: [
@@ -1256,21 +1249,21 @@ few destinations can rival the magic of Santorini.
       name: "The Khyber Himalayan Resort & Spa",
       description:
         "One of Kashmir's most luxurious resorts with breathtaking mountain views.",
-      priceRange: "$$$$"
+      priceRange: "$50-$200"
     },
 
     {
       name: "Vivanta Dal View Srinagar",
       description:
         "Luxury accommodation overlooking the stunning Dal Lake.",
-      priceRange: "$$$"
+      priceRange: "$50-$200"
     },
 
     {
       name: "Welcomhotel Pine N Peak Pahalgam",
       description:
         "Beautiful hillside retreat surrounded by nature.",
-      priceRange: "$$$"
+      priceRange: "$50-$200"
     }
   ],
 
@@ -1484,7 +1477,7 @@ Kashmir truly lives up to its reputation as Paradise on Earth.
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578709/resized_abhishek-prasad-ii0oWs5abCo-unsplash_u8jqdm.webp",
 
   excerpt:
     "Romantic backwaters, luxury houseboats, tropical beaches, misty hill stations and unforgettable experiences make Kerala one of India's most beautiful honeymoon destinations.",
@@ -1506,12 +1499,11 @@ Kashmir truly lives up to its reputation as Paradise on Earth.
     "Discover the ultimate Kerala honeymoon guide featuring Alleppey houseboats, Munnar hill stations, luxury resorts, beaches and unforgettable romantic experiences.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578709/resized_philip-liju-srvtMQSWDhE-unsplash_dmcwse.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578708/resized_abhishek-prasad-N3VzleBhOvk-unsplash_z6mncw.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578708/resized_ajin-k-s-0tuzOfs-T3s-unsplash_kyz9gu.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578711/resized_avin-cp-Z9dgBPFSa40-unsplash_vp0eik.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578710/resized_nature-photographer-29ezCWtMtnM-unsplash_bgd1td.webp",
   ],
 
   highlights: [
@@ -1571,21 +1563,21 @@ Kashmir truly lives up to its reputation as Paradise on Earth.
       name: "Kumarakom Lake Resort",
       description:
         "Luxury lakeside resort offering romantic experiences and beautiful backwater views.",
-      priceRange: "$$$$"
+      priceRange: "$50-$200"
     },
 
     {
       name: "SpiceTree Munnar",
       description:
         "Luxury mountain retreat surrounded by tea plantations and scenic valleys.",
-      priceRange: "$$$"
+      priceRange: "$50-$200"
     },
 
     {
       name: "The Leela Kovalam",
       description:
         "Iconic beachfront luxury resort overlooking the Arabian Sea.",
-      priceRange: "$$$$"
+      priceRange: "$50-$200"
     }
   ],
 
@@ -1802,7 +1794,7 @@ Kerala remains one of India's finest honeymoon destinations.
   country: "UAE",
 
   image:
-    "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579022/resized_haris-khan-oF7dZYCgO3k-unsplash_dfezmi.webp",
 
   excerpt:
     "Luxury hotels, desert adventures, iconic skyscrapers and unforgettable romantic experiences make Dubai one of the world's most exciting honeymoon destinations.",
@@ -1889,21 +1881,21 @@ Kerala remains one of India's finest honeymoon destinations.
       name: "Burj Al Arab",
       description:
         "One of the most luxurious hotels in the world offering exceptional service and iconic architecture.",
-      priceRange: "$$$$$"
+      priceRange: "$100-$400"
     },
 
     {
       name: "Atlantis The Royal",
       description:
         "Ultra-luxury resort featuring spectacular suites and world-class dining.",
-      priceRange: "$$$$$"
+      priceRange: "$100-$300"
     },
 
     {
       name: "One&Only The Palm",
       description:
         "Exclusive beachfront luxury resort perfect for honeymooners.",
-      priceRange: "$$$$$"
+      priceRange: "$100-$300"
     }
   ],
 
@@ -2126,7 +2118,7 @@ The memories created here will remain part of your love story for years to come.
   country: "Thailand",
 
   image:
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579293/resized_aleksandra-b-00E3Q9-unMU-unsplash_qqk0rl.webp",
 
   excerpt:
     "Tropical islands, luxury resorts, crystal-clear waters, vibrant culture and unforgettable adventures make Thailand one of Asia's most romantic honeymoon destinations.",
@@ -2148,12 +2140,11 @@ The memories created here will remain part of your love story for years to come.
     "Discover the ultimate Thailand honeymoon guide featuring Phuket, Krabi, Koh Samui, luxury resorts, island adventures and unforgettable romantic experiences.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1468413253725-0d5181091126?q=80&w=1600",
-    "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
-    "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579292/resized_worachat-sodsri-3UB_L68ePes-unsplash_wkl7im.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579299/resized_sumit-chinchane-jWKk-0ZBUyg-unsplash_hkvwed.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579295/resized_mathew-schwartz-gsllxmVO4HQ-unsplash_avt39f.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579293/resized_robin-noguier-sydwCr54rf0-unsplash_q2yqr5.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579293/resized_aleksandra-b-00E3Q9-unMU-unsplash_qqk0rl.webp",
   ],
 
   highlights: [
@@ -2213,14 +2204,14 @@ The memories created here will remain part of your love story for years to come.
       name: "Six Senses Samui",
       description:
         "Luxury villas with private pools overlooking the Gulf of Thailand.",
-      priceRange: "$$$$$"
+      priceRange: "$50-$200"
     },
 
     {
       name: "Rayavadee Krabi",
       description:
         "Iconic luxury resort surrounded by dramatic limestone cliffs and tropical beaches.",
-      priceRange: "$$$$$"
+      priceRange: "$50-$200"
     },
 
     {
@@ -2440,7 +2431,7 @@ The memories created here will stay with you long after the journey ends.
   country: "France",
 
   image:
-    "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579943/resized_fabien-maurin-x-S6ZlJ6dP0-unsplash_jr0mqg.webp",
 
   excerpt:
     "Discover the ultimate Paris honeymoon experience with luxury hotels, romantic attractions, Seine River cruises, fine dining and unforgettable moments in the City of Love.",
@@ -2462,12 +2453,11 @@ The memories created here will stay with you long after the journey ends.
     "Plan the perfect Paris honeymoon with luxury hotels, romantic experiences, travel costs, itinerary ideas and unforgettable attractions for couples.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=1600",
-    "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1600",
-    "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1600",
-    "https://images.unsplash.com/photo-1431274172761-fca41d930114?q=80&w=1600",
-    "https://images.unsplash.com/photo-1549144511-f099e773c147?q=80&w=1600",
-    "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579942/resized_rodrigo-kugnharski-pdWc5wm1STw-unsplash_m6jgch.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579944/resized_pedro-lastra-5g8dJvtYRYA-unsplash_reqbtc.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579945/resized_dimitri-iakymuk-zc7EnDmfkao-unsplash_xaoql1.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579942/resized_ilnur-kalimullin-ZtdNFSpugQE-unsplash_qi7xnv.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579941/resized_leonard-cotte-R5scocnOOdM-unsplash_fe6eoc.webp",
   ],
 
   highlights: [
@@ -2804,7 +2794,7 @@ And that is why it remains the world's most iconic honeymoon destination.
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580146/resized_jainam-mehta-AVFjDGbqiqE-unsplash_i2trjf.webp",
 
   excerpt:
     "Discover luxury palace hotels, romantic lake cruises, royal experiences and unforgettable honeymoon memories in India's most romantic city.",
@@ -2826,12 +2816,11 @@ And that is why it remains the world's most iconic honeymoon destination.
     "Plan the perfect Udaipur honeymoon with luxury palace hotels, Lake Pichola cruises, romantic experiences, travel costs and 7 day honeymoon itinerary.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600",
-    "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600",
-    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580145/resized_austin-curtis-rYfk_Bo5_Q0-unsplash_yjom65.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580144/resized_sohan-rayguru-cDmZEQct7qc-unsplash_xqwdoy.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580143/resized_udayaditya-barua-LNPMEcPdBcs-unsplash_fldi4x.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580141/resized_subhashis-das-Jmfy_ec20bk-unsplash_rgpfui.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580140/resized_kashish-lamba-JfowJjlcK8A-unsplash_ycwwmw.webp",
   ],
 
   highlights: [
@@ -3034,7 +3023,7 @@ Ultra Luxury Honeymoon:
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580337/resized_sarang-pande-IijeyJbmrec-unsplash_nksfv8.webp",
 
   excerpt:
     "Discover the ultimate Goa honeymoon experience with luxury beach resorts, romantic sunsets, private yacht cruises, hidden beaches and unforgettable moments for newlyweds.",
@@ -3056,12 +3045,11 @@ Ultra Luxury Honeymoon:
     "Plan the perfect Goa honeymoon with luxury resorts, romantic beaches, sunset cruises, travel costs, itinerary ideas and unforgettable experiences for couples.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1600",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
-    "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580335/resized_raja-sen-MzmI2I1GCnU-unsplash_no7bzf.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580332/resized_raja-sen-FYos6AbcDsY-unsplash_gvmjcm.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580334/resized_kishore-v-taVGqBGCAdo-unsplash_ke4z9u.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580340/resized_anantha-krishna-a-y6NZHThhLj4-unsplash_yedu3m.webp",
+   
   ],
 
   highlights: [
@@ -3392,7 +3380,7 @@ And long after the trip ends, the memories of your first adventure together as a
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580572/resized_gaurav-kumar-lJgUTYYrCy4-unsplash_uwc30t.webp",
 
   excerpt:
     "Discover the ultimate Munnar honeymoon experience with luxury tea estate resorts, misty mountains, romantic viewpoints, waterfall adventures and unforgettable moments in Kerala's most romantic hill station.",
@@ -3414,12 +3402,11 @@ And long after the trip ends, the memories of your first adventure together as a
     "Plan the perfect Munnar honeymoon with luxury resorts, tea garden experiences, romantic viewpoints, travel costs, itinerary ideas and unforgettable couple experiences.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=1600",
-    "https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=1600",
-    "https://images.unsplash.com/photo-1472396961693-142e6e269027?q=80&w=1600",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580572/resized_aslam-mac-SEETMyCgUTs-unsplash_vc4jrr.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580574/resized_arif-khan-nqboySvWtJk-unsplash_daasaw.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580575/resized_ravi-sangar-dfB4L6PfS4w-unsplash_ul1kk3.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580575/resized_gigin-krishnan-qHj0sGMZJF0-unsplash_egroy5.webp",
+  
   ],
 
   highlights: [
@@ -3742,7 +3729,7 @@ And years from now, when you look back on the beginning of your married life, th
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580811/resized_vinay-CMpr5o8CH2E-unsplash_1_vf1nsr.webp",
 
   excerpt:
     "Discover the ultimate Manali honeymoon experience with luxury mountain resorts, snow-covered valleys, romantic adventures, cozy cabins and unforgettable moments in the Himalayas.",
@@ -3764,12 +3751,10 @@ And years from now, when you look back on the beginning of your married life, th
     "Plan the perfect Manali honeymoon with luxury resorts, snow experiences, romantic places, travel costs, itinerary ideas and unforgettable Himalayan adventures.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1472396961693-142e6e269027?q=80&w=1600",
-    "https://images.unsplash.com/photo-1511497584788-876760111969?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580575/resized_gigin-krishnan-qHj0sGMZJF0-unsplash_egroy5.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580813/resized_vishal-bhutani-ugyfweYokVA-unsplash_a89g1t.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580816/resized_chirag-vashist-l_KPRh8Zscs-unsplash_mi3sxy.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580817/resized_iftekhar-nibir-PKHwl4CK7j8-unsplash_eho2mo.webp",
   ],
 
   highlights: [

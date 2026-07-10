@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import Image from 'next/image';
+import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, ArrowRight, Star, Award, TrendingUp, Calendar, Search, Quote, BookOpen } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
@@ -150,7 +150,9 @@ export default function Under2000Page() {
       {/* ===== 1. ROYAL PURPLE HERO ===== */}
       <section className="relative isolate overflow-hidden min-h-[90vh] flex items-center px-4 sm:px-6 lg:px-8">
         <div className="absolute inset-0 -z-10">
-          <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025828/pexels-faizialiphotography-9267840_bpmujj.jpg" alt="Luxury romantic gifts" fill sizes="100vw" className="object-cover" priority />
+          <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025828/pexels-faizialiphotography-9267840_bpmujj.jpg" alt="Luxury romantic gifts" fill sizes="100vw" className="object-cover" priority
+          variant="hero"
+        />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-purple-950/80 via-violet-900/60 to-fuchsia-900/60" />
         <div className="mx-auto max-w-7xl w-full relative z-10 pt-24 pb-20">
@@ -202,7 +204,9 @@ export default function Under2000Page() {
             <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-purple-900/40 shadow-2xl">
               <div className="grid md:grid-cols-2 h-full">
                 <div className="relative h-[280px] md:h-full min-h-[320px]">
-                  <Image src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&h=600&fit=crop" alt="Editor's Choice Designer Jewelry" fill sizes="100vw" className="object-cover" />
+                  <SmartImage src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&h=600&fit=crop" alt="Editor's Choice Designer Jewelry" fill sizes="100vw" className="object-cover"
+          variant="card"
+        />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent md:bg-gradient-to-r md:from-black/50 md:to-transparent" />
                 </div>
                 <div className="p-8 sm:p-10 flex flex-col justify-center text-white">
@@ -233,7 +237,9 @@ export default function Under2000Page() {
                     <PriceTag inr={1500} />
                   </div>
                   <div className="relative h-full min-h-[180px]">
-                    <Image src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&h=600&fit=crop" alt="Premium Photo Book" fill sizes="100vw" className="object-cover" />
+                    <SmartImage src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800&h=600&fit=crop" alt="Premium Photo Book" fill sizes="100vw" className="object-cover"
+          variant="card"
+        />
                   </div>
                 </div>
               </div>
@@ -250,7 +256,9 @@ export default function Under2000Page() {
                     <PriceTag inr={1900} />
                   </div>
                   <div className="relative h-full min-h-[180px]">
-                    <Image src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&h=600&fit=crop" alt="Luxury Watch" fill sizes="100vw" className="object-cover" />
+                    <SmartImage src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&h=600&fit=crop" alt="Luxury Watch" fill sizes="100vw" className="object-cover"
+          variant="card"
+        />
                   </div>
                 </div>
               </div>
@@ -401,7 +409,9 @@ export default function Under2000Page() {
             </div>
             <div className="order-1 lg:order-2 relative">
               <div className="relative h-[280px] sm:h-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl">
-                <Image src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&h=700&fit=crop" alt="Gifts for girlfriend" fill className="object-cover" />
+                <SmartImage src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&h=700&fit=crop" alt="Gifts for girlfriend" fill className="object-cover"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 p-5 sm:p-6 text-white">
                   <div className="inline-flex items-center gap-2 bg-white/10 rounded-full px-3 py-1 text-xs mb-3 w-fit">
@@ -422,7 +432,9 @@ export default function Under2000Page() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <div className="relative h-[280px] sm:h-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl">
-                <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000955/jens-kreuter-PKnn-nXCNhs-unsplash_ckxrkq.jpg" alt="Gifts for boyfriend" fill className="object-cover" />
+                <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000955/jens-kreuter-PKnn-nXCNhs-unsplash_ckxrkq.jpg" alt="Gifts for boyfriend" fill className="object-cover"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 p-5 sm:p-6 text-white">
                   <div className="inline-flex items-center gap-2 bg-purple-600/40 backdrop-blur-sm rounded-full px-3 py-1 text-xs mb-3 w-fit border border-purple-400/30">
@@ -507,7 +519,9 @@ export default function Under2000Page() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {occasionGifts.map((occasion) => (
               <Link key={occasion.title} href={occasion.href} className="group relative rounded-3xl overflow-hidden h-[300px] block">
-                <Image src={occasion.image} alt={occasion.title} fill className="object-cover transition duration-700 group-hover:scale-105" />
+                <SmartImage src={occasion.image} alt={occasion.title} fill className="object-cover transition duration-700 group-hover:scale-105"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                   <h3 className="text-2xl font-bold text-white mb-2 group-hover:text-purple-200 transition-colors">{occasion.title}</h3>
@@ -585,7 +599,9 @@ export default function Under2000Page() {
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {internalLinks.map((link) => (
               <Link key={link.title} href={link.href} className="group relative rounded-3xl overflow-hidden h-[320px] block shadow-sm hover:shadow-xl transition-all duration-500">
-                <Image src={link.image} alt={link.title} fill className="object-cover transition duration-700 group-hover:scale-105" />
+                <SmartImage src={link.image} alt={link.title} fill className="object-cover transition duration-700 group-hover:scale-105"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                   <h3 className="text-xl sm:text-2xl font-bold text-white mb-2 group-hover:text-purple-200 transition-colors">{link.title}</h3>

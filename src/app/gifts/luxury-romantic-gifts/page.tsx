@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import Image from 'next/image';
+import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import {
   ChevronRight,
@@ -206,12 +206,13 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 1. Hero — Full Screen Image */}
       <section className="relative h-[80vh] md:h-[90vh] min-h-[500px] overflow-hidden">
-        <Image
+        <SmartImage
           src="https://images.unsplash.com/photo-1518893883800-45cd0954574b?auto=format&fit=crop&w=1920&q=90"
           alt="Luxury romantic gift"
           fill
           className="object-cover scale-110"
           priority
+          variant="hero"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent" />
@@ -274,7 +275,7 @@ export default function LuxuryRomanticGiftsPage() {
                 key={i}
                 className={`relative overflow-hidden group cursor-pointer rounded-[32px] ${i === 0 ? 'row-span-2 col-span-1 sm:col-span-2 md:row-span-2 md:col-span-2' : ''}`}
               >
-                <Image
+                <SmartImage
                   src={item.src}
                   alt={item.title}
                   fill
@@ -314,7 +315,7 @@ export default function LuxuryRomanticGiftsPage() {
             {editorPicks.map((pick, index) => (
               <div key={pick.title} className={`grid gap-8 lg:gap-12 items-center ${index % 2 === 1 ? 'lg:grid-flow-col-dense' : ''} lg:grid-cols-2`}>
                 <div className={`relative h-[400px] lg:h-[500px] rounded-[32px] overflow-hidden ${index % 2 === 1 ? 'lg:order-2' : ''}`}>
-                  <Image
+                  <SmartImage
                     src={pick.image}
                     alt={pick.item}
                     fill
@@ -343,7 +344,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 4. Paris Story — Big Image Editorial (Vogue style) */}
       <section id="paris-story" className="relative h-[450px] lg:h-[550px] overflow-hidden">
-        <Image
+        <SmartImage
           src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=1920&q=90"
           alt="Paris luxury experience"
           fill
@@ -400,7 +401,7 @@ export default function LuxuryRomanticGiftsPage() {
             ].map((dest) => (
               <Link key={dest.title} href={dest.href} className="group">
                 <div className="relative h-[400px] rounded-[32px] overflow-hidden mb-4">
-                  <Image
+                  <SmartImage
                     src={dest.image}
                     alt={dest.title}
                     fill
@@ -423,7 +424,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 6. Luxury Jewelry Story */}
       <section id="jewelry-story" className="relative h-[450px] lg:h-[550px] overflow-hidden">
-        <Image
+        <SmartImage
           src="https://images.unsplash.com/photo-1515562141589-94f89774d06a?auto=format&fit=crop&w=1920&q=90"
           alt="Luxury jewelry"
           fill
@@ -461,7 +462,7 @@ export default function LuxuryRomanticGiftsPage() {
             {luxuryMoments.map((moment, index) => (
               <div key={moment.year} className={`grid gap-8 lg:gap-12 items-center ${index % 2 === 1 ? 'lg:grid-flow-col-dense' : ''} lg:grid-cols-2`}>
                 <div className={`relative h-[400px] lg:h-[500px] rounded-[32px] overflow-hidden ${index % 2 === 1 ? 'lg:order-2' : ''}`}>
-                  <Image
+                  <SmartImage
                     src={moment.image}
                     alt={moment.title}
                     fill
@@ -561,7 +562,7 @@ export default function LuxuryRomanticGiftsPage() {
           <div className="space-y-12">
             {editorialShowcase.map((item) => (
               <Link key={item.title} href={item.href} className="group block relative h-[450px] lg:h-[550px] rounded-[32px] overflow-hidden">
-                <Image
+                <SmartImage
                   src={item.image}
                   alt={item.title}
                   fill
@@ -619,7 +620,7 @@ export default function LuxuryRomanticGiftsPage() {
             {exploreCollections.map((col) => (
               <Link key={col.title} href={col.href} className="group">
                 <div className="relative h-[320px] rounded-[32px] overflow-hidden mb-4">
-                  <Image
+                  <SmartImage
                     src={col.image}
                     alt={col.title}
                     fill

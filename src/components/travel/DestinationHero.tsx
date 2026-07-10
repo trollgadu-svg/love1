@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import {
   MapPin,
   Heart,
@@ -24,16 +24,16 @@ export default function DestinationHero({
       <div className="relative h-[50vh] sm:h-[65vh] lg:h-[75vh] min-h-105 sm:min-h-135">
 
         <div className="absolute inset-0">
-          <Image
+          <SmartImage
             src={destination.image}
             alt={destination.title}
-            fill
-            sizes="100vw"
             className="
               w-full h-full
               object-cover
               scale-[1.02]
             "
+            aspectRatio="16/9"
+            sizes="100vw"
           />
         </div>
 

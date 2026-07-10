@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { DateIdea } from "@/types/dateIdea";
 
 interface Props {
@@ -11,11 +11,12 @@ export default function DateIdeaDetailHero({ idea }: Props) {
   return (
     <section className="relative min-h-[75vh] sm:min-h-[85vh] flex items-end overflow-hidden">
       <div className="absolute inset-0">
-        <Image
+        <SmartImage
           src={idea.image}
           alt={idea.title}
           fill
           className="object-cover"
+          variant="hero"
           priority
         />
       </div>

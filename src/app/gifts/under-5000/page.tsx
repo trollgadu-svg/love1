@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import Image from 'next/image';
+import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, ArrowRight, Star, Award, TrendingUp, Calendar, Search, Quote } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
@@ -148,7 +148,9 @@ export default function Under5000Page() {
 
       {/* ===== 1. NAVY HERO ===== */}
       <section className="relative isolate overflow-hidden min-h-[90vh] flex items-center px-4 sm:px-6 lg:px-8">
-        <div className="absolute inset-0 -z-10"><Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025828/pexels-faizialiphotography-9267840_bpmujj.jpg" alt="Premium luxury gifts" fill sizes="100vw" className="object-cover" priority /></div>
+        <div className="absolute inset-0 -z-10"><SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025828/pexels-faizialiphotography-9267840_bpmujj.jpg" alt="Premium luxury gifts" fill sizes="100vw" className="object-cover" priority
+          variant="hero"
+        /></div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-blue-950/80 via-blue-900/60 to-indigo-900/60" />
         <div className="mx-auto max-w-7xl w-full relative z-10 pt-24 pb-20">
           <div className="max-w-7xl">
@@ -184,7 +186,9 @@ export default function Under5000Page() {
           <div className="grid lg:grid-cols-12 gap-6">
             <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900/80 to-indigo-900/40 shadow-2xl">
               <div className="grid md:grid-cols-2 h-full">
-                <div className="relative h-[280px] md:h-full min-h-[320px]"><Image src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&h=600&fit=crop" alt="Premium Designer Watch" fill sizes="100vw" className="object-cover" /><div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent md:bg-gradient-to-r md:from-black/50 md:to-transparent" /></div>
+                <div className="relative h-[280px] md:h-full min-h-[320px]"><SmartImage src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800&h=600&fit=crop" alt="Premium Designer Watch" fill sizes="100vw" className="object-cover"
+          variant="card"
+        /><div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent md:bg-gradient-to-r md:from-black/50 md:to-transparent" /></div>
                 <div className="p-8 sm:p-10 flex flex-col justify-center text-white">
                   <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-1.5 text-xs mb-6 w-fit border border-white/10"><Award className="h-3.5 w-3.5 text-blue-300" /> Editor's Choice</div>
                   <h3 className="text-2xl sm:text-3xl font-bold mb-3">Premium Designer Watch</h3>
@@ -201,7 +205,9 @@ export default function Under5000Page() {
                 <div key={item.title} className="flex-1 rounded-2xl overflow-hidden bg-gradient-to-br from-blue-50 to-white border border-blue-100 shadow-sm hover:shadow-lg">
                   <div className="grid grid-cols-2 h-full">
                     <div className="p-6 flex flex-col justify-center"><p className="text-xs uppercase tracking-wider text-blue-600 font-medium mb-2">Curated Pick</p><h3 className="text-xl font-bold text-gray-900 mb-2">{item.title}</h3><p className="text-gray-600 text-xs leading-relaxed mb-2">{item.desc}</p><PriceTag inr={item.budget} /></div>
-                    <div className="relative h-full min-h-[180px]"><Image src={item.img} alt={item.title} fill sizes="100vw" className="object-cover" /></div>
+                    <div className="relative h-full min-h-[180px]"><SmartImage src={item.img} alt={item.title} fill sizes="100vw" className="object-cover"
+          variant="card"
+        /></div>
                   </div>
                 </div>
               ))}
@@ -286,7 +292,9 @@ export default function Under5000Page() {
             </div>
             <div className="relative">
               <div className="relative h-[280px] sm:h-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl">
-                <Image src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&h=700&fit=crop" alt="Premium gifts for her" fill className="object-cover" />
+                <SmartImage src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&h=700&fit=crop" alt="Premium gifts for her" fill className="object-cover"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 p-5 sm:p-6 text-white">
                   <div className="inline-flex items-center gap-2 bg-blue-600/40 rounded-full px-3 py-1 text-xs mb-3 w-fit border border-blue-400/30"><Sparkles className="h-3 w-3" /> Editor's Choice</div>
@@ -305,7 +313,9 @@ export default function Under5000Page() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <div className="relative h-[280px] sm:h-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl">
-                <Image src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000955/jens-kreuter-PKnn-nXCNhs-unsplash_ckxrkq.jpg" alt="Premium gifts for him" fill className="object-cover" />
+                <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781000955/jens-kreuter-PKnn-nXCNhs-unsplash_ckxrkq.jpg" alt="Premium gifts for him" fill className="object-cover"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 p-5 sm:p-6 text-white">
                   <div className="inline-flex items-center gap-2 bg-blue-600/40 rounded-full px-3 py-1 text-xs mb-3 w-fit"><Award className="h-3 w-3" /> Best Seller</div>
@@ -369,7 +379,9 @@ export default function Under5000Page() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {occasionGifts.map((occasion) => (
               <Link key={occasion.title} href={occasion.href} className="group relative rounded-3xl overflow-hidden h-[300px] block">
-                <Image src={occasion.image} alt={occasion.title} fill className="object-cover transition duration-700 group-hover:scale-105" />
+                <SmartImage src={occasion.image} alt={occasion.title} fill className="object-cover transition duration-700 group-hover:scale-105"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8"><h3 className="text-2xl font-bold text-white mb-2 group-hover:text-blue-200 transition-colors">{occasion.title}</h3><p className="text-white/70 text-sm leading-relaxed">{occasion.excerpt}</p></div>
               </Link>
@@ -433,7 +445,9 @@ export default function Under5000Page() {
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {internalLinks.map((link) => (
               <Link key={link.title} href={link.href} className="group relative rounded-3xl overflow-hidden h-[320px] block shadow-sm hover:shadow-xl duration-500">
-                <Image src={link.image} alt={link.title} fill className="object-cover transition duration-700 group-hover:scale-105" />
+                <SmartImage src={link.image} alt={link.title} fill className="object-cover transition duration-700 group-hover:scale-105"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8"><h3 className="text-xl sm:text-2xl font-bold text-white mb-2 group-hover:text-blue-200">{link.title}</h3><p className="text-white/60 text-sm leading-relaxed mb-4">{link.excerpt}</p>
                   <span className="inline-flex items-center gap-2 text-blue-300 text-sm font-medium group-hover:gap-3">Read Guide <ArrowRight className="h-4 w-4" /></span></div>

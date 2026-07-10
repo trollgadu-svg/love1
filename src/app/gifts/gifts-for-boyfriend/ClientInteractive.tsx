@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import Image from 'next/image';
+import { SmartImage } from '@/components/ui/SmartImage';
 import { useState } from 'react';
 
 export default function ClientInteractive(props: any) {
@@ -94,7 +94,7 @@ export default function ClientInteractive(props: any) {
             {editorsChoice.map((e) => (
               <Link key={e.title} href={e.href} className="group block overflow-hidden rounded-[24px] shadow-md hover:shadow-lg transition-shadow bg-white">
                 <div className="relative h-48">
-                  <Image src={e.image} alt={e.title} fill className="object-cover transition-transform group-hover:scale-105" />
+<SmartImage src={e.image} alt={e.title} fill className="object-cover transition-transform group-hover:scale-105" variant="card" />
                 </div>
                 <div className="p-4">
                   <h4 className="font-semibold text-slate-900">{e.title}</h4>
@@ -118,7 +118,9 @@ export default function ClientInteractive(props: any) {
                   }
                 >
                   <div className={`${idx === 0 ? 'h-96' : 'h-56'} relative`}>
-                    <Image src={featuredGalleryCards[idx % featuredGalleryCards.length].image} alt={opt.title} fill className="object-cover" />
+                    <SmartImage src={featuredGalleryCards[idx % featuredGalleryCards.length].image} alt={opt.title} fill className="object-cover"
+          variant="card"
+        />
                   </div>
                   <div className="p-6">
                     <div className="text-sm text-[#C6A87D] font-semibold">Luxury</div>
@@ -141,7 +143,9 @@ export default function ClientInteractive(props: any) {
                 <div key={p.title} className="relative overflow-hidden rounded-[32px] shadow-[0_20px_80px_rgba(0,0,0,0.06)]">
                   {p.image ? (
                     <div className="relative aspect-[4/3]">
-                      <Image src={p.image} alt={p.title} fill className="object-cover" />
+                      <SmartImage src={p.image} alt={p.title} fill className="object-cover"
+          variant="card"
+        />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                     </div>
                   ) : (
@@ -167,7 +171,9 @@ export default function ClientInteractive(props: any) {
                 {idx % 2 === 0 ? (
                   <>
                     <div className="relative h-72 lg:h-[500px]">
-                      <Image src={story.image} alt={story.title} fill className="object-cover" />
+                      <SmartImage src={story.image} alt={story.title} fill className="object-cover"
+          variant="card"
+        />
                     </div>
                     <div className="p-6">
                       <div className="text-sm text-[#C6A87D] font-semibold">Feature</div>
@@ -189,7 +195,9 @@ export default function ClientInteractive(props: any) {
                       </div>
                     </div>
                     <div className="relative h-72 lg:h-[500px]">
-                      <Image src={story.image} alt={story.title} fill className="object-cover" />
+                      <SmartImage src={story.image} alt={story.title} fill className="object-cover"
+          variant="card"
+        />
                     </div>
                   </>
                 )}
@@ -223,7 +231,9 @@ export default function ClientInteractive(props: any) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-max">
             {romanticDestinations.map((d: any, idx: number) => (
               <div key={d.title} className={`aspect-4/5 rounded-[32px] overflow-hidden relative ${idx === 0 ? 'lg:col-span-2 lg:row-span-2 min-h-[650px]' : ''}`}>
-                <Image src={d.image} alt={d.title} fill className="object-cover" />
+                <SmartImage src={d.image} alt={d.title} fill className="object-cover"
+          variant="card"
+        />
                 <div className="absolute inset-0 bg-linear-to-t from-black/40 to-transparent flex items-end p-6">
                   <div>
                     <h3 className="text-white text-xl font-semibold">{d.title}</h3>
@@ -302,7 +312,9 @@ export default function ClientInteractive(props: any) {
             {featuredGalleryCards.map((f: any) => (
               <Link key={f.title} href={f.href} className="group relative block overflow-hidden rounded-[32px] shadow-md hover:shadow-lg transition-shadow">
                 <div className="relative h-[420px]">
-                  <Image src={f.image} alt={f.title} fill className="object-cover transition-transform group-hover:scale-105" />
+                  <SmartImage src={f.image} alt={f.title} fill className="object-cover transition-transform group-hover:scale-105"
+          variant="card"
+        />
                   <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent" />
                 </div>
                 <div className="absolute left-6 bottom-6 text-white">
@@ -321,7 +333,9 @@ export default function ClientInteractive(props: any) {
             {pageLayoutProps.relatedGuides.map((g: any) => (
               <Link key={g.title} href={g.href} className="rounded-[32px] overflow-hidden relative block group shadow-md hover:shadow-lg transition-shadow">
                 <div className="relative h-56">
-                  <Image src={'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80'} alt={g.title} fill className="object-cover transition-transform group-hover:scale-105" />
+                  <SmartImage src={'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80'} alt={g.title} fill className="object-cover transition-transform group-hover:scale-105"
+          variant="card"
+        />
                   <div className="absolute inset-0 bg-linear-to-t from-black/60 via-black/20 to-transparent" />
                   <div className="absolute inset-0 flex items-end p-6">
                     <div>

@@ -226,7 +226,7 @@ function FloatingPagePreview() {
         {/* Hero image */}
         <div className="relative h-32 sm:h-40 overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600&auto=format&fit=crop"
+            src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-tr-n-long-3093985-14839227_zbupij.webp"
             alt="Preview"
             fill
             sizes="400px"
@@ -492,11 +492,11 @@ export default function ContactSurprisePage() {
 
   const showcaseItems = [
     { title: "A Sunset Proposal in Santorini", type: "Proposal", image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=800&auto=format&fit=crop", gradient: "from-amber-500 to-orange-500", features: ["Ring Animation", "Love Timeline", "Background Music"] },
-    { title: "10 Years of Togetherness", type: "Anniversary", image: "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800&auto=format&fit=crop", gradient: "from-rose-500 to-pink-500", features: ["Photo Gallery", "Love Story", "Timeline"] },
-    { title: "A Surprise 30th Birthday", type: "Birthday", image: "https://images.unsplash.com/photo-1558636508-e0db3814bd1d?q=80&w=800&auto=format&fit=crop", gradient: "from-violet-500 to-fuchsia-500", features: ["Confetti", "Balloon Animation", "Music"] },
-    { title: "A Love Letter She'll Never Forget", type: "Secret Message", image: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=800&auto=format&fit=crop", gradient: "from-pink-500 to-rose-500", features: ["Password Protected", "Countdown Unlock", "Floating Hearts"] },
-    { title: "From Rome to New York", type: "Love Letter", image: "https://images.unsplash.com/photo-1536240478700-b869070f9279?q=80&w=800&auto=format&fit=crop", gradient: "from-blue-500 to-indigo-500", features: ["Cinematic Design", "Video Message", "Custom Theme"] },
-    { title: "Our Year of Adventures", type: "Memory Album", image: "https://images.unsplash.com/photo-1457972729786-0411a3b2b626?q=80&w=800&auto=format&fit=crop", gradient: "from-emerald-500 to-teal-500", features: ["Luxury Gallery", "Polaroid Cards", "HD Photos"] },
+    { title: "10 Years of Togetherness", type: "Anniversary", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-tara-winstead-7723718_iwn9rg.webp", gradient: "from-rose-500 to-pink-500", features: ["Photo Gallery", "Love Story", "Timeline"] },
+    { title: "A Surprise 30th Birthday", type: "Birthday", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-nietjuhart-25956380_oaya0o.webp", gradient: "from-violet-500 to-fuchsia-500", features: ["Confetti", "Balloon Animation", "Music"] },
+    { title: "A Love Letter She'll Never Forget", type: "Secret Message", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812029/resized_patrick-nguyen-Q5ZHf3jOW0c-unsplash_xfr82i.webp", gradient: "from-pink-500 to-rose-500", features: ["Password Protected", "Countdown Unlock", "Floating Hearts"] },
+    { title: "From Rome to New York", type: "Love Letter", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-dreamcatchlight-30410628_llkajw.webp", gradient: "from-blue-500 to-indigo-500", features: ["Cinematic Design", "Video Message", "Custom Theme"] },
+    { title: "Our Year of Adventures", type: "Memory Album", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669177/resized_pexels-sanoop-gs-1063291133-20590813_cfue99.webp", gradient: "from-emerald-500 to-teal-500", features: ["Luxury Gallery", "Polaroid Cards", "HD Photos"] },
   ];
 
   return (

@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
+import { SmartImage } from '@/components/ui/SmartImage';
 import { ArrowRight, Gift, Heart, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -109,7 +109,9 @@ export default function BirthdayGiftsPage() {
       {/* HERO */}
       <section className="relative isolate overflow-hidden min-h-screen flex items-center">
         <div className="absolute inset-0 -z-10">
-          <Image src={images.hero} alt="Luxury birthday gift arrangements" fill className="object-cover" priority />
+          <SmartImage src={images.hero} alt="Luxury birthday gift arrangements" fill className="object-cover" priority
+          variant="hero"
+        />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
@@ -154,7 +156,9 @@ export default function BirthdayGiftsPage() {
             ].map((cat, i) => (
               <Link key={i} href={cat.href} className="group block rounded-[32px] overflow-hidden bg-white shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-1">
                 <div className="relative aspect-[4/5] sm:aspect-[4/3] overflow-hidden">
-                  <Image src={cat.image} alt={cat.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                  <SmartImage src={cat.image} alt={cat.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110"
+          variant="card"
+        />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 lg:p-8">
                     <span className="inline-block text-xs uppercase tracking-[0.2em] text-rose-300 bg-black/30 backdrop-blur-sm px-3 py-1 rounded-full mb-3">{cat.tag}</span>

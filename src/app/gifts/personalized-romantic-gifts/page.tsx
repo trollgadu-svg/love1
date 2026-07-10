@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { SmartImage } from '@/components/ui/SmartImage';
 import { Metadata } from 'next';
 import Link from 'next/link';
 
@@ -189,14 +189,15 @@ export default function PersonalizedRomanticGiftsPage() {
       {/* ===== HERO ===== */}
       <section className="relative overflow-hidden bg-[#111111] px-4 py-20 sm:px-6 lg:px-8 lg:py-32">
         <div className="absolute inset-0 opacity-25">
-          <Image
+          <SmartImage
             src="https://images.unsplash.com/photo-1518893883800-45cd0954574b?q=80&w=1800"
             alt="Personalized romantic gifts collection from LoveVerse featuring luxury keepsakes"
             fill
             className="object-cover"
             priority
             sizes="100vw"
-          />
+          variant="hero"
+        />
         </div>
         <div className="relative mx-auto max-w-7xl">
           <div className="mx-auto max-w-7xl text-center">
@@ -285,7 +286,7 @@ export default function PersonalizedRomanticGiftsPage() {
                 className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
               >
                 <div className="relative h-64 w-full overflow-hidden sm:h-80 md:h-96">
-                  <Image
+                  <SmartImage
                     src={item.image}
                     alt={item.alt}
                     fill
@@ -354,7 +355,7 @@ export default function PersonalizedRomanticGiftsPage() {
           <div className="grid gap-8 lg:grid-cols-2">
             <div className="group relative overflow-hidden rounded-[32px] bg-[#111111]">
               <div className="relative h-80 w-full md:h-[500px]">
-                <Image
+                <SmartImage
                   src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1200"
                   alt="Custom love story book personalized anniversary gift for couples reading together"
                   fill
@@ -376,7 +377,7 @@ export default function PersonalizedRomanticGiftsPage() {
             <div className="grid gap-8">
               <div className="group relative overflow-hidden rounded-[32px] bg-[#111111]">
                 <div className="relative h-56 w-full md:h-60">
-                  <Image
+                  <SmartImage
                     src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?q=80&w=1200"
                     alt="Luxury personalized jewelry gift for girlfriend with engraved coordinates"
                     fill
@@ -392,7 +393,7 @@ export default function PersonalizedRomanticGiftsPage() {
               </div>
               <div className="group relative overflow-hidden rounded-[32px] bg-[#111111]">
                 <div className="relative h-56 w-full md:h-60">
-                  <Image
+                  <SmartImage
                     src="https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=1200"
                     alt="Personalized memory book custom romantic gift for wife anniversary"
                     fill
@@ -574,7 +575,7 @@ export default function PersonalizedRomanticGiftsPage() {
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr] items-start">
             <div className="relative overflow-hidden rounded-[32px] bg-[#111111] h-80 sm:h-96 lg:h-[500px]">
-              <Image
+              <SmartImage
                 src="https://images.unsplash.com/photo-1518893883800-45cd0954574b?q=80&w=800"
                 alt="Personalized anniversary gifts for wife custom jewelry and keepsake box"
                 fill
@@ -626,7 +627,7 @@ export default function PersonalizedRomanticGiftsPage() {
               </div>
             </div>
             <div className="relative order-1 overflow-hidden rounded-[32px] bg-[#111111] h-80 sm:h-96 lg:h-[500px] lg:order-2">
-              <Image
+              <SmartImage
                 src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800"
                 alt="Personalized gifts for couples custom keepsake and romantic love letters"
                 fill
@@ -644,7 +645,7 @@ export default function PersonalizedRomanticGiftsPage() {
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-10 lg:grid-cols-[1fr_1.2fr] items-start">
             <div className="relative overflow-hidden rounded-[32px] bg-[#111111] h-80 sm:h-96 lg:h-[500px]">
-              <Image
+              <SmartImage
                 src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?q=80&w=800"
                 alt="Custom romantic gifts personalized jewelry and love story keepsakes"
                 fill
@@ -704,7 +705,7 @@ export default function PersonalizedRomanticGiftsPage() {
               </div>
             </div>
             <div className="relative order-1 overflow-hidden rounded-[32px] bg-[#111111] h-80 sm:h-96 lg:h-[500px] lg:order-2">
-              <Image
+              <SmartImage
                 src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=800"
                 alt="Luxury personalized gifts diamond jewelry and bespoke romantic experiences"
                 fill
@@ -765,7 +766,7 @@ export default function PersonalizedRomanticGiftsPage() {
                 className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
               >
                 <div className="relative h-72 w-full">
-                  <Image
+                  <SmartImage
                     src={item.image}
                     alt={item.alt}
                     fill

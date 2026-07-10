@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 interface Props {
   images?: string[];
@@ -65,12 +65,12 @@ export default function DestinationGallery({
           {images[0] && (
             <div className="col-span-1 lg:col-span-7 overflow-hidden rounded-4xl">
               <div className="relative w-full h-48 sm:h-56 md:h-80 lg:h-100 overflow-hidden">
-                <Image
+                <SmartImage
                   src={images[0]}
                   alt="Gallery"
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 58vw"
                   className="object-cover hover:scale-105 transition duration-1000"
+                  aspectRatio="16/9"
+                  sizes="(max-width: 1024px) 100vw, 58vw"
                 />
               </div>
             </div>
@@ -82,24 +82,24 @@ export default function DestinationGallery({
 
             {images[1] && (
               <div className="overflow-hidden rounded-4xl h-44 sm:h-52 md:h-72 lg:h-auto lg:flex-1 relative">
-                <Image
+                <SmartImage
                   src={images[1]}
                   alt="Gallery"
-                  fill
-                  sizes="(max-width: 1024px) 50vw, 42vw"
                   className="w-full h-full object-cover hover:scale-105 transition duration-1000"
+                  aspectRatio="4/3"
+                  sizes="(max-width: 1024px) 50vw, 42vw"
                 />
               </div>
             )}
 
             {images[2] && (
               <div className="overflow-hidden rounded-4xl h-44 sm:h-52 md:h-72 lg:h-auto lg:flex-1 relative">
-                <Image
+                <SmartImage
                   src={images[2]}
                   alt="Gallery"
-                  fill
-                  sizes="(max-width: 1024px) 50vw, 42vw"
                   className="w-full h-full object-cover hover:scale-105 transition duration-1000"
+                  aspectRatio="4/3"
+                  sizes="(max-width: 1024px) 50vw, 42vw"
                 />
               </div>
             )}
@@ -122,11 +122,9 @@ export default function DestinationGallery({
               "
               >
                 <div className="relative w-full h-44 sm:h-52 md:h-64 overflow-hidden">
-                  <Image
+                  <SmartImage
                     src={image}
                     alt="Gallery"
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="
                       w-full
                       h-full
@@ -135,6 +133,8 @@ export default function DestinationGallery({
                       transition
                       duration-1000
                     "
+                    aspectRatio="4/3"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   />
                 </div>
               </div>

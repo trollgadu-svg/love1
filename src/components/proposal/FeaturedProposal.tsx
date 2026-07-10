@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { ProposalIdea } from "@/data/proposalIdeas";
@@ -18,12 +18,13 @@ export default function FeaturedProposal({ proposal }: FeaturedProposalProps) {
       >
         {/* IMAGE */}
         <div className="absolute inset-0">
-          <Image
+          <SmartImage
             src={proposal.image}
             alt={proposal.title}
             fill
             sizes="100vw"
             className="object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-105"
+            variant="featured"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/80 via-[#171717]/20 to-transparent" />
         </div>

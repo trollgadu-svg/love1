@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { ProposalIdea } from "@/data/proposalIdeas";
@@ -57,12 +57,13 @@ export default function ProposalCollections({ ideas }: ProposalCollectionsProps)
             href={`/proposal-ideas/${collection.slug}`}
             className="group relative block h-[420px] overflow-hidden bg-[#F6EEE7]"
           >
-            <Image
+            <SmartImage
               src={collection.image}
               alt={collection.title}
               fill
               sizes="(min-width: 768px) 33vw, 100vw"
               className="object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
+              variant="featured"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/80 via-[#171717]/10 to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-8">

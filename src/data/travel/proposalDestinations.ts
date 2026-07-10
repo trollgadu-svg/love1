@@ -9,7 +9,7 @@ export const proposalDestinations: TravelDestination[] = [
   country: "France",
 
   image:
-    "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579943/resized_fabien-maurin-x-S6ZlJ6dP0-unsplash_jr0mqg.webp",
 
   excerpt:
     "Discover iconic Paris proposal locations, luxury experiences and unforgettable romantic moments in the City of Love.",
@@ -31,12 +31,11 @@ export const proposalDestinations: TravelDestination[] = [
     "Plan the perfect Paris proposal with romantic locations, luxury experiences, proposal tips and unforgettable engagement ideas.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1600",
-    "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=1600",
-    "https://images.unsplash.com/photo-1431274172761-fca41d930114?q=80&w=1600",
-    "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?q=80&w=1600",
-    "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1600",
-    "https://images.unsplash.com/photo-1549144511-f099e773c147?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579942/resized_rodrigo-kugnharski-pdWc5wm1STw-unsplash_m6jgch.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579944/resized_pedro-lastra-5g8dJvtYRYA-unsplash_reqbtc.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579945/resized_dimitri-iakymuk-zc7EnDmfkao-unsplash_xaoql1.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579942/resized_ilnur-kalimullin-ZtdNFSpugQE-unsplash_qi7xnv.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579941/resized_leonard-cotte-R5scocnOOdM-unsplash_fe6eoc.webp",
   ],
 
   highlights: [
@@ -601,7 +600,7 @@ And that is why it remains one of the most beloved proposal destinations in the 
   country: "Greece",
 
   image:
-    "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781076409/pexels-diego-f-parra-33199-15532995_viqiq8.jpg",
 
   excerpt:
     "Discover the most romantic proposal locations in Santorini, luxury experiences, sunset viewpoints and unforgettable engagement ideas overlooking the Aegean Sea.",
@@ -623,12 +622,10 @@ And that is why it remains one of the most beloved proposal destinations in the 
     "Plan the perfect Santorini proposal with romantic sunset locations, luxury hotels, proposal packages, photography tips and unforgettable engagement experiences.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1600",
-    "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578137/resized_james-ting-6N2mSJsKTtA-unsplash_roit9b.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578138/resized_alejandro-gonzlaez-bomAA5xYJE0-unsplash_lrgstl.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578137/resized_jonas-Y4Tn1J25qVA-unsplash_lgc7yr.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578137/resized_andreas-m-bBohrVpmm8o-unsplash_s8pn4r.webp",
   ],
 
   highlights: [
@@ -946,7 +943,7 @@ For couples seeking beauty, elegance and romance, Santorini remains one of the w
   country: "Maldives",
 
   image:
-    "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310091/rayyu-maldives-xPsFXsbXJRg-unsplash_w0mffo.jpg",
 
   excerpt:
     "Discover luxury Maldives proposal experiences, private island escapes, overwater villa engagements and unforgettable romantic moments in one of the world's most beautiful destinations.",
@@ -967,14 +964,14 @@ For couples seeking beauty, elegance and romance, Santorini remains one of the w
   seoDescription:
     "Plan the perfect Maldives proposal with private island experiences, overwater villas, luxury resorts, proposal packages, photographers and romantic engagement ideas.",
 
-  gallery: [
-    "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600"
+ gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310091/rayyu-maldives-xPsFXsbXJRg-unsplash_w0mffo.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310086/mike-swigunski-k9Zeq6EH_bk-unsplash_dxflcv.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310085/nikos-zacharoulis-O2wgGEZVvA4-unsplash_kxn8ok.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941518/nopparuj-lamaikul-5rRWneZHerU-unsplash_na1jbe.jpg",
   ],
+
 
   highlights: [
     {
@@ -1692,7 +1689,7 @@ And there may be no better place to begin forever.
   country: "Indonesia",
 
   image:
-    "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg",
 
   excerpt:
     "Discover luxury Bali proposal experiences, jungle retreats, cliffside sunsets, private villas and unforgettable romantic moments across Indonesia's most romantic island.",
@@ -1713,13 +1710,11 @@ And there may be no better place to begin forever.
   seoDescription:
     "Plan the perfect Bali proposal with luxury villas, cliffside sunsets, proposal packages, photographers, romantic experiences and unforgettable engagement ideas.",
 
-  gallery: [
-    "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1600",
-    "https://images.unsplash.com/photo-1558005530-a7958896ec60?q=80&w=1600",
-    "https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600"
+ gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577435/resized_harry-kessell-eE2trMn-6a0-unsplash_qwsvmk.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577436/resized_niklas-weiss--2WlTWZLnRc-unsplash_bmm1hd.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783577435/resized_alfiano-sutianto-exFdOWkYBQw-unsplash_1_l8nsxq.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg",
   ],
 
   highlights: [
@@ -2035,7 +2030,7 @@ And that is why it remains one of the world's most beloved proposal destinations
   country: "United Arab Emirates",
 
   image:
-    "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579022/resized_haris-khan-oF7dZYCgO3k-unsplash_dfezmi.webp",
 
   excerpt:
     "Discover luxury Dubai proposal experiences, desert romance, Burj Khalifa views, private yacht celebrations and unforgettable engagement ideas in one of the world's most glamorous destinations.",
@@ -2056,15 +2051,14 @@ And that is why it remains one of the world's most beloved proposal destinations
   seoDescription:
     "Plan the perfect Dubai proposal with luxury hotels, Burj Khalifa views, desert experiences, yacht proposals, photographers and romantic engagement ideas.",
 
-  gallery: [
+   gallery: [
     "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600",
-    "https://images.unsplash.com/photo-1526495124232-a04e1849168c?q=80&w=1600",
+    "https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=1600",
     "https://images.unsplash.com/photo-1546412414-8035e1776c9a?q=80&w=1600",
     "https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=1600",
-    "https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600"
+    "https://images.unsplash.com/photo-1500835556837-99ac94a94552?q=80&w=1600",
+    "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=1600"
   ],
-
   highlights: [
     {
       title: "Burj Khalifa Romance",
@@ -2359,7 +2353,7 @@ That is the magic of Dubai.
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782310399/naman-jaswani-Xpwj1j1HX34-unsplash_clcaj5.jpg",
 
   excerpt:
     "Discover romantic Kashmir proposal locations, luxury houseboats, snow-covered mountains, scenic valleys and unforgettable engagement experiences in India's paradise on Earth.",
@@ -2380,13 +2374,12 @@ That is the magic of Dubai.
   seoDescription:
     "Plan the perfect Kashmir proposal with romantic locations, luxury houseboats, photographers, proposal packages, travel costs and unforgettable engagement ideas.",
 
-  gallery: [
-    "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600"
+   gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780984410/naweedey-XHG0uFAlEGM-unsplash_gc4dnt.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578427/resized_divya-agrawal-VV0fF4EoZaI-unsplash_qzkx91.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578427/resized_arif-khan-4hr8MStXT7s-unsplash_b87rg0.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578427/resized_divya-agrawal-qa8VhqvJGIo-unsplash_ie4fqo.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578426/resized_imad-clicks-DsST40JDEoc-unsplash_hecue1.webp",
   ],
 
   highlights: [
@@ -2684,7 +2677,7 @@ And that memory will always belong to Kashmir.
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580146/resized_jainam-mehta-AVFjDGbqiqE-unsplash_i2trjf.webp",
 
   excerpt:
     "Discover the most romantic places to propose in Udaipur, luxury palace hotels, lakefront experiences, proposal packages and unforgettable engagement ideas in India's City of Lakes.",
@@ -2705,13 +2698,12 @@ And that memory will always belong to Kashmir.
   seoDescription:
     "Plan the perfect Udaipur proposal with luxury palace hotels, Lake Pichola sunsets, proposal packages, photographers and unforgettable romantic experiences.",
 
-  gallery: [
-    "https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600"
+   gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580145/resized_austin-curtis-rYfk_Bo5_Q0-unsplash_yjom65.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580144/resized_sohan-rayguru-cDmZEQct7qc-unsplash_xqwdoy.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580143/resized_udayaditya-barua-LNPMEcPdBcs-unsplash_fldi4x.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580141/resized_subhashis-das-Jmfy_ec20bk-unsplash_rgpfui.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580140/resized_kashish-lamba-JfowJjlcK8A-unsplash_ycwwmw.webp",
   ],
 
   highlights: [
@@ -3006,7 +2998,7 @@ And years from now, when you think about the moment your partner said yes, Udaip
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580337/resized_sarang-pande-IijeyJbmrec-unsplash_nksfv8.webp",
 
   excerpt:
     "Discover the most romantic places to propose in Goa, luxury beach resorts, sunset cruises, proposal packages and unforgettable engagement experiences along India's stunning coastline.",
@@ -3026,14 +3018,12 @@ And years from now, when you think about the moment your partner said yes, Udaip
 
   seoDescription:
     "Plan the perfect Goa proposal with luxury beach resorts, romantic sunsets, private yacht experiences, proposal packages, photographers and unforgettable engagement ideas.",
-
-  gallery: [
-    "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1600",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1600"
+ gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580335/resized_raja-sen-MzmI2I1GCnU-unsplash_no7bzf.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580332/resized_raja-sen-FYos6AbcDsY-unsplash_gvmjcm.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580334/resized_kishore-v-taVGqBGCAdo-unsplash_ke4z9u.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580340/resized_anantha-krishna-a-y6NZHThhLj4-unsplash_yedu3m.webp",
+   
   ],
 
   highlights: [
@@ -3695,7 +3685,7 @@ Years from now, when you remember the moment your partner said yes, the misty hi
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578709/resized_abhishek-prasad-ii0oWs5abCo-unsplash_u8jqdm.webp",
 
   excerpt:
     "Discover romantic proposal locations in Munnar, luxury tea estate resorts, mountain viewpoints, proposal packages and unforgettable engagement experiences in Kerala's most beautiful hill destination.",
@@ -3717,13 +3707,13 @@ Years from now, when you remember the moment your partner said yes, the misty hi
     "Plan the perfect Munnar proposal with tea garden views, luxury resorts, photographers, proposal packages and unforgettable romantic experiences in Kerala.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578709/resized_philip-liju-srvtMQSWDhE-unsplash_dmcwse.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578708/resized_abhishek-prasad-N3VzleBhOvk-unsplash_z6mncw.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578708/resized_ajin-k-s-0tuzOfs-T3s-unsplash_kyz9gu.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578711/resized_avin-cp-Z9dgBPFSa40-unsplash_vp0eik.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578710/resized_nature-photographer-29ezCWtMtnM-unsplash_bgd1td.webp",
   ],
+
 
   highlights: [
     {
@@ -4047,7 +4037,7 @@ That is the magic of Munnar.
   country: "India",
 
   image:
-"https://images.unsplash.com/photo-1593181629936-11c609b8db9b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bWFuYWxpfGVufDB8fDB8fHww",
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580811/resized_vinay-CMpr5o8CH2E-unsplash_1_vf1nsr.webp",
   excerpt:
     "Discover romantic proposal locations in Manali, luxury mountain resorts, snow-covered landscapes, proposal packages and unforgettable engagement experiences in the heart of the Himalayas.",
 
@@ -4067,14 +4057,13 @@ That is the magic of Munnar.
   seoDescription:
     "Plan the perfect Manali proposal with snow-covered mountains, luxury resorts, photographers, proposal packages and unforgettable romantic experiences in Himachal Pradesh.",
 
-  gallery: [
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600"
+ gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580575/resized_gigin-krishnan-qHj0sGMZJF0-unsplash_egroy5.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580813/resized_vishal-bhutani-ugyfweYokVA-unsplash_a89g1t.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580816/resized_chirag-vashist-l_KPRh8Zscs-unsplash_mi3sxy.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783580817/resized_iftekhar-nibir-PKHwl4CK7j8-unsplash_eho2mo.webp",
   ],
+
 
   highlights: [
     {
@@ -4385,7 +4374,7 @@ And that is the magic of Manali.
   country: "India",
 
   image:
-    "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1600&auto=format&fit=crop",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578709/resized_abhishek-prasad-ii0oWs5abCo-unsplash_u8jqdm.webp",
 
   excerpt:
     "Discover romantic proposal locations in Alleppey, luxury houseboats, Kerala backwaters, proposal packages and unforgettable engagement experiences in India's Venice of the East.",
@@ -4407,13 +4396,13 @@ And that is the magic of Manali.
     "Plan the perfect Alleppey proposal with luxury houseboats, romantic backwaters, photographers, proposal packages and unforgettable engagement experiences in Kerala.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
-    "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600",
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
-    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600"
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578709/resized_philip-liju-srvtMQSWDhE-unsplash_dmcwse.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578708/resized_abhishek-prasad-N3VzleBhOvk-unsplash_z6mncw.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578708/resized_ajin-k-s-0tuzOfs-T3s-unsplash_kyz9gu.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578711/resized_avin-cp-Z9dgBPFSa40-unsplash_vp0eik.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783578710/resized_nature-photographer-29ezCWtMtnM-unsplash_bgd1td.webp",
   ],
+
 
   highlights: [
     {

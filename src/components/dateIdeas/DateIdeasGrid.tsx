@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo, useCallback, useRef, useEffect } from "react";
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { dateIdeas } from "@/data/dateIdeas";
 
@@ -125,12 +125,13 @@ export default function DateIdeasGrid() {
                 href={`/date-ideas/${featured.slug}`}
                 className="group relative col-span-12 lg:col-span-7 row-span-2 overflow-hidden rounded-2xl md:rounded-3xl bg-slate-900 min-h-[320px] md:min-h-[400px] lg:min-h-[500px]"
               >
-                <Image
+                <SmartImage
                   src={featured.image}
                   alt={featured.title}
                   fill
                   className="object-cover transition-all duration-700 group-hover:scale-105"
                   sizes="(max-width: 1024px) 100vw, 58vw"
+                  variant="featured"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent" />
                 <div className="absolute inset-0 bg-gradient-to-r from-amber-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
@@ -236,12 +237,13 @@ function DateIdeaCardSmall({ idea }: { idea: typeof dateIdeas[0] }) {
       href={`/date-ideas/${idea.slug}`}
       className="group relative col-span-6 sm:col-span-4 lg:col-span-2 overflow-hidden rounded-xl md:rounded-2xl bg-slate-900 aspect-[4/5] sm:aspect-[3/4] lg:aspect-square transition-all duration-500 hover:-translate-y-1"
     >
-      <Image
+      <SmartImage
         src={idea.image}
         alt={idea.title}
         fill
         className="object-cover transition-all duration-700 group-hover:scale-110"
         sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
+        variant="card"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
       <div className="absolute top-2 md:top-3 left-2 md:left-3 z-10">
@@ -274,12 +276,13 @@ function DateIdeaCardWide({ idea }: { idea: typeof dateIdeas[0] }) {
       href={`/date-ideas/${idea.slug}`}
       className="group relative col-span-12 sm:col-span-6 lg:col-span-4 overflow-hidden rounded-xl md:rounded-2xl bg-slate-900 aspect-[4/3] sm:aspect-[5/3] lg:aspect-[4/3] transition-all duration-500 hover:-translate-y-1"
     >
-      <Image
+      <SmartImage
         src={idea.image}
         alt={idea.title}
         fill
         className="object-cover transition-all duration-700 group-hover:scale-105"
         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        variant="card"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent" />
       <div className="absolute top-2 md:top-4 left-2 md:left-4 right-2 md:right-4 flex items-start justify-between z-10">
