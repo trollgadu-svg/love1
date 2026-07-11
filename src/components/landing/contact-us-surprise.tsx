@@ -496,7 +496,7 @@ export default function ContactSurprisePage() {
     { title: "A Surprise 30th Birthday", type: "Birthday", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-nietjuhart-25956380_oaya0o.webp", gradient: "from-violet-500 to-fuchsia-500", features: ["Confetti", "Balloon Animation", "Music"] },
     { title: "A Love Letter She'll Never Forget", type: "Secret Message", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812029/resized_patrick-nguyen-Q5ZHf3jOW0c-unsplash_xfr82i.webp", gradient: "from-pink-500 to-rose-500", features: ["Password Protected", "Countdown Unlock", "Floating Hearts"] },
     { title: "From Rome to New York", type: "Love Letter", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-dreamcatchlight-30410628_llkajw.webp", gradient: "from-blue-500 to-indigo-500", features: ["Cinematic Design", "Video Message", "Custom Theme"] },
-    { title: "Our Year of Adventures", type: "Memory Album", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669177/resized_pexels-sanoop-gs-1063291133-20590813_cfue99.webp", gradient: "from-emerald-500 to-teal-500", features: ["Luxury Gallery", "Polaroid Cards", "HD Photos"] },
+    { title: "Our Year of Adventures", type: "Memory Album", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669177/resized_pexels-natalia-kretinina-2535850-6024437_xmdwqs.webp", gradient: "from-emerald-500 to-teal-500", features: ["Luxury Gallery", "Polaroid Cards", "HD Photos"] },
   ];
 
   return (
@@ -521,7 +521,7 @@ export default function ContactSurprisePage() {
       <section ref={heroRef} className="relative min-h-screen flex items-center overflow-hidden">
         <motion.div style={{ opacity: heroOpacity, scale: heroScale }} className="absolute inset-0">
           <Image
-            src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=2000&auto=format&fit=crop"
+            src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-tr-n-long-3093985-14839227_zbupij.webp"
             alt="LoveVerse"
             fill
             sizes="100vw"
@@ -566,7 +566,7 @@ export default function ContactSurprisePage() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 0.4 }}
-                  className={`${cormorant.className} max-w-[600px] text-[18px] sm:text-[24px] lg:text-[28px] leading-[1.6] text-gray-400 italic font-light`}
+                  className={`${cormorant.className} max-w-[1200px] text-[18px] sm:text-[24px] lg:text-[28px] leading-[1.6] text-gray-400 italic font-light`}
                 >
                   We transform your most cherished moments into stunning, permanent digital pages — beautifully designed, deeply personal, and published for eternity.
                 </motion.p>
@@ -709,11 +709,11 @@ export default function ContactSurprisePage() {
               <Heart className="w-3.5 h-3.5" />
               What We Create
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[700px] mx-auto`}>
+            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               Every Kind of Love
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Deserves a Page</span>
             </h2>
-            <p className={`${cormorant.className} mt-4 text-white/50 text-[18px] sm:text-[22px] leading-[1.6] max-w-[600px] mx-auto italic font-light`}>
+            <p className={`${cormorant.className} mt-4 text-white/50 text-[18px] sm:text-[22px] leading-[1.6] max-w-[1200px] mx-auto italic font-light`}>
               From grand gestures to quiet moments — we honor them all with the same dedication.
             </p>
           </motion.div>
@@ -730,7 +730,7 @@ export default function ContactSurprisePage() {
               {/* Mini page preview */}
               <div className="relative h-40 sm:h-48 overflow-hidden">
                 <Image
-                  src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600&auto=format&fit=crop"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022180/resized_micheal-johnson-654f45kX5_w-unsplash_kopyrg.webp"
                   alt="Love"
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
@@ -767,7 +767,7 @@ export default function ContactSurprisePage() {
             >
               <div className="relative h-40 sm:h-48 overflow-hidden">
                 <Image
-                  src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?q=80&w=600&auto=format&fit=crop"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022181/resized_nainoa-shizuru-NcdG9mK3PBY-unsplash_l8l304.webp"
                   alt="Celebrations"
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
@@ -804,7 +804,7 @@ export default function ContactSurprisePage() {
             >
               <div className="relative h-40 sm:h-48 overflow-hidden">
                 <Image
-                  src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?q=80&w=600&auto=format&fit=crop"
+                  src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669177/resized_pexels-sanoop-gs-1063291133-20590813_cfue99.webp"
                   alt="Memories"
                   fill
                   sizes="(max-width: 768px) 100vw, 33vw"
@@ -850,11 +850,11 @@ export default function ContactSurprisePage() {
               <Eye className="w-3.5 h-3.5" />
               Real Published Pages
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[700px] mx-auto`}>
+            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               See LoveVerse
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">In Action</span>
             </h2>
-            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[600px] mx-auto leading-relaxed">
+            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
               Every page is a beautifully designed, permanent destination. Here are real examples of what we create.
             </p>
           </motion.div>
@@ -887,7 +887,7 @@ export default function ContactSurprisePage() {
               From Words to
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Work of Art</span>
             </h2>
-            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[600px] mx-auto leading-relaxed">
+            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
               Your message, photos, and videos pass through our creative studio and emerge as something beautiful, permanent, and deeply personal.
             </p>
           </motion.div>
@@ -1012,11 +1012,11 @@ export default function ContactSurprisePage() {
               <Gift className="w-3.5 h-3.5" />
               What's Included
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[700px] mx-auto`}>
+            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               Everything You Need
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">In One Beautiful Page</span>
             </h2>
-            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[550px] mx-auto leading-relaxed">
+            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
               Every LoveVerse page comes complete with these features — no hidden upgrades, no tiered pricing.
             </p>
           </motion.div>
@@ -1062,7 +1062,7 @@ export default function ContactSurprisePage() {
               Public or Private —
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">You Decide</span>
             </h2>
-            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[600px] mx-auto leading-relaxed">
+            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
               Every page you create with LoveVerse can be published the way that feels right to you.
             </p>
           </motion.div>
@@ -1151,11 +1151,11 @@ export default function ContactSurprisePage() {
               <Heart className="w-3.5 h-3.5" />
               Why Thousands Choose LoveVerse
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[700px] mx-auto`}>
+            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               Crafted With Love.
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Built to Last.</span>
             </h2>
-            <p className="mt-4 text-white/40 text-[15px] sm:text-[18px] max-w-[550px] mx-auto leading-relaxed">
+            <p className="mt-4 text-white/40 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
               Here's why people trust us with their most precious stories.
             </p>
           </motion.div>
@@ -1177,7 +1177,7 @@ export default function ContactSurprisePage() {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-white font-bold text-xl sm:text-2xl mb-3">Handcrafted, Not Automated</h3>
-                  <p className="text-white/40 text-sm sm:text-base leading-relaxed max-w-2xl">
+                  <p className="text-white/40 text-sm sm:text-base leading-relaxed max-w-6xl">
                     Every page is personally designed by our creative team — no templates, no AI-generated filler. Your story gets the attention it deserves.
                   </p>
                 </div>
@@ -1247,7 +1247,7 @@ export default function ContactSurprisePage() {
               From Idea to
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Unforgettable Moment</span>
             </h2>
-            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[600px] mx-auto leading-relaxed">
+            <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
               Getting your LoveVerse page is simpler than you think. Just five steps from start to surprise.
             </p>
           </motion.div>
