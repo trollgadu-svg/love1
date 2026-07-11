@@ -1,9 +1,10 @@
 "use client";
 
 import { SmartImage } from "@/components/ui/SmartImage";
+import type { LoveStory, StorySection } from "@/types/loveStories";
 
 interface EditorialStoryContentProps {
-  story: any;
+  story: LoveStory;
 }
 
 export default function EditorialStoryContent({ story }: EditorialStoryContentProps) {
@@ -54,7 +55,7 @@ export default function EditorialStoryContent({ story }: EditorialStoryContentPr
         </div>
 
         {/* STORY SECTIONS */}
-        {sections.map((section: any, index: number) => {
+        {sections.map((section: StorySection, index: number) => {
           const paragraphs = section.content
             .split("\n")
             .filter((p: string) => p.trim() !== "");

@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
   title: "25 Best Date Ideas In Bangalore For Couples (2026) | LoveVerse",
   description:
     "Romantic cafés, rooftop restaurants, garden escapes and luxury experiences designed for couples in Bangalore. Discover 25 curated date ideas in India's garden city.",
@@ -14,14 +15,51 @@ export const metadata: Metadata = {
     "bangalore romantic spots",
     "loveverse bangalore dates",
   ],
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  category: "Date Ideas",
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+  ],
+
   alternates: {
     canonical: "https://myloveverse.com/date-ideas/bangalore",
   },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
+
   openGraph: {
     title: "25 Best Date Ideas In Bangalore For Couples (2026)",
     description:
       "Romantic cafés, rooftop restaurants, garden escapes and luxury experiences designed for couples in Bangalore. Explore 25 curated date ideas.",
     url: "https://myloveverse.com/date-ideas/bangalore",
+    siteName: "LoveVerse",
+    type: "article",
+    locale: "en_US",
+    publishedTime: "2026-06-01",
+    modifiedTime: new Date().toISOString().split("T")[0],
+    section: "Date Ideas",
+    tags: ["Bangalore", "Date Ideas", "Romantic Places Bangalore", "Couple Activities Bangalore"],
     images: [
       {
         url: "https://images.unsplash.com/photo-1596178060671-7a80dc8053e7?q=80&w=1800&auto=format&fit=crop",
@@ -36,7 +74,12 @@ export const metadata: Metadata = {
     title: "25 Best Date Ideas In Bangalore For Couples (2026)",
     description:
       "Romantic cafés, rooftop restaurants, garden escapes and luxury experiences designed for couples in Bangalore. Explore 25 curated date ideas.",
-    images: ["https://images.unsplash.com/photo-1596178060671-7a80dc8053e7?q=80&w=1800&auto=format&fit=crop"],
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1596178060671-7a80dc8053e7?q=80&w=1800&auto=format&fit=crop",
+        alt: "Date Ideas In Bangalore",
+      },
+    ],
   },
 };
 

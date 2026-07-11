@@ -2,11 +2,83 @@ import { Metadata } from "next";
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
   title: "25 Romantic Date Ideas In Santorini For Couples (2026) | LoveVerse",
   description:
     "Whitewashed villages, cliffside sunsets and luxury suites create the perfect romantic escape in Santorini. Discover 25 curated romantic date ideas for couples.",
+  keywords: [
+    "romantic date ideas in santorini",
+    "santorini date ideas for couples",
+    "santorini sunset date",
+    "romantic things to do in santorini",
+    "greek island date ideas",
+    "loveverse santorini dates",
+  ],
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  category: "Date Ideas",
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+  ],
+
   alternates: {
     canonical: "https://myloveverse.com/date-ideas/santorini",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
+
+  openGraph: {
+    title: "25 Romantic Date Ideas In Santorini For Couples (2026)",
+    description:
+      "Whitewashed villages, cliffside sunsets and luxury suites create the perfect romantic escape in Santorini. Discover 25 curated romantic date ideas for couples.",
+    url: "https://myloveverse.com/date-ideas/santorini",
+    siteName: "LoveVerse",
+    type: "article",
+    locale: "en_US",
+    publishedTime: "2026-06-01",
+    modifiedTime: new Date().toISOString().split("T")[0],
+    section: "Date Ideas",
+    tags: ["Santorini", "Greek Islands", "Romantic Date Ideas", "Oia Sunset"],
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1800&auto=format&fit=crop",
+        width: 1200,
+        height: 630,
+        alt: "Romantic Date Ideas In Santorini",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "25 Romantic Date Ideas In Santorini For Couples (2026)",
+    description:
+      "Whitewashed villages, cliffside sunsets and luxury suites create the perfect romantic escape in Santorini.",
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1800&auto=format&fit=crop",
+        alt: "Romantic Date Ideas In Santorini",
+      },
+    ],
   },
 };
 

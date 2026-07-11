@@ -2,11 +2,83 @@ import { Metadata } from "next";
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
   title: "25 Romantic Date Ideas In Bali For Couples (2026) | LoveVerse",
   description:
     "Private villas, tropical sunsets and unforgettable island experiences make Bali one of the world's most romantic destinations. Discover 25 curated romantic date ideas in Bali for couples.",
+  keywords: [
+    "romantic date ideas in bali",
+    "bali date ideas for couples",
+    "romantic things to do in bali",
+    "bali sunset date",
+    "ubud romantic experiences",
+    "loveverse bali dates",
+  ],
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  category: "Date Ideas",
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+  ],
+
   alternates: {
     canonical: "https://myloveverse.com/date-ideas/bali",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
+
+  openGraph: {
+    title: "25 Romantic Date Ideas In Bali For Couples (2026)",
+    description:
+      "Private villas, tropical sunsets and unforgettable island experiences make Bali one of the world's most romantic destinations. Discover 25 curated romantic date ideas in Bali for couples.",
+    url: "https://myloveverse.com/date-ideas/bali",
+    siteName: "LoveVerse",
+    type: "article",
+    locale: "en_US",
+    publishedTime: "2026-06-01",
+    modifiedTime: new Date().toISOString().split("T")[0],
+    section: "Date Ideas",
+    tags: ["Bali", "Indonesia", "Romantic Date Ideas", "Ubud", "Seminyak"],
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1800&auto=format&fit=crop",
+        width: 1200,
+        height: 630,
+        alt: "Romantic Date Ideas In Bali",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "25 Romantic Date Ideas In Bali For Couples (2026)",
+    description:
+      "Private villas, tropical sunsets and unforgettable island experiences make Bali one of the world's most romantic destinations.",
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1800&auto=format&fit=crop",
+        alt: "Romantic Date Ideas In Bali",
+      },
+    ],
   },
 };
 

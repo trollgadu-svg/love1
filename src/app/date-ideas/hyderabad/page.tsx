@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
   title: "25 Best Date Ideas In Hyderabad For Couples (2026) | LoveVerse",
   description:
     "Discover romantic date spots in Hyderabad from lakeside evenings and luxury dining to unforgettable couple experiences. Explore 25 curated date ideas in the City of Pearls.",
@@ -14,14 +15,51 @@ export const metadata: Metadata = {
     "hyderabad romantic spots",
     "loveverse hyderabad dates",
   ],
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  category: "Date Ideas",
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+  ],
+
   alternates: {
     canonical: "https://myloveverse.com/date-ideas/hyderabad",
   },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
+
   openGraph: {
     title: "25 Best Date Ideas In Hyderabad For Couples (2026)",
     description:
       "Discover romantic date spots in Hyderabad from lakeside evenings and luxury dining to unforgettable couple experiences.",
     url: "https://myloveverse.com/date-ideas/hyderabad",
+    siteName: "LoveVerse",
+    type: "article",
+    locale: "en_US",
+    publishedTime: "2026-06-01",
+    modifiedTime: new Date().toISOString().split("T")[0],
+    section: "Date Ideas",
+    tags: ["Hyderabad", "Date Ideas", "Romantic Places Hyderabad", "Couple Activities Hyderabad"],
     images: [
       {
         url: "https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=1800&auto=format&fit=crop",
@@ -36,7 +74,12 @@ export const metadata: Metadata = {
     title: "25 Best Date Ideas In Hyderabad For Couples (2026)",
     description:
       "Discover romantic date ideas in Hyderabad with luxury dining, heritage walks, Hussain Sagar sunsets and memorable couple experiences.",
-    images: ["https://images.unsplash.com/photo-1596900779742-29e4b76659c6?q=80&w=1800&auto=format&fit=crop"],
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1596900779742-29e4b76659c6?q=80&w=1800&auto=format&fit=crop",
+        alt: "Date Ideas In Hyderabad",
+      },
+    ],
   },
 };
 

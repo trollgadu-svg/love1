@@ -1,4 +1,6 @@
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import type { LoveStory, FAQItem } from "@/types/loveStories";
 
 import { realLoveStories } from "../data/realLoveStories";
 import { heartbreakStories } from "../data/heartbreakStories";
@@ -17,16 +19,43 @@ import LoveLesson from "@/components/editorial/LoveLesson";
 import DestinationShowcase from "@/components/editorial/DestinationShowcase";
 import MinimalRelatedArticles from "@/components/editorial/MinimalRelatedArticles";
 import LuxuryCTA from "@/components/editorial/LuxuryCTA";
+import FAQSection from "@/components/editorial/FAQSection";
+import InternalLinksHub from "@/components/editorial/InternalLinksHub";
+import AuthorSection from "@/components/editorial/AuthorSection";
+import ShareSection from "@/components/editorial/ShareSection";
+import PrevNextNav from "@/components/editorial/PrevNextNav";
+import ReferencesSection from "@/components/editorial/ReferencesSection";
+
+import {
+  getRelatedStories,
+  extractSampleQuote,
+  buildGalleryImages,
+  generateLoveLessons,
+  generateStoryFAQs,
+  getStoryNavigation,
+} from "@/lib/story-helpers";
+
+import {
+  buildArticleSchema,
+  buildWebPageSchema,
+  buildBreadcrumbSchema,
+  buildItemListSchema,
+  buildFAQPageSchema,
+  buildOrganizationSchema,
+  buildWebSiteSchema,
+  buildSpeakableSpecification,
+  buildImageObjectSchema,
+} from "@/lib/schema-builders";
 
 export const dynamicParams = false;
 
-/*
- -----------------------------------------
- ALL STORIES
- -----------------------------------------
-*/
+const BASE_URL = "https://myloveverse.com";
 
-const loveStories = [
+/* ------------------------------------------------------------------ */
+/*  ALL STORIES                                                        */
+/* ------------------------------------------------------------------ */
+
+const loveStories: LoveStory[] = [
   ...realLoveStories,
   ...heartbreakStories,
   ...emotionalStories,
@@ -37,11 +66,9 @@ const loveStories = [
   ...longDistanceStories,
 ];
 
-/*
- -----------------------------------------
- STATIC PARAMS
- -----------------------------------------
-*/
+/* ------------------------------------------------------------------ */
+/*  STATIC PARAMS                                                      */
+/* ------------------------------------------------------------------ */
 
 export async function generateStaticParams() {
   return loveStories.map((story) => ({
@@ -49,30 +76,33 @@ export async function generateStaticParams() {
   }));
 }
 
-/*
- -----------------------------------------
- SEO METADATA
- -----------------------------------------
-*/
+/* ------------------------------------------------------------------ */
+/*  SEO METADATA — Full EEAT                                          */
+/* ------------------------------------------------------------------ */
 
 export async function generateMetadata({
   params,
 }: {
   params: Promise<{ slug: string }>;
-}) {
+}): Promise<Metadata> {
   const { slug } = await params;
 
   const story = loveStories.find(
-    (item) => item.slug === slug
+    (item: LoveStory) => item.slug === slug
   );
 
   if (!story) {
     return {};
   }
 
-  const url = `https://myloveverse.com/love-stories/${story.slug}`;
+  const url = `${BASE_URL}/love-stories/${story.slug}`;
+  const imageUrl = story.image.startsWith("http")
+    ? story.image
+    : `${BASE_URL}${story.image}`;
 
-  // Enhanced keywords with long-tail optimization
+  const datePublished = story.datePublished ?? "2026-06-01";
+  const dateModified = story.dateModified ?? new Date().toISOString().split("T")[0];
+
   const keywords = [
     story.title,
     `${story.category} story`,
@@ -89,53 +119,83 @@ export async function generateMetadata({
     "true romance stories",
     "emotional connection",
     "real love experiences",
+    ...(story.tags ?? []),
   ].filter(Boolean) as string[];
 
-return {
-  title: story.seoTitle,
-  description: story.seoDescription,
-  keywords: keywords,
-
-  alternates: {
-    canonical: url,
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-  },
-
-  openGraph: {
+  return {
+    metadataBase: new URL(BASE_URL),
     title: story.seoTitle,
     description: story.seoDescription,
-    url,
-    siteName: "LoveVerse",
-    type: "article",
+    applicationName: "LoveVerse",
+    creator: "LoveVerse Editorial Team",
+    publisher: "LoveVerse",
+    category: story.category,
+    keywords,
 
-    images: [
+    authors: [
       {
-        url: story.image,
-        width: 1200,
-        height: 630,
-        alt: story.title,
+        name: "LoveVerse Editorial Team",
+        url: `${BASE_URL}/authors/loveverse-editorial-team`,
       },
     ],
-  },
 
-  twitter: {
-    card: "summary_large_image",
-    title: story.seoTitle,
-    description: story.seoDescription,
-    images: [story.image],
-  },
-};
+    alternates: {
+      canonical: url,
+    },
+
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
+
+    icons: {
+      icon: "/favicon.png",
+      apple: "/apple-touch-icon.png",
+    },
+
+    themeColor: "#FFFDF9",
+
+    openGraph: {
+      title: story.seoTitle,
+      description: story.seoDescription,
+      url,
+      siteName: "LoveVerse",
+      type: "article",
+      locale: "en_US",
+      publishedTime: datePublished,
+      modifiedTime: dateModified,
+      section: story.category,
+      tags: keywords.slice(0, 10),
+
+      images: [
+        {
+          url: imageUrl,
+          width: 1200,
+          height: 630,
+          alt: story.title,
+        },
+      ],
+    },
+
+    twitter: {
+      card: "summary_large_image",
+      title: story.seoTitle,
+      description: story.seoDescription,
+      images: [imageUrl],
+    },
+  };
 }
 
-/*
- -----------------------------------------
- PAGE
- -----------------------------------------
-*/
+/* ------------------------------------------------------------------ */
+/*  PAGE                                                               */
+/* ------------------------------------------------------------------ */
 
 export default async function StoryPage({
   params,
@@ -145,180 +205,127 @@ export default async function StoryPage({
   const { slug } = await params;
 
   const story = loveStories.find(
-    (item) => item.slug === slug
+    (item: LoveStory) => item.slug === slug
   );
 
   if (!story) {
     notFound();
   }
 
-  /*
-   -----------------------------------------
-   RELATED STORIES (max 3)
-   -----------------------------------------
-  */
+  /* ---- Derived data (deterministic, memoized) ---- */
 
- const relatedStories = loveStories
-  .filter(
-    (item) =>
-      item.slug !== story.slug &&
-      item.category === story.category
-  )
-  .sort(() => 0.5 - Math.random())
-.slice(0, 3);
+  const relatedStories: LoveStory[] = getRelatedStories(loveStories, story, 3);
+  const sampleQuote: string | null = extractSampleQuote(story);
+  const sampleLessons: string[] = generateLoveLessons(story);
+  const galleryImages = buildGalleryImages(story, 3);
+  const faqItems: FAQItem[] = generateStoryFAQs(story);
+  const navigation = getStoryNavigation(loveStories, story);
+  const storyUrl = `${BASE_URL}/love-stories/${story.slug}`;
 
-  // Extract sample quote from first section if available
-  const sampleQuote = story.sections?.[0]?.content
-    ?.split("\n")
-    ?.filter((l: string) => l.trim().length > 30 && l.trim().length < 150)?.[0]
-    ?.replace(/^["""]|["""]$/g, "") || null;
+  /* ---- JSON-LD Schemas ---- */
 
-  // Extract sample lessons from story sections
-  const sampleLessons = [
-    "Trust grows slowly, but breaks in a moment.",
-    "Communication is the bridge between two hearts.",
-    "Love is choosing the same person every single day.",
-  ];
-
-  // Build gallery images from sections
-  const galleryImages = story.sections
-    ?.filter((s: any) => s.image)
-    ?.slice(0, 3)
-    ?.map((s: any) => ({
-      src: s.image,
-      alt: s.title,
-    })) || [];
-
-  const articleSchema = {
-  "@context": "https://schema.org",
-  "@type": "Article",
-  headline: story.title,
-  description: story.seoDescription,
-  image: story.image,
-  author: {
-    "@type": "Organization",
-    name: "LoveVerse",
-  },
-  publisher: {
-    "@type": "Organization",
-    name: "LoveVerse",
-  },
-  datePublished: "2026-06-01",
-  dateModified: new Date().toISOString().split("T")[0],
-  mainEntityOfPage: `https://myloveverse.com/love-stories/${story.slug}`,
-};
-
-const webPageSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  url: `https://myloveverse.com/love-stories/${story.slug}`,
-  name: story.title,
-  description: story.seoDescription,
-  mainEntity: articleSchema,
-};
-
-const relatedStoriesSchema = {
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  name: "Related Love Stories",
-  itemListElement: relatedStories.map((s, index) => ({
-    "@type": "ListItem",
-    position: index + 1,
-    name: s.title,
-    url: `https://myloveverse.com/love-stories/${s.slug}`,
-    image: s.image,
-  })),
-};
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    {
-      "@type": "ListItem",
-      position: 1,
-      name: "Home",
-      item: "https://myloveverse.com",
-    },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "Love Stories",
-      item: "https://myloveverse.com/love-stories",
-    },
-    {
-      "@type": "ListItem",
-      position: 3,
-      name: story.title,
-      item: `https://myloveverse.com/love-stories/${story.slug}`,
-    },
-  ],
-};
+  const articleSchema = buildArticleSchema(story);
+  const webPageSchema = buildWebPageSchema(story);
+  const breadcrumbSchema = buildBreadcrumbSchema(story);
+  const relatedStoriesSchema = buildItemListSchema(relatedStories);
+  const faqSchema = buildFAQPageSchema(faqItems);
+  const organizationSchema = buildOrganizationSchema();
+  const webSiteSchema = buildWebSiteSchema();
+  const speakableSpec = buildSpeakableSpecification();
+  const heroImageSchema = buildImageObjectSchema(story.image, story.title, "LoveVerse", true);
 
   return (
-    <main className="bg-[#FFFDF9]">
-      {/* SCHEMA.ORG MARKUP */}
+    <main className="bg-[#FFFDF9]" role="main" aria-label={`${story.title} - Love Story`}>
+      {/* ===== SCHEMA.ORG MARKUP ===== */}
       <script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{
-    __html: JSON.stringify(articleSchema),
-  }}
-/>
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(relatedStoriesSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSpec) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(heroImageSchema) }}
+      />
 
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{
-    __html: JSON.stringify(breadcrumbSchema),
-  }}
-/>
+      {/* ===== CONTENT SECTIONS ===== */}
 
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{
-    __html: JSON.stringify(webPageSchema),
-  }}
-/>
-
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{
-    __html: JSON.stringify(relatedStoriesSchema),
-  }}
-/>
-
-      {/* 1. HERO - Large Image, Category, Reading Time, Title, Description, Scroll Indicator */}
+      {/* 1. HERO */}
       <EditorialHero story={story} />
 
-      {/* 2. AT A GLANCE + STORY CONTENT - Magazine style with drop cap */}
+      {/* 2. STORY CONTENT */}
       <EditorialStoryContent story={story} />
 
       {/* 3. PULL QUOTE */}
       {sampleQuote && (
-        <LuxuryQuote
-          quote={sampleQuote}
-          author={story.title}
-        />
+        <LuxuryQuote quote={sampleQuote} author={story.title} />
       )}
 
-      {/* 4. GALLERY - Large Landscape + 2 Small Portraits */}
+      {/* 4. GALLERY */}
       {galleryImages.length >= 3 && (
         <EditorialGallery images={galleryImages} />
       )}
 
-      {/* 5. LOVE LESSON - What This Story Teaches About Love */}
+      {/* 5. LOVE LESSON */}
       <LoveLesson lessons={sampleLessons} />
 
-      {/* 6. DESTINATION SHOWCASE - Inspired By This Story */}
+      {/* 6. DESTINATION SHOWCASE */}
       <DestinationShowcase />
 
-      {/* 7. RELATED STORIES - Minimal, max 3 */}
-      <MinimalRelatedArticles
-        articles={relatedStories as any}
+      {/* 7. AUTHOR SECTION */}
+      <AuthorSection story={story} />
+
+      {/* 8. FAQ SECTION */}
+      <FAQSection items={faqItems} />
+
+      {/* 9. SHARE SECTION */}
+      <ShareSection
+        url={storyUrl}
+        title={story.title}
+        description={story.seoDescription}
+        image={story.image}
       />
 
-      {/* 8. LUXURY CTA - Dark background, elegant */}
-      <LuxuryCTA />
+      {/* 10. PREVIOUS / NEXT NAVIGATION */}
+      <PrevNextNav prev={navigation.prev} next={navigation.next} />
 
+      {/* 11. RELATED STORIES */}
+      <MinimalRelatedArticles articles={relatedStories} />
+
+      {/* 12. INTERNAL LINKS HUB */}
+      <InternalLinksHub />
+
+      {/* 13. REFERENCES */}
+      <ReferencesSection story={story} />
+
+      {/* 14. LUXURY CTA */}
+      <LuxuryCTA />
     </main>
   );
 }

@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
   title: "25 Best Date Ideas In Goa For Couples (2026) | LoveVerse",
   description:
     "From private beach dinners and luxury resorts to sunset cruises and hidden cafés, Goa is one of India's most romantic destinations. Discover 25 curated date ideas in Goa for couples.",
@@ -14,14 +15,51 @@ export const metadata: Metadata = {
     "goa romantic spots",
     "loveverse goa dates",
   ],
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  category: "Date Ideas",
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+  ],
+
   alternates: {
     canonical: "https://myloveverse.com/date-ideas/goa",
   },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
+
   openGraph: {
     title: "25 Best Date Ideas In Goa For Couples (2026)",
     description:
       "From private beach dinners and luxury resorts to sunset cruises and hidden cafés, discover the most romantic date ideas in Goa for couples.",
     url: "https://myloveverse.com/date-ideas/goa",
+    siteName: "LoveVerse",
+    type: "article",
+    locale: "en_US",
+    publishedTime: "2026-06-01",
+    modifiedTime: new Date().toISOString().split("T")[0],
+    section: "Date Ideas",
+    tags: ["Goa", "Date Ideas", "Romantic Places Goa", "Couple Activities Goa"],
     images: [
       {
         url: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1800&auto=format&fit=crop",
@@ -36,7 +74,12 @@ export const metadata: Metadata = {
     title: "25 Best Date Ideas In Goa For Couples (2026)",
     description:
       "From private beach dinners and luxury resorts to sunset cruises and hidden cafés, discover the most romantic date ideas in Goa for couples.",
-    images: ["https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1800&auto=format&fit=crop"],
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1800&auto=format&fit=crop",
+        alt: "Date Ideas In Goa",
+      },
+    ],
   },
 };
 

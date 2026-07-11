@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import { dateIdeas } from "@/data/dateIdeas";
 
 import DateIdeaDetailHero from "@/components/dateIdeas/DateIdeaDetailHero";
@@ -22,11 +22,29 @@ import DateIdeaInternalLinks from "@/components/dateIdeas/DateIdeaInternalLinks"
 import RelatedDateIdeas from "@/components/dateIdeas/RelatedDateIdeas";
 import RomanticCTA from "@/components/dateIdeas/RomanticCTA";
 
-interface PageProps {
-  params: {
-    slug: string;
-  };
-}
+import BreadcrumbNav from "@/components/editorial/BreadcrumbNav";
+import ShareSection from "@/components/editorial/ShareSection";
+import ReferencesSection from "@/components/editorial/ReferencesSection";
+
+import {
+  buildDateIdeaArticleSchema,
+  buildDateIdeaWebPageSchema,
+  buildDateIdeaBreadcrumbSchema,
+  buildDateIdeaFAQPageSchema,
+  buildDateIdeaImageObjectSchema,
+  buildOrganizationSchema,
+  buildWebSiteSchema,
+  buildSpeakableSpecification,
+} from "@/lib/schema-builders";
+
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import Link from "next/link";
+
+const BASE_URL = "https://myloveverse.com";
+
+/* ------------------------------------------------------------------ */
+/*  STATIC PARAMS                                                      */
+/* ------------------------------------------------------------------ */
 
 export async function generateStaticParams() {
   return dateIdeas.map((idea) => ({
@@ -34,13 +52,24 @@ export async function generateStaticParams() {
   }));
 }
 
+/* ------------------------------------------------------------------ */
+/*  SEO METADATA — Full EEAT                                          */
+/* ------------------------------------------------------------------ */
+
 export async function generateMetadata({
   params,
-}: PageProps): Promise<Metadata> {
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
   const { slug } = await params;
   const idea = dateIdeas.find((item) => item.slug === slug);
 
   if (!idea) return {};
+
+  const url = `${BASE_URL}/date-ideas/${idea.slug}`;
+  const imageUrl = idea.image.startsWith("http")
+    ? idea.image
+    : `${BASE_URL}${idea.image}`;
 
   const keywords = [
     idea.title,
@@ -51,113 +80,90 @@ export async function generateMetadata({
     "luxury date ideas",
     "anniversary date ideas",
     "romantic experiences",
+    "couple activities",
+    "romantic getaways",
   ];
 
-  const articleSchema = {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: idea.seoTitle,
-    description: idea.seoDescription,
-    image: idea.image,
-    datePublished: new Date().toISOString(),
-    dateModified: new Date().toISOString(),
-    author: {
-      "@type": "Organization",
-      name: "LoveVerse",
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "LoveVerse",
-      logo: {
-        "@type": "ImageObject",
-        url: "https://myloveverse.com/LoveVerse.png",
-      },
-    },
-    mainEntityOfPage: {
-      "@type": "WebPage",
-      "@id": `https://myloveverse.com/date-ideas/${idea.slug}`,
-    },
-  };
-
-  const faqSchema = idea.faqs?.length > 0
-    ? {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: idea.faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: faq.answer,
-          },
-        })),
-      }
-    : null;
-
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: "https://myloveverse.com",
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Date Ideas",
-        item: "https://myloveverse.com/date-ideas",
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: idea.title,
-        item: `https://myloveverse.com/date-ideas/${idea.slug}`,
-      },
-    ],
-  };
-
-  const schemas: Record<string, unknown>[] = [articleSchema, breadcrumbSchema];
-  if (faqSchema) schemas.push(faqSchema);
-
   return {
+    metadataBase: new URL(BASE_URL),
     title: idea.seoTitle,
     description: idea.seoDescription,
-    keywords: keywords.join(", "),
+    applicationName: "LoveVerse",
+    creator: "LoveVerse Editorial Team",
+    publisher: "LoveVerse",
+    category: "Date Ideas",
+    keywords,
+
+    authors: [
+      {
+        name: "LoveVerse Editorial Team",
+        url: `${BASE_URL}/authors/loveverse-editorial-team`,
+      },
+    ],
+
+    alternates: {
+      canonical: url,
+    },
+
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
+    },
+
+    icons: {
+      icon: "/favicon.png",
+      apple: "/apple-touch-icon.png",
+    },
+
+    themeColor: "#FFFDF9",
+
     openGraph: {
       title: idea.seoTitle,
       description: idea.seoDescription,
+      url,
+      siteName: "LoveVerse",
+      type: "article",
+      locale: "en_US",
+      publishedTime: "2026-06-01",
+      modifiedTime: new Date().toISOString().split("T")[0],
+      section: "Date Ideas",
+      tags: keywords.slice(0, 10),
+
       images: [
         {
-          url: idea.image,
+          url: imageUrl,
           width: 1200,
           height: 630,
           alt: idea.title,
         },
       ],
-      url: `https://myloveverse.com/date-ideas/${idea.slug}`,
-      type: "article",
-      siteName: "LoveVerse",
-      locale: "en_US",
     },
+
     twitter: {
       card: "summary_large_image",
       title: idea.seoTitle,
       description: idea.seoDescription,
-      images: [idea.image],
-    },
-    alternates: {
-      canonical: `https://myloveverse.com/date-ideas/${idea.slug}`,
-    },
-    other: {
-      "application/ld+json": schemas.map((s) => JSON.stringify(s)),
+      images: [imageUrl],
     },
   };
 }
 
-export default async function DateIdeaPage({ params }: PageProps) {
+/* ------------------------------------------------------------------ */
+/*  PAGE                                                               */
+/* ------------------------------------------------------------------ */
+
+export default async function DateIdeaPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
   const { slug } = await params;
   const idea = dateIdeas.find((item) => item.slug === slug);
 
@@ -165,8 +171,71 @@ export default async function DateIdeaPage({ params }: PageProps) {
     notFound();
   }
 
+  const url = `${BASE_URL}/date-ideas/${idea.slug}`;
+
+  /* ---- JSON-LD Schemas ---- */
+
+  const articleSchema = buildDateIdeaArticleSchema(idea);
+  const webPageSchema = buildDateIdeaWebPageSchema(idea);
+  const breadcrumbSchema = buildDateIdeaBreadcrumbSchema(idea);
+  const faqSchema = buildDateIdeaFAQPageSchema(idea.faqs);
+  const heroImageSchema = buildDateIdeaImageObjectSchema(idea);
+  const organizationSchema = buildOrganizationSchema();
+  const webSiteSchema = buildWebSiteSchema();
+  const speakableSpec = buildSpeakableSpecification();
+
+  /* ---- Breadcrumb items ---- */
+
+  const breadcrumbItems = [
+    { name: "Date Ideas", href: "/date-ideas" },
+    { name: idea.title },
+  ];
+
   return (
-    <main className="bg-[#fffdf9] overflow-hidden">
+    <main
+      className="bg-[#fffdf9] overflow-hidden"
+      role="main"
+      aria-label={`${idea.title} - Date Idea Guide`}
+    >
+      {/* ===== SCHEMA.ORG MARKUP ===== */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(heroImageSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSpec) }}
+      />
+
+      {/* ===== VISIBLE BREADCRUMB ===== */}
+      <BreadcrumbNav items={breadcrumbItems} />
+
       {/* HERO */}
       <DateIdeaDetailHero idea={idea} />
 
@@ -190,7 +259,7 @@ export default async function DateIdeaPage({ params }: PageProps) {
       )}
 
       {/* GALLERY */}
-      <section className="overflow-hidden">
+      <section className="overflow-hidden" aria-label="Date idea gallery">
         <DateIdeaGallery images={idea.gallery} />
       </section>
 
@@ -201,7 +270,10 @@ export default async function DateIdeaPage({ params }: PageProps) {
       {idea.howToPlan && <DateIdeaHowToPlan content={idea.howToPlan} />}
 
       {/* TIMELINE */}
-      <section className="relative py-12 sm:py-16 lg:py-24 overflow-hidden">
+      <section
+        className="relative py-12 sm:py-16 lg:py-24 overflow-hidden"
+        aria-labelledby="timeline-heading"
+      >
         <div className="absolute inset-0 bg-linear-to-b from-rose-50/50 to-transparent" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
@@ -210,7 +282,10 @@ export default async function DateIdeaPage({ params }: PageProps) {
               Plan Your Day
             </span>
 
-            <h2 className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]">
+            <h2
+              id="timeline-heading"
+              className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]"
+            >
               Your Romantic Timeline
             </h2>
           </div>
@@ -238,6 +313,143 @@ export default async function DateIdeaPage({ params }: PageProps) {
       {/* QUOTE */}
       {idea.quote && <DateIdeaQuote quote={idea.quote} />}
 
+      {/* AUTHOR SECTION */}
+      <section
+        className="bg-[#FFFDF9] py-20 sm:py-28 lg:py-32 px-6 sm:px-12 lg:px-20"
+        aria-labelledby="author-section-title"
+      >
+        <div className="max-w-[1000px] mx-auto">
+          <span className="text-[#B76E79] text-[11px] sm:text-[13px] font-bold tracking-[0.2em] uppercase font-[Poppins]">
+            About the Author
+          </span>
+
+          <div className="mt-10 border-t border-[rgba(23,23,23,0.08)] pt-10">
+            {/* AUTHOR INFO */}
+            <div className="flex flex-col sm:flex-row gap-8 sm:gap-12">
+              <div className="flex-shrink-0">
+                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#B76E79]/10 flex items-center justify-center">
+                  <span className="text-[#B76E79] text-[24px] sm:text-[28px] font-black font-[Playfair Display]">
+                    LV
+                  </span>
+                </div>
+              </div>
+
+              <div className="flex-1">
+                <h2
+                  id="author-section-title"
+                  className="text-[#171717] text-[22px] sm:text-[26px] font-black tracking-[-0.01em]"
+                  style={{ fontFamily: "'Playfair Display', serif" }}
+                >
+                  LoveVerse Editorial Team
+                </h2>
+
+                <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.8] font-[Poppins] font-light mt-4">
+                  The LoveVerse Editorial Team carefully curates and reviews every date idea
+                  published on our platform. Each guide is crafted to help couples create
+                  meaningful, memorable experiences together. Our team is committed to
+                  celebrating romance and connection in all its beautiful forms.
+                </p>
+
+                <a
+                  href="/authors/loveverse-editorial-team"
+                  className="inline-block mt-6 text-[#B76E79] text-[11px] font-bold tracking-[0.15em] uppercase font-[Poppins] hover:opacity-70 transition-opacity duration-300"
+                >
+                  Meet Our Team →
+                </a>
+              </div>
+            </div>
+
+            {/* METADATA GRID */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8 mt-14 border-t border-[rgba(23,23,23,0.08)] pt-10">
+              <div>
+                <p className="text-[#5A5552] text-[11px] font-bold tracking-[0.12em] uppercase font-[Poppins] mb-2">
+                  Written By
+                </p>
+                <p className="text-[#171717] text-[15px] sm:text-[16px] font-semibold font-[Poppins]">
+                  LoveVerse Editorial Team
+                </p>
+              </div>
+              <div>
+                <p className="text-[#5A5552] text-[11px] font-bold tracking-[0.12em] uppercase font-[Poppins] mb-2">
+                  Reviewed By
+                </p>
+                <p className="text-[#171717] text-[15px] sm:text-[16px] font-semibold font-[Poppins]">
+                  LoveVerse Editorial Team
+                </p>
+              </div>
+              <div>
+                <p className="text-[#5A5552] text-[11px] font-bold tracking-[0.12em] uppercase font-[Poppins] mb-2">
+                  Last Updated
+                </p>
+                <p className="text-[#171717] text-[15px] sm:text-[16px] font-semibold font-[Poppins]">
+                  {new Date().toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </p>
+              </div>
+              <div>
+                <p className="text-[#5A5552] text-[11px] font-bold tracking-[0.12em] uppercase font-[Poppins] mb-2">
+                  Reading Time
+                </p>
+                <p className="text-[#171717] text-[15px] sm:text-[16px] font-semibold font-[Poppins]">
+                  {idea.richContent?.length
+                    ? `${Math.max(
+                        1,
+                        Math.ceil(
+                          idea.richContent.reduce(
+                            (acc, section) =>
+                              acc + section.content.split(/\s+/).filter(Boolean).length,
+                            0
+                          ) / 200
+                        )
+                      )} min read`
+                    : "5 min read"}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* EDITORIAL STANDARDS SECTION */}
+      <section
+        className="bg-[#F6EEE7] py-16 sm:py-20 px-6 sm:px-12 lg:px-20"
+        aria-labelledby="editorial-standards-title"
+      >
+        <div className="max-w-[1000px] mx-auto">
+          <span className="text-[#B76E79] text-[11px] sm:text-[13px] font-bold tracking-[0.2em] uppercase font-[Poppins]">
+            Editorial Standards
+          </span>
+
+          <h2
+            id="editorial-standards-title"
+            className="text-[#171717] text-[28px] sm:text-[36px] lg:text-[42px] leading-[1.05] tracking-[-0.02em] font-black mt-4 mb-6"
+            style={{ fontFamily: "'Playfair Display', serif" }}
+          >
+            Our Commitment To Quality
+          </h2>
+
+          <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.8] font-[Poppins] font-light">
+            Every date idea on LoveVerse is researched, written, and reviewed by our editorial
+            team to ensure accuracy, relevance, and romantic inspiration. We prioritize
+            experiences that foster genuine connection and meaningful memories. Our content is
+            regularly updated to reflect seasonal opportunities, new trends, and reader feedback.
+            We believe in the power of intentional time together and are dedicated to helping
+            couples create moments that matter.
+          </p>
+        </div>
+      </section>
+
+      {/* SHARE SECTION */}
+      <ShareSection
+        url={url}
+        title={idea.title}
+        description={idea.seoDescription}
+        image={idea.image}
+      />
+
       {/* INTERNAL LINKS */}
       <DateIdeaInternalLinks />
 
@@ -246,6 +458,92 @@ export default async function DateIdeaPage({ params }: PageProps) {
 
       {/* RELATED DATE IDEAS */}
       <RelatedDateIdeas currentSlug={idea.slug} />
+
+      {/* PREVIOUS / NEXT DATE IDEA NAVIGATION */}
+      <nav
+        className="bg-[#FFFDF9] py-16 sm:py-20 px-6 sm:px-12 lg:px-20"
+        aria-label="Date idea navigation"
+      >
+        <div className="max-w-[1000px] mx-auto">
+          {(() => {
+            const currentIndex = dateIdeas.findIndex((d) => d.slug === idea.slug);
+            const prev = currentIndex > 0 ? dateIdeas[currentIndex - 1] : null;
+            const next = currentIndex < dateIdeas.length - 1 ? dateIdeas[currentIndex + 1] : null;
+
+            if (!prev && !next) return null;
+
+            return (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+                {prev ? (
+                  <Link
+                    href={`/date-ideas/${prev.slug}`}
+                    className="group flex items-start gap-5 p-6 sm:p-8 bg-[#F6EEE7] rounded-2xl hover:bg-[#EFE3DA] transition-colors duration-300"
+                  >
+                    <ChevronLeft
+                      className="w-5 h-5 mt-1 text-[#B76E79] flex-shrink-0 group-hover:-translate-x-1 transition-transform duration-300"
+                      aria-hidden="true"
+                    />
+                    <div>
+                      <span className="text-[#B76E79] text-[10px] font-bold tracking-[0.15em] uppercase font-[Poppins]">
+                        Previous Date Idea
+                      </span>
+                      <p
+                        className="text-[#171717] text-[16px] sm:text-[18px] font-black mt-2 leading-[1.2] tracking-[-0.01em]"
+                        style={{ fontFamily: "'Playfair Display', serif" }}
+                      >
+                        {prev.title}
+                      </p>
+                    </div>
+                  </Link>
+                ) : (
+                  <div />
+                )}
+
+                {next ? (
+                  <Link
+                    href={`/date-ideas/${next.slug}`}
+                    className="group flex items-start gap-5 p-6 sm:p-8 bg-[#F6EEE7] rounded-2xl hover:bg-[#EFE3DA] transition-colors duration-300 text-right sm:text-left"
+                  >
+                    <div className="flex-1">
+                      <span className="text-[#B76E79] text-[10px] font-bold tracking-[0.15em] uppercase font-[Poppins]">
+                        Next Date Idea
+                      </span>
+                      <p
+                        className="text-[#171717] text-[16px] sm:text-[18px] font-black mt-2 leading-[1.2] tracking-[-0.01em]"
+                        style={{ fontFamily: "'Playfair Display', serif" }}
+                      >
+                        {next.title}
+                      </p>
+                    </div>
+                    <ChevronRight
+                      className="w-5 h-5 mt-1 text-[#B76E79] flex-shrink-0 group-hover:translate-x-1 transition-transform duration-300"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                ) : (
+                  <div />
+                )}
+              </div>
+            );
+          })()}
+        </div>
+      </nav>
+
+      {/* REFERENCES */}
+      <ReferencesSection
+        story={{
+          slug: idea.slug,
+          category: "Date Ideas",
+          title: idea.title,
+          image: idea.image,
+          excerpt: idea.excerpt,
+          readingTime: "5 min",
+          views: "1K",
+          featured: false,
+          seoTitle: idea.seoTitle,
+          seoDescription: idea.seoDescription,
+        }}
+      />
 
       {/* CTA */}
       <RomanticCTA />

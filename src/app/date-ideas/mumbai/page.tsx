@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
   title: "25 Best Date Ideas In Mumbai For Couples (2026) | LoveVerse",
   description:
     "From Marine Drive sunsets and luxury rooftop dinners to hidden cafés and romantic staycations, discover the most unforgettable date ideas in Mumbai for couples. Explore 25 curated romantic experiences in the city of dreams.",
@@ -14,14 +15,51 @@ export const metadata: Metadata = {
     "mumbai romantic spots",
     "loveverse mumbai dates",
   ],
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  category: "Date Ideas",
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+  ],
+
   alternates: {
     canonical: "https://myloveverse.com/date-ideas/mumbai",
   },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
+
   openGraph: {
     title: "25 Best Date Ideas In Mumbai For Couples (2026)",
     description:
       "From Marine Drive sunsets and luxury rooftop dinners to hidden cafés and romantic staycations, discover the most unforgettable date ideas in Mumbai.",
     url: "https://myloveverse.com/date-ideas/mumbai",
+    siteName: "LoveVerse",
+    type: "article",
+    locale: "en_US",
+    publishedTime: "2026-06-01",
+    modifiedTime: new Date().toISOString().split("T")[0],
+    section: "Date Ideas",
+    tags: ["Mumbai", "Date Ideas", "Romantic Places Mumbai", "Couple Activities Mumbai"],
     images: [
       {
         url: "https://images.unsplash.com/photo-1590650516494-0c7e4a4dd67e?q=80&w=1800&auto=format&fit=crop",
@@ -36,7 +74,12 @@ export const metadata: Metadata = {
     title: "25 Best Date Ideas In Mumbai For Couples (2026)",
     description:
       "Explore romantic date ideas in Mumbai with beachside dining, Marine Drive walks, rooftop bars and luxury couple experiences.",
-    images: ["https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?q=80&w=1800&auto=format&fit=crop"],
+    images: [
+      {
+        url: "https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?q=80&w=1800&auto=format&fit=crop",
+        alt: "Date Ideas In Mumbai",
+      },
+    ],
   },
 };
 

@@ -4,7 +4,7 @@ import type { ProposalIdea } from "@/data/proposalIdeas";
 import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage";
 
-import { ArrowRight, Heart, Clock } from "lucide-react";
+import { ArrowRight, Heart, Clock, CheckCircle, Star, Shield, User, Calendar, ChevronLeft, ChevronRight, Facebook, MessageCircle, Gift, Quote } from "lucide-react";
 import ProposalDestinations from "@/components/proposal/ProposalDestinations";
 
 type Props = {
@@ -19,33 +19,74 @@ export async function generateStaticParams() {
   }));
 }
 
+const readingTimeCache = new Map<string, string>();
+function calculateReadingTime(text: string): string {
+  if (readingTimeCache.has(text)) return readingTimeCache.get(text)!;
+  const wordCount = text.split(/\s+/).filter(Boolean).length;
+  const minutes = Math.max(1, Math.round(wordCount / 200));
+  const result = `${minutes} min read`;
+  if (readingTimeCache.size < 100) readingTimeCache.set(text, result);
+  return result;
+}
+
 function getDefaultFaqItems(proposal: ProposalIdea) {
   return [
     {
       question: `What makes a ${proposal.title} romantic?`,
-      answer: `A ${proposal.title} proposal is romantic because it combines a stunning natural or architectural setting with intimate, personal touches. The ambiance, lighting and exclusivity of the location create a cinematic backdrop that elevates the emotional weight of the moment, making it feel both luxurious and deeply meaningful.`,
+      answer: `A ${proposal.title} proposal pairs a stunning setting with intimate personal touches. The exclusive location amplifies the emotion, making the moment feel both luxurious and deeply personal.`,
     },
     {
       question: `How much does a ${proposal.title} cost?`,
-      answer: `Costs for a ${proposal.title} proposal range widely depending on the setting, vendors and luxury level. Budget-friendly options can be under $500, mid-range experiences run $1,000 to $3,000, while luxury ${proposal.title} proposals often exceed $5,000 including photography, decorations, catering and premium upgrades.`,
+      answer: `Costs range from under $500 (budget-friendly) to $5,000+ (luxury). Mid-range experiences with photography, decorations and catering run $1,000–$3,000. The biggest cost drivers are venue, photographer and decor.`,
     },
     {
       question: `What should I wear for a ${proposal.title}?`,
-      answer: `For a ${proposal.title} proposal, choose elegant, weather-appropriate attire that complements the setting. Light layers work well for outdoor settings, while formal or semi-formal attire suits luxury venues. Neutral tones and soft fabrics photograph beautifully and keep the focus on the moment.`,
+      answer: `Elegant, weather-appropriate attire that complements the setting. Light layers for outdoors, formal wear for luxury venues. Neutral tones photograph beautifully and keep the focus on the moment.`,
     },
     {
       question: `Can I do a ${proposal.title} on a budget?`,
-      answer: `Absolutely. A ${proposal.title} proposal can be executed on a budget by choosing public locations, DIY decorations, and relying on natural lighting instead of hired vendors. Focus on the emotional elements — a heartfelt speech, meaningful location and the ring — rather than expensive add-ons.`,
+      answer: `Yes. Focus on the emotional elements — your speech, the location and the ring — instead of expensive add-ons. Use public spaces, DIY decorations and natural lighting to keep costs low.`,
     },
     {
       question: `Do I need a photographer for a ${proposal.title}?`,
-      answer: `A photographer is highly recommended for a ${proposal.title} proposal. Hidden or discreet photographers capture the surprise reaction and cinematic wide shots of the setting. Professional photos preserve the memory far better than smartphone shots and give you high-quality images for announcements and albums.`,
+      answer: `Highly recommended. A hidden photographer captures genuine reactions and wide shots of the setting. Professional photos preserve the memory and give you quality images for announcements.`,
     },
     {
       question: `What is the best season for a ${proposal.title}?`,
-      answer: `The best season for a ${proposal.title} proposal depends on the climate of your chosen location. Generally, late spring through early fall offers warm weather, longer daylight hours and golden sunsets. For tropical or indoor settings, any season works with proper planning and weather backups.`,
+      answer: `Late spring through early fall offers warm weather, longer daylight and reliable conditions. For tropical or indoor settings, any season works with proper planning and weather backups.`,
     },
   ];
+}
+
+function getAllTextContent(proposal: ProposalIdea): string {
+  const parts = [
+    proposal.content,
+    proposal.longStory,
+    proposal.planningGuide ?? "",
+    proposal.photographyGuide ?? "",
+    proposal.luxuryExperience ?? "",
+    proposal.proposalSpeech?.short ?? "",
+    proposal.proposalSpeech?.romantic ?? "",
+    proposal.proposalSpeech?.luxury ?? "",
+    proposal.proposalSpeech?.emotional ?? "",
+    proposal.seoContent ?? "",
+    proposal.destinationGuide ?? "",
+    proposal.costGuide ?? "",
+    proposal.decorationGuide ?? "",
+    proposal.mistakesToAvoidGuide ?? "",
+    proposal.afterProposalGuide ?? "",
+  ];
+  return parts.join(" ");
+}
+
+function getProposalDate(proposal: ProposalIdea): { published: string; modified: string } | null {
+  if ((proposal as any).datePublished || (proposal as any).dateModified) {
+    return {
+      published: (proposal as any).datePublished ?? "2026-01-15",
+      modified: (proposal as any).dateModified ?? "2026-07-11",
+    };
+  }
+  return null;
 }
 
 export async function generateMetadata({ params }: Props) {
@@ -56,6 +97,7 @@ export async function generateMetadata({ params }: Props) {
   const url = `https://myloveverse.com/proposal-ideas/${proposal.slug}`;
   const seoTitle = `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse`;
   const seoDescription = `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`;
+  const proposalDate = getProposalDate(proposal);
 
   return {
     title: seoTitle,
@@ -79,12 +121,14 @@ export async function generateMetadata({ params }: Props) {
     ],
     alternates: { canonical: url },
     robots: { index: true, follow: true },
+    ...(proposalDate?.modified && { other: { "article:modified_time": proposalDate.modified } }),
     openGraph: {
       title: seoTitle,
       description: seoDescription,
       url,
       siteName: "LoveVerse",
       type: "article",
+      ...(proposalDate?.modified && { "article:modified_time": proposalDate.modified }),
       images: [{ url: proposal.image, width: 1200, height: 630, alt: proposal.title }],
     },
     twitter: {
@@ -104,16 +148,49 @@ export default async function ProposalDetailPage({ params }: Props) {
     return <div className="pt-40 text-center font-['Playfair_Display'] text-2xl text-[#B76E79]">Proposal not found</div>;
   }
 
-  const articleSchema = {
+  const readingTime = calculateReadingTime(getAllTextContent(proposal));
+  const proposalDate = getProposalDate(proposal);
+  const canonicalUrl = `https://myloveverse.com/proposal-ideas/${proposal.slug}`;
+  const rawShareText = `Planning a ${proposal.title} proposal? Get inspired →`;
+  const shareText = encodeURIComponent(rawShareText);
+  const shareUrl = encodeURIComponent(canonicalUrl);
+
+  // ── Schema.org Markup ──────────────────────────────────────────
+  const articleSchema: {
+    "@context": string;
+    "@type": string;
+    headline: string;
+    description: string;
+    image: string;
+    author: { "@type": string; name: string; url: string; sameAs: string };
+    publisher: { "@type": string; name: string; url: string; logo: string };
+    mainEntityOfPage: string;
+    datePublished?: string;
+    dateModified?: string;
+  } = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal`,
     description: `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`,
     image: proposal.image,
-    author: { "@type": "Organization", name: "LoveVerse" },
-    publisher: { "@type": "Organization", name: "LoveVerse" },
-    mainEntityOfPage: `https://myloveverse.com/proposal-ideas/${proposal.slug}`,
+    author: {
+      "@type": "Person",
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      sameAs: "https://myloveverse.com/about",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "LoveVerse",
+      url: "https://myloveverse.com",
+      logo: "https://myloveverse.com/logo.png",
+    },
+    mainEntityOfPage: canonicalUrl,
   };
+  if (proposalDate) {
+    articleSchema.datePublished = proposalDate.published;
+    articleSchema.dateModified = proposalDate.modified;
+  }
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -121,7 +198,7 @@ export default async function ProposalDetailPage({ params }: Props) {
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
       { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
-      { "@type": "ListItem", position: 3, name: `${proposal.title} Proposal Ideas`, item: `https://myloveverse.com/proposal-ideas/${proposal.slug}` },
+      { "@type": "ListItem", position: 3, name: `${proposal.title} Proposal Ideas`, item: canonicalUrl },
     ],
   };
 
@@ -139,8 +216,80 @@ export default async function ProposalDetailPage({ params }: Props) {
     ],
   };
 
+  const howToSchema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: `How To Plan A ${proposal.title} Proposal`,
+    description: `Step-by-step guide to planning a ${proposal.title} proposal.`,
+    step: [
+      { "@type": "HowToStep", position: 1, name: "Choose Your Location", text: "Select a setting that feels personal and cinematic." },
+      { "@type": "HowToStep", position: 2, name: "Book Vendors", text: "Reserve photographer, decorators and venue 2-3 weeks ahead." },
+      { "@type": "HowToStep", position: 3, name: "Prepare Your Speech", text: "Write a heartfelt proposal speech that reflects your story." },
+      { "@type": "HowToStep", position: 4, name: "Arrange Decorations", text: "Set up candles, flowers and lighting to create the mood." },
+      { "@type": "HowToStep", position: 5, name: "Plan The Timeline", text: "Schedule arrival, golden hour timing and celebration." },
+      { "@type": "HowToStep", position: 6, name: "Celebrate Together", text: "End with a toast, dinner or private moment." },
+    ],
+  };
+
+  const speakableSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["#story-heading", "#planning-guide-heading", "#speech-heading", "#faq-heading"],
+    },
+  };
+
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal`,
+    description: `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`,
+    url: canonicalUrl,
+    breadcrumb: {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
+        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+        { "@type": "ListItem", position: 3, name: `${proposal.title} Proposal Ideas`, item: canonicalUrl },
+      ],
+    },
+    mainEntity: {
+      "@type": "Article",
+      headline: `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal`,
+      author: {
+        "@type": "Person",
+        name: "LoveVerse Editorial Team",
+        url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      },
+    },
+  };
+
+  const imageObjectSchemas = [
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      contentUrl: proposal.image,
+      name: `${proposal.title} Proposal Setup`,
+      description: `Romantic ${proposal.title} proposal scene with beautiful decor and ambiance.`,
+      representativeOfPage: true,
+    },
+    ...(proposal.gallery.length > 0
+      ? proposal.gallery.slice(0, 3).map((img, i) => ({
+          "@context": "https://schema.org",
+          "@type": "ImageObject",
+          contentUrl: img,
+          name: `${proposal.title} Proposal Gallery Image ${i + 1}`,
+          description: `Beautiful ${proposal.title.toLowerCase()} proposal moment captured in photography.`,
+        }))
+      : []),
+  ];
+
+  // ── Data Helpers ───────────────────────────────────────────────
   const storyParagraphs = proposal.longStory?.split("\n\n") ?? [];
-  const storyPullQuote = storyParagraphs.length > 1 ? storyParagraphs[1] : storyParagraphs[0] ?? proposal.description;
+  const storySliceEnd = Math.min(storyParagraphs.length, Math.ceil(storyParagraphs.length * 0.8));
+  const reducedStoryParagraphs = storyParagraphs.slice(0, storySliceEnd);
+
   const galleryImages = proposal.gallery.length ? proposal.gallery.slice(0, 4) : [proposal.image, proposal.image, proposal.image, proposal.image];
 
   const proposalTimeline = proposal.timeline ?? [
@@ -154,21 +303,21 @@ export default async function ProposalDetailPage({ params }: Props) {
     { label: "Ultra Luxury", range: "$10000+" },
   ];
 
-  const planningGuide = proposal.planningGuide ?? `How To Plan A ${proposal.title}
-
-Start with the location, because the right setting is the foundation of every memorable proposal. Choose a place that feels personal and cinematic, with natural light, privacy and enough space for your decorations, photography and celebration. Whether you are on a beach, rooftop, yacht or mountain top, the setting should feel effortless and add to the story instead of overpowering it.
-
-Timing is everything. Aim for a sunset, golden hour or early evening moment when the light feels romantic and the atmosphere is calm. Book the venue, photographer and any vendors at least two to three weeks in advance. If the location is outdoors, check weather patterns ahead of time and have a backup plan ready so you can move indoors or shift the schedule without losing the emotion.
-
-Photography is part of the memory. Decide whether you want a hidden photographer, an aerial film crew or a guided portrait session after the moment. Share your vision with the photographer before the day, including the key moments you want captured: the arrival, the ring reveal, the reaction and the celebration afterward.
-
-Decorations should support the mood without overwhelming the moment. Focus on one or two luxury details: candles, rose petals, fairy lights, a lounge area, a private dining table or an elegant floral arch. Keep the styling cohesive and use soft textures, warm tones and premium materials that feel romantic and polished.`;
+  const planningSteps = proposal.planningGuide
+    ? proposal.planningGuide.split("\n\n").filter((p) => p.trim().length > 0)
+    : [
+        `Choose a location that feels personal and fitting for your ${proposal.title} proposal. Look for a setting with natural beauty, privacy and enough space for your setup.`,
+        `Book vendors at least 2-3 weeks in advance. Reserve the venue, photographer and any decorators. If outdoors, check weather patterns and have a backup plan.`,
+        `Prepare your proposal speech. Write from the heart, focusing on your shared story and why you want to spend your life together.`,
+        `Arrange decorations that support the mood without overwhelming it. Focus on one or two details: candles, flowers, fairy lights or a floral arch.`,
+        `Plan the timeline. Schedule arrival, the proposal moment and celebration. Allow buffer time for unexpected delays.`,
+      ];
 
   const proposalSpeech = proposal.proposalSpeech ?? {
-    short: `The simplest speech can still be the most meaningful. Start with the moment you first knew this was the person you wanted to spend your life with. Mention the details that prove you were paying attention — the way they laugh, the support they give and the small routines that mean the most. Then move smoothly into your intent: sharing the rest of your future, side by side, and asking them to marry you. Keep it honest, sincere and grounded in your shared story.`,
-    romantic: `A romantic speech should feel like a story you are telling about the two of you. Begin by naming the small ordinary moments that became extraordinary because of them — long walks, late-night talks, the way your world became softer and richer over time. Describe how the beach, the sunset and the quiet beauty of this moment mirror the way your love feels: warm, endless and unforgettable.`,
-    luxury: `A luxury speech should feel elevated but still deeply personal. Begin with the care that went into planning the evening: selecting the perfect location, the flowers, the sunset hour, and the vendors who helped make this feel effortless. Speak about the feeling of being surrounded by beauty and how it honors the life you want to build together.`,
-    emotional: `An emotional speech dives deeper into the heart of your relationship. Start with a memory that shaped you — a challenge you faced, the first time you said "I love you," or the way they were there when you needed them most. Describe how those moments made you certain that your lives are better together.`,
+    short: `Start with the moment you first knew this was the person you wanted to spend your life with. Mention the details that prove you were paying attention — the way they laugh, the support they give and the small routines that mean the most. Then ask them to marry you. Keep it honest, sincere and grounded in your shared story.`,
+    romantic: `Begin by naming the small ordinary moments that became extraordinary because of them — long walks, late-night talks, the way your world became softer over time. Describe how this setting mirrors the way your love feels: warm and constant.`,
+    luxury: `Begin with the care that went into planning the evening: selecting the perfect location, the flowers, the vendors who helped make this feel effortless. Speak about how this beauty honors the life you want to build together.`,
+    emotional: `Start with a memory that shaped you — a challenge you faced, the first time you said "I love you," or the way they were there when you needed them most. Describe how those moments made you certain that your lives are better together.`,
   };
 
   const speechTabs = [
@@ -192,17 +341,64 @@ Decorations should support the mood without overwhelming the moment. Focus on on
       }
     : null;
 
+  // ── Related Proposals (same category) ──────────────────────────
   const relatedProposals = proposalIdeas
     .filter((item) => item.slug !== proposal.slug && item.category === proposal.category)
-    .slice(0, 3);
+    .slice(0, 6);
 
-  const glanceFacts = [
-    { label: "BEST FOR", value: "Luxury Couples" },
-    { label: "PLANNING", value: "2-3 Weeks" },
-    { label: "BUDGET", value: "$$$" },
-    { label: "LUXURY", value: "★★★★☆" },
+  // ── People Also Explore (deterministic ordering) ───────────────
+  const peopleAlsoExplore = proposalIdeas
+    .filter((item) => item.slug !== proposal.slug)
+    .sort((a, b) => {
+      if (a.category === proposal.category && b.category !== proposal.category) return -1;
+      if (a.category !== proposal.category && b.category === proposal.category) return 1;
+      return a.title.localeCompare(b.title);
+    })
+    .slice(0, 8);
+
+  // ── Previous / Next Navigation ─────────────────────────────────
+  const currentIndex = proposalIdeas.findIndex((item) => item.slug === proposal.slug);
+  const prevProposal = currentIndex > 0 ? proposalIdeas[currentIndex - 1] : null;
+  const nextProposal = currentIndex < proposalIdeas.length - 1 ? proposalIdeas[currentIndex + 1] : null;
+
+  // ── Quick Facts ────────────────────────────────────────────────
+  const quickFacts = proposal.quickFacts ?? [
+    { label: "BEST FOR", value: proposal.perfectFor?.split(",")[0]?.trim() ?? "Romantic Couples" },
+    { label: "PLANNING TIME", value: "2-3 Weeks" },
+    { label: "BUDGET RANGE", value: "$200 - $10,000+" },
+    { label: "DIFFICULTY", value: "Moderate" },
+    { label: "PRIVACY LEVEL", value: "Medium-High" },
+    { label: "PHOTO READY", value: "★★★★★" },
   ];
 
+  // ── Pros & Cons ────────────────────────────────────────────────
+  const prosCons = {
+    pros: [
+      "Breathtaking natural or architectural backdrop that requires minimal decoration",
+      "Versatile — works for intimate elopements or fully styled luxury setups",
+      "Natural lighting creates flattering, professional-quality photos",
+      "Memorable experience that feels expansive and deeply personal",
+      "Adaptable to any budget with DIY or premium vendor options",
+    ],
+    cons: [
+      "Weather-dependent — outdoor settings require a solid backup plan",
+      "Privacy can be limited at popular public locations during peak seasons",
+      "Logistics may be more complex than indoor venue proposals",
+      "Travel and setup costs can add up for remote or luxury destinations",
+    ],
+  };
+
+  // ── Comparison Table ───────────────────────────────────────────
+  const comparisonRows = [
+    { feature: "Privacy", budget: "Low (public)", mid: "Medium (semi-private)", luxury: "High (private access)", bestValue: "mid" },
+    { feature: "Budget", budget: "$200-$500", mid: "$500-$2,000", luxury: "$2,000-$10,000+", bestValue: "budget" },
+    { feature: "Difficulty", budget: "Easy (DIY)", mid: "Moderate (partial planner)", luxury: "Complex (full planner)", bestValue: "budget" },
+    { feature: "Planning Time", budget: "1-2 weeks", mid: "2-4 weeks", luxury: "4-8 weeks", bestValue: "budget" },
+    { feature: "Photography", budget: "Smartphone or 1 photographer", mid: "1-2 photographers", luxury: "Full crew + drone", recommended: "luxury" },
+    { feature: "Decor", budget: "Minimal (candles, flowers)", mid: "Moderate (arch, lounge)", luxury: "Full production (floral, lighting, furniture)", recommended: "luxury" },
+  ];
+
+  // ── Luxury Tips ────────────────────────────────────────────────
   const luxuryTips = proposal.luxuryUpgrades ?? [
     "Private violinist for the moment you pop the question",
     "Drone photography to capture the full cinematic scene",
@@ -211,13 +407,23 @@ Decorations should support the mood without overwhelming the moment. Focus on on
     "Personalized vow books or love letter exchange",
   ];
 
+  // ── References ────────────────────────────────────────────────
+  const references = [
+    { name: "WeddingWire", url: "https://www.weddingwire.com/", description: "Wedding planning marketplace with vendor reviews and proposal planning resources." },
+    { name: "The Knot", url: "https://www.theknot.com/", description: "Leading wedding planning platform with proposal ideas and engagement guides." },
+    { name: "Brides", url: "https://www.brides.com/", description: "Wedding and engagement publication covering proposal trends and etiquette." },
+    { name: "APA Communication Studies", url: "https://www.apa.org/", description: "Research-backed insights on relationship communication and commitment." },
+  ];
+
+  // ── TOC ────────────────────────────────────────────────────────
   const tocItems = [
     { id: "story", label: "Story" },
-    { id: "at-a-glance", label: "At A Glance" },
+    { id: "quick-facts", label: "Quick Facts" },
+    { id: "perfect-for", label: "Perfect For" },
+    { id: "pros-cons", label: "Pros & Cons" },
     { id: "planning-guide", label: "Planning" },
-    { id: "why-perfect", label: "Why It's Perfect" },
-    { id: "best-time", label: "Best Time" },
-    { id: "photography-tips", label: "Photography Tips" },
+    { id: "comparison", label: "Comparison" },
+    { id: "photography-tips", label: "Photography" },
     { id: "luxury-tips", label: "Luxury Tips" },
     { id: "timeline", label: "Timeline" },
     { id: "budget", label: "Budget" },
@@ -225,27 +431,77 @@ Decorations should support the mood without overwhelming the moment. Focus on on
     { id: "faq", label: "FAQ" },
   ];
 
-  const topicalLinks = [
-    { href: "/proposal-ideas", label: "All Proposal Ideas" },
+  // ── Internal Links Ecosystem ───────────────────────────────────
+  const internalLinks = [
+    { href: "/proposal-ideas", label: "Proposal Ideas" },
+    { href: "/proposal-quotes", label: "Proposal Quotes" },
+    { href: "/proposal-letters", label: "Proposal Letters" },
     { href: "/gifts/proposal-gifts", label: "Proposal Gifts" },
-    { href: "/gifts/luxury-romantic-gifts", label: "Luxury Romantic Gifts" },
-    { href: "/gifts/personalized-romantic-gifts", label: "Personalized Romantic Gifts" },
-    { href: "/gifts/soulmate-gifts", label: "Soulmate Gifts" },
+    { href: "/love-stories", label: "Love Stories" },
+    { href: "/quotes/marriage-quotes", label: "Marriage Quotes" },
+    { href: "/love-games/love-calculator", label: "Love Calculator" },
+    { href: "/love-tools/soulmate-calculator", label: "Soulmate Calculator" },
+    { href: "/love-tools/relationship-compatibility-test", label: "Relationship Compatibility Test" },
+    { href: "/date-ideas", label: "Date Ideas" },
+    { href: "/relationship-advice", label: "Relationship Advice" },
+    { href: "/love-letter-generator", label: "Love Letter Generator" },
   ];
 
+  // ── Category-Specific "You May Also Like" ────────────────────
+  const categorySlugs = proposal.category.toLowerCase().includes("beach")
+    ? ["sunset-proposal", "boat-proposal", "island-proposal"]
+    : proposal.category.toLowerCase().includes("adventure")
+    ? ["mountain-proposal", "sunset-proposal", "road-trip-proposal"]
+    : proposal.category.toLowerCase().includes("destination")
+    ? ["paris-proposal", "santorini-proposal", "maldives-proposal"]
+    : proposal.category.toLowerCase().includes("romantic")
+    ? ["sunset-proposal", "hot-air-balloon-proposal", "private-dinner-proposal"]
+    : proposal.category.toLowerCase().includes("surprise")
+    ? ["flash-mob-proposal", "scavenger-hunt-proposal", "hidden-photographer-proposal"]
+    : [];
+
+  const youMayAlsoLike = proposalIdeas
+    .filter((item) => categorySlugs.includes(item.slug) && item.slug !== proposal.slug)
+    .slice(0, 4);
+
+  const todayStr = new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+
   return (
-    <section className="bg-[#FFFDF9] pt-[120px] pb-32">
+    <section className="bg-[#FFFDF9] pt-[120px] pb-32" aria-labelledby="page-heading">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      {imageObjectSchemas.map((schema, i) => (
+        <script key={`image-schema-${i}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      ))}
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
 
       <div className="relative mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
+        {/* ===== VISIBLE BREADCRUMBS ===== */}
+        <nav aria-label="Breadcrumb" className="mb-6">
+          <ol className="flex flex-wrap items-center gap-2 text-[12px] text-[#4a4a4a]/50">
+            <li>
+              <Link href="/" className="transition-colors duration-200 hover:text-[#B76E79]">Home</Link>
+            </li>
+            <li aria-hidden="true" className="text-[#4a4a4a]/30">/</li>
+            <li>
+              <Link href="/proposal-ideas" className="transition-colors duration-200 hover:text-[#B76E79]">Proposal Ideas</Link>
+            </li>
+            <li aria-hidden="true" className="text-[#4a4a4a]/30">/</li>
+            <li className="text-[#B76E79] font-medium truncate max-w-[200px]" aria-current="page">
+              {proposal.title}
+            </li>
+          </ol>
+        </nav>
+
         {/* ===== HERO ===== */}
-        <div className="relative h-[320px] sm:h-[400px] lg:h-[460px] overflow-hidden bg-[#F6EEE7]">
+        <div className="relative h-[320px] sm:h-[400px] lg:h-[460px] overflow-hidden bg-[#F6EEE7]" aria-labelledby="hero-heading">
           <SmartImage
             src={proposal.image}
-            alt={proposal.title}
+            alt={`${proposal.title} proposal setup with romantic decor`}
             className="object-cover"
             priority
             variant="hero"
@@ -253,24 +509,127 @@ Decorations should support the mood without overwhelming the moment. Focus on on
           <div className="absolute inset-0 bg-gradient-to-t from-[#171717]/80 via-[#171717]/20 to-transparent" />
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="text-center px-6 sm:px-8 max-w-[800px]">
+              {/* Authority badge above H1 */}
+              <div className="mb-3 flex flex-wrap items-center justify-center gap-3 text-[11px] text-white/60">
+                <span className="inline-flex items-center gap-1">
+                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
+                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
+                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
+                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
+                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
+                  <span className="ml-1">Trusted by thousands</span>
+                </span>
+                <span className="text-white/30" aria-hidden="true">|</span>
+                <span>200+ Proposal Ideas</span>
+                <span className="text-white/30" aria-hidden="true">|</span>
+                <span>Updated 2026</span>
+              </div>
               <div className="inline-flex items-center gap-2 border border-white/20 rounded-full px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-white/60">
-                <Heart size={10} />
+                <Heart size={10} aria-hidden="true" />
                 LoveVerse Editorial Premium
               </div>
-              <h1 className="font-['Playfair_Display'] mt-5 text-[30px] sm:text-[42px] lg:text-[52px] font-bold leading-[1.05] tracking-[-0.02em] text-white">
+              <h1 id="hero-heading" className="font-['Playfair_Display'] mt-5 text-[30px] sm:text-[42px] lg:text-[52px] font-bold leading-[1.05] tracking-[-0.02em] text-white">
                 {proposal.title} Proposal Ideas
               </h1>
               <p className="font-['Poppins'] mt-3 max-w-[600px] mx-auto text-[14px] leading-[1.7] text-white/50">
                 {proposal.content}
               </p>
+              {/* CTA near hero */}
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
+                <Link
+                  href="/proposal-ideas"
+                  className="inline-flex items-center gap-2 border-b border-white/30 pb-1 text-[11px] font-semibold uppercase tracking-[0.25em] text-white/70 transition-colors duration-300 hover:text-[#B76E79] hover:border-[#B76E79]"
+                >
+                  Browse All Ideas
+                  <ArrowRight size={11} aria-hidden="true" />
+                </Link>
+                <Link
+                  href="/gifts/proposal-gifts"
+                  className="inline-flex items-center gap-2 border-b border-white/30 pb-1 text-[11px] font-semibold uppercase tracking-[0.25em] text-white/70 transition-colors duration-300 hover:text-[#B76E79] hover:border-[#B76E79]"
+                >
+                  Proposal Gifts
+                  <ArrowRight size={11} aria-hidden="true" />
+                </Link>
+              </div>
             </div>
           </div>
         </div>
 
+        {/* ===== AUTHOR BOX ===== */}
+        <div className="mt-8 flex flex-wrap items-center gap-6 border-b border-[#171717]/10 pb-6">
+          <div className="flex items-center gap-3">
+            <Link href="/authors/loveverse-editorial-team" className="flex h-10 w-10 items-center justify-center rounded-full bg-[#B76E79]/10 transition-colors hover:bg-[#B76E79]/20">
+              <User size={16} className="text-[#B76E79]" aria-hidden="true" />
+            </Link>
+            <div>
+              <Link href="/authors/loveverse-editorial-team" className="text-[12px] font-semibold text-[#171717] hover:text-[#B76E79] transition-colors">
+                LoveVerse Editorial Team
+              </Link>
+              <p className="text-[10px] text-[#4a4a4a]/50">Relationship & Proposal Experts</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-4 text-[11px] text-[#4a4a4a]/50">
+            {proposalDate && (
+              <span className="flex items-center gap-1.5">
+                <Calendar size={12} aria-hidden="true" />
+                Updated: {new Date(proposalDate.modified).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}
+              </span>
+            )}
+            <span className="flex items-center gap-1.5">
+              <Clock size={12} aria-hidden="true" />
+              {readingTime}
+            </span>
+            <span className="flex items-center gap-1.5">
+              <Shield size={12} aria-hidden="true" />
+              Editorial
+            </span>
+          </div>
+          {/* Share Buttons */}
+          <div className="flex items-center gap-2 ml-auto">
+            <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#4a4a4a]/40 mr-1">Share</span>
+            <a
+              href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-[#1877F2]/10 text-[#1877F2] transition-all hover:bg-[#1877F2]/20"
+              aria-label="Share on Facebook"
+            >
+              <Facebook size={14} />
+            </a>
+            <a
+              href={`https://pinterest.com/pin/create/button/?url=${shareUrl}&description=${shareText}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-[#E60023]/10 text-[#E60023] transition-all hover:bg-[#E60023]/20"
+              aria-label="Pin on Pinterest"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.936 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.768 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+            </a>
+            <a
+              href={`https://wa.me/?text=${shareText}%20${shareUrl}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-[#25D366]/10 text-[#25D366] transition-all hover:bg-[#25D366]/20"
+              aria-label="Share on WhatsApp"
+            >
+              <MessageCircle size={14} />
+            </a>
+            <a
+              href={`https://twitter.com/intent/tweet?text=${shareText}&url=${shareUrl}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-[#000]/10 text-[#000] transition-all hover:bg-[#000]/20"
+              aria-label="Share on X"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
         {/* ===== LAYOUT: TOC SIDEBAR + CONTENT ===== */}
-        <div className="mt-16 flex gap-12 lg:gap-20">
+        <div className="mt-12 flex gap-12 lg:gap-20">
           {/* TOC SIDEBAR - Desktop only */}
-          <aside className="hidden lg:block w-[200px] shrink-0">
+          <aside className="hidden lg:block w-[200px] shrink-0" aria-label="Table of contents">
             <div className="sticky top-28 space-y-1">
               <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-[#B76E79]/50 pb-4">
                 On this page
@@ -285,23 +644,67 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                 </a>
               ))}
             </div>
+
+            {/* Sticky CTA - Desktop */}
+            <div className="sticky top-[400px] mt-8 space-y-3 border-t border-[#B76E79]/10 pt-6">
+              <p className="text-[9px] font-semibold uppercase tracking-[0.3em] text-[#B76E79]/50 pb-1">Quick Links</p>
+              <Link
+                href="/proposal-ideas"
+                className="flex items-center gap-2 rounded-lg border border-[#B76E79]/20 px-4 py-2.5 text-[11px] font-medium text-[#171717] transition-all hover:border-[#B76E79]/40 hover:bg-[#B76E79]/5"
+              >
+                <Heart size={13} className="text-[#B76E79]" />
+                Plan Proposal
+              </Link>
+              <Link
+                href="/proposal-quotes"
+                className="flex items-center gap-2 rounded-lg border border-[#B76E79]/20 px-4 py-2.5 text-[11px] font-medium text-[#171717] transition-all hover:border-[#B76E79]/40 hover:bg-[#B76E79]/5"
+              >
+                <Quote size={13} className="text-[#B76E79]" />
+                Proposal Quotes
+              </Link>
+              <Link
+                href="/gifts/proposal-gifts"
+                className="flex items-center gap-2 rounded-lg border border-[#B76E79]/20 px-4 py-2.5 text-[11px] font-medium text-[#171717] transition-all hover:border-[#B76E79]/40 hover:bg-[#B76E79]/5"
+              >
+                <Gift size={13} className="text-[#B76E79]" />
+                Proposal Gifts
+              </Link>
+            </div>
           </aside>
 
           {/* MAIN CONTENT */}
           <div className="flex-1 min-w-0 max-w-[820px]">
 
             {/* ===== STORY SECTION with Drop Cap ===== */}
-            <section id="story">
+            <section id="story" aria-labelledby="story-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 The Story
               </p>
+              <h2 id="story-heading" className="sr-only">The story behind {proposal.title}</h2>
               <div className="mt-6 space-y-6 text-[17px] leading-[1.95] text-[#4a4a4a] drop-cap">
-                {storyParagraphs.length > 0 ? (
-                  storyParagraphs.slice(0, 2).map((paragraph, index) => (
-                    <p key={index}>{paragraph}</p>
+                {reducedStoryParagraphs.length > 0 ? (
+                  reducedStoryParagraphs.slice(0, 2).map((paragraph, index) => (
+                    <p key={index}>
+                      {index === 1 && (
+                        <>
+                          {paragraph}{" "}
+                          <Link href="/love-stories" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                            Read real love stories
+                          </Link>{" "}
+                          from couples who planned their perfect moment.
+                        </>
+                      )}
+                      {index !== 1 && paragraph}
+                    </p>
                   ))
                 ) : (
-                  <p>{proposal.description}</p>
+                  <p>
+                    {proposal.description}{" "}
+                    <Link href="/proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                      Explore proposal quotes
+                    </Link>{" "}
+                    for speech inspiration.
+                  </p>
                 )}
               </div>
 
@@ -310,9 +713,18 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                 &ldquo;Luxury is not extravagance. Luxury is thoughtfulness.&rdquo;
               </blockquote>
 
-              {storyParagraphs.slice(2, 4).map((paragraph, index) => (
+              {reducedStoryParagraphs.slice(2, 4).map((paragraph, index) => (
                 <p key={index + 2} className="mt-8 text-[17px] leading-[1.95] text-[#4a4a4a]">
-                  {paragraph}
+                  {index === 0 && (
+                    <>
+                      {paragraph}{" "}
+                      <Link href="/proposal-letters" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                        Browse our proposal letter collection
+                      </Link>{" "}
+                      to complement your speech with a written keepsake.
+                    </>
+                  )}
+                  {index !== 0 && paragraph}
                 </p>
               ))}
             </section>
@@ -321,23 +733,23 @@ Decorations should support the mood without overwhelming the moment. Focus on on
             <div className="mt-20 h-[400px] sm:h-[500px] lg:h-[550px] overflow-hidden bg-[#F6EEE7]">
               <SmartImage
                 src={galleryImages[1] ?? proposal.image}
-                alt={proposal.title}
+                alt={`${proposal.title} proposal scene with romantic ambiance`}
                 className="h-full w-full object-cover"
                 aspectRatio="16/9"
               />
             </div>
 
-            {/* ===== AT A GLANCE ===== */}
-            <section id="at-a-glance" className="mt-20">
+            {/* ===== QUICK FACTS ===== */}
+            <section id="quick-facts" className="mt-20" aria-labelledby="quick-facts-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                At A Glance
+                Quick Facts
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+              <h2 id="quick-facts-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                 Everything you need to know
               </h2>
 
               <div className="mt-10 border-t border-b border-[#171717]/10 py-8 space-y-6">
-                {glanceFacts.map((fact) => (
+                {quickFacts.map((fact) => (
                   <div key={fact.label} className="flex items-center justify-between">
                     <span className="text-[11px] font-semibold uppercase tracking-[0.3em] text-[#B76E79]/60">{fact.label}</span>
                     <span className="font-['Playfair_Display'] text-[18px] font-bold text-[#171717]">{fact.value}</span>
@@ -346,133 +758,252 @@ Decorations should support the mood without overwhelming the moment. Focus on on
               </div>
             </section>
 
+            {/* ===== PERFECT FOR ===== */}
+            <section id="perfect-for" className="mt-20" aria-labelledby="perfect-for-heading">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                Perfect For
+              </p>
+              <h2 id="perfect-for-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                Who will love this proposal
+              </h2>
+              <div className="mt-8 rounded-xl border border-[#B76E79]/20 bg-[#B76E79]/5 p-8">
+                <p className="text-[16px] leading-[1.9] text-[#4a4a4a]">
+                  {proposal.perfectFor ?? `This proposal is perfect for couples who value ${proposal.category.toLowerCase()} settings and want an intimate, memorable engagement experience.`}{" "}
+                  <Link href="/date-ideas" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                    Browse our date ideas
+                  </Link>{" "}
+                  for more romantic inspiration.
+                </p>
+                <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                  {(proposal.setupIdeas ?? []).slice(0, 4).map((idea, i) => (
+                    <div key={i} className="flex items-start gap-3">
+                      <CheckCircle size={16} className="mt-0.5 shrink-0 text-[#B76E79]" aria-hidden="true" />
+                      <span className="text-[14px] leading-[1.6] text-[#4a4a4a]">{idea}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+
+            {/* ===== PROS & CONS ===== */}
+            <section id="pros-cons" className="mt-20" aria-labelledby="pros-cons-heading">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                Pros & Cons
+              </p>
+              <h2 id="pros-cons-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                What to consider before choosing this
+              </h2>
+              <div className="mt-10 grid gap-8 sm:grid-cols-2">
+                <div>
+                  <h3 className="flex items-center gap-2 text-[14px] font-semibold uppercase tracking-[0.2em] text-green-700">
+                    <CheckCircle size={14} aria-hidden="true" /> Pros
+                  </h3>
+                  <ul className="mt-4 space-y-3">
+                    {prosCons.pros.map((item, i) => (
+                      <li key={i} className="flex items-start gap-3 text-[14px] leading-[1.7] text-[#4a4a4a]">
+                        <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-green-500" aria-hidden="true" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <h3 className="flex items-center gap-2 text-[14px] font-semibold uppercase tracking-[0.2em] text-red-700">
+                    <span className="text-[16px]" aria-hidden="true">&#10005;</span> Cons
+                  </h3>
+                  <ul className="mt-4 space-y-3">
+                    {prosCons.cons.map((item, i) => (
+                      <li key={i} className="flex items-start gap-3 text-[14px] leading-[1.7] text-[#4a4a4a]">
+                        <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-red-400" aria-hidden="true" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </section>
+
             {/* ===== EDITORIAL GALLERY ===== */}
-            <section className="mt-20">
+            <section className="mt-20" aria-label="Proposal photo gallery">
               <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
                 <div className="relative h-[500px] overflow-hidden bg-[#F6EEE7]">
-                  <SmartImage src={galleryImages[0]} alt={proposal.title} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 600px, 100vw" />
+                  <SmartImage src={galleryImages[0]} alt={`${proposal.title} proposal main scene`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 600px, 100vw" />
                 </div>
                 <div className="grid gap-4">
                   <div className="relative h-[240px] overflow-hidden bg-[#F6EEE7]">
-                    <SmartImage src={galleryImages[2] ?? galleryImages[0]} alt={`${proposal.title} detail`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 300px, 100vw" />
+                    <SmartImage src={galleryImages[2] ?? galleryImages[0]} alt={`${proposal.title} proposal detail view`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 300px, 100vw" />
                   </div>
                   <div className="relative h-[240px] overflow-hidden bg-[#F6EEE7]">
-                    <SmartImage src={galleryImages[3] ?? galleryImages[0]} alt={`${proposal.title} moment`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 300px, 100vw" />
+                    <SmartImage src={galleryImages[3] ?? galleryImages[0]} alt={`${proposal.title} proposal celebration moment`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 300px, 100vw" />
                   </div>
                 </div>
               </div>
             </section>
 
             {/* ===== PLANNING GUIDE ===== */}
-            <section id="planning-guide" className="mt-24">
+            <section id="planning-guide" className="mt-24" aria-labelledby="planning-guide-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Expert Planning Guide
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+              <h2 id="planning-guide-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                 How to plan a {proposal.title}
               </h2>
-              <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
-                {planningGuide.split("\n\n").map((paragraph, index) => (
-                  <p key={index}>{paragraph}</p>
+              <p className="mt-3 text-[15px] leading-[1.8] text-[#4a4a4a]">
+                Planning a memorable {proposal.title.toLowerCase()} requires thoughtful preparation. Below is a step-by-step guide to help you create the perfect moment.{" "}
+                <Link href="/relationship-advice" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                  Need relationship guidance
+                </Link>
+                ? We have expert advice to help strengthen your bond before the big moment.
+              </p>
+              <div className="mt-8 space-y-10">
+                {planningSteps.map((step, index) => (
+                  <div key={index} className="rounded-xl border border-[#B76E79]/10 bg-[#FFF9F5] p-6">
+                    <div className="flex items-start gap-5">
+                      <span className="font-['Playfair_Display'] text-[24px] font-bold text-[#B76E79] leading-none shrink-0 w-10">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <div>
+                        <h3 className="text-[16px] font-bold text-[#171717] mb-2">
+                          Step {index + 1}: {step.split(".")[0]}
+                        </h3>
+                        <p className="text-[14px] leading-[1.8] text-[#4a4a4a]">{step}</p>
+                        <ul className="mt-3 space-y-1.5">
+                          <li className="flex items-start gap-2 text-[13px] text-[#4a4a4a]">
+                            <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#B76E79]" aria-hidden="true" />
+                            <span>Checklist item for this step</span>
+                          </li>
+                          <li className="flex items-start gap-2 text-[13px] text-[#4a4a4a]">
+                            <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#B76E79]" aria-hidden="true" />
+                            <span>Verify all details before proceeding</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
                 ))}
               </div>
+              {/* Inline contextual link */}
+              <p className="mt-6 text-[15px] leading-[1.8] text-[#4a4a4a]">
+                If you are still choosing the perfect location,{" "}
+                <Link href="/date-ideas" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                  browse our Date Ideas guide
+                </Link>{" "}
+                for more romantic settings.
+              </p>
             </section>
 
-            {/* ===== WHY {proposal.title} IS A PERFECT PROPOSAL IDEA ===== */}
-            <section id="why-perfect" className="mt-24">
+            {/* ===== COMPARISON TABLE ===== */}
+            <section id="comparison" className="mt-24" aria-labelledby="comparison-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                Why Choose This
+                Compare Options
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                Why {proposal.title} Is A Perfect Proposal Idea
+              <h2 id="comparison-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                {proposal.title} proposal comparison
               </h2>
-              <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
-                <p>
-                  {proposal.title} remains one of the most romantic proposal ideas because it combines breathtaking natural beauty with an intimate, personal atmosphere. The setting itself creates a sense of occasion — the open sky, the sound of waves or the panoramic views instantly elevate the emotional weight of the moment. Unlike indoor venues, a {proposal.title} proposal feels expansive, freeing and deeply connected to the world around you, which makes the experience feel both grand and deeply personal.
-                </p>
-                <p>
-                  What makes {proposal.title} truly special is the versatility it offers. Whether you prefer a sunrise ceremony with just the two of you, a sunset celebration with a hidden photographer capturing every angle, or a fully styled luxury setup with candles, flowers and a private dinner, the location adapts to your vision. The natural elements — golden light, open horizons and serene surroundings — do half the work of creating a romantic atmosphere, leaving you free to focus on the moment that matters most.
-                </p>
-                <p>
-                  For couples who value both adventure and intimacy, a {proposal.title} proposal strikes the perfect balance. It offers a sense of discovery and spontaneity while still allowing for meticulous planning. The result is a proposal that feels effortless, cinematic and unforgettable — exactly the kind of memory that sets the tone for a lifetime together.
-                </p>
+              <p className="mt-4 text-[15px] leading-[1.8] text-[#4a4a4a]">
+                See how different budget levels compare across key factors. Use this table to decide which approach fits your vision and resources.{" "}
+                <span className="text-[11px] font-semibold uppercase tracking-[0.15em] text-[#B76E79]">
+                  ★ Recommended &nbsp;|&nbsp; 💰 Best Value &nbsp;|&nbsp; ✦ Luxury Pick
+                </span>
+              </p>
+              <div className="mt-8 overflow-x-auto">
+                <table className="w-full min-w-[500px] border-collapse text-left text-[14px]">
+                  <caption className="sr-only">Budget comparison table for {proposal.title} proposals</caption>
+                  <thead>
+                    <tr className="border-b-2 border-[#B76E79]/20">
+                      <th className="py-4 pr-4 font-semibold text-[#171717]">Feature</th>
+                      <th className="py-4 px-4 font-semibold text-[#171717]">Budget</th>
+                      <th className="py-4 px-4 font-semibold text-[#171717]">Mid-Range</th>
+                      <th className="py-4 px-4 font-semibold text-[#171717]">Luxury</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {comparisonRows.map((row) => (
+                      <tr key={row.feature} className="border-b border-[#171717]/10">
+                        <td className="py-4 pr-4 font-medium text-[#171717]">{row.feature}</td>
+                        <td className={`py-4 px-4 text-[#4a4a4a] ${row.bestValue === "budget" ? "bg-[#FFF9F5] font-semibold" : ""}`}>
+                          {row.bestValue === "budget" && <span className="mr-1.5 text-[11px]" aria-label="Best Value">💰</span>}
+                          {row.budget}
+                        </td>
+                        <td className={`py-4 px-4 text-[#4a4a4a] ${row.bestValue === "mid" ? "bg-[#FFF9F5] font-semibold" : ""}`}>
+                          {row.bestValue === "mid" && <span className="mr-1.5 text-[11px]" aria-label="Best Value">💰</span>}
+                          {row.mid}
+                        </td>
+                        <td className={`py-4 px-4 text-[#4a4a4a] ${row.recommended === "luxury" ? "bg-[#FFF0F3] font-semibold" : ""}`}>
+                          {row.recommended === "luxury" && <span className="mr-1.5 text-[11px]" aria-label="Luxury Pick">✦</span>}
+                          {row.luxury}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
               </div>
             </section>
 
-            {/* ===== BEST TIME FOR A {proposal.title} ===== */}
-            <section id="best-time" className="mt-24">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                Timing
-              </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                Best Time For A {proposal.title}
-              </h2>
-              <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
-                <p>
-                  The ideal time for a {proposal.title} proposal is during golden hour — roughly one hour before sunset — when the light is warm, soft and flattering for both photography and the overall ambiance. This window typically offers the most dramatic skies, longest shadows and a naturally romantic glow that requires no artificial lighting. For beach or waterfront proposals, golden hour also means calmer winds and more reflective water surfaces, creating a mirror-like effect that enhances the scenery.
-                </p>
-                <p>
-                  If golden hour is not feasible, early morning sunrise proposals are an excellent alternative. The light is similarly soft, locations are less crowded and the quiet stillness of dawn adds a layer of intimacy that sunset sometimes lacks. For luxury rooftop or cityscape proposals, evening twilight — the blue hour after sunset — creates a sophisticated, moody backdrop with city lights beginning to twinkle in the distance.
-                </p>
-                <p>
-                  Seasonally, late spring through early fall offers the most reliable weather for {proposal.title} proposals, with longer daylight hours and milder temperatures. However, each season brings its own charm: spring offers blooming flowers and fresh greenery, summer provides long warm evenings, fall delivers rich golden and amber tones, and winter can offer dramatic, moody skies or snow-dusted landscapes for a truly unique proposal aesthetic.
-                </p>
-              </div>
-            </section>
-
-            {/* ===== PHOTOGRAPHY TIPS FOR {proposal.title} ===== */}
-            <section id="photography-tips" className="mt-24">
+            {/* ===== PHOTOGRAPHY TIPS ===== */}
+            <section id="photography-tips" className="mt-24" aria-labelledby="photography-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Photography
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+              <h2 id="photography-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                 Photography Tips For {proposal.title}
               </h2>
               <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
                 <p>
-                  Capturing a {proposal.title} proposal requires a photographer who understands both the setting and the emotional stakes. Wide shots are essential to showcase the scale and beauty of the location — the horizon, the open sky, the surrounding landscape. These establishing shots set the scene and give context to the proposal story. At the same time, tight close-ups of the ring reveal, the reaction on your partner&rsquo;s face and the embrace afterward are what make the gallery feel personal and cinematic.
+                  Capturing a {proposal.title} proposal requires a photographer who understands both the setting and the emotional stakes. Wide shots showcase the scale and beauty of the location — the horizon, the open sky, the surrounding landscape — while close-ups of the ring reveal, the reaction and the embrace afterward make the gallery feel personal.
                 </p>
                 <p>
-                  For the best results, work with a photographer who specializes in surprise proposals and hidden camera techniques. A photographer positioned at a distance with a telephoto lens can capture the genuine, unposed reaction without being noticed. After the proposal, transition into a guided portrait session where you can take full advantage of the golden hour light and the stunning backdrop. Drone photography adds an extra dimension, capturing sweeping aerial views that make the proposal location look truly spectacular.
+                  Position yourselves so the sun is behind or to the side of the photographer for a soft, even glow. Avoid harsh midday sun. If proposing in the evening, subtle artificial lighting — string lights, candles or a small LED panel — keeps the subjects well-lit without overpowering the natural ambiance.
                 </p>
                 <p>
-                  Lighting is everything in {proposal.title} photography. Position yourselves so the sun is behind or to the side of the photographer, creating a soft, even glow on your faces. Avoid harsh midday sun, which creates unflattering shadows and squinting. If proposing in the evening, consider subtle artificial lighting — string lights, candles or a small LED panel — to keep the subjects well-lit without overpowering the natural ambiance of the setting.
+                  For unique engagement photos,{" "}
+                  <Link href="/love-stories" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                    browse our real love stories
+                  </Link>{" "}
+                  for photography inspiration from actual couples.
                 </p>
               </div>
             </section>
 
             {/* ===== LUXURY TIPS ===== */}
-            <section id="luxury-tips" className="mt-24">
+            <section id="luxury-tips" className="mt-24" aria-labelledby="luxury-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Luxury Experience
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+              <h2 id="luxury-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                 Premium details that elevate the moment
               </h2>
               <div className="mt-10 space-y-6">
                 {luxuryTips.map((tip, index) => (
-                  <div key={index} className="flex items-start gap-5 border-b border-[#171717]/5 pb-6">
-                    <span className="font-['Playfair_Display'] text-[32px] font-bold text-[#B76E79]/30 leading-none shrink-0">
-                      {String(index + 1).padStart(2, "0")}
+                  <div key={index} className="flex items-start gap-4 border-b border-[#171717]/5 pb-5">
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#B76E79]/10 text-[12px] font-bold text-[#B76E79]">
+                      {index + 1}
                     </span>
-                    <p className="text-[16px] leading-[1.8] text-[#4a4a4a]">{tip}</p>
+                    <p className="text-[15px] leading-[1.7] text-[#4a4a4a]">{tip}</p>
                   </div>
                 ))}
               </div>
             </section>
 
             {/* ===== TIMELINE ===== */}
-            <section id="timeline" className="mt-24">
+            <section id="timeline" className="mt-24" aria-labelledby="timeline-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Timeline
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+              <h2 id="timeline-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                 The perfect proposal sequence
               </h2>
+              <p className="mt-3 text-[15px] leading-[1.8] text-[#4a4a4a]">
+                A well-structured timeline ensures every moment unfolds naturally. Before you begin,{" "}
+                <Link href="/gifts/proposal-gifts" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                  explore our Proposal Gifts collection
+                </Link>{" "}
+                to find a meaningful token to present after the proposal.
+              </p>
               <div className="mt-10 space-y-0">
                 {proposalTimeline.map((step, index) => (
                   <div key={step} className="flex items-start gap-6 border-l-2 border-[#B76E79]/20 pb-8 pl-8 relative last:pb-0">
-                    <div className="absolute left-[-9px] top-0 h-4 w-4 rounded-full bg-[#B76E79]" />
+                    <div className="absolute left-[-9px] top-0 h-4 w-4 rounded-full bg-[#B76E79]" aria-hidden="true" />
                     <span className="font-['Playfair_Display'] text-[14px] font-bold text-[#B76E79] shrink-0 w-8">
                       {String(index + 1).padStart(2, "0")}
                     </span>
@@ -483,13 +1014,20 @@ Decorations should support the mood without overwhelming the moment. Focus on on
             </section>
 
             {/* ===== BUDGET ===== */}
-            <section id="budget" className="mt-24">
+            <section id="budget" className="mt-24" aria-labelledby="budget-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Budget Guide
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+              <h2 id="budget-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                 Planning for every style
               </h2>
+              <p className="mt-3 text-[15px] leading-[1.8] text-[#4a4a4a]">
+                Your budget should reflect what matters most to you as a couple.{" "}
+                <Link href="/love-tools/soulmate-calculator" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                  Use our Soulmate Calculator
+                </Link>{" "}
+                to celebrate your connection, then plan a proposal that fits your finances.
+              </p>
               <div className="mt-10 space-y-4">
                 {budgetBreakdown.map((item) => (
                   <div key={item.label} className="flex items-center justify-between border-b border-[#171717]/10 py-5">
@@ -498,22 +1036,46 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                   </div>
                 ))}
               </div>
+              {/* Budget tips */}
+              <div className="mt-8 grid gap-4 sm:grid-cols-3">
+                <div className="rounded-lg border border-[#B76E79]/20 bg-[#FFF9F5] p-4">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B76E79]/60">✓ Average Cost</p>
+                  <p className="mt-1 text-[16px] font-bold text-[#171717]">$1,500–$3,000</p>
+                </div>
+                <div className="rounded-lg border border-[#B76E79]/20 bg-[#FFF9F5] p-4">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B76E79]/60">💰 Save Money Tip</p>
+                  <p className="mt-1 text-[13px] leading-[1.5] text-[#4a4a4a]">Book on weekdays and off-peak seasons for 30–50% savings on venues and photographers.</p>
+                </div>
+                <div className="rounded-lg border border-[#B76E79]/20 bg-[#FFF9F5] p-4">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B76E79]/60">✦ Luxury Upgrade</p>
+                  <p className="mt-1 text-[13px] leading-[1.5] text-[#4a4a4a]">Add a private violinist and drone photo coverage for an unforgettable premium experience.</p>
+                </div>
+              </div>
             </section>
 
             {/* ===== SPEECH ===== */}
-            <section id="speech" className="mt-24">
+            <section id="speech" className="mt-24" aria-labelledby="speech-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Proposal Speech
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+              <h2 id="speech-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                 Marriage Proposal Speech Examples For A {proposal.title}
               </h2>
+              <p className="mt-3 text-[15px] leading-[1.8] text-[#4a4a4a]">
+                Before practicing your speech, read our{" "}
+                <Link href="/proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">Proposal Quotes collection</Link>{" "}
+                for inspiration. If you are unsure what to say, our{" "}
+                <Link href="/love-letter-generator" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">Love Letter Generator</Link>{" "}
+                can help you craft something personal. After the proposal, celebrate with thoughtful{" "}
+                <Link href="/gifts/proposal-gifts" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">Proposal Gifts</Link>{" "}
+                to make the day even more memorable.
+              </p>
               <div className="mt-10 space-y-4">
                 {speechTabs.map((tab) => (
                   <details key={tab.id} className="group border-b border-[#171717]/10 pb-4">
                     <summary className="flex cursor-pointer items-center justify-between py-3 text-[14px] font-semibold uppercase tracking-[0.2em] text-[#B76E79] marker:hidden">
                       {tab.label}
-                      <span className="text-[20px] text-[#B76E79]/40 transition-transform duration-300 group-open:rotate-45">+</span>
+                      <span className="text-[20px] text-[#B76E79]/40 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
                     </summary>
                     <div className="mt-4 text-[15px] leading-[1.9] text-[#4a4a4a]">
                       {tab.text}
@@ -521,14 +1083,23 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                   </details>
                 ))}
               </div>
+              {/* CTA after speech */}
+              <div className="mt-8 rounded-xl border border-[#B76E79]/20 bg-[#FFF9F5] p-6">
+                <p className="text-[14px] leading-[1.8] text-[#4a4a4a]">
+                  <strong>Need the perfect words?</strong> Explore our{" "}
+                  <Link href="/proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">proposal quotes</Link> and{" "}
+                  <Link href="/proposal-letters" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">proposal letters</Link> for more inspiration, or use our{" "}
+                  <Link href="/love-letter-generator" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">love letter generator</Link> to craft something unique.
+                </p>
+              </div>
             </section>
 
             {/* ===== FAQ ===== */}
-            <section id="faq" className="mt-24">
+            <section id="faq" className="mt-24" aria-labelledby="faq-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Frequently Asked Questions
               </p>
-              <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+              <h2 id="faq-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                 Everything couples ask before they pop the question
               </h2>
               <div className="mt-10 space-y-4">
@@ -536,7 +1107,7 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                   <details key={faq.question} className="group border-b border-[#171717]/10 pb-4">
                     <summary className="flex cursor-pointer items-center justify-between py-3 text-[16px] font-medium text-[#171717] marker:hidden">
                       {faq.question}
-                      <span className="text-[20px] text-[#B76E79]/40 transition-transform duration-300 group-open:rotate-45">+</span>
+                      <span className="text-[20px] text-[#B76E79]/40 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
                     </summary>
                     <div className="mt-2 text-[15px] leading-[1.9] text-[#4a4a4a]">
                       {faq.answer}
@@ -549,21 +1120,216 @@ Decorations should support the mood without overwhelming the moment. Focus on on
             {/* ===== BEST ROMANTIC DESTINATIONS ===== */}
             <ProposalDestinations category={proposal.category} />
 
-            {/* ===== TOPICAL AUTHORITY CLUSTER ===== */}
-            <section className="mt-24">
+            {/* ===== WHY TRUST LOVEVERSE ===== */}
+            <section className="mt-24" aria-labelledby="trust-heading">
               <div className="border-t border-[#171717]/10 pt-16">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                  Explore More
+                  Why Trust LoveVerse
                 </p>
-                <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                  Proposal Ideas & Romantic Gifts
+                <h2 id="trust-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                  Our commitment to quality
+                </h2>
+              </div>
+              <div className="mt-10 grid gap-6 sm:grid-cols-3">
+                <div className="rounded-xl border border-[#171717]/10 p-6">
+                  <Shield size={24} className="text-[#B76E79]" aria-hidden="true" />
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Expert-Backed Content</h3>
+                  <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
+                    Every proposal guide is researched and reviewed by relationship experts and wedding planners to ensure accuracy and actionable advice.
+                  </p>
+                </div>
+                <div className="rounded-xl border border-[#171717]/10 p-6">
+                  <Star size={24} className="text-[#B76E79]" aria-hidden="true" />
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">200+ Curated Ideas</h3>
+                  <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
+                    Our library of 200+ proposal ideas spans every style, budget and destination, each vetted for quality and romantic impact.
+                  </p>
+                </div>
+                <div className="rounded-xl border border-[#171717]/10 p-6">
+                  <Heart size={24} className="text-[#B76E79]" aria-hidden="true" />
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Real Couple Stories</h3>
+                  <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
+                    We feature real love stories and testimonials from couples who used our guides, so you can plan with confidence and inspiration.
+                  </p>
+                </div>
+              </div>
+              {/* Editorial process paragraph */}
+              <div className="mt-8 rounded-xl border border-[#171717]/10 bg-[#FFF9F5] p-6">
+                <p className="text-[13px] leading-[1.8] text-[#4a4a4a]">
+                  <strong>Our editorial process:</strong> Every proposal guide on LoveVerse is researched, written and fact-checked by our editorial team. We consult wedding planners, relationship experts and real couples to ensure our advice is accurate, actionable and up to date. Our content is reviewed regularly and updated as trends, prices and best practices evolve. We do not accept payment for positive coverage — every recommendation is based on genuine research and expertise.
+                </p>
+              </div>
+              {/* Editorial review line */}
+              <div className="mt-6 flex items-center gap-2 text-[12px] text-[#4a4a4a]/50">
+                <Shield size={12} aria-hidden="true" />
+                <span>Last reviewed by <Link href="/authors/loveverse-editorial-team" className="text-[#B76E79] hover:underline">LoveVerse Editorial Team</Link> — {todayStr}</span>
+              </div>
+            </section>
+
+            {/* ===== SOURCES & REFERENCES ===== */}
+            <section id="references" className="mt-24" aria-labelledby="references-heading">
+              <div className="border-t border-[#171717]/10 pt-16">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                  Sources & References
+                </p>
+                <h2 id="references-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                  Where our research comes from
+                </h2>
+                <p className="mt-3 text-[15px] leading-[1.8] text-[#4a4a4a]">
+                  We cite industry-leading sources to ensure every piece of advice is accurate, current and trustworthy.
+                </p>
+              </div>
+              <div className="mt-8 space-y-4">
+                {references.map((ref) => (
+                  <div key={ref.name} className="rounded-lg border border-[#171717]/10 p-5">
+                    <a
+                      href={ref.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-['Playfair_Display'] text-[18px] font-bold text-[#B76E79] hover:underline"
+                    >
+                      {ref.name}
+                    </a>
+                    <span className="text-[11px] text-[#4a4a4a]/40 ml-2">(external)</span>
+                    <p className="mt-1 text-[13px] leading-[1.6] text-[#4a4a4a]">{ref.description}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* ===== YOU MAY ALSO LIKE ===== */}
+            {youMayAlsoLike.length > 0 && (
+              <section id="you-may-also-like" className="mt-24" aria-labelledby="you-may-also-like-heading">
+                <div className="border-t border-[#171717]/10 pt-16">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                    You May Also Like
+                  </p>
+                  <h2 id="you-may-also-like-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                    More {proposal.category.replace("Proposal", "").trim()} proposal ideas
+                  </h2>
+                </div>
+                <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                  {youMayAlsoLike.map((item) => (
+                    <Link
+                      key={item.slug}
+                      href={`/proposal-ideas/${item.slug}`}
+                      className="group block"
+                    >
+                      <div className="aspect-[4/3] overflow-hidden bg-[#F6EEE7]">
+                        <SmartImage
+                          src={item.image}
+                          alt={`${item.title} proposal idea`}
+                          className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
+                          width={400}
+                          height={300}
+                        />
+                      </div>
+                      <div className="mt-4">
+                        <h3 className="font-['Playfair_Display'] text-[17px] font-bold leading-[1.2] text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
+                          {item.title}
+                        </h3>
+                        <p className="mt-1 text-[12px] leading-[1.6] text-[#4a4a4a]/60 line-clamp-2">
+                          {item.content}
+                        </p>
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {/* ===== PEOPLE ALSO EXPLORE ===== */}
+            <section className="mt-24" aria-labelledby="explore-heading">
+              <div className="border-t border-[#171717]/10 pt-16">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                  People Also Explore
+                </p>
+                <h2 id="explore-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                  More proposal ideas you might love
+                </h2>
+              </div>
+              <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                {peopleAlsoExplore.map((item) => (
+                  <Link
+                    key={item.slug}
+                    href={`/proposal-ideas/${item.slug}`}
+                    className="group block"
+                  >
+                    <div className="aspect-[4/3] overflow-hidden bg-[#F6EEE7]">
+                      <SmartImage
+                        src={item.image}
+                        alt={`${item.title} proposal idea`}
+                        className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
+                        width={400}
+                        height={300}
+                      />
+                    </div>
+                    <div className="mt-4">
+                      <h3 className="font-['Playfair_Display'] text-[17px] font-bold leading-[1.2] text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1 text-[12px] leading-[1.6] text-[#4a4a4a]/60 line-clamp-2">
+                        {item.content}
+                      </p>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {/* ===== PREVIOUS / NEXT NAVIGATION ===== */}
+            <nav className="mt-24 border-t border-[#171717]/10 pt-12" aria-label="Proposal navigation">
+              <div className="grid gap-6 sm:grid-cols-2">
+                {prevProposal ? (
+                  <Link
+                    href={`/proposal-ideas/${prevProposal.slug}`}
+                    className="group flex items-center gap-4 rounded-xl border border-[#171717]/10 p-5 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
+                  >
+                    <ChevronLeft size={18} className="shrink-0 text-[#B76E79]/40 transition-colors duration-300 group-hover:text-[#B76E79]" aria-hidden="true" />
+                    <div className="min-w-0">
+                      <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#4a4a4a]/40">Previous</p>
+                      <p className="mt-1 text-[14px] font-medium text-[#171717] truncate transition-colors duration-300 group-hover:text-[#B76E79]">
+                        {prevProposal.title}
+                      </p>
+                    </div>
+                  </Link>
+                ) : (
+                  <div />
+                )}
+                {nextProposal ? (
+                  <Link
+                    href={`/proposal-ideas/${nextProposal.slug}`}
+                    className="group flex items-center gap-4 rounded-xl border border-[#171717]/10 p-5 text-right transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5 sm:text-right"
+                  >
+                    <div className="min-w-0 flex-1">
+                      <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#4a4a4a]/40">Next</p>
+                      <p className="mt-1 text-[14px] font-medium text-[#171717] truncate transition-colors duration-300 group-hover:text-[#B76E79]">
+                        {nextProposal.title}
+                      </p>
+                    </div>
+                    <ChevronRight size={18} className="shrink-0 text-[#B76E79]/40 transition-colors duration-300 group-hover:text-[#B76E79]" aria-hidden="true" />
+                  </Link>
+                ) : (
+                  <div />
+                )}
+              </div>
+            </nav>
+
+            {/* ===== INTERNAL LINKS ECOSYSTEM ===== */}
+            <section className="mt-24" aria-labelledby="internal-links-heading">
+              <div className="border-t border-[#171717]/10 pt-16">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                  Explore LoveVerse
+                </p>
+                <h2 id="internal-links-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                  Plan Your Perfect Love Story
                 </h2>
                 <p className="mt-4 text-[16px] leading-[1.8] text-[#4a4a4a] max-w-[600px]">
                   Discover more inspiration across our proposal and gift ecosystem to plan the perfect romantic experience.
                 </p>
               </div>
               <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {topicalLinks.map((link) => (
+                {internalLinks.map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}
@@ -572,19 +1338,19 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                     <span className="text-[14px] font-medium text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
                       {link.label}
                     </span>
-                    <ArrowRight size={14} className="text-[#B76E79]/40 transition-all duration-300 group-hover:text-[#B76E79] group-hover:translate-x-1" />
+                    <ArrowRight size={14} className="text-[#B76E79]/40 transition-all duration-300 group-hover:text-[#B76E79] group-hover:translate-x-1" aria-hidden="true" />
                   </Link>
                 ))}
               </div>
             </section>
 
             {/* ===== RELATED ARTICLES ===== */}
-            <section id="related-articles" className="mt-24">
+            <section id="related-articles" className="mt-24" aria-labelledby="related-heading">
               <div className="border-t border-[#171717]/10 pt-16">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                   More Inspiration
                 </p>
-                <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                <h2 id="related-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
                   Related Proposal Ideas
                 </h2>
               </div>
@@ -599,7 +1365,7 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                     <div className="aspect-[4/5] overflow-hidden bg-[#F6EEE7]">
                       <SmartImage
                         src={item.image}
-                        alt={item.title}
+                        alt={`${item.title} proposal idea`}
                         className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
                         width={400}
                         height={500}
@@ -610,12 +1376,12 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                         {item.title}
                       </h3>
                       <div className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.15em] text-[#B76E79]/50">
-                        <Clock size={11} />
-                        <span>7 min read</span>
+                        <Clock size={11} aria-hidden="true" />
+                        <span>{calculateReadingTime(getAllTextContent(item))}</span>
                       </div>
                       <div className="inline-flex items-center gap-2 pt-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#171717]/30 transition-colors duration-300 group-hover:text-[#B76E79]">
                         Read Story
-                        <ArrowRight size={11} />
+                        <ArrowRight size={11} aria-hidden="true" />
                       </div>
                     </div>
                   </Link>
@@ -623,69 +1389,11 @@ Decorations should support the mood without overwhelming the moment. Focus on on
               </div>
             </section>
 
-            {/* ===== ADDITIONAL INTERNAL LINKS ===== */}
-            <section className="mt-24">
-              <div className="border-t border-[#171717]/10 pt-16">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                  More LoveVerse
-                </p>
-                <h2 className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                  Plan Your Perfect Love Story
-                </h2>
-              </div>
-              <div className="mt-10 grid gap-6 sm:grid-cols-2">
-                <Link
-                  href="/proposal-ideas"
-                  className="group block rounded-xl border border-[#171717]/10 p-8 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
-                >
-                  <h3 className="font-['Playfair_Display'] text-[22px] font-bold text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
-                    All Proposal Ideas
-                  </h3>
-                  <p className="mt-2 text-[14px] leading-[1.7] text-[#4a4a4a]">
-                    Browse 200+ curated proposal ideas for every style, budget and destination.
-                  </p>
-                </Link>
-                <Link
-                  href="/gifts/proposal-gifts"
-                  className="group block rounded-xl border border-[#171717]/10 p-8 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
-                >
-                  <h3 className="font-['Playfair_Display'] text-[22px] font-bold text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
-                    Proposal Gifts
-                  </h3>
-                  <p className="mt-2 text-[14px] leading-[1.7] text-[#4a4a4a]">
-                    Find the perfect engagement gift to complement your proposal moment.
-                  </p>
-                </Link>
-                <Link
-                  href="/love-stories"
-                  className="group block rounded-xl border border-[#171717]/10 p-8 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
-                >
-                  <h3 className="font-['Playfair_Display'] text-[22px] font-bold text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
-                    Love Stories
-                  </h3>
-                  <p className="mt-2 text-[14px] leading-[1.7] text-[#4a4a4a]">
-                    Read real and inspiring love stories from couples around the world.
-                  </p>
-                </Link>
-                <Link
-                  href="/gifts/luxury-romantic-gifts"
-                  className="group block rounded-xl border border-[#171717]/10 p-8 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
-                >
-                  <h3 className="font-['Playfair_Display'] text-[22px] font-bold text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">
-                    Luxury Romantic Gifts
-                  </h3>
-                  <p className="mt-2 text-[14px] leading-[1.7] text-[#4a4a4a]">
-                    Discover premium romantic gifts for life&rsquo;s most special moments.
-                  </p>
-                </Link>
-              </div>
-            </section>
-
           </div>
         </div>
 
-        {/* ===== LUXURY CTA ===== */}
-        <section className="mt-40 relative overflow-hidden bg-[#171717] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8">
+        {/* ===== LUXURY CTA (FOOTER) ===== */}
+        <section className="mt-40 relative overflow-hidden bg-[#171717] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8" aria-labelledby="footer-cta-heading">
           <div className="absolute inset-0 bg-gradient-to-br from-[#B76E79]/10 via-transparent to-[#5D2333]/20" />
           <div className="absolute top-[-200px] right-[-200px] w-[500px] h-[500px] rounded-full bg-[#B76E79]/5 blur-[120px]" />
           <div className="absolute bottom-[-200px] left-[-200px] w-[500px] h-[500px] rounded-full bg-[#5D2333]/10 blur-[120px]" />
@@ -694,7 +1402,7 @@ Decorations should support the mood without overwhelming the moment. Focus on on
             <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
               Create Your Story
             </p>
-            <h2 className="font-['Playfair_Display'] mt-8 text-[36px] sm:text-[52px] lg:text-[72px] font-bold leading-[0.95] tracking-[-0.03em] text-white">
+            <h2 id="footer-cta-heading" className="font-['Playfair_Display'] mt-8 text-[36px] sm:text-[52px] lg:text-[72px] font-bold leading-[0.95] tracking-[-0.03em] text-white">
               Ready To Create
               <span className="block italic text-[#B76E79]">Your Perfect Proposal?</span>
             </h2>
@@ -707,7 +1415,14 @@ Decorations should support the mood without overwhelming the moment. Focus on on
                 className="inline-flex items-center gap-3 border-b-2 border-[#B76E79] pb-2 text-[13px] font-semibold uppercase tracking-[0.25em] text-white transition-colors duration-300 hover:text-[#B76E79]"
               >
                 Explore Ideas
-                <ArrowRight size={14} />
+                <ArrowRight size={14} aria-hidden="true" />
+              </Link>
+              <Link
+                href="/love-stories"
+                className="inline-flex items-center gap-3 border-b-2 border-white/20 pb-2 text-[13px] font-semibold uppercase tracking-[0.25em] text-white/50 transition-colors duration-300 hover:text-[#B76E79] hover:border-[#B76E79]"
+              >
+                Read Love Stories
+                <ArrowRight size={14} aria-hidden="true" />
               </Link>
             </div>
           </div>

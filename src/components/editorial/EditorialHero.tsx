@@ -3,8 +3,10 @@
 import { SmartImage } from "@/components/ui/SmartImage";
 import { Clock3 } from "lucide-react";
 
+import type { LoveStory } from "@/types/loveStories";
+
 interface EditorialHeroProps {
-  story: any;
+  story: LoveStory;
 }
 
 export default function EditorialHero({ story }: EditorialHeroProps) {

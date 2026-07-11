@@ -2,37 +2,75 @@ import type { Metadata } from "next";
 import ProposalIdeasPage from "@/components/proposal/ProposalIdeasPage";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
+
   title:
-    "200+ Romantic Proposal Ideas (2026) | Beach, Rooftop, Luxury & Unique Engagement Ideas | LoveVerse",
+    "200+ Romantic Proposal Ideas (2026) | Best Marriage Proposal, Engagement & Surprise Proposal Ideas | LoveVerse",
 
   description:
-    "Discover 200+ romantic proposal ideas including beach proposals, rooftop proposals, luxury engagement ideas, surprise proposals, proposal speeches, proposal planning tips and unforgettable ways to pop the question.",
+    "Discover 200+ romantic proposal ideas for every couple. Explore beach proposals, rooftop proposals, luxury engagement ideas, surprise proposals, proposal speeches, proposal planning tips, ring ideas, indoor and outdoor proposal setups, and unforgettable ways to propose in 2026.",
 
   keywords: [
     "proposal ideas",
     "romantic proposal ideas",
     "marriage proposal ideas",
-    "engagement ideas",
-    "proposal inspiration",
+    "engagement proposal ideas",
+    "proposal ideas for girlfriend",
+    "proposal ideas for boyfriend",
+    "proposal ideas for wife",
+    "proposal ideas for husband",
     "proposal planning",
+    "proposal speech",
     "proposal speech ideas",
+    "proposal decoration ideas",
+    "proposal setup ideas",
+    "proposal ring ideas",
     "beach proposal ideas",
     "rooftop proposal ideas",
     "luxury proposal ideas",
     "surprise proposal ideas",
-    "proposal setup ideas",
-    "proposal decoration ideas",
+    "creative proposal ideas",
+    "cute proposal ideas",
+    "simple proposal ideas",
+    "unique proposal ideas",
     "outdoor proposal ideas",
     "indoor proposal ideas",
-    "unique proposal ideas",
-    "creative proposal ideas",
-    "proposal ideas for girlfriend",
-    "engagement proposal ideas",
-    "best proposal ideas 2026",
+    "destination proposal ideas",
+    "proposal inspiration",
+    "engagement ideas",
+    "how to propose",
+    "best proposal ideas",
+    "proposal ideas 2026",
   ],
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+    },
+  ],
+
+  creator: "LoveVerse",
+
+  publisher: "LoveVerse",
+
+  applicationName: "LoveVerse",
+
+  category: "Relationship Advice",
 
   alternates: {
     canonical: "https://myloveverse.com/proposal-ideas",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+      "max-snippet": -1,
+    },
   },
 
   openGraph: {
@@ -40,38 +78,42 @@ export const metadata: Metadata = {
       "200+ Romantic Proposal Ideas (2026) | LoveVerse",
 
     description:
-      "Explore beach, rooftop, luxury, surprise and unique proposal ideas with planning guides, speeches and engagement inspiration.",
+      "Explore romantic proposal ideas, luxury engagement setups, beach proposals, rooftop proposals, surprise proposal plans, speeches, decorations, and creative ways to pop the question.",
 
     url: "https://myloveverse.com/proposal-ideas",
 
-    type: "website",
-
     siteName: "LoveVerse",
+
+    locale: "en_US",
+
+    type: "website",
 
     images: [
       {
-        url: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1200&auto=format&fit=crop",
+        url: "/og/proposal-ideas.jpg",
         width: 1200,
         height: 630,
-        alt: "Romantic Proposal Ideas",
+        alt: "200+ Romantic Proposal Ideas | LoveVerse",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
+
     title:
       "200+ Romantic Proposal Ideas (2026) | LoveVerse",
 
     description:
-      "Explore romantic proposal ideas, luxury setups, beach proposals and engagement inspiration.",
+      "Discover unforgettable proposal ideas, luxury engagement setups, speeches, decorations, and creative ways to propose.",
 
-    images: ["https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1200&auto=format&fit=crop"],
+    images: [
+      "/og/proposal-ideas.jpg",
+    ],
   },
 
-  robots: {
-    index: true,
-    follow: true,
+  other: {
+    "theme-color": "#ec4899",
   },
 };
 

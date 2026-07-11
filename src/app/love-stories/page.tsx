@@ -1,3 +1,6 @@
+import type { Metadata } from "next";
+import type { LoveStory, FAQItem } from "@/types/loveStories";
+
 import { realLoveStories } from "./data/realLoveStories";
 import { heartbreakStories } from "./data/heartbreakStories";
 import { emotionalStories } from "./data/emotionalStories";
@@ -16,14 +19,39 @@ import LoveVerseCollections from "@/components/editorial/LoveVerseCollections";
 import MinimalRelatedArticles from "@/components/editorial/MinimalRelatedArticles";
 import LoveVersePhilosophy from "@/components/editorial/LoveVersePhilosophy";
 import LuxuryCTA from "@/components/editorial/LuxuryCTA";
+import BreadcrumbNav from "@/components/editorial/BreadcrumbNav";
+import EditorialIntroduction from "@/components/editorial/EditorialIntroduction";
+import FAQSection from "@/components/editorial/FAQSection";
+import TrustSignals from "@/components/editorial/TrustSignals";
+import InternalLinksHub from "@/components/editorial/InternalLinksHub";
 
-export const metadata = {
+import {
+  getFeaturedStory,
+  getEditorsPicks,
+  getPopularStories,
+  buildCanonicalUrl,
+} from "@/lib/story-utils";
+
+/* ------------------------------------------------------------------ */
+/*  TYPED METADATA                                                     */
+/* ------------------------------------------------------------------ */
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://myloveverse.com"),
   title:
     "Real Love Stories, Romantic Stories & Emotional Love Journeys | LoveVerse",
-
   description:
     "Discover real love stories, soulmate journeys, romantic memories, proposal stories, heartbreak experiences and emotional love stories from around the world.",
-
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+  ],
+  category: "Love Stories",
   keywords: [
     "real love stories",
     "romantic love stories",
@@ -36,48 +64,57 @@ export const metadata = {
     "love stories",
     "LoveVerse",
   ],
-
   alternates: {
-    canonical: "https://myloveverse.com/love-stories",
+    canonical: buildCanonicalUrl("/love-stories"),
   },
-
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
-
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
   openGraph: {
     title:
       "Real Love Stories, Romantic Stories & Emotional Love Journeys",
-
     description:
-      "Explore unforgettable love stories, soulmate connections and emotional romantic journeys.",
-
-    url: "https://myloveverse.com/love-stories",
-
+      "Explore unforgettable love stories, soulmate connections and emotional romantic journeys from around the world.",
+    url: buildCanonicalUrl("/love-stories"),
     siteName: "LoveVerse",
-
     type: "website",
+    locale: "en_US",
+    images: [
+      {
+        url: "/og/loveverse-og.jpg",
+        width: 1200,
+        height: 630,
+        alt: "LoveVerse Love Stories Collection - Real Romantic Journeys",
+      },
+    ],
   },
-
   twitter: {
     card: "summary_large_image",
-
     title:
       "Real Love Stories, Romantic Stories & Emotional Love Journeys",
-
     description:
-      "Discover emotional and romantic stories from around the world.",
+      "Discover emotional and romantic stories from around the world on LoveVerse.",
+    images: ["/og/loveverse-og.jpg"],
   },
 };
 
-/*
- -----------------------------------------
- ALL STORIES
- -----------------------------------------
-*/
+/* ------------------------------------------------------------------ */
+/*  ALL STORIES                                                        */
+/* ------------------------------------------------------------------ */
 
-const loveStories = [
+const allStories: LoveStory[] = [
   ...realLoveStories,
   ...heartbreakStories,
   ...emotionalStories,
@@ -89,71 +126,242 @@ const loveStories = [
 ];
 
 // Featured story (first one with featured: true)
-const featuredStory = loveStories.find((s) => s.featured) || loveStories[0];
+const featuredStory: LoveStory = getFeaturedStory(allStories);
 
-// Editors picks: 3 mixed from romantic + soulmate stories
-const editorsPicks = [...romanticLoveStories, ...soulmateStories]
-  .sort(() => 0.5 - Math.random())
-  .slice(0, 3);
+// Editor's picks: deterministic selection from romantic + soulmate stories
+const editorsPicks: LoveStory[] = getEditorsPicks(
+  romanticLoveStories,
+  soulmateStories
+);
 
-// Popular stories: 4 most viewed
-const popularStories = [...loveStories]
-  .sort((a, b) => {
-    const aViews = parseInt(String(a.views).replace(/[^0-9]/g, "")) || 0;
-    const bViews = parseInt(String(b.views).replace(/[^0-9]/g, "")) || 0;
-    return bViews - aViews;
-  })
-  .slice(0, 4);
+// Popular stories: top 4 by view count
+const popularStories: LoveStory[] = getPopularStories(allStories, 4);
 
-export default function LoveStoriesPage() {
-  const collectionSchema = {
+/* ------------------------------------------------------------------ */
+/*  FAQ DATA                                                           */
+/* ------------------------------------------------------------------ */
+
+const faqItems: FAQItem[] = [
+  {
+    question: "What types of love stories can I find on LoveVerse?",
+    answer:
+      "LoveVerse features eight categories of love stories: Real Love Stories, Romantic Love Stories, Emotional Love Stories, Soulmate Stories, Proposal Stories, College Love Stories, Long Distance Love Stories, and Heartbreak Stories. Each category offers unique perspectives on love, relationships, and human connection.",
+  },
+  {
+    question: "Are the love stories on LoveVerse real?",
+    answer:
+      "Yes. Every story published on LoveVerse is a genuine submission from a real person. Our editorial team reviews each story for authenticity and emotional truth. We do not publish AI-generated content or fabricated narratives.",
+  },
+  {
+    question: "Can I submit my own love story to LoveVerse?",
+    answer:
+      "Absolutely! We welcome love story submissions from readers around the world. You can share your story through our Share Your Story page. Our editorial team will review your submission and work with you to publish it if it meets our guidelines.",
+  },
+  {
+    question: "How are stories selected for Editor's Picks?",
+    answer:
+      "Editor's Picks are selected based on a combination of factors including emotional impact, narrative quality, reader engagement, and editorial review. We aim to highlight stories that represent the best of what LoveVerse offers — authentic, moving, and universally relatable love narratives.",
+  },
+  {
+    question: "How often are new stories added?",
+    answer:
+      "We add new stories regularly as submissions are reviewed and approved by our editorial team. The Most Read This Month section is updated dynamically based on reader engagement, ensuring you always have access to fresh, popular content.",
+  },
+];
+
+/* ------------------------------------------------------------------ */
+/*  JSON-LD STRUCTURED DATA                                            */
+/* ------------------------------------------------------------------ */
+
+const jsonLd = {
+  collectionPage: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Love Stories",
+    name: "Love Stories Collection",
     description:
-      "Collection of real love stories, romantic stories, soulmate journeys and emotional memories.",
-    url: "https://myloveverse.com/love-stories",
-  };
+      "Collection of real love stories, romantic stories, soulmate journeys and emotional memories from around the world.",
+    url: buildCanonicalUrl("/love-stories"),
+    isPartOf: {
+      "@type": "WebSite",
+      name: "LoveVerse",
+      url: "https://myloveverse.com",
+    },
+  },
+  webPage: {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: "Real Love Stories, Romantic Stories & Emotional Love Journeys | LoveVerse",
+    description:
+      "Discover real love stories, soulmate journeys, romantic memories, proposal stories, heartbreak experiences and emotional love stories from around the world.",
+    url: buildCanonicalUrl("/love-stories"),
+    publisher: {
+      "@type": "Organization",
+      name: "LoveVerse",
+      url: "https://myloveverse.com",
+    },
+    about: {
+      "@type": "Thing",
+      name: "Love Stories",
+    },
+  },
+  breadcrumbList: {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Love Stories", item: "https://myloveverse.com/love-stories" },
+    ],
+  },
+  organization: {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "LoveVerse",
+    url: "https://myloveverse.com",
+    logo: "https://myloveverse.com/logo.png",
+    description:
+      "Discover real love stories, romantic stories, soulmate journeys and emotional memories.",
+    sameAs: ["https://instagram.com/myloveverseofficial"],
+  },
+  itemList: {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Popular Love Stories",
+    description: "Most read love stories this month on LoveVerse",
+    url: buildCanonicalUrl("/love-stories"),
+    numberOfItems: popularStories.length,
+    itemListElement: popularStories.map((story, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: story.title,
+      url: `https://myloveverse.com/love-stories/${story.slug}`,
+    })),
+  },
+  webSite: {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "LoveVerse",
+    url: "https://myloveverse.com",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: "https://myloveverse.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string",
+    },
+  },
+  faqPage: {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  },
+};
 
+/* ------------------------------------------------------------------ */
+/*  PAGE                                                               */
+/* ------------------------------------------------------------------ */
+
+export default function LoveStoriesPage() {
   return (
-    <main className="bg-[#FFFDF9]">
+    <>
+      {/* JSON-LD STRUCTURED DATA */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(collectionSchema),
+          __html: JSON.stringify(jsonLd.collectionPage),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd.webPage),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd.breadcrumbList),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd.organization),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd.itemList),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd.webSite),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd.faqPage),
         }}
       />
 
-      {/* 1. HERO - Full screen with background image */}
-      <EditorialHomeHero />
+      <main className="bg-[#FFFDF9]" role="main" aria-label="Love Stories Collection">
+        {/* BREADCRUMB NAVIGATION */}
+        <BreadcrumbNav
+          items={[
+            { name: "Love Stories" },
+          ]}
+        />
 
-      {/* 2. FEATURED STORY - Editor's Pick with grid layout */}
-      <FeaturedStory story={featuredStory} />
+        {/* 1. HERO - Full screen with background image */}
+        <EditorialHomeHero />
 
-      {/* 3. STORY CATEGORIES - Explore By Emotion */}
-      <StoryCategories />
+        {/* 2. FEATURED STORY - Editor's Pick with grid layout */}
+        <FeaturedStory story={featuredStory} />
 
-      {/* 4. EDITOR'S PICKS - 3 best stories, minimal layout */}
-      <EditorsPicks stories={editorsPicks} />
+        {/* 3. STORY CATEGORIES - Explore By Emotion */}
+        <StoryCategories />
 
-      {/* 5. ROMANTIC DESTINATIONS - Image backgrounds, no cards */}
-      <RomanticDestinations />
+        {/* 4. EDITOR'S PICKS - 3 best stories, minimal layout */}
+        <EditorsPicks stories={editorsPicks} />
 
-      {/* 6. LOVEVERSE COLLECTIONS - Editorial list layout */}
-      <LoveVerseCollections />
+        {/* 5. EDITORIAL INTRODUCTION - Rich content section */}
+        <EditorialIntroduction />
 
-      {/* 7. POPULAR STORIES - 4 most read this month */}
-      <MinimalRelatedArticles
-        articles={popularStories as any}
-        title="Most Read This Month"
-      />
+        {/* 6. ROMANTIC DESTINATIONS - Image backgrounds, no cards */}
+        <RomanticDestinations />
 
-      {/* 8. LOVEVERSE PHILOSOPHY - Manifesto section */}
-      <LoveVersePhilosophy />
+        {/* 7. LOVEVERSE COLLECTIONS - Editorial list layout */}
+        <LoveVerseCollections />
 
-      {/* 9. LUXURY CTA - Dark background */}
-      <LuxuryCTA />
+        {/* 8. POPULAR STORIES - 4 most read this month */}
+        <MinimalRelatedArticles
+          articles={popularStories}
+          title="Most Read This Month"
+        />
 
-    </main>
+        {/* 9. TRUST SIGNALS - Editorial Process, Fact Checking, Why Trust */}
+        <TrustSignals />
+
+        {/* 10. FAQ SECTION */}
+        <FAQSection items={faqItems} />
+
+        {/* 11. INTERNAL LINKS HUB */}
+        <InternalLinksHub />
+
+        {/* 12. LOVEVERSE PHILOSOPHY - Manifesto section */}
+        <LoveVersePhilosophy />
+
+        {/* 13. LUXURY CTA - Dark background */}
+        <LuxuryCTA />
+      </main>
+    </>
   );
 }

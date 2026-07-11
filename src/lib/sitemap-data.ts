@@ -29,6 +29,7 @@ import { realLoveStories } from "@/app/love-stories/data/realLoveStories";
 import { heartbreakStories } from "@/app/love-stories/data/heartbreakStories";
 import { emotionalStories } from "@/app/love-stories/data/emotionalStories";
 import { romanticLoveStories } from "@/app/love-stories/data/romanticLoveStories";
+import { proposalStories } from "@/app/love-stories/data/proposalStories";
 import { soulmateStories } from "@/app/love-stories/data/soulmateStories";
 import { collegeLoveStories } from "@/app/love-stories/data/collegeLoveStories";
 import { longDistanceStories } from "@/app/love-stories/data/longDistanceStories";
@@ -72,8 +73,17 @@ export const quoteCollectionPages = [
 
 const proposalSlugs = proposalIdeas.map((p) => `/proposal-ideas/${p.slug}`);
 
+const proposalCategoryPages = [
+  "/proposal-ideas/beach-proposals",
+  "/proposal-ideas/adventure-proposals",
+  "/proposal-ideas/destination-proposals",
+  "/proposal-ideas/romantic-proposals",
+  "/proposal-ideas/surprise-proposals",
+];
+
 export const proposalPages = [
   "/proposal-ideas",
+  ...proposalCategoryPages,
   ...proposalSlugs,
 ];
 
@@ -84,6 +94,7 @@ const allStories = [
   ...heartbreakStories,
   ...emotionalStories,
   ...romanticLoveStories,
+  ...proposalStories,
   ...soulmateStories,
   ...collegeLoveStories,
   ...longDistanceStories,
