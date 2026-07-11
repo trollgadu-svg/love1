@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
   AlertTriangle,
@@ -24,11 +23,11 @@ import type {
   HighlightBox,
   Quote,
   Reference,
-  Section,
   Table,
   WarningBox,
 } from "@/modules/relationship/types";
 import { inlineMarkdownToHtml, slugify } from "@/modules/relationship/utils";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 type RichRecord = Record<string, unknown>;
 type RichSection = RichRecord & {
@@ -615,14 +614,15 @@ function ImagePanel({ image }: { image: ArticleImage }) {
   return (
     <figure className="overflow-hidden rounded-xl border border-white/10 bg-slate-900/50">
       <div className="relative aspect-[16/9] w-full">
-        <Image
+        <SmartImage
           src={image.src}
           alt={image.alt || image.caption || ""}
           fill
+          variant="gallery"
           sizes="(min-width: 1280px) 800px, (min-width: 768px) 90vw, 100vw"
           className="object-cover"
           loading="lazy"
-          data-lightbox-src={image.src}
+          dataLightboxSrc={image.src}
         />
       </div>
       {image.caption && (
@@ -638,18 +638,22 @@ function TablePanel({ table }: { table: Table }) {
   if (!table.headers?.length || !table.rows?.length) return null;
 
   return (
-    <figure className="overflow-hidden rounded-xl border border-white/10 bg-slate-950/40">
+    <figure className="overflow-hidden rounded-xl border border-white/12 bg-slate-950/70 shadow-[0_24px_80px_rgba(0,0,0,0.22)] ring-1 ring-white/[0.035]">
       {table.caption && (
-        <figcaption className="border-b border-white/10 px-5 py-4 text-left text-sm font-semibold text-slate-200">
-          {table.caption}
+        <figcaption className="border-b border-white/10 bg-white/[0.035] px-5 py-4 text-left">
+          <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-rose-100/75">Relationship Table</span>
+          <p className="mt-1 text-sm font-semibold leading-6 text-slate-100">{table.caption}</p>
         </figcaption>
       )}
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[640px] border-collapse text-left">
+        <table className="w-full min-w-[720px] border-separate border-spacing-0 text-left">
           <thead>
-            <tr className="bg-white/[0.06]">
+            <tr className="bg-gradient-to-r from-rose-300/[0.12] via-white/[0.06] to-purple-300/[0.1]">
               {table.headers.map((header, index) => (
-                <th key={`${header}-${index}`} className="border-b border-white/10 px-4 py-3 text-sm font-bold text-white">
+                <th
+                  key={`${header}-${index}`}
+                  className="border-b border-white/12 px-5 py-4 text-xs font-black uppercase tracking-[0.12em] text-white first:pl-6 last:pr-6"
+                >
                   {header}
                 </th>
               ))}
@@ -657,12 +661,15 @@ function TablePanel({ table }: { table: Table }) {
           </thead>
           <tbody>
             {table.rows.map((row, rowIndex) => (
-              <tr key={rowIndex} className="odd:bg-white/[0.025] hover:bg-white/[0.055] transition-colors">
+              <tr
+                key={rowIndex}
+                className="bg-white/[0.018] transition-colors odd:bg-white/[0.035] hover:bg-rose-100/[0.055]"
+              >
                 {row.map((cell, cellIndex) => (
                   <td
                     key={`${rowIndex}-${cellIndex}`}
-                    className={`border-b border-white/10 px-4 py-3 align-top text-sm leading-6 ${
-                      cellIndex === 0 ? "font-semibold text-white" : "text-slate-300"
+                    className={`border-b border-white/8 px-5 py-4 align-top text-sm leading-7 first:pl-6 last:pr-6 ${
+                      cellIndex === 0 ? "font-bold text-white" : "text-slate-300"
                     }`}
                     dangerouslySetInnerHTML={{ __html: inlineMarkup(cell) }}
                   />

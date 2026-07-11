@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -16,6 +15,7 @@ import {
 } from "lucide-react";
 import type { Article } from "@/modules/relationship/types";
 import { countWords, estimateReadingTime, formatDate, isoDate } from "@/modules/relationship/utils";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 interface LuxuryHeroProps {
   article: Article;
@@ -92,11 +92,12 @@ export function LuxuryHero({ article }: LuxuryHeroProps) {
         <motion.div className="relative" variants={item}>
           <div className="relative aspect-[4/3] overflow-hidden rounded-[1rem] border border-white/10 bg-slate-950 shadow-[0_24px_70px_rgba(244,63,94,0.12)] sm:min-h-[300px] sm:rounded-[1.45rem]">
             {article.featuredImage ? (
-              <Image
+              <SmartImage
                 src={article.featuredImage}
                 alt={article.title}
                 fill
                 priority
+                variant="hero"
                 sizes="(min-width: 1280px) 560px, (min-width: 768px) 90vw, 100vw"
                 className="object-cover"
               />

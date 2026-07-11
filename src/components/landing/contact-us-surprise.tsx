@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect, useRef, useCallback } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import {
@@ -49,6 +48,7 @@ import {
 } from "lucide-react";
 import { Playfair_Display, Cormorant_Garamond } from "next/font/google";
 import { FaInstagram } from "react-icons/fa";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 const playfair = Playfair_Display({ subsets: ["latin"] });
 const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"] });
@@ -225,10 +225,11 @@ function FloatingPagePreview() {
 
         {/* Hero image */}
         <div className="relative h-32 sm:h-40 overflow-hidden">
-          <Image
+          <SmartImage
             src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-tr-n-long-3093985-14839227_zbupij.webp"
             alt="Preview"
             fill
+            variant="thumbnail"
             sizes="400px"
             className="object-cover"
           />
@@ -316,10 +317,11 @@ function ShowcaseMockup({ title, type, image, gradient, features, index }: {
       {/* Page content */}
       <div className="relative rounded-b-[12px] overflow-hidden border border-white/5">
         <div className="relative h-48 sm:h-56 overflow-hidden">
-          <Image
+          <SmartImage
             src={image}
             alt={title}
             fill
+            variant="card"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className="object-cover group-hover:scale-105 transition-transform duration-[1200ms]"
           />
@@ -520,10 +522,11 @@ export default function ContactSurprisePage() {
          ════════════════════════════════════════════════════════════════════ */}
       <section ref={heroRef} className="relative min-h-screen flex items-center overflow-hidden">
         <motion.div style={{ opacity: heroOpacity, scale: heroScale }} className="absolute inset-0">
-          <Image
+          <SmartImage
             src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669176/resized_pexels-tr-n-long-3093985-14839227_zbupij.webp"
             alt="LoveVerse"
             fill
+            variant="hero"
             sizes="100vw"
             className="object-cover"
             priority
@@ -729,10 +732,11 @@ export default function ContactSurprisePage() {
             >
               {/* Mini page preview */}
               <div className="relative h-40 sm:h-48 overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022180/resized_micheal-johnson-654f45kX5_w-unsplash_kopyrg.webp"
                   alt="Love"
                   fill
+                  variant="card"
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover group-hover:scale-110 transition-transform duration-[1200ms]"
                 />
@@ -766,10 +770,11 @@ export default function ContactSurprisePage() {
               className="group relative rounded-[20px] sm:rounded-[28px] overflow-hidden bg-gradient-to-br from-white/[0.06] to-white/[0.02] border border-white/10 transition-all duration-500 hover:bg-white/[0.08] hover:border-amber-400/30 hover:shadow-2xl hover:shadow-amber-500/10"
             >
               <div className="relative h-40 sm:h-48 overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022181/resized_nainoa-shizuru-NcdG9mK3PBY-unsplash_l8l304.webp"
                   alt="Celebrations"
                   fill
+                  variant="card"
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover group-hover:scale-110 transition-transform duration-[1200ms]"
                 />
@@ -803,10 +808,11 @@ export default function ContactSurprisePage() {
               className="group relative rounded-[20px] sm:rounded-[28px] overflow-hidden bg-gradient-to-br from-white/[0.06] to-white/[0.02] border border-white/10 transition-all duration-500 hover:bg-white/[0.08] hover:border-emerald-400/30 hover:shadow-2xl hover:shadow-emerald-500/10"
             >
               <div className="relative h-40 sm:h-48 overflow-hidden">
-                <Image
+                <SmartImage
                   src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1783669177/resized_pexels-sanoop-gs-1063291133-20590813_cfue99.webp"
                   alt="Memories"
                   fill
+                  variant="card"
                   sizes="(max-width: 768px) 100vw, 33vw"
                   className="object-cover group-hover:scale-110 transition-transform duration-[1200ms]"
                 />

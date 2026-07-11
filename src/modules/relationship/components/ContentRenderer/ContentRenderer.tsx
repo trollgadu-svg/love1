@@ -1,4 +1,5 @@
 import React from "react";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { QuickAnswer } from "@/modules/relationship/types";
 import { ArticleSection } from "../ArticleSection/ArticleSection";
 
@@ -436,9 +437,11 @@ function ParagraphComponent({ html }: ParagraphBlock) {
 function ImageComponent({ src, alt, caption }: ImageBlock) {
   return (
     <figure className="my-8">
-      <img 
+      <SmartImage
         src={src} 
         alt={alt} 
+        variant="gallery"
+        sizes="(min-width: 1280px) 800px, (min-width: 768px) 90vw, 100vw"
         className="w-full rounded-xl border border-white/10"
         loading="lazy"
       />

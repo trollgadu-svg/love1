@@ -1,7 +1,7 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
 import { Bot, Check, Mail, Sparkles } from "lucide-react";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { PremiumArticleLayout } from "@/modules/relationship/layouts";
 import {
   ShareBar,
@@ -175,10 +175,11 @@ export default async function ArticlePage({ params }: Props) {
                 className="group block rounded-[1.2rem] border border-white/10 bg-white/[0.045] p-3 transition-all hover:-translate-y-1 hover:border-rose-200/30 hover:bg-white/[0.065]"
               >
                 <div className="relative mb-4 aspect-[16/10] rounded-2xl bg-slate-950">
-                  <Image
+                  <SmartImage
                     src={relatedArticle.featuredImage}
                     alt={relatedArticle.title}
                     fill
+                    variant="card"
                     sizes="(min-width: 1280px) 280px, (min-width: 640px) 45vw, 100vw"
                     className="rounded-2xl object-cover"
                   />
