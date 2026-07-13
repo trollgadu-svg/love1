@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import {
   ArrowRight,
   Heart,
@@ -89,7 +89,7 @@ lg:rounded-[52px] bg-[#09122C] shadow-[0_40px_120px_rgba(255,105,180,0.18)]">
 sm:min-h-[420px]
 lg:min-h-[900px] overflow-hidden">
 
-              <Image
+              <SmartImage
                 src={story.image}
                 alt={story.title}
                 fill

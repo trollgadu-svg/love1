@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import { SmartImage } from '@/components/ui/SmartImage';
 import { realLoveStories } from '../../love-stories/data/realLoveStories';
 
 export const metadata: Metadata = {
@@ -273,7 +274,7 @@ export default function GiftsForGirlfriendPage() {
       {/* Hero Section */}
       <section className="relative overflow-hidden min-h-[85vh] flex items-center justify-center px-6">
         <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-[url('https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025835/pexels-pecapslight-7413284_vnqbus.jpg')] bg-cover bg-center" />
+          <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025835/pexels-pecapslight-7413284_vnqbus.jpg" alt="Best gifts for girlfriend hero" fill className="object-cover" priority variant="hero" />
           <div className="absolute inset-0 bg-black/65" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/30" />
         </div>

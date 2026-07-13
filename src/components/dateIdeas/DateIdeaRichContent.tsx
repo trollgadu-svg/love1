@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { DateContent, DateIdea } from "@/types/dateIdea";
 
 interface Props {
@@ -71,11 +71,12 @@ export default function DateIdeaRichContent({ sections, idea }: Props) {
                 <div className={`relative ${isEven ? "" : "md:order-2"} overflow-hidden`}>
                   <div className="absolute -inset-4 bg-gradient-to-r from-amber-500/5 to-rose-500/5 rounded-3xl blur-2xl pointer-events-none" />
                   <div className="relative w-full min-h-[320px] overflow-hidden rounded-2xl md:rounded-3xl border border-white/5">
-                    <Image
+                    <SmartImage
                       src={sectionImage}
                       alt={section.title}
                       fill
                       className="object-cover shadow-2xl transition-all duration-700 hover:scale-105"
+                      variant="featured"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/20 via-transparent to-transparent" />
                   </div>

@@ -171,7 +171,9 @@ export default function Under500Page() {
 
       {/* ===== 1. WARM EARTHY HERO ===== */}
       <section className="relative isolate overflow-hidden pt-28 pb-24 px-4 sm:px-6 lg:px-8">
-        <div className="absolute inset-0 -z-10 bg-cover bg-center" style={{ backgroundImage: 'url(https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=1600&h=900&fit=crop)' }} />
+        <div className="absolute inset-0 -z-10">
+          <SmartImage src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=1600&h=900&fit=crop" alt="Romantic gifts under 500" fill className="object-cover" priority variant="hero" />
+        </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-amber-950/80 via-amber-900/60 to-orange-900/60" />
         <div className="mx-auto max-w-7xl text-center text-white relative z-10">
           <span className="inline-block text-[11px] uppercase tracking-[0.5em] text-amber-300 mb-8 font-semibold bg-white/10 backdrop-blur-sm px-6 py-2.5 rounded-full border border-amber-200/20">

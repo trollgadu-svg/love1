@@ -281,7 +281,6 @@ export function buildDateIdeaArticleSchema(idea: DateIdea) {
   const dateModified = new Date().toISOString().split("T")[0];
 
   return {
-    "@context": "https://schema.org",
     "@type": "Article",
     headline: idea.seoTitle,
     description: idea.seoDescription,
@@ -328,7 +327,6 @@ export function buildDateIdeaWebPageSchema(idea: DateIdea) {
   const url = buildDateIdeaUrl(idea.slug);
 
   return {
-    "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": url,
     url,
@@ -352,7 +350,6 @@ export function buildDateIdeaWebPageSchema(idea: DateIdea) {
 
 export function buildDateIdeaBreadcrumbSchema(idea: DateIdea) {
   return {
-    "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       {
@@ -380,7 +377,6 @@ export function buildDateIdeaBreadcrumbSchema(idea: DateIdea) {
 export function buildDateIdeaFAQPageSchema(faqs: DateIdea["faqs"]) {
   if (!faqs || faqs.length === 0) return null;
   return {
-    "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
@@ -396,7 +392,6 @@ export function buildDateIdeaFAQPageSchema(faqs: DateIdea["faqs"]) {
 export function buildDateIdeaImageObjectSchema(idea: DateIdea) {
   const imageUrl = idea.image.startsWith("http") ? idea.image : `${BASE_URL}${idea.image}`;
   return {
-    "@context": "https://schema.org",
     "@type": "ImageObject",
     url: imageUrl,
     caption: idea.title,
@@ -406,6 +401,49 @@ export function buildDateIdeaImageObjectSchema(idea: DateIdea) {
       name: "LoveVerse",
     },
     representativeOfPage: "True",
+  };
+}
+
+export function buildDateIdeaGraphSchema(
+  idea: DateIdea,
+  options?: { includeOrganization?: boolean; includeWebsite?: boolean; includeSpeakable?: boolean }
+) {
+  const graph: Record<string, unknown>[] = [];
+
+  // Article
+  graph.push(buildDateIdeaArticleSchema(idea));
+
+  // WebPage
+  graph.push(buildDateIdeaWebPageSchema(idea));
+
+  // BreadcrumbList
+  graph.push(buildDateIdeaBreadcrumbSchema(idea));
+
+  // FAQPage
+  const faqSchema = buildDateIdeaFAQPageSchema(idea.faqs);
+  if (faqSchema) graph.push(faqSchema);
+
+  // ImageObject
+  graph.push(buildDateIdeaImageObjectSchema(idea));
+
+  // Organization
+  if (options?.includeOrganization !== false) {
+    graph.push(buildOrganizationSchema());
+  }
+
+  // WebSite
+  if (options?.includeWebsite !== false) {
+    graph.push(buildWebSiteSchema());
+  }
+
+  // SpeakableSpecification
+  if (options?.includeSpeakable !== false) {
+    graph.push(buildSpeakableSpecification());
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": graph,
   };
 }
 

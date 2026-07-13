@@ -323,6 +323,23 @@ const NAV_SECTIONS: NavSection[] = [
     ],
   },
  
+  {
+    label: "Couple Adventures",
+    href: "/couple-adventures",
+    icon: <Tent className="w-[18px] h-[18px]" />,
+    subs: [
+      { label: "— Adventures —", href: "#", icon: <Tent className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "Home", href: "/couple-adventures", icon: <Home className="w-[15px] h-[15px]" /> },
+      { label: "Daily Love Challenge", href: "/couple-adventures/daily-challenge", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Date Roulette", href: "/couple-adventures/date-roulette", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Secret Mission", href: "/couple-adventures/secret-mission", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Midnight Questions", href: "/couple-adventures/midnight-questions", icon: <Moon className="w-[15px] h-[15px]" /> },
+      { label: "Lucky Wheel", href: "/couple-adventures/lucky-wheel", icon: <Star className="w-[15px] h-[15px]" /> },
+      { label: "Memory Quest", href: "/couple-adventures/memory-quest", icon: <Stars className="w-[15px] h-[15px]" /> },
+      { label: "Future Together", href: "/couple-adventures/future-together", icon: <Infinity className="w-[15px] h-[15px]" /> },
+      { label: "Couple Dice", href: "/couple-adventures/couple-dice", icon: <Crown className="w-[15px] h-[15px]" /> },
+    ],
+  },
    {
     label: "Messages",
     href: "/messages",

@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+﻿import { SmartImage } from "@/components/ui/SmartImage";
 
 const editorPick = {
   title: "The Most Romantic Experiences Of The Year",
@@ -18,7 +18,7 @@ export default function EditorPicks() {
       <div className="grid gap-10 lg:grid-cols-[1fr_0.95fr] lg:items-center">
         <div className="relative overflow-hidden rounded-[40px] border border-white/10 bg-slate-950 shadow-[0_40px_120px_rgba(15,23,42,0.22)]">
           <div className="relative w-full h-96 overflow-hidden">
-            <Image src={editorPick.image} alt="Private luxury dinner" fill className="object-cover" />
+            <SmartImage src={editorPick.image} alt="Private luxury dinner" fill className="object-cover" variant="featured" />
           </div>
           <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent" />
         </div>

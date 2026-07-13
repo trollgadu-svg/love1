@@ -20,7 +20,7 @@ export const birthdayDateIdeas = [
   bestTime: "Birthday Celebrations",
 
   seoTitle:
-    "Birthday Date Ideas | 50 Romantic Birthday Date Ideas For Couples | LoveVerse",
+    "50 Romantic Birthday Date Ideas for Couples (2026 Guide)",
 
   seoDescription:
     "Discover the ultimate guide to birthday date ideas featuring surprise celebrations, romantic birthday experiences, thoughtful gifts and unforgettable ways to make your partner's birthday truly special.",
@@ -62,6 +62,64 @@ I celebrate you.
 
 And I am grateful that you were born.
 `,
+
+  tocSections: [
+    { id: "quick-ideas", label: "Quick Birthday Date Ideas" },
+    { id: "morning-surprise", label: "Morning & Breakfast" },
+    { id: "lunch-activities", label: "Lunch & Activities" },
+    { id: "dinner-celebration", label: "Dinner Celebration" },
+    { id: "budget-guide", label: "Budget Guide" },
+    { id: "comparison-table", label: "Budget Comparison" },
+    { id: "gift-ideas", label: "Gift Ideas" },
+    { id: "timeline", label: "Perfect Timeline" },
+    { id: "faq", label: "FAQ" },
+  ],
+
+  quickIdeas: [
+    "Romantic picnic in the park",
+    "Candlelight dinner at home",
+    "Beach sunset with champagne",
+    "Staycation at a luxury hotel",
+    "Spa date for two",
+    "Movie night with homemade snacks",
+    "Road trip to a nearby destination",
+    "Rooftop dinner under the stars",
+    "Surprise treasure hunt with clues",
+    "Cooking together a special meal",
+  ],
+
+  comparisonTable: [
+    { budget: "Under ₹1,000", bestIdea: "Picnic in the Park", time: "3 hrs" },
+    { budget: "₹1,000 – ₹5,000", bestIdea: "Fine Dining Experience", time: "Evening" },
+    { budget: "₹5,000 – ₹15,000", bestIdea: "Weekend Resort Stay", time: "Full Day" },
+    { budget: "₹15,000 – ₹50,000", bestIdea: "Luxury Hotel & Spa", time: "Weekend" },
+    { budget: "₹50,000+", bestIdea: "International Getaway", time: "2-3 Days" },
+  ],
+
+  peopleAlsoAsk: [
+    {
+      question: "What is the most romantic birthday date?",
+      answer: "A surprise sunset dinner at a scenic location with a personalized gift and a heartfelt letter is widely considered the most romantic birthday date. Adding elements like candles, flowers, and her favorite music makes it unforgettable."
+    },
+    {
+      question: "Where should I take my girlfriend on her birthday?",
+      answer: "Take her to a place that reflects her personality — a rooftop restaurant if she loves city views, a beachside cafe if she enjoys calm vibes, or a luxury spa if she needs relaxation. The key is choosing a setting where she feels celebrated."
+    },
+    {
+      question: "How do I surprise my boyfriend on his birthday?",
+      answer: "Plan a day of his favorite activities — start with breakfast in bed, followed by an adventure like go-karting or gaming, then end with a dinner at his favorite restaurant. Add a thoughtful gift that shows you pay attention to his interests."
+    },
+    {
+      question: "What is a low-budget birthday date?",
+      answer: "A homemade candlelight dinner, a scenic picnic, or a movie marathon with his favorite films are excellent low-budget birthday dates. The thought and effort matter far more than the cost."
+    },
+    {
+      question: "What should couples do on birthdays?",
+      answer: "Couples should focus on quality time together — whether it's a romantic dinner, a shared adventure, or a quiet day at home. The most important thing is giving each other undivided attention and making the person feel valued."
+    },
+  ],
+
+  eeatNote: "These birthday date ideas are based on relationship communication research and real-world celebration practices, reviewed by the LoveVerse Editorial Team to ensure practical, romantic, and meaningful experiences for couples.",
 
   timeline: [
     {
@@ -591,7 +649,43 @@ Honor it with intention.
     {
       question: "How do I plan a surprise birthday date?",
       answer: "Plan a surprise birthday date by gathering information about their preferences, coordinating with close friends or family, preparing surprises throughout the day, choosing meaningful activities, and revealing each element with creativity and love."
-    }
+    },
+    {
+      question: "What are some birthday date ideas under ₹1,000?",
+      answer: "You can plan a romantic picnic at a local park, a homemade candlelight dinner, a stargazing night on your terrace, a movie marathon with homemade snacks, or a scenic walk followed by ice cream. These ideas cost under ₹1,000 but feel incredibly thoughtful."
+    },
+    {
+      question: "What are the best birthday date ideas at home?",
+      answer: "Birthday dates at home can be just as special as going out. Try breakfast in bed, a home spa day with facials and massages, cooking a special meal together, a living room picnic with fairy lights, or a DIY wine and painting night."
+    },
+    {
+      question: "What birthday ideas work well in rainy weather?",
+      answer: "Rainy birthday date ideas include a cozy movie marathon with blankets and hot chocolate, a board game night with snacks, baking a cake together, visiting a museum or aquarium, or having a candlelit dinner indoors with rain sounds in the background."
+    },
+    {
+      question: "What are good birthday date ideas for introverts?",
+      answer: "Introverts will appreciate intimate, low-key celebrations. Consider a private dinner at home, a quiet nature walk, a bookstore date followed by coffee, a spa day for two, or a painting session together. Avoid crowded restaurants and loud parties."
+    },
+    {
+      question: "How do I plan a surprise birthday date for my partner?",
+      answer: "Start by gathering intel on their preferences. Coordinate with friends or family if needed. Plan surprises throughout the day — morning decoration, a hidden gift, a special meal, and an evening experience. Keep the plan flexible but intentional."
+    },
+    {
+      question: "What is a good last-minute birthday date idea?",
+      answer: "For last-minute planning, opt for a dinner at their favorite restaurant, a bouquet of flowers with a handwritten card, a homemade meal with candles, a dessert surprise from their favorite bakery, or a Netflix marathon with all their favorite snacks."
+    },
+    {
+      question: "What birthday date ideas work for new couples?",
+      answer: "For new couples, keep it simple but thoughtful. A coffee date at a scenic cafe, a picnic at a nice park, a cooking class together, a museum visit, or a sunset walk are great options. Avoid overly grand gestures that might feel overwhelming."
+    },
+    {
+      question: "How should couples celebrate their first birthday together?",
+      answer: "The first birthday together is a milestone. Make it memorable with a personalized gift, a romantic dinner (at home or out), a small cake with candles, and a heartfelt letter expressing what they mean to you. Photos of the celebration are a must."
+    },
+    {
+      question: "What are the best birthday ideas for milestone birthdays?",
+      answer: "Milestone birthdays (18, 21, 30, 40, 50) deserve extra effort. Consider a surprise party with loved ones, a destination trip, a luxury experience like a hot air balloon ride, a professional photoshoot, or a weekend getaway to a dream location."
+    },
   ]
 },
 ];

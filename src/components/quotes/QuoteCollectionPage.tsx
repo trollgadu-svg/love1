@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { useState } from "react";
 import { Quote, Share2, CheckCircle2, Heart, Sparkles, BookMarked, Users, Infinity, AlertCircle } from "lucide-react";
@@ -262,12 +262,13 @@ export function QuoteCollectionPage({
             {isFirstPage && heroImage && (
               <div className="w-full max-w-5xl mx-auto mb-8 sm:mb-10 rounded-[20px] sm:rounded-[28px] overflow-hidden relative">
                 <div className="aspect-[21/9] relative bg-[#F0ECE6]">
-                  <Image
+                  <SmartImage
                     src={heroImage}
                     alt={`${title} - Romantic Love Quotes Collection`}
                     fill
                     className="object-cover"
                     priority
+                    variant="hero"
                     onError={(e) => {
                       const target = e.currentTarget;
                       target.style.display = "none";

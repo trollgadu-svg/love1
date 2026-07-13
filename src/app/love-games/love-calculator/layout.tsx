@@ -4,10 +4,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
   title:
-    "Free Love Calculator | Love Percentage Calculator & Compatibility Test | LoveVerse",
+    "Love Calculator | Free Love Percentage Calculator by Name | LoveVerse",
 
   description:
-    "Calculate your love percentage instantly with the free LoveVerse Love Calculator. Discover your love compatibility score, romantic chemistry, soulmate match, and relationship insights in just a few seconds.",
+    "Calculate your love percentage instantly with the free LoveVerse Love Calculator. Check compatibility by name, get your love score, and share your results in seconds.",
 
   keywords: [
     "love calculator",
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "Free Love Calculator | LoveVerse",
+      "Love Calculator by Name | Free Compatibility Test | LoveVerse",
 
     description:
       "Calculate your love percentage instantly and discover your compatibility score, soulmate match, and romantic chemistry with the LoveVerse Love Calculator.",
@@ -103,7 +103,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
 
     title:
-      "Free Love Calculator | LoveVerse",
+      "Love Calculator by Name | Free Compatibility Test | LoveVerse",
 
     description:
       "Check your love percentage, relationship compatibility, and soulmate match instantly with the free LoveVerse Love Calculator.",

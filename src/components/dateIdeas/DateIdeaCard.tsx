@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+﻿import { SmartImage } from "@/components/ui/SmartImage";
 import { DateIdea } from "@/types/dateIdea";
 
 export default function DateIdeaCard({ idea }: { idea: DateIdea }) {
@@ -11,12 +11,13 @@ export default function DateIdeaCard({ idea }: { idea: DateIdea }) {
           return (
             <>
               <div className="relative h-72 overflow-hidden">
-                <Image
+                <SmartImage
                   src={cardImage}
                   alt={idea.title}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   className="object-cover transition duration-700 group-hover:scale-105"
+                  variant="card"
                 />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/80 via-transparent to-transparent" />

@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import {
   Clock3,
   Eye,
@@ -162,7 +162,7 @@ lg:rounded-[48px] shadow-[0_30px_120px_rgba(0,0,0,0.18)]">
 sm:h-[500px]
 lg:h-[760px]">
 
-                <Image
+                <SmartImage
                   src={story.image}
                   alt={story.title}
                   fill

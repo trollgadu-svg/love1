@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { DateIdea } from "@/types/dateIdea";
 
 interface Props {
@@ -62,11 +62,12 @@ export default function DateIdeaStoryIntro({ idea }: Props) {
               const storyImage = gallery.find((g) => g && g !== idea.image) ?? gallery[0] ?? idea.image;
               return (
                 <div className="relative w-full min-h-[220px] sm:min-h-[280px] md:min-h-[400px] lg:min-h-[480px] overflow-hidden rounded-2xl md:rounded-3xl shadow-[0_40px_100px_-20px_rgba(0,0,0,0.08)]">
-                  <Image
+                  <SmartImage
                     src={storyImage}
                     alt={idea.title}
                     fill
                     className="object-cover transition-all duration-700 hover:scale-105"
+                    variant="featured"
                   />
                   {/* Gradient overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />

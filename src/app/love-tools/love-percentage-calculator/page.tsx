@@ -218,6 +218,7 @@ const COMPATIBILITY_FACTORS_DATA = [
 
 /* ---------- RELATED TOOLS ---------- */
 const RELATED_TOOLS = [
+  { name: "Love Calculator by Name", href: "/love-games/love-calculator", icon: "📝", color: "from-pink-500 to-rose-500" },
   { name: "Relationship Compatibility Quiz", href: "/love-tools/relationship-compatibility-test", icon: "💑", color: "from-rose-500 to-pink-500" },
   { name: "Soulmate Quiz", href: "/love-tools/soulmate-calculator", icon: "💖", color: "from-fuchsia-500 to-purple-500" },
   { name: "Love Language Quiz", href: "/love-tools/love-language-quiz", icon: "💬", color: "from-blue-500 to-cyan-500" },

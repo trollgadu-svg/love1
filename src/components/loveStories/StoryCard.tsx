@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import {
   Clock3,
   Eye,
@@ -23,7 +23,7 @@ export default function StoryCard({
         {/* IMAGE */}
         <div className="relative h-65 sm:h-85 lg:h-105 overflow-hidden">
 
-          <Image
+          <SmartImage
             src={story.image}
             alt={story.title}
             fill

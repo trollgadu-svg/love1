@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+﻿import { SmartImage } from "@/components/ui/SmartImage";
 
 const featuredIdeas = [
   {
@@ -52,7 +52,7 @@ export default function FeaturedDateIdeas() {
           {/* Main Feature */}
           <div className="relative overflow-hidden rounded-2xl md:rounded-[40px] border border-white/5 bg-white/[0.02]">
             <div className="relative w-full h-full min-h-[420px] overflow-hidden">
-              <Image src={featuredIdeas[0].image} alt={featuredIdeas[0].title} fill sizes="(max-width: 1024px) 100vw, 63vw" className="object-cover transition-all duration-700 hover:scale-105" />
+              <SmartImage src={featuredIdeas[0].image} alt={featuredIdeas[0].title} fill sizes="(max-width: 1024px) 100vw, 63vw" className="object-cover transition-all duration-700 hover:scale-105" variant="hero" />
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/95 via-[#0a0a0f]/25 to-transparent" />
             <div className="absolute bottom-0 left-0 right-0 p-6 md:p-10">
@@ -68,7 +68,7 @@ export default function FeaturedDateIdeas() {
               <article key={idea.title} className="group relative overflow-hidden rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] transition-all duration-500 hover:border-amber-500/20 hover:bg-white/[0.04] hover:-translate-y-1">
                 <div className="relative overflow-hidden">
                   <div className="relative w-full h-44 overflow-hidden">
-                    <Image src={idea.image} alt={idea.title} fill sizes="(max-width: 1024px) 100vw, 37vw" className="object-cover transition-all duration-700 group-hover:scale-105" />
+                    <SmartImage src={idea.image} alt={idea.title} fill sizes="(max-width: 1024px) 100vw, 37vw" className="object-cover transition-all duration-700 group-hover:scale-105" variant="card" />
                   </div>
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/80 via-transparent to-transparent" />
                   <span className="absolute left-3 md:left-4 top-3 md:top-4 inline-flex rounded-full border border-amber-500/10 bg-amber-500/5 px-2.5 py-1 text-[8px] md:text-[10px] uppercase tracking-[0.2em] text-amber-400">{idea.label}</span>

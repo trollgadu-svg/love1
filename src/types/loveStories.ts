@@ -29,6 +29,28 @@ export interface LoveStory {
   editorChoice?: boolean;
   /** Whether the story contains mature themes */
   mature?: boolean;
+  /** 150-250 word introduction for SEO/engagement before the story begins */
+  storyIntroduction?: string;
+  /** Theme categories for this story (e.g. "Lost Love", "Long Distance") */
+  themes?: string[];
+  /** Emotional intensity rating (1-5) */
+  emotionalIntensity?: number;
+  /** Mood of the story */
+  mood?: string;
+  /** Best paired with recommendation */
+  bestReadWith?: string;
+  /** Reading playlist suggestion */
+  readingPlaylist?: string;
+  /** Reader reaction emojis/counts */
+  readerReactions?: Record<string, number>;
+  /** Notable quote from the story */
+  favoriteQuote?: string;
+  /** Engagement question to prompt reader interaction */
+  engagementQuestion?: string;
+  /** EEAT editorial note */
+  editorialNote?: string;
+  /** Image alt text for the hero image */
+  imageAlt?: string;
 }
 
 export interface LoveStoryCategory {

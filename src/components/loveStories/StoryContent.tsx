@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 import {
   Share2,
@@ -313,7 +313,7 @@ sm:h-[320px]
 lg:h-[520px] overflow-hidden rounded-[20px] sm:rounded-[28px] mb-8
 sm:mb-14 group">
 
-                            <Image
+                            <SmartImage
                               src={section.image}
                               alt={section.title}
                               fill

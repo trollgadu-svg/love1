@@ -48,6 +48,37 @@ export interface DateIdea {
 
   /** How-to-plan guide content */
   howToPlan?: string;
+
+  /** Quick ideas list shown before the detailed guide */
+  quickIdeas?: string[];
+
+  /** Budget comparison table data */
+  comparisonTable?: ComparisonRow[];
+
+  /** People Also Ask — short answer Q&A distinct from FAQs */
+  peopleAlsoAsk?: PeopleAlsoAskItem[];
+
+  /** EEAT credibility note */
+  eeatNote?: string;
+
+  /** Table of Contents sections with anchor IDs */
+  tocSections?: TocSection[];
+}
+
+export interface ComparisonRow {
+  budget: string;
+  bestIdea: string;
+  time: string;
+}
+
+export interface PeopleAlsoAskItem {
+  question: string;
+  answer: string;
+}
+
+export interface TocSection {
+  id: string;
+  label: string;
 }
 
 export interface BudgetTier {

@@ -62,7 +62,7 @@ const getCategoryScores = (base: number) => ({
   romantic: Math.min(99, base + Math.floor(Math.random() * 8) - 2),
   emotional: Math.min(99, base + Math.floor(Math.random() * 10) - 4),
   trust: Math.min(99, base + Math.floor(Math.random() * 6) - 1),
-  future: Math.min(99, base + Math.floor(Math.random() * 12) - 5),
+  communication: Math.min(99, base + Math.floor(Math.random() * 12) - 5),
 });
 
 /* ============================================================
@@ -73,6 +73,7 @@ const NAV_LINKS = [
   { id: "how-it-works", label: "How It Works" },
   { id: "compatibility-factors", label: "Factors" },
   { id: "love-psychology", label: "Love Psychology" },
+  { id: "score-explained", label: "Score Explained" },
   { id: "faq", label: "FAQ" },
   { id: "related-tools", label: "More Tools" },
 ] as const;
@@ -116,8 +117,8 @@ const COMPATIBILITY_FACTORS = [
   },
   {
     icon: <TrendingUp className="w-6 h-6 sm:w-9 sm:h-9 text-amber-400" />,
-    title: "Future Potential",
-    desc: "Long-term outlook and the potential for a lasting, growing relationship.",
+    title: "Communication Match",
+    desc: "How well you express yourselves and understand each other on a daily basis.",
   },
 ] as const;
 
@@ -125,11 +126,15 @@ const SCORE_CATEGORIES = [
   { label: "Romantic Chemistry", icon: <Heart className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-fuchsia-300 fill-fuchsia-300/40" /> },
   { label: "Emotional Connection", icon: <Sparkles className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-pink-300" /> },
   { label: "Trust Level", icon: <ShieldCheck className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-fuchsia-300" /> },
-  { label: "Future Potential", icon: <TrendingUp className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-amber-300" /> },
+  { label: "Communication Match", icon: <TrendingUp className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-amber-300" /> },
 ] as const;
 
 const RELATIVE_TOOLS = [
   { href: "/love-games/couple-quiz", label: "Couple Quiz", desc: "Test how well you know each other", icon: <Users className="w-5 h-5 sm:w-7 sm:h-7" /> },
+  { href: "/love-tools/kiss-calculator", label: "Kiss Calculator", desc: "Discover your kiss compatibility", icon: <Heart className="w-5 h-5 sm:w-7 sm:h-7" /> },
+  { href: "/love-tools/crush-compatibility-test", label: "Crush Compatibility", desc: "Check your crush connection", icon: <Sparkles className="w-5 h-5 sm:w-7 sm:h-7" /> },
+  { href: "/love-tools/green-flag-test", label: "Green Flag Test", desc: "Spot healthy relationship traits", icon: <CheckCircle2 className="w-5 h-5 sm:w-7 sm:h-7" /> },
+  { href: "/love-tools/relationship-readiness-test", label: "Relationship Readiness", desc: "Are you ready for love?", icon: <Award className="w-5 h-5 sm:w-7 sm:h-7" /> },
   { href: "/love-tools/relationship-compatibility-test", label: "Compatibility Test", desc: "Measure your partner connection", icon: <Heart className="w-5 h-5 sm:w-7 sm:h-7" /> },
   { href: "/love-tools/love-language-quiz", label: "Love Language Quiz", desc: "Understand how you give love", icon: <BookOpen className="w-5 h-5 sm:w-7 sm:h-7" /> },
   { href: "/love-games", label: "All Love Games", desc: "Play together as a couple", icon: <Sparkles className="w-5 h-5 sm:w-7 sm:h-7" /> },
@@ -144,10 +149,31 @@ const EXPLORE_LINKS = [
   { href: "/love-stories", label: "Love Stories", icon: <BookOpen className="w-4 h-4 sm:w-5 sm:h-5" /> },
 ] as const;
 
+const RELATED_CALCULATORS = [
+  { href: "/love-tools/kiss-calculator", label: "Kiss Calculator", icon: <Heart className="w-4 h-4 text-fuchsia-300" /> },
+  { href: "/love-tools/soulmate-calculator", label: "Soulmate Calculator", icon: <Star className="w-4 h-4 text-fuchsia-300" /> },
+  { href: "/love-tools/relationship-compatibility-test", label: "Compatibility Test", icon: <ShieldCheck className="w-4 h-4 text-fuchsia-300" /> },
+  { href: "/love-tools/crush-compatibility-test", label: "Crush Calculator", icon: <Sparkles className="w-4 h-4 text-fuchsia-300" /> },
+  { href: "/love-tools/love-language-quiz", label: "Love Language Quiz", icon: <BookOpen className="w-4 h-4 text-fuchsia-300" /> },
+  { href: "/love-tools/green-flag-test", label: "Green Flag Test", icon: <CheckCircle2 className="w-4 h-4 text-fuchsia-300" /> },
+] as const;
+
 const FAQ_DATA = [
   {
     q: "How accurate is a love calculator?",
     a: "Love calculators are entertainment tools that use name-based algorithms to generate scores. They are not scientific assessments of relationship potential but rather a lighthearted way to celebrate your connection and spark conversation with your partner.",
+  },
+  {
+    q: "How does a love calculator work?",
+    a: "A love calculator analyzes the letters in both names using a deterministic algorithm that assigns numerical values to each character. These values are combined and used to generate a compatibility percentage. The result is for entertainment — real relationships thrive on communication, trust, and mutual respect.",
+  },
+  {
+    q: "Can I calculate love by name?",
+    a: "Yes. Our love calculator uses name-based analysis to generate a fun compatibility score. Simply enter both names, and the algorithm instantly produces a percentage. It's a playful way to bond with your partner.",
+  },
+  {
+    q: "Is the love calculator random?",
+    a: "No. The score is generated by a deterministic algorithm that processes the characters in both names. While it may feel random, the same names always produce the same result. The outcome is mathematically consistent.",
   },
   {
     q: "What does a 100% love score mean?",
@@ -162,12 +188,24 @@ const FAQ_DATA = [
     a: "No. Every calculation runs locally in your browser using client-side JavaScript. We never store, transmit, or log any names or percentage results. Your privacy is fully protected.",
   },
   {
+    q: "Can friends use the love calculator?",
+    a: "Absolutely! Friends can use it for fun by entering their names to see their friendship compatibility score. It's a great conversation starter and party game.",
+  },
+  {
+    q: "Does the love calculator work for married couples?",
+    a: "Yes. Married couples can use the love calculator to see their name compatibility score. It's a lighthearted way to celebrate your bond and have fun together.",
+  },
+  {
+    q: "Can I use different spellings?",
+    a: "Yes. You can try different name variations or nicknames to see how the score changes. Each spelling produces a unique result since the algorithm processes every character.",
+  },
+  {
     q: "Can I use it on mobile?",
     a: "Yes. The LoveVerse Love Calculator is fully responsive across smartphones, tablets, and desktops. The glassmorphism UI, love meter animation, and share cards adapt seamlessly to any screen size.",
   },
   {
     q: "What makes LoveVerse different from other love calculators?",
-    a: "LoveVerse combines premium glassmorphism design, animated circular love meters, breakdowns across four dimensions (romantic chemistry, emotional connection, trust level, future potential), and privacy-first local processing — all free.",
+    a: "LoveVerse combines premium glassmorphism design, animated circular love meters, breakdowns across four dimensions (romantic chemistry, emotional connection, trust level, communication match), and privacy-first local processing — all free.",
   },
   {
     q: "Does the love calculator work for same-sex couples?",
@@ -333,7 +371,7 @@ export default function LoveCalculatorPage() {
       romantic: number;
       emotional: number;
       trust: number;
-      future: number;
+      communication: number;
     };
   } | null>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -414,7 +452,7 @@ export default function LoveCalculatorPage() {
             { ...SCORE_CATEGORIES[0], value: result.scores.romantic },
             { ...SCORE_CATEGORIES[1], value: result.scores.emotional },
             { ...SCORE_CATEGORIES[2], value: result.scores.trust },
-            { ...SCORE_CATEGORIES[3], value: result.scores.future },
+            { ...SCORE_CATEGORIES[3], value: result.scores.communication },
           ]
         : [],
     [result]
@@ -449,7 +487,7 @@ export default function LoveCalculatorPage() {
   const webpageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Love Calculator - Love Percentage & Compatibility Test",
+    name: "Love Calculator by Name - Free Love Percentage Calculator",
     description:
       "Calculate love percentage, romantic compatibility, and soulmate match instantly with the LoveVerse Love Calculator. Free online love test for couples.",
     url: "https://myloveverse.com/love-games/love-calculator",
@@ -489,31 +527,16 @@ export default function LoveCalculatorPage() {
     },
   };
 
-  const softwareSchema = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    name: "LoveVerse Love Calculator",
-    applicationCategory: "EntertainmentApplication",
-    operatingSystem: "Web",
-    description: "A free online name match tool that estimates romantic chemistry and relationship potential between partners.",
-    url: "https://myloveverse.com/love-games/love-calculator",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
-    author: {
-      "@type": "Organization",
-      name: "LoveVerse",
-      url: "https://myloveverse.com",
-    },
-  };
-
   const howToSchema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
     name: "How to Use the Love Calculator",
     description: "Calculate your love compatibility percentage in three simple steps.",
+    totalTime: "PT1M",
+    tool: {
+      "@type": "HowToTool",
+      name: "LoveVerse Love Calculator",
+    },
     step: [
       { "@type": "HowToStep", position: 1, name: "Enter Your Name", text: "Type your name in the first input field." },
       { "@type": "HowToStep", position: 2, name: "Enter Partner's Name", text: "Type your partner's name in the second input field." },
@@ -552,10 +575,6 @@ export default function LoveCalculatorPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
       />
       <script
         type="application/ld+json"
@@ -627,7 +646,7 @@ export default function LoveCalculatorPage() {
             </h1>
 
             <p className="text-white/50 text-[13px] sm:text-[17px] leading-relaxed max-w-3xl mx-auto font-medium px-2">
-              Calculate your romantic match by name, discover your couple chemistry, and explore fun relationship insights in seconds. The internet&#39;s most popular romance calculator — free, private, and instant.
+              Check your love percentage by entering two names. Discover your compatibility score instantly with our free Love Calculator.
             </p>
           </div>
         </section>
@@ -688,6 +707,23 @@ export default function LoveCalculatorPage() {
                 </button>
               </div>
             </GlassCard>
+
+            {/* ========== RELATED CALCULATORS ========== */}
+            <div className="mt-4 sm:mt-6">
+              <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+                <span className="text-[10px] sm:text-xs text-white/30 font-bold uppercase tracking-wider">Related:</span>
+                {RELATED_CALCULATORS.map((calc) => (
+                  <a
+                    key={calc.href}
+                    href={calc.href}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.06] text-white/50 hover:text-fuchsia-300 hover:border-fuchsia-500/30 text-[10px] sm:text-xs font-bold transition-all duration-300"
+                  >
+                    {calc.icon}
+                    {calc.label}
+                  </a>
+                ))}
+              </div>
+            </div>
 
             {/* ---------- RESULT SECTION ---------- */}
             {result && (
@@ -908,33 +944,79 @@ export default function LoveCalculatorPage() {
           </div>
         </section>
 
+        {/* ========== HOW THE SCORE IS GENERATED (Priority 3) ========== */}
+        <section id="score-explained" className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20 scroll-mt-20" aria-labelledby="score-explained-heading">
+          <div className="max-w-7xl mx-auto">
+            <GlassCard className="p-6 sm:p-12 lg:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
+              <div className="max-w-4xl mx-auto">
+                <h2 id="score-explained-heading" className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
+                  How Is the Love Calculator{" "}
+                  <span className="bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent">
+                    Score Generated?
+                  </span>
+                </h2>
+
+                <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] space-y-3 sm:space-y-4">
+                  <p>
+                    The Love Calculator uses a <strong className="text-white/60">deterministic algorithm</strong> that
+                    analyzes the individual characters in both names. Each letter is assigned a numerical value based on
+                    its position in the alphabet, and these values are combined using a formula that produces a consistent
+                    percentage between 60% and 100%.
+                  </p>
+
+                  <p>
+                    Because the algorithm is deterministic, entering the same names always produces the same result. This
+                    means the score isn't random — it's a mathematically derived number based on how the letters
+                    in both names interact within the formula.
+                  </p>
+
+                  <div className="my-4 sm:my-6 p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-gradient-to-r from-fuchsia-500/8 via-pink-500/8 to-amber-500/8 border border-white/[0.06]">
+                    <div className="flex items-start gap-3 sm:gap-4">
+                      <Lightbulb className="w-5 h-5 sm:w-7 sm:h-7 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
+                      <div>
+                        <p className="text-white/70 text-[12px] sm:text-[15px] font-bold mb-1">Important Note</p>
+                        <p className="text-white/40 text-[11px] sm:text-[14px] leading-relaxed">
+                          Results are for <strong className="text-white/50">entertainment purposes only</strong>. A real,
+                          lasting relationship depends on <strong className="text-white/50">communication</strong> and{" "}
+                          <strong className="text-white/50">trust</strong> — qualities no algorithm can measure. Use this
+                          tool as a fun way to connect with your partner, not as a scientific assessment.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </GlassCard>
+          </div>
+        </section>
+
         {/* ========== LOVE PSYCHOLOGY & EDUCATIONAL CONTENT ========== */}
         <section id="love-psychology" className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20 scroll-mt-20" aria-labelledby="psychology-heading">
           <div className="max-w-7xl mx-auto">
             <GlassCard className="p-6 sm:p-12 lg:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
               <div className="max-w-4xl mx-auto">
                 <h2 id="psychology-heading" className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
-                  Understanding Love &{" "}
+                  Understanding Love,{" "}
                   <span className="bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent">
-                    Compatibility
+                    Compatibility & Relationship Chemistry
                   </span>
                 </h2>
 
                 <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] space-y-3 sm:space-y-4">
                   <p>
-                    <strong className="text-white/70">What is a romance calculator?</strong> A fun name match tool that estimates couple chemistry using character-level analysis. It assigns a percentage score based on letter patterns — a format that has gone viral across social media. While not a validated psychological instrument, this playful affection calculator helps couples explore their connection and share results with friends. For a deeper dive, try the <a href="/love-tools/relationship-compatibility-test" className="text-fuchsia-300 hover:text-fuchsia-200 underline underline-offset-2 transition-colors">Relationship Compatibility Test</a>.
+                    <strong className="text-white/70">What is a romance calculator?</strong> A fun name match tool that estimates couple chemistry using character-level analysis. It assigns a percentage score based on letter patterns — a format that has gone viral across social media. While not a validated psychological instrument, this playful affection calculator helps couples explore their <strong className="text-white/60">romantic compatibility</strong> and share results with friends. For a deeper dive, try the <a href="/love-tools/relationship-compatibility-test" className="text-fuchsia-300 hover:text-fuchsia-200 underline underline-offset-2 transition-colors">Relationship Compatibility Test</a>.
                   </p>
 
                   <p>
-                    <strong className="text-white/70">The psychology of romantic chemistry.</strong> Real relationship depth extends beyond name calculations. Psychologists emphasize <strong className="text-white/60">shared values</strong>, <strong className="text-white/60">communication styles</strong>, <strong className="text-white/60">emotional intelligence</strong>, and <strong className="text-white/60">attachment patterns</strong> as key predictors of partnership success.
+                    <strong className="text-white/70">The psychology of romantic chemistry.</strong> Real <strong className="text-white/60">relationship compatibility</strong> extends beyond name calculations. Psychologists emphasize <strong className="text-white/60">shared values</strong>, <strong className="text-white/60">communication styles</strong>, <strong className="text-white/60">emotional intelligence</strong>, and <strong className="text-white/60">attachment patterns</strong> as key predictors of a lasting <strong className="text-white/60">soulmate connection</strong>.
                   </p>
 
                   <p>
-                    Dr. Gary Chapman&#39;s Five Love Languages framework shows that partners express affection through words of affirmation, quality time, acts of service, physical touch, and gifts. Understanding your partner&#39;s primary love language can dramatically improve emotional connection. Take the <a href="/love-tools/love-language-quiz" className="text-fuchsia-300 hover:text-fuchsia-200 underline underline-offset-2 transition-colors">Love Language Quiz</a> to learn yours.
+                    <strong className="text-white/70">Emotional compatibility in relationships.</strong> Dr. Gary Chapman&#39;s Five Love Languages framework shows that partners express affection through words of affirmation, quality time, acts of service, physical touch, and gifts. Understanding your partner&#39;s primary love language can dramatically improve <strong className="text-white/60">emotional compatibility</strong>. Take the <a href="/love-tools/love-language-quiz" className="text-fuchsia-300 hover:text-fuchsia-200 underline underline-offset-2 transition-colors">Love Language Quiz</a> to learn yours.
                   </p>
 
                   <p>
-                    Dr. John Gottman&#39;s research on relationship psychology identifies contempt, criticism, defensiveness, and stonewalling as predictors of relationship distress. Couples who instead practice active listening, express regular appreciation, and maintain healthy boundaries report substantially higher satisfaction.
+                    Dr. John Gottman&#39;s research on relationship psychology identifies contempt, criticism, defensiveness, and stonewalling as predictors of relationship distress. Couples who instead practice active listening, express regular appreciation, and maintain healthy boundaries report substantially higher satisfaction. These practices build <strong className="text-white/60">trust</strong> and deepen <strong className="text-white/60">attraction</strong> over time.
                   </p>
 
                   <p>
@@ -942,7 +1024,7 @@ export default function LoveCalculatorPage() {
                   </p>
 
                   <p>
-                    <strong className="text-white/70">Building a stronger bond.</strong> Whether your affection score is 60% or 100%, every relationship can deepen. Couples who create <strong className="text-white/60">shared rituals</strong>, practice <strong className="text-white/60">vulnerability</strong>, and prioritize <strong className="text-white/60">quality time</strong> experience deeper intimacy and lasting satisfaction. Use this name match tool as a conversation starter — then invest in nurturing trust, attraction, and emotional closeness. Explore <a href="/relationship-advisor" className="text-fuchsia-300 hover:text-fuchsia-200 underline underline-offset-2 transition-colors">AI Relationship Advice</a> for personalized guidance.
+                    <strong className="text-white/70">Building a stronger bond.</strong> Whether your affection score is 60% or 100%, every relationship can deepen. Couples who create <strong className="text-white/60">shared rituals</strong>, practice <strong className="text-white/60">vulnerability</strong>, and prioritize <strong className="text-white/60">quality time</strong> experience deeper intimacy and lasting satisfaction. Use this name match tool as a conversation starter — then invest in nurturing <strong className="text-white/60">trust</strong>, <strong className="text-white/60">attraction</strong>, and emotional closeness. Explore <a href="/relationship-advisor" className="text-fuchsia-300 hover:text-fuchsia-200 underline underline-offset-2 transition-colors">AI Relationship Advice</a> for personalized guidance.
                   </p>
 
                   <div className="my-4 sm:my-6 p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-gradient-to-r from-fuchsia-500/8 via-pink-500/8 to-amber-500/8 border border-white/[0.06]">
@@ -1068,7 +1150,7 @@ export default function LoveCalculatorPage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
               {RELATIVE_TOOLS.map((tool) => (
                 <a
                   key={tool.href}

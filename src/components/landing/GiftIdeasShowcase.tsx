@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -86,12 +86,13 @@ export default function GiftIdeasShowcase() {
             className="lg:col-span-2 relative overflow-hidden rounded-[20px] sm:rounded-[40px] min-h-[280px] sm:min-h-[620px] group"
           >
             <div className="absolute inset-0">
-              <Image
+              <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780856927/nina-mercado-CnrDuY0tFrg-unsplash_mw0tne.jpg"
                 alt="Luxury Romantic Gifts - Thoughtful gift ideas for couples on LoveVerse"
                 fill
                 sizes="(max-width: 1024px) 100vw, 66vw"
                 className="object-cover group-hover:scale-105 transition duration-1000"
+                variant="hero"
               />
             </div>
 

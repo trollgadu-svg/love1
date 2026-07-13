@@ -1,32 +1,37 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Free Love Percentage Calculator | LoveVerse",
+  metadataBase: new URL("https://myloveverse.com"),
+  title: "Love Percentage Calculator | Free Love Calculator | LoveVerse",
   description:
-    "Calculate your free love percentage with LoveVerse's Love Calculator. Discover your compatibility score, love match, and relationship compatibility instantly.",
+    "Calculate your love percentage instantly with LoveVerse's free Love Calculator. Discover your compatibility score, love match, romantic compatibility, and relationship insights in seconds.",
   keywords: [
     "love percentage calculator",
     "love calculator",
+    "free love calculator",
     "love match calculator",
     "love compatibility calculator",
-    "relationship compatibility",
+    "love calculator by name",
+    "love compatibility by name",
+    "name compatibility calculator",
+    "true love percentage",
+    "couple love calculator",
+    "love percentage by names",
+    "online love calculator",
+    "love match percentage",
     "crush calculator",
     "love score",
     "true love calculator",
     "romantic compatibility",
-    "relationship match",
     "partner compatibility",
     "couple compatibility",
     "love meter",
     "love percentage test",
-    "compatibility percentage",
-    "relationship score",
     "love prediction",
     "romance calculator",
     "crush compatibility",
     "love percentage by name",
     "love test online",
-    "free love calculator",
     "best love calculator",
     "love compatibility score",
     "relationship test",
@@ -37,29 +42,38 @@ export const metadata: Metadata = {
     "romance match",
     "love score test",
   ],
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+    },
+  ],
+  creator: "LoveVerse",
+  publisher: "LoveVerse",
+  applicationName: "LoveVerse",
+  category: "Love Calculator",
   openGraph: {
-    title: "Free Love Percentage Calculator | LoveVerse",
+    title: "Love Percentage Calculator | Free Love Calculator",
     description:
-      "Calculate your love percentage free with LoveVerse's love calculator and discover your compatibility score, romantic match potential, and relationship insights instantly.",
+      "Calculate your love percentage instantly with LoveVerse's free Love Calculator. Discover your compatibility score, love match, romantic compatibility, and relationship insights in seconds.",
     url: "https://myloveverse.com/love-tools/love-percentage-calculator",
     type: "website",
     siteName: "LoveVerse",
     locale: "en_US",
     images: [
       {
-        url: "/og/love-tools.jpg",
+        url: "/og/love-percentage-calculator.jpg",
         width: 1200,
         height: 630,
-        alt: "LoveVerse Free Love Percentage Calculator Tool",
+        alt: "LoveVerse Love Percentage Calculator - Free Love Compatibility Tool",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free Love Percentage Calculator | LoveVerse",
+    title: "Love Percentage Calculator | Free Love Calculator",
     description:
-      "Calculate your love percentage free with LoveVerse's love calculator and discover your compatibility score, romantic match potential, and relationship insights instantly.",
-    images: ["/og/love-tools.jpg"],
+      "Calculate your love percentage instantly with LoveVerse's free Love Calculator. Discover your compatibility score, love match, romantic compatibility, and relationship insights in seconds.",
+    images: ["/og/love-percentage-calculator.jpg"],
     site: "@loveverse",
   },
   alternates: {
@@ -73,7 +87,11 @@ export const metadata: Metadata = {
       follow: true,
       "max-image-preview": "large",
       "max-snippet": -1,
+      "max-video-preview": -1,
     },
+  },
+  other: {
+    "theme-color": "#ec4899",
   },
 };
 

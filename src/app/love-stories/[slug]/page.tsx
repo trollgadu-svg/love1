@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import type { LoveStory, FAQItem } from "@/types/loveStories";
 
 import { realLoveStories } from "../data/realLoveStories";
@@ -25,6 +25,11 @@ import AuthorSection from "@/components/editorial/AuthorSection";
 import ShareSection from "@/components/editorial/ShareSection";
 import PrevNextNav from "@/components/editorial/PrevNextNav";
 import ReferencesSection from "@/components/editorial/ReferencesSection";
+import StoryIntroduction from "@/components/editorial/StoryIntroduction";
+import StoryThemes from "@/components/editorial/StoryThemes";
+import EditorialNote from "@/components/editorial/EditorialNote";
+import EmotionalIntensity from "@/components/editorial/EmotionalIntensity";
+import EmotionGroupedRelated from "@/components/editorial/EmotionGroupedRelated";
 
 import {
   getRelatedStories,
@@ -160,8 +165,6 @@ export async function generateMetadata({
       apple: "/apple-touch-icon.png",
     },
 
-    themeColor: "#FFFDF9",
-
     openGraph: {
       title: story.seoTitle,
       description: story.seoDescription,
@@ -192,6 +195,14 @@ export async function generateMetadata({
     },
   };
 }
+
+/* ------------------------------------------------------------------ */
+/*  VIEWPORT                                                           */
+/* ------------------------------------------------------------------ */
+
+export const viewport: Viewport = {
+  themeColor: "#FFFDF9",
+};
 
 /* ------------------------------------------------------------------ */
 /*  PAGE                                                               */
@@ -279,32 +290,57 @@ export default async function StoryPage({
       {/* 1. HERO */}
       <EditorialHero story={story} />
 
-      {/* 2. STORY CONTENT */}
+      {/* 2. EDITORIAL NOTE (EEAT) */}
+      <EditorialNote note={story.editorialNote} />
+
+      {/* 3. STORY INTRODUCTION */}
+      {story.storyIntroduction && (
+        <StoryIntroduction introduction={story.storyIntroduction} />
+      )}
+
+      {/* 4. STORY THEMES */}
+      {story.themes && story.themes.length > 0 && (
+        <StoryThemes themes={story.themes} />
+      )}
+
+      {/* 5. EMOTIONAL INTENSITY & RICH FEATURES */}
+      {story.emotionalIntensity && (
+        <EmotionalIntensity
+          intensity={story.emotionalIntensity}
+          mood={story.mood}
+          bestReadWith={story.bestReadWith}
+          readingPlaylist={story.readingPlaylist}
+          favoriteQuote={story.favoriteQuote}
+          engagementQuestion={story.engagementQuestion}
+        />
+      )}
+
+      {/* 6. STORY CONTENT */}
       <EditorialStoryContent story={story} />
 
-      {/* 3. PULL QUOTE */}
+      {/* 7. PULL QUOTE */}
       {sampleQuote && (
         <LuxuryQuote quote={sampleQuote} author={story.title} />
       )}
 
-      {/* 4. GALLERY */}
+      {/* 8. GALLERY */}
       {galleryImages.length >= 3 && (
         <EditorialGallery images={galleryImages} />
       )}
 
-      {/* 5. LOVE LESSON */}
+      {/* 9. LOVE LESSON */}
       <LoveLesson lessons={sampleLessons} />
 
-      {/* 6. DESTINATION SHOWCASE */}
+      {/* 10. DESTINATION SHOWCASE */}
       <DestinationShowcase />
 
-      {/* 7. AUTHOR SECTION */}
+      {/* 11. AUTHOR SECTION */}
       <AuthorSection story={story} />
 
-      {/* 8. FAQ SECTION */}
+      {/* 12. FAQ SECTION */}
       <FAQSection items={faqItems} />
 
-      {/* 9. SHARE SECTION */}
+      {/* 13. SHARE SECTION */}
       <ShareSection
         url={storyUrl}
         title={story.title}
@@ -312,19 +348,25 @@ export default async function StoryPage({
         image={story.image}
       />
 
-      {/* 10. PREVIOUS / NEXT NAVIGATION */}
+      {/* 14. PREVIOUS / NEXT NAVIGATION */}
       <PrevNextNav prev={navigation.prev} next={navigation.next} />
 
-      {/* 11. RELATED STORIES */}
+      {/* 15. RELATED STORIES */}
       <MinimalRelatedArticles articles={relatedStories} />
 
-      {/* 12. INTERNAL LINKS HUB */}
+      {/* 16. EMOTION-GROUPED RELATED STORIES */}
+      <EmotionGroupedRelated
+        currentStory={story}
+        allStories={loveStories}
+      />
+
+      {/* 17. INTERNAL LINKS HUB */}
       <InternalLinksHub />
 
-      {/* 13. REFERENCES */}
+      {/* 18. REFERENCES */}
       <ReferencesSection story={story} />
 
-      {/* 14. LUXURY CTA */}
+      {/* 19. LUXURY CTA */}
       <LuxuryCTA />
     </main>
   );

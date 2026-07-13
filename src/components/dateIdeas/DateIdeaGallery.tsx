@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+﻿import { SmartImage } from "@/components/ui/SmartImage";
 
 const defaultGalleryImages = [
   "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
@@ -29,7 +29,7 @@ export default function DateIdeaGallery({ images }: { images?: string[] }) {
           return (
             <div key={`${src}-${index}`} className="overflow-hidden rounded-[32px] bg-slate-950/5 shadow-[0_30px_60px_rgba(15,23,42,0.12)] transition duration-700 hover:-translate-y-1 hover:shadow-[0_40px_90px_rgba(15,23,42,0.18)]">
               <div className="relative w-full overflow-hidden" style={{ minHeight: heights[index] }}>
-                <Image src={src} alt="Luxury date idea" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+                <SmartImage src={src} alt="Luxury date idea" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" variant="gallery" />
               </div>
             </div>
           );

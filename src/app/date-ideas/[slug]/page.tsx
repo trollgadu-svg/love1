@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { dateIdeas } from "@/data/dateIdeas";
 
 import DateIdeaDetailHero from "@/components/dateIdeas/DateIdeaDetailHero";
@@ -27,14 +27,7 @@ import ShareSection from "@/components/editorial/ShareSection";
 import ReferencesSection from "@/components/editorial/ReferencesSection";
 
 import {
-  buildDateIdeaArticleSchema,
-  buildDateIdeaWebPageSchema,
-  buildDateIdeaBreadcrumbSchema,
-  buildDateIdeaFAQPageSchema,
-  buildDateIdeaImageObjectSchema,
-  buildOrganizationSchema,
-  buildWebSiteSchema,
-  buildSpeakableSpecification,
+  buildDateIdeaGraphSchema,
 } from "@/lib/schema-builders";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -122,8 +115,6 @@ export async function generateMetadata({
       apple: "/apple-touch-icon.png",
     },
 
-    themeColor: "#FFFDF9",
-
     openGraph: {
       title: idea.seoTitle,
       description: idea.seoDescription,
@@ -156,6 +147,14 @@ export async function generateMetadata({
 }
 
 /* ------------------------------------------------------------------ */
+/*  VIEWPORT                                                           */
+/* ------------------------------------------------------------------ */
+
+export const viewport: Viewport = {
+  themeColor: "#FFFDF9",
+};
+
+/* ------------------------------------------------------------------ */
 /*  PAGE                                                               */
 /* ------------------------------------------------------------------ */
 
@@ -175,14 +174,7 @@ export default async function DateIdeaPage({
 
   /* ---- JSON-LD Schemas ---- */
 
-  const articleSchema = buildDateIdeaArticleSchema(idea);
-  const webPageSchema = buildDateIdeaWebPageSchema(idea);
-  const breadcrumbSchema = buildDateIdeaBreadcrumbSchema(idea);
-  const faqSchema = buildDateIdeaFAQPageSchema(idea.faqs);
-  const heroImageSchema = buildDateIdeaImageObjectSchema(idea);
-  const organizationSchema = buildOrganizationSchema();
-  const webSiteSchema = buildWebSiteSchema();
-  const speakableSpec = buildSpeakableSpecification();
+  const graphSchema = buildDateIdeaGraphSchema(idea);
 
   /* ---- Breadcrumb items ---- */
 
@@ -197,46 +189,16 @@ export default async function DateIdeaPage({
       role="main"
       aria-label={`${idea.title} - Date Idea Guide`}
     >
-      {/* ===== SCHEMA.ORG MARKUP ===== */}
+      {/* ===== SCHEMA.ORG MARKUP — Single @graph ===== */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      {faqSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-        />
-      )}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(heroImageSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSpec) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema) }}
       />
 
       {/* ===== VISIBLE BREADCRUMB ===== */}
       <BreadcrumbNav items={breadcrumbItems} />
 
-      {/* HERO */}
+      {/* HERO - LCP Image loaded with high priority */}
       <DateIdeaDetailHero idea={idea} />
 
       {/* TRUST INDICATORS */}
@@ -244,6 +206,48 @@ export default async function DateIdeaPage({
 
       {/* OVERVIEW */}
       <DateIdeaOverview idea={idea} />
+
+      {/* QUICK IDEAS — Fast list before detailed guide */}
+      {idea.quickIdeas && idea.quickIdeas.length > 0 && (
+        <section
+          id="quick-ideas"
+          className="relative py-12 sm:py-16 lg:py-24 overflow-hidden"
+          aria-labelledby="quick-ideas-heading"
+        >
+          <div className="absolute inset-0 bg-linear-to-b from-rose-50/50 to-transparent" />
+          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div className="text-center mb-10 sm:mb-14">
+              <span className="inline-block text-[#ff2f7b] uppercase tracking-[0.25em] text-xs font-black">
+                Quick Ideas
+              </span>
+              <h2
+                id="quick-ideas-heading"
+                className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]"
+              >
+                Quick Birthday Date Ideas
+              </h2>
+              <p className="mt-3 text-[#5A5552] text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+                Looking for fast inspiration? Here are 10 quick birthday date ideas you can plan right now.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-5xl mx-auto">
+              {idea.quickIdeas.map((quickIdea, idx) => (
+                <div
+                  key={idx}
+                  className="flex items-center gap-3 p-4 bg-white rounded-xl border border-[rgba(23,23,23,0.06)] shadow-sm hover:shadow-md transition-shadow duration-300"
+                >
+                  <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#ff2f7b]/10 flex items-center justify-center text-[#ff2f7b] text-xs font-black">
+                    {idx + 1}
+                  </span>
+                  <span className="text-[#171717] text-sm font-medium">
+                    {quickIdea}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* STORY INTRO */}
       <DateIdeaStoryIntro idea={idea} />
@@ -299,6 +303,61 @@ export default async function DateIdeaPage({
         <DateIdeaBudgetGuide budgetGuide={idea.budgetGuide} />
       )}
 
+      {/* COMPARISON TABLE */}
+      {idea.comparisonTable && idea.comparisonTable.length > 0 && (
+        <section
+          id="comparison-table"
+          className="relative py-12 sm:py-16 lg:py-24 overflow-hidden"
+          aria-labelledby="comparison-heading"
+        >
+          <div className="absolute inset-0 bg-[#0a0a0f]" />
+          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div className="text-center mb-10 sm:mb-14">
+              <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
+                <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
+                <span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">
+                  Budget Comparison
+                </span>
+              </div>
+              <h2
+                id="comparison-heading"
+                className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]"
+              >
+                <span className="bg-gradient-to-r from-white via-amber-100 to-amber-200 bg-clip-text text-transparent">
+                  Birthday Date Budget Comparison
+                </span>
+              </h2>
+            </div>
+            <div className="overflow-x-auto max-w-4xl mx-auto">
+              <table className="w-full text-left border-collapse">
+                <caption className="sr-only">
+                  Birthday date ideas comparison by budget, best option, and estimated time required
+                </caption>
+                <thead>
+                  <tr className="border-b border-white/10">
+                    <th scope="col" className="py-4 px-6 text-white/60 text-xs uppercase tracking-[0.2em] font-bold">Budget</th>
+                    <th scope="col" className="py-4 px-6 text-white/60 text-xs uppercase tracking-[0.2em] font-bold">Best Idea</th>
+                    <th scope="col" className="py-4 px-6 text-white/60 text-xs uppercase tracking-[0.2em] font-bold">Time</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {idea.comparisonTable.map((row, idx) => (
+                    <tr
+                      key={idx}
+                      className="border-b border-white/5 hover:bg-white/[0.02] transition-colors"
+                    >
+                      <td className="py-4 px-6 text-white font-bold">{row.budget}</td>
+                      <td className="py-4 px-6 text-white/70">{row.bestIdea}</td>
+                      <td className="py-4 px-6 text-white/50">{row.time}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* TIPS */}
       {idea.tips && idea.tips.length > 0 && <DateIdeaTips tips={idea.tips} />}
 
@@ -307,8 +366,59 @@ export default async function DateIdeaPage({
         <DateIdeaRichContent sections={idea.richContent} idea={idea} />
       )}
 
+      {/* PEOPLE ALSO ASK */}
+      {idea.peopleAlsoAsk && idea.peopleAlsoAsk.length > 0 && (
+        <section
+          className="relative py-12 sm:py-16 lg:py-24 overflow-hidden"
+          aria-labelledby="paa-heading"
+        >
+          <div className="absolute inset-0 bg-[#F6EEE7]" />
+          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div className="text-center mb-10 sm:mb-14">
+              <span className="inline-block text-[#ff2f7b] uppercase tracking-[0.25em] text-xs font-black">
+                People Also Ask
+              </span>
+              <h2
+                id="paa-heading"
+                className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]"
+              >
+                People Also Ask About Birthday Dates
+              </h2>
+            </div>
+            <div className="space-y-4 max-w-4xl mx-auto">
+              {idea.peopleAlsoAsk.map((paa, idx) => (
+                <div
+                  key={idx}
+                  className="bg-white rounded-2xl p-6 sm:p-8 border border-[rgba(23,23,23,0.06)] shadow-sm"
+                >
+                  <h3 className="text-[#171717] text-base sm:text-lg font-bold mb-3">
+                    {paa.question}
+                  </h3>
+                  <p className="text-[#5A5552] text-sm sm:text-base leading-relaxed">
+                    {paa.answer}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* FAQ */}
       {idea.faqs && idea.faqs.length > 0 && <DateIdeaFAQ faqs={idea.faqs} />}
+
+      {/* EEAT NOTE */}
+      {idea.eeatNote && (
+        <section className="relative py-8 sm:py-10 overflow-hidden">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div className="max-w-4xl mx-auto p-4 sm:p-6 bg-[#F6EEE7] rounded-2xl border border-[rgba(183,110,121,0.15)]">
+              <p className="text-[#5A5552] text-xs sm:text-sm leading-relaxed text-center italic">
+                {idea.eeatNote}
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* QUOTE */}
       {idea.quote && <DateIdeaQuote quote={idea.quote} />}
@@ -394,18 +504,20 @@ export default async function DateIdeaPage({
                   Reading Time
                 </p>
                 <p className="text-[#171717] text-[15px] sm:text-[16px] font-semibold font-[Poppins]">
-                  {idea.richContent?.length
-                    ? `${Math.max(
-                        1,
-                        Math.ceil(
-                          idea.richContent.reduce(
-                            (acc, section) =>
-                              acc + section.content.split(/\s+/).filter(Boolean).length,
-                            0
-                          ) / 200
-                        )
-                      )} min read`
-                    : "5 min read"}
+                  {(() => {
+                    // Calculate from ALL content for a more accurate reading time
+                    const allContent = [
+                      idea.storyIntro,
+                      ...(idea.richContent?.map((s) => s.content) || []),
+                      idea.lastingMemories || "",
+                      idea.howToPlan || "",
+                      ...(idea.faqs?.map((f) => `${f.question} ${f.answer}`) || []),
+                      ...(idea.tips?.join(" ") || ""),
+                      idea.quote || "",
+                    ].filter(Boolean).join(" ");
+                    const wordCount = allContent.split(/\s+/).filter(Boolean).length;
+                    return `${Math.max(1, Math.ceil(wordCount / 200))} min read`;
+                  })()}
                 </p>
               </div>
             </div>

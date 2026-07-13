@@ -13,7 +13,7 @@ export default function DateIdeaDetailHero({ idea }: Props) {
       <div className="absolute inset-0">
         <SmartImage
           src={idea.image}
-          alt={idea.title}
+          alt={`Romantic ${idea.title} — a dreamy celebration for couples`}
           fill
           className="object-cover"
           variant="hero"
@@ -35,6 +35,10 @@ export default function DateIdeaDetailHero({ idea }: Props) {
         <h1 className="text-white text-2xl sm:text-4xl md:text-6xl lg:text-7xl font-black leading-[0.95] tracking-tight mb-3 md:mb-6">
           {idea.title}
         </h1>
+
+        <p className="text-white/70 text-xs sm:text-base md:text-xl max-w-3xl leading-relaxed mb-3 md:mb-4 font-semibold">
+          Discover 50 romantic birthday date ideas for every budget, personality, and relationship stage.
+        </p>
 
         <p className="text-white/50 text-xs sm:text-base md:text-xl max-w-3xl leading-relaxed mb-6 md:mb-10">
           {idea.excerpt}

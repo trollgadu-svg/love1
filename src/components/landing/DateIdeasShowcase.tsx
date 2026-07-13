@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -85,12 +85,13 @@ export default function DateIdeasShowcase() {
             className="lg:col-span-2 relative overflow-hidden rounded-[20px] sm:rounded-[40px] min-h-[280px] sm:min-h-[600px] group"
           >
             <div className="absolute inset-0">
-              <Image
+              <SmartImage
                 src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=2000"
                 alt="Luxury Date Ideas - Romantic experiences for couples on LoveVerse"
                 fill
                 sizes="(max-width: 1024px) 100vw, 66vw"
                 className="object-cover group-hover:scale-105 transition duration-1000"
+                variant="hero"
               />
             </div>
 

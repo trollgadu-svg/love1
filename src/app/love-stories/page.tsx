@@ -39,9 +39,9 @@ import {
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
   title:
-    "Real Love Stories, Romantic Stories & Emotional Love Journeys | LoveVerse",
+    "Emotional Love Stories: 50+ Heart Touching & Heartbreaking Love Stories (2026) | LoveVerse",
   description:
-    "Discover real love stories, soulmate journeys, romantic memories, proposal stories, heartbreak experiences and emotional love stories from around the world.",
+    "Discover 50+ emotional love stories that will touch your heart. Read heartbreaking real love stories, sad love stories, touching romantic stories and deep soulmate connections. Experience love, loss, and healing through authentic narratives.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
   publisher: "LoveVerse",
@@ -53,9 +53,14 @@ export const metadata: Metadata = {
   ],
   category: "Love Stories",
   keywords: [
-    "real love stories",
-    "romantic love stories",
     "emotional love stories",
+    "heartbreaking love stories",
+    "sad love stories",
+    "emotional romantic stories",
+    "real love stories",
+    "touching love stories",
+    "emotional love story",
+    "romantic love stories",
     "soulmate stories",
     "proposal stories",
     "heartbreak stories",

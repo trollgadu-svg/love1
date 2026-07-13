@@ -1,5 +1,6 @@
 ﻿import { Metadata } from 'next';
 import Link from 'next/link';
+import { SmartImage } from '@/components/ui/SmartImage';
 import { realLoveStories } from '../../love-stories/data/realLoveStories';
 
 export const metadata: Metadata = {
@@ -493,8 +494,8 @@ export default function GiftsForBoyfriendPage() {
     <main className="min-h-screen bg-[#F8F5EF]">
       {/* Hero Section - Full-Screen Luxury */}
       <section className="relative overflow-hidden min-h-[85vh] flex items-center justify-center px-6">
-        <div className="absolute inset-0">
-          <div className="absolute inset-0 bg-[url('https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg')] bg-cover bg-center" />
+          <div className="absolute inset-0">
+          <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg" alt="Best gifts for boyfriend hero" fill className="object-cover" priority variant="hero" />
           <div className="absolute inset-0 bg-black/65" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/30" />
         </div>
@@ -578,10 +579,10 @@ export default function GiftsForBoyfriendPage() {
               <div
                 key={index}
                 className="relative aspect-[4/3] overflow-hidden rounded-[40px] shadow-2xl group transition duration-700 hover:scale-[1.02]"
-                style={{ backgroundImage: `linear-gradient(180deg, rgba(15,23,42,0.25), rgba(15,23,42,0.65)), url(${block.image})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
                 role="img"
                 aria-label={block.alt || block.title}
               >
+                <SmartImage src={block.image} alt={block.alt || block.title} fill className="object-cover" variant="card" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
                 <div className="relative flex h-full flex-col justify-end p-8 text-white">
                   <span className="text-sm uppercase tracking-[0.3em] text-white/80 mb-3">Gift Occasion</span>
@@ -641,11 +642,11 @@ export default function GiftsForBoyfriendPage() {
             {personalityCards.map((personality) => (
               <article key={personality.label} className="rounded-[40px] overflow-hidden shadow-2xl relative group">
                 <div
-                  className="relative h-80 bg-cover bg-center"
-                  style={{ backgroundImage: `url(${personality.image})` }}
+                  className="relative h-80"
                   role="img"
                   aria-label={personality.alt}
                 >
+                  <SmartImage src={personality.image} alt={personality.alt} fill className="object-cover" variant="card" />
                   <div className="absolute inset-0 bg-black/30" />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/90 via-transparent to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white">
@@ -678,7 +679,9 @@ export default function GiftsForBoyfriendPage() {
                 className="group relative overflow-hidden rounded-[50px] bg-[#111111] shadow-2xl transition-transform duration-500 hover:scale-105"
               >
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(201,169,110,0.2),transparent_25%),linear-gradient(180deg,rgba(17,17,17,0.4),rgba(17,17,17,0.9))]" />
-                <div className="absolute inset-0 bg-cover bg-center opacity-70" style={{ backgroundImage: `url(${story.image})` }} />
+                <div className="absolute inset-0 opacity-70">
+                  <SmartImage src={story.image} alt={story.title} fill className="object-cover" variant="featured" />
+                </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80" />
                 <div className="relative flex h-[350px] md:h-[500px] flex-col justify-end p-8 text-white">
                   <span className="text-sm uppercase tracking-[0.35em] text-[#C9A96E]/90 mb-3">Real Love Story</span>
@@ -703,7 +706,7 @@ export default function GiftsForBoyfriendPage() {
             {featuredGalleryCards.map((card) => (
               <div key={card.title} className="group relative overflow-hidden rounded-[32px] border border-white/70 bg-white shadow-[0_30px_80px_rgba(17,17,17,0.08)] transition-transform duration-500 hover:-translate-y-1">
                 <div className="relative h-72 overflow-hidden">
-                  <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: `url(${card.image})` }} role="img" aria-label={card.alt} />
+                  <SmartImage src={card.image} alt={card.alt} fill className="object-cover transition-transform duration-700 group-hover:scale-105" variant="card" />
                   <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0.08),rgba(0,0,0,0.52))]" />
                   <div className="absolute inset-x-0 bottom-0 p-6">
                     <span className="inline-flex rounded-full bg-white/20 px-3 py-1 text-xs uppercase tracking-[0.35em] text-white/90">LOVEVERSE PICK</span>
@@ -759,10 +762,10 @@ export default function GiftsForBoyfriendPage() {
                 key={destination.label}
                 href={destination.href}
                 className="group relative h-[280px] md:h-[380px] overflow-hidden rounded-[32px] bg-gray-900 text-white shadow-2xl"
-                style={{ backgroundImage: `url(${destination.image})`, backgroundSize: 'cover', backgroundPosition: 'center' }}
                 role="img"
                 aria-label={destination.alt}
               >
+                <SmartImage src={destination.image} alt={destination.alt} fill className="object-cover" variant="card" />
                 <div className="absolute inset-0 bg-black/35 transition group-hover:bg-black/45" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-8">
@@ -943,7 +946,9 @@ export default function GiftsForBoyfriendPage() {
 
           <div className="mt-12 grid gap-10">
             <article className="grid gap-6 lg:grid-cols-[1fr_0.9fr] items-center rounded-[32px] border border-[#111111]/10 bg-[#F8F5EF] p-8 shadow-sm">
-              <div className="overflow-hidden rounded-[28px] bg-[url('https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116429/pexels-this-and-no-internet-25-288559-35336025_xxhrq7.jpg')] bg-cover bg-center h-72" role="img" aria-label="Luxury birthday gifts for boyfriend with wrapped presents" />
+              <div className="overflow-hidden rounded-[28px] relative h-72">
+                <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116429/pexels-this-and-no-internet-25-288559-35336025_xxhrq7.jpg" alt="Luxury birthday gifts for boyfriend with wrapped presents" fill className="object-cover" variant="card" />
+              </div>
               <div>
                 <h3 className="text-2xl font-semibold text-[#111111]">What Makes a Gift Truly Memorable?</h3>
                 <p className="mt-4 text-[#111111]/60">Relevance, thoughtfulness, and presentation turn an item into a moment. Gifts that reflect his interests and your shared story feel far more meaningful than anything generic. A personalized <Link href="/gifts/luxury-romantic-gifts" className="text-[#C9A96E] hover:text-[#C9A96E]/80 underline">luxury gift</Link> with a heartfelt note creates an unforgettable experience.</p>
@@ -956,7 +961,9 @@ export default function GiftsForBoyfriendPage() {
             </article>
 
             <article className="grid gap-6 lg:grid-cols-[0.9fr_1fr] items-center rounded-[32px] border border-[#111111]/10 bg-[#F8F5EF] p-8 shadow-sm">
-              <div className="overflow-hidden rounded-[28px] bg-[url('https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025836/pexels-roman-odintsov-6334621_lmqybx.jpg')] bg-cover bg-center h-72" role="img" aria-label="Luxury grooming and self-care gifts for boyfriend" />
+              <div className="overflow-hidden rounded-[28px] relative h-72">
+                <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025836/pexels-roman-odintsov-6334621_lmqybx.jpg" alt="Luxury grooming and self-care gifts for boyfriend" fill className="object-cover" variant="card" />
+              </div>
               <div>
                 <h3 className="text-2xl font-semibold text-[#111111]">How To Choose With Confidence</h3>
                 <p className="mt-4 text-[#111111]/60">Start with his personality, the occasion, and your budget. For guidance, explore our guides on <Link href="/gifts/experience-gifts-for-couples" className="text-[#C9A96E] hover:text-[#C9A96E]/80 underline">experience gifts</Link> or <Link href="/gifts/personalized-romantic-gifts" className="text-[#C9A96E] hover:text-[#C9A96E]/80 underline">personalized gifts</Link>. Then build a gift that feels meaningful and well-matched to what he loves.</p>

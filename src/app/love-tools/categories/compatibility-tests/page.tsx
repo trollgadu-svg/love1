@@ -27,6 +27,7 @@ import {
   Lock,
   Smartphone,
   ChevronDown,
+  ChevronRight,
 } from "lucide-react";
 import { loveTools } from "@/data/loveTools";
 import {
@@ -161,15 +162,55 @@ const compatibilityTypes = [
 
 export default function CompatibilityTestsPage() {
   const catTools = loveTools.filter((t) => t.category === "compatibility-tests");
+  const SITE_URL = "https://myloveverse.com";
+  const compatibilityToolItems = [
+    { name: "Relationship Compatibility Test", url: "/love-tools/relationship-compatibility-test", description: "Deep relationship analysis across values, communication, lifestyle, emotional connection, and future goals." },
+    { name: "Marriage Compatibility Test", url: "/love-tools/marriage-compatibility-test", description: "Evaluate communication, trust, finances, family values, and future goals for marriage readiness." },
+    { name: "Crush Compatibility Test", url: "/love-tools/crush-compatibility-test", description: "Discover if your crush feels the same way with fun and insightful compatibility assessment." },
+    { name: "Soulmate Calculator", url: "/love-tools/soulmate-calculator", description: "Discover if you've found your true soulmate with romantic compatibility analysis." },
+    { name: "Zodiac Compatibility Calculator", url: "/love-tools/zodiac-compatibility-calculator", description: "Explore cosmic compatibility between zodiac signs and astrological connections." },
+    { name: "Love Language Quiz", url: "/love-tools/love-language-quiz", description: "Discover your primary love language from the 5 Love Languages framework." },
+    { name: "Attachment Style Test", url: "/attachment-style-test", description: "Understand how your attachment style shapes your relationships." },
+    { name: "Love Percentage Calculator", url: "/love-tools/love-percentage-calculator", description: "Calculate romantic potential with a fun name-based love percentage." },
+  ];
 
   const schemaData = [
     organizationSchema(),
     websiteSchema(),
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: "Compatibility Tests for Couples — Free Relationship & Love Compatibility Quizzes",
+      description: "Free relationship compatibility tests, love quizzes, and couple assessments to understand your alignment across values, communication, lifestyle, and future goals.",
+      url: `${SITE_URL}/love-tools/categories/compatibility-tests`,
+      datePublished: "2026-01-15",
+      dateModified: "2026-07-13",
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: [".speakable-content"],
+      },
+    },
     collectionPageSchema({
       name: "Compatibility Tests for Couples",
       description: "Free relationship compatibility tests, love quizzes, and couple assessments to understand your alignment across values, communication, lifestyle, and future goals.",
       url: "/love-tools/categories/compatibility-tests",
     }),
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: "Compatibility Tests Collection",
+      description: "Free compatibility tests and relationship assessments for couples.",
+      url: `${SITE_URL}/love-tools/categories/compatibility-tests`,
+      numberOfItems: compatibilityToolItems.length,
+      itemListOrder: "http://schema.org/ItemListOrderAscending",
+      itemListElement: compatibilityToolItems.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.name,
+        description: item.description,
+        url: `${SITE_URL}${item.url}`,
+      })),
+    },
     breadcrumbSchema([
       { name: "Home", url: "/" },
       { name: "Love Tools", url: "/love-tools" },
@@ -189,12 +230,27 @@ export default function CompatibilityTestsPage() {
         />
       ))}
 
+      {/* ─────── VISIBLE BREADCRUMBS ─────── */}
+      <nav className="max-w-7xl mx-auto px-5 pt-4 md:pt-6" aria-label="Breadcrumb">
+        <ol className="flex flex-wrap items-center gap-1.5 text-[10px] md:text-xs text-white/40 font-medium">
+          <li>
+            <Link href="/" className="hover:text-violet-400 transition-colors">Home</Link>
+          </li>
+          <li className="text-white/20"><ChevronRight className="w-3 h-3" strokeWidth={2} /></li>
+          <li>
+            <Link href="/love-tools" className="hover:text-violet-400 transition-colors">Love Tools</Link>
+          </li>
+          <li className="text-white/20"><ChevronRight className="w-3 h-3" strokeWidth={2} /></li>
+          <li className="text-white/60" aria-current="page">Compatibility Tests</li>
+        </ol>
+      </nav>
+
       {/* ─────── HERO ─────── */}
       <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden" aria-label="Compatibility Tests Hero">
         <div className="absolute inset-0">
           <Image
             src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809767/resized_kalegin-0ERqZwmR68k-unsplash_d5gdzy.webp"
-            alt="Couples taking a relationship compatibility test together — LoveVerse free compatibility assessments"
+            alt="Couple taking a free relationship compatibility test on LoveVerse"
             fill
             className="object-cover scale-105"
             priority
@@ -226,8 +282,8 @@ export default function CompatibilityTestsPage() {
             </span>
           </h1>
 
-          <p className="max-w-3xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-8">
-            Deep-dive compatibility assessments designed to help you understand how aligned you are with your partner across values, communication, lifestyle, emotional connection, and long-term goals. <strong className="text-white/80">Free, instant, and expert-designed.</strong>
+          <p className="speakable-content max-w-3xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-8">
+            Take free <strong className="text-white/80">relationship compatibility tests</strong> that evaluate communication, emotional connection, values, lifestyle, and future goals. <strong className="text-white/80">Free, instant, and expert-designed.</strong>
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 md:gap-5 mb-6 md:mb-8">
@@ -247,6 +303,10 @@ export default function CompatibilityTestsPage() {
               );
             })}
           </div>
+
+          <p className="text-xs md:text-sm text-violet-300/60 font-semibold mb-4 uppercase tracking-[0.15em]">
+            Explore {catTools.length} free compatibility tests
+          </p>
 
           <div className="flex flex-wrap justify-center gap-3 md:gap-5">
             <Link
@@ -269,18 +329,19 @@ export default function CompatibilityTestsPage() {
 
           <div className="mt-10 md:mt-16 flex flex-wrap justify-center gap-x-8 gap-y-4 md:gap-x-16">
             {[
-              { icon: CheckCircle, label: "Free Forever" },
-              { icon: Zap, label: "Instant Results" },
-              { icon: Lock, label: "No Signup" },
-              { icon: Award, label: "Expert Designed" },
+              { icon: CheckCircle, count: "10+", label: "Compatibility Tests" },
+              { icon: Zap, count: "100%", label: "Free" },
+              { icon: Clock, count: "3-8 min", label: "Average Completion" },
+              { icon: Lock, count: "Private", label: "Results Stay on Device" },
             ].map((stat) => {
               const Icon = stat.icon;
               return (
                 <div key={stat.label} className="text-center">
-                  <div className="inline-flex items-center justify-center w-10 h-10 md:w-12 md:h-12 rounded-full bg-violet-500/20 border border-violet-500/30 mb-2 mx-auto">
+                  <div className="inline-flex items-center justify-center w-12 h-12 md:w-14 md:h-14 rounded-full bg-violet-500/20 border border-violet-500/30 mb-2 mx-auto">
                     <Icon className="w-5 h-5 md:w-6 md:h-6 text-violet-400" strokeWidth={1.5} />
                   </div>
-                  <p className="text-[10px] md:text-xs uppercase tracking-[0.25em] text-white/40 mt-1 font-semibold">{stat.label}</p>
+                  <p className="text-sm md:text-base font-bold text-white/90">{stat.count}</p>
+                  <p className="text-[10px] md:text-xs uppercase tracking-[0.25em] text-white/40 mt-0.5 font-semibold">{stat.label}</p>
                 </div>
               );
             })}
@@ -316,9 +377,9 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── SEO INTRO ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-4 md:py-6" aria-label="About compatibility tests for couples">
+      <section className="max-w-7xl mx-auto px-5 py-4 md:py-6 speakable-content" aria-label="About compatibility tests for couples">
         <p className="text-xs md:text-sm text-white/50 leading-relaxed max-w-4xl mx-auto text-center">
-          Compatibility tests for couples measure alignment across values, communication styles, emotional connection, lifestyle preferences, and future goals. Whether you are dating, engaged, or married, these free assessments help you identify relationship strengths and growth areas. Discover how well you and your partner truly align.
+          Free couple assessments measure alignment across values, communication styles, emotional connection, lifestyle preferences, and future goals. Whether you are dating, engaged, or married, these free partner compatibility tools help you identify relationship strengths and growth areas. Discover how well you and your partner truly align.
         </p>
       </section>
 

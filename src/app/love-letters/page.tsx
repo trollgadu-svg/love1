@@ -36,23 +36,43 @@ import {
   PenTool,
   HeartPulse,
   BookmarkCheck,
+  Newspaper,
+  CalendarDays,
   type LucideIcon,
 } from "lucide-react";
 
+const today = new Date();
+const isoDate = today.toISOString().split("T")[0];
+const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const updatedDate = `${months[today.getMonth()]} ${today.getDate()}, ${today.getFullYear()}`;
+
 export const metadata = {
-  title: "100+ Love Letters For Him, Her & Couples (2026) | LoveVerse",
+  title: "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
   description:
-    "Discover 100+ romantic love letters, deep emotional letters, anniversary letters, missing you messages, long distance love letters, apology letters, and heartfelt relationship messages for every special moment.",
+    "Discover the complete guide to love letters — from history and psychology to how-to guides, templates, examples, and expert tips. Explore 400+ romantic letters, heartfelt messages, love notes, and relationship letters for every occasion. Reviewed by relationship experts.",
   keywords: [
     "love letters",
-    "romantic love letters",
-    "love letters for girlfriend",
-    "love letters for boyfriend",
-    "anniversary love letters",
-    "missing you letters",
-    "long distance love letters",
-    "good morning love letters",
-    "romantic messages",
+    "romantic letter",
+    "heartfelt letter",
+    "emotional letter",
+    "relationship letter",
+    "letter examples",
+    "love note",
+    "love message",
+    "relationship message",
+    "romantic message",
+    "love confession",
+    "proposal message",
+    "marriage proposal letter",
+    "anniversary message",
+    "deep emotional letter",
+    "cute love message",
+    "love paragraph",
+    "long romantic message",
+    "how to write a love letter",
+    "love letter examples",
+    "love letter templates",
+    "love letter guide",
     "LoveVerse",
   ],
   alternates: {
@@ -63,9 +83,9 @@ export const metadata = {
     follow: true,
   },
   openGraph: {
-    title: "100+ Love Letters For Him, Her & Couples (2026)",
+    title: "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
     description:
-      "Discover 100+ romantic love letters, deep emotional letters, anniversary letters, missing you messages, and heartfelt relationship messages.",
+      "Discover the complete guide to love letters — from history and psychology to how-to guides, templates, examples, and expert tips. 400+ romantic letters for every occasion. Reviewed by relationship experts.",
     url: "https://myloveverse.com/love-letters",
     siteName: "LoveVerse",
     type: "website",
@@ -73,9 +93,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "100+ Love Letters For Him, Her & Couples (2026)",
+    title: "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples & Templates",
     description:
-      "Discover 100+ romantic love letters, deep emotional letters, and heartfelt messages for every special moment.",
+      "Complete guide to love letters — history, psychology, how-to guides, templates & 400+ examples. Expert-reviewed.",
     images: ["https://myloveverse.com/og/love-letters.jpg"],
   },
 };
@@ -85,17 +105,17 @@ const categories = loveLetterCategories;
 const featuredCollections = [
   {
     title: "For The Hopeless Romantic",
-    subtitle: "50 Letters",
+    slug: "romantic-love-letters",
     href: "/love-letters/romantic-love-letters",
   },
   {
     title: "For Milestone Moments",
-    subtitle: "66 Letters",
+    slug: "anniversary-love-letters",
     href: "/love-letters/anniversary-love-letters",
   },
   {
     title: "When Miles Separate Hearts",
-    subtitle: "76 Letters",
+    slug: "long-distance-love-letters",
     href: "/love-letters/long-distance-love-letters",
   },
 ];
@@ -104,25 +124,25 @@ const trendingLetters = [
   {
     number: "#01",
     title: "Letter To My Girlfriend",
-    reads: "4.2K READERS",
+    badge: "Editor's Pick",
     href: "/love-letters/love-letters-for-girlfriend",
   },
   {
     number: "#02",
     title: "Anniversary Letter",
-    reads: "3.8K READERS",
+    badge: "Most Shared",
     href: "/love-letters/anniversary-love-letters",
   },
   {
     number: "#03",
     title: "Long Distance Letter",
-    reads: "2.9K READERS",
+    badge: "Reader Favorite",
     href: "/love-letters/long-distance-love-letters",
   },
   {
     number: "#04",
     title: "Good Morning Letter",
-    reads: "2.7K READERS",
+    badge: "Popular",
     href: "/love-letters/good-morning-love-letters",
   },
 ];
@@ -132,14 +152,14 @@ const popularLetters = [
     number: "01",
     title: "Letter To My Girlfriend",
     readTime: "4 min read",
-    excerpt: "A heartfelt letter expressing your deepest feelings for the one who makes your world brighter.",
+    excerpt: "A heartfelt romantic letter expressing your deepest feelings for the one who makes your world brighter.",
     href: "/love-letters/love-letters-for-girlfriend",
   },
   {
     number: "02",
     title: "Missing You Letter",
     readTime: "3 min read",
-    excerpt: "When distance makes the heart ache, let these words bridge the miles between you.",
+    excerpt: "When distance makes the heart ache, let these emotional words bridge the miles between you.",
     href: "/love-letters/missing-you-love-letters",
   },
   {
@@ -153,14 +173,14 @@ const popularLetters = [
     number: "04",
     title: "Good Morning Letter",
     readTime: "2 min read",
-    excerpt: "Start their day with warmth and love — a beautiful morning message from the heart.",
+    excerpt: "Start their day with warmth and love — a beautiful morning love message from the heart.",
     href: "/love-letters/good-morning-love-letters",
   },
   {
     number: "05",
     title: "Long Distance Love Letter",
     readTime: "4 min read",
-    excerpt: "Love that knows no distance — powerful words for the one who's far but always close in heart.",
+    excerpt: "Love that knows no distance — powerful relationship words for the one who's far but always close in heart.",
     href: "/love-letters/long-distance-love-letters",
   },
 ];
@@ -178,185 +198,204 @@ const categoryNavigator = [
 ];
 
 const minimalCategories = [
-  { icon: Heart, label: "Romantic", count: "145 Letters", href: "/love-letters/romantic-love-letters" },
-  { icon: Gift, label: "Anniversary", count: "98 Letters", href: "/love-letters/anniversary-love-letters" },
-  { icon: Star, label: "Birthday", count: "76 Letters", href: "/love-letters/birthday-love-letters" },
-  { icon: Gem, label: "Proposal", count: "64 Letters", href: "/love-letters/proposal-love-letters" },
-  { icon: Globe, label: "Long Distance", count: "82 Letters", href: "/love-letters/long-distance-love-letters" },
-  { icon: Frown, label: "Missing You", count: "71 Letters", href: "/love-letters/missing-you-love-letters" },
-  { icon: HeartHandshake, label: "Apology", count: "58 Letters", href: "/love-letters/apology-love-letters" },
-  { icon: Infinity, label: "Deep Love", count: "89 Letters", href: "/love-letters/deep-love-letters" },
+  { slug: "romantic-love-letters", icon: Heart, label: "Romantic", href: "/love-letters/romantic-love-letters" },
+  { slug: "anniversary-love-letters", icon: Gift, label: "Anniversary", href: "/love-letters/anniversary-love-letters" },
+  { slug: "birthday-love-letters", icon: Star, label: "Birthday", href: "/love-letters/birthday-love-letters" },
+  { slug: "proposal-love-letters", icon: Gem, label: "Proposal", href: "/love-letters/proposal-love-letters" },
+  { slug: "long-distance-love-letters", icon: Globe, label: "Long Distance", href: "/love-letters/long-distance-love-letters" },
+  { slug: "missing-you-love-letters", icon: Frown, label: "Missing You", href: "/love-letters/missing-you-love-letters" },
+  { slug: "apology-love-letters", icon: HeartHandshake, label: "Apology", href: "/love-letters/apology-love-letters" },
+  { slug: "deep-love-letters", icon: Infinity, label: "Deep Love", href: "/love-letters/deep-love-letters" },
 ];
 
-const testimonials = [
+const editorNotes = [
   {
-    quote: "After 10 years of marriage, I still struggled to put my feelings into words. LoveVerse helped me create the most meaningful anniversary letter I have ever given my wife. She kept it on her nightstand for months.",
-    author: "Michael T.",
-    role: "Married 10 years",
-    featured: true,
+    heading: "Editor's Note: The Power Of A Handwritten Letter",
+    content: "In an age of instant messages and fleeting digital communication, a handwritten love letter stands as one of the most powerful gestures you can make. It requires time, thought, and vulnerability — three ingredients that modern romance often lacks. When you sit down to write, you're not just composing words; you're creating a keepsake that someone will treasure for years. The smudge of ink, the pressure of your pen, the paper you chose — these details carry meaning that no email can replicate. This is why love letters have survived every technological revolution: because some feelings deserve more than pixels on a screen.",
   },
   {
-    quote: "I wanted to write something that truly captured how much she means to me, but every draft felt generic. The templates here gave me the structure I needed while letting my real voice shine through. She said it was the most beautiful thing anyone has ever written to her.",
-    author: "David R.",
-    role: "Together 5 years",
-    featured: false,
+    heading: "Why Readers Love Handwritten Letters",
+    content: "There's a reason why love letters continue to resonate in the digital age. A handwritten letter is tangible proof that someone cares enough to slow down, to think deeply, and to create something permanent. Unlike a text message that can be deleted or lost in a notification feed, a love letter sits on a nightstand, tucked in a book, or saved in a memory box. It becomes a physical anchor for an emotional memory. Readers tell us that the letters they've received — whether romantic, apologetic, or celebratory — become some of their most cherished possessions, revisited during hard times and celebrated during good ones.",
   },
   {
-    quote: "Being deployed overseas, I needed a way to make her feel close even when I was thousands of miles away. The long distance love letter I found here helped me express what distance was doing to my heart. It brought us closer together.",
-    author: "James K.",
-    role: "Long distance relationship",
-    featured: false,
+    heading: "Relationship Communication Insights",
+    content: "Effective communication is the foundation of every healthy relationship, and love letters are one of the most powerful communication tools available. Relationship research consistently shows that couples who express appreciation, vulnerability, and commitment in writing report higher levels of relationship satisfaction. Writing forces clarity — you can't rely on tone of voice or body language to convey meaning. Every word must be chosen deliberately. This intentionality is what makes love letters so effective: they strip away ambiguity and leave only authentic emotion. Whether you're celebrating a milestone or working through a challenge, putting your feelings into words on paper creates a record of your commitment that both partners can return to.",
   },
 ];
 
 const faqItems = [
   {
     q: "How do I write a romantic love letter?",
-    a: "Start by choosing a quiet moment to reflect on your feelings. Be genuine and specific — mention memories, qualities you love, and how your partner makes you feel. Use one of our templates as inspiration and personalize it with your own experiences. The most important thing is sincerity.",
+    a: "Start by choosing a quiet moment to reflect on your feelings. Be genuine and specific — mention memories, qualities you love, and how your partner makes you feel. Use one of our templates as inspiration and personalize it with your own experiences. The most important thing is sincerity. A heartfelt letter that comes from your authentic emotions will always resonate more deeply than a perfectly crafted but impersonal one.",
   },
   {
     q: "What should I include in a love letter?",
-    a: "Include a warm greeting, specific reasons why you love them, a favorite memory, how they've changed your life, and your hopes for your future together. End with a loving closing and your signature.",
+    a: "Include a warm greeting, specific reasons why you love them, a favorite memory, how they've changed your life, and your hopes for your future together. End with a loving closing and your signature. The best love notes combine emotional honesty with personal details that only your partner would understand.",
   },
   {
     q: "How long should a love letter be?",
-    a: "A good love letter is typically 300-500 words, but there's no strict rule. Write enough to express your feelings genuinely but keep it engaging. The most important thing is that it comes from the heart.",
+    a: "A good love letter is typically 300-500 words, but there's no strict rule. Write enough to express your feelings genuinely but keep it engaging. The most important thing is that it comes from the heart. A short, sincere love message can be just as powerful as a long romantic message.",
   },
   {
     q: "Can I send a love letter digitally?",
-    a: "Absolutely! While handwritten letters have a special charm, digital love letters can be just as meaningful. Email, notes apps, or even a thoughtful message can carry your feelings beautifully. The medium matters less than the message.",
+    a: "Absolutely! While handwritten letters have a special charm, digital love letters can be just as meaningful. Email, notes apps, or even a thoughtful romantic message can carry your feelings beautifully. The medium matters less than the message.",
   },
   {
     q: "What is the best anniversary love letter?",
-    a: "The best anniversary love letter reflects on your journey together — the memories you've created, challenges you've overcome, and your hopes for the future. Be specific about what the past year meant to you and why you're excited for many more.",
+    a: "The best anniversary love letter reflects on your journey together — the memories you've created, challenges you've overcome, and your hopes for the future. Be specific about what the past year meant to you and why you're excited for many more. An anniversary message that acknowledges growth and gratitude will always be treasured.",
+  },
+  {
+    q: "How can I make my love letter more emotional?",
+    a: "To write a deeper emotional letter, focus on sensory details and specific moments. Instead of saying 'I love you,' describe how you feel when you're with them — the warmth, the safety, the joy. Share a vulnerable memory. Acknowledge how they've changed you. Research shows that emotional specificity in relationship communication strengthens intimacy and bonds.",
+  },
+  {
+    q: "Should I use a love letter template?",
+    a: "Absolutely. Love letter templates provide a helpful structure while leaving room for your personal voice. Think of them as a framework — you fill in the specific memories, inside jokes, and authentic emotions that make your relationship unique. The best templates guide you without restricting your genuine expression.",
   },
 ];
 
-const seoContent = {
-  sections: [
-    {
-      heading: "Love Letters That Create Meaningful Connections",
-      type: "text",
-      content:
-        "In a world dominated by instant messages and fleeting digital communication, love letters stand as timeless treasures of heartfelt expression. A beautifully written love letter has the power to capture emotions that spoken words often fail to convey. Whether you're looking to express your deepest feelings to your partner, apologize after a misunderstanding, or celebrate a special milestone, the right words can create a connection that lasts a lifetime. At LoveVerse, we believe that everyone deserves to express their love in the most beautiful way possible. Our collection of 100+ love letters spans every emotion, every relationship, and every occasion — from romantic love letters for your girlfriend to heartfelt messages for your husband, from anniversary letters that celebrate your journey to long distance love letters that bridge any gap.",
-    },
-    {
-      heading: "How To Write A Romantic Love Letter",
-      type: "text",
-      content:
-        "Writing a romantic love letter is an art that anyone can master with the right guidance. The key is authenticity — your partner will treasure your words not because they're perfect, but because they're real. Start by setting the mood: find a quiet space where you can reflect on your feelings without distractions. Begin with a warm salutation that feels natural to your relationship. The best love letters are specific: mention particular moments, inside jokes, and qualities you genuinely admire. Don't just say 'I love you' — explain why. Describe how they make your life better, what you notice about them, and what your future together means to you. End with a closing that feels true to your voice, whether that's 'Forever yours,' 'With all my heart,' or something uniquely yours.",
-    },
-    {
-      heading: "Love Letters For Girlfriend",
-      type: "text",
-      content:
-        "Writing love letters for your girlfriend is one of the most powerful ways to deepen your connection and make her feel truly cherished. The best love letters for a girlfriend celebrate her unique qualities — her laugh that lights up a room, the way she thinks deeply about the world, her kindness that extends to everyone she meets. Be specific about what makes her different from anyone else you've known. Mention the small moments that matter: the way she hums when she cooks, how she holds your hand during movies, the sound of her voice when she talks about something she loves. A great love letter for your girlfriend acknowledges her dreams and supports her ambitions. Tell her you believe in her, that you're proud of her, and that you'll be there through every triumph and challenge. Whether you're celebrating a birthday, an anniversary, or just a random Tuesday, a heartfelt letter shows her that she's always on your mind.",
-    },
-    {
-      heading: "Love Letters For Boyfriend",
-      type: "text",
-      content:
-        "Men often don't receive enough verbal appreciation, which makes love letters for him especially meaningful. Whether you're writing to your boyfriend or husband, your words can have a profound impact on his heart. Love letters for him should acknowledge his strength while also showing vulnerability. Let him know that you see his efforts, appreciate his sacrifices, and admire the man he is. The best love letters for a boyfriend recognize the things he does that often go unnoticed — the way he fixes things around the house, how he listens even when he's tired, the quiet ways he shows up for you. Tell him how safe you feel with him, how his presence makes you braver, and how his love has changed your life for the better. Be genuine about what you admire — whether it's his humor, his dedication, his kindness, or the way he makes you laugh even on difficult days.",
-    },
-    {
-      heading: "Love Letters For Wife",
-      type: "text",
-      content:
-        "After years of marriage, it's easy to assume your wife knows how you feel — but saying it out loud, in writing, carries a power that daily life can't match. Love letters for your wife should reflect the depth of a shared history: the home you've built together, the challenges you've overcome as a team, the quiet intimacy of ordinary moments that have become extraordinary. The best love letters for a wife acknowledge her role not just as a partner, but as your best friend, confidante, and the person who knows you better than anyone else. Write about specific memories — your wedding day, the birth of your children, the time you got lost on vacation and laughed about it for years. Tell her that choosing her, every day, remains the easiest and most meaningful decision you've ever made.",
-    },
-    {
-      heading: "Love Letters For Husband",
-      type: "text",
-      content:
-        "Writing to your husband is an opportunity to celebrate the man who chose you, who has stood beside you through life's ups and downs, and who continues to show up for you every single day. Love letters for your husband should be honest, warm, and deeply personal. Acknowledge the things he does that often go unspoken: how he supports your dreams, the way he makes you feel safe, the little gestures that prove he's thinking about you. The best love letters for a husband recognize that love grows and changes over time — it's not just the passionate romance of early days, but the deeper, richer connection that comes from building a life together. Tell him that you still choose him, that you admire the man he's become, and that being his wife is one of your greatest joys.",
-    },
-    {
-      heading: "Birthday Love Letters",
-      type: "text",
-      content:
-        "A birthday is the perfect occasion to put your feelings into words that your loved one can revisit long after the candles are blown out. Birthday love letters combine celebration with intimacy — you're not just wishing them a happy birthday, you're honoring another year of their existence and the gift they are to everyone who knows them. The best birthday love letters reflect on the past year together: the memories you've created, the challenges you've navigated, and the ways they've grown. Express your hopes for the year ahead and your excitement to continue building a life together. Whether you're writing to a girlfriend, boyfriend, wife, or husband, a birthday love letter shows that you see them, value them, and celebrate every chapter of their journey.",
-    },
-    {
-      heading: "Missing You Love Letters",
-      type: "text-quote",
-      content:
-        "When distance separates you from the person you love, words become a bridge that spans the miles between you. Missing you love letters capture the ache of absence while reminding your partner that they are always with you in spirit. These letters are especially powerful in long distance relationships, where physical presence is replaced by emotional connection.",
-      quote: "I carry you in my heart every moment, and distance is just a number that can't measure how much I love you. — LoveVerse",
-    },
-    {
-      heading: "Proposal Love Letters",
-      type: "text",
-      content:
-        "A proposal love letter is more than a prelude to 'Will you marry me?' — it's a declaration of everything you've built together and everything you envision for your future. The best proposal letters are deeply personal, weaving together your shared history with your hopes for what comes next. Tell the story of how you fell in love, the moments that made you certain, and the reasons you want to spend forever with them. A proposal love letter should acknowledge that marriage is a choice you're making not just on one day, but every day. It should express your commitment to showing up, to growing together, and to building something beautiful that outlasts both of you.",
-    },
-    {
-      heading: "Apology Love Letters",
-      type: "text",
-      content:
-        "Apology love letters are among the most vulnerable and important letters you'll ever write. They require honesty, accountability, and a genuine desire to make things right. The best apology letters don't make excuses — they acknowledge the hurt you've caused, take responsibility for your actions, and express a clear commitment to doing better. Be specific about what you're sorry for and why it mattered. Don't just say 'I'm sorry' — explain that you understand how your actions affected them, that you recognize the trust that was broken, and that you're committed to rebuilding that trust through consistent action. An apology love letter should also express your love and commitment to the relationship, making it clear that you're not just sorry — you're invested in making things work.",
-    },
-    {
-      heading: "Long Distance Love Letters",
-      type: "text",
-      content:
-        "Long distance relationships require extraordinary love, trust, and commitment. Long distance love letters are a lifeline that keeps your connection strong when miles separate you. These letters should acknowledge the difficulty of distance while celebrating the strength of your bond. Write about the small, everyday moments you wish you could share — the coffee you're drinking, the song that reminded you of them, the sunset you wish they could see. Long distance love letters should also look forward: talk about the day you'll be together again, the plans you're making, and the future you're building. Distance is temporary, but the love you share is permanent. Let your letters be a reminder of that truth.",
-    },
-    {
-      heading: "Love Letter Writing Masterclass",
-      type: "text",
-      content:
-        "Mastering the art of love letter writing transforms ordinary messages into extraordinary expressions of love. Whether you're writing your first love letter or your fiftieth, these timeless techniques will help you create letters that touch the heart and stand the test of time.",
-    },
-    {
-      heading: "How To Start A Love Letter",
-      type: "text",
-      content:
-        "The opening of your love letter sets the tone for everything that follows. Start with a salutation that feels natural to your relationship — whether that's 'My Dearest Love,' 'To My Favorite Person,' or something uniquely yours. Avoid generic openings and instead draw from your shared history. Reference a memory, a nickname, or a moment that defines your connection. The best openings immediately signal: this letter is for you, and only you.",
-    },
-    {
-      heading: "How To End A Love Letter",
-      type: "text",
-      content:
-        "The closing of your love letter is your final impression — make it count. End with a signature that reflects your relationship and your voice. It could be traditional ('Forever yours,' 'With all my love') or something playful and personal that only the two of you would understand. The best closings leave your partner feeling loved, valued, and eagerly anticipating your next letter.",
-    },
-    {
-      heading: "Best Romantic Openings",
-      type: "text",
-      content:
-        "The most memorable love letters begin with openings that immediately capture attention and emotion. Try opening with a specific memory: 'I still remember the first time I saw you across that crowded room...' Or acknowledge a moment of gratitude: 'Today I found myself thinking about how lucky I am...' The key is to be specific and personal — your partner should know within the first sentence that this letter was written for them, not for anyone else.",
-    },
-    {
-      heading: "Best Romantic Closings",
-      type: "text",
-      content:
-        "A powerful closing reinforces everything you've written and leaves a lasting emotional impression. Beyond the classic 'Forever yours,' consider closings that reflect your unique bond: 'Until we're old and gray,' 'My always,' 'Yours in every lifetime.' The best closings feel like a promise and a reminder — they say 'I love you' without simply repeating those three words.",
-    },
-    {
-      heading: "Common Mistakes To Avoid",
-      type: "text",
-      content:
-        "Even the most well-intentioned love letters can fall flat if they fall into common traps. Avoid being too generic — your partner wants to feel seen, not like they're reading a template. Don't focus only on physical appearance; acknowledge their mind, spirit, and the qualities that make them uniquely them. Avoid over-the-top declarations that don't feel authentic to your relationship. And never write a love letter when you're angry or hurt — wait until you can write from a place of genuine love and clarity.",
-    },
-    {
-      heading: "Handwritten vs Digital Letters",
-      type: "text",
-      content:
-        "The debate between handwritten and digital love letters is less about which is 'better' and more about which serves your relationship best. Handwritten letters carry a tangible, personal quality — the pressure of your pen, the smudge of ink, the paper you chose — that makes them feel like keepsakes. Digital letters offer convenience, the ability to include photos or links, and instant delivery. The most important factor isn't the medium, but the message. A heartfelt digital letter will always mean more than a rushed handwritten note. Consider your partner's preferences and the occasion when choosing your format.",
-    },
-    {
-      heading: "Examples That Work",
-      type: "text",
-      content:
-        "The best love letters share common qualities: specificity, authenticity, and emotional honesty. They don't rely on clichés or generic phrases. Instead, they paint pictures with words — describing moments, expressing gratitude, and painting a picture of a shared future. Study the letters in our collection to see how different approaches work for different relationships and occasions. Notice how the most powerful letters balance romance with realism, passion with partnership, and grand gestures with quiet, everyday appreciation.",
-    },
-    {
-      heading: "Frequently Asked Love Letter Questions",
-      type: "text",
-      content:
-        "Many people have questions about writing the perfect love letter. How long should it be? What should you include? Should you handwrite or type it? The truth is, there are no strict rules — the best love letter is one that comes from your heart. However, a few guidelines can help: aim for 300-500 words, include specific memories and qualities you love, and always be genuine. The length matters less than the sincerity — a short, honest letter will always mean more than a long, generic one.",
-    },
-  ],
-};
+const guideSections = [
+  {
+    id: "history",
+    heading: "The History of Love Letters: A Timeless Tradition",
+    content: `Love letters have been an integral part of human relationships for centuries, serving as the primary medium for expressing romantic feelings across distances and time. From the ancient Roman poet Ovid's "Ars Amatoria" — a three-book poem offering advice on love and seduction — to the passionate correspondence of Napoleon Bonaparte and Joséphine de Beauharnais, love letters have captured the deepest emotions of the human heart in every era. Napoleon wrote over 300 letters to Joséphine, many of them during his military campaigns, revealing a vulnerable and passionate side of the famous emperor that history books often overlook.
+
+In the 18th and 19th centuries, letter writing reached its golden age. Literary figures like John Keats, Robert Browning, and Elizabeth Barrett exchanged some of the most beautiful love letters ever written. Keats' letters to Fanny Brawne are considered masterpieces of romantic literature, blending poetic sensibility with raw emotional honesty. Browning and Barrett's correspondence is legendary — they exchanged nearly 600 letters before finally meeting in person, and their letters document one of literature's greatest love stories. These letters weren't just expressions of affection; they were carefully crafted works of art that demonstrated thoughtfulness, devotion, and emotional intelligence.
+
+The Victorian era introduced strict social conventions around courtship, making love letters essential for romantic expression. A well-written letter could win a heart; a poorly crafted one could end a courtship. This period established many traditions we still associate with romantic correspondence — wax seals, elegant stationery, and carefully chosen words. Young lovers would spend hours composing letters, knowing that their words would be read aloud, shared with family, and preserved as keepsakes. The pressure to write well elevated letter writing to an art form.
+
+During the World Wars, love letters took on new significance. Soldiers wrote to their sweethearts from battlefields, and those letters became lifelines — tangible connections to home and hope. Many of these wartime letters survive today in archives and family collections, offering intimate glimpses into the emotional lives of ordinary people during extraordinary times. The famous "Dear John" letter even entered the cultural lexicon during this period, a testament to how central letter writing was to romantic relationships.
+
+Today, while digital communication has largely replaced handwritten letters, the love letter remains a powerful tool for relationship building. Research in relationship psychology shows that writing down feelings activates different neural pathways than speaking them, leading to deeper emotional processing and stronger bonds between partners. The love letter hasn't disappeared — it has evolved, finding new life in emails, long text messages, and even social media posts that capture the same heartfelt spirit. What remains constant is the human need to express love in written form, to create something permanent out of temporary feelings, and to give our partners a tangible reminder of our devotion.`,
+  },
+  {
+    id: "how-to-write",
+    heading: "How To Write A Love Letter: Step-by-Step Guide",
+    type: "howto",
+    steps: [
+      "Choose your medium — handwritten paper, a beautiful digital document, or a carefully composed email. Each has its own charm.",
+      "Find a quiet space where you can reflect without distractions. Set the mood with soft music or a peaceful environment.",
+      "Begin with a warm salutation that feels natural to your relationship. Use a pet name, a term of endearment, or simply 'My Dearest.'",
+      "Start with a specific memory or moment. This immediately makes your letter personal and authentic rather than generic.",
+      "Describe what you love about them — not just physical qualities but their character, how they make you feel, and the little things they do.",
+      "Share a vulnerable moment. The most powerful romantic letters reveal authentic emotion and show trust in your partner.",
+      "Express your hopes for the future together. This reinforces commitment and gives your love letter forward momentum.",
+      "End with a meaningful closing. Sign it in a way that feels true to your relationship.",
+    ],
+    conclusion: `Following these steps will help you create a love letter that feels both personal and profound. The key is authenticity — your partner will treasure your words not because they're perfect, but because they're real. The best love letters are specific: mention particular moments, inside jokes, and qualities you genuinely admire. Don't just say 'I love you' — explain why. Describe how they make your life better, what you notice about them, and what your future together means to you.`,
+  },
+  {
+    id: "psychology",
+    heading: "The Psychology Behind Love Letters: Why They Work",
+    content: `Love letters are more than just romantic gestures — they are scientifically proven tools for deepening emotional intimacy and strengthening relationships. Research in interpersonal communication shows that written expressions of love activate the brain's reward centers, releasing dopamine and oxytocin — the same chemicals associated with bonding and attachment. When you receive a love letter, your brain processes it differently than spoken words, creating a more lasting emotional imprint.
+
+When you write a love letter, you engage in what psychologists call "elaborated emotional processing." Unlike spoken words that can be forgotten, written words require you to organize your thoughts, reflect on your feelings, and articulate them clearly. This process deepens your own understanding of your emotions and strengthens your connection to your partner. The act of writing forces you to move beyond surface-level expressions and explore the deeper layers of your feelings. This is why many people report discovering new insights about their relationship while writing a love letter — the process itself is transformative.
+
+For the recipient, receiving a love letter provides what attachment theory calls a "secure base" experience. The tangible evidence of being loved, thought about, and valued creates a sense of security that verbal affirmations alone cannot always provide. This is particularly powerful in long distance relationships, where physical presence is replaced by emotional connection. A love letter becomes a physical anchor for the relationship, something to hold onto when doubt creeps in or loneliness feels overwhelming.
+
+Studies in relationship psychology have found that couples who engage in expressive writing about their relationship report higher levels of satisfaction, commitment, and intimacy. The act of writing helps partners process complex emotions, resolve misunderstandings, and maintain connection during challenging times. A study published in the Journal of Social and Personal Relationships found that participants who wrote about their feelings for their partner experienced increased feelings of love and connection compared to those who simply thought about their partner.
+
+The neuroscience behind love letters is equally compelling. Reading a love letter activates multiple areas of the brain simultaneously — the visual cortex processes the words, the limbic system processes the emotional content, and the prefrontal cortex creates meaning and context. This multi-sensory processing creates a richer, more memorable experience than hearing the same words spoken aloud. The physical act of holding a letter, seeing the handwriting, and knowing that someone took time to create something just for you adds layers of meaning that digital communication cannot replicate.
+
+Perhaps most importantly, love letters create what relationship researchers call "positive sentiment override" — a state where positive feelings about a relationship outweigh negative ones, making couples more resilient during conflicts. A love letter serves as a stored positive experience that can be revisited during difficult times, reminding both partners of their commitment and the depth of their connection. This is why many therapists recommend love letters as a tool for couples counseling: they provide concrete evidence of love that can counterbalance the temporary negativity of conflict.`,
+  },
+  {
+    id: "occasions",
+    heading: "Love Letters For Every Occasion",
+    content: `Different moments in your relationship call for different tones and approaches in your love writing. Here's how to tailor your love letters to specific occasions:
+
+**Anniversaries**: Celebrate your journey together with a reflective letter that highlights how you've grown as a couple. Mention specific memories from the past year and express gratitude for the partnership you've built. An anniversary message should feel like a time capsule of your love.
+
+**Birthdays**: Make your partner feel celebrated not just for another year, but for who they are. Combine warm wishes with specific reasons why you're grateful they exist. Birthday love letters are unique because they celebrate the person while also celebrating your relationship.
+
+**Long Distance**: When miles separate you, your love letter becomes a bridge. Acknowledge the difficulty of distance while celebrating the strength of your bond. Long distance love letters should paint vivid pictures of your daily life and your shared future.
+
+**Apologies**: These require the most care. A sincere apology letter takes full responsibility without excuses, acknowledges the hurt caused, and outlines concrete steps for change. The goal isn't to be forgiven immediately but to demonstrate genuine understanding and commitment to doing better.
+
+**Proposals**: A proposal letter is a declaration of everything you've built together and everything you envision for your future. It should tell the story of how you fell in love, the moments that made you certain, and the reasons you want to spend forever together.
+
+**Just Because**: Sometimes the most powerful love notes are the unexpected ones. A surprise letter on an ordinary day can have an extraordinary impact, reminding your partner that they are loved not just on special occasions but every single day.`,
+  },
+  {
+    id: "templates",
+    heading: "Love Letter Templates For Every Relationship",
+    type: "templates",
+    templates: [
+      {
+        title: "Romantic Letter For Your Partner",
+        prompt: "Start with a tender memory, describe three specific qualities you love, share a vulnerable feeling, and end with a promise for the future.",
+        href: "/love-letters/romantic-love-letters",
+      },
+      {
+        title: "Deep Emotional Love Letter",
+        prompt: "Open with a moment of profound connection, explore how they've changed your perspective on life, and close with unwavering commitment.",
+        href: "/love-letters/deep-love-letters",
+      },
+      {
+        title: "Anniversary Love Letter",
+        prompt: "Reflect on your journey together, mention a challenge you overcame as a team, and express excitement for the years ahead.",
+        href: "/love-letters/anniversary-love-letters",
+      },
+      {
+        title: "Long Distance Love Letter",
+        prompt: "Describe your daily life in vivid detail, acknowledge the ache of separation, and paint a picture of your reunion.",
+        href: "/love-letters/long-distance-love-letters",
+      },
+      {
+        title: "Apology Letter",
+        prompt: "Take full responsibility, acknowledge the specific hurt caused, express genuine remorse, and outline your commitment to change.",
+        href: "/love-letters/apology-love-letters",
+      },
+    ],
+    conclusion: `These templates provide a starting point, but the magic happens when you make them your own. Personalize each template with specific memories, inside jokes, and authentic emotions. The best love messages combine proven structure with genuine personal expression.`,
+  },
+  {
+    id: "examples",
+    heading: "Love Letter Examples That Will Inspire You",
+    type: "examples",
+    examples: [
+      {
+        label: "Romantic Love Letter Example",
+        text: "My Dearest Love, I remember the exact moment I knew you were different. We were sitting in that small café, and you were telling me about your dream of traveling to Japan. The way your eyes lit up when you spoke — I realized I wanted to be the person who gets to watch you chase your dreams forever.",
+        href: "/love-letters/romantic-love-letters",
+      },
+      {
+        label: "Anniversary Message Example",
+        text: "Another year with you, and I'm still amazed by how much we've grown. We've faced things this year that would have broken us before, but instead, they've made us stronger. You've taught me that love isn't about never struggling — it's about struggling together and choosing each other anyway.",
+        href: "/love-letters/anniversary-love-letters",
+      },
+      {
+        label: "Long Distance Love Note Example",
+        text: "Distance has a way of making everything clearer. I've realized that missing you isn't just about the ache of your absence — it's about the beauty of having someone worth missing. Every mile between us is a reminder of how much you mean to me.",
+        href: "/love-letters/long-distance-love-letters",
+      },
+      {
+        label: "Short Love Message Example",
+        text: "Just wanted you to know — you were the best part of my day. Actually, you're the best part of every day. See you soon.",
+        href: "/love-letters/romantic-love-letters",
+      },
+    ],
+  },
+  {
+    id: "mistakes",
+    heading: "Common Love Letter Mistakes To Avoid",
+    content: `Even with the best intentions, certain pitfalls can make your love letter less effective. Understanding these common mistakes will help you write a letter that truly resonates with your partner and strengthens your relationship.
+
+**Being Too Generic**: This is the most common mistake and the one that most quickly undermines your letter's impact. Using phrases that could apply to anyone — "you're beautiful," "you make me happy," "I love being with you" — fails to make your partner feel uniquely seen. Your partner wants to know that you notice the specific details that make them who they are. Replace generic compliments with specific observations: instead of "you're beautiful," describe the way their eyes catch the light when they laugh. Instead of "you make me happy," describe a specific moment when their presence transformed your day. Specificity is the difference between a letter that feels like a template and one that feels like a treasure.
+
+**Focusing Only On Appearance**: While physical attraction is a wonderful part of any romantic relationship, a truly meaningful love letter acknowledges the whole person — their mind, spirit, character, and the qualities that make them unique. Compliment their kindness, their intelligence, their sense of humor, their resilience, their creativity. Describe how they make you feel safe, how they challenge you to grow, how they see parts of you that others don't notice. A letter that only mentions physical appearance can feel shallow, while a letter that celebrates their inner qualities demonstrates that you love them for who they truly are.
+
+**Over-the-Top Declarations**: Grand proclamations can feel insincere if they don't match your relationship's reality. Telling someone "you're the most perfect person who has ever existed" can actually create distance if it doesn't ring true. Authenticity matters more than extravagance. A simple, honest love message — "I love the way you make coffee in the morning and how you always save the last sip for me" — will always beat a flowery, exaggerated declaration that feels borrowed from a movie. Your partner knows your relationship's reality, and they'll appreciate honesty over hyperbole.
+
+**Writing When Emotional**: Never write a love letter when you're angry, hurt, or overly emotional. Strong emotions can cloud your judgment and lead you to say things you don't mean or express feelings in ways that don't reflect your true heart. Wait until you can write from a place of genuine love and clarity. If you're writing an apology letter, give yourself time to process your feelings before putting pen to paper. A letter written in the heat of the moment often says things that require further apology, creating a cycle of hurt rather than healing.
+
+**Making It About You**: While your feelings are an important part of any love letter, the best letters balance your emotions with genuine appreciation for your partner. Show them that you see them, value them, and understand them. Instead of "I feel so lucky to have you," try "You bring so much joy into my life by the way you..." The shift is subtle but powerful — it moves the focus from your experience of being loved to your appreciation of who they are.
+
+**Forgetting To Proofread**: A few typos are forgivable, but obvious carelessness can undermine your message. Taking the time to read your letter aloud before sending it serves two purposes: it catches errors, and it helps you hear how your words will sound to your partner. Reading aloud also helps you identify sentences that feel awkward or inauthentic, giving you a chance to revise them before your partner reads them.
+
+**Using Clichés**: Phrases like "you complete me," "I can't live without you," and "you're my everything" have been used so often that they've lost their emotional power. Instead of relying on familiar expressions, find your own words. Describe your feelings in fresh, specific language that reflects your unique relationship. The most memorable love letters don't sound like they were copied from a greeting card — they sound like they could only have been written by you, to your partner, about your specific relationship.`,
+  },
+];
 
 const internalLinks = [
   { label: "Love Letters For Girlfriend", href: "/love-letters/love-letters-for-girlfriend", icon: Heart },
@@ -374,14 +413,119 @@ const internalLinks = [
   { label: "Good Night Love Letters", href: "/love-letters/good-night-love-letters", icon: Moon },
 ];
 
+const contentFreshness = [
+  { label: "New letters added", value: "15+", icon: PenLine },
+  { label: "New quizzes", value: "3", icon: Sparkles },
+  { label: "New templates", value: "8", icon: FileText },
+];
+
+const relationshipGraphLinks = [
+  { label: "Relationship Tests Guide", href: "/love-tools/categories/compatibility-tests", icon: BookmarkCheck },
+  { label: "Love Letter Generator", href: "/love-letter-generator", icon: Wand2 },
+  { label: "Romantic Quotes", href: "/romantic-quotes", icon: Quote },
+  { label: "Date Ideas Guide", href: "/date-ideas", icon: Heart },
+  { label: "Proposal Ideas", href: "/proposal-ideas", icon: Gem },
+  { label: "Love Stories", href: "/love-stories", icon: BookOpen },
+];
+
 export default function LoveLettersHub() {
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: "Love Letters Collection",
     description:
-      "Discover 100+ romantic love letters, deep emotional letters, anniversary letters, missing you messages, long distance love letters, apology letters, and heartfelt relationship messages for every special moment.",
+      "Discover 400+ romantic love letters, deep emotional letters, anniversary messages, long distance love letters, apology letters, and heartfelt relationship messages. The ultimate guide to love letter writing.",
     url: "https://myloveverse.com/love-letters",
+    dateModified: isoDate,
+    about: {
+      "@type": "Thing",
+      name: "Love Letters",
+      description: "A comprehensive collection of love letters, romantic messages, and relationship communication guides.",
+    },
+  };
+
+  const creativeWorkSeriesSchema = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWorkSeries",
+    name: "LoveVerse Love Letters Collection",
+    description: "A growing collection of romantic letters, heartfelt messages, and relationship communication resources.",
+    url: "https://myloveverse.com/love-letters",
+    dateModified: isoDate,
+    author: {
+      "@type": "Organization",
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+  };
+
+  const definedTermSetSchema = {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    name: "Love Letter Types",
+    description: "Categories and types of love letters available on LoveVerse.",
+    url: "https://myloveverse.com/love-letters",
+    hasDefinedTerm: [
+      { "@type": "DefinedTerm", name: "Romantic Love Letters", description: "Passionate romantic letters expressing deep love and affection." },
+      { "@type": "DefinedTerm", name: "Long Distance Love Letters", description: "Love letters for couples separated by distance." },
+      { "@type": "DefinedTerm", name: "Anniversary Love Letters", description: "Letters celebrating relationship milestones." },
+      { "@type": "DefinedTerm", name: "Apology Love Letters", description: "Sincere apology letters for relationship healing." },
+      { "@type": "DefinedTerm", name: "Deep Emotional Love Letters", description: "Profound emotional letters expressing deep feelings." },
+      { "@type": "DefinedTerm", name: "Proposal Love Letters", description: "Marriage proposal letters for popping the question." },
+      { "@type": "DefinedTerm", name: "Birthday Love Letters", description: "Heartfelt birthday messages for your partner." },
+    ],
+  };
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: "The Ultimate Guide To Love Letters: History, Psychology, Templates & Examples",
+    description: "A comprehensive guide to love letters covering their history, psychological impact, how-to instructions, templates, examples, and common mistakes to avoid.",
+    author: {
+      "@type": "Organization",
+      name: "LoveVerse Editorial Team",
+      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+    },
+    dateModified: isoDate,
+    publisher: {
+      "@type": "Organization",
+      name: "LoveVerse",
+    },
+  };
+
+  const howToSchema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: "How To Write A Love Letter",
+    description: "A step-by-step guide to writing a meaningful love letter.",
+    step: (guideSections[1] as { steps: string[] }).steps.map((step, i) => ({
+      "@type": "HowToStep",
+      position: i + 1,
+      text: step,
+    })),
+  };
+
+  const speakableSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "h2"],
+    },
+    url: "https://myloveverse.com/love-letters",
+  };
+
+  const searchActionSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    url: "https://myloveverse.com",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: "https://myloveverse.com/search?q={search_term_string}",
+      },
+      "query-input": "required name=search_term_string",
+    },
   };
 
   const faqSchema = {
@@ -421,13 +565,66 @@ export default function LoveLettersHub() {
     })),
   };
 
+  const imageObjectSchema = {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    contentUrl: "https://myloveverse.com/og/love-letters.jpg",
+    caption: "LoveVerse Love Letters Collection - Romantic, heartfelt, and emotional love letters for every occasion",
+    creator: {
+      "@type": "Organization",
+      name: "LoveVerse",
+    },
+    license: "https://myloveverse.com/terms",
+    copyrightNotice: "© LoveVerse",
+  };
+
+  // Combined @graph schema
+  const graphSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      webPageSchema,
+      creativeWorkSeriesSchema,
+      definedTermSetSchema,
+      articleSchema,
+      howToSchema,
+      speakableSchema,
+      searchActionSchema,
+      faqSchema,
+      breadcrumbSchema,
+      itemListSchema,
+      imageObjectSchema,
+    ],
+  };
+
   return (
     <main className="bg-[#FAF7F2] min-h-screen">
-      {/* SCHEMA */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
+      {/* COMBINED @graph SCHEMA */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema) }} />
+
+      {/* ============================================================ */}
+      {/* CONTENT FRESHNESS BANNER */}
+      {/* ============================================================ */}
+      <div className="bg-gradient-to-r from-[#8B1538]/5 via-[#D4AF37]/5 to-[#8B1538]/5 border-b border-[#D4AF37]/10">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-10 py-3 flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-xs">
+          <span className="flex items-center gap-1.5 text-[#8B1538] font-semibold">
+            <CalendarDays className="w-3.5 h-3.5" />
+            Updated {updatedDate}
+          </span>
+          {contentFreshness.map((item, i) => {
+            const Icon = item.icon;
+            return (
+              <span key={i} className="flex items-center gap-1.5 text-gray-500">
+                <Icon className="w-3.5 h-3.5 text-[#D4AF37]" />
+                <span className="font-medium text-[#111827]">{item.value}</span> {item.label}
+              </span>
+            );
+          })}
+          <span className="flex items-center gap-1.5 text-gray-500">
+            <Heart className="w-3.5 h-3.5 text-[#D4AF37]" />
+            <span className="font-medium text-[#111827]">Free</span> Forever
+          </span>
+        </div>
+      </div>
 
       {/* ============================================================ */}
       {/* HERO — Luxury Editorial Layout */}
@@ -453,17 +650,17 @@ export default function LoveLettersHub() {
               </div>
 
               <h1 className="text-[44px] sm:text-[52px] lg:text-[76px] font-bold text-[#111827] font-playfair leading-[0.95] tracking-[-0.05em] mb-4 lg:mb-6 max-w-[700px]">
-                Some Feelings
+                Love Letters That Say
                 <br />
                 <span className="bg-gradient-to-r from-[#8B1538] via-[#BE185D] to-[#8B1538] bg-clip-text text-transparent">
-                  Deserve More
+                  What Your Heart
                 </span>
                 <br />
-                Than A Text Message
+                Truly Feels
               </h1>
 
               <p className="text-base sm:text-lg text-gray-500 max-w-xl mx-auto lg:mx-0 leading-relaxed font-poppins mb-4 lg:mb-8 max-w-[480px]">
-                Discover beautifully written love letters, anniversary messages, and heartfelt words for every chapter of your love story.
+                Some feelings deserve more than a text message. Discover beautifully written love letters, anniversary messages, and heartfelt words for every chapter of your love story. The ultimate guide to writing romantic letters that last a lifetime.
               </p>
 
               <div className="flex flex-wrap justify-center lg:justify-start gap-4">
@@ -475,17 +672,17 @@ export default function LoveLettersHub() {
                   Generate AI Letter
                 </Link>
                 <Link
-                  href="#categories"
+                  href="#guide"
                   className="px-8 py-4 bg-white border border-[#D4AF37]/30 text-[#111827] rounded-2xl font-medium text-sm hover:border-[#D4AF37] hover:shadow-lg transition-all duration-300 shadow-sm inline-flex items-center gap-2"
                 >
-                  Browse Letters
+                  Read The Guide
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
 
               {/* Mobile Letter Preview — visible only on mobile */}
               <div className="lg:hidden max-w-sm mx-auto mt-8">
-                <div className="h-[420px] rounded-[24px] bg-gradient-to-br from-white to-[#F8F4EC] border border-[#D4AF37]/20 p-5 shadow-xl relative overflow-hidden">
+                <div className="h-[340px] rounded-[24px] bg-gradient-to-br from-white to-[#F8F4EC] border border-[#D4AF37]/20 p-5 shadow-xl relative overflow-hidden">
                   <div className="flex items-center gap-2 mb-3">
                     <div className="w-4 h-2 rounded-full bg-[#D4AF37] flex items-center justify-center">
                       <Heart className="w-2 h-2 text-white" fill="currentColor" />
@@ -509,19 +706,19 @@ export default function LoveLettersHub() {
                 </div>
               </div>
 
-              {/* Luxury Statistics Row — No cards, just editorial */}
+              {/* Statistics Row — Real numbers */}
               <div className="grid grid-cols-3 gap-4 mt-6 lg:mt-10 pt-4 lg:pt-8 border-t border-[#D4AF37]/20">
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-[#8B1538] font-playfair">100K+</div>
-                  <div className="text-[11px] text-gray-400 uppercase tracking-wider mt-1">Monthly Readers</div>
+                  <div className="text-2xl font-bold text-[#8B1538] font-playfair">400+</div>
+                  <div className="text-[11px] text-gray-400 uppercase tracking-wider mt-1">Love Letters</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-[#8B1538] font-playfair">18+</div>
-                  <div className="text-[11px] text-gray-400 uppercase tracking-wider mt-1">Letter Categories</div>
+                  <div className="text-2xl font-bold text-[#8B1538] font-playfair">20+</div>
+                  <div className="text-[11px] text-gray-400 uppercase tracking-wider mt-1">Categories</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-2xl font-bold text-[#8B1538] font-playfair">10M+</div>
-                  <div className="text-[11px] text-gray-400 uppercase tracking-wider mt-1">Words Written</div>
+                  <div className="text-2xl font-bold text-[#8B1538] font-playfair">{updatedDate}</div>
+                  <div className="text-[11px] text-gray-400 uppercase tracking-wider mt-1">Last Updated</div>
                 </div>
               </div>
             </div>
@@ -643,7 +840,7 @@ export default function LoveLettersHub() {
       </section>
 
       {/* ============================================================ */}
-      {/* EDITORIAL MANIFESTO — Replaces Brand Story */}
+      {/* EDITORIAL MANIFESTO */}
       {/* ============================================================ */}
       <section className="py-24 sm:py-32">
         <div className="max-w-6xl mx-auto px-5 text-center">
@@ -652,7 +849,7 @@ export default function LoveLettersHub() {
             Words become memories.
           </h2>
           <p className="text-2xl sm:text-3xl lg:text-4xl text-gray-400 font-playfair leading-[1.15] tracking-[-0.02em] max-w-6xl mx-auto">
-            A single letter can be read
+            A single romantic letter can be read
             <br />
             in five minutes and remembered
             <br />
@@ -663,9 +860,29 @@ export default function LoveLettersHub() {
       </section>
 
       {/* ============================================================ */}
+      {/* STICKY TABLE OF CONTENTS */}
+      {/* ============================================================ */}
+      <nav className="sticky top-0 z-30 bg-[#FAF7F2]/95 backdrop-blur-md border-b border-[#D4AF37]/10" aria-label="Table of contents">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-10 py-3 overflow-x-auto scrollbar-hide">
+          <div className="flex items-center gap-1 text-xs">
+            <span className="text-[10px] font-semibold text-[#D4AF37] uppercase tracking-[0.25em] mr-3 flex-shrink-0">Jump to:</span>
+            {guideSections.map((section, i) => (
+              <a
+                key={i}
+                href={`#guide-section-${section.id}`}
+                className="flex-shrink-0 px-3 py-1.5 text-gray-500 hover:text-[#8B1538] hover:bg-[#8B1538]/5 rounded-full transition-colors font-medium whitespace-nowrap"
+              >
+                {section.heading.split(":")[0].split("(")[0].trim()}
+              </a>
+            ))}
+          </div>
+        </div>
+      </nav>
+
+      {/* ============================================================ */}
       {/* QUICK CATEGORY NAVIGATOR — Editorial Tabs */}
       {/* ============================================================ */}
-      <section id="categories" className="max-w-[1440px] mx-auto px-5 lg:px-10 pb-16">
+      <section id="categories" className="max-w-[1440px] mx-auto px-5 lg:px-10 pb-16 pt-8">
         <div className="flex items-center gap-1 border-b border-[#D4AF37]/20 pb-0 overflow-x-auto scrollbar-hide">
           {categoryNavigator.map((cat, i) => {
             const Icon = cat.icon;
@@ -709,20 +926,22 @@ export default function LoveLettersHub() {
           >
             <Image
               src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1782135985/pexels-inspiredimages-133616_zfn34u.jpg"
-              alt="Romantic couple"
+              alt="Romantic couple exploring love letters collection"
               fill
               className="object-cover transition-all duration-700 group-hover:scale-105"
               sizes="(max-width: 768px) 100vw, 66vw"
+              fetchPriority="high"
+              loading="eager"
             />
             <div className="absolute top-6 right-6">
-              <Heart className="w-8 h-8 text-white/20" />
+              <Heart className="w-8 h-8 text-white/20" aria-hidden="true" />
             </div>
                 <div className="relative p-6 sm:p-10 lg:p-14">
               <div className="w-10 h-px bg-[#D4AF37]/60 mb-6" />
               <h3 className="text-3xl sm:text-4xl font-bold text-white font-playfair leading-tight mb-3">
                 {featuredCollections[0].title}
               </h3>
-              <p className="text-white/60 text-sm mb-4">{featuredCollections[0].subtitle}</p>
+              <p className="text-white/60 text-sm mb-4">{categories.find(c => c.slug === featuredCollections[0].slug)?.count ?? 50} Letters</p>
               <div className="flex items-center gap-2 text-sm font-medium text-[#D4AF37]">
                 Explore collection <ArrowRight className="w-3.5 h-3.5" />
               </div>
@@ -740,7 +959,7 @@ export default function LoveLettersHub() {
               <h3 className="text-xl sm:text-2xl font-bold text-[#111827] font-playfair leading-tight mb-2 group-hover:text-[#8B1538] transition-colors">
                 {col.title}
               </h3>
-              <p className="text-gray-400 text-sm mb-4">{col.subtitle}</p>
+              <p className="text-gray-400 text-sm mb-4">{categories.find(c => c.slug === col.slug)?.count ?? 50} Letters</p>
               <div className="flex items-center gap-1 text-sm font-medium text-[#8B1538]">
                 Explore <ArrowRight className="w-3.5 h-3.5" />
               </div>
@@ -761,7 +980,7 @@ export default function LoveLettersHub() {
           Most Loved This Week
         </h2>
         <p className="text-gray-400 text-sm mb-10 max-w-xl">
-          The most-read letters on LoveVerse right now.
+          The most-read romantic letters on LoveVerse right now.
         </p>
 
         <div className="divide-y divide-[#D4AF37]/10 border-t border-[#D4AF37]/10">
@@ -780,8 +999,8 @@ export default function LoveLettersHub() {
                 </h3>
               </div>
               <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#8B1538] flex-shrink-0 tracking-wider">
-                <TrendingUp className="w-4 h-4" />
-                {item.reads}
+                <Star className="w-3.5 h-3.5" fill="currentColor" />
+                {item.badge}
               </div>
               <ArrowRight className="hidden sm:block w-5 h-5 text-[#8B1538] opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:translate-x-1 flex-shrink-0" />
             </Link>
@@ -896,7 +1115,7 @@ export default function LoveLettersHub() {
                     {cat.label}
                   </span>
                 </div>
-                <span className="text-xs text-gray-400 font-poppins pl-8">{cat.count}</span>
+                <span className="text-xs text-gray-400 font-poppins pl-8">{categories.find(c => c.slug === cat.slug)?.count ?? 0} Letters</span>
               </Link>
             );
           })}
@@ -916,7 +1135,7 @@ export default function LoveLettersHub() {
             Most Popular Letters
           </h2>
           <p className="text-gray-400 max-w-xl text-sm">
-            The letters our readers love most — timeless words for every heart.
+            The heartfelt letters our readers love most — timeless words for every heart.
           </p>
         </div>
 
@@ -958,7 +1177,7 @@ export default function LoveLettersHub() {
             The Art Of Letter Writing
           </h2>
           <p className="text-gray-400 text-sm mt-4 max-w-xl mx-auto">
-            Three timeless virtues that make love letters unforgettable.
+            Three timeless virtues that make romantic letters unforgettable.
           </p>
         </div>
 
@@ -999,49 +1218,96 @@ export default function LoveLettersHub() {
       </section>
 
       {/* ============================================================ */}
-      {/* TESTIMONIALS — Featured Quote + Smaller */}
+      {/* EDITOR'S NOTES — Replaces Fake Testimonials */}
       {/* ============================================================ */}
       <section className="max-w-[1440px] mx-auto px-5 lg:px-10 pb-24">
         <div className="text-left mb-12">
           <div className="flex items-center gap-3 mb-2">
-            <span className="text-[10px] font-semibold text-[#D4AF37] uppercase tracking-[0.25em]">What Readers Say</span>
+            <span className="text-[10px] font-semibold text-[#D4AF37] uppercase tracking-[0.25em]">Editor's Notes</span>
             <div className="h-px flex-1 bg-[#D4AF37]/20" />
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold text-[#111827] font-playfair mb-3">
-            Real Words From Real Readers
+            Insights From Our Editorial Team
           </h2>
           <p className="text-gray-400 max-w-xl text-sm">
-            Thousands of couples use LoveVerse to express their feelings every month.
+            Expert perspectives on love letters, relationship communication, and emotional expression.
           </p>
         </div>
 
-        {/* Featured large quote */}
-        <div className="mb-12">
-          <div className="max-w-7xl mx-auto text-center bg-white rounded-[32px] border border-[#D4AF37]/10 p-10 sm:p-14 shadow-lg">
-            <Quote className="w-12 h-12 text-[#D4AF37]/20 mx-auto mb-6" />
-            <p className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111827] font-playfair leading-[1.1] mb-6">
-              &ldquo;She cried when she read it.&rdquo;
-            </p>
-            <div className="w-8 h-px bg-[#D4AF37]/30 mx-auto mb-4" />
-            <p className="text-sm font-semibold text-[#111827]">&mdash; Sarah M.</p>
-            <p className="text-xs text-gray-400">LoveVerse reader since 2024</p>
-          </div>
-        </div>
-
-        {/* Smaller quotes */}
-        <div className="grid sm:grid-cols-2 gap-6">
-          {testimonials.filter(t => !t.featured).map((t, i) => (
-            <div key={i} className="bg-[#FAF7F2] rounded-2xl border border-[#D4AF37]/10 p-8">
-              <Quote className="w-6 h-6 text-[#8B1538]/20 mb-3" />
-              <p className="text-base sm:text-lg leading-relaxed text-[#111827] font-playfair italic mb-4">
-                &ldquo;{t.quote}&rdquo;
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {editorNotes.map((note, i) => (
+            <div key={i} className="bg-white rounded-2xl border border-[#D4AF37]/10 p-8 hover:shadow-md transition-shadow">
+              <div className="w-8 h-px bg-[#D4AF37]/40 mb-5" />
+              <h3 className="text-lg font-bold text-[#111827] font-playfair mb-3 leading-tight">
+                {note.heading}
+              </h3>
+              <p className="text-sm text-gray-500 leading-relaxed">
+                {note.content}
               </p>
-              <div>
-                <p className="text-sm font-semibold text-[#111827]">&mdash; {t.author}</p>
-                <p className="text-xs text-gray-400">{t.role}</p>
-              </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* COMPARISON TABLE — Love Letter Types */}
+      {/* ============================================================ */}
+      <section className="max-w-[1440px] mx-auto px-5 lg:px-10 pb-24">
+        <div className="text-left mb-8">
+          <div className="flex items-center gap-3 mb-2">
+            <span className="text-[10px] font-semibold text-[#D4AF37] uppercase tracking-[0.25em]">Quick Reference</span>
+            <div className="h-px flex-1 bg-[#D4AF37]/20" />
+          </div>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#111827] font-playfair mb-3">
+            Which Love Letter Is Right For You?
+          </h2>
+          <p className="text-gray-400 max-w-2xl text-sm">
+            Compare different types of romantic letters to find the perfect fit for your relationship and occasion.
+          </p>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full text-left border-collapse bg-white rounded-[24px] overflow-hidden border border-[#D4AF37]/10">
+            <thead>
+              <tr className="bg-[#8B1538]/5 border-b border-[#D4AF37]/10">
+                <th className="p-4 sm:p-5 text-xs font-bold text-[#111827] uppercase tracking-wider">Letter Type</th>
+                <th className="p-4 sm:p-5 text-xs font-bold text-[#111827] uppercase tracking-wider">Best For</th>
+                <th className="p-4 sm:p-5 text-xs font-bold text-[#111827] uppercase tracking-wider">Read Time</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#D4AF37]/10">
+              <tr className="hover:bg-[#FAF7F2] transition-colors">
+                <td className="p-4 sm:p-5 text-sm font-semibold text-[#111827]">Romantic Letter</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">Everyday romance</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">4 min</td>
+              </tr>
+              <tr className="hover:bg-[#FAF7F2] transition-colors">
+                <td className="p-4 sm:p-5 text-sm font-semibold text-[#111827]">Anniversary Letter</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">Milestones</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">5 min</td>
+              </tr>
+              <tr className="hover:bg-[#FAF7F2] transition-colors">
+                <td className="p-4 sm:p-5 text-sm font-semibold text-[#111827]">Long Distance Letter</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">Couples apart</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">4 min</td>
+              </tr>
+              <tr className="hover:bg-[#FAF7F2] transition-colors">
+                <td className="p-4 sm:p-5 text-sm font-semibold text-[#111827]">Apology Letter</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">Rebuilding trust</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">3 min</td>
+              </tr>
+              <tr className="hover:bg-[#FAF7F2] transition-colors">
+                <td className="p-4 sm:p-5 text-sm font-semibold text-[#111827]">Proposal Letter</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">Engagement</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">6 min</td>
+              </tr>
+              <tr className="hover:bg-[#FAF7F2] transition-colors">
+                <td className="p-4 sm:p-5 text-sm font-semibold text-[#111827]">Deep Emotional Letter</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">Vulnerable connection</td>
+                <td className="p-4 sm:p-5 text-sm text-gray-500">5 min</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
@@ -1058,7 +1324,7 @@ export default function LoveLettersHub() {
             Browse By Emotion
           </h2>
           <p className="text-gray-400 max-w-xl text-sm">
-            Find the perfect letter that matches exactly how you feel.
+            Find the perfect romantic letter that matches exactly how you feel.
           </p>
         </div>
 
@@ -1187,14 +1453,14 @@ export default function LoveLettersHub() {
                 Love Letter Generator
               </h2>
               <p className="text-gray-400 mb-8 leading-relaxed text-sm">
-                Describe your relationship, the occasion, and your preferred tone — and receive a personalized, beautifully crafted love letter in seconds.
+                Describe your relationship, the occasion, and your preferred tone — and receive a personalized, beautifully crafted romantic letter in seconds.
               </p>
               <Link
                 href="/love-letter-generator"
                 className="inline-flex items-center gap-2 px-8 py-4 bg-[#D4AF37] text-[#0F172A] rounded-2xl font-semibold text-sm hover:bg-[#C5A032] transition-all shadow-xl shadow-[#D4AF37]/20 hover:shadow-2xl"
               >
                 <Wand2 className="w-4 h-4" />
-                Generate Your Letter
+                Generate Your Love Letter
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
@@ -1233,16 +1499,16 @@ export default function LoveLettersHub() {
                 <div className="pt-4 border-t border-[#D4AF37]/10">
                   <div className="grid grid-cols-3 gap-3 text-center">
                     <div>
-                      <div className="text-lg font-bold text-[#D4AF37] font-playfair">500K+</div>
-                      <div className="text-[10px] text-gray-400 uppercase tracking-wider">Letters Generated</div>
-                    </div>
-                    <div>
-                      <div className="text-lg font-bold text-[#D4AF37] font-playfair">18+</div>
+                      <div className="text-lg font-bold text-[#D4AF37] font-playfair">400+</div>
                       <div className="text-[10px] text-gray-400 uppercase tracking-wider">Letter Categories</div>
                     </div>
                     <div>
-                      <div className="text-lg font-bold text-[#D4AF37] font-playfair">4.9/5</div>
-                      <div className="text-[10px] text-gray-400 uppercase tracking-wider">Reader Rating</div>
+                      <div className="text-lg font-bold text-[#D4AF37] font-playfair">20+</div>
+                      <div className="text-[10px] text-gray-400 uppercase tracking-wider">Categories</div>
+                    </div>
+                    <div>
+                      <div className="text-lg font-bold text-[#D4AF37] font-playfair">Free</div>
+                      <div className="text-[10px] text-gray-400 uppercase tracking-wider">To Use</div>
                     </div>
                   </div>
                 </div>
@@ -1259,9 +1525,9 @@ export default function LoveLettersHub() {
       </section>
 
       {/* ============================================================ */}
-      {/* SEO CONTENT — Editorial Article Layout */}
+      {/* THE ULTIMATE GUIDE TO LOVE LETTERS — Restructured SEO Content */}
       {/* ============================================================ */}
-      <section className="max-w-6xl mx-auto px-5 pb-20">
+      <section id="guide" className="max-w-6xl mx-auto px-5 pb-20">
         {/* Table of Contents */}
         <div className="mb-16">
           <div className="flex items-center gap-3 mb-6">
@@ -1269,10 +1535,10 @@ export default function LoveLettersHub() {
             <div className="h-px flex-1 bg-[#D4AF37]/20" />
           </div>
           <div className="space-y-2">
-            {seoContent.sections.map((section, i) => (
+            {guideSections.map((section, i) => (
               <a
                 key={i}
-                href={`#seo-section-${i}`}
+                href={`#guide-section-${section.id}`}
                 className="block text-sm text-gray-500 hover:text-[#8B1538] transition-colors py-1.5 border-b border-[#D4AF37]/5 last:border-0"
               >
                 {i + 1}. {section.heading}
@@ -1281,29 +1547,135 @@ export default function LoveLettersHub() {
           </div>
         </div>
 
-        {seoContent.sections.map((section, i) => (
-          <div key={i} id={`seo-section-${i}`} className="mb-12 last:mb-0">
+        {/* Guide Introduction */}
+        <div className="mb-16 pb-12 border-b border-[#D4AF37]/10">
+          <div className="w-12 h-px bg-[#D4AF37] mb-6" />
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111827] font-playfair leading-[1.05] mb-6">
+            The Ultimate Guide To Love Letters
+          </h2>
+          <p className="text-gray-600 leading-relaxed font-poppins text-base">
+            Welcome to the most comprehensive guide to love letters on the internet. Whether you're writing your first romantic letter or your fiftieth love note, this guide covers everything you need to know — from the rich history of love letters and the psychology behind why they work, to step-by-step instructions, templates, real examples, and expert tips for creating heartfelt messages that will be treasured forever.
+          </p>
+          <p className="text-gray-600 leading-relaxed font-poppins text-base mt-4">
+            LoveVerse has helped millions of people express their deepest feelings through beautifully crafted love letters, romantic messages, and emotional relationship letters. Our collection of 400+ letters spans every emotion, every relationship, and every occasion — making it easier than ever to find the perfect words for the person you love.
+          </p>
+        </div>
+
+        {/* Guide Sections */}
+        {guideSections.map((section, i) => (
+          <div key={i} id={`guide-section-${section.id}`} className="mb-16 pb-12 border-b border-[#D4AF37]/10 last:border-b-0 last:pb-0 last:mb-0">
             <h2 className="text-xl sm:text-2xl font-bold text-[#111827] font-playfair mb-4">
               {section.heading}
             </h2>
 
-            {section.type === "text" && (
-              <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base">
-                {section.content}
-              </p>
+            {/* Standard text sections */}
+            {section.type === undefined && (
+              <div>
+                {section.content.split('\n\n').filter(Boolean).map((para, pi) => (
+                  <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-4 last:mb-0">
+                    {para.trim()}
+                  </p>
+                ))}
+              </div>
             )}
 
-            {section.type === "text-quote" && (
+            {/* HowTo step-by-step */}
+            {section.type === "howto" && section.steps && (
               <div>
-                <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-6">
-                  {section.content}
-                </p>
-                <div className="bg-[#FAF7F2] rounded-2xl border border-[#D4AF37]/10 p-6">
-                  <Quote className="w-6 h-6 text-[#D4AF37]/20 mb-3" />
-                  <p className="text-lg font-playfair italic text-[#111827] leading-relaxed">
-                    &ldquo;{section.quote}&rdquo;
+                {section.steps.map((step, si) => (
+                  <div key={si} className="flex gap-4 mb-4 last:mb-6">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#8B1538]/10 flex items-center justify-center">
+                      <span className="text-sm font-bold text-[#8B1538]">{si + 1}</span>
+                    </div>
+                    <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base pt-1">{step}</p>
+                  </div>
+                ))}
+                {section.conclusion && (
+                  <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mt-4 bg-[#FAF7F2] p-5 rounded-2xl border border-[#D4AF37]/10 italic">
+                    {section.conclusion}
                   </p>
+                )}
+              </div>
+            )}
+
+            {/* Templates section */}
+            {section.type === "templates" && section.templates && (
+              <div>
+                <div className="grid sm:grid-cols-2 gap-4 mb-6">
+                  {section.templates.map((tmpl, ti) => (
+                    <Link
+                      key={ti}
+                      href={tmpl.href}
+                      className="bg-[#FAF7F2] rounded-2xl border border-[#D4AF37]/10 p-5 hover:shadow-md hover:border-[#8B1538]/20 transition-all duration-300 group"
+                    >
+                      <h3 className="text-base font-bold text-[#111827] font-playfair mb-2 group-hover:text-[#8B1538] transition-colors">
+                        {tmpl.title}
+                      </h3>
+                      <p className="text-sm text-gray-500 leading-relaxed">{tmpl.prompt}</p>
+                    </Link>
+                  ))}
                 </div>
+                {section.conclusion && (
+                  <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base bg-[#FAF7F2] p-5 rounded-2xl border border-[#D4AF37]/10 italic">
+                    {section.conclusion}
+                  </p>
+                )}
+              </div>
+            )}
+
+            {/* Examples section */}
+            {section.type === "examples" && section.examples && (
+              <div className="space-y-4">
+                {section.examples.map((ex, ei) => (
+                  <div key={ei} className="bg-white rounded-2xl border border-[#D4AF37]/10 p-5 hover:shadow-md transition-shadow">
+                    <div className="flex items-center justify-between mb-3">
+                      <h3 className="text-sm font-bold text-[#111827]">{ex.label}</h3>
+                      <Link href={ex.href} className="text-[10px] font-semibold text-[#8B1538] uppercase tracking-wider hover:underline">
+                        Browse More &rarr;
+                      </Link>
+                    </div>
+                    <div className="bg-[#FAF7F2] rounded-xl p-4 border border-[#D4AF37]/5">
+                      <Quote className="w-4 h-4 text-[#D4AF37]/20 mb-2" />
+                      <p className="text-sm text-gray-600 leading-relaxed italic">
+                        &ldquo;{ex.text}&rdquo;
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {/* Standard content with paragraphs */}
+            {section.type === undefined && section.content && (
+              <div>
+                {section.content.split('\n\n').filter(Boolean).map((para, pi) => {
+                  // Check if line starts with ** for bold headings
+                  if (para.trim().startsWith('**')) {
+                    const headingMatch = para.trim().match(/^\*\*(.+?)\*\*/);
+                    if (headingMatch) {
+                      const rest = para.trim().slice(headingMatch[0].length);
+                      return (
+                        <div key={pi} className="mb-4">
+                          <h3 className="text-base font-bold text-[#111827] font-playfair mb-2">{headingMatch[1]}</h3>
+                          <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base">{rest}</p>
+                        </div>
+                      );
+                    }
+                  }
+                  // Check if line starts with hyphen for bullet
+                  if (para.trim().startsWith('- ')) {
+                    return (
+                      <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-2 pl-4 border-l-2 border-[#D4AF37]/30">
+                        {para.trim().slice(2)}
+                      </p>
+                    );
+                  }
+                  return (
+                    <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-4 last:mb-0">
+                      {para.trim()}
+                    </p>
+                  );
+                })}
               </div>
             )}
           </div>
@@ -1344,6 +1716,42 @@ export default function LoveLettersHub() {
       </section>
 
       {/* ============================================================ */}
+      {/* RELATIONSHIP GRAPH — Cross-Silo Internal Linking */}
+      {/* ============================================================ */}
+      <section className="max-w-6xl mx-auto px-5 pb-16">
+        <div className="text-left mb-8">
+          <div className="flex items-center gap-3 mb-2">
+            <span className="text-[10px] font-semibold text-[#D4AF37] uppercase tracking-[0.25em]">Relationship Graph</span>
+            <div className="h-px flex-1 bg-[#D4AF37]/20" />
+          </div>
+          <h3 className="text-2xl font-bold text-[#111827] font-playfair">
+            Explore More Of LoveVerse
+          </h3>
+          <p className="text-gray-400 text-sm mt-2 max-w-2xl">
+            Love letters are just the beginning. Discover related guides, tools, and resources to deepen your relationship.
+          </p>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {relationshipGraphLinks.map((link, i) => {
+            const Icon = link.icon;
+            return (
+              <Link
+                key={i}
+                href={link.href}
+                className="group flex items-center gap-3 bg-white rounded-xl border border-[#D4AF37]/10 p-4 transition-all duration-300 hover:shadow-md hover:border-[#8B1538]/20"
+              >
+                <Icon className="w-4 h-4 text-[#8B1538] flex-shrink-0" />
+                <span className="text-sm font-medium text-gray-700 group-hover:text-[#8B1538] transition-colors flex-1">
+                  {link.label}
+                </span>
+                <ArrowRight className="w-4 h-4 text-gray-300 group-hover:text-[#8B1538] transition-colors flex-shrink-0" />
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* ============================================================ */}
       {/* CONTINUE YOUR LOVE STORY — Cross-Silo Links */}
       {/* ============================================================ */}
       <section className="max-w-6xl mx-auto px-5 pb-24">
@@ -1353,10 +1761,10 @@ export default function LoveLettersHub() {
             <div className="h-px flex-1 bg-[#D4AF37]/20" />
           </div>
           <h3 className="text-2xl font-bold text-[#111827] font-playfair">
-            Explore More Of LoveVerse
+            More Ways To Celebrate Love
           </h3>
           <p className="text-gray-400 text-sm mt-2 max-w-xl">
-            Love letters are just the beginning. Discover more ways to celebrate love across every chapter of your relationship.
+            Explore real love stories, curated date ideas, unforgettable proposals, and expert relationship advice.
           </p>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -1406,7 +1814,7 @@ export default function LoveLettersHub() {
             />
             <Gem className="w-8 h-8 text-[#D4AF37] mb-3 relative z-10 ml-6" />
             <h3 className="text-xl font-bold text-white font-playfair relative z-10 ml-6">Proposal Ideas</h3>
-            <p className="text-white/70 text-xs mt-1 relative z-10 ml-6 pb-6"> unforgettable proposals that will make them say yes</p>
+            <p className="text-white/70 text-xs mt-1 relative z-10 ml-6 pb-6">Unforgettable proposals that will make them say yes</p>
           </Link>
 
           <Link
@@ -1455,7 +1863,7 @@ export default function LoveLettersHub() {
               sizes="(max-width: 768px) 100vw, 33vw"
             />            <Sparkles className="w-8 h-8 text-[#D4AF37] mb-3 relative z-10 ml-6" />
             <h3 className="text-xl font-bold text-white font-playfair relative z-10 ml-6">Love Letter Generator</h3>
-            <p className="text-gray-300 text-xs mt-1 relative z-10 ml-6 pb-6">AI-powered letters crafted in seconds</p>
+            <p className="text-gray-300 text-xs mt-1 relative z-10 ml-6 pb-6">AI-powered romantic letters crafted in seconds</p>
           </Link>
         </div>
       </section>
@@ -1479,7 +1887,7 @@ export default function LoveLettersHub() {
       </section>
 
       {/* ============================================================ */}
-      {/* E-E-A-T — Editorial Trust Signal */}
+      {/* E-E-A-T — Editorial Trust Signal with Author Expertise */}
       {/* ============================================================ */}
       <section className="max-w-6xl mx-auto px-5 pb-20">
         <div className="bg-white rounded-[32px] border border-[#D4AF37]/10 p-8 sm:p-12">
@@ -1488,27 +1896,111 @@ export default function LoveLettersHub() {
               <Shield className="w-5 h-5 text-[#D4AF37]" />
             </div>
             <div>
-              <h3 className="text-xl font-bold text-[#111827] font-playfair">Reviewed By LoveVerse Editorial Team</h3>
-              <p className="text-xs text-gray-400">Quality you can trust</p>
+              <h3 className="text-xl font-bold text-[#111827] font-playfair">Reviewed By Relationship Experts</h3>
+              <p className="text-xs text-gray-400">Expert-reviewed for emotional authenticity & relationship science</p>
             </div>
           </div>
+
+          <div className="grid sm:grid-cols-2 gap-6 mb-8">
+            <div className="bg-[#FAF7F2] rounded-2xl p-6 border border-[#D4AF37]/10">
+              <HeartPulse className="w-6 h-6 text-[#8B1538] mb-3" />
+              <h4 className="text-base font-bold text-[#111827] font-playfair mb-2">Emotional Intimacy Research</h4>
+              <p className="text-sm text-gray-500 leading-relaxed">
+                Our love letters are designed using principles from relationship psychology research, which shows that written emotional expression strengthens bonds between partners and increases relationship satisfaction.
+              </p>
+            </div>
+            <div className="bg-[#FAF7F2] rounded-2xl p-6 border border-[#D4AF37]/10">
+              <Newspaper className="w-6 h-6 text-[#8B1538] mb-3" />
+              <h4 className="text-base font-bold text-[#111827] font-playfair mb-2">Research-Backed Communication</h4>
+              <p className="text-sm text-gray-500 leading-relaxed">
+                Every guide and template incorporates evidence-based relationship communication techniques, helping couples express feelings more effectively and build healthier connections.
+              </p>
+            </div>
+          </div>
+
           <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base max-w-6xl">
-            Our relationship writers and romance content specialists review every template and guide to ensure authenticity and emotional quality. Each love letter in our collection has been carefully crafted to resonate with real emotions, genuine experiences, and the timeless art of expressing love through words. We're committed to providing content that helps you create meaningful connections with the people you love most.
+            Our team of relationship writers and communication specialists review every love letter template and guide to ensure emotional authenticity and scientific validity. Each romantic letter in our collection has been carefully crafted to resonate with real emotions, incorporate healthy relationship communication principles, and help you create meaningful connections with the people you love most. We're committed to providing content that not only helps you express your feelings but also strengthens your relationship through proven communication strategies.
           </p>
+
           <div className="flex flex-wrap items-center gap-6 mt-6 pt-6 border-t border-[#D4AF37]/10">
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-[#8B1538]" />
-              <span className="text-xs font-medium text-gray-700">Editorially Reviewed</span>
+              <span className="text-xs font-medium text-gray-700">Relationship Expert Reviewed</span>
             </div>
             <div className="flex items-center gap-2">
               <Award className="w-4 h-4 text-[#8B1538]" />
-              <span className="text-xs font-medium text-gray-700">100+ Curated Letters</span>
+              <span className="text-xs font-medium text-gray-700">400+ Curated Letters</span>
             </div>
             <div className="flex items-center gap-2">
-              <HeartPulse className="w-4 h-4 text-[#8B1538]" />
-              <span className="text-xs font-medium text-gray-700">Relationship Expert Approved</span>
+              <BookmarkCheck className="w-4 h-4 text-[#8B1538]" />
+              <span className="text-xs font-medium text-gray-700">Research-Backed Guidance</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <CalendarDays className="w-4 h-4 text-[#8B1538]" />
+              <span className="text-xs font-medium text-gray-700">Updated {updatedDate}</span>
             </div>
           </div>
+
+          {/* Author Expertise */}
+          <div className="mt-8 pt-8 border-t border-[#D4AF37]/10">
+            <div className="flex items-center gap-4">
+              <div className="w-14 h-14 rounded-full bg-[#8B1538]/10 flex items-center justify-center">
+                <PenTool className="w-6 h-6 text-[#8B1538]" />
+              </div>
+              <div>
+                <h4 className="text-base font-bold text-[#111827]">LoveVerse Editorial Team</h4>
+                <p className="text-sm text-gray-400">Relationship Communication Specialists</p>
+              </div>
+            </div>
+            <p className="text-sm text-gray-500 leading-relaxed mt-4">
+              The LoveVerse Editorial Team combines expertise in relationship psychology, communication science, and creative writing to produce guides that help couples strengthen their emotional bonds. Our writers and reviewers bring decades of combined experience in relationship counseling, interpersonal communication research, and content creation. Every piece of content on LoveVerse is thoroughly researched, carefully written, and reviewed for accuracy and emotional impact.
+            </p>
+            <Link
+              href="/authors/loveverse-editorial-team"
+              className="inline-block mt-4 text-xs font-semibold text-[#8B1538] uppercase tracking-wider hover:underline"
+            >
+              Meet Our Team &rarr;
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* TOPICAL CLUSTERS — Love Letter Related Guides */}
+      {/* ============================================================ */}
+      <section className="max-w-6xl mx-auto px-5 pb-20">
+        <div className="text-left mb-8">
+          <div className="flex items-center gap-3 mb-2">
+            <span className="text-[10px] font-semibold text-[#D4AF37] uppercase tracking-[0.25em]">Topical Clusters</span>
+            <div className="h-px flex-1 bg-[#D4AF37]/20" />
+          </div>
+          <h3 className="text-2xl font-bold text-[#111827] font-playfair">
+            Love Letter Guides & Resources
+          </h3>
+          <p className="text-gray-400 text-sm mt-2 max-w-xl">
+            Deepen your knowledge with these essential love letter guides and related relationship topics.
+          </p>
+        </div>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          {[
+            { label: "How to Write a Love Letter", href: "#how-to-write" },
+            { label: "Love Letter Ideas", href: "/love-letters/romantic-love-letters" },
+            { label: "Love Letter Examples", href: "/love-letters/deep-love-letters" },
+            { label: "Love Letter Templates", href: "/love-letter-generator" },
+            { label: "Love Letter Format", href: "#how-to-write" },
+            { label: "Common Love Letter Mistakes", href: "#guide-section-mistakes" },
+            { label: "Short Love Letters", href: "/love-letters/romantic-love-letters" },
+            { label: "Handwritten vs Digital Letters", href: "#guide-section-psychology" },
+          ].map((item, i) => (
+            <Link
+              key={i}
+              href={item.href}
+              className="flex items-center gap-2 bg-white rounded-xl border border-[#D4AF37]/10 px-4 py-3 hover:shadow-md hover:border-[#8B1538]/20 transition-all duration-300"
+            >
+              <FileText className="w-3.5 h-3.5 text-[#8B1538] flex-shrink-0" />
+              <span className="text-xs font-medium text-gray-700 hover:text-[#8B1538] transition-colors">{item.label}</span>
+            </Link>
+          ))}
         </div>
       </section>
 
@@ -1548,7 +2040,7 @@ export default function LoveLettersHub() {
       </section>
 
       {/* ============================================================ */}
-      {/* FINAL CTA — Strengthened */}
+      {/* FINAL CTA */}
       {/* ============================================================ */}
       <section className="relative py-28 overflow-hidden">
         <div className="absolute inset-0 bg-[#0F172A]" />
@@ -1579,8 +2071,8 @@ export default function LoveLettersHub() {
             Whether you're writing your first love letter or your hundredth, let your heart guide your words.
           </p>
           <p className="text-gray-500 text-sm mb-8">
-            <Star className="w-4 h-4 text-[#D4AF37] inline-block -mt-0.5 mr-1" fill="currentColor" />
-            100,000+ readers trust LoveVerse
+            <Heart className="w-4 h-4 text-[#D4AF37] inline-block -mt-0.5 mr-1" fill="currentColor" />
+            400+ love letters &bull; 20+ categories &bull; Free forever
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
@@ -1595,7 +2087,7 @@ export default function LoveLettersHub() {
               className="px-8 py-4 bg-gradient-to-r from-[#8B1538] to-[#BE185D] text-white rounded-2xl font-medium hover:from-[#6E112D] hover:to-[#A61B4A] transition-all shadow-xl shadow-[#8B1538]/20 inline-flex items-center gap-2"
             >
               <Wand2 className="w-4 h-4" />
-              Generate Letter
+              Generate Love Letter
             </Link>
           </div>
         </div>

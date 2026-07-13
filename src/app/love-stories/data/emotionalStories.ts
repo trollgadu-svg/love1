@@ -9,6 +9,9 @@ export const emotionalStories = [
     image:
       "https://images.unsplash.com/photo-1591969851586-adbbd4accf81?q=80&w=1600&auto=format&fit=crop",
 
+    imageAlt:
+      "Emotional couple watching sunset together in a quiet moment",
+
     excerpt:
       "Some people leave memories behind that never truly disappear.",
 
@@ -19,10 +22,29 @@ export const emotionalStories = [
     featured: true,
 
     seoTitle:
-      "Emotional Love Story That Will Make You Cry | LoveVerse",
+      "I Still Look For Her In Crowds | Emotional Love Story About Lost Love | LoveVerse",
 
     seoDescription:
-      "Read this emotional romantic story filled with memories, heartbreak and forever emotions.",
+      "A heartbreaking emotional love story about lost love, memories that never fade, and learning to carry love gracefully. Read this touching story of love, distance and emotional healing.",
+
+    storyIntroduction:
+      "This is a story for anyone who has ever loved someone they couldn't keep. It's about the kind of love that doesn't end with a goodbye — the kind that quietly stays inside your heart forever. If you've ever found yourself searching for a familiar face in crowded places, or felt memories return through a song or a sunset, this emotional love story will resonate deeply. It explores how some people shape us permanently, how love can exist even after separation, and how healing doesn't mean forgetting. Read on for a touching journey through love, loss, and the memories that become part of who we are.",
+
+    themes: ["Lost Love", "Long Distance", "Heartbreak", "Emotional Healing", "Memories"],
+
+    emotionalIntensity: 5,
+
+    mood: "Reflective & Heartbreaking",
+
+    bestReadWith: "A quiet evening and a cup of tea",
+
+    readingPlaylist: "Lofi beats or instrumental piano",
+
+    favoriteQuote: "Some people become memories. But some memories quietly become part of who we are forever.",
+
+    engagementQuestion: "Have you ever found yourself looking for someone in crowds long after they've gone? Share your story with us.",
+
+    editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
 
     sections: [
       {
@@ -188,6 +210,9 @@ But some memories quietly become part of who we are forever.
   image:
     "https://images.unsplash.com/photo-1513279922550-250c2129b13a?q=80&w=1600&auto=format&fit=crop",
 
+  imageAlt:
+    "Couple saying goodbye at train station",
+
   excerpt:
     "Sometimes life separates two people who never stopped loving each other.",
 
@@ -198,10 +223,27 @@ But some memories quietly become part of who we are forever.
   featured: true,
 
   seoTitle:
-    "Some Goodbyes Never End | Emotional Love Story | LoveVerse",
+    "Some Goodbyes Never End | Heartbreaking Love Story About Separation | LoveVerse",
 
   seoDescription:
-    "A heartbreaking emotional love story about two people separated by life, distance and circumstances.",
+    "A heartbreaking emotional love story about two people separated by life, distance and circumstances. Read this touching sad love story about love, sacrifice and the goodbyes that never truly end.",
+
+  storyIntroduction:
+    "This heartbreaking love story is for anyone who has ever loved someone they had to let go of. It's about the kind of goodbye that doesn't come from anger or betrayal, but from circumstances that life places beyond our control. If you've ever wondered what happens when two people still deeply in love are separated by responsibility, distance, or duty — this story will resonate with you. It explores the beauty of loving without possession, the pain of choosing what's right over what feels good, and the quiet truth that some goodbyes never really end. They simply transform into something quieter.",
+
+  themes: ["Sacrifice", "Long Distance", "Heartbreak", "Soulmate", "Second Chances"],
+
+  emotionalIntensity: 5,
+
+  mood: "Bittersweet & Deeply Emotional",
+
+  bestReadWith: "A warm blanket on a rainy evening",
+
+  readingPlaylist: "Sad acoustic covers",
+
+  favoriteQuote: "Not every love story is meant to last forever. Some exist to teach us kindness, patience, and how deeply another person can touch our heart.",
+
+  engagementQuestion: "Have you ever had to let someone go even though you still loved them? How did you find the strength?",
 
   sections: [
     {
