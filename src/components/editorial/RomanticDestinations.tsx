@@ -47,20 +47,20 @@ export default function RomanticDestinations() {
               href={dest.slug}
               className="group block"
             >
-              <div className="relative h-[250px] sm:h-[320px] lg:h-[380px] overflow-hidden">
+              <div className="relative h-[200px] sm:h-[260px] lg:h-[320px] overflow-hidden">
                 <SmartImage
                   src={dest.image}
                   alt={dest.name}
+                  fill
                   className="object-cover group-hover:scale-105 transition-transform duration-1000"
-                  aspectRatio="4/3"
                   sizes="100vw"
                 />
                 <div className="absolute inset-0 bg-[#171717]/40 group-hover:bg-[#171717]/30 transition-colors duration-700" />
 
                 {/* CONTENT */}
-                <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-10 lg:p-14">
+                <div className="absolute bottom-0 left-0 right-0 p-4 sm:p-8 lg:p-10">
                   <h3
-                    className="text-white text-[40px] sm:text-[56px] lg:text-[72px] leading-[0.9] tracking-[-0.03em] font-black"
+                    className="text-white text-[32px] sm:text-[44px] lg:text-[56px] leading-[0.95] tracking-[-0.03em] font-black"
                     style={{ fontFamily: "'Playfair Display', serif" }}
                   >
                     {dest.name}

@@ -1,25 +1,109 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
 export const metadata: Metadata = {
-  title: "75+ Love Letters For Wife – Deep Romantic Messages (2026) | LoveVerse",
+  metadataBase: new URL("https://myloveverse.com"),
+
+  title:
+    "75+ Love Letters for Wife – Deep Romantic Messages (2026) | LoveVerse",
+
   description:
-    "Discover 75+ deep romantic love letter examples, heartfelt templates, and emotional messages to express your love and appreciation for your wife.",
+    "Discover 75+ heartfelt love letters for your wife, romantic letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, gratitude, and deepest feelings.",
+
+  keywords: [
+    "love letters for wife",
+    "love letter for wife",
+    "romantic love letter for wife",
+    "heart touching love letter for wife",
+    "emotional love letter for wife",
+    "deep love letter for wife",
+    "sweet love letter for wife",
+    "love message for wife",
+    "romantic message for wife",
+    "letter to my wife",
+    "heartfelt letter for wife",
+    "appreciation letter for wife",
+    "thank you letter for wife",
+    "love note for wife",
+    "love letter examples",
+    "love letter template",
+    "husband to wife love letter",
+    "romantic wife messages",
+    "marriage love letter",
+    "emotional messages for wife",
+  ],
+
+  authors: [
+    {
+      name: "LoveVerse Editorial Team",
+    },
+  ],
+
+  creator: "LoveVerse",
+
+  publisher: "LoveVerse",
+
+  applicationName: "LoveVerse",
+
+  category: "Love Letters",
+
   alternates: {
-    canonical: "https://myloveverse.com/love-letters/love-letters-for-wife",
+    canonical:
+      "https://myloveverse.com/love-letters/love-letters-for-wife",
   },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+      "max-snippet": -1,
+    },
+  },
+
   openGraph: {
-    title: "75+ Love Letters For Wife – Deep Romantic Messages (2026)",
+    title:
+      "75+ Love Letters for Wife – Deep Romantic Messages (2026) | LoveVerse",
+
     description:
-      "Discover 75+ deep romantic love letter examples, heartfelt templates, and emotional messages to express your love and appreciation for your wife.",
-    url: "https://myloveverse.com/love-letters/love-letters-for-wife",
+      "Read heartfelt love letters for your wife, romantic messages, emotional letter examples, and meaningful templates to express your love and appreciation.",
+
+    url:
+      "https://myloveverse.com/love-letters/love-letters-for-wife",
+
+    siteName: "LoveVerse",
+
+    locale: "en_US",
+
     type: "article",
+
+    images: [
+      {
+        url: "/og/love-letters-for-wife.jpg",
+        width: 1200,
+        height: 630,
+        alt: "LoveVerse Love Letters for Wife Collection",
+      },
+    ],
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "75+ Love Letters For Wife – Deep Romantic Messages (2026)",
+
+    title:
+      "75+ Love Letters for Wife – Deep Romantic Messages (2026) | LoveVerse",
+
     description:
-      "Discover 75+ deep romantic love letter examples, heartfelt templates, and emotional messages for your wife.",
+      "Discover heartfelt love letters for your wife, romantic messages, and emotional templates to express your love beautifully.",
+
+    images: ["/og/love-letters-for-wife.jpg"],
+  },
+
+  other: {
+    "theme-color": "#ec4899",
   },
 };
 

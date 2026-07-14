@@ -85,10 +85,10 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
   }
 
   const tocSections = [
-    { id: "featured-letter", label: "Featured" },
-    { id: "collection", label: "Collection" },
-    { id: "writing-tips", label: "Guide" },
-    { id: "faq", label: "FAQ" },
+    { id: "featured-letter", label: "Featured Letter" },
+    { id: "collection", label: "Letter Collection" },
+    { id: "writing-tips", label: "Writing Guide" },
+    { id: "faq", label: "FAQs" },
   ];
 
   return (
@@ -152,7 +152,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               </h1>
 
               <p className="text-gray-500 font-poppins text-sm sm:text-base leading-relaxed max-w-6xl mx-auto mb-10">
-                {category.description}
+                Discover beautifully written {categoryName.toLowerCase() || "love"} letters that express romance, appreciation, gratitude, deep emotions, and everlasting love. Perfect for every special moment and every relationship.
               </p>
 
               <div className="flex flex-wrap justify-center gap-4">
@@ -172,6 +172,22 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
+
+              {/* Trust Signals */}
+              <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-6 text-xs text-gray-400">
+                <span className="flex items-center gap-1.5">
+                  <span className="text-emerald-500">✓</span> {category.letters.length}+ Love Letters
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <span className="text-emerald-500">✓</span> Free to Read
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <span className="text-emerald-500">✓</span> Expert Curated
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <span className="text-emerald-500">✓</span> Ready to Copy
+                </span>
+              </div>
             </div>
           </div>
         </section>
@@ -184,9 +200,9 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-[#EFE7DB] rounded-[24px] overflow-hidden">
               {[
                 { icon: BookHeart, label: "Letters", value: `${category.letters.length}+` },
-                { icon: Clock, label: "Avg. Read Time", value: "5 Min" },
-                { icon: Star, label: "Updated", value: "Weekly" },
-                { icon: Users, label: "Collection", value: "Curated" },
+                { icon: Star, label: "Occasions", value: "Multiple" },
+                { icon: Clock, label: "Reading Styles", value: "5" },
+                { icon: Users, label: "Cost", value: "100% Free" },
               ].map((stat, i) => (
                 <div key={i} className="bg-white p-6 sm:p-8 text-center">
                   <stat.icon className="w-5 h-5 text-[#C9A96E] mx-auto mb-3" />
@@ -239,7 +255,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
             <div className="grid lg:grid-cols-2 gap-10">
               <div>
                 <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-6 leading-tight">
-                  What Are {catTitle}?
+                  What Makes A Love Letter Unforgettable?
                 </h2>
                 <p className="text-gray-500 leading-relaxed font-poppins text-sm sm:text-base">
                   {catTitle} are heartfelt, carefully crafted messages designed to express deep affection, appreciation, and emotional connection. Unlike a quick text or a casual message, a love letter is a timeless gesture that captures your feelings in a way that can be revisited and treasured forever.
@@ -247,7 +263,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               </div>
               <div>
                 <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-6 leading-tight">
-                  Why Write {categoryName ? `to ${categoryName}` : "Them"}?
+                  When Should You Send One?
                 </h2>
                 <p className="text-gray-500 leading-relaxed font-poppins text-sm sm:text-base">
                   In today's fast-paced digital world, taking the time to write a thoughtful love letter stands out as one of the most romantic and meaningful things you can do. Whether you're celebrating a special occasion, apologizing after a disagreement, or simply wanting to remind {recipient} how much they mean to you, these letters provide the perfect words when you need them most.
@@ -260,15 +276,45 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
         {/* ============================================================ */}
         {/* FEATURED LETTER - Hero Card */}
         {/* ============================================================ */}
+        {/* PERFECT FOR — Topical Relevance Section */}
+        <section className="px-5 lg:px-10 pb-16">
+          <div className="max-w-6xl mx-auto">
+            <div className="flex items-center gap-3 mb-6">
+              <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Perfect For</span>
+              <div className="h-px flex-1 bg-[#EFE7DB]" />
+            </div>
+            <div className="flex flex-wrap gap-3">
+              {[
+                "❤️ Anniversary",
+                "❤️ Birthday",
+                "❤️ Apology",
+                "❤️ Long Distance",
+                "❤️ Missing You",
+                "❤️ Good Morning",
+                "❤️ Good Night",
+                "❤️ Valentine's Day",
+                "❤️ Just Because",
+              ].map((item) => (
+                <span
+                  key={item}
+                  className="px-4 py-2 bg-white border border-[#EFE7DB] rounded-full text-sm text-gray-600 hover:border-[#C9A96E]/30 hover:text-[#1A1A2E] transition-colors"
+                >
+                  {item}
+                </span>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {featuredLetter && (
           <section id="featured-letter" className="px-5 lg:px-10 pb-16">
             <div className="max-w-6xl mx-auto">
               <div className="flex items-center gap-3 mb-6">
-                <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Featured Letter</span>
+                <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Editor's Choice</span>
                 <div className="h-px flex-1 bg-[#EFE7DB]" />
               </div>
               <p className="text-gray-400 text-xs mb-8 tracking-wide">
-                Our editor's pick &mdash; a letter that captures the essence of love.
+                Most Loved Letter &mdash; our readers' favorite in this collection.
               </p>
             </div>
 
@@ -305,11 +351,23 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               <div className="h-px flex-1 bg-[#EFE7DB]" />
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-2">
-              {otherLetters.length > 0 ? `More ${category.title}` : category.title}
+              {otherLetters.length > 0 ? `Browse All ${category.title}` : category.title}
             </h2>
             <p className="text-gray-400 text-sm mb-12">
               Browse all letters in this curated collection.
             </p>
+
+            {/* Reading Filters — decorative chips (no URL params to avoid duplicate content) */}
+            <div className="flex flex-wrap gap-2 mb-10 pb-6 border-b border-[#EFE7DB]">
+              {["Romantic", "Cute", "Long", "Short", "Emotional", "Apology", "Anniversary", "Funny"].map((filter) => (
+                <span
+                  key={filter}
+                  className="px-4 py-2 bg-white border border-[#EFE7DB] rounded-full text-xs text-gray-500 cursor-default"
+                >
+                  {filter}
+                </span>
+              ))}
+            </div>
           </div>
 
           <div className="max-w-6xl mx-auto space-y-16">
@@ -359,8 +417,8 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                         </div>
                       )}
 
-                      {/* LoveVerse Generator CTA */}
-                      {groupIndex === 2 && (
+                      {/* LoveVerse Generator CTA — shown earlier for faster discovery */}
+                      {groupIndex === 0 && (
                         <div className="my-16 text-center">
                           <div className="max-w-lg mx-auto px-6 py-10 bg-gradient-to-br from-[#D4AF37]/5 to-[#F7E7A1]/10 border border-[#D4AF37]/20 rounded-[32px]">
                             <Wand2 className="w-6 h-6 text-[#C9A96E] mx-auto mb-4" />

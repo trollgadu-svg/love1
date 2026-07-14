@@ -24,6 +24,23 @@ export const proposalStories = [
     seoDescription:
       "Read this unforgettable romantic proposal story filled with forever memories.",
 
+    imageAlt:
+      "A person holding a vintage book with a ring hidden inside the pages, symbolizing a creative bookstore proposal",
+
+    datePublished: "2025-08-01",
+    dateModified: "2026-03-10",
+    tags: ["bookstore proposal", "creative proposal ideas", "romantic proposal story", "engagement surprise", "forever moments", "surprise proposal", "personalized proposal"],
+    editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
+    themes: ["Proposal", "Creative Ideas", "Bookstore Love", "Surprise Engagement", "Forever Commitment"],
+    emotionalIntensity: 4,
+    mood: "Warm, Romantic & Heartfelt",
+    bestReadWith: "A cozy evening at home with your favorite book in hand",
+    readingPlaylist: "Soft acoustic love songs or classical piano",
+    favoriteQuote: "People often think proposals are about rings. Or photos. Or grand gestures. But they aren't. They're about choosing someone. Forever.",
+    engagementQuestion: "Would you prefer a creative, personalized proposal or a traditional romantic one? What would make it perfect for you?",
+    storyIntroduction:
+      "This beautiful proposal story proves that the most romantic moments come from knowing exactly what your partner loves. When a book-loving woman finds a ring hidden inside the pages of her favorite novel, she discovers that true romance is about personalization and thoughtfulness. If you are looking for creative proposal ideas that reflect your partner's unique personality, this heartwarming engagement story will inspire you to think beyond traditional settings and create something truly unforgettable.",
+
     sections: [
       {
         title: "She Loved Books",
@@ -283,11 +300,28 @@ seoTitle:
 seoDescription:
 "A magical proposal story about love, stargazing, surprises, and the unforgettable night the stars carried a life-changing question.",
 
+imageAlt:
+"A starry night sky over a dark hillside, with a romantic light projection reading 'Will You Marry Me' illuminating the landscape",
+
+datePublished: "2025-09-15",
+dateModified: "2026-04-01",
+tags: ["stargazing proposal", "romantic proposal story", "destination proposal", "surprise engagement", "night sky proposal", "creative proposal ideas", "proposal inspiration"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
+themes: ["Proposal", "Stargazing", "Destination Romance", "Surprise Engagement", "Nighttime Magic"],
+emotionalIntensity: 5,
+mood: "Magical, Awe-Inspiring & Emotional",
+bestReadWith: "A clear night under the stars with a warm blanket",
+readingPlaylist: "Ambient instrumental or nature sounds",
+favoriteQuote: "The hardest part wasn't organizing everything. The hardest part was keeping the secret.",
+engagementQuestion: "If you could design a dream proposal anywhere in the world, where would it be and why?",
+storyIntroduction:
+"This enchanting proposal story takes place on a quiet hillside where the night sky becomes the canvas for an unforgettable question. When a carefully planned stargazing date transforms into a surprise engagement, it proves that the most romantic moments happen when creativity meets heartfelt emotion. Whether you are looking for destination proposal inspiration or simply love beautiful engagement stories, this romantic tale will remind you that sometimes the best proposal ideas are written across the stars.",
+
 sections: [
 {
 title: "Our Favorite Escape",
 
- 
+  
   image:
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop",
 
@@ -322,7 +356,7 @@ And somewhere deep inside, I always knew that if I ever proposed, it would happe
 `,
 },
 
- 
+  
 {
   title: "Six Years Of Us",
 
@@ -360,7 +394,7 @@ Because every future worth dreaming about already included her.
 `,
 },
 
- 
+  
 {
   title: "The Secret Plan",
 
@@ -406,7 +440,7 @@ The hardest part was keeping the secret.
 `,
 },
 
- 
+  
 {
   title: "The Week Of Nerves",
 
@@ -446,7 +480,7 @@ Because one question carries your entire future.
 `,
 },
 
- 
+  
 {
   title: "The Drive To The Hill",
 
@@ -482,7 +516,7 @@ That made the moment even more beautiful.
 `,
 },
 
- 
+  
 {
   title: "The Message In The Sky",
 
@@ -532,7 +566,7 @@ And for one unforgettable moment, all that existed was us.
 `,
 },
 
- 
+  
 {
   title: "The Question",
 
@@ -572,7 +606,7 @@ The question that suddenly felt far bigger than words.
 `,
 },
 
- 
+  
 {
   title: "The Stars Spelled Will You Marry Me",
 
@@ -665,11 +699,28 @@ seoTitle:
 seoDescription:
 "A heartfelt proposal story about love letters, shared memories, a romantic treasure hunt, and a life-changing surprise.",
 
+imageAlt:
+"A scattered collection of handwritten love letters and an engagement ring on a wooden table, telling a story of romance",
+
+datePublished: "2025-10-01",
+dateModified: "2026-04-15",
+tags: ["treasure hunt proposal", "love letters", "romantic proposal story", "creative engagement idea", "personalized proposal", "surprise proposal", "proposal planning"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
+themes: ["Proposal", "Love Letters", "Treasure Hunt", "Creative Ideas", "Memory Lane"],
+emotionalIntensity: 5,
+mood: "Nostalgic, Romantic & Deeply Moving",
+bestReadWith: "A quiet Sunday morning with coffee and a journal nearby",
+readingPlaylist: "Folk acoustic or indie love songs",
+favoriteQuote: "The greatest treasure you ever find is the person you choose to spend your life with.",
+engagementQuestion: "What locations would you include in a romantic treasure hunt proposal through your relationship history?",
+storyIntroduction:
+"This deeply romantic proposal story follows a treasure hunt through the most meaningful places in a couple's relationship, where each letter reveals a new memory leading toward an unforgettable question. For those seeking creative proposal ideas that celebrate a couple's unique journey, this engagement story demonstrates how personalized proposals create the most lasting memories. The love letters, the shared locations, and the emotional buildup make this one of the most romantic proposal stories you will ever read, offering inspiration for anyone planning their own special moment.",
+
 sections: [
 {
 title: "She Saved Every Letter",
 
- 
+  
   image:
     "https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=1600&auto=format&fit=crop",
 
@@ -708,7 +759,7 @@ An idea that would become the most important surprise of my life.
 `,
 },
 
- 
+  
 {
   title: "Seven Beautiful Years",
 
@@ -750,7 +801,7 @@ I didn't want a future that didn't include her.
 `,
 },
 
- 
+  
 {
   title: "Creating The Treasure Hunt",
 
@@ -788,7 +839,7 @@ A question.
 `,
 },
 
- 
+  
 {
   title: "The Morning Everything Began",
 
@@ -828,7 +879,7 @@ Because by sunset, I would be asking the most important question of my life.
 `,
 },
 
- 
+  
 {
   title: "Following Our Memories",
 
@@ -868,7 +919,7 @@ And I moved closer to one unforgettable moment.
 `,
 },
 
- 
+  
 {
   title: "The Final Letter",
 
@@ -906,7 +957,7 @@ Her hands started shaking.
 `,
 },
 
- 
+  
 {
   title: "The Question",
 
@@ -944,7 +995,7 @@ And asked if she would spend forever with me.
 `,
 },
 
- 
+  
 {
   title: "The Letter Hidden In Every Place",
 
@@ -1037,11 +1088,28 @@ seoTitle:
 seoDescription:
 "A magical proposal story about a surprise movie theater proposal, unforgettable memories, and a life-changing question.",
 
+imageAlt:
+"A dimly lit movie theater screen displaying a romantic proposal message as a couple embraces in the foreground",
+
+datePublished: "2025-11-01",
+dateModified: "2026-04-20",
+tags: ["cinema proposal", "movie theater proposal", "surprise engagement", "romantic proposal story", "public proposal", "creative proposal ideas", "engagement surprise"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
+themes: ["Proposal", "Cinema Romance", "Public Surprise", "Movie Night Magic", "Family and Friends"],
+emotionalIntensity: 4,
+mood: "Exciting, Heartwarming & Joyful",
+bestReadWith: "A cozy movie night at home with popcorn",
+readingPlaylist: "Epic romantic film scores and soundtracks",
+favoriteQuote: "People often remember movies because of what happens on screen. I remember that theater because of what happened in front of it.",
+engagementQuestion: "Would you prefer a public proposal with friends and family watching, or an intimate private moment? Why?",
+storyIntroduction:
+"This unforgettable proposal story proves that ordinary settings can become extraordinary when love takes center stage. What begins as a regular movie night transforms into a surprise engagement when the cinema screen displays a couple's most cherished memories before revealing the ultimate question. For anyone seeking creative proposal ideas that involve loved ones and public celebration, this heartwarming engagement story offers beautiful inspiration. Join us for a romantic journey through five years of love, laughter, and the most memorable movie night ever.",
+
 sections: [
 {
 title: "Where Our Story Began",
 
- 
+  
   image:
     "https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?q=80&w=1600&auto=format&fit=crop",
 
@@ -1074,7 +1142,7 @@ And that's exactly why I chose it.
 `,
 },
 
- 
+  
 {
   title: "Five Years Of Beautiful Memories",
 
@@ -1114,7 +1182,7 @@ I just needed the perfect question.
 `,
 },
 
- 
+  
 {
   title: "The Secret Project",
 
@@ -1160,7 +1228,7 @@ For weeks I lived in constant fear of accidentally ruining the surprise.
 `,
 },
 
- 
+  
 {
   title: "Movie Night",
 
@@ -1200,7 +1268,7 @@ Looking back, I'm amazed she didn't notice how nervous I was.
 `,
 },
 
- 
+  
 {
   title: "The Unexpected Film",
 
@@ -1252,7 +1320,7 @@ And the biggest surprise was still waiting.
 `,
 },
 
- 
+  
 {
   title: "The Whole Theater Knew",
 
@@ -1288,7 +1356,7 @@ And suddenly, every eye in the building focused on us.
 `,
 },
 
- 
+  
 {
   title: "The Question",
 
@@ -1326,7 +1394,7 @@ The question that mattered more than any speech I had prepared.
 `,
 },
 
- 
+  
 {
   title: "The Cinema Screen That Changed Our Lives",
 
@@ -1407,11 +1475,28 @@ seoTitle:
 seoDescription:
 "A romantic proposal story set inside an art gallery, where years of memories become an exhibition leading to one unforgettable question.",
 
+imageAlt:
+"An elegant art gallery interior with framed photographs on white walls, a single empty frame at the end of the exhibition",
+
+datePublished: "2025-12-01",
+dateModified: "2026-05-01",
+tags: ["art gallery proposal", "creative proposal ideas", "romantic proposal story", "surprise engagement", "personalized proposal", "photography exhibition", "proposal inspiration"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
+themes: ["Proposal", "Art Gallery", "Photography", "Creative Ideas", "Memory Exhibition"],
+emotionalIntensity: 5,
+mood: "Artistic, Romantic & Deeply Nostalgic",
+bestReadWith: "An afternoon at your favorite art gallery or museum",
+readingPlaylist: "Classical or ambient instrumental music",
+favoriteQuote: "Every love story creates beautiful pictures. But the most important picture is always the one you haven't taken yet.",
+engagementQuestion: "If your relationship were an art exhibition, what chapters or themes would the gallery rooms represent?",
+storyIntroduction:
+"This artistic proposal story transforms a photography exhibition into a journey through a couple's most cherished memories, ending with an empty frame waiting to be filled with their future. For those seeking creative proposal ideas that celebrate a shared passion, this engagement story shows how personalized proposals can reflect the unique beauty of a relationship. Each photograph tells a chapter of their love story, building toward an unforgettable question that will complete the collection forever. Discover how art, memory, and love combine to create the most romantic proposal imaginable.",
+
 sections: [
 {
 title: "Her Love For Art",
 
- 
+  
   image:
     "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=1600&auto=format&fit=crop",
 
@@ -1452,7 +1537,7 @@ An idea that would become the most important surprise of our relationship.
 `,
 },
 
- 
+  
 {
   title: "The Story We Created Together",
 
@@ -1496,7 +1581,7 @@ I didn't want another adventure without her beside me.
 `,
 },
 
- 
+  
 {
   title: "Planning The Exhibition",
 
@@ -1538,7 +1623,7 @@ To the moment that would change everything.
 `,
 },
 
- 
+  
 {
   title: "The Invitation",
 
@@ -1576,7 +1661,7 @@ And the more real it felt, the more nervous I became.
 `,
 },
 
- 
+  
 {
   title: "Walking Through Our Memories",
 
@@ -1624,7 +1709,7 @@ Feeling every emotion all over again.
 `,
 },
 
- 
+  
 {
   title: "The Empty Frame",
 
@@ -1668,7 +1753,7 @@ Trying very hard not to forget how to breathe.
 `,
 },
 
- 
+  
 {
   title: "The Question",
 
@@ -1714,7 +1799,7 @@ Forever.
 `,
 },
 
- 
+  
 {
   title: "The Art Gallery With One Final Picture",
 
@@ -1801,11 +1886,28 @@ seoTitle:
 seoDescription:
 "A breathtaking proposal story about a seaside lighthouse, unforgettable memories, and a life-changing sunset proposal.",
 
+imageAlt:
+"A historic lighthouse standing on a rugged coastline at golden sunset, waves crashing below a vibrant sky",
+
+datePublished: "2026-01-15",
+dateModified: "2026-06-01",
+tags: ["lighthouse proposal", "destination proposal", "sunset proposal", "romantic proposal story", "seaside engagement", "creative proposal ideas", "proposal planning"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
+themes: ["Proposal", "Lighthouse", "Destination Romance", "Sunset", "Ocean Love"],
+emotionalIntensity: 5,
+mood: "Breathtaking, Serene & Emotionally Powerful",
+bestReadWith: "A sunset view by the ocean or a quiet evening with sea sounds",
+readingPlaylist: "Ocean waves ambience or cinematic orchestral music",
+favoriteQuote: "A lighthouse once guided ships home. That evening, it guided two hearts toward the same future.",
+engagementQuestion: "What natural setting—mountains, ocean, forest, or desert—would make the perfect backdrop for your dream proposal?",
+storyIntroduction:
+"This breathtaking proposal story unfolds at a seaside lighthouse where seven years of love culminate in a sunset engagement that will stay with you forever. For those dreaming of destination proposals or seeking inspiration for a romantic coastal engagement, this story captures the magic of choosing a meaningful location that reflects a couple's journey. The lighthouse stands as a metaphor for guidance and hope, making this one of the most beautifully symbolic proposal stories you will ever read. Let this romantic tale inspire your own forever moment.",
+
 sections: [
 {
 title: "The Place We Always Returned To",
 
- 
+  
   image:
     "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop",
 
@@ -1844,7 +1946,7 @@ Because of the memories waiting there.
 `,
 },
 
- 
+  
 {
   title: "The Woman Who Changed My World",
 
@@ -1886,7 +1988,7 @@ And life without her was something I no longer wanted to imagine.
 `,
 },
 
- 
+  
 {
   title: "The Secret Behind The Sunset",
 
@@ -1930,7 +2032,7 @@ All beneath the same sky that had witnessed so many memories.
 `,
 },
 
- 
+  
 {
   title: "A Weekend Getaway",
 
@@ -1970,7 +2072,7 @@ Yet somehow I knew I would forget all of them when the moment arrived.
 `,
 },
 
- 
+  
 {
   title: "Climbing Toward The Sky",
 
@@ -2004,7 +2106,7 @@ As if the world itself knew something extraordinary was about to happen.
 `,
 },
 
- 
+  
 {
   title: "The Journal Of Seven Years",
 
@@ -2044,7 +2146,7 @@ And each page quietly led toward one final question.
 `,
 },
 
- 
+  
 {
   title: "The Question Above The Ocean",
 
@@ -2084,7 +2186,7 @@ Then I asked if she would spend the rest of her life with me.
 `,
 },
 
- 
+  
 {
   title: "The Lighthouse At The Edge Of The Sea",
 

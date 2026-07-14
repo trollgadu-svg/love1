@@ -1,23 +1,83 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
 import { soulmateStories } from "../data/soulmateStories";
+import type { Metadata, Viewport } from "next";
 
-export const metadata = {
-  title: "Soulmate Stories — Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
-  description: "Read emotional soulmate stories about destiny, twin flame connections, forever love, and the unforgettable moment two souls recognize each other across time.",
+const BASE_URL = "https://myloveverse.com";
+const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889696/resized_pexels-asadphoto-1024981_tyw38o.webp";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(BASE_URL),
+  title: "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+  description: "Read emotional soulmate stories about destiny, twin flame connections, forever love, and the unforgettable moment two souls recognize each other across time. Explore destined love, soulmate connections, and the beauty of finding your person.",
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  category: "Soulmate",
+  keywords: [
+    "soulmate stories",
+    "destiny love stories",
+    "twin flame connections",
+    "forever love stories",
+    "soulmate connection",
+    "meant to be together",
+    "romantic destiny",
+    "emotional soulmate journeys",
+    "twin flame stories",
+    "destined love stories",
+    "soulmate relationship stories",
+    "finding your soulmate",
+    "soulmate connection stories",
+    "twin flame journey",
+    "forever bond stories",
+    "soulmate recognition",
+    "love destiny stories",
+    "soulmate experiences",
+    "twin flame love stories",
+    "eternal love stories",
+  ],
+  authors: [{ name: "LoveVerse Editorial Team", url: `${BASE_URL}/authors/loveverse-editorial-team` }],
+  alternates: { canonical: `${BASE_URL}/love-stories/soulmate-stories` },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
   openGraph: {
-    title: "Soulmate Stories — Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+    title: "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
     description: "Explore soulmate connection stories, destined love, twin flame journeys and emotional forever bonds.",
-    url: "https://myloveverse.com/love-stories/soulmate-stories",
+    url: `${BASE_URL}/love-stories/soulmate-stories`,
     siteName: "LoveVerse",
     type: "website",
+    locale: "en_US",
+    images: [
+      {
+        url: HERO_IMAGE,
+        width: 1200,
+        height: 630,
+        alt: "Soulmate Stories – Destiny & Forever Love Journeys | LoveVerse",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Soulmate Stories — Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+    title: "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
     description: "Explore soulmate connection stories, destined love, twin flame journeys and emotional forever bonds.",
+    images: [HERO_IMAGE],
   },
-  keywords: ["soulmate stories", "destiny love stories", "twin flame connections", "forever love stories", "soulmate connection", "meant to be together", "romantic destiny", "emotional soulmate journeys"],
-  alternates: { canonical: "https://myloveverse.com/love-stories/soulmate-stories" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#FFFDF9",
 };
 
 export default function Page() {
@@ -26,7 +86,7 @@ export default function Page() {
       title="Soulmate Stories"
       description="Explore emotional soulmate stories about destiny, twin flame connections, and the forever bonds that transcend time and distance."
       stories={soulmateStories}
-      heroImage="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889696/resized_pexels-asadphoto-1024981_tyw38o.webp"
+      heroImage={HERO_IMAGE}
       categorySlug="soulmate-stories"
       seoContent={{
         intro: "Soulmate stories remind us that some connections are written in the stars. Whether you believe in one true soulmate or the soulmates we choose to build together, these narratives capture the profound moment when two people recognize something timeless in each other. Each story explores the quiet certainty of knowing you have found the person who feels like home. From chance encounters that feel destined to relationships that grow stronger through every challenge, soulmate stories celebrate the deep emotional bond that defines love at its most transformative. These are not fairy tales—they are real experiences shared by real people who dared to believe in something deeper.",
@@ -71,6 +131,8 @@ export default function Page() {
         { question: "What makes soulmate stories different from other love stories?", answer: "Soulmate stories emphasize destiny, emotional recognition, and a sense of timeless connection. They focus on the journey of finding a person who feels like home." },
         { question: "Can I share my soulmate story on LoveVerse?", answer: "Yes! LoveVerse welcomes real soulmate stories from readers who want to share their journey of destiny, connection, and forever love." },
         { question: "Why are soulmate stories so emotional?", answer: "Soulmate stories explore the deepest human longing—to be truly known and deeply loved. That vulnerability makes them profoundly emotional and relatable." },
+        { question: "How do I know if I've found my soulmate?", answer: "Many describe it as a feeling of deep recognition—as if you've known the person before. You feel completely yourself around them, and the connection transcends surface-level attraction." },
+        { question: "Can soulmate stories help with loneliness?", answer: "Yes. Soulmate stories offer hope and remind readers that deep connections are possible. They provide comfort and inspiration during seasons of waiting." },
       ]}
     />
   );

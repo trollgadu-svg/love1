@@ -108,6 +108,123 @@ export async function generateMetadata({
   const datePublished = story.datePublished ?? "2026-06-01";
   const dateModified = story.dateModified ?? new Date().toISOString().split("T")[0];
 
+  const categoryLower = story.category.toLowerCase();
+
+  const categoryKeywords: string[] = [];
+
+  if (categoryLower.includes("heartbreak")) {
+    categoryKeywords.push(
+      "heartbreak story",
+      "real heartbreak story",
+      "sad love story",
+      "breakup story",
+      "emotional breakup story",
+      "healing after heartbreak",
+      "relationship breakup",
+      "moving on story",
+      "lost love story",
+      "painful love story",
+      "breakup recovery story",
+      "heartbreak recovery",
+      "emotional healing story",
+      "crying love story",
+      "heartbreaking story"
+    );
+  } else if (categoryLower.includes("emotional")) {
+    categoryKeywords.push(
+      "emotional love story",
+      "touching love story",
+      "deep connection story",
+      "heartfelt story",
+      "emotional romance story",
+      "sad love story",
+      "heart-touching story",
+      "emotional journey story",
+      "love story that makes you cry",
+      "emotional relationship story",
+      "soul touching story",
+      "heartbreaking emotional story"
+    );
+  } else if (categoryLower.includes("college")) {
+    categoryKeywords.push(
+      "college love story",
+      "campus romance story",
+      "university love story",
+      "first love story",
+      "student romance story",
+      "college relationship story",
+      "young love story",
+      "college sweetheart story",
+      "campus love story",
+      "academic romance story"
+    );
+  } else if (categoryLower.includes("long distance")) {
+    categoryKeywords.push(
+      "long distance love story",
+      "LDR story",
+      "distance relationship story",
+      "love across miles",
+      "long distance romance story",
+      "separation love story",
+      "long distance couple story",
+      "miles apart love story",
+      "long distance relationship story",
+      "reunion love story"
+    );
+  } else if (categoryLower.includes("proposal")) {
+    categoryKeywords.push(
+      "proposal story",
+      "engagement story",
+      "marriage proposal story",
+      "romantic proposal story",
+      "engagement journey story",
+      "wedding proposal story",
+      "surprise proposal story",
+      "love proposal story",
+      "forever moment story",
+      "saying yes story"
+    );
+  } else if (categoryLower.includes("soulmate")) {
+    categoryKeywords.push(
+      "soulmate story",
+      "destiny love story",
+      "twin flame story",
+      "forever love story",
+      "soulmate connection story",
+      "meant to be story",
+      "romantic destiny story",
+      "soulmate journey story",
+      "eternal love story",
+      "destined love story"
+    );
+  } else if (categoryLower.includes("romantic")) {
+    categoryKeywords.push(
+      "romantic love story",
+      "passionate love story",
+      "romance story",
+      "romantic relationship story",
+      "true romance story",
+      "romantic couple story",
+      "heartfelt romance story",
+      "romantic journey story",
+      "beautiful love story",
+      "romantic connection story"
+    );
+  } else {
+    categoryKeywords.push(
+      "real love story",
+      "true love story",
+      "authentic relationship story",
+      "real romance story",
+      "genuine love story",
+      "real couple story",
+      "true relationship story",
+      "real life love story",
+      "authentic love story",
+      "real romantic story"
+    );
+  }
+
   const keywords = [
     story.title,
     `${story.category} story`,
@@ -115,15 +232,12 @@ export async function generateMetadata({
     "romantic story",
     "real relationship story",
     "soulmate story",
-    story.category.toLowerCase().includes("college") && "college romance story",
-    story.category.toLowerCase().includes("proposal") && "proposal story",
-    story.category.toLowerCase().includes("long distance") && "long distance love story",
-    story.category.toLowerCase().includes("heartbreak") && "emotional love story",
     "relationship journey",
     "love stories online",
     "true romance stories",
     "emotional connection",
     "real love experiences",
+    ...categoryKeywords,
     ...(story.tags ?? []),
   ].filter(Boolean) as string[];
 

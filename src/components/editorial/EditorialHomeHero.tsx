@@ -4,7 +4,7 @@ import { SmartImage } from "@/components/ui/SmartImage";
 
 export default function EditorialHomeHero() {
   return (
-    <section className="relative min-h-screen flex items-end overflow-hidden bg-[#171717]">
+    <section className="relative min-h-[70vh] flex items-center overflow-hidden bg-[#171717]">
       {/* BACKGROUND IMAGE */}
       <div className="absolute inset-0">
         <SmartImage
@@ -18,7 +18,7 @@ export default function EditorialHomeHero() {
       </div>
 
       {/* CONTENT */}
-      <div className="relative w-full pb-24 sm:pb-32 lg:pb-40 pt-40 sm:pt-48 lg:pt-56 px-6 sm:px-12 lg:px-20">
+      <div className="relative w-full py-12 sm:py-16 lg:py-20 px-6 sm:px-12 lg:px-20">
         <div className="max-w-[1400px] mx-auto">
           {/* BRAND */}
           <span className="text-white/40 text-[11px] sm:text-[13px] font-bold tracking-[0.25em] uppercase font-[Poppins]">

@@ -11,7 +11,7 @@ interface EditorialHeroProps {
 
 export default function EditorialHero({ story }: EditorialHeroProps) {
   return (
-    <section className="relative bg-[#FFFDF9] min-h-[80vh] sm:min-h-screen flex items-end overflow-hidden">
+    <section className="relative bg-[#FFFDF9] min-h-[60vh] sm:min-h-[70vh] flex items-center overflow-hidden">
       {/* LARGE BACKGROUND IMAGE */}
       <div className="absolute inset-0">
         <SmartImage
@@ -25,7 +25,7 @@ export default function EditorialHero({ story }: EditorialHeroProps) {
       </div>
 
       {/* CONTENT */}
-      <div className="relative w-full py-20 sm:py-28 lg:py-32 px-6 sm:px-12 lg:px-20">
+      <div className="relative w-full py-12 sm:py-16 lg:py-20 px-6 sm:px-12 lg:px-20">
         <div className="max-w-[1400px] mx-auto">
           {/* CATEGORY + READING TIME */}
           <div className="flex items-center gap-6 mb-6">
@@ -43,7 +43,7 @@ export default function EditorialHero({ story }: EditorialHeroProps) {
 
           {/* TITLE */}
           <h1
-            className="text-white text-[48px] sm:text-[72px] md:text-[90px] lg:text-[100px] leading-[0.9] tracking-[-0.03em] font-black max-w-[1000px]"
+            className="text-white text-[40px] sm:text-[64px] md:text-[80px] lg:text-[88px] leading-[0.95] tracking-[-0.03em] font-black max-w-[1000px]"
             style={{ fontFamily: "'Playfair Display', serif" }}
           >
             {story.title}

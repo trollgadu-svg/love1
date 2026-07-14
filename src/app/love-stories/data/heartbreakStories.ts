@@ -24,6 +24,23 @@ export const heartbreakStories = [
     seoDescription:
       "Read this emotional heartbreak story filled with painful memories and lost love.",
 
+    imageAlt:
+      "Silhouette of a person looking out a window at sunset, reflecting on lost love",
+
+    datePublished: "2025-07-01",
+    dateModified: "2026-02-15",
+    tags: ["heartbreak", "lost love", "silence", "goodbye", "painful memories", "emotional healing", "crying story"],
+    editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+    themes: ["Heartbreak", "Lost Love", "Silence", "Painful Memories", "Emotional Healing"],
+    emotionalIntensity: 5,
+    mood: "Deeply Emotional & Heartbreaking",
+    bestReadWith: "A quiet room where you can cry freely",
+    readingPlaylist: "Sad piano or acoustic ballads",
+    favoriteQuote: "Some conversations end forever without warning. And that silence becomes heavier than any goodbye could ever be.",
+    engagementQuestion: "Have you ever experienced a relationship that ended without closure? How did you find peace?",
+    storyIntroduction:
+      "Some conversations end without warning. No explanation. No goodbye. Just silence. This heartbreaking story explores what happens when a meaningful connection suddenly disappears — when the person who once filled your days with warmth becomes a stranger without warning. If you've ever loved someone who left without closure, this emotional heartbreak story will resonate deeply with your own journey of healing and finding strength after loss.",
+
     sections: [
       {
         title: "The Silence After Goodbye",
@@ -292,6 +309,23 @@ seoTitle:
 
 seoDescription:
 "A powerful heartbreak story about lost love, missed timing, and the wedding invitation that shattered a heart years later.",
+
+imageAlt:
+"A cream-colored wedding invitation envelope lying open on a wooden table",
+
+datePublished: "2025-09-10",
+dateModified: "2026-04-01",
+tags: ["wedding invitation", "lost love", "missed timing", "heartbreak", "moving on", "ex", "acceptance"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+themes: ["Lost Love", "Missed Timing", "Acceptance", "Heartbreak", "Moving On"],
+emotionalIntensity: 5,
+mood: "Bittersweet & Emotional",
+bestReadWith: "A quiet evening where you can reflect",
+readingPlaylist: "Sad indie or emotional acoustic",
+favoriteQuote: "The deepest heartbreak isn't always losing someone. Sometimes it's realizing they finally found happiness somewhere your story could no longer follow.",
+engagementQuestion: "Have you ever received unexpected news about someone from your past that brought back emotions? How did you handle it?",
+storyIntroduction:
+"This heartbreaking story explores what happens when the person you once imagined forever with sends you a wedding invitation. It's a powerful narrative about lost love, missed timing, acceptance, and the bittersweet journey of truly letting go. If you've ever wondered whether closure is real or simply something we tell ourselves, this emotional heartbreak story will resonate deeply.",
 
 sections: [
 {
@@ -690,6 +724,23 @@ seoTitle:
 
 seoDescription:
 "A deeply emotional heartbreak story about memories, lost love, and the single photograph that survived every attempt to move on.",
+
+imageAlt:
+"An old candid photograph of a woman laughing, held gently in someone's hands",
+
+datePublished: "2025-10-01",
+dateModified: "2026-05-10",
+tags: ["photograph", "memories", "lost love", "heartbreak", "moving on", "nostalgia", "past relationship"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+themes: ["Lost Love", "Memories", "Nostalgia", "Heartbreak", "Moving On"],
+emotionalIntensity: 5,
+mood: "Nostalgic & Bittersweet",
+bestReadWith: "A quiet afternoon with old photographs",
+readingPlaylist: "Vintage acoustic or soft piano",
+favoriteQuote: "Heartbreak doesn't erase love. It simply changes the way we carry it.",
+engagementQuestion: "Is there an object or photograph from a past relationship you've kept? What does it mean to you now?",
+storyIntroduction:
+"One photograph. Hidden among thousands. Carrying an entire love story inside it. This deeply emotional heartbreak story explores the objects we hold onto long after relationships end — and what they truly represent. If you've ever struggled to let go of a physical reminder of someone you loved, this story will resonate with your own journey of healing and acceptance.",
 
 sections: [
 {

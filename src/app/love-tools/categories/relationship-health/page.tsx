@@ -5,29 +5,19 @@ import {
   ArrowRight,
   Heart,
   Sparkles,
-  Star,
   Clock,
   TrendingUp,
   BarChart3,
   Shield,
   BookHeart,
-  Gem,
   MessageCircle,
-  Flame,
   CheckCircle,
   Users,
-  Globe,
-  Target,
   Award,
   Brain,
   Compass,
-  AlertTriangle,
-  ShieldAlert,
-  Search,
-  ArrowLeft,
   Zap,
   Lock,
-  Smartphone,
   ChevronDown,
   ChevronRight,
 } from "lucide-react";
@@ -245,17 +235,16 @@ export default function RelationshipHealthPage() {
             </span>
           </h1>
 
-          <p className="speakable-content max-w-7xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-4 md:mb-6">
-            Take free <strong className="text-white/80">relationship health tests</strong> to assess communication, trust, emotional safety, green flags, red flags, and overall relationship wellbeing.
+          <p className="speakable-content max-w-3xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-4 md:mb-6">
+            Free relationship evaluation tools to check your partnership's wellbeing and gain clarity on what's working.
           </p>
 
-          {/* Trust badges - factual */}
+          {/* Trust badges — mentioned once near top */}
           <div className="flex flex-wrap justify-center gap-3 md:gap-5 mb-6 md:mb-8">
             {[
               { icon: CheckCircle, label: "Free Forever" },
               { icon: Zap, label: "Instant Results" },
               { icon: Lock, label: "No Signup Required" },
-              { icon: Smartphone, label: "Mobile Friendly" },
               { icon: Award, label: "Expert Designed" },
             ].map((badge) => {
               const Icon = badge.icon;
@@ -268,10 +257,7 @@ export default function RelationshipHealthPage() {
             })}
           </div>
 
-          <p className="text-xs md:text-sm text-emerald-300/60 font-semibold mb-4 uppercase tracking-[0.15em]">
-            Explore {catTools.length} free relationship health tests
-          </p>
-
+          {/* Hero CTA (#1 of 3) */}
           <div className="flex flex-wrap justify-center gap-3 md:gap-5">
             <Link
               href="#collection"
@@ -291,13 +277,11 @@ export default function RelationshipHealthPage() {
             </Link>
           </div>
 
-          {/* Factual stats */}
+          {/* Stats */}
           <div className="mt-10 md:mt-16 flex flex-wrap justify-center gap-x-8 gap-y-4 md:gap-x-16">
             {[
               { icon: CheckCircle, count: `${catTools.length}`, label: "Health Tests" },
-              { icon: Zap, count: "100%", label: "Free" },
               { icon: Clock, count: "3-8 min", label: "Average Completion" },
-              { icon: Lock, count: "Private", label: "Results Stay on Device" },
             ].map((stat) => {
               const Icon = stat.icon;
               return (
@@ -319,14 +303,25 @@ export default function RelationshipHealthPage() {
         </div>
       </section>
 
-      {/* ─────── QUICK INTRO / WHAT'S INCLUDED ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-12" aria-label="What's included in relationship health tests">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
+      {/* ─────── WHAT YOU'LL DISCOVER ─────── */}
+      <section className="max-w-7xl mx-auto px-5 py-8 md:py-12" aria-label="What you'll discover with relationship health tests">
+        <div className="text-center mb-6 md:mb-10">
+          <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-emerald-500/80 font-medium mb-3">What You'll Discover</p>
+          <h2 className="text-2xl md:text-4xl lg:text-5xl font-black tracking-tight mb-3">
+            <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">
+              Understand Your Relationship Better
+            </span>
+          </h2>
+          <p className="max-w-xl mx-auto text-xs md:text-sm text-white/40">
+            Our couple assessments help partners at any stage gain clarity on what's working and what needs attention.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-3 md:gap-4">
           {[
-            { icon: Heart, title: "What They Are", desc: "Structured assessments measuring communication, trust, emotional safety, and relationship patterns." },
-            { icon: Users, title: "Who They Help", desc: "Couples at any stage — dating, engaged, or married — seeking deeper understanding and healthier dynamics." },
-            { icon: Clock, title: "Quick to Complete", desc: "Most tests take 3–8 minutes with instant personalized results and actionable insights." },
-            { icon: Target, title: "What You Learn", desc: "Your strengths, warning signs, patterns, and a roadmap for a healthier relationship." },
+            { icon: Heart, title: "Your Strengths & Warning Signs", desc: "Identify healthy patterns to celebrate and red flags to address before they escalate." },
+            { icon: Clock, title: "Quick, Actionable Insights", desc: "Most tests take 3–8 minutes with instant results and a clear roadmap for your partnership." },
+            { icon: Users, title: "Deeper Understanding", desc: "Gain clarity on communication, trust, boundaries, and emotional dynamics in your relationship." },
           ].map((item, i) => {
             const Icon = item.icon;
             return (
@@ -340,88 +335,39 @@ export default function RelationshipHealthPage() {
             );
           })}
         </div>
-      </section>
 
-      {/* ─────── WHAT'S INCLUDED ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-4 md:py-6 speakable-content" aria-label="What's included in relationship health assessments">
-        <div className="rounded-2xl md:rounded-3xl border border-emerald-500/10 bg-emerald-500/[0.02] p-5 md:p-8">
-          <h2 className="text-lg md:text-2xl font-bold text-white/90 mb-4 flex items-center gap-2">
-            <CheckCircle className="w-5 h-5 text-emerald-400" strokeWidth={2.5} />
-            What's Included
-          </h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
+        {/* Compact tool listing */}
+        <div className="rounded-2xl md:rounded-3xl border border-emerald-500/10 bg-emerald-500/[0.02] p-4 md:p-6 mt-4 md:mt-6">
+          <h3 className="text-sm md:text-lg font-bold text-white/80 mb-3 flex items-center gap-2">
+            <CheckCircle className="w-4 h-5 text-emerald-400" strokeWidth={2.5} />
+            Available Assessments
+          </h3>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2 md:gap-3">
             {relationshipToolItems.map((item, i) => (
               <Link
                 key={i}
                 href={item.url}
-                className="flex items-center gap-2 rounded-xl border border-white/5 bg-white/[0.02] p-3 transition-all duration-300 hover:border-emerald-500/20 hover:bg-white/[0.04] group"
+                className="flex items-center gap-2 rounded-xl border border-white/5 bg-white/[0.02] p-2.5 md:p-3 transition-all duration-300 hover:border-emerald-500/20 hover:bg-white/[0.04] group"
               >
-                <CheckCircle className="w-4 h-4 text-emerald-500 shrink-0" strokeWidth={2.5} />
-                <span className="text-[11px] md:text-xs text-white/60 group-hover:text-white/80 font-medium transition-colors">{item.name}</span>
+                <CheckCircle className="w-3.5 h-3.5 text-emerald-500 shrink-0" strokeWidth={2.5} />
+                <span className="text-[10px] md:text-xs text-white/60 group-hover:text-white/80 font-medium transition-colors">{item.name}</span>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ─────── POPULAR TESTS (Internal Links) ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-12" aria-label="Popular relationship tests on LoveVerse">
-        <div className="text-center mb-6 md:mb-10">
-          <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-emerald-500/80 font-medium mb-3">Popular Tests</p>
-          <h2 className="text-2xl md:text-4xl lg:text-5xl font-black tracking-tight mb-3">
-            <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">
-              Top-Rated Relationship Assessments
-            </span>
-          </h2>
-          <p className="max-w-xl mx-auto text-xs md:text-sm text-white/40">
-            Explore our most popular tools trusted by thousands of couples to strengthen their relationships.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
-          {[
-            { href: "/love-tools/relationship-compatibility-test", title: "Relationship Compatibility Test", desc: "Deep relationship analysis across values, communication, lifestyle, and future goals.", icon: Heart },
-            { href: "/love-tools/green-flag-test", title: "Green Flag Test", desc: "Celebrates healthy relationship patterns — trust, respect, emotional support, and growth.", icon: CheckCircle },
-            { href: "/love-tools/red-flag-test", title: "Red Flag Test", desc: "Identifies warning signs including control, dishonesty, disrespect, and manipulation.", icon: Shield },
-            { href: "/love-games/love-calculator", title: "Love Calculator", desc: "Calculate romantic chemistry and love percentage in a fun, playful way.", icon: Sparkles },
-            { href: "/love-games/couple-quiz", title: "Couple Quiz", desc: "Test how well you know your partner with fun and revealing questions.", icon: Heart },
-            { href: "/attachment-style-test", title: "Attachment Style Test", desc: "Understand how your attachment style shapes your relationship patterns.", icon: Brain },
-          ].map((item, i) => {
-            const IconComponent = item.icon;
-            return (
-              <Link
-                key={i}
-                href={item.href}
-                className="group rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-4 md:p-5 transition-all duration-500 hover:border-emerald-500/20 hover:bg-white/[0.04] hover:-translate-y-0.5"
-                aria-label={`Take the ${item.title}`}
-              >
-                <div className="flex items-center gap-3 md:gap-4 mb-2 md:mb-3">
-                  <div className="inline-flex items-center justify-center w-9 h-9 md:w-11 md:h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 shrink-0">
-                    <IconComponent className="w-4 h-4 md:w-5 md:h-5 text-emerald-400" strokeWidth={1.5} />
-                  </div>
-                  <h3 className="text-sm md:text-base font-bold text-white/80 group-hover:text-white transition-colors">{item.title}</h3>
-                </div>
-                <p className="text-[10px] md:text-xs text-white/40 leading-relaxed mb-2 md:mb-3 line-clamp-2">{item.desc}</p>
-                <div className="inline-flex items-center gap-1 text-emerald-400 font-bold text-[10px] md:text-xs uppercase tracking-[0.15em] group-hover:gap-1.5 transition-all duration-300">
-                  Take Test <ArrowRight className="w-2.5 h-2.5" strokeWidth={2.5} />
-                </div>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* ─────── TOOLS SECTION ─────── */}
-      <section id="collection" className="max-w-7xl mx-auto px-5 pb-8 md:pb-20" aria-label="Available relationship health assessments">
-        <div className="text-center mb-8 md:mb-16">
-          <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-emerald-500/80 font-medium mb-3">Curated Assessments</p>
+      {/* ─────── COMPREHENSIVE HEALTH ASSESSMENTS — single tool grid ─────── */}
+      <section id="collection" className="max-w-7xl mx-auto px-5 pb-8 md:pb-20" aria-label="Popular relationship tests and health assessments">
+        <div className="text-center mb-8 md:mb-12">
+          <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-emerald-500/80 font-medium mb-3">Popular Relationship Tests</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight mb-3 md:mb-4">
             <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">
-              Available Health Assessments
+              Comprehensive Health Assessments
             </span>
           </h2>
           <p className="max-w-xl mx-auto text-xs md:text-sm text-white/40">
-            Each assessment is professionally designed to evaluate specific aspects of your relationship health and provide meaningful, actionable guidance.
+            Professionally designed to evaluate specific aspects of your relationship and provide meaningful guidance.
           </p>
         </div>
 
@@ -470,9 +416,9 @@ export default function RelationshipHealthPage() {
                   ))}
                 </div>
 
-                {/* CTA */}
+                {/* CTA (#2 of 3 — after tools) */}
                 <div className="inline-flex items-center gap-1 text-emerald-400 font-bold text-[10px] md:text-xs uppercase tracking-[0.15em] group-hover:gap-2 transition-all duration-300">
-                  Start Health Assessment <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform duration-300" strokeWidth={2.5} />
+                  Start Assessment <ArrowRight className="w-3 h-3 group-hover:translate-x-1 transition-transform duration-300" strokeWidth={2.5} />
                 </div>
               </div>
             </Link>
@@ -480,12 +426,12 @@ export default function RelationshipHealthPage() {
         </div>
       </section>
 
-      {/* ─────── WHY HEALTH MATTERS ─────── */}
+      {/* ─────── WHY RELATIONSHIP HEALTH MATTERS + Key Dimensions ─────── */}
       <section id="why" className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Why relationship health checks matter">
         <div className="text-center mb-6 md:mb-10">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-emerald-500/80 font-medium mb-3">Deep Dive</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-            <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">Why Health Checks Matter</span>
+            <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">Why Relationship Health Matters</span>
           </h2>
         </div>
 
@@ -498,10 +444,9 @@ export default function RelationshipHealthPage() {
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/60 text-[10px] md:text-xs font-bold uppercase tracking-[0.12em] mb-4 md:mb-6">
                 <Shield className="w-3 h-3 md:w-3.5 md:h-3.5" />Why It Matters
               </div>
-              <h3 className="text-lg md:text-3xl lg:text-4xl font-black tracking-tight text-white mb-4 md:mb-6">Regular health checks help you build a stronger partnership</h3>
+              <h3 className="text-lg md:text-3xl lg:text-4xl font-black tracking-tight text-white mb-4 md:mb-6">Regular relationship checkups strengthen your bond</h3>
               <div className="space-y-3 md:space-y-4 text-xs md:text-sm leading-relaxed text-white/50">
-                <p>Regular relationship health assessments help you recognize patterns, celebrate strengths, and address concerns before they become serious issues.</p>
-                <p>Our assessments cover warning signs, positive indicators, toxic patterns, and manipulation tactics—giving you a comprehensive picture of your relationship dynamics.</p>
+                <p>Regular relationship evaluations help you recognize patterns, celebrate strengths, and address concerns before they become serious issues. Our assessments cover warning signs, positive indicators, toxic patterns, and manipulation tactics — giving you a comprehensive picture of your partnership dynamics.</p>
               </div>
               <div className="mt-6 md:mt-8 grid grid-cols-2 gap-3 md:gap-4">
                 {[
@@ -522,7 +467,7 @@ export default function RelationshipHealthPage() {
             </div>
           </div>
 
-          {/* Key Dimensions */}
+          {/* Key Dimensions — kept once, with non-tool internal links instead of duplicate tool links */}
           <div className="space-y-3 md:space-y-4">
             <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-4 md:p-6">
               <h4 className="text-sm md:text-lg font-bold text-white mb-2 md:mb-3 flex items-center gap-2">
@@ -549,71 +494,69 @@ export default function RelationshipHealthPage() {
               </ul>
             </div>
 
-            {/* Quick links to each tool */}
-            {catTools.map((tool, i) => (
-              <Link
-                key={i}
-                href={tool.href}
-                className="block rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-3 md:p-4 transition-all duration-500 hover:border-emerald-500/20 hover:bg-white/[0.04] hover:-translate-y-0.5"
-                aria-label={`Take ${tool.title}`}
-              >
-                <div className="flex items-center gap-3 md:gap-4">
-                  <span className="text-xl md:text-2xl">{tool.icon}</span>
-                  <div className="flex-1 min-w-0">
-                    <h4 className="text-xs md:text-sm font-bold text-white/80 truncate">{tool.title}</h4>
-                    <p className="text-[10px] md:text-[11px] text-white/40 line-clamp-1">{tool.tag} · {tool.questions} · {tool.playTime}</p>
-                  </div>
-                  <ArrowRight className="w-3.5 h-3.5 md:w-4 md:h-4 text-emerald-400 shrink-0 group-hover:translate-x-1 transition-transform" strokeWidth={2.5} />
-                </div>
-              </Link>
-            ))}
+            {/* Non-tool internal links — relationship advice instead of duplicate tool links */}
+            <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-4 md:p-6">
+              <h4 className="text-xs md:text-sm font-bold text-white/80 mb-3 flex items-center gap-2">
+                <BookHeart className="w-4 h-4 text-emerald-400" strokeWidth={1.5} />
+                Relationship Guidance
+              </h4>
+              <div className="grid grid-cols-2 gap-2">
+                {[
+                  { href: "/relationship-advice/communication", title: "Communication Tips" },
+                  { href: "/relationship-advice/trust", title: "Building Trust" },
+                  { href: "/relationship-advice/relationship-red-flags", title: "Red Flags Guide" },
+                  { href: "/relationship-advice/signs-of-a-healthy-relationship", title: "Green Flags" },
+                  { href: "/date-ideas", title: "Date Ideas" },
+                  { href: "/relationship-advice", title: "All Advice" },
+                ].map((link, i) => (
+                  <Link
+                    key={i}
+                    href={link.href}
+                    className="flex items-center gap-1.5 rounded-xl border border-white/5 bg-white/[0.02] p-2.5 transition-all duration-300 hover:border-emerald-500/20 hover:bg-white/[0.04] group"
+                  >
+                    <ArrowRight className="w-2.5 h-2.5 text-emerald-400 shrink-0" strokeWidth={2.5} />
+                    <span className="text-[10px] md:text-xs text-white/60 group-hover:text-white/80 font-medium transition-colors">{link.title}</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* ─────── SEO CONTENT ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Complete guide to relationship health tests">
+      {/* ─────── COMPLETE GUIDE — scoring, interpretation, psychology ─────── */}
+      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 speakable-content" aria-label="Complete guide to relationship health tests">
         <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-5 md:p-10 lg:p-16">
           <h2 className="text-xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4 md:mb-8">
-            <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">The Complete Guide to Relationship Health Tests for Couples</span>
+            <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">The Complete Guide to Relationship Health Assessments</span>
           </h2>
           <div className="space-y-4 md:space-y-6 text-xs md:text-sm leading-relaxed text-white/50">
-            <p className="text-sm md:text-base font-semibold text-white/80">What is a Relationship Health Test?</p>
+
+            <p className="text-sm md:text-base font-semibold text-white/80">How Relationship Health Assessments Work</p>
             <p>
-              A <strong className="text-white/80">relationship health test</strong> is a comprehensive assessment designed to evaluate the overall well-being of your partnership. Unlike simple compatibility quizzes, our <strong className="text-white/80">free relationship health assessments</strong> examine multiple dimensions of your relationship—communication, trust, respect, emotional health, control dynamics, and conflict resolution.
+              Each <strong className="text-white/80">relationship evaluation</strong> presents a series of carefully crafted statements and scenarios. You respond based on your own experiences, and our system analyzes your answers against established psychological frameworks. The result is a personalized analysis that highlights strengths, flags potential concerns, and offers specific guidance tailored to your situation.
             </p>
 
-            <p className="text-sm md:text-base font-semibold text-white/80">Why Regular Health Checks Matter</p>
-            <ul className="space-y-2 pl-4 md:pl-6">
-              {[
-                "Recognize healthy patterns you can celebrate and nurture",
-                "Identify potential warning signs before they escalate",
-                "Validate your feelings and experiences in the relationship",
-                "Gain clarity on what's working and what needs attention",
-                "Receive personalized guidance for improving your partnership",
-                "Track your relationship's growth over time",
-              ].map((item, i) => (
-                <li key={i} className="flex items-start gap-2">
-                  <CheckCircle className="w-3.5 h-3.5 md:w-4 md:h-4 text-emerald-500 mt-0.5 shrink-0" strokeWidth={2.5} />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
+            <p className="text-sm md:text-base font-semibold text-white/80">Scoring and Interpretation</p>
+            <p>
+              Results are scored on a continuum, not a simple pass/fail. For example, the Red Flag Test scores across 7 categories — each category receives a severity rating from minimal to high concern. Your overall report groups these findings so you can see at a glance which areas need attention and which are healthy. The Green Flag Test uses a similar approach but focuses on positive indicators like trust, respect, and emotional support.
+            </p>
 
-            <div className="grid sm:grid-cols-2 gap-3 md:gap-4 mt-4 md:mt-6">
-              {[
-                { title: "Red Flag Test", desc: "Identifies warning signs of unhealthy patterns including control, dishonesty, disrespect, and emotional manipulation across 7 essential categories.", icon: "🚩" },
-                { title: "Green Flag Test", desc: "Celebrates healthy relationship patterns. Assesses positive indicators like trust, respect, emotional support, and growth mindset.", icon: "✅" },
-                { title: "Toxic Relationship Test", desc: "Evaluates 8 critical dimensions including manipulation, control, verbal abuse, gaslighting, codependency, and isolation.", icon: "⚠️" },
-                { title: "Love Bombing Test", desc: "Helps distinguish genuine romance from manipulation. Identifies intensity, speed, isolation, and control patterns.", icon: "💥" },
-              ].map((item, i) => (
-                <div key={i} className="p-3 md:p-5 rounded-2xl md:rounded-3xl bg-emerald-500/5 border border-emerald-500/10">
-                  <span className="text-xl md:text-2xl block mb-2 md:mb-3">{item.icon}</span>
-                  <h4 className="text-xs md:text-sm font-bold text-white/80 mb-1 md:mb-2">{item.title}</h4>
-                  <p className="text-[10px] md:text-xs text-white/40 leading-relaxed">{item.desc}</p>
-                </div>
-              ))}
-            </div>
+            <p className="text-sm md:text-base font-semibold text-white/80">When to Retake an Assessment</p>
+            <p>
+              Relationship dynamics change over time. We recommend retaking any assessment every 3–6 months, after major life events (moving in together, marriage, having children), or whenever you sense a shift in your partnership. Tracking your scores over time can reveal growth patterns and emerging concerns you might otherwise miss.
+            </p>
+
+            <p className="text-sm md:text-base font-semibold text-white/80">The Psychology Behind the Questions</p>
+            <p>
+              Our assessments draw from established relationship psychology research, including attachment theory, the Gottman method, and conflict resolution frameworks. Each question is designed to surface patterns that research has shown predict relationship satisfaction and longevity. This research-informed approach ensures you're not just answering random questions — you're engaging with validated indicators of relationship health.
+            </p>
+
+            <p className="text-sm md:text-base font-semibold text-white/80">Limitations and Important Caveats</p>
+            <p>
+              While these tools provide valuable insights, they are not clinical diagnostic instruments. They cannot replace professional counseling or therapy. Results are based on your self-reported perceptions and should be used as conversation starters, not definitive judgments. If you're experiencing significant distress, abuse, or serious relationship challenges, please seek support from a qualified relationship professional.
+            </p>
+
           </div>
         </div>
       </section>
@@ -650,7 +593,7 @@ export default function RelationshipHealthPage() {
         </div>
       </section>
 
-      {/* ─────── EEAT + LAST UPDATED ─────── */}
+      {/* ─────── EEAT + ABOUT — unchanged as per feedback ─────── */}
       <section className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="About LoveVerse relationship health tests">
         <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-5 md:p-10 lg:p-16">
           <div className="grid md:grid-cols-2 gap-6 md:gap-10">
@@ -659,8 +602,8 @@ export default function RelationshipHealthPage() {
                 <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">About LoveVerse</span>
               </h2>
               <div className="space-y-3 text-xs md:text-sm text-white/50 leading-relaxed">
-                <p>LoveVerse is a trusted platform dedicated to helping couples build stronger, healthier relationships through research-informed tools, expert guidance, and meaningful insights.</p>
-                <p>Our relationship health tests are designed with relationship psychology principles and reviewed by our editorial team to ensure accuracy, relevance, and helpfulness.</p>
+                <p>LoveVerse is a trusted platform helping couples build stronger relationships through research-informed tools and expert guidance.</p>
+                <p>Our relationship health tests are designed using relationship psychology principles and reviewed by our editorial team to ensure accuracy, relevance, and helpfulness.</p>
                 <p>We believe every couple deserves access to quality relationship resources that empower them to understand each other better and grow together.</p>
               </div>
             </div>
@@ -715,7 +658,7 @@ export default function RelationshipHealthPage() {
         </div>
       </section>
 
-      {/* ─────── CTA ─────── */}
+      {/* ─────── FINAL CTA (#3 of 3) ─────── */}
       <section className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Start your relationship health assessment">
         <div className="relative overflow-hidden rounded-3xl md:rounded-[48px] bg-gradient-to-br from-emerald-900/40 via-teal-900/30 to-emerald-900/40 border border-emerald-500/10 p-8 md:p-16 lg:p-20 text-center">
           <div className="absolute -top-20 -right-20 w-60 h-60 md:w-80 md:h-80 bg-emerald-500/5 blur-[120px] rounded-full" />
@@ -729,8 +672,8 @@ export default function RelationshipHealthPage() {
             <h2 className="text-2xl md:text-5xl lg:text-6xl font-black tracking-tight text-white mb-3 md:mb-6">
               Check Your Relationship Health Today
             </h2>
-            <p className="text-white/50 text-xs md:text-sm leading-relaxed font-medium mb-6 md:mb-10 max-w-7xl mx-auto px-2 md:px-0">
-              Take our comprehensive relationship health assessment and discover the true state of your partnership. Free, private, and designed by relationship experts.
+            <p className="text-white/50 text-xs md:text-sm leading-relaxed font-medium mb-6 md:mb-10 max-w-2xl mx-auto px-2 md:px-0">
+              Free, private, and designed by relationship experts. Discover the true state of your partnership.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 md:gap-5">
               <Link
@@ -738,7 +681,7 @@ export default function RelationshipHealthPage() {
                 className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-emerald-400 to-teal-400 px-6 py-3 md:px-10 md:py-4 text-xs md:text-sm font-bold uppercase tracking-[0.15em] text-black transition-all duration-500 hover:scale-105 hover:shadow-[0_0_40px_rgba(16,185,129,0.3)]"
                 aria-label="Start your relationship health assessment"
               >
-                Start Your Relationship Health Assessment <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" strokeWidth={2.5} />
+                Start Your Assessment <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" strokeWidth={2.5} />
               </Link>
               <Link
                 href="/love-tools"
@@ -752,7 +695,7 @@ export default function RelationshipHealthPage() {
         </div>
       </section>
 
-      {/* ─────── INTERNAL LINKS ─────── */}
+      {/* ─────── EXPLORE MORE LOVERSE — no tool duplicates ─────── */}
       <section className="border-t border-white/5 max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Explore more LoveVerse">
         <div className="text-center mb-6 md:mb-10">
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -760,59 +703,18 @@ export default function RelationshipHealthPage() {
           </h2>
         </div>
 
-        {/* Featured Relationship Health Tools */}
-        <div className="mb-6 md:mb-10">
-          <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-emerald-500/80 font-medium mb-4 text-center">Featured Relationship Health Tools</p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 md:gap-4">
-            {[
-              { href: "/love-tools/green-flag-test", title: "Green Flag Test", icon: CheckCircle },
-              { href: "/love-tools/red-flag-test", title: "Red Flag Test", icon: Shield },
-              { href: "/love-tools/toxic-relationship-test", title: "Toxic Relationship Test", icon: AlertTriangle },
-              { href: "/love-tools/love-bombing-test", title: "Love Bombing Test", icon: Flame },
-              { href: "/attachment-style-test", title: "Attachment Style Test", icon: Brain },
-              { href: "/love-tools/relationship-readiness-test", title: "Relationship Readiness", icon: Compass },
-            ].map((link, i) => {
-              const IconComponent = link.icon;
-              return (
-                <Link
-                  key={i}
-                  href={link.href}
-                  className="group rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-3 md:p-5 transition-all duration-500 hover:border-emerald-500/20 hover:bg-white/[0.04] hover:-translate-y-0.5"
-                  aria-label={`Explore ${link.title}`}
-                >
-                  <div className="mb-2 md:mb-3"><IconComponent className="w-5 h-5 md:w-8 md:h-8 text-emerald-400/60 group-hover:text-emerald-400 transition-colors" strokeWidth={1.5} /></div>
-                  <h3 className="text-xs md:text-base font-bold text-white/80 group-hover:text-white transition-colors mb-1">{link.title}</h3>
-                  <div className="mt-2 md:mt-3 inline-flex items-center gap-1 text-emerald-400 font-bold text-[10px] md:text-xs uppercase tracking-[0.15em] group-hover:gap-1.5 transition-all duration-300">
-                    Take Test <ArrowRight className="w-2.5 h-2.5" strokeWidth={2.5} />
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-          <div className="text-center mt-6">
-            <Link
-              href="/love-tools"
-              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-emerald-400 to-teal-400 px-6 py-3 md:px-8 md:py-3 text-xs md:text-sm font-bold uppercase tracking-[0.15em] text-black transition-all duration-500 hover:scale-105 hover:shadow-[0_0_40px_rgba(16,185,129,0.3)]"
-              aria-label="View all love tools"
-            >
-              View All Tools <ArrowRight className="w-3.5 h-3.5" strokeWidth={2.5} />
-            </Link>
-          </div>
-        </div>
-
-        {/* Other LoveVerse Categories */}
         <div>
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-emerald-500/80 font-medium mb-4 text-center">More LoveVerse</p>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 md:gap-4">
             {[
               { href: "/love-tools", title: "All Love Tools", icon: Heart },
               { href: "/love-tools/categories/compatibility-tests", title: "Compatibility Tests", icon: Sparkles },
-              { href: "/love-tools/categories/quizzes", title: "Love Quizzes", icon: Gem },
+              { href: "/love-tools/categories/quizzes", title: "Love Quizzes", icon: CheckCircle },
               { href: "/love-tools/categories/compatibility-calculators", title: "Compatibility Calculators", icon: Compass },
               { href: "/relationship-advice", title: "Relationship Advice", icon: BookHeart },
               { href: "/love-games/couple-quiz", title: "Couple Quiz", icon: Heart },
               { href: "/love-games/love-calculator", title: "Love Calculator", icon: Sparkles },
-              { href: "/date-ideas", title: "Date Ideas", icon: Star },
+              { href: "/date-ideas", title: "Date Ideas", icon: Heart },
             ].map((link, i) => {
               const IconComponent = link.icon;
               return (

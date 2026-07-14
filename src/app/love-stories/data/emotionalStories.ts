@@ -524,6 +524,21 @@ seoTitle:
 seoDescription:
 "A deeply emotional love story about regret, missed chances, and the message that remained forever unsent.",
 
+  imageAlt:
+    "A phone screen with an unsent message draft glowing softly",
+
+  datePublished: "2025-09-20",
+  dateModified: "2026-04-15",
+  tags: ["regret", "missed chances", "unsent message", "lost love", "emotional regret", "what could have been", "unspoken words"],
+  editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+  themes: ["Regret", "Lost Love", "Missed Chances", "Unspoken Words", "Emotional Healing"],
+  emotionalIntensity: 5,
+  mood: "Reflective & Deeply Emotional",
+  bestReadWith: "A quiet night with no distractions",
+  readingPlaylist: "Melancholic indie or acoustic songs",
+  favoriteQuote: "Some people leave behind memories that time cannot erase. And some messages never reach the people they were written for.",
+  engagementQuestion: "Have you ever written a message you never sent? What stopped you from sending it?",
+
 sections: [
 {
 title: "The Unexpected Hello",
@@ -906,12 +921,26 @@ But some words stay with us forever.
 
   featured: true,
 
+  imageAlt:
+    "Old wooden bench beside a calm lake at sunset with golden reflections on the water",
+
   seoTitle:
     "The Bench By The Lake | Emotional Love Story | LoveVerse",
 
   seoDescription:
     "A touching emotional story about first love, growing apart, and returning to the place where everything once felt perfect.",
 
+  datePublished: "2025-08-15",
+  dateModified: "2026-03-10",
+  tags: ["first love", "growing apart", "nostalgic love story", "memories", "returning to the past", "emotional healing", "bench"],
+  editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+  themes: ["First Love", "Growing Apart", "Nostalgia", "Memories", "Emotional Healing"],
+  emotionalIntensity: 4,
+  mood: "Nostalgic & Bittersweet",
+  bestReadWith: "A quiet afternoon near water",
+  readingPlaylist: "Soft ambient or acoustic instrumentals",
+  favoriteQuote: "Not every love story is meant to last forever. Some exist simply to remind us that genuine love is possible.",
+  engagementQuestion: "Is there a place that holds special memories of someone you once loved? Share your story with us.",
   sections: [
     {
       title: "A Place We Accidentally Found",
@@ -1282,6 +1311,21 @@ seoTitle:
 
 seoDescription:
 "A heartbreaking emotional story about first love, memories, lost connections, and the phone number that was never forgotten.",
+
+  imageAlt:
+    "A person holding an old phone with a nostalgic expression",
+
+  datePublished: "2025-10-05",
+  dateModified: "2026-05-20",
+  tags: ["first love", "lost connection", "phone number", "memories", "wrong number", "destiny", "what if"],
+  editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+  themes: ["First Love", "Lost Connection", "Destiny", "Memories", "What If"],
+  emotionalIntensity: 5,
+  mood: "Nostalgic & Emotional",
+  bestReadWith: "A rainy evening with a warm drink",
+  readingPlaylist: "Indie folk or sad alternative",
+  favoriteQuote: "Certain people leave fingerprints on our hearts that time cannot erase. And sometimes those fingerprints remain hidden inside the simplest things.",
+  engagementQuestion: "Is there a number you still remember even though you haven't dialed it in years? Share your story.",
 
 sections: [
 {
@@ -1697,6 +1741,21 @@ seoTitle:
 
 seoDescription:
 "A deeply emotional story about first love, lost memories, unfinished feelings, and a letter discovered a decade later.",
+
+  imageAlt:
+    "An old handwritten letter resting on a wooden table with soft natural light",
+
+  datePublished: "2025-11-01",
+  dateModified: "2026-06-01",
+  tags: ["letter", "first love", "lost memories", "college love", "old book", "reminiscing", "love letter", "second chances", "time capsule"],
+  editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+  themes: ["First Love", "Lost Memories", "College Romance", "Time Capsule", "Forgiveness"],
+  emotionalIntensity: 5,
+  mood: "Nostalgic & Heartwarming",
+  bestReadWith: "A quiet Sunday afternoon with a cup of coffee",
+  readingPlaylist: "Soft piano or acoustic guitar instrumentals",
+  favoriteQuote: "Love doesn't become meaningless simply because it ends. Its value isn't measured by duration. Its value is measured by impact.",
+  engagementQuestion: "Have you ever found something from your past that brought back memories of someone you loved? What was it?",
 
 sections: [
 {

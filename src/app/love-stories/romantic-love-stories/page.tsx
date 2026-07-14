@@ -1,23 +1,83 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
 import { romanticLoveStories } from "../data/romanticLoveStories";
+import type { Metadata, Viewport } from "next";
 
-export const metadata = {
-  title: "Romantic Love Stories — Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
-  description: "Read emotional romantic love stories filled with unforgettable memories, passionate moments, and heartfelt relationship journeys that celebrate true romance.",
+const BASE_URL = "https://myloveverse.com";
+const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-2997777-6272270_rpcmqk.webp";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(BASE_URL),
+  title: "Romantic Love Stories – Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
+  description: "Read emotional romantic love stories filled with unforgettable memories, passionate moments, and heartfelt relationship journeys that celebrate true romance. Explore passionate love stories, romantic moments, and beautiful relationship experiences.",
+  applicationName: "LoveVerse",
+  creator: "LoveVerse Editorial Team",
+  publisher: "LoveVerse",
+  category: "Romantic Story",
+  keywords: [
+    "romantic love stories",
+    "emotional romance stories",
+    "relationship memories",
+    "romantic moments",
+    "heartfelt love stories",
+    "passionate romance",
+    "forever memories",
+    "romantic relationship stories",
+    "passionate love stories",
+    "romance journey stories",
+    "emotional connection stories",
+    "true romance stories",
+    "romantic couple stories",
+    "heart-touching romance",
+    "romantic experiences",
+    "love and romance stories",
+    "beautiful love stories",
+    "romantic connection stories",
+    "soulmate romance stories",
+    "romance and relationship stories",
+  ],
+  authors: [{ name: "LoveVerse Editorial Team", url: `${BASE_URL}/authors/loveverse-editorial-team` }],
+  alternates: { canonical: `${BASE_URL}/love-stories/romantic-love-stories` },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  icons: {
+    icon: "/favicon.png",
+    apple: "/apple-touch-icon.png",
+  },
   openGraph: {
-    title: "Romantic Love Stories — Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
+    title: "Romantic Love Stories – Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
     description: "Explore romantic love stories, emotional connections, and unforgettable relationship moments.",
-    url: "https://myloveverse.com/love-stories/romantic-love-stories",
+    url: `${BASE_URL}/love-stories/romantic-love-stories`,
     siteName: "LoveVerse",
     type: "website",
+    locale: "en_US",
+    images: [
+      {
+        url: HERO_IMAGE,
+        width: 1200,
+        height: 630,
+        alt: "Romantic Love Stories – Emotional Romance & Forever Memories | LoveVerse",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Romantic Love Stories — Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
+    title: "Romantic Love Stories – Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
     description: "Explore romantic love stories, emotional connections, and unforgettable relationship moments.",
+    images: [HERO_IMAGE],
   },
-  keywords: ["romantic love stories", "emotional romance stories", "relationship memories", "romantic moments", "heartfelt love stories", "passionate romance", "forever memories"],
-  alternates: { canonical: "https://myloveverse.com/love-stories/romantic-love-stories" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#FFFDF9",
 };
 
 export default function Page() {
@@ -26,7 +86,7 @@ export default function Page() {
       title="Romantic Love Stories"
       description="Read emotional romantic love stories filled with unforgettable memories, romantic moments and heartfelt relationship journeys."
       stories={romanticLoveStories}
-      heroImage="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-2997777-6272270_rpcmqk.webp"
+      heroImage={HERO_IMAGE}
       categorySlug="romantic-love-stories"
       seoContent={{
         intro: "Romantic love stories capture the beauty of two hearts connecting, the tenderness of quiet moments, and the passion of grand gestures. These narratives celebrate love in its most beautiful form—the kind of romance that makes life feel extraordinary. From first glances to lifelong commitments, romantic stories remind us that love is the most powerful emotion we can experience. Each story on LoveVerse is a testament to the enduring power of romance, offering readers a glimpse into relationships defined by deep emotional connection, thoughtful gestures, and the willingness to choose love every single day.",
@@ -53,6 +113,10 @@ export default function Page() {
         { question: "What is the most romantic story on LoveVerse?", answer: "Every reader has a favorite. Explore our collection to find the romantic story that speaks to your heart." },
         { question: "Why do romantic stories matter?", answer: "Romantic stories celebrate the best parts of human connection—love, vulnerability, and the courage to open your heart to another person." },
         { question: "Can I submit my romantic story?", answer: "Yes. LoveVerse welcomes romantic stories from readers who want to share their beautiful relationship journey." },
+        { question: "What makes a relationship truly romantic?", answer: "True romance is built on emotional intimacy, consistent kindness, and the willingness to show up for each other in both ordinary and extraordinary moments." },
+        { question: "How do romantic stories inspire hope?", answer: "They remind readers that deep, meaningful love is possible. Romantic stories celebrate connection, vulnerability, and the beauty of two people choosing each other." },
+        { question: "What themes do romantic love stories explore?", answer: "Romantic stories explore themes of emotional connection, vulnerability, commitment, passion, forgiveness, and the transformative power of being truly seen by another person." },
+        { question: "Why do people love reading romantic stories?", answer: "Romantic stories allow readers to experience the beauty of love, connection, and emotional vulnerability. They offer hope, inspiration, and a reminder of love's transformative power." },
       ]}
     />
   );

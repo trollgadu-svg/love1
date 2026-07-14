@@ -25,6 +25,26 @@ const IMAGES = [
   { filename: 'love-letter-generator.jpg', title: 'AI Love Letter Generator', subtitle: 'Create Beautiful Romantic Letters Instantly', colors: ['#0B0D2B','#1A0A2E','#2D0842'], icon: '\u270D' },
   { filename: 'love-letters.jpg', title: 'Love Letters', subtitle: 'Hand-Crafted Examples for Every Relationship', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2665' },
 
+  // === Love Letter Categories ===
+  { filename: 'romantic-love-letters.jpg', title: 'Romantic Love Letters', subtitle: 'Heartfelt Messages & Templates for Every Romance', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2764' },
+  { filename: 'anniversary-love-letters.jpg', title: 'Anniversary Love Letters', subtitle: 'Celebrate Your Love Journey with Beautiful Words', colors: ['#0B0D2B','#14102E','#2E1525'], icon: '\u2726' },
+  { filename: 'birthday-love-letters.jpg', title: 'Birthday Love Letters', subtitle: 'Heartfelt Birthday Wishes for Your Special Someone', colors: ['#0B0D2B','#1A0528','#2E1525'], icon: '\u2605' },
+  { filename: 'apology-love-letters.jpg', title: 'Apology Love Letters', subtitle: 'Sincere Words to Heal and Rebuild Trust', colors: ['#0B0D2B','#2D0808','#1A0A2E'], icon: '\u2661' },
+  { filename: 'deep-love-letters.jpg', title: 'Deep Love Letters', subtitle: 'Profound Emotional Letters from the Heart', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u221E' },
+  { filename: 'first-love-letter.jpg', title: 'First Love Letter', subtitle: 'Your First Step into a Lifetime of Love', colors: ['#0B0D2B','#1A0A2E','#3A0A35'], icon: '\u2665' },
+  { filename: 'good-morning-love-letters.jpg', title: 'Good Morning Love Letters', subtitle: 'Start Their Day with Warmth and Affection', colors: ['#0B0D2B','#0F1A2E','#1A2A35'], icon: '\u2600' },
+  { filename: 'good-night-love-letters.jpg', title: 'Good Night Love Letters', subtitle: 'End Their Day with Sweet Dreams and Love', colors: ['#0B0D2B','#1A0528','#2E1525'], icon: '\u263E' },
+  { filename: 'long-distance-love-letters.jpg', title: 'Long Distance Love Letters', subtitle: 'Love Knows No Distance When Words Connect Hearts', colors: ['#0B0D2B','#0F142E','#1A2A35'], icon: '\u2708' },
+  { filename: 'long-love-letters.jpg', title: 'Long Love Letters', subtitle: 'Expansive Letters for Your Deepest Feelings', colors: ['#0B0D2B','#1A0A2E','#2D0842'], icon: '\u2665' },
+  { filename: 'short-love-letters.jpg', title: 'Short Love Letters', subtitle: 'Powerful Love in Just a Few Lines', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u2661' },
+  { filename: 'missing-you-love-letters.jpg', title: 'Missing You Love Letters', subtitle: 'When Your Heart Longs for Someone Special', colors: ['#0B0D2B','#2D0808','#1A0A2E'], icon: '\u2661' },
+  { filename: 'proposal-love-letters.jpg', title: 'Proposal Love Letters', subtitle: 'The Perfect Words to Ask for Forever', colors: ['#0B0D2B','#1A0528','#2D0842'], icon: '\u2764' },
+  { filename: 'valentines-love-letters.jpg', title: "Valentine's Love Letters", subtitle: 'Romantic Letters for the Most Romantic Day', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2764' },
+  { filename: 'love-letters-for-boyfriend.jpg', title: 'Love Letters for Boyfriend', subtitle: 'Sweet Messages for the Man You Love', colors: ['#0B0D2B','#0F142E','#1A2A35'], icon: '\u2665' },
+  { filename: 'love-letters-for-girlfriend.jpg', title: 'Love Letters for Girlfriend', subtitle: 'Romantic Words for the One Who Stole Your Heart', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2764' },
+  { filename: 'love-letters-for-husband.jpg', title: 'Love Letters for Husband', subtitle: 'Express Your Love for Your Beloved Husband', colors: ['#0B0D2B','#14102E','#2D0842'], icon: '\u2661' },
+  { filename: 'love-letters-for-wife.jpg', title: 'Love Letters for Wife', subtitle: 'Beautiful Words for Your Beautiful Wife', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2665' },
+
   // === Love Tools ===
   { filename: 'love-calculator.jpg', title: 'Love Calculator', subtitle: 'Discover Your Love Compatibility Score', colors: ['#0B0D2B','#1A0528','#3A0A35'], icon: '\u2665' },
   { filename: 'zodiac-compatibility.jpg', title: 'Zodiac Compatibility', subtitle: 'Find Your Perfect Astrological Match', colors: ['#0B0D2B','#0F142E','#201A3A'], icon: '\u2661' },
@@ -115,10 +135,10 @@ const IMAGES = [
 
 function escapeXml(s) {
   if (typeof s !== 'string') return '';
-  return s.replace(/&/g, '&')
-          .replace(/</g, '<')
-          .replace(/>/g, '>')
-          .replace(/"/g, '"')
+  return s.replace(/&/g, '&#38;')
+          .replace(/</g, '&#60;')
+          .replace(/>/g, '&#62;')
+          .replace(/"/g, '&#34;')
           .replace(/'/g, '&#39;');
 }
 

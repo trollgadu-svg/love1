@@ -7,7 +7,7 @@ interface StoryIntroductionProps {
 export default function StoryIntroduction({ introduction }: StoryIntroductionProps) {
   return (
     <section className="bg-[#FFFDF9] px-6 sm:px-12 lg:px-20 py-0">
-      <div className="max-w-[700px] mx-auto">
+      <div className="max-w-[1300px] mx-auto">
         <div className="border-t border-[rgba(183,110,121,0.2)] pt-10 sm:pt-14">
           <span className="text-[#B76E79] text-[11px] sm:text-[13px] font-bold tracking-[0.2em] uppercase font-[Poppins]">
             Before You Read
