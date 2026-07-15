@@ -17,8 +17,8 @@ const relatedTools = [
 export default function RelatedGames() {
   return (
     <section id="related">
-      <h2 className="text-3xl sm:text-4xl font-black text-white mb-3">More Love Games & Relationship Tools</h2>
-      <p className="text-white/50 mb-8 max-w-2xl">
+      <h2 className="text-3xl sm:text-4xl font-black text-white mb-3 text-center sm:text-left">More Love Games & Relationship Tools</h2>
+      <p className="text-white/60 mb-8 max-w-2xl leading-relaxed text-center sm:text-left">
         Explore our complete collection of love calculators, quizzes, and tests designed to strengthen your relationship.
       </p>
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

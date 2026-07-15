@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: 'Luxury Romantic Gifts & Gift Ideas For Every Occasion | LoveVerse',
   description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, birthday, Valentine\'s Day, Christmas, apology, long distance, luxury and personalized gifts. Explore premium gift guides and budget-friendly ideas under ₹500, ₹1,000, ₹2,000, ₹5,000, and ₹10,000.',
   keywords: 'romantic gifts, gifts for girlfriend, gifts for boyfriend, luxury romantic gifts, personalized romantic gifts, anniversary gifts, birthday gifts, christmas gifts, apology gifts, long distance gifts, valentines day gifts, wedding gifts, proposal gifts, under 500 gifts, under 1000 gifts, under 2000 gifts, under 5000 gifts, under 10000 gifts, soulmate gifts, experience gifts',
+  alternates: {
+    canonical: "https://myloveverse.com/gifts",
+  },
 };
 
 const images = {

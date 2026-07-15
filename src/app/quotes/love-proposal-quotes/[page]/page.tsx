@@ -18,7 +18,7 @@ const faqItems = [{"question":"What are the best love proposal quotes?","answer"
 export async function generateStaticParams() {
   const totalPages = Math.ceil(proposalQuotes.length / QUOTES_PER_PAGE);
   if (totalPages <= 0) return [{ page: "1" }];
-  return Array.from({ length: totalPages }, (_, i) => ({ page: String(i + 1) }));
+  return Array.from({ length: Math.max(totalPages - 1, 0) }, (_, i) => ({ page: String(i + 2) }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
@@ -26,7 +26,8 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const currentPage = Number(page);
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = proposalQuotes.slice(start, start + 3).join(" • ");
-  const pageUrl = `https://myloveverse.com/quotes/love-proposal-quotes/${page}`;
+  const basePath = "/quotes/love-proposal-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
   const title = pageTitles[currentPage] ?? `Love Proposal Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful love proposal quotes, romantic messages, and heartfelt wishes. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["love proposal quotes","proposal messages","engagement quotes","marriage proposal sayings","romantic confession quotes","proposal captions","engagement captions","proposal romantic words","will you marry me quotes","proposal love messages","engagement love quotes","romantic proposal sayings"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage === 1, follow: true },
+    robots: { index: currentPage !== 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Love Proposal Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&h=630&fit=crop"] },
   };
@@ -54,7 +55,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
 
   if (quotes.length === 0) notFound();
 
-  const relatedCollections = [{"title":"Anniversary Quotes","label":"Romantic Collection","href":"/quotes/anniversary-quotes/1","desc":"Celebrate relationship milestones, forever moments and romantic memories with the most beautiful anniversary quotes."},{"title":"Quotes For Wife","label":"Wife Collection","href":"/quotes/quotes-for-wife/1","desc":"Romantic quotes for wife, heartfelt love messages, and emotional husband to wife sayings."},{"title":"Quotes For Husband","label":"Husband Collection","href":"/quotes/quotes-for-husband/1","desc":"Romantic quotes for husband, appreciation messages, and deep love words from wife to husband."},{"title":"Cute Love Quotes","label":"Cute Collection","href":"/quotes/cute-love-quotes/1","desc":"Adorable cute love quotes, sweet couple messages, and romantic relationship captions."},{"title":"Heart Touching Quotes","label":"Emotional Collection","href":"/quotes/heart-touching-love-quotes/1","desc":"Deep emotional love messages, soulmate feelings, forever-love words and heartfelt romantic quotes."},{"title":"Long Distance Quotes","label":"Distance Collection","href":"/quotes/long-distance-love-quotes/1","desc":"Emotional long-distance relationship quotes, missing-you captions and soulmate connection messages."}];
+  const relatedCollections = [{"title":"Anniversary Quotes","label":"Romantic Collection","href":"/quotes/anniversary-quotes","desc":"Celebrate relationship milestones, forever moments and romantic memories with the most beautiful anniversary quotes."},{"title":"Quotes For Wife","label":"Wife Collection","href":"/quotes/quotes-for-wife","desc":"Romantic quotes for wife, heartfelt love messages, and emotional husband to wife sayings."},{"title":"Quotes For Husband","label":"Husband Collection","href":"/quotes/quotes-for-husband","desc":"Romantic quotes for husband, appreciation messages, and deep love words from wife to husband."},{"title":"Cute Love Quotes","label":"Cute Collection","href":"/quotes/cute-love-quotes","desc":"Adorable cute love quotes, sweet couple messages, and romantic relationship captions."},{"title":"Heart Touching Quotes","label":"Emotional Collection","href":"/quotes/heart-touching-love-quotes","desc":"Deep emotional love messages, soulmate feelings, forever-love words and heartfelt romantic quotes."},{"title":"Long Distance Quotes","label":"Distance Collection","href":"/quotes/long-distance-love-quotes","desc":"Emotional long-distance relationship quotes, missing-you captions and soulmate connection messages."}];
   const siteLinks = [{"title":"Proposal Ideas","href":"/proposal-ideas","desc":"Romantic proposal inspiration, surprise ideas, engagement plans and luxury proposal moments."},{"title":"Travel Destinations","href":"/travel","desc":"Romantic getaways, honeymoon guides, proposal destinations and unforgettable travel experiences."},{"title":"Love Stories","href":"/love-stories","desc":"True love stories, soulmate journeys, romantic memories and emotional relationship reads."},{"title":"Love Games","href":"/love-games","desc":"Couple quizzes, love challenges and playful activities to deepen your bond."}];
 
   return (

@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: '35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]',
   description: '35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.',
   keywords: 'romantic gifts under 2000, gifts under 2000 for girlfriend, gifts under 2000 for boyfriend, luxury gifts under 2000, premium romantic gifts, romantic gifts under $25, gifts under $25, anniversary gifts under 2000, luxury gifts under $25',
+  alternates: {
+    canonical: "https://myloveverse.com/gifts/under-2000",
+  },
 };
 
 const PriceTag = ({ inr, size = 'lg' }: { inr: number; size?: 'sm' | 'lg' }) => (

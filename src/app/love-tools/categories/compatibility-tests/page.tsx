@@ -80,6 +80,9 @@ export const metadata: Metadata = {
     description: "Take free relationship compatibility tests. Understand alignment in values, communication, lifestyle, and future goals.",
     images: ["https://myloveverse.com/og/love-tools.jpg"],
   },
+  alternates: {
+    canonical: "https://myloveverse.com/love-tools/categories/compatibility-tests",
+  },
 };
 
 const faqItems = [

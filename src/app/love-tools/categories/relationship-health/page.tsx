@@ -76,6 +76,9 @@ export const metadata: Metadata = {
     description: "Take free relationship health tests. Assess communication, trust, emotional safety, and overall relationship wellbeing.",
     images: ["https://myloveverse.com/og/love-tools.jpg"],
   },
+  alternates: {
+    canonical: "https://myloveverse.com/love-tools/categories/relationship-health",
+  },
 };
 
 const faqItems = [

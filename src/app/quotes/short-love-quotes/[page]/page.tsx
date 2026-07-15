@@ -29,9 +29,9 @@ export async function generateStaticParams() {
   );
 
   return Array.from(
-    { length: totalPages },
+    { length: Math.max(totalPages - 1, 0) },
     (_, i) => ({
-      page: String(i + 1),
+      page: String(i + 2),
     })
   );
 }
@@ -52,7 +52,8 @@ export async function generateMetadata({
     .slice(start, start + 3)
     .join(" • ");
 
-  const pageUrl = `https://myloveverse.com/quotes/short-love-quotes/${page}`;
+  const basePath = "/quotes/short-love-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
 
   const title = pageTitles[currentPage] ?? `Short Love Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful short love quotes, romantic messages, and heartfelt sayings. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
@@ -84,7 +85,7 @@ export async function generateMetadata({
     },
 
     robots: {
-      index: currentPage === 1,
+      index: currentPage !== 1,
       follow: true,
     },
 
@@ -242,37 +243,37 @@ export default async function ShortLoveQuotesPage({
                 {
                   title: "Cute Love Quotes",
                   label: "Romantic Collection",
-                  href: "/quotes/cute-love-quotes/1",
+                  href: "/quotes/cute-love-quotes",
                   desc: "Romantic love quotes, emotional captions, relationship sayings, and beautiful words for couples deeply in love.",
                 },
                 {
                   title: "Heart Touching Quotes",
                   label: "Emotional Collection",
-                  href: "/quotes/heart-touching-love-quotes/1",
+                  href: "/quotes/heart-touching-love-quotes",
                   desc: "Deep emotional love messages, soulmate feelings, forever-love words and heartfelt romantic quotes.",
                 },
                 {
                   title: "Love Proposal Quotes",
                   label: "Proposal Collection",
-                  href: "/quotes/love-proposal-quotes/1",
+                  href: "/quotes/love-proposal-quotes",
                   desc: "Beautiful proposal quotes, romantic confession lines, and emotional words for unforgettable moments.",
                 },
                 {
                   title: "Long Distance Quotes",
                   label: "Distance Collection",
-                  href: "/quotes/long-distance-love-quotes/1",
+                  href: "/quotes/long-distance-love-quotes",
                   desc: "Emotional long-distance relationship quotes, missing-you captions and soulmate connection messages.",
                 },
                 {
                   title: "Good Morning Quotes",
                   label: "Morning Collection",
-                  href: "/quotes/good-morning-love-quotes/1",
+                  href: "/quotes/good-morning-love-quotes",
                   desc: "Sweet good morning love quotes, romantic sunrise wishes and heartfelt morning captions.",
                 },
                 {
                   title: "Marriage Quotes",
                   label: "Forever Collection",
-                  href: "/quotes/marriage-quotes/1",
+                  href: "/quotes/marriage-quotes",
                   desc: "Timeless marriage quotes, forever-love sayings, wedding captions and emotional couple messages.",
                 },
               ].map((item) => (

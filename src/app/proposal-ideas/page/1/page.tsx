@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     description:
       "Browse page 1 of romantic proposal ideas with luxury setups, intimate moments and unforgettable proposal inspiration for your perfect engagement plan.",
     type: "website",
-    url: "https://myloveverse.com/proposal-ideas/page/1",
+    url: "https://myloveverse.com/proposal-ideas",
+  },
+  alternates: {
+    canonical: "https://myloveverse.com/proposal-ideas",
   },
 };
 

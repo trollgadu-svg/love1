@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: '35+ Premium Romantic Gifts Under ₹5,000 ($60) for Girlfriend & Boyfriend [2026]',
   description: 'Discover premium romantic gifts under ₹5,000 ($60) featuring luxury jewelry, exclusive experiences, and bespoke gifts for couples. Curated by LoveVerse editors.',
   keywords: 'romantic gifts under 5000, luxury gifts under 5000, premium gift ideas',
+  alternates: {
+    canonical: "https://myloveverse.com/gifts/under-5000",
+  },
 };
 
 const PriceTag = ({ inr }: { inr: number }) => (

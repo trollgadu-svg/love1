@@ -16,7 +16,7 @@ const pageTitles: Record<number, string> = {
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(shortAnniversaryCaptions.length / QUOTES_PER_PAGE);
-  return Array.from({ length: totalPages }, (_, i) => ({ page: String(i + 1) }));
+  return Array.from({ length: Math.max(totalPages - 1, 0) }, (_, i) => ({ page: String(i + 2) }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
@@ -24,7 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const currentPage = Number(page);
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = shortAnniversaryCaptions.slice(start, start + 3).join(" • ");
-  const pageUrl = `https://myloveverse.com/quotes/short-anniversary-captions/${page}`;
+  const basePath = "/quotes/short-anniversary-captions";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
   const title = pageTitles[currentPage] ?? `Short Anniversary Captions - Page ${currentPage} | LoveVerse`;
   const description = `Explore short anniversary captions, sweet love sayings, brief romantic messages and small forever wishes. ${currentPage > 1 ? `Page ${currentPage}.` : ""} Featuring captions like: ${quotesPreview}`;
 
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     title, description,
     keywords: ["short anniversary captions", "sweet anniversary sayings", "short love quotes", "brief anniversary messages", "small anniversary wishes", "short romantic captions", "Instagram anniversary captions", "cute short love quotes", "quick love messages", "anniversary caption ideas"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage === 1, follow: true },
+    robots: { index: currentPage !== 1, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Short Anniversary Captions by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop"] },
   };
@@ -66,12 +67,12 @@ export default async function ShortAnniversaryCaptionsPage({ params }: { params:
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 lg:gap-8">
               {[
-                { title: "Quotes For Husband", label: "Husband Collection", href: "/quotes/quotes-for-husband/1", desc: "Romantic quotes for husband, emotional love messages, sweet husband sayings and heartfelt anniversary wishes for your husband." },
-                { title: "Quotes For Wife", label: "Wife Collection", href: "/quotes/quotes-for-wife/1", desc: "Romantic quotes for wife, emotional love messages, sweet wife sayings and heartfelt anniversary wishes for your wife." },
-                { title: "Funny Anniversary Quotes", label: "Funny Collection", href: "/quotes/funny-anniversary-quotes/1", desc: "Funny anniversary quotes, hilarious marriage sayings, humorous love messages and witty couple captions." },
-                { title: "Instagram Anniversary Captions", label: "Instagram Collection", href: "/quotes/instagram-anniversary-captions/1", desc: "Beautiful Instagram anniversary captions, romantic social media quotes, aesthetic couple captions and love hashtags." },
-                { title: "Anniversary Quotes", label: "Anniversary Collection", href: "/quotes/anniversary-quotes/1", desc: "Timeless anniversary quotes, wedding anniversary wishes, celebration captions and emotional couple messages." },
-                { title: "Cute Love Quotes", label: "Romantic Collection", href: "/quotes/cute-love-quotes/1", desc: "Romantic love quotes, emotional captions, relationship sayings, and beautiful words for couples deeply in love." },
+                { title: "Quotes For Husband", label: "Husband Collection", href: "/quotes/quotes-for-husband", desc: "Romantic quotes for husband, emotional love messages, sweet husband sayings and heartfelt anniversary wishes for your husband." },
+                { title: "Quotes For Wife", label: "Wife Collection", href: "/quotes/quotes-for-wife", desc: "Romantic quotes for wife, emotional love messages, sweet wife sayings and heartfelt anniversary wishes for your wife." },
+                { title: "Funny Anniversary Quotes", label: "Funny Collection", href: "/quotes/funny-anniversary-quotes", desc: "Funny anniversary quotes, hilarious marriage sayings, humorous love messages and witty couple captions." },
+                { title: "Instagram Anniversary Captions", label: "Instagram Collection", href: "/quotes/instagram-anniversary-captions", desc: "Beautiful Instagram anniversary captions, romantic social media quotes, aesthetic couple captions and love hashtags." },
+                { title: "Anniversary Quotes", label: "Anniversary Collection", href: "/quotes/anniversary-quotes", desc: "Timeless anniversary quotes, wedding anniversary wishes, celebration captions and emotional couple messages." },
+                { title: "Cute Love Quotes", label: "Romantic Collection", href: "/quotes/cute-love-quotes", desc: "Romantic love quotes, emotional captions, relationship sayings, and beautiful words for couples deeply in love." },
               ].map((item) => (
                 <Link key={item.title} href={item.href} className="group relative rounded-[24px] sm:rounded-[32px] border border-white/40 bg-white/70 backdrop-blur-2xl p-6 sm:p-8 lg:p-10 h-full flex flex-col shadow-sm hover:shadow-lg transition-all duration-700 hover:-translate-y-2">
                   <div className="absolute inset-0 bg-gradient-to-br from-white/30 via-[#FAF8F5] to-[#FAF8F5]/20 opacity-0 group-hover:opacity-100 transition duration-700" />

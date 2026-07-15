@@ -1,0 +1,728 @@
+[
+  {
+    "route": "/messages/anniversary-messages",
+    "pageOneUrl": "/messages/anniversary-messages/1",
+    "canonicalRoute": "/messages/anniversary-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/anniversary-messages/2",
+      "/messages/anniversary-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/apology-messages",
+    "pageOneUrl": "/messages/apology-messages/1",
+    "canonicalRoute": "/messages/apology-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/apology-messages/2",
+      "/messages/apology-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/appreciation-messages",
+    "pageOneUrl": "/messages/appreciation-messages/1",
+    "canonicalRoute": "/messages/appreciation-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/appreciation-messages/2",
+      "/messages/appreciation-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/birthday-messages-for-boyfriend",
+    "pageOneUrl": "/messages/birthday-messages-for-boyfriend/1",
+    "canonicalRoute": "/messages/birthday-messages-for-boyfriend",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/birthday-messages-for-boyfriend/2",
+      "/messages/birthday-messages-for-boyfriend/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/birthday-messages-for-girlfriend",
+    "pageOneUrl": "/messages/birthday-messages-for-girlfriend/1",
+    "canonicalRoute": "/messages/birthday-messages-for-girlfriend",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/birthday-messages-for-girlfriend/2",
+      "/messages/birthday-messages-for-girlfriend/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/birthday-messages-for-husband",
+    "pageOneUrl": "/messages/birthday-messages-for-husband/1",
+    "canonicalRoute": "/messages/birthday-messages-for-husband",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/birthday-messages-for-husband/2",
+      "/messages/birthday-messages-for-husband/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/birthday-messages-for-wife",
+    "pageOneUrl": "/messages/birthday-messages-for-wife/1",
+    "canonicalRoute": "/messages/birthday-messages-for-wife",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/birthday-messages-for-wife/2",
+      "/messages/birthday-messages-for-wife/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/breakup-messages",
+    "pageOneUrl": "/messages/breakup-messages/1",
+    "canonicalRoute": "/messages/breakup-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/breakup-messages/2",
+      "/messages/breakup-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/christmas-love-messages",
+    "pageOneUrl": "/messages/christmas-love-messages/1",
+    "canonicalRoute": "/messages/christmas-love-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/christmas-love-messages/2",
+      "/messages/christmas-love-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/congratulations-messages",
+    "pageOneUrl": "/messages/congratulations-messages/1",
+    "canonicalRoute": "/messages/congratulations-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/congratulations-messages/2",
+      "/messages/congratulations-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/cute-text-messages",
+    "pageOneUrl": "/messages/cute-text-messages/1",
+    "canonicalRoute": "/messages/cute-text-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/cute-text-messages/2",
+      "/messages/cute-text-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/deep-love-messages",
+    "pageOneUrl": "/messages/deep-love-messages/1",
+    "canonicalRoute": "/messages/deep-love-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/deep-love-messages/2",
+      "/messages/deep-love-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/emotional-love-messages",
+    "pageOneUrl": "/messages/emotional-love-messages/1",
+    "canonicalRoute": "/messages/emotional-love-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/emotional-love-messages/2",
+      "/messages/emotional-love-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/engagement-messages",
+    "pageOneUrl": "/messages/engagement-messages/1",
+    "canonicalRoute": "/messages/engagement-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/engagement-messages/2",
+      "/messages/engagement-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/flirty-text-messages",
+    "pageOneUrl": "/messages/flirty-text-messages/1",
+    "canonicalRoute": "/messages/flirty-text-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/flirty-text-messages/2",
+      "/messages/flirty-text-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/get-well-soon-love-messages",
+    "pageOneUrl": "/messages/get-well-soon-love-messages/1",
+    "canonicalRoute": "/messages/get-well-soon-love-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/get-well-soon-love-messages/2",
+      "/messages/get-well-soon-love-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/good-luck-messages",
+    "pageOneUrl": "/messages/good-luck-messages/1",
+    "canonicalRoute": "/messages/good-luck-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/good-luck-messages/2",
+      "/messages/good-luck-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/good-morning-messages",
+    "pageOneUrl": "/messages/good-morning-messages/1",
+    "canonicalRoute": "/messages/good-morning-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/good-morning-messages/2",
+      "/messages/good-morning-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/good-night-messages",
+    "pageOneUrl": "/messages/good-night-messages/1",
+    "canonicalRoute": "/messages/good-night-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/good-night-messages/2",
+      "/messages/good-night-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/i-love-you-messages",
+    "pageOneUrl": "/messages/i-love-you-messages/1",
+    "canonicalRoute": "/messages/i-love-you-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/i-love-you-messages/2",
+      "/messages/i-love-you-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/long-distance-messages",
+    "pageOneUrl": "/messages/long-distance-messages/1",
+    "canonicalRoute": "/messages/long-distance-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/long-distance-messages/2",
+      "/messages/long-distance-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/love-messages",
+    "pageOneUrl": "/messages/love-messages/1",
+    "canonicalRoute": "/messages/love-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/love-messages/2",
+      "/messages/love-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/marriage-wishes",
+    "pageOneUrl": "/messages/marriage-wishes/1",
+    "canonicalRoute": "/messages/marriage-wishes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/marriage-wishes/2",
+      "/messages/marriage-wishes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/miss-you-messages",
+    "pageOneUrl": "/messages/miss-you-messages/1",
+    "canonicalRoute": "/messages/miss-you-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/miss-you-messages/2",
+      "/messages/miss-you-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/morning-texts-for-her",
+    "pageOneUrl": "/messages/morning-texts-for-her/1",
+    "canonicalRoute": "/messages/morning-texts-for-her",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/morning-texts-for-her/2",
+      "/messages/morning-texts-for-her/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/morning-texts-for-him",
+    "pageOneUrl": "/messages/morning-texts-for-him/1",
+    "canonicalRoute": "/messages/morning-texts-for-him",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/morning-texts-for-him/2",
+      "/messages/morning-texts-for-him/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/new-year-love-messages",
+    "pageOneUrl": "/messages/new-year-love-messages/1",
+    "canonicalRoute": "/messages/new-year-love-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/new-year-love-messages/2",
+      "/messages/new-year-love-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/night-texts-for-her",
+    "pageOneUrl": "/messages/night-texts-for-her/1",
+    "canonicalRoute": "/messages/night-texts-for-her",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/night-texts-for-her/2",
+      "/messages/night-texts-for-her/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/night-texts-for-him",
+    "pageOneUrl": "/messages/night-texts-for-him/1",
+    "canonicalRoute": "/messages/night-texts-for-him",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/night-texts-for-him/2",
+      "/messages/night-texts-for-him/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/paragraphs-for-boyfriend",
+    "pageOneUrl": "/messages/paragraphs-for-boyfriend/1",
+    "canonicalRoute": "/messages/paragraphs-for-boyfriend",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/paragraphs-for-boyfriend/2",
+      "/messages/paragraphs-for-boyfriend/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/paragraphs-for-girlfriend",
+    "pageOneUrl": "/messages/paragraphs-for-girlfriend/1",
+    "canonicalRoute": "/messages/paragraphs-for-girlfriend",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/paragraphs-for-girlfriend/2",
+      "/messages/paragraphs-for-girlfriend/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/paragraphs-for-husband",
+    "pageOneUrl": "/messages/paragraphs-for-husband/1",
+    "canonicalRoute": "/messages/paragraphs-for-husband",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/paragraphs-for-husband/2",
+      "/messages/paragraphs-for-husband/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/paragraphs-for-wife",
+    "pageOneUrl": "/messages/paragraphs-for-wife/1",
+    "canonicalRoute": "/messages/paragraphs-for-wife",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/paragraphs-for-wife/2",
+      "/messages/paragraphs-for-wife/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/proposal-messages",
+    "pageOneUrl": "/messages/proposal-messages/1",
+    "canonicalRoute": "/messages/proposal-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/proposal-messages/2",
+      "/messages/proposal-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/relationship-messages",
+    "pageOneUrl": "/messages/relationship-messages/1",
+    "canonicalRoute": "/messages/relationship-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/relationship-messages/2",
+      "/messages/relationship-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/romantic-messages",
+    "pageOneUrl": "/messages/romantic-messages/1",
+    "canonicalRoute": "/messages/romantic-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/romantic-messages/2",
+      "/messages/romantic-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/sorry-messages",
+    "pageOneUrl": "/messages/sorry-messages/1",
+    "canonicalRoute": "/messages/sorry-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/sorry-messages/2",
+      "/messages/sorry-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/soulmate-messages",
+    "pageOneUrl": "/messages/soulmate-messages/1",
+    "canonicalRoute": "/messages/soulmate-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/soulmate-messages/2",
+      "/messages/soulmate-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/thank-you-love-messages",
+    "pageOneUrl": "/messages/thank-you-love-messages/1",
+    "canonicalRoute": "/messages/thank-you-love-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/thank-you-love-messages/2",
+      "/messages/thank-you-love-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/thinking-of-you-messages",
+    "pageOneUrl": "/messages/thinking-of-you-messages/1",
+    "canonicalRoute": "/messages/thinking-of-you-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/thinking-of-you-messages/2",
+      "/messages/thinking-of-you-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/valentine-messages",
+    "pageOneUrl": "/messages/valentine-messages/1",
+    "canonicalRoute": "/messages/valentine-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/valentine-messages/2",
+      "/messages/valentine-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/wedding-anniversary-messages",
+    "pageOneUrl": "/messages/wedding-anniversary-messages/1",
+    "canonicalRoute": "/messages/wedding-anniversary-messages",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/wedding-anniversary-messages/2",
+      "/messages/wedding-anniversary-messages/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/messages/wedding-wishes",
+    "pageOneUrl": "/messages/wedding-wishes/1",
+    "canonicalRoute": "/messages/wedding-wishes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/messages/wedding-wishes/2",
+      "/messages/wedding-wishes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/anniversary-quotes",
+    "pageOneUrl": "/quotes/anniversary-quotes/1",
+    "canonicalRoute": "/quotes/anniversary-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/anniversary-quotes/2",
+      "/quotes/anniversary-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/cute-love-quotes",
+    "pageOneUrl": "/quotes/cute-love-quotes/1",
+    "canonicalRoute": "/quotes/cute-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/cute-love-quotes/2",
+      "/quotes/cute-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/deep-love-quotes",
+    "pageOneUrl": "/quotes/deep-love-quotes/1",
+    "canonicalRoute": "/quotes/deep-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/deep-love-quotes/2",
+      "/quotes/deep-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/friendship-love-quotes",
+    "pageOneUrl": "/quotes/friendship-love-quotes/1",
+    "canonicalRoute": "/quotes/friendship-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/friendship-love-quotes/2",
+      "/quotes/friendship-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/funny-anniversary-quotes",
+    "pageOneUrl": "/quotes/funny-anniversary-quotes/1",
+    "canonicalRoute": "/quotes/funny-anniversary-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/funny-anniversary-quotes/2",
+      "/quotes/funny-anniversary-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/good-morning-love-quotes",
+    "pageOneUrl": "/quotes/good-morning-love-quotes/1",
+    "canonicalRoute": "/quotes/good-morning-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/good-morning-love-quotes/2",
+      "/quotes/good-morning-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/heart-touching-love-quotes",
+    "pageOneUrl": "/quotes/heart-touching-love-quotes/1",
+    "canonicalRoute": "/quotes/heart-touching-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/heart-touching-love-quotes/2",
+      "/quotes/heart-touching-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/i-love-you-quotes",
+    "pageOneUrl": "/quotes/i-love-you-quotes/1",
+    "canonicalRoute": "/quotes/i-love-you-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/i-love-you-quotes/2",
+      "/quotes/i-love-you-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/instagram-anniversary-captions",
+    "pageOneUrl": "/quotes/instagram-anniversary-captions/1",
+    "canonicalRoute": "/quotes/instagram-anniversary-captions",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/instagram-anniversary-captions/2",
+      "/quotes/instagram-anniversary-captions/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/instagram-captions",
+    "pageOneUrl": "/quotes/instagram-captions/1",
+    "canonicalRoute": "/quotes/instagram-captions",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/instagram-captions/2",
+      "/quotes/instagram-captions/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/long-distance-love-quotes",
+    "pageOneUrl": "/quotes/long-distance-love-quotes/1",
+    "canonicalRoute": "/quotes/long-distance-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/long-distance-love-quotes/2",
+      "/quotes/long-distance-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/love-proposal-quotes",
+    "pageOneUrl": "/quotes/love-proposal-quotes/1",
+    "canonicalRoute": "/quotes/love-proposal-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/love-proposal-quotes/2",
+      "/quotes/love-proposal-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/marriage-quotes",
+    "pageOneUrl": "/quotes/marriage-quotes/1",
+    "canonicalRoute": "/quotes/marriage-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/marriage-quotes/2",
+      "/quotes/marriage-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/missing-you-quotes",
+    "pageOneUrl": "/quotes/missing-you-quotes/1",
+    "canonicalRoute": "/quotes/missing-you-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/missing-you-quotes/2",
+      "/quotes/missing-you-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/quotes-for-husband",
+    "pageOneUrl": "/quotes/quotes-for-husband/1",
+    "canonicalRoute": "/quotes/quotes-for-husband",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/quotes-for-husband/2",
+      "/quotes/quotes-for-husband/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/quotes-for-wife",
+    "pageOneUrl": "/quotes/quotes-for-wife/1",
+    "canonicalRoute": "/quotes/quotes-for-wife",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/quotes-for-wife/2",
+      "/quotes/quotes-for-wife/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/relationship-quotes",
+    "pageOneUrl": "/quotes/relationship-quotes/1",
+    "canonicalRoute": "/quotes/relationship-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/relationship-quotes/2",
+      "/quotes/relationship-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/romantic-love-quotes",
+    "pageOneUrl": "/quotes/romantic-love-quotes/1",
+    "canonicalRoute": "/quotes/romantic-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/romantic-love-quotes/2",
+      "/quotes/romantic-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/sad-love-quotes",
+    "pageOneUrl": "/quotes/sad-love-quotes/1",
+    "canonicalRoute": "/quotes/sad-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/sad-love-quotes/2",
+      "/quotes/sad-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/short-anniversary-captions",
+    "pageOneUrl": "/quotes/short-anniversary-captions/1",
+    "canonicalRoute": "/quotes/short-anniversary-captions",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/short-anniversary-captions/2",
+      "/quotes/short-anniversary-captions/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/short-love-quotes",
+    "pageOneUrl": "/quotes/short-love-quotes/1",
+    "canonicalRoute": "/quotes/short-love-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/short-love-quotes/2",
+      "/quotes/short-love-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/quotes/soulmate-quotes",
+    "pageOneUrl": "/quotes/soulmate-quotes/1",
+    "canonicalRoute": "/quotes/soulmate-quotes",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/quotes/soulmate-quotes/2",
+      "/quotes/soulmate-quotes/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  },
+  {
+    "route": "/proposal-ideas",
+    "pageOneUrl": "/proposal-ideas/1",
+    "canonicalRoute": "/proposal-ideas",
+    "shouldCanonicalizeToBaseRoute": true,
+    "pageTwoPlusUrls": [
+      "/proposal-ideas/2",
+      "/proposal-ideas/3"
+    ],
+    "note": "Page 1 canonicalizes to the base collection route; page 2+ keep their own canonical URLs."
+  }
+]

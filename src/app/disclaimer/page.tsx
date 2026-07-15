@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: "Disclaimer | LoveVerse - Legal Information",
   description:
     "Read the LoveVerse disclaimer regarding proposal ideas, quotes, stories, romantic experiences, and website content.",
+  alternates: {
+    canonical: "https://myloveverse.com/disclaimer",
+  },
 };
 
 const sections = [

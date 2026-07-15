@@ -1,0 +1,798 @@
+{
+  "pagesWithoutCanonical": [
+    {
+      "route": "/admin/dashboard",
+      "file": "src\\app\\admin\\dashboard\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/admin/dashboard"
+    },
+    {
+      "route": "/admin/loveverseadmin",
+      "file": "src\\app\\admin\\loveverseadmin\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/admin/loveverseadmin"
+    },
+    {
+      "route": "/admin",
+      "file": "src\\app\\admin\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/admin"
+    },
+    {
+      "route": "/admin/surprises",
+      "file": "src\\app\\admin\\surprises\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/admin/surprises"
+    },
+    {
+      "route": "/attachment-style/anxious",
+      "file": "src\\app\\attachment-style\\anxious\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/attachment-style/anxious"
+    },
+    {
+      "route": "/attachment-style/avoidant",
+      "file": "src\\app\\attachment-style\\avoidant\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/attachment-style/avoidant"
+    },
+    {
+      "route": "/attachment-style/fearful-avoidant",
+      "file": "src\\app\\attachment-style\\fearful-avoidant\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/attachment-style/fearful-avoidant"
+    },
+    {
+      "route": "/attachment-style/secure",
+      "file": "src\\app\\attachment-style\\secure\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/attachment-style/secure"
+    },
+    {
+      "route": "/attachment-style-test",
+      "file": "src\\app\\attachment-style-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/attachment-style-test"
+    },
+    {
+      "route": "/authors/loveverse-editorial-team",
+      "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/authors/loveverse-editorial-team"
+    },
+    {
+      "route": "/company",
+      "file": "src\\app\\company\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/company"
+    },
+    {
+      "route": "/dashboard",
+      "file": "src\\app\\dashboard\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/dashboard"
+    },
+    {
+      "route": "/gifts/experience-gifts-for-couples",
+      "file": "src\\app\\gifts\\experience-gifts-for-couples\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/gifts/experience-gifts-for-couples"
+    },
+    {
+      "route": "/gifts/personalized-romantic-gifts",
+      "file": "src\\app\\gifts\\personalized-romantic-gifts\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/gifts/personalized-romantic-gifts"
+    },
+    {
+      "route": "/gifts/proposal-gifts",
+      "file": "src\\app\\gifts\\proposal-gifts\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/gifts/proposal-gifts"
+    },
+    {
+      "route": "/login",
+      "file": "src\\app\\login\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/login"
+    },
+    {
+      "route": "/love-games/couple-quiz",
+      "file": "src\\app\\love-games\\couple-quiz\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-games/couple-quiz"
+    },
+    {
+      "route": "/love-games/love-calculator",
+      "file": "src\\app\\love-games\\love-calculator\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-games/love-calculator"
+    },
+    {
+      "route": "/love-letter-generator",
+      "file": "src\\app\\love-letter-generator\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-letter-generator"
+    },
+    {
+      "route": "/love-stories/college-love-stories",
+      "file": "src\\app\\love-stories\\college-love-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/college-love-stories"
+    },
+    {
+      "route": "/love-stories/emotional-love-stories",
+      "file": "src\\app\\love-stories\\emotional-love-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/emotional-love-stories"
+    },
+    {
+      "route": "/love-stories/heartbreak-stories",
+      "file": "src\\app\\love-stories\\heartbreak-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/heartbreak-stories"
+    },
+    {
+      "route": "/love-stories/long-distance-love-stories",
+      "file": "src\\app\\love-stories\\long-distance-love-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/long-distance-love-stories"
+    },
+    {
+      "route": "/love-stories",
+      "file": "src\\app\\love-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories"
+    },
+    {
+      "route": "/love-stories/proposal-stories",
+      "file": "src\\app\\love-stories\\proposal-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/proposal-stories"
+    },
+    {
+      "route": "/love-stories/real-love-stories",
+      "file": "src\\app\\love-stories\\real-love-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/real-love-stories"
+    },
+    {
+      "route": "/love-stories/romantic-love-stories",
+      "file": "src\\app\\love-stories\\romantic-love-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/romantic-love-stories"
+    },
+    {
+      "route": "/love-stories/soulmate-stories",
+      "file": "src\\app\\love-stories\\soulmate-stories\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/soulmate-stories"
+    },
+    {
+      "route": "/love-stories/submit",
+      "file": "src\\app\\love-stories\\submit\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-stories/submit"
+    },
+    {
+      "route": "/love-tools/crush-compatibility-test",
+      "file": "src\\app\\love-tools\\crush-compatibility-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/crush-compatibility-test"
+    },
+    {
+      "route": "/love-tools/first-kiss-calculator",
+      "file": "src\\app\\love-tools\\first-kiss-calculator\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/first-kiss-calculator"
+    },
+    {
+      "route": "/love-tools/flirting-style-quiz",
+      "file": "src\\app\\love-tools\\flirting-style-quiz\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/flirting-style-quiz"
+    },
+    {
+      "route": "/love-tools/green-flag-test",
+      "file": "src\\app\\love-tools\\green-flag-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/green-flag-test"
+    },
+    {
+      "route": "/love-tools/love-bombing-test",
+      "file": "src\\app\\love-tools\\love-bombing-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/love-bombing-test"
+    },
+    {
+      "route": "/love-tools/love-language-quiz",
+      "file": "src\\app\\love-tools\\love-language-quiz\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/love-language-quiz"
+    },
+    {
+      "route": "/love-tools/love-percentage-calculator",
+      "file": "src\\app\\love-tools\\love-percentage-calculator\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/love-percentage-calculator"
+    },
+    {
+      "route": "/love-tools/marriage-compatibility-test",
+      "file": "src\\app\\love-tools\\marriage-compatibility-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/marriage-compatibility-test"
+    },
+    {
+      "route": "/love-tools/red-flag-test",
+      "file": "src\\app\\love-tools\\red-flag-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/red-flag-test"
+    },
+    {
+      "route": "/love-tools/relationship-compatibility-test",
+      "file": "src\\app\\love-tools\\relationship-compatibility-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/relationship-compatibility-test"
+    },
+    {
+      "route": "/love-tools/relationship-readiness-test",
+      "file": "src\\app\\love-tools\\relationship-readiness-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/relationship-readiness-test"
+    },
+    {
+      "route": "/love-tools/soulmate-calculator",
+      "file": "src\\app\\love-tools\\soulmate-calculator\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/soulmate-calculator"
+    },
+    {
+      "route": "/love-tools/soulmate-initial-predictor",
+      "file": "src\\app\\love-tools\\soulmate-initial-predictor\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/soulmate-initial-predictor"
+    },
+    {
+      "route": "/love-tools/toxic-relationship-test",
+      "file": "src\\app\\love-tools\\toxic-relationship-test\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/toxic-relationship-test"
+    },
+    {
+      "route": "/love-tools/zodiac-compatibility-calculator",
+      "file": "src\\app\\love-tools\\zodiac-compatibility-calculator\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/love-tools/zodiac-compatibility-calculator"
+    },
+    {
+      "route": "/messages/anniversary-messages",
+      "file": "src\\app\\messages\\anniversary-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/anniversary-messages"
+    },
+    {
+      "route": "/messages/apology-messages",
+      "file": "src\\app\\messages\\apology-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/apology-messages"
+    },
+    {
+      "route": "/messages/appreciation-messages",
+      "file": "src\\app\\messages\\appreciation-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/appreciation-messages"
+    },
+    {
+      "route": "/messages/birthday-messages-for-boyfriend",
+      "file": "src\\app\\messages\\birthday-messages-for-boyfriend\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/birthday-messages-for-boyfriend"
+    },
+    {
+      "route": "/messages/birthday-messages-for-girlfriend",
+      "file": "src\\app\\messages\\birthday-messages-for-girlfriend\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/birthday-messages-for-girlfriend"
+    },
+    {
+      "route": "/messages/birthday-messages-for-husband",
+      "file": "src\\app\\messages\\birthday-messages-for-husband\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/birthday-messages-for-husband"
+    },
+    {
+      "route": "/messages/birthday-messages-for-wife",
+      "file": "src\\app\\messages\\birthday-messages-for-wife\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/birthday-messages-for-wife"
+    },
+    {
+      "route": "/messages/breakup-messages",
+      "file": "src\\app\\messages\\breakup-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/breakup-messages"
+    },
+    {
+      "route": "/messages/christmas-love-messages",
+      "file": "src\\app\\messages\\christmas-love-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/christmas-love-messages"
+    },
+    {
+      "route": "/messages/congratulations-messages",
+      "file": "src\\app\\messages\\congratulations-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/congratulations-messages"
+    },
+    {
+      "route": "/messages/cute-text-messages",
+      "file": "src\\app\\messages\\cute-text-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/cute-text-messages"
+    },
+    {
+      "route": "/messages/deep-love-messages",
+      "file": "src\\app\\messages\\deep-love-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/deep-love-messages"
+    },
+    {
+      "route": "/messages/emotional-love-messages",
+      "file": "src\\app\\messages\\emotional-love-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/emotional-love-messages"
+    },
+    {
+      "route": "/messages/engagement-messages",
+      "file": "src\\app\\messages\\engagement-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/engagement-messages"
+    },
+    {
+      "route": "/messages/flirty-text-messages",
+      "file": "src\\app\\messages\\flirty-text-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/flirty-text-messages"
+    },
+    {
+      "route": "/messages/get-well-soon-love-messages",
+      "file": "src\\app\\messages\\get-well-soon-love-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/get-well-soon-love-messages"
+    },
+    {
+      "route": "/messages/good-luck-messages",
+      "file": "src\\app\\messages\\good-luck-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/good-luck-messages"
+    },
+    {
+      "route": "/messages/good-morning-messages",
+      "file": "src\\app\\messages\\good-morning-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/good-morning-messages"
+    },
+    {
+      "route": "/messages/good-night-messages",
+      "file": "src\\app\\messages\\good-night-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/good-night-messages"
+    },
+    {
+      "route": "/messages/i-love-you-messages",
+      "file": "src\\app\\messages\\i-love-you-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/i-love-you-messages"
+    },
+    {
+      "route": "/messages/long-distance-messages",
+      "file": "src\\app\\messages\\long-distance-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/long-distance-messages"
+    },
+    {
+      "route": "/messages/love-messages",
+      "file": "src\\app\\messages\\love-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/love-messages"
+    },
+    {
+      "route": "/messages/marriage-wishes",
+      "file": "src\\app\\messages\\marriage-wishes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/marriage-wishes"
+    },
+    {
+      "route": "/messages/miss-you-messages",
+      "file": "src\\app\\messages\\miss-you-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/miss-you-messages"
+    },
+    {
+      "route": "/messages/morning-texts-for-her",
+      "file": "src\\app\\messages\\morning-texts-for-her\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/morning-texts-for-her"
+    },
+    {
+      "route": "/messages/morning-texts-for-him",
+      "file": "src\\app\\messages\\morning-texts-for-him\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/morning-texts-for-him"
+    },
+    {
+      "route": "/messages/new-year-love-messages",
+      "file": "src\\app\\messages\\new-year-love-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/new-year-love-messages"
+    },
+    {
+      "route": "/messages/night-texts-for-her",
+      "file": "src\\app\\messages\\night-texts-for-her\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/night-texts-for-her"
+    },
+    {
+      "route": "/messages/night-texts-for-him",
+      "file": "src\\app\\messages\\night-texts-for-him\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/night-texts-for-him"
+    },
+    {
+      "route": "/messages/paragraphs-for-boyfriend",
+      "file": "src\\app\\messages\\paragraphs-for-boyfriend\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/paragraphs-for-boyfriend"
+    },
+    {
+      "route": "/messages/paragraphs-for-girlfriend",
+      "file": "src\\app\\messages\\paragraphs-for-girlfriend\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/paragraphs-for-girlfriend"
+    },
+    {
+      "route": "/messages/paragraphs-for-husband",
+      "file": "src\\app\\messages\\paragraphs-for-husband\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/paragraphs-for-husband"
+    },
+    {
+      "route": "/messages/paragraphs-for-wife",
+      "file": "src\\app\\messages\\paragraphs-for-wife\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/paragraphs-for-wife"
+    },
+    {
+      "route": "/messages/proposal-messages",
+      "file": "src\\app\\messages\\proposal-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/proposal-messages"
+    },
+    {
+      "route": "/messages/relationship-messages",
+      "file": "src\\app\\messages\\relationship-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/relationship-messages"
+    },
+    {
+      "route": "/messages/romantic-messages",
+      "file": "src\\app\\messages\\romantic-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/romantic-messages"
+    },
+    {
+      "route": "/messages/sorry-messages",
+      "file": "src\\app\\messages\\sorry-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/sorry-messages"
+    },
+    {
+      "route": "/messages/soulmate-messages",
+      "file": "src\\app\\messages\\soulmate-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/soulmate-messages"
+    },
+    {
+      "route": "/messages/thank-you-love-messages",
+      "file": "src\\app\\messages\\thank-you-love-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/thank-you-love-messages"
+    },
+    {
+      "route": "/messages/thinking-of-you-messages",
+      "file": "src\\app\\messages\\thinking-of-you-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/thinking-of-you-messages"
+    },
+    {
+      "route": "/messages/valentine-messages",
+      "file": "src\\app\\messages\\valentine-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/valentine-messages"
+    },
+    {
+      "route": "/messages/wedding-anniversary-messages",
+      "file": "src\\app\\messages\\wedding-anniversary-messages\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/wedding-anniversary-messages"
+    },
+    {
+      "route": "/messages/wedding-wishes",
+      "file": "src\\app\\messages\\wedding-wishes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/messages/wedding-wishes"
+    },
+    {
+      "route": "/my-proposals",
+      "file": "src\\app\\my-proposals\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/my-proposals"
+    },
+    {
+      "route": "/page.tsx",
+      "file": "src\\app\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/page.tsx"
+    },
+    {
+      "route": "/proposal-ideas/adventure-proposals",
+      "file": "src\\app\\proposal-ideas\\adventure-proposals\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/proposal-ideas/adventure-proposals"
+    },
+    {
+      "route": "/proposal-ideas/beach-proposals",
+      "file": "src\\app\\proposal-ideas\\beach-proposals\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/proposal-ideas/beach-proposals"
+    },
+    {
+      "route": "/proposal-ideas/destination-proposals",
+      "file": "src\\app\\proposal-ideas\\destination-proposals\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/proposal-ideas/destination-proposals"
+    },
+    {
+      "route": "/proposal-ideas/romantic-proposals",
+      "file": "src\\app\\proposal-ideas\\romantic-proposals\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/proposal-ideas/romantic-proposals"
+    },
+    {
+      "route": "/proposal-ideas/surprise-proposals",
+      "file": "src\\app\\proposal-ideas\\surprise-proposals\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/proposal-ideas/surprise-proposals"
+    },
+    {
+      "route": "/quotes/anniversary-quotes",
+      "file": "src\\app\\quotes\\anniversary-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/anniversary-quotes"
+    },
+    {
+      "route": "/quotes/cute-love-quotes",
+      "file": "src\\app\\quotes\\cute-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/cute-love-quotes"
+    },
+    {
+      "route": "/quotes/deep-love-quotes",
+      "file": "src\\app\\quotes\\deep-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/deep-love-quotes"
+    },
+    {
+      "route": "/quotes/friendship-love-quotes",
+      "file": "src\\app\\quotes\\friendship-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/friendship-love-quotes"
+    },
+    {
+      "route": "/quotes/funny-anniversary-quotes",
+      "file": "src\\app\\quotes\\funny-anniversary-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/funny-anniversary-quotes"
+    },
+    {
+      "route": "/quotes/good-morning-love-quotes",
+      "file": "src\\app\\quotes\\good-morning-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/good-morning-love-quotes"
+    },
+    {
+      "route": "/quotes/heart-touching-love-quotes",
+      "file": "src\\app\\quotes\\heart-touching-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/heart-touching-love-quotes"
+    },
+    {
+      "route": "/quotes/i-love-you-quotes",
+      "file": "src\\app\\quotes\\i-love-you-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/i-love-you-quotes"
+    },
+    {
+      "route": "/quotes/instagram-anniversary-captions",
+      "file": "src\\app\\quotes\\instagram-anniversary-captions\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/instagram-anniversary-captions"
+    },
+    {
+      "route": "/quotes/instagram-captions",
+      "file": "src\\app\\quotes\\instagram-captions\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/instagram-captions"
+    },
+    {
+      "route": "/quotes/long-distance-love-quotes",
+      "file": "src\\app\\quotes\\long-distance-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/long-distance-love-quotes"
+    },
+    {
+      "route": "/quotes/love-proposal-quotes",
+      "file": "src\\app\\quotes\\love-proposal-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/love-proposal-quotes"
+    },
+    {
+      "route": "/quotes/marriage-quotes",
+      "file": "src\\app\\quotes\\marriage-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/marriage-quotes"
+    },
+    {
+      "route": "/quotes/missing-you-quotes",
+      "file": "src\\app\\quotes\\missing-you-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/missing-you-quotes"
+    },
+    {
+      "route": "/quotes/quotes-for-husband",
+      "file": "src\\app\\quotes\\quotes-for-husband\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/quotes-for-husband"
+    },
+    {
+      "route": "/quotes/quotes-for-wife",
+      "file": "src\\app\\quotes\\quotes-for-wife\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/quotes-for-wife"
+    },
+    {
+      "route": "/quotes/relationship-quotes",
+      "file": "src\\app\\quotes\\relationship-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/relationship-quotes"
+    },
+    {
+      "route": "/quotes/romantic-love-quotes",
+      "file": "src\\app\\quotes\\romantic-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/romantic-love-quotes"
+    },
+    {
+      "route": "/quotes/sad-love-quotes",
+      "file": "src\\app\\quotes\\sad-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/sad-love-quotes"
+    },
+    {
+      "route": "/quotes/short-anniversary-captions",
+      "file": "src\\app\\quotes\\short-anniversary-captions\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/short-anniversary-captions"
+    },
+    {
+      "route": "/quotes/short-love-quotes",
+      "file": "src\\app\\quotes\\short-love-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/short-love-quotes"
+    },
+    {
+      "route": "/quotes/soulmate-quotes",
+      "file": "src\\app\\quotes\\soulmate-quotes\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/quotes/soulmate-quotes"
+    },
+    {
+      "route": "/register",
+      "file": "src\\app\\register\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/register"
+    },
+    {
+      "route": "/relationship-advice",
+      "file": "src\\app\\relationship-advice\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/relationship-advice"
+    },
+    {
+      "route": "/would-you-rather-couples",
+      "file": "src\\app\\would-you-rather-couples\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/would-you-rather-couples"
+    },
+    {
+      "route": "/would-you-rather-couples-deep",
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/would-you-rather-couples-deep"
+    },
+    {
+      "route": "/would-you-rather-couples-funny",
+      "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/would-you-rather-couples-funny"
+    },
+    {
+      "route": "/would-you-rather-couples-long-distance",
+      "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/would-you-rather-couples-long-distance"
+    },
+    {
+      "route": "/would-you-rather-couples-married",
+      "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/would-you-rather-couples-married"
+    },
+    {
+      "route": "/would-you-rather-couples-romantic",
+      "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/would-you-rather-couples-romantic"
+    },
+    {
+      "route": "/would-you-rather-couples-spicy",
+      "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/would-you-rather-couples-spicy"
+    },
+    {
+      "route": "/would-you-rather-new-couples",
+      "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+      "inheritedCanonical": "https://myloveverse.com",
+      "expectedCanonical": "https://myloveverse.com/would-you-rather-new-couples"
+    }
+  ],
+  "pagesWithHomepageCanonical": [],
+  "pagesWithWrongCanonical": [],
+  "pagesWithRedirectCanonical": [
+    {
+      "route": "/gifts",
+      "file": "src\\app\\gifts\\page.tsx",
+      "canonical": "https://myloveverse.com/gifts",
+      "redirectTarget": "/gifts"
+    },
+    {
+      "route": "/love-letters/proposal-love-letters",
+      "file": "src\\app\\love-letters\\proposal-love-letters\\page.tsx",
+      "canonical": "https://myloveverse.com/love-letters/proposal-love-letters",
+      "redirectTarget": "/love-letters/proposal-love-letters"
+    },
+    {
+      "route": "/travel/romantic-destinations",
+      "file": "src\\app\\travel\\romantic-destinations\\page.tsx",
+      "canonical": "https://myloveverse.com/travel/romantic-destinations",
+      "redirectTarget": "/travel/romantic-destinations"
+    }
+  ],
+  "pagesWithMismatchedOG": [],
+  "pagesWithMismatchedJSONLD": [],
+  "sitemapCanonicalMismatches": [],
+  "travelMigrationIssues": [],
+  "summary": {
+    "totalPages": 294,
+    "pagesWithoutCanonical": 126,
+    "pagesWithHomepageCanonical": 0,
+    "pagesWithWrongCanonical": 0,
+    "pagesWithRedirectCanonical": 3,
+    "pagesWithMismatchedOG": 0,
+    "pagesWithMismatchedJSONLD": 0,
+    "sitemapCanonicalMismatches": 0,
+    "travelMigrationIssues": 0,
+    "totalIssues": 129
+  }
+}

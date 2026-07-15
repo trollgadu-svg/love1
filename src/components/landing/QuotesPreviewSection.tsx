@@ -14,7 +14,7 @@ const featuredQuotes = [
   {
     
     title: "Heart Touching Quotes",
-    href: "/quotes/heart-touching-love-quotes/1",
+    href: "/quotes/heart-touching-love-quotes",
     image:
       "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1400&auto=format&fit=crop",
     quote:
@@ -25,7 +25,7 @@ const featuredQuotes = [
 
   {
     title: "Good Morning Quotes",
-    href: "/quotes/good-morning-love-quotes/1",
+    href: "/quotes/good-morning-love-quotes",
     image:
       "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1400&auto=format&fit=crop",
     quote:
@@ -36,7 +36,7 @@ const featuredQuotes = [
 
   {
     title: "Long Distance Quotes",
-    href: "/quotes/long-distance-love-quotes/1",
+    href: "/quotes/long-distance-love-quotes",
     image:
       "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1400&auto=format&fit=crop",
     quote:
@@ -49,37 +49,37 @@ const featuredQuotes = [
 const quoteCategories = [
 {
 title: "Friendship",
-href: "/quotes/friendship-love-quotes/1",
+href: "/quotes/friendship-love-quotes",
 icon: Heart,
 count: "1200+ Quotes",
 },
 {
 title: "Proposal",
-href: "/quotes/love-proposal-quotes/1",
+href: "/quotes/love-proposal-quotes",
 icon: Gift,
 count: "500+ Quotes",
 },
 {
 title: "Long Distance",
-href: "/quotes/long-distance-love-quotes/1",
+href: "/quotes/long-distance-love-quotes",
 icon: Plane,
 count: "800+ Quotes",
 },
 {
 title: "Morning Romance",
-href: "/quotes/good-morning-love-quotes/1",
+href: "/quotes/good-morning-love-quotes",
 icon: Sunrise,
 count: "600+ Quotes",
 },
 {
 title: "Cute Love",
-href: "/quotes/cute-love-quotes/1",
+href: "/quotes/cute-love-quotes",
 icon: Gift,
 count: "500+ Quotes",
 },
 {
 title: "Marriage Anniversary",
-href: "/quotes/anniversary-quotes/1",
+href: "/quotes/anniversary-quotes",
 icon: MessageCircleHeart,
 count: "700+ Quotes",
 },

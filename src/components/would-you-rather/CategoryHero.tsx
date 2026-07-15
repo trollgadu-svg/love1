@@ -49,12 +49,12 @@ export default function CategoryHero({
         ))}
       </div>
 
-      <div className="relative z-10 max-w-4xl mx-auto px-4 pt-16 pb-20 text-center">
+      <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 pt-16 pb-20 text-center">
         {/* Emoji */}
-        <div className="text-6xl mb-6">{emoji}</div>
+        <div className="text-5xl sm:text-6xl mb-6">{emoji}</div>
 
         {/* Title */}
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.1] mb-4 text-white">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.05] mb-4 text-white">
           {title}
         </h1>
 
@@ -62,12 +62,12 @@ export default function CategoryHero({
         <div className="w-24 h-1 bg-gradient-to-r rounded-full mx-auto mb-6" style={{ background: `linear-gradient(to right, #D4AF37, #FBBF24, #D4AF37)` }} />
 
         {/* Subtitle */}
-        <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto mb-8 leading-relaxed">
+        <p className="text-base sm:text-lg md:text-xl text-white/70 max-w-3xl mx-auto mb-8 leading-relaxed">
           {subtitle}
         </p>
 
         {/* Stats */}
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white/60 text-sm font-medium mb-10 backdrop-blur-xl">
+        <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-white/70 text-sm font-medium mb-10 backdrop-blur-xl">
           <Sparkles className="w-4 h-4 text-[#D4AF37]" />
           <span>{questionCount.toLocaleString()} Questions</span>
           <span className="text-white/20">•</span>
@@ -76,11 +76,11 @@ export default function CategoryHero({
         </div>
 
         {/* Features */}
-        <div className="flex flex-wrap justify-center gap-3 mb-12">
+        <div className="flex flex-wrap justify-center gap-3 mb-10 sm:mb-12">
           {features.map((feature) => (
             <div
               key={feature}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/60 text-sm"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/70 text-sm"
             >
               <ArrowRight className="w-3 h-3 text-[#D4AF37]" />
               {feature}
@@ -89,29 +89,29 @@ export default function CategoryHero({
         </div>
 
         {/* Table of Contents */}
-        <div className="max-w-lg mx-auto bg-white/[0.03] border border-white/[0.08] rounded-2xl p-6 backdrop-blur-xl">
-          <div className="flex items-center gap-2 mb-4">
+        <div className="max-w-2xl mx-auto bg-white/[0.03] border border-white/[0.08] rounded-2xl p-5 sm:p-6 backdrop-blur-xl">
+          <div className="flex items-center justify-center gap-2 mb-4">
             <Heart className="w-4 h-4 text-[#D4AF37]" />
-            <span className="text-white/40 text-sm font-semibold uppercase tracking-wider">On This Page</span>
+            <span className="text-white/50 text-sm font-semibold uppercase tracking-wider">On This Page</span>
           </div>
-          <div className="space-y-2 text-sm">
-            <a href="#questions" className="flex items-center gap-2 text-white/60 hover:text-white transition-colors">
+          <div className="grid gap-2 text-sm text-center sm:text-left">
+            <a href="#questions" className="flex items-center justify-center sm:justify-start gap-2 text-white/70 hover:text-white transition-colors rounded-xl bg-white/[0.02] px-3 py-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37]" />
               All {title.split(" ").slice(0, 2).join(" ")} Questions
             </a>
-            <a href="#benefits" className="flex items-center gap-2 text-white/60 hover:text-white transition-colors">
+            <a href="#benefits" className="flex items-center justify-center sm:justify-start gap-2 text-white/70 hover:text-white transition-colors rounded-xl bg-white/[0.02] px-3 py-2">
               <span className="w-1.5 h-1.5 rounded-full bg-pink-400" />
               Why These Questions Matter
             </a>
-            <a href="#tips" className="flex items-center gap-2 text-white/60 hover:text-white transition-colors">
+            <a href="#tips" className="flex items-center justify-center sm:justify-start gap-2 text-white/70 hover:text-white transition-colors rounded-xl bg-white/[0.02] px-3 py-2">
               <span className="w-1.5 h-1.5 rounded-full bg-purple-400" />
               Tips for Best Experience
             </a>
-            <a href="#related" className="flex items-center gap-2 text-white/60 hover:text-white transition-colors">
+            <a href="#related" className="flex items-center justify-center sm:justify-start gap-2 text-white/70 hover:text-white transition-colors rounded-xl bg-white/[0.02] px-3 py-2">
               <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
               More Love Games
             </a>
-            <a href="#faq" className="flex items-center gap-2 text-white/60 hover:text-white transition-colors">
+            <a href="#faq" className="flex items-center justify-center sm:justify-start gap-2 text-white/70 hover:text-white transition-colors rounded-xl bg-white/[0.02] px-3 py-2">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
               Frequently Asked Questions
             </a>

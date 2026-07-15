@@ -66,6 +66,9 @@ export const metadata: Metadata = {
     description: "Discover cosmic connections with free compatibility calculators including Zodiac and Soulmate Calculator.",
     images: ["https://myloveverse.com/og/love-tools.jpg"],
   },
+  alternates: {
+    canonical: "https://myloveverse.com/love-tools/categories/compatibility-calculators",
+  },
 };
 
 export default function CompatibilityCalculatorsPage() {

@@ -12,6 +12,9 @@ export const metadata: Metadata = {
     description: "Create beautiful, cinematic love pages and share your romantic journey with LoveVerse.",
     type: "website",
   },
+  alternates: {
+    canonical: "https://myloveverse.com/share-your-story",
+  },
 };
 
 export default function Page() {

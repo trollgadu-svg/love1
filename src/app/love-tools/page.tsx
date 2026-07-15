@@ -72,6 +72,9 @@ export const metadata: Metadata = {
     description: "Explore 15+ free relationship tests, compatibility calculators, love quizzes, and fun games for couples. Discover your love language, attachment style, and more.",
     images: [{ url: "https://myloveverse.com/love-tools", width: 1200, height: 630 }],
   },
+  alternates: {
+    canonical: "https://myloveverse.com/love-tools",
+  },
 };
 
 export default function LoveToolsPage() {
@@ -548,7 +551,7 @@ export default function LoveToolsPage() {
           </blockquote>
           <div className="mt-6 md:mt-10">
             <Link
-              href="/quotes/romantic-love-quotes/1"
+              href="/quotes/romantic-love-quotes"
               className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-amber-500/5 px-5 py-2.5 md:px-7 md:py-3 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] text-amber-400 hover:bg-amber-500/10 transition-all duration-300"
             >
               <Quote className="w-3 h-3" strokeWidth={2} />

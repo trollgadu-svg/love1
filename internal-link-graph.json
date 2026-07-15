@@ -1,0 +1,5590 @@
+{
+  "/about": {
+    "incomingCount": 5,
+    "outgoingCount": 3,
+    "incomingSources": [
+      "/authors/loveverse-editorial-team",
+      "/contact",
+      "/faq",
+      "/sitemap",
+      "src/components/landing/Footer.tsx"
+    ],
+    "outgoingTargets": [
+      "/proposal-ideas/page/1",
+      "/love-stories",
+      "/company"
+    ]
+  },
+  "/attachment-style-test": {
+    "incomingCount": 15,
+    "outgoingCount": 19,
+    "incomingSources": [
+      "/attachment-style/anxious",
+      "/attachment-style/avoidant",
+      "/attachment-style/fearful-avoidant",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/relationship-advice",
+      "/would-you-rather-couples",
+      "src/modules/home/components/RelationshipHub/RelationshipHero.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-tools",
+      "/relationship-advice",
+      "/love-tools/green-flag-test",
+      "/love-tools/red-flag-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/toxic-relationship-test",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/love-bombing-test",
+      "/love-tools/relationship-readiness-test",
+      "/attachment-style/secure",
+      "/attachment-style/anxious",
+      "/attachment-style/avoidant",
+      "/attachment-style/fearful-avoidant",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/love-percentage-calculator",
+      "/relationship-advice/[category]/[slug]"
+    ]
+  },
+  "/attachment-style/anxious": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/attachment-style-test"
+    ],
+    "outgoingTargets": [
+      "/attachment-style-test",
+      "/love-tools"
+    ]
+  },
+  "/attachment-style/avoidant": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/attachment-style-test"
+    ],
+    "outgoingTargets": [
+      "/attachment-style-test",
+      "/love-tools"
+    ]
+  },
+  "/attachment-style/fearful-avoidant": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/attachment-style-test"
+    ],
+    "outgoingTargets": [
+      "/attachment-style-test",
+      "/love-tools"
+    ]
+  },
+  "/attachment-style/secure": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/attachment-style-test"
+    ],
+    "outgoingTargets": [
+      "/love-tools",
+      "/love-tools/relationship-compatibility-test"
+    ]
+  },
+  "/authors/loveverse-editorial-team": {
+    "incomingCount": 4,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/proposal-ideas/[slug]",
+      "src/components/editorial/AuthorSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/contact",
+      "/about",
+      "/proposal-ideas",
+      "/quotes/love-proposal-quotes",
+      "/love-stories",
+      "/relationship-advice",
+      "/love-games/love-calculator",
+      "/date-ideas"
+    ]
+  },
+  "/company": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/about"
+    ],
+    "outgoingTargets": []
+  },
+  "/compare/goa-vs-maldives": {
+    "incomingCount": 9,
+    "outgoingCount": 19,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/gifts/gifts-for-boyfriend",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel"
+    ],
+    "outgoingTargets": [
+      "/travel/romantic-destinations",
+      "/travel/honeymoon-destinations",
+      "/proposal-ideas",
+      "/love-letter-generator",
+      "/travel",
+      "/love-stories",
+      "/share-your-story",
+      "/travel/proposal-destinations",
+      "/compare/paris-vs-santorini",
+      "/compare/maldives-vs-bali",
+      "/compare/kashmir-vs-manali",
+      "/compare/goa-vs-maldives",
+      "/date-ideas",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/quotes",
+      "/gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/travel/honeymoon-destinations/[slug]"
+    ]
+  },
+  "/compare/kashmir-vs-manali": {
+    "incomingCount": 9,
+    "outgoingCount": 19,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/gifts/gifts-for-boyfriend",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel"
+    ],
+    "outgoingTargets": [
+      "/travel/romantic-destinations",
+      "/travel/honeymoon-destinations",
+      "/proposal-ideas",
+      "/love-letter-generator",
+      "/travel",
+      "/love-stories",
+      "/share-your-story",
+      "/travel/proposal-destinations",
+      "/compare/paris-vs-santorini",
+      "/compare/maldives-vs-bali",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/date-ideas",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/quotes",
+      "/gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/travel/honeymoon-destinations/[slug]"
+    ]
+  },
+  "/compare/maldives-vs-bali": {
+    "incomingCount": 8,
+    "outgoingCount": 19,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel"
+    ],
+    "outgoingTargets": [
+      "/travel/romantic-destinations",
+      "/travel/honeymoon-destinations",
+      "/proposal-ideas",
+      "/love-letter-generator",
+      "/travel",
+      "/love-stories",
+      "/share-your-story",
+      "/travel/proposal-destinations",
+      "/compare/paris-vs-santorini",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/date-ideas",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/quotes",
+      "/gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/travel/honeymoon-destinations/[slug]"
+    ]
+  },
+  "/compare/paris-vs-santorini": {
+    "incomingCount": 9,
+    "outgoingCount": 19,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/gifts/gifts-for-boyfriend",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel"
+    ],
+    "outgoingTargets": [
+      "/travel/romantic-destinations",
+      "/travel/honeymoon-destinations",
+      "/proposal-ideas",
+      "/love-letter-generator",
+      "/travel",
+      "/love-stories",
+      "/share-your-story",
+      "/travel/proposal-destinations",
+      "/compare/maldives-vs-bali",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/quotes",
+      "/gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/travel/honeymoon-destinations/[slug]"
+    ]
+  },
+  "/contact": {
+    "incomingCount": 10,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/authors/loveverse-editorial-team",
+      "/disclaimer",
+      "/faq",
+      "/privacy-policy",
+      "/sitemap",
+      "/terms-and-conditions",
+      "src/components/home/MarketingMode.tsx",
+      "src/components/landing/contact-us-surprise.tsx",
+      "src/components/landing/Footer.tsx",
+      "src/components/landing/LoveVerseIntroPage.tsx"
+    ],
+    "outgoingTargets": [
+      "/faq",
+      "/about"
+    ]
+  },
+  "/contact-us-surprise": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "src/components/landing/FinalCTASection.tsx",
+      "src/components/landing/Hero.tsx",
+      "src/components/landing/SurpriseMomentsSection.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/couple-adventures": {
+    "incomingCount": 5,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "src/modules/couple-adventures/daily-challenge/components/premium/RelatedAdventures.tsx",
+      "src/modules/couple-adventures/date-roulette/page.tsx",
+      "src/modules/couple-adventures/midnight-questions/MidnightQuestionsExperience.tsx",
+      "src/modules/couple-adventures/placeholders/ComingSoonPlaceholder.tsx",
+      "src/modules/couple-adventures/secret-mission/SecretMissionExperience.tsx"
+    ],
+    "outgoingTargets": [
+      "/couple-adventures/couple-dice",
+      "/couple-adventures/daily-challenge",
+      "/couple-adventures/date-roulette",
+      "/couple-adventures/future-together",
+      "/couple-adventures/lucky-wheel",
+      "/couple-adventures/memory-quest",
+      "/couple-adventures/midnight-questions",
+      "/couple-adventures/secret-mission"
+    ]
+  },
+  "/couple-adventures/couple-dice": {
+    "incomingCount": 1,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/couple-adventures"
+    ],
+    "outgoingTargets": [
+      "/couple-adventures/daily-challenge",
+      "/couple-adventures/date-roulette",
+      "/couple-adventures/future-together",
+      "/couple-adventures/lucky-wheel",
+      "/couple-adventures/memory-quest",
+      "/couple-adventures/midnight-questions",
+      "/couple-adventures/secret-mission"
+    ]
+  },
+  "/couple-adventures/daily-challenge": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/couple-adventures/couple-dice",
+      "/couple-adventures",
+      "src/modules/couple-adventures/home/CoupleAdventuresHome.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/couple-adventures/date-roulette": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/couple-adventures/couple-dice",
+      "/couple-adventures",
+      "src/modules/couple-adventures/home/CoupleAdventuresHome.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/couple-adventures/future-together": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/couple-adventures/couple-dice",
+      "/couple-adventures"
+    ],
+    "outgoingTargets": []
+  },
+  "/couple-adventures/lucky-wheel": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/couple-adventures/couple-dice",
+      "/couple-adventures"
+    ],
+    "outgoingTargets": []
+  },
+  "/couple-adventures/memory-quest": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/couple-adventures/couple-dice",
+      "/couple-adventures"
+    ],
+    "outgoingTargets": []
+  },
+  "/couple-adventures/midnight-questions": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/couple-adventures/couple-dice",
+      "/couple-adventures"
+    ],
+    "outgoingTargets": []
+  },
+  "/couple-adventures/secret-mission": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/couple-adventures/couple-dice",
+      "/couple-adventures",
+      "src/modules/couple-adventures/home/CoupleAdventuresHome.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/date-ideas": {
+    "incomingCount": 34,
+    "outgoingCount": 26,
+    "incomingSources": [
+      "/authors/loveverse-editorial-team",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas/[slug]",
+      "/gifts/anniversary-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/under-500",
+      "/love-games/couple-quiz",
+      "/love-games",
+      "/love-letter-generator",
+      "/love-letters",
+      "/love-tools/categories/relationship-health",
+      "/love-tools",
+      "/love-tools/red-flag-test",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/messages/anniversary-messages/[page]",
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/new-year-love-messages/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/proposal-ideas/[slug]",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "/would-you-rather-couples",
+      "src/components/dateIdeas/DateIdeasLocationPage.tsx",
+      "src/components/dateIdeas/RomanticCTA.tsx",
+      "src/components/landing/DateIdeasShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-stories",
+      "/date-ideas/[slug]",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/marriage-compatibility-test",
+      "/love-letter-generator",
+      "/quotes",
+      "/travel/romantic-destinations",
+      "/gifts/luxury-romantic-gifts",
+      "/travel",
+      "/love-letters",
+      "/quotes/missing-you-quotes",
+      "/love-tools",
+      "/proposal-ideas",
+      "/gifts",
+      "/date-ideas/mumbai",
+      "/date-ideas/bangalore",
+      "/date-ideas/hyderabad",
+      "/date-ideas/delhi",
+      "/date-ideas/paris",
+      "/date-ideas/bali",
+      "/date-ideas/santorini",
+      "/date-ideas/goa",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/red-flag-test",
+      "/love-tools/green-flag-test",
+      "/love-tools/flirting-style-quiz"
+    ]
+  },
+  "/date-ideas/[slug]": {
+    "incomingCount": 18,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/messages/christmas-love-messages/[page]",
+      "/messages/flirty-text-messages/[page]",
+      "/messages/long-distance-messages/[page]",
+      "/messages/miss-you-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/thinking-of-you-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/messages/wedding-anniversary-messages/[page]",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "src/components/landing/DateIdeasShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/authors/loveverse-editorial-team",
+      "/date-ideas"
+    ]
+  },
+  "/date-ideas/bali": {
+    "incomingCount": 8,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi",
+      "/date-ideas/goa",
+      "/date-ideas/hyderabad",
+      "/date-ideas/mumbai",
+      "/date-ideas",
+      "/date-ideas/paris",
+      "/date-ideas/santorini"
+    ],
+    "outgoingTargets": [
+      "/date-ideas/santorini",
+      "/date-ideas/paris",
+      "/date-ideas/goa",
+      "/date-ideas/mumbai",
+      "/date-ideas/hyderabad",
+      "/date-ideas/bangalore"
+    ]
+  },
+  "/date-ideas/bangalore": {
+    "incomingCount": 8,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/date-ideas/bali",
+      "/date-ideas/delhi",
+      "/date-ideas/goa",
+      "/date-ideas/hyderabad",
+      "/date-ideas/mumbai",
+      "/date-ideas",
+      "/date-ideas/paris",
+      "/date-ideas/santorini"
+    ],
+    "outgoingTargets": [
+      "/date-ideas/mumbai",
+      "/date-ideas/hyderabad",
+      "/date-ideas/delhi",
+      "/date-ideas/goa",
+      "/date-ideas/paris",
+      "/date-ideas/bali"
+    ]
+  },
+  "/date-ideas/delhi": {
+    "incomingCount": 7,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/date-ideas/bangalore",
+      "/date-ideas/goa",
+      "/date-ideas/hyderabad",
+      "/date-ideas/mumbai",
+      "/date-ideas",
+      "/date-ideas/paris",
+      "/date-ideas/santorini"
+    ],
+    "outgoingTargets": [
+      "/date-ideas/mumbai",
+      "/date-ideas/bangalore",
+      "/date-ideas/hyderabad",
+      "/date-ideas/goa",
+      "/date-ideas/paris",
+      "/date-ideas/bali"
+    ]
+  },
+  "/date-ideas/goa": {
+    "incomingCount": 8,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/date-ideas/bali",
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi",
+      "/date-ideas/hyderabad",
+      "/date-ideas/mumbai",
+      "/date-ideas",
+      "/date-ideas/paris",
+      "/date-ideas/santorini"
+    ],
+    "outgoingTargets": [
+      "/date-ideas/mumbai",
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi",
+      "/date-ideas/bali",
+      "/date-ideas/paris",
+      "/date-ideas/hyderabad"
+    ]
+  },
+  "/date-ideas/hyderabad": {
+    "incomingCount": 6,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/date-ideas/bali",
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi",
+      "/date-ideas/goa",
+      "/date-ideas/mumbai",
+      "/date-ideas"
+    ],
+    "outgoingTargets": [
+      "/date-ideas/mumbai",
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi",
+      "/date-ideas/goa",
+      "/date-ideas/paris",
+      "/date-ideas/bali"
+    ]
+  },
+  "/date-ideas/mumbai": {
+    "incomingCount": 8,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/date-ideas/bali",
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi",
+      "/date-ideas/goa",
+      "/date-ideas/hyderabad",
+      "/date-ideas",
+      "/date-ideas/paris",
+      "/date-ideas/santorini"
+    ],
+    "outgoingTargets": [
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi",
+      "/date-ideas/goa",
+      "/date-ideas/hyderabad",
+      "/date-ideas/paris",
+      "/date-ideas/bali"
+    ]
+  },
+  "/date-ideas/paris": {
+    "incomingCount": 8,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/date-ideas/bali",
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi",
+      "/date-ideas/goa",
+      "/date-ideas/hyderabad",
+      "/date-ideas/mumbai",
+      "/date-ideas",
+      "/date-ideas/santorini"
+    ],
+    "outgoingTargets": [
+      "/date-ideas/bali",
+      "/date-ideas/santorini",
+      "/date-ideas/mumbai",
+      "/date-ideas/goa",
+      "/date-ideas/bangalore",
+      "/date-ideas/delhi"
+    ]
+  },
+  "/date-ideas/santorini": {
+    "incomingCount": 3,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/date-ideas/bali",
+      "/date-ideas",
+      "/date-ideas/paris"
+    ],
+    "outgoingTargets": [
+      "/date-ideas/bali",
+      "/date-ideas/paris",
+      "/date-ideas/goa",
+      "/date-ideas/mumbai",
+      "/date-ideas/delhi",
+      "/date-ideas/bangalore"
+    ]
+  },
+  "/disclaimer": {
+    "incomingCount": 3,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/sitemap",
+      "src/components/landing/contact-us-surprise.tsx",
+      "src/components/landing/Footer.tsx"
+    ],
+    "outgoingTargets": [
+      "/contact",
+      "/privacy-policy"
+    ]
+  },
+  "/faq": {
+    "incomingCount": 5,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/contact",
+      "/sitemap",
+      "src/components/gifts/FAQAccordion.tsx",
+      "src/components/landing/contact-us-surprise.tsx",
+      "src/components/landing/Footer.tsx"
+    ],
+    "outgoingTargets": [
+      "/contact",
+      "/about"
+    ]
+  },
+  "/gifts": {
+    "incomingCount": 35,
+    "outgoingCount": 26,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-husband",
+      "/gifts/gifts-for-wife",
+      "/gifts/long-distance-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/soulmate-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000",
+      "/love-games",
+      "/love-tools",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/messages/anniversary-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": [
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts",
+      "/proposal-ideas",
+      "/love-stories",
+      "/travel",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/anniversary-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/valentines-day-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/wedding-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband",
+      "/gifts/under-500",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/under-5000",
+      "/gifts/under-10000",
+      "/gifts/romantic-surprise-box-ideas"
+    ]
+  },
+  "/gifts/anniversary-gifts": {
+    "incomingCount": 19,
+    "outgoingCount": 17,
+    "incomingSources": [
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-wife",
+      "/gifts/long-distance-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000",
+      "/messages/anniversary-messages/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages/wedding-anniversary-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/love-stories/[slug]",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband",
+      "/love-stories",
+      "/travel/romantic-destinations",
+      "/gifts/proposal-gifts",
+      "/date-ideas",
+      "/travel/best-romantic-destinations",
+      "/gifts",
+      "/gifts/under-500",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+    ]
+  },
+  "/gifts/apology-gifts": {
+    "incomingCount": 4,
+    "outgoingCount": 16,
+    "incomingSources": [
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/under-500",
+      "/gifts/under-1000",
+      "/gifts/under-2000"
+    ]
+  },
+  "/gifts/birthday-gifts": {
+    "incomingCount": 4,
+    "outgoingCount": 22,
+    "incomingSources": [
+      "/gifts/apology-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/under-500",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/under-5000",
+      "/gifts/under-10000",
+      "/gifts/anniversary-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband",
+      "/gifts/experience-gifts-for-couples"
+    ]
+  },
+  "/gifts/christmas-gifts": {
+    "incomingCount": 5,
+    "outgoingCount": 21,
+    "incomingSources": [
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/messages/christmas-love-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/under-500",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/under-5000",
+      "/gifts/under-10000",
+      "/gifts/birthday-gifts",
+      "/gifts/anniversary-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/personalized-romantic-gifts"
+    ]
+  },
+  "/gifts/experience-gifts-for-couples": {
+    "incomingCount": 14,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-wife",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/wedding-gifts"
+    ],
+    "outgoingTargets": [
+      "/gifts/luxury-romantic-gifts",
+      "/travel/best-proposal-destinations",
+      "/gifts",
+      "/date-ideas",
+      "/travel/best-romantic-destinations",
+      "/travel/best-honeymoon-destinations",
+      "/travel/romantic-destinations",
+      "/travel",
+      "/gifts/proposal-gifts",
+      "/gifts/anniversary-gifts",
+      "/gifts/personalized-romantic-gifts"
+    ]
+  },
+  "/gifts/gifts-for-boyfriend": {
+    "incomingCount": 18,
+    "outgoingCount": 15,
+    "incomingSources": [
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "src/components/landing/GiftIdeasShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/gifts/anniversary-gifts",
+      "/date-ideas",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/personalized-romantic-gifts",
+      "/compare/goa-vs-maldives",
+      "/gifts",
+      "/gifts/valentines-day-gifts",
+      "/proposal-ideas",
+      "/love-stories",
+      "/gifts/under-500",
+      "/gifts/under-2000",
+      "/gifts/under-5000",
+      "/compare/paris-vs-santorini",
+      "/compare/kashmir-vs-manali"
+    ]
+  },
+  "/gifts/gifts-for-girlfriend": {
+    "incomingCount": 21,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-wife",
+      "/gifts/long-distance-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/soulmate-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "src/components/landing/GiftIdeasShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/anniversary-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/wedding-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-5000",
+      "/gifts/under-10000",
+      "/travel/romantic-destinations"
+    ]
+  },
+  "/gifts/gifts-for-husband": {
+    "incomingCount": 12,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/valentines-day-gifts",
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/paragraphs-for-husband/[page]"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/wedding-gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/luxury-romantic-gifts"
+    ]
+  },
+  "/gifts/gifts-for-wife": {
+    "incomingCount": 14,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/long-distance-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/soulmate-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/paragraphs-for-wife/[page]"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/anniversary-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/personalized-romantic-gifts"
+    ]
+  },
+  "/gifts/long-distance-gifts": {
+    "incomingCount": 4,
+    "outgoingCount": 22,
+    "incomingSources": [
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/under-500",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/under-5000",
+      "/gifts/under-10000",
+      "/gifts/birthday-gifts",
+      "/gifts/anniversary-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband"
+    ]
+  },
+  "/gifts/luxury-romantic-gifts": {
+    "incomingCount": 33,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-husband",
+      "/gifts/gifts-for-wife",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/soulmate-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "src/components/landing/GiftIdeasShowcase.tsx",
+      "src/components/proposal/ProposalIdeasPage.tsx"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/travel/romantic-destinations",
+      "/gifts/proposal-gifts",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband",
+      "/gifts/anniversary-gifts",
+      "/proposal-ideas",
+      "/travel/romantic-destinations/[slug]"
+    ]
+  },
+  "/gifts/personalized-romantic-gifts": {
+    "incomingCount": 19,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-wife",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/soulmate-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-500",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/love-tools",
+      "src/components/proposal/ProposalIdeasPage.tsx"
+    ],
+    "outgoingTargets": [
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/luxury-romantic-gifts",
+      "/proposal-ideas",
+      "/gifts/anniversary-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband",
+      "/gifts/experience-gifts-for-couples"
+    ]
+  },
+  "/gifts/proposal-gifts": {
+    "incomingCount": 21,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-husband",
+      "/gifts/long-distance-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/soulmate-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "/proposal-ideas/[slug]",
+      "src/components/proposal/ProposalIdeasPage.tsx"
+    ],
+    "outgoingTargets": [
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend",
+      "/love-stories/proposal-stories",
+      "/proposal-ideas",
+      "/gifts/personalized-romantic-gifts",
+      "/travel/romantic-destinations",
+      "/travel/proposal-destinations",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/experience-gifts-for-couples"
+    ]
+  },
+  "/gifts/romantic-surprise-box-ideas": {
+    "incomingCount": 7,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/gifts/birthday-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-husband",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/under-500",
+      "/gifts/valentines-day-gifts"
+    ],
+    "outgoingTargets": [
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-wife",
+      "/gifts/soulmate-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/anniversary-gifts",
+      "/travel",
+      "/gifts"
+    ]
+  },
+  "/gifts/soulmate-gifts": {
+    "incomingCount": 15,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-husband",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000",
+      "/gifts/valentines-day-gifts",
+      "/gifts/wedding-gifts",
+      "src/components/proposal/ProposalIdeasPage.tsx"
+    ],
+    "outgoingTargets": [
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-wife",
+      "/gifts/gifts-for-husband",
+      "/gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/proposal-gifts"
+    ]
+  },
+  "/gifts/under-1000": {
+    "incomingCount": 10,
+    "outgoingCount": 13,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/under-500"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/under-1000",
+      "/gifts/anniversary-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/under-2000",
+      "/gifts/under-5000"
+    ]
+  },
+  "/gifts/under-10000": {
+    "incomingCount": 9,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-5000"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/anniversary-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/proposal-gifts",
+      "/gifts/wedding-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/soulmate-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/under-10000",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/under-5000"
+    ]
+  },
+  "/gifts/under-2000": {
+    "incomingCount": 11,
+    "outgoingCount": 14,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/anniversary-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/proposal-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/wedding-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-5000",
+      "/gifts/under-2000",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/under-10000"
+    ]
+  },
+  "/gifts/under-500": {
+    "incomingCount": 7,
+    "outgoingCount": 14,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/apology-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/long-distance-gifts",
+      "/gifts"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/anniversary-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/proposal-gifts",
+      "/date-ideas",
+      "/gifts/soulmate-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/under-1000",
+      "/gifts/under-2000",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/under-5000"
+    ]
+  },
+  "/gifts/under-5000": {
+    "incomingCount": 12,
+    "outgoingCount": 12,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000"
+    ],
+    "outgoingTargets": [
+      "/gifts",
+      "/gifts/anniversary-gifts",
+      "/gifts/valentines-day-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/proposal-gifts",
+      "/gifts/wedding-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/under-2000",
+      "/gifts/under-10000",
+      "/gifts/under-5000"
+    ]
+  },
+  "/gifts/valentines-day-gifts": {
+    "incomingCount": 12,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/under-1000",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-500",
+      "/gifts/under-5000",
+      "/messages/valentine-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/proposal-gifts",
+      "/gifts/gifts-for-wife",
+      "/gifts/wedding-gifts",
+      "/gifts/gifts-for-husband",
+      "/gifts/soulmate-gifts"
+    ]
+  },
+  "/gifts/wedding-gifts": {
+    "incomingCount": 12,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/gifts/birthday-gifts",
+      "/gifts/christmas-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-husband",
+      "/gifts/long-distance-gifts",
+      "/gifts",
+      "/gifts/under-10000",
+      "/gifts/under-2000",
+      "/gifts/under-5000",
+      "/gifts/valentines-day-gifts",
+      "/messages/marriage-wishes/[page]",
+      "/messages/wedding-wishes/[page]"
+    ],
+    "outgoingTargets": [
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/travel",
+      "/gifts/gifts-for-wife",
+      "/gifts/proposal-gifts",
+      "/gifts/soulmate-gifts",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/gifts-for-boyfriend"
+    ]
+  },
+  "/love-games": {
+    "incomingCount": 29,
+    "outgoingCount": 13,
+    "incomingSources": [
+      "/love-games/couple-quiz",
+      "/love-games/couple-quiz/result/[shareId]",
+      "/love-games/love-calculator",
+      "/love-games/love-calculator/result/[shareId]",
+      "/love-games",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]",
+      "/sitemap",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": [
+      "/love-games/love-calculator",
+      "/love-games/couple-quiz",
+      "/would-you-rather-couples",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools",
+      "/quotes",
+      "/love-stories",
+      "/date-ideas",
+      "/proposal-ideas",
+      "/love-games",
+      "/gifts"
+    ]
+  },
+  "/love-games/couple-quiz": {
+    "incomingCount": 9,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/love-games/couple-quiz/result/[shareId]",
+      "/love-games/love-calculator",
+      "/love-games",
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/categories/quizzes",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/green-flag-test",
+      "/love-tools/love-language-quiz",
+      "/sitemap"
+    ],
+    "outgoingTargets": [
+      "/date-ideas",
+      "/love-games",
+      "/proposal-ideas",
+      "/love-tools/relationship-compatibility-test",
+      "/love-games/love-calculator",
+      "/love-tools/love-language-quiz",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/quotes/romantic-love-quotes"
+    ]
+  },
+  "/love-games/love-calculator": {
+    "incomingCount": 15,
+    "outgoingCount": 13,
+    "incomingSources": [
+      "/authors/loveverse-editorial-team",
+      "/love-games/couple-quiz",
+      "/love-games/love-calculator/result/[shareId]",
+      "/love-games",
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/categories/quizzes",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/love-bombing-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/soulmate-calculator",
+      "/proposal-ideas/[slug]",
+      "/would-you-rather-couples",
+      "src/components/landing/RelationshipToolsSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/love-language-quiz",
+      "/love-games/couple-quiz",
+      "/relationship-advisor",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/green-flag-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-games",
+      "/love-tools",
+      "/quotes",
+      "/proposal-ideas",
+      "/love-stories"
+    ]
+  },
+  "/love-letter-generator": {
+    "incomingCount": 17,
+    "outgoingCount": 23,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/love-letters",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/messages",
+      "/proposal-ideas/[slug]",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "src/components/landing/LoveLetterGeneratorSection.tsx",
+      "src/components/loveLetters/LoveLettersCategoryPage.tsx",
+      "src/modules/relationship/components/Sidebar/Sidebar.tsx",
+      "src/modules/relationship/components/WidgetPanel/WidgetPanel.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-letters",
+      "/date-ideas",
+      "/proposal-ideas",
+      "/love-stories",
+      "/love-letters/love-letters-for-girlfriend",
+      "/love-letters/love-letters-for-boyfriend",
+      "/love-letters/love-letters-for-wife",
+      "/love-letters/love-letters-for-husband",
+      "/love-letters/romantic-love-letters",
+      "/love-letters/long-distance-love-letters",
+      "/quotes",
+      "/quotes/romantic-love-quotes",
+      "/love-letters/anniversary-love-letters",
+      "/love-letters/apology-love-letters",
+      "/love-letters/birthday-love-letters",
+      "/love-letters/good-morning-love-letters",
+      "/relationship-advice",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/red-flag-test",
+      "/love-tools/green-flag-test"
+    ]
+  },
+  "/love-letters": {
+    "incomingCount": 31,
+    "outgoingCount": 26,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/love-letter-generator",
+      "/love-stories/heartbreak-stories",
+      "/love-stories/long-distance-love-stories",
+      "/love-tools/red-flag-test",
+      "/messages/anniversary-messages/[page]",
+      "/messages/apology-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/long-distance-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/miss-you-messages/[page]",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/paragraphs-for-husband/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "src/components/landing/Footer.tsx",
+      "src/components/landing/LoveLetterGeneratorSection.tsx",
+      "src/components/loveLetters/LoveLettersCategoryPage.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-letter-generator",
+      "/love-letters/love-letters-for-girlfriend",
+      "/love-letters/love-letters-for-boyfriend",
+      "/love-letters/love-letters-for-wife",
+      "/love-letters/love-letters-for-husband",
+      "/love-letters/romantic-love-letters",
+      "/love-letters/missing-you-love-letters",
+      "/love-letters/good-night-love-letters",
+      "/love-letters/good-morning-love-letters",
+      "/love-letters/deep-love-letters",
+      "/love-letters/apology-love-letters",
+      "/love-stories",
+      "/date-ideas",
+      "/proposal-ideas",
+      "/relationship-advice",
+      "/quotes/romantic-love-quotes",
+      "/authors/loveverse-editorial-team",
+      "/love-letters/first-love-letter",
+      "/love-letters/long-love-letters",
+      "/love-letters/short-love-letters",
+      "/love-letters/valentines-love-letters",
+      "/love-letters/anniversary-love-letters",
+      "/love-letters/birthday-love-letters",
+      "/love-letters/long-distance-love-letters",
+      "/love-letters/proposal-love-letters",
+      "/love-tools/categories/compatibility-tests"
+    ]
+  },
+  "/love-letters/anniversary-love-letters": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/apology-love-letters": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/birthday-love-letters": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/deep-love-letters": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/first-love-letter": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/good-morning-love-letters": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/good-night-love-letters": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/long-distance-love-letters": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters",
+      "/love-stories/long-distance-love-stories"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/long-love-letters": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/love-letters-for-boyfriend": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/love-letters-for-girlfriend": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/love-letters-for-husband": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/love-letters-for-wife": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/missing-you-love-letters": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letters",
+      "/love-stories/heartbreak-stories",
+      "/love-stories/long-distance-love-stories"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/proposal-love-letters": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letters",
+      "/proposal-ideas/[slug]"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/romantic-love-letters": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/short-love-letters": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-letters/valentines-love-letters": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-letters"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-stories": {
+    "incomingCount": 54,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/about",
+      "/authors/loveverse-editorial-team",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/gifts/anniversary-gifts",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts",
+      "/love-games/love-calculator",
+      "/love-games",
+      "/love-letter-generator",
+      "/love-letters",
+      "/love-stories",
+      "/love-tools",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/messages",
+      "/proposal-ideas/[slug]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]",
+      "/sitemap",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "/would-you-rather-couples",
+      "src/components/editorial/EditorialCategoryPage.tsx",
+      "src/components/landing/Footer.tsx",
+      "src/components/landing/LoveStoriesSection.tsx",
+      "src/components/landing/LoveStoriesShowcase.tsx",
+      "src/components/proposal/ProposalIdeasPage.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-stories/soulmate-stories",
+      "/love-stories/proposal-stories",
+      "/love-stories/heartbreak-stories",
+      "/love-stories/long-distance-love-stories",
+      "/love-stories/college-love-stories",
+      "/love-stories/romantic-love-stories",
+      "/love-stories/real-love-stories",
+      "/love-stories/emotional-love-stories",
+      "/love-stories/submit",
+      "/love-stories"
+    ]
+  },
+  "/love-stories/[slug]": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-stories/college-love-stories": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-stories"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-stories/emotional-love-stories": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-stories/heartbreak-stories",
+      "/love-stories"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-stories/heartbreak-stories": {
+    "incomingCount": 2,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/love-stories/long-distance-love-stories",
+      "/love-stories"
+    ],
+    "outgoingTargets": [
+      "/relationship-advice/[category]",
+      "/relationship-advice",
+      "/love-letters",
+      "/love-letters/missing-you-love-letters",
+      "/love-stories/emotional-love-stories",
+      "/love-stories/long-distance-love-stories"
+    ]
+  },
+  "/love-stories/long-distance-love-stories": {
+    "incomingCount": 4,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/love-stories/heartbreak-stories",
+      "/love-stories",
+      "src/components/landing/LoveStoriesSection.tsx",
+      "src/components/landing/LoveStoriesShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-stories/heartbreak-stories",
+      "/love-stories/romantic-love-stories",
+      "/love-letters/long-distance-love-letters",
+      "/love-letters/missing-you-love-letters",
+      "/relationship-advice/[category]",
+      "/love-stories/proposal-stories",
+      "/love-letters"
+    ]
+  },
+  "/love-stories/proposal-stories": {
+    "incomingCount": 5,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/gifts/proposal-gifts",
+      "/love-stories/long-distance-love-stories",
+      "/love-stories",
+      "src/components/landing/LoveStoriesSection.tsx",
+      "src/components/landing/LoveStoriesShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-stories/romantic-love-stories",
+      "/love-stories/real-love-stories",
+      "/proposal-ideas",
+      "/quotes/love-proposal-quotes",
+      "/quotes/marriage-quotes",
+      "/love-stories/soulmate-stories"
+    ]
+  },
+  "/love-stories/real-love-stories": {
+    "incomingCount": 4,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-stories",
+      "/love-stories/proposal-stories",
+      "src/components/landing/LoveStoriesSection.tsx",
+      "src/components/landing/LoveStoriesShowcase.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-stories/romantic-love-stories": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-stories/long-distance-love-stories",
+      "/love-stories",
+      "/love-stories/proposal-stories"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-stories/soulmate-stories": {
+    "incomingCount": 6,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-stories",
+      "/love-stories/proposal-stories",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/messages/soulmate-messages/[page]",
+      "src/components/landing/LoveStoriesSection.tsx",
+      "src/components/landing/LoveStoriesShowcase.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-stories/submit": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-stories"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-tools": {
+    "incomingCount": 22,
+    "outgoingCount": 20,
+    "incomingSources": [
+      "/attachment-style/anxious",
+      "/attachment-style/avoidant",
+      "/attachment-style/fearful-avoidant",
+      "/attachment-style/secure",
+      "/attachment-style-test",
+      "/date-ideas",
+      "/love-games/love-calculator",
+      "/love-games",
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/quizzes",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/relationship-advice",
+      "/travel",
+      "src/components/landing/Footer.tsx",
+      "src/modules/relationship/layouts/PremiumArticleLayout.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/categories/quizzes",
+      "/quotes/romantic-love-quotes/[page]",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/red-flag-test",
+      "/attachment-style-test",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/would-you-rather-couples",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/soulmate-initial-predictor",
+      "/proposal-ideas",
+      "/quotes",
+      "/love-stories",
+      "/date-ideas",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts"
+    ]
+  },
+  "/love-tools/categories/compatibility-calculators": {
+    "incomingCount": 4,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/love-tools/categories/quizzes",
+      "/love-tools/categories/relationship-health",
+      "/love-tools",
+      "/love-tools/zodiac-compatibility-calculator"
+    ],
+    "outgoingTargets": [
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-tools",
+      "/love-games/couple-quiz",
+      "/love-games/love-calculator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/categories/quizzes"
+    ]
+  },
+  "/love-tools/categories/compatibility-tests": {
+    "incomingCount": 8,
+    "outgoingCount": 15,
+    "incomingSources": [
+      "/love-letters",
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/quizzes",
+      "/love-tools/categories/relationship-health",
+      "/love-tools",
+      "/relationship-advice",
+      "/travel"
+    ],
+    "outgoingTargets": [
+      "/love-tools",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-tools/love-language-quiz",
+      "/attachment-style-test",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/green-flag-test",
+      "/love-tools/red-flag-test",
+      "/relationship-advice",
+      "/relationship-advice/[category]",
+      "/love-tools/categories/relationship-health"
+    ]
+  },
+  "/love-tools/categories/quizzes": {
+    "incomingCount": 4,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/categories/relationship-health",
+      "/love-tools",
+      "/relationship-advice"
+    ],
+    "outgoingTargets": [
+      "/love-tools/love-language-quiz",
+      "/love-tools",
+      "/love-games/couple-quiz",
+      "/love-games/love-calculator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/categories/compatibility-calculators"
+    ]
+  },
+  "/love-tools/categories/relationship-health": {
+    "incomingCount": 6,
+    "outgoingCount": 16,
+    "incomingSources": [
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/quizzes",
+      "/love-tools/categories/relationship-health",
+      "/love-tools",
+      "src/modules/relationship/components/WidgetPanel/WidgetPanel.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-tools",
+      "/love-tools/red-flag-test",
+      "/relationship-advice/[category]",
+      "/love-tools/green-flag-test",
+      "/love-tools/toxic-relationship-test",
+      "/love-tools/love-bombing-test",
+      "/attachment-style-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/categories/relationship-health",
+      "/date-ideas",
+      "/relationship-advice",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/quizzes",
+      "/love-tools/categories/compatibility-calculators",
+      "/love-games/couple-quiz",
+      "/love-games/love-calculator"
+    ]
+  },
+  "/love-tools/crush-compatibility-test": {
+    "incomingCount": 12,
+    "outgoingCount": 13,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/date-ideas",
+      "/love-games/love-calculator",
+      "/love-letter-generator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": [
+      "/love-tools",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/love-language-quiz",
+      "/love-tools/red-flag-test",
+      "/love-tools/green-flag-test",
+      "/attachment-style-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/toxic-relationship-test",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/flirting-style-quiz",
+      "/relationship-advice"
+    ]
+  },
+  "/love-tools/first-kiss-calculator": {
+    "incomingCount": 3,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/love-games",
+      "/love-tools/soulmate-initial-predictor",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": [
+      "/love-tools/love-percentage-calculator",
+      "/love-tools",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/red-flag-test",
+      "/love-tools/crush-compatibility-test"
+    ]
+  },
+  "/love-tools/flirting-style-quiz": {
+    "incomingCount": 8,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/date-ideas",
+      "/love-letter-generator",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/travel"
+    ],
+    "outgoingTargets": [
+      "/love-tools/love-language-quiz",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-tools/green-flag-test",
+      "/attachment-style-test",
+      "/quotes/relationship-quotes"
+    ]
+  },
+  "/love-tools/green-flag-test": {
+    "incomingCount": 14,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/date-ideas",
+      "/love-games/love-calculator",
+      "/love-letter-generator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/would-you-rather-couples",
+      "src/components/landing/RelationshipToolsSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-tools/red-flag-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/love-bombing-test",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-games/couple-quiz",
+      "/quotes/relationship-quotes"
+    ]
+  },
+  "/love-tools/love-bombing-test": {
+    "incomingCount": 8,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/green-flag-test",
+      "/love-tools/red-flag-test",
+      "/love-tools/relationship-readiness-test",
+      "/would-you-rather-couples",
+      "src/components/landing/RelationshipToolsSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/relationship-advice",
+      "/love-tools/red-flag-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-games/love-calculator",
+      "/quotes/relationship-quotes",
+      "/love-tools/toxic-relationship-test",
+      "/relationship-advice/[category]",
+      "/love-tools/love-percentage-calculator"
+    ]
+  },
+  "/love-tools/love-language-quiz": {
+    "incomingCount": 18,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/love-games/couple-quiz",
+      "/love-games/love-calculator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/quizzes",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/green-flag-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/would-you-rather-couples",
+      "src/components/landing/RelationshipToolsSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-games/love-calculator",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-games/couple-quiz",
+      "/quotes/soulmate-quotes"
+    ]
+  },
+  "/love-tools/love-percentage-calculator": {
+    "incomingCount": 14,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/love-games",
+      "/love-letter-generator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/love-bombing-test",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools",
+      "/love-tools/red-flag-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/relationship-advice",
+      "src/modules/relationship/components/WidgetPanel/WidgetPanel.tsx"
+    ],
+    "outgoingTargets": [
+      "/relationship-advice",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/red-flag-test",
+      "/love-tools",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-tools/crush-compatibility-test",
+      "/love-games/love-calculator",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/love-language-quiz",
+      "/love-tools/green-flag-test"
+    ]
+  },
+  "/love-tools/marriage-compatibility-test": {
+    "incomingCount": 10,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/date-ideas",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/travel",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": [
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/love-language-quiz",
+      "/love-tools/red-flag-test",
+      "/love-tools/green-flag-test",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/toxic-relationship-test"
+    ]
+  },
+  "/love-tools/red-flag-test": {
+    "incomingCount": 18,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/date-ideas",
+      "/love-letter-generator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/green-flag-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/travel",
+      "/would-you-rather-couples",
+      "src/components/landing/RelationshipToolsSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/relationship-advice/[category]/[slug]",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/love-bombing-test",
+      "/proposal-ideas",
+      "/love-letters",
+      "/date-ideas"
+    ]
+  },
+  "/love-tools/relationship-compatibility-test": {
+    "incomingCount": 21,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/attachment-style/secure",
+      "/attachment-style-test",
+      "/love-games/couple-quiz",
+      "/love-games/love-calculator",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/green-flag-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools",
+      "/love-tools/red-flag-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/proposal-ideas/[slug]",
+      "/relationship-advice",
+      "/would-you-rather-couples",
+      "src/components/landing/RelationshipToolsSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-games/love-calculator",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-tools/love-language-quiz",
+      "/proposal-ideas",
+      "/quotes/soulmate-quotes",
+      "/love-tools/marriage-compatibility-test",
+      "/attachment-style-test",
+      "/love-tools/green-flag-test",
+      "/love-tools/red-flag-test"
+    ]
+  },
+  "/love-tools/relationship-readiness-test": {
+    "incomingCount": 8,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/love-games/love-calculator",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/relationship-advice",
+      "/would-you-rather-couples",
+      "src/modules/relationship/components/WidgetPanel/WidgetPanel.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-tools",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/marriage-compatibility-test",
+      "/attachment-style-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/red-flag-test",
+      "/love-tools/green-flag-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/toxic-relationship-test"
+    ]
+  },
+  "/love-tools/soulmate-calculator": {
+    "incomingCount": 22,
+    "outgoingCount": 5,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/date-ideas",
+      "/love-games/couple-quiz",
+      "/love-games/love-calculator",
+      "/love-games",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/green-flag-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/messages/soulmate-messages/[page]",
+      "/proposal-ideas/[slug]",
+      "/sitemap",
+      "/would-you-rather-couples",
+      "src/components/landing/RelationshipToolsSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-games/love-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/proposal-ideas",
+      "/quotes/romantic-love-quotes",
+      "/love-stories"
+    ]
+  },
+  "/love-tools/soulmate-initial-predictor": {
+    "incomingCount": 4,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/love-letter-generator",
+      "/love-tools",
+      "/travel",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": [
+      "/love-tools",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/love-language-quiz",
+      "/attachment-style-test",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/first-kiss-calculator"
+    ]
+  },
+  "/love-tools/toxic-relationship-test": {
+    "incomingCount": 7,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": []
+  },
+  "/love-tools/zodiac-compatibility-calculator": {
+    "incomingCount": 15,
+    "outgoingCount": 23,
+    "incomingSources": [
+      "/love-games/couple-quiz",
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/green-flag-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/love-language-quiz",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/soulmate-calculator",
+      "/would-you-rather-couples",
+      "src/components/landing/RelationshipToolsSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/relationship-advice",
+      "/love-tools/love-percentage-calculator",
+      "/love-stories/soulmate-stories",
+      "/relationship-advice/[category]/[slug]",
+      "/relationship-advisor",
+      "/date-ideas",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools",
+      "/love-letter-generator",
+      "/quotes",
+      "/proposal-ideas",
+      "/messages",
+      "/gifts",
+      "/love-stories",
+      "/travel",
+      "/love-tools/categories/compatibility-calculators",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/attachment-style-test",
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/red-flag-test"
+    ]
+  },
+  "/messages": {
+    "incomingCount": 2,
+    "outgoingCount": 48,
+    "incomingSources": [
+      "/love-tools/zodiac-compatibility-calculator",
+      "/relationship-advice"
+    ],
+    "outgoingTargets": [
+      "/messages/love-messages/[page]",
+      "/love-stories",
+      "/travel/honeymoon-destinations",
+      "/travel/proposal-destinations",
+      "/love-letter-generator",
+      "/quotes",
+      "/messages/good-morning-messages/[page]",
+      "/messages/good-night-messages/[page]",
+      "/messages/thinking-of-you-messages/[page]",
+      "/messages/miss-you-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/anniversary-messages/[page]",
+      "/messages/wedding-anniversary-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/messages/proposal-messages/[page]",
+      "/messages/engagement-messages/[page]",
+      "/messages/wedding-wishes/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages/sorry-messages/[page]",
+      "/messages/apology-messages/[page]",
+      "/messages/thank-you-love-messages/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/messages/good-luck-messages/[page]",
+      "/messages/get-well-soon-love-messages/[page]",
+      "/messages/congratulations-messages/[page]",
+      "/messages/breakup-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/night-texts-for-her/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/paragraphs-for-husband/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/messages/christmas-love-messages/[page]",
+      "/messages/new-year-love-messages/[page]",
+      "/messages/flirty-text-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/long-distance-messages/[page]",
+      "/messages/relationship-messages/[page]"
+    ]
+  },
+  "/messages/anniversary-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/anniversary-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/anniversary-messages/[page]": {
+    "incomingCount": 7,
+    "outgoingCount": 13,
+    "incomingSources": [
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages",
+      "/messages/paragraphs-for-husband/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/messages/wedding-anniversary-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/wedding-wishes/[page]",
+      "/messages/wedding-anniversary-messages/[page]",
+      "/messages/proposal-messages/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/love-letters",
+      "/proposal-ideas",
+      "/gifts",
+      "/gifts/anniversary-gifts",
+      "/date-ideas",
+      "/quotes/relationship-quotes/[page]",
+      "/messages/anniversary-messages"
+    ]
+  },
+  "/messages/apology-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/apology-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/apology-messages/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/breakup-messages/[page]",
+      "/messages",
+      "/messages/sorry-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/sorry-messages/[page]",
+      "/messages/relationship-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/love-letters",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/apology-messages"
+    ]
+  },
+  "/messages/appreciation-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/appreciation-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/appreciation-messages/[page]": {
+    "incomingCount": 8,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/messages/apology-messages/[page]",
+      "/messages/congratulations-messages/[page]",
+      "/messages/get-well-soon-love-messages/[page]",
+      "/messages/good-luck-messages/[page]",
+      "/messages",
+      "/messages/relationship-messages/[page]",
+      "/messages/sorry-messages/[page]",
+      "/messages/thank-you-love-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/thank-you-love-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/relationship-messages/[page]",
+      "/messages/appreciation-messages"
+    ]
+  },
+  "/messages/birthday-messages-for-boyfriend": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/birthday-messages-for-boyfriend/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/birthday-messages-for-boyfriend/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/gifts/gifts-for-boyfriend",
+      "/date-ideas",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/birthday-messages-for-boyfriend"
+    ]
+  },
+  "/messages/birthday-messages-for-girlfriend": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/birthday-messages-for-girlfriend/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/birthday-messages-for-girlfriend/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/gifts/gifts-for-girlfriend",
+      "/date-ideas",
+      "/messages/birthday-messages-for-girlfriend"
+    ]
+  },
+  "/messages/birthday-messages-for-husband": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/birthday-messages-for-husband/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/birthday-messages-for-husband/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages/paragraphs-for-husband/[page]",
+      "/gifts/gifts-for-husband",
+      "/messages/anniversary-messages/[page]",
+      "/date-ideas",
+      "/messages/birthday-messages-for-husband"
+    ]
+  },
+  "/messages/birthday-messages-for-wife": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/birthday-messages-for-wife/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/birthday-messages-for-wife/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/gifts/gifts-for-wife",
+      "/messages/anniversary-messages/[page]",
+      "/date-ideas",
+      "/messages/birthday-messages-for-wife"
+    ]
+  },
+  "/messages/breakup-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/breakup-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/breakup-messages/[page]": {
+    "incomingCount": 1,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/sorry-messages/[page]",
+      "/messages/apology-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/messages/breakup-messages"
+    ]
+  },
+  "/messages/christmas-love-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/christmas-love-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/christmas-love-messages/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/new-year-love-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/new-year-love-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/gifts/christmas-gifts",
+      "/date-ideas/[slug]",
+      "/messages/christmas-love-messages"
+    ]
+  },
+  "/messages/congratulations-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/congratulations-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/congratulations-messages/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 4,
+    "incomingSources": [
+      "/messages/good-luck-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/appreciation-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/good-luck-messages/[page]",
+      "/messages/congratulations-messages"
+    ]
+  },
+  "/messages/cute-text-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/cute-text-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/cute-text-messages/[page]": {
+    "incomingCount": 11,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/flirty-text-messages/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/good-night-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/night-texts-for-her/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages",
+      "/messages/romantic-messages/[page]",
+      "/messages/thinking-of-you-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/flirty-text-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/good-night-messages/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/messages/cute-text-messages"
+    ]
+  },
+  "/messages/deep-love-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/deep-love-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/deep-love-messages/[page]": {
+    "incomingCount": 10,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/emotional-love-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/paragraphs-for-husband/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/soulmate-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/love-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]",
+      "/messages/romantic-messages/[page]",
+      "/love-letters",
+      "/love-stories/[slug]",
+      "/messages/deep-love-messages"
+    ]
+  },
+  "/messages/emotional-love-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/emotional-love-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/emotional-love-messages/[page]": {
+    "incomingCount": 11,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/apology-messages/[page]",
+      "/messages/breakup-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/miss-you-messages/[page]",
+      "/messages",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/sorry-messages/[page]",
+      "/messages/soulmate-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/deep-love-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/love-letters",
+      "/quotes/sad-love-quotes/[page]",
+      "/love-stories/[slug]",
+      "/messages/emotional-love-messages"
+    ]
+  },
+  "/messages/engagement-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/engagement-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/engagement-messages/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/marriage-wishes/[page]",
+      "/messages",
+      "/messages/proposal-messages/[page]",
+      "/messages/wedding-wishes/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/proposal-messages/[page]",
+      "/messages/wedding-wishes/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages/love-messages/[page]",
+      "/proposal-ideas",
+      "/quotes/marriage-quotes/[page]",
+      "/messages/engagement-messages"
+    ]
+  },
+  "/messages/flirty-text-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/flirty-text-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/flirty-text-messages/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/cute-text-messages/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages",
+      "/messages/romantic-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/cute-text-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/good-night-messages/[page]",
+      "/date-ideas/[slug]",
+      "/messages/flirty-text-messages"
+    ]
+  },
+  "/messages/get-well-soon-love-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/get-well-soon-love-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/get-well-soon-love-messages/[page]": {
+    "incomingCount": 1,
+    "outgoingCount": 3,
+    "incomingSources": [
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/love-messages/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/messages/get-well-soon-love-messages"
+    ]
+  },
+  "/messages/good-luck-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/good-luck-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/good-luck-messages/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 4,
+    "incomingSources": [
+      "/messages/congratulations-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/congratulations-messages/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/good-luck-messages"
+    ]
+  },
+  "/messages/good-morning-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/good-morning-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/good-morning-messages/[page]": {
+    "incomingCount": 6,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/cute-text-messages/[page]",
+      "/messages/flirty-text-messages/[page]",
+      "/messages/good-night-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/good-night-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/flirty-text-messages/[page]",
+      "/messages/good-morning-messages"
+    ]
+  },
+  "/messages/good-night-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/good-night-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/good-night-messages/[page]": {
+    "incomingCount": 6,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/cute-text-messages/[page]",
+      "/messages/flirty-text-messages/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/night-texts-for-her/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/night-texts-for-her/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/good-night-messages"
+    ]
+  },
+  "/messages/i-love-you-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/i-love-you-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/i-love-you-messages/[page]": {
+    "incomingCount": 9,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/messages/appreciation-messages/[page]",
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/love-messages/[page]",
+      "/messages",
+      "/messages/relationship-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/thank-you-love-messages/[page]",
+      "/messages/thinking-of-you-messages/[page]",
+      "/messages/valentine-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/love-letters",
+      "/messages/soulmate-messages/[page]",
+      "/messages/proposal-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/messages/anniversary-messages/[page]",
+      "/messages/i-love-you-messages"
+    ]
+  },
+  "/messages/long-distance-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/long-distance-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/long-distance-messages/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/messages/miss-you-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/miss-you-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/thinking-of-you-messages/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/messages/long-distance-messages"
+    ]
+  },
+  "/messages/love-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/love-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/love-messages/[page]": {
+    "incomingCount": 40,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/anniversary-messages/[page]",
+      "/messages/apology-messages/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/breakup-messages/[page]",
+      "/messages/christmas-love-messages/[page]",
+      "/messages/congratulations-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/engagement-messages/[page]",
+      "/messages/flirty-text-messages/[page]",
+      "/messages/get-well-soon-love-messages/[page]",
+      "/messages/good-luck-messages/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/good-night-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/long-distance-messages/[page]",
+      "/messages/miss-you-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/new-year-love-messages/[page]",
+      "/messages/night-texts-for-her/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/paragraphs-for-husband/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/messages/proposal-messages/[page]",
+      "/messages/relationship-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/sorry-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/messages/thank-you-love-messages/[page]",
+      "/messages/thinking-of-you-messages/[page]",
+      "/messages/valentine-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/romantic-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/love-letters",
+      "/quotes/soulmate-quotes/[page]",
+      "/messages/love-messages"
+    ]
+  },
+  "/messages/marriage-wishes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/marriage-wishes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/marriage-wishes/[page]": {
+    "incomingCount": 8,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/engagement-messages/[page]",
+      "/messages",
+      "/messages/paragraphs-for-husband/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/messages/wedding-anniversary-messages/[page]",
+      "/messages/wedding-wishes/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/wedding-wishes/[page]",
+      "/messages/engagement-messages/[page]",
+      "/messages/wedding-anniversary-messages/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/messages/proposal-messages/[page]",
+      "/gifts/wedding-gifts",
+      "/gifts/anniversary-gifts",
+      "/messages/marriage-wishes"
+    ]
+  },
+  "/messages/miss-you-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/miss-you-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/miss-you-messages/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/long-distance-messages/[page]",
+      "/messages",
+      "/messages/thinking-of-you-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/long-distance-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/thinking-of-you-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/love-letters",
+      "/date-ideas/[slug]",
+      "/messages/miss-you-messages"
+    ]
+  },
+  "/messages/morning-texts-for-her": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/morning-texts-for-her/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/morning-texts-for-her/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/good-morning-messages/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/night-texts-for-her/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/night-texts-for-her/[page]",
+      "/messages/romantic-messages/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/morning-texts-for-her"
+    ]
+  },
+  "/messages/morning-texts-for-him": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/morning-texts-for-him/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/morning-texts-for-him/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/good-morning-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages/romantic-messages/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/morning-texts-for-him"
+    ]
+  },
+  "/messages/new-year-love-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/new-year-love-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/new-year-love-messages/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/messages/christmas-love-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/christmas-love-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/date-ideas",
+      "/messages/new-year-love-messages"
+    ]
+  },
+  "/messages/night-texts-for-her": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/night-texts-for-her/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/night-texts-for-her/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/good-night-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/night-texts-for-him/[page]",
+      "/messages/good-night-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/night-texts-for-her"
+    ]
+  },
+  "/messages/night-texts-for-him": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/night-texts-for-him/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/night-texts-for-him/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/good-night-messages/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/night-texts-for-her/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/night-texts-for-her/[page]",
+      "/messages/good-night-messages/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/night-texts-for-him"
+    ]
+  },
+  "/messages/paragraphs-for-boyfriend": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/paragraphs-for-boyfriend/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/paragraphs-for-boyfriend/[page]": {
+    "incomingCount": 5,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/paragraphs-for-husband/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/paragraphs-for-husband/[page]",
+      "/love-letters",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/gifts/gifts-for-boyfriend",
+      "/messages/paragraphs-for-boyfriend"
+    ]
+  },
+  "/messages/paragraphs-for-girlfriend": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/paragraphs-for-girlfriend/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/paragraphs-for-girlfriend/[page]": {
+    "incomingCount": 5,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-wife/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/love-letters",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/gifts/gifts-for-girlfriend",
+      "/date-ideas",
+      "/messages/paragraphs-for-girlfriend"
+    ]
+  },
+  "/messages/paragraphs-for-husband": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/paragraphs-for-husband/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/paragraphs-for-husband/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-wife/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/paragraphs-for-wife/[page]",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/love-letters",
+      "/gifts/gifts-for-husband",
+      "/messages/anniversary-messages/[page]",
+      "/messages/paragraphs-for-husband"
+    ]
+  },
+  "/messages/paragraphs-for-wife": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/paragraphs-for-wife/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/paragraphs-for-wife/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 10,
+    "incomingSources": [
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/paragraphs-for-husband/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/paragraphs-for-husband/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/love-letters",
+      "/gifts/gifts-for-wife",
+      "/messages/anniversary-messages/[page]",
+      "/messages/paragraphs-for-wife"
+    ]
+  },
+  "/messages/proposal-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/proposal-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/proposal-messages/[page]": {
+    "incomingCount": 6,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/anniversary-messages/[page]",
+      "/messages/engagement-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages",
+      "/messages/wedding-wishes/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/engagement-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/proposal-ideas",
+      "/messages/wedding-wishes/[page]",
+      "/travel/proposal-destinations",
+      "/messages/proposal-messages"
+    ]
+  },
+  "/messages/relationship-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/relationship-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/relationship-messages/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/messages/apology-messages/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/messages",
+      "/messages/sorry-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/relationship-messages"
+    ]
+  },
+  "/messages/romantic-messages": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/romantic-messages/[page]",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/romantic-messages/[page]": {
+    "incomingCount": 32,
+    "outgoingCount": 12,
+    "incomingSources": [
+      "/messages/anniversary-messages/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/messages/birthday-messages-for-boyfriend/[page]",
+      "/messages/birthday-messages-for-girlfriend/[page]",
+      "/messages/birthday-messages-for-husband/[page]",
+      "/messages/birthday-messages-for-wife/[page]",
+      "/messages/christmas-love-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/flirty-text-messages/[page]",
+      "/messages/good-morning-messages/[page]",
+      "/messages/good-night-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/messages/new-year-love-messages/[page]",
+      "/messages/night-texts-for-her/[page]",
+      "/messages/night-texts-for-him/[page]",
+      "/messages",
+      "/messages/paragraphs-for-boyfriend/[page]",
+      "/messages/paragraphs-for-girlfriend/[page]",
+      "/messages/paragraphs-for-husband/[page]",
+      "/messages/paragraphs-for-wife/[page]",
+      "/messages/proposal-messages/[page]",
+      "/messages/relationship-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/messages/thank-you-love-messages/[page]",
+      "/messages/thinking-of-you-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/messages/wedding-anniversary-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/love-messages/[page]",
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/messages/flirty-text-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/gifts",
+      "/messages/romantic-messages"
+    ]
+  },
+  "/messages/sorry-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/sorry-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/sorry-messages/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 6,
+    "incomingSources": [
+      "/messages/apology-messages/[page]",
+      "/messages/breakup-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/apology-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/relationship-messages/[page]",
+      "/messages/appreciation-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/sorry-messages"
+    ]
+  },
+  "/messages/soulmate-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/soulmate-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/soulmate-messages/[page]": {
+    "incomingCount": 6,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/deep-love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages",
+      "/messages/romantic-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/deep-love-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/quotes/soulmate-quotes/[page]",
+      "/messages/romantic-messages/[page]",
+      "/love-letters",
+      "/love-stories/soulmate-stories",
+      "/love-tools/soulmate-calculator",
+      "/messages/soulmate-messages"
+    ]
+  },
+  "/messages/thank-you-love-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/thank-you-love-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/thank-you-love-messages/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 5,
+    "incomingSources": [
+      "/messages/appreciation-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/appreciation-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/thank-you-love-messages"
+    ]
+  },
+  "/messages/thinking-of-you-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/thinking-of-you-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/thinking-of-you-messages/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 7,
+    "incomingSources": [
+      "/messages/long-distance-messages/[page]",
+      "/messages/miss-you-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/miss-you-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/cute-text-messages/[page]",
+      "/date-ideas/[slug]",
+      "/messages/thinking-of-you-messages"
+    ]
+  },
+  "/messages/valentine-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/valentine-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/valentine-messages/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/christmas-love-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/messages/new-year-love-messages/[page]",
+      "/messages"
+    ],
+    "outgoingTargets": [
+      "/messages/love-messages/[page]",
+      "/messages/romantic-messages/[page]",
+      "/messages/i-love-you-messages/[page]",
+      "/gifts",
+      "/date-ideas/[slug]",
+      "/gifts/valentines-day-gifts",
+      "/quotes/romantic-love-quotes/[page]",
+      "/love-letters",
+      "/messages/valentine-messages"
+    ]
+  },
+  "/messages/wedding-anniversary-messages": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/wedding-anniversary-messages/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/wedding-anniversary-messages/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 9,
+    "incomingSources": [
+      "/messages/anniversary-messages/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages",
+      "/messages/wedding-wishes/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/anniversary-messages/[page]",
+      "/messages/wedding-wishes/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/messages/romantic-messages/[page]",
+      "/gifts/anniversary-gifts",
+      "/date-ideas/[slug]",
+      "/messages/wedding-anniversary-messages"
+    ]
+  },
+  "/messages/wedding-wishes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/messages/wedding-wishes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/messages/wedding-wishes/[page]": {
+    "incomingCount": 6,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/messages/anniversary-messages/[page]",
+      "/messages/engagement-messages/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages",
+      "/messages/proposal-messages/[page]",
+      "/messages/wedding-anniversary-messages/[page]"
+    ],
+    "outgoingTargets": [
+      "/messages/marriage-wishes/[page]",
+      "/messages/engagement-messages/[page]",
+      "/messages/wedding-anniversary-messages/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/messages/proposal-messages/[page]",
+      "/gifts/wedding-gifts",
+      "/travel/honeymoon-destinations",
+      "/messages/wedding-wishes"
+    ]
+  },
+  "/my-proposals": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/proposal-ideas"
+    ],
+    "outgoingTargets": []
+  },
+  "/p/[slug]": {
+    "incomingCount": 0,
+    "outgoingCount": 0,
+    "incomingSources": [],
+    "outgoingTargets": []
+  },
+  "/page.tsx": {
+    "incomingCount": 0,
+    "outgoingCount": 0,
+    "incomingSources": [],
+    "outgoingTargets": []
+  },
+  "/privacy-policy": {
+    "incomingCount": 5,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/disclaimer",
+      "/sitemap",
+      "/terms-and-conditions",
+      "src/components/landing/contact-us-surprise.tsx",
+      "src/components/landing/Footer.tsx"
+    ],
+    "outgoingTargets": [
+      "/contact",
+      "/terms-and-conditions"
+    ]
+  },
+  "/proposal-ideas": {
+    "incomingCount": 60,
+    "outgoingCount": 8,
+    "incomingSources": [
+      "/authors/loveverse-editorial-team",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/gifts/gifts-for-boyfriend",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts",
+      "/gifts/personalized-romantic-gifts",
+      "/gifts/proposal-gifts",
+      "/love-games/couple-quiz",
+      "/love-games/love-calculator",
+      "/love-games",
+      "/love-letter-generator",
+      "/love-letters",
+      "/love-stories/proposal-stories",
+      "/love-tools",
+      "/love-tools/red-flag-test",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/messages/anniversary-messages/[page]",
+      "/messages/engagement-messages/[page]",
+      "/messages/proposal-messages/[page]",
+      "/proposal-ideas/[slug]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "/would-you-rather-couples",
+      "src/components/dateIdeas/RomanticCTA.tsx",
+      "src/components/landing/Footer.tsx",
+      "src/components/landing/ProposalIdeasHomeSection.tsx",
+      "src/components/proposal/ProposalCategoryTemplate.tsx",
+      "src/components/proposal/ProposalCTA.tsx",
+      "src/components/proposal/ProposalIdeasPage.tsx",
+      "src/components/travel/DestinationCTA.tsx"
+    ],
+    "outgoingTargets": [
+      "/proposal-ideas/romantic-proposals",
+      "/proposal-ideas/beach-proposals",
+      "/proposal-ideas/adventure-proposals",
+      "/proposal-ideas/destination-proposals",
+      "/proposal-ideas/surprise-proposals",
+      "/proposal-ideas/page/2",
+      "/proposal-ideas/page/3",
+      "/my-proposals"
+    ]
+  },
+  "/proposal-ideas/[slug]": {
+    "incomingCount": 1,
+    "outgoingCount": 13,
+    "incomingSources": [
+      "src/components/landing/ProposalIdeasHomeSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/proposal-ideas",
+      "/gifts/proposal-gifts",
+      "/authors/loveverse-editorial-team",
+      "/quotes/love-proposal-quotes",
+      "/love-stories",
+      "/love-letters/proposal-love-letters",
+      "/date-ideas",
+      "/relationship-advice",
+      "/love-tools/soulmate-calculator",
+      "/love-letter-generator",
+      "/quotes/marriage-quotes",
+      "/love-games/love-calculator",
+      "/love-tools/relationship-compatibility-test"
+    ]
+  },
+  "/proposal-ideas/adventure-proposals": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/proposal-ideas"
+    ],
+    "outgoingTargets": []
+  },
+  "/proposal-ideas/beach-proposals": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/proposal-ideas"
+    ],
+    "outgoingTargets": []
+  },
+  "/proposal-ideas/destination-proposals": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/proposal-ideas"
+    ],
+    "outgoingTargets": []
+  },
+  "/proposal-ideas/page/1": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/about",
+      "/sitemap",
+      "src/components/landing/FinalCTASection.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/proposal-ideas/page/2": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/proposal-ideas"
+    ],
+    "outgoingTargets": []
+  },
+  "/proposal-ideas/page/3": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/proposal-ideas"
+    ],
+    "outgoingTargets": []
+  },
+  "/proposal-ideas/romantic-proposals": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/proposal-ideas"
+    ],
+    "outgoingTargets": []
+  },
+  "/proposal-ideas/surprise-proposals": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/proposal-ideas"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes": {
+    "incomingCount": 19,
+    "outgoingCount": 24,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/love-games/love-calculator",
+      "/love-games",
+      "/love-letter-generator",
+      "/love-tools",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/messages",
+      "/relationship-advice",
+      "/sitemap",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "/would-you-rather-couples",
+      "src/components/landing/QuotesPreviewSection.tsx"
+    ],
+    "outgoingTargets": [
+      "/love-stories",
+      "/travel/honeymoon-destinations",
+      "/travel/proposal-destinations",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]"
+    ]
+  },
+  "/quotes/anniversary-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/anniversary-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/anniversary-quotes/[page]": {
+    "incomingCount": 18,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/anniversary-messages/[page]",
+      "/messages/wedding-anniversary-messages/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/cute-love-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/cute-love-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/cute-love-quotes/[page]": {
+    "incomingCount": 21,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/cute-text-messages/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]",
+      "/quotes/short-love-quotes/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/cute-love-quotes"
+    ]
+  },
+  "/quotes/deep-love-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/deep-love-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/deep-love-quotes/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/deep-love-messages/[page]",
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/deep-love-quotes",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/friendship-love-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/friendship-love-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/friendship-love-quotes/[page]": {
+    "incomingCount": 1,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/friendship-love-quotes"
+    ]
+  },
+  "/quotes/funny-anniversary-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/funny-anniversary-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/funny-anniversary-quotes/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/quotes",
+      "/quotes/short-anniversary-captions/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/funny-anniversary-quotes"
+    ]
+  },
+  "/quotes/good-morning-love-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/good-morning-love-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/good-morning-love-quotes/[page]": {
+    "incomingCount": 12,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/good-morning-messages/[page]",
+      "/messages/morning-texts-for-her/[page]",
+      "/messages/morning-texts-for-him/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/good-morning-love-quotes"
+    ]
+  },
+  "/quotes/heart-touching-love-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/heart-touching-love-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/heart-touching-love-quotes/[page]": {
+    "incomingCount": 22,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/emotional-love-messages/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/heart-touching-love-quotes"
+    ]
+  },
+  "/quotes/i-love-you-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/i-love-you-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/i-love-you-quotes/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/i-love-you-messages/[page]",
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/i-love-you-quotes",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/instagram-anniversary-captions": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/instagram-anniversary-captions/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/instagram-anniversary-captions/[page]": {
+    "incomingCount": 2,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/quotes",
+      "/quotes/short-anniversary-captions/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/instagram-anniversary-captions"
+    ]
+  },
+  "/quotes/instagram-captions": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/instagram-captions/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/instagram-captions/[page]": {
+    "incomingCount": 0,
+    "outgoingCount": 11,
+    "incomingSources": [],
+    "outgoingTargets": [
+      "/quotes/instagram-captions",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/long-distance-love-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/long-distance-love-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/long-distance-love-quotes/[page]": {
+    "incomingCount": 16,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/long-distance-messages/[page]",
+      "/messages/miss-you-messages/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/long-distance-love-quotes"
+    ]
+  },
+  "/quotes/love-proposal-quotes": {
+    "incomingCount": 5,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/authors/loveverse-editorial-team",
+      "/love-stories/proposal-stories",
+      "/proposal-ideas/[slug]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/travel"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/love-proposal-quotes/[page]": {
+    "incomingCount": 21,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/love-proposal-quotes"
+    ]
+  },
+  "/quotes/marriage-quotes": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-stories/proposal-stories",
+      "/proposal-ideas/[slug]",
+      "/quotes/marriage-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/marriage-quotes/[page]": {
+    "incomingCount": 13,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/engagement-messages/[page]",
+      "/messages/marriage-wishes/[page]",
+      "/messages/wedding-anniversary-messages/[page]",
+      "/messages/wedding-wishes/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/marriage-quotes"
+    ]
+  },
+  "/quotes/missing-you-quotes": {
+    "incomingCount": 2,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/date-ideas",
+      "/quotes/missing-you-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/missing-you-quotes/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/long-distance-messages/[page]",
+      "/messages/miss-you-messages/[page]",
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/missing-you-quotes",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/quotes-for-husband": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/quotes-for-husband/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/quotes-for-husband/[page]": {
+    "incomingCount": 14,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/quotes-for-husband"
+    ]
+  },
+  "/quotes/quotes-for-wife": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/quotes-for-wife/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/quotes-for-wife/[page]": {
+    "incomingCount": 14,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/quotes-for-wife"
+    ]
+  },
+  "/quotes/relationship-quotes": {
+    "incomingCount": 4,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-tools/flirting-style-quiz",
+      "/love-tools/green-flag-test",
+      "/love-tools/love-bombing-test",
+      "/quotes/relationship-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/relationship-quotes/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/anniversary-messages/[page]",
+      "/messages/relationship-messages/[page]",
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/relationship-quotes",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/romantic-love-quotes": {
+    "incomingCount": 7,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-games/couple-quiz",
+      "/love-letter-generator",
+      "/love-letters",
+      "/love-tools/soulmate-calculator",
+      "/quotes/romantic-love-quotes/[page]",
+      "/travel",
+      "src/components/landing/Footer.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/romantic-love-quotes/[page]": {
+    "incomingCount": 5,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/love-tools",
+      "/messages/romantic-messages/[page]",
+      "/messages/valentine-messages/[page]",
+      "/quotes",
+      "/quotes/soulmate-quotes/[page]"
+    ],
+    "outgoingTargets": [
+      "/quotes/romantic-love-quotes",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/sad-love-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/sad-love-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/sad-love-quotes/[page]": {
+    "incomingCount": 3,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/breakup-messages/[page]",
+      "/messages/emotional-love-messages/[page]",
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games",
+      "/quotes/sad-love-quotes"
+    ]
+  },
+  "/quotes/short-anniversary-captions": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/short-anniversary-captions/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/short-anniversary-captions/[page]": {
+    "incomingCount": 1,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/short-anniversary-captions",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/short-love-quotes": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/quotes/short-love-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/short-love-quotes/[page]": {
+    "incomingCount": 1,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/short-love-quotes",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/quotes/soulmate-quotes": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-tools/love-language-quiz",
+      "/love-tools/relationship-compatibility-test",
+      "/quotes/soulmate-quotes/[page]"
+    ],
+    "outgoingTargets": []
+  },
+  "/quotes/soulmate-quotes/[page]": {
+    "incomingCount": 4,
+    "outgoingCount": 11,
+    "incomingSources": [
+      "/messages/deep-love-messages/[page]",
+      "/messages/love-messages/[page]",
+      "/messages/soulmate-messages/[page]",
+      "/quotes"
+    ],
+    "outgoingTargets": [
+      "/quotes/soulmate-quotes",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/proposal-ideas",
+      "/travel",
+      "/love-stories",
+      "/love-games"
+    ]
+  },
+  "/register": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/login"
+    ],
+    "outgoingTargets": []
+  },
+  "/relationship-advice": {
+    "incomingCount": 19,
+    "outgoingCount": 12,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/authors/loveverse-editorial-team",
+      "/love-letter-generator",
+      "/love-letters",
+      "/love-stories/heartbreak-stories",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/love-bombing-test",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/proposal-ideas/[slug]",
+      "/relationship-advice",
+      "/relationship-advice/[category]",
+      "/relationship-advice/[category]/[slug]",
+      "/sitemap",
+      "/tools/[tool]",
+      "src/components/landing/Footer.tsx",
+      "src/modules/relationship/components/RelationshipAdvisor/RelationshipAdvisor.tsx"
+    ],
+    "outgoingTargets": [
+      "/relationship-advice/[category]",
+      "/relationship-advisor",
+      "/love-tools/love-percentage-calculator",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools",
+      "/attachment-style-test",
+      "/love-tools/relationship-readiness-test",
+      "/messages",
+      "/quotes",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/quizzes",
+      "/relationship-advice"
+    ]
+  },
+  "/relationship-advice/[category]": {
+    "incomingCount": 9,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/love-stories/heartbreak-stories",
+      "/love-stories/long-distance-love-stories",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/categories/relationship-health",
+      "/love-tools/love-bombing-test",
+      "/relationship-advice",
+      "/would-you-rather-couples",
+      "src/modules/relationship/components/RightSidebar/PremiumCompanionPanel.tsx",
+      "src/modules/relationship/components/WidgetPanel/WidgetPanel.tsx"
+    ],
+    "outgoingTargets": [
+      "/relationship-advice",
+      "/relationship-advisor"
+    ]
+  },
+  "/relationship-advice/[category]/[slug]": {
+    "incomingCount": 4,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/attachment-style-test",
+      "/love-tools/red-flag-test",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/would-you-rather-couples"
+    ],
+    "outgoingTargets": [
+      "/relationship-advisor",
+      "/relationship-advice"
+    ]
+  },
+  "/relationship-advisor": {
+    "incomingCount": 8,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/love-games/love-calculator",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/relationship-advice",
+      "/relationship-advice/[category]",
+      "/relationship-advice/[category]/[slug]",
+      "src/modules/home/components/RelationshipHub/AIAdvisorCard.tsx",
+      "src/modules/relationship/components/CompanionPanel/CompanionPanel.tsx",
+      "src/modules/relationship/layouts/PremiumArticleLayout.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/share-your-story": {
+    "incomingCount": 7,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/travel",
+      "src/components/landing/Hero.tsx",
+      "src/components/loveStories/SubmitStoryCTA.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/sitemap": {
+    "incomingCount": 0,
+    "outgoingCount": 13,
+    "incomingSources": [],
+    "outgoingTargets": [
+      "/relationship-advice",
+      "/proposal-ideas/page/1",
+      "/quotes",
+      "/love-stories",
+      "/love-games",
+      "/love-games/couple-quiz",
+      "/love-tools/soulmate-calculator",
+      "/about",
+      "/contact",
+      "/privacy-policy",
+      "/terms-and-conditions",
+      "/disclaimer",
+      "/faq"
+    ]
+  },
+  "/terms-and-conditions": {
+    "incomingCount": 4,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/privacy-policy",
+      "/sitemap",
+      "src/components/landing/contact-us-surprise.tsx",
+      "src/components/landing/Footer.tsx"
+    ],
+    "outgoingTargets": [
+      "/contact",
+      "/privacy-policy"
+    ]
+  },
+  "/tools": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/tools/[tool]"
+    ],
+    "outgoingTargets": []
+  },
+  "/tools/[tool]": {
+    "incomingCount": 0,
+    "outgoingCount": 2,
+    "incomingSources": [],
+    "outgoingTargets": [
+      "/tools",
+      "/relationship-advice"
+    ]
+  },
+  "/travel": {
+    "incomingCount": 35,
+    "outgoingCount": 25,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts",
+      "/gifts/romantic-surprise-box-ideas",
+      "/gifts/wedding-gifts",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/quotes/anniversary-quotes/[page]",
+      "/quotes/cute-love-quotes/[page]",
+      "/quotes/deep-love-quotes/[page]",
+      "/quotes/friendship-love-quotes/[page]",
+      "/quotes/funny-anniversary-quotes/[page]",
+      "/quotes/good-morning-love-quotes/[page]",
+      "/quotes/heart-touching-love-quotes/[page]",
+      "/quotes/i-love-you-quotes/[page]",
+      "/quotes/instagram-anniversary-captions/[page]",
+      "/quotes/instagram-captions/[page]",
+      "/quotes/long-distance-love-quotes/[page]",
+      "/quotes/love-proposal-quotes/[page]",
+      "/quotes/marriage-quotes/[page]",
+      "/quotes/missing-you-quotes/[page]",
+      "/quotes/quotes-for-husband/[page]",
+      "/quotes/quotes-for-wife/[page]",
+      "/quotes/relationship-quotes/[page]",
+      "/quotes/romantic-love-quotes/[page]",
+      "/quotes/sad-love-quotes/[page]",
+      "/quotes/short-anniversary-captions/[page]",
+      "/quotes/short-love-quotes/[page]",
+      "/quotes/soulmate-quotes/[page]",
+      "src/components/dateIdeas/RomanticCTA.tsx",
+      "src/components/travel/DestinationCTA.tsx",
+      "src/components/travel/RelatedDestinations.tsx"
+    ],
+    "outgoingTargets": [
+      "/travel/romantic-destinations",
+      "/travel/honeymoon-destinations",
+      "/travel/proposal-destinations",
+      "/date-ideas/[slug]",
+      "/love-stories",
+      "/proposal-ideas",
+      "/compare/paris-vs-santorini",
+      "/compare/maldives-vs-bali",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/love-letter-generator",
+      "/quotes/romantic-love-quotes",
+      "/date-ideas",
+      "/love-tools",
+      "/quotes",
+      "/gifts",
+      "/share-your-story",
+      "/love-tools/categories/compatibility-tests",
+      "/love-tools/red-flag-test",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/soulmate-initial-predictor",
+      "/love-tools/flirting-style-quiz",
+      "/love-letters",
+      "/gifts/luxury-romantic-gifts",
+      "/quotes/love-proposal-quotes"
+    ]
+  },
+  "/travel/best-honeymoon-destinations": {
+    "incomingCount": 4,
+    "outgoingCount": 20,
+    "incomingSources": [
+      "/gifts/experience-gifts-for-couples",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "src/components/landing/TravelShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/travel/romantic-destinations",
+      "/travel/proposal-destinations",
+      "/love-stories",
+      "/love-letter-generator",
+      "/travel/honeymoon-destinations",
+      "/travel/honeymoon-destinations/[slug]",
+      "/travel/romantic-destinations/[slug]",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/travel/best-romantic-destinations",
+      "/travel/best-proposal-destinations",
+      "/date-ideas",
+      "/proposal-ideas",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/quotes",
+      "/gifts",
+      "/gifts/luxury-romantic-gifts"
+    ]
+  },
+  "/travel/best-proposal-destinations": {
+    "incomingCount": 4,
+    "outgoingCount": 19,
+    "incomingSources": [
+      "/gifts/experience-gifts-for-couples",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-romantic-destinations",
+      "src/components/landing/TravelShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/travel/romantic-destinations",
+      "/travel/honeymoon-destinations",
+      "/love-stories",
+      "/love-letter-generator",
+      "/travel/proposal-destinations",
+      "/travel/proposal-destinations/[slug]",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/travel/best-romantic-destinations",
+      "/travel/best-honeymoon-destinations",
+      "/date-ideas",
+      "/proposal-ideas",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/quotes",
+      "/gifts",
+      "/gifts/luxury-romantic-gifts"
+    ]
+  },
+  "/travel/best-romantic-destinations": {
+    "incomingCount": 5,
+    "outgoingCount": 19,
+    "incomingSources": [
+      "/gifts/anniversary-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "src/components/landing/TravelShowcase.tsx"
+    ],
+    "outgoingTargets": [
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/love-stories",
+      "/love-letter-generator",
+      "/travel/romantic-destinations",
+      "/travel/romantic-destinations/[slug]",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/travel/honeymoon-destinations",
+      "/travel/proposal-destinations",
+      "/date-ideas",
+      "/proposal-ideas",
+      "/date-ideas/[slug]",
+      "/love-letters",
+      "/quotes",
+      "/gifts",
+      "/gifts/luxury-romantic-gifts"
+    ]
+  },
+  "/travel/honeymoon-destinations": {
+    "incomingCount": 12,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/messages",
+      "/messages/wedding-wishes/[page]",
+      "/quotes",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "src/components/travel/TravelHero.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/travel/honeymoon-destinations/[slug]": {
+    "incomingCount": 5,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/travel/best-honeymoon-destinations"
+    ],
+    "outgoingTargets": []
+  },
+  "/travel/proposal-destinations": {
+    "incomingCount": 12,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/gifts/proposal-gifts",
+      "/messages",
+      "/messages/proposal-messages/[page]",
+      "/quotes",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel"
+    ],
+    "outgoingTargets": []
+  },
+  "/travel/proposal-destinations/[slug]": {
+    "incomingCount": 1,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/travel/best-proposal-destinations"
+    ],
+    "outgoingTargets": []
+  },
+  "/travel/romantic-destinations": {
+    "incomingCount": 17,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/compare/goa-vs-maldives",
+      "/compare/kashmir-vs-manali",
+      "/compare/maldives-vs-bali",
+      "/compare/paris-vs-santorini",
+      "/date-ideas",
+      "/gifts/anniversary-gifts",
+      "/gifts/experience-gifts-for-couples",
+      "/gifts/gifts-for-girlfriend",
+      "/gifts/luxury-romantic-gifts",
+      "/gifts/proposal-gifts",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-proposal-destinations",
+      "/travel/best-romantic-destinations",
+      "/travel",
+      "src/components/dateIdeas/DateIdeasLocationPage.tsx",
+      "src/components/proposal/ProposalDestinations.tsx",
+      "src/components/travel/TravelHero.tsx"
+    ],
+    "outgoingTargets": []
+  },
+  "/travel/romantic-destinations/[slug]": {
+    "incomingCount": 3,
+    "outgoingCount": 0,
+    "incomingSources": [
+      "/gifts/luxury-romantic-gifts",
+      "/travel/best-honeymoon-destinations",
+      "/travel/best-romantic-destinations"
+    ],
+    "outgoingTargets": []
+  },
+  "/would-you-rather-couples": {
+    "incomingCount": 10,
+    "outgoingCount": 25,
+    "incomingSources": [
+      "/love-games",
+      "/love-tools",
+      "/would-you-rather-couples",
+      "/would-you-rather-couples-deep",
+      "/would-you-rather-couples-funny",
+      "/would-you-rather-couples-long-distance",
+      "/would-you-rather-couples-married",
+      "/would-you-rather-couples-romantic",
+      "/would-you-rather-couples-spicy",
+      "/would-you-rather-new-couples"
+    ],
+    "outgoingTargets": [
+      "/love-games/love-calculator",
+      "/love-tools/soulmate-calculator",
+      "/love-tools/love-language-quiz",
+      "/attachment-style-test",
+      "/love-tools/green-flag-test",
+      "/love-tools/red-flag-test",
+      "/love-tools/toxic-relationship-test",
+      "/love-tools/relationship-compatibility-test",
+      "/love-tools/zodiac-compatibility-calculator",
+      "/love-tools/love-bombing-test",
+      "/love-tools/marriage-compatibility-test",
+      "/love-tools/relationship-readiness-test",
+      "/love-tools/crush-compatibility-test",
+      "/love-tools/first-kiss-calculator",
+      "/love-tools/soulmate-initial-predictor",
+      "/relationship-advice/[category]",
+      "/relationship-advice/[category]/[slug]",
+      "/date-ideas",
+      "/messages/romantic-messages",
+      "/quotes",
+      "/proposal-ideas",
+      "/love-stories",
+      "/gifts",
+      "/would-you-rather-couples",
+      "/love-games"
+    ]
+  },
+  "/would-you-rather-couples-deep": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/would-you-rather-couples-deep"
+    ],
+    "outgoingTargets": [
+      "/would-you-rather-couples",
+      "/would-you-rather-couples-deep"
+    ]
+  },
+  "/would-you-rather-couples-funny": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/would-you-rather-couples-funny"
+    ],
+    "outgoingTargets": [
+      "/would-you-rather-couples",
+      "/would-you-rather-couples-funny"
+    ]
+  },
+  "/would-you-rather-couples-long-distance": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/would-you-rather-couples-long-distance"
+    ],
+    "outgoingTargets": [
+      "/would-you-rather-couples",
+      "/would-you-rather-couples-long-distance"
+    ]
+  },
+  "/would-you-rather-couples-married": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/would-you-rather-couples-married"
+    ],
+    "outgoingTargets": [
+      "/would-you-rather-couples",
+      "/would-you-rather-couples-married"
+    ]
+  },
+  "/would-you-rather-couples-romantic": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/would-you-rather-couples-romantic"
+    ],
+    "outgoingTargets": [
+      "/would-you-rather-couples",
+      "/would-you-rather-couples-romantic"
+    ]
+  },
+  "/would-you-rather-couples-spicy": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/would-you-rather-couples-spicy"
+    ],
+    "outgoingTargets": [
+      "/would-you-rather-couples",
+      "/would-you-rather-couples-spicy"
+    ]
+  },
+  "/would-you-rather-new-couples": {
+    "incomingCount": 1,
+    "outgoingCount": 2,
+    "incomingSources": [
+      "/would-you-rather-new-couples"
+    ],
+    "outgoingTargets": [
+      "/would-you-rather-couples",
+      "/would-you-rather-new-couples"
+    ]
+  }
+}

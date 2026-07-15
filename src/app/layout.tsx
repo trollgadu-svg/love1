@@ -138,9 +138,8 @@ verification: {
 
   manifest: "/site.webmanifest",
 
-  alternates: {
-    canonical: "https://myloveverse.com",
-  },
+  // alternates.canonical removed - each page must self-canonicalize
+  // Pages that don't specify alternates.canonical will use metadataBase
 };
 
 export const viewport: Viewport = {

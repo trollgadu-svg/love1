@@ -182,10 +182,10 @@ const storyBlocks = [
 ];
 
 const budgetSections = [
-  { title: "Under $2,000", description: "Budget-friendly romantic escapes in Goa, Munnar and Southeast Asia.", href: "/travel/romantic-destinations?budget=under-2k" },
-  { title: "$2,000 - $5,000", description: "Balanced mid-range for beautiful resorts in Bali and Thailand.", href: "/travel/romantic-destinations?budget=2k-5k" },
-  { title: "$5,000 - $10,000", description: "Premium romantic spots with overwater villas and alpine chalets.", href: "/travel/romantic-destinations?budget=5k-10k" },
-  { title: "$10,000+", description: "Top-tier luxury retreats in Maldives, Paris and exclusive European escapes.", href: "/travel/romantic-destinations?budget=overnight-10k" },
+  { title: "Under $2,000", description: "Budget-friendly romantic escapes in Goa, Munnar and Southeast Asia.", href: "/travel/romantic-destinations#budget-under-2k" },
+  { title: "$2,000 - $5,000", description: "Balanced mid-range for beautiful resorts in Bali and Thailand.", href: "/travel/romantic-destinations#budget-2k-5k" },
+  { title: "$5,000 - $10,000", description: "Premium romantic spots with overwater villas and alpine chalets.", href: "/travel/romantic-destinations#budget-5k-10k" },
+  { title: "$10,000+", description: "Top-tier luxury retreats in Maldives, Paris and exclusive European escapes.", href: "/travel/romantic-destinations#budget-overnight-10k" },
 ];
 
 const rankings = [

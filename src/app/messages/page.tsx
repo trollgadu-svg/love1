@@ -20,7 +20,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Good Morning Messages",
     description: "Sweet romantic morning wishes and beautiful wake-up messages",
-    href: "/messages/good-morning-messages/1",
+    href: "/messages/good-morning-messages",
     tag: "Morning Romance",
     accent: "from-orange-400 to-pink-500",
     count: 850,
@@ -28,7 +28,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Good Night Messages",
     description: "Heartfelt good night texts, sweet dreams wishes and romantic evening messages",
-    href: "/messages/good-night-messages/1",
+    href: "/messages/good-night-messages",
     tag: "Night Love",
     accent: "from-indigo-500 to-purple-600",
     count: 720,
@@ -36,7 +36,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Thinking of You Messages",
     description: "Sweet thinking of you texts, random love notes and unexpected romantic messages",
-    href: "/messages/thinking-of-you-messages/1",
+    href: "/messages/thinking-of-you-messages",
     tag: "Sweet Thoughts",
     accent: "from-rose-400 to-pink-500",
     count: 540,
@@ -44,7 +44,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Miss You Messages",
     description: "Emotional missing you texts, long-distance love messages and heartfelt I miss you notes",
-    href: "/messages/miss-you-messages/1",
+    href: "/messages/miss-you-messages",
     tag: "Missing You",
     accent: "from-violet-500 to-purple-600",
     count: 680,
@@ -54,7 +54,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Love Messages",
     description: "Heartfelt love messages, romantic texts and emotional words for your special someone",
-    href: "/messages/love-messages/1",
+    href: "/messages/love-messages",
     tag: "Love Notes",
     accent: "from-pink-500 to-rose-600",
     count: 1200,
@@ -62,7 +62,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Romantic Messages",
     description: "Deep romantic texts, passionate love notes and heartfelt relationship messages",
-    href: "/messages/romantic-messages/1",
+    href: "/messages/romantic-messages",
     tag: "Romance",
     accent: "from-red-400 to-pink-500",
     count: 950,
@@ -70,7 +70,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Deep Love Messages",
     description: "Profound deep love texts, soul connection messages and heartfelt emotional notes",
-    href: "/messages/deep-love-messages/1",
+    href: "/messages/deep-love-messages",
     tag: "Deep Love",
     accent: "from-indigo-500 to-purple-600",
     count: 900,
@@ -78,7 +78,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Soulmate Messages",
     description: "Heartfelt soulmate texts, twin flame messages and eternal love notes",
-    href: "/messages/soulmate-messages/1",
+    href: "/messages/soulmate-messages",
     tag: "Soulmates",
     accent: "from-rose-500 to-pink-600",
     count: 500,
@@ -86,7 +86,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "I Love You Messages",
     description: "Beautiful I love you texts, romantic love confessions and heartfelt ways to say I love you",
-    href: "/messages/i-love-you-messages/1",
+    href: "/messages/i-love-you-messages",
     tag: "Love Expression",
     accent: "from-red-400 to-pink-500",
     count: 780,
@@ -94,7 +94,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Emotional Love Messages",
     description: "Deep emotional love texts, heartfelt feelings and soul-stirring messages",
-    href: "/messages/emotional-love-messages/1",
+    href: "/messages/emotional-love-messages",
     tag: "Emotional",
     accent: "from-violet-500 to-purple-600",
     count: 650,
@@ -104,7 +104,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Birthday Messages for Boyfriend",
     description: "Sweet birthday texts for boyfriend, romantic wishes and heartfelt messages",
-    href: "/messages/birthday-messages-for-boyfriend/1",
+    href: "/messages/birthday-messages-for-boyfriend",
     tag: "Boyfriend Love",
     accent: "from-blue-500 to-indigo-500",
     count: 420,
@@ -112,7 +112,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Birthday Messages for Girlfriend",
     description: "Romantic birthday texts for girlfriend, sweet wishes and heartfelt messages",
-    href: "/messages/birthday-messages-for-girlfriend/1",
+    href: "/messages/birthday-messages-for-girlfriend",
     tag: "Girlfriend Love",
     accent: "from-pink-400 to-rose-500",
     count: 450,
@@ -120,7 +120,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Birthday Messages for Husband",
     description: "Heartfelt birthday texts for husband, loving wishes and emotional messages",
-    href: "/messages/birthday-messages-for-husband/1",
+    href: "/messages/birthday-messages-for-husband",
     tag: "Husband Love",
     accent: "from-indigo-500 to-blue-600",
     count: 380,
@@ -128,7 +128,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Birthday Messages for Wife",
     description: "Romantic birthday texts for wife, loving wishes and heartfelt messages",
-    href: "/messages/birthday-messages-for-wife/1",
+    href: "/messages/birthday-messages-for-wife",
     tag: "Wife Love",
     accent: "from-rose-400 to-pink-600",
     count: 400,
@@ -136,7 +136,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Anniversary Messages",
     description: "Romantic anniversary texts, wedding anniversary wishes and heartfelt celebration messages",
-    href: "/messages/anniversary-messages/1",
+    href: "/messages/anniversary-messages",
     tag: "Anniversary",
     accent: "from-rose-400 to-red-500",
     count: 620,
@@ -144,7 +144,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Wedding Anniversary Messages",
     description: "Beautiful wedding anniversary wishes, couple celebration texts and romantic marriage messages",
-    href: "/messages/wedding-anniversary-messages/1",
+    href: "/messages/wedding-anniversary-messages",
     tag: "Wedding Love",
     accent: "from-pink-400 to-rose-500",
     count: 550,
@@ -152,7 +152,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Valentine Messages",
     description: "Romantic Valentine's Day texts, love messages and heartfelt wishes",
-    href: "/messages/valentine-messages/1",
+    href: "/messages/valentine-messages",
     tag: "Valentine",
     accent: "from-red-400 to-pink-500",
     count: 480,
@@ -160,7 +160,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Proposal Messages",
     description: "Romantic proposal texts, engagement messages and heartfelt will-you-marry-me notes",
-    href: "/messages/proposal-messages/1",
+    href: "/messages/proposal-messages",
     tag: "Proposal",
     accent: "from-pink-500 to-rose-600",
     count: 320,
@@ -168,7 +168,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Engagement Messages",
     description: "Heartfelt engagement wishes, congratulations texts and romantic engagement celebration messages",
-    href: "/messages/engagement-messages/1",
+    href: "/messages/engagement-messages",
     tag: "Engagement",
     accent: "from-rose-400 to-red-500",
     count: 280,
@@ -176,7 +176,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Wedding Wishes",
     description: "Beautiful wedding wishes, congratulatory messages and heartfelt blessings",
-    href: "/messages/wedding-wishes/1",
+    href: "/messages/wedding-wishes",
     tag: "Wedding",
     accent: "from-rose-500 to-pink-600",
     count: 360,
@@ -184,7 +184,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Marriage Wishes",
     description: "Heartfelt marriage wishes, couple blessings and romantic messages for newlyweds",
-    href: "/messages/marriage-wishes/1",
+    href: "/messages/marriage-wishes",
     tag: "Marriage",
     accent: "from-amber-400 to-rose-500",
     count: 290,
@@ -194,7 +194,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Sorry Messages",
     description: "Heartfelt apology messages, sorry texts for partner and emotional forgiveness notes",
-    href: "/messages/sorry-messages/1",
+    href: "/messages/sorry-messages",
     tag: "Apology",
     accent: "from-blue-400 to-indigo-500",
     count: 450,
@@ -202,7 +202,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Apology Messages",
     description: "Sincere apology texts, regret messages and heartfelt sorry notes",
-    href: "/messages/apology-messages/1",
+    href: "/messages/apology-messages",
     tag: "Forgiveness",
     accent: "from-sky-400 to-blue-500",
     count: 420,
@@ -210,7 +210,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Thank You Love Messages",
     description: "Grateful thank you messages for partner, appreciation texts and heartfelt gratitude notes",
-    href: "/messages/thank-you-love-messages/1",
+    href: "/messages/thank-you-love-messages",
     tag: "Gratitude",
     accent: "from-amber-400 to-orange-500",
     count: 380,
@@ -218,7 +218,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Appreciation Messages",
     description: "Heartfelt appreciation texts, gratitude messages and loving thank you notes",
-    href: "/messages/appreciation-messages/1",
+    href: "/messages/appreciation-messages",
     tag: "Appreciation",
     accent: "from-yellow-400 to-amber-500",
     count: 350,
@@ -226,7 +226,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Good Luck Messages",
     description: "Encouraging good luck texts, supportive messages and loving wishes",
-    href: "/messages/good-luck-messages/1",
+    href: "/messages/good-luck-messages",
     tag: "Encouragement",
     accent: "from-green-400 to-emerald-500",
     count: 280,
@@ -234,7 +234,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Get Well Soon Love Messages",
     description: "Heartfelt get well soon texts, loving recovery wishes and caring messages",
-    href: "/messages/get-well-soon-love-messages/1",
+    href: "/messages/get-well-soon-love-messages",
     tag: "Care & Love",
     accent: "from-teal-400 to-cyan-500",
     count: 240,
@@ -242,7 +242,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Congratulations Messages",
     description: "Heartfelt congratulations texts, proud partner messages and celebration wishes",
-    href: "/messages/congratulations-messages/1",
+    href: "/messages/congratulations-messages",
     tag: "Celebration",
     accent: "from-yellow-400 to-orange-500",
     count: 310,
@@ -250,7 +250,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Breakup Messages",
     description: "Heartfelt breakup texts, moving on messages and emotional goodbye notes",
-    href: "/messages/breakup-messages/1",
+    href: "/messages/breakup-messages",
     tag: "Heartbreak",
     accent: "from-gray-500 to-slate-600",
     count: 380,
@@ -260,7 +260,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Morning Texts for Her",
     description: "Sweet good morning texts for her, romantic wake-up messages and loving notes",
-    href: "/messages/morning-texts-for-her/1",
+    href: "/messages/morning-texts-for-her",
     tag: "For Her",
     accent: "from-pink-400 to-rose-500",
     count: 520,
@@ -268,7 +268,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Morning Texts for Him",
     description: "Sweet good morning texts for him, romantic wake-up messages and loving notes",
-    href: "/messages/morning-texts-for-him/1",
+    href: "/messages/morning-texts-for-him",
     tag: "For Him",
     accent: "from-blue-400 to-indigo-500",
     count: 480,
@@ -276,7 +276,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Night Texts for Her",
     description: "Sweet good night texts for her, romantic evening messages and loving bedtime notes",
-    href: "/messages/night-texts-for-her/1",
+    href: "/messages/night-texts-for-her",
     tag: "Night For Her",
     accent: "from-indigo-400 to-purple-500",
     count: 450,
@@ -284,7 +284,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Night Texts for Him",
     description: "Sweet good night texts for him, romantic evening messages and loving bedtime notes",
-    href: "/messages/night-texts-for-him/1",
+    href: "/messages/night-texts-for-him",
     tag: "Night For Him",
     accent: "from-blue-400 to-indigo-500",
     count: 420,
@@ -292,7 +292,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Paragraphs for Boyfriend",
     description: "Heartfelt long paragraphs for boyfriend, emotional love letters and deep messages",
-    href: "/messages/paragraphs-for-boyfriend/1",
+    href: "/messages/paragraphs-for-boyfriend",
     tag: "For Boyfriend",
     accent: "from-blue-500 to-indigo-600",
     count: 380,
@@ -300,7 +300,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Paragraphs for Girlfriend",
     description: "Heartfelt long paragraphs for girlfriend, emotional love letters and deep messages",
-    href: "/messages/paragraphs-for-girlfriend/1",
+    href: "/messages/paragraphs-for-girlfriend",
     tag: "For Girlfriend",
     accent: "from-pink-400 to-rose-500",
     count: 400,
@@ -308,7 +308,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Paragraphs for Husband",
     description: "Heartfelt long paragraphs for husband, emotional love notes and deep messages",
-    href: "/messages/paragraphs-for-husband/1",
+    href: "/messages/paragraphs-for-husband",
     tag: "For Husband",
     accent: "from-indigo-500 to-blue-600",
     count: 360,
@@ -316,7 +316,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Paragraphs for Wife",
     description: "Heartfelt long paragraphs for wife, emotional love notes and deep messages",
-    href: "/messages/paragraphs-for-wife/1",
+    href: "/messages/paragraphs-for-wife",
     tag: "For Wife",
     accent: "from-rose-400 to-pink-600",
     count: 370,
@@ -326,7 +326,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Christmas Love Messages",
     description: "Romantic Christmas texts, holiday love messages and heartfelt festive wishes",
-    href: "/messages/christmas-love-messages/1",
+    href: "/messages/christmas-love-messages",
     tag: "Christmas Love",
     accent: "from-red-500 to-green-600",
     count: 320,
@@ -334,7 +334,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "New Year Love Messages",
     description: "Romantic New Year texts, fresh start love messages and heartfelt wishes",
-    href: "/messages/new-year-love-messages/1",
+    href: "/messages/new-year-love-messages",
     tag: "New Year",
     accent: "from-purple-400 to-indigo-500",
     count: 280,
@@ -342,7 +342,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Flirty Text Messages",
     description: "Playful flirty texts, cute teasing messages and romantic flirtatious notes",
-    href: "/messages/flirty-text-messages/1",
+    href: "/messages/flirty-text-messages",
     tag: "Flirty",
     accent: "from-pink-400 to-rose-500",
     count: 520,
@@ -350,7 +350,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Cute Text Messages",
     description: "Adorable cute texts, sweet love notes and heart-melting messages",
-    href: "/messages/cute-text-messages/1",
+    href: "/messages/cute-text-messages",
     tag: "Cute Love",
     accent: "from-pink-300 to-rose-400",
     count: 480,
@@ -358,7 +358,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Long Distance Messages",
     description: "Heartfelt long distance relationship texts, missing you messages and love notes",
-    href: "/messages/long-distance-messages/1",
+    href: "/messages/long-distance-messages",
     tag: "Distance Love",
     accent: "from-violet-500 to-indigo-600",
     count: 620,
@@ -366,7 +366,7 @@ const messageCategories: MessageCategory[] = [
   {
     title: "Relationship Messages",
     description: "Inspiring relationship texts, love and commitment messages and heartfelt couple notes",
-    href: "/messages/relationship-messages/1",
+    href: "/messages/relationship-messages",
     tag: "Relationship",
     accent: "from-blue-500 to-indigo-600",
     count: 580,
@@ -643,7 +643,7 @@ export default function MessagesPage() {
             {/* FEATURED COLLECTION - FULLY RESPONSIVE */}
             <div className="max-w-[1700px] mx-auto mb-16 sm:mb-24 lg:mb-32">
               <Link
-                href="/messages/love-messages/1"
+                href="/messages/love-messages"
                 className="group relative overflow-hidden rounded-[32px] sm:rounded-[48px] bg-gradient-to-br from-pink-500 to-rose-600 min-h-[350px] sm:min-h-[400px] sm:min-h-[500px] shadow-[0_20px_60px_rgba(255,105,180,0.25)] hover:shadow-[0_30px_80px_rgba(255,105,180,0.35)] transition-all duration-700"
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-pink-500/90 to-rose-600/90" />

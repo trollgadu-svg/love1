@@ -190,9 +190,24 @@ export function createSEOMetadata(params: {
   const fullTitle = `${title} - LoveVerse`;
 
   return {
+    metadataBase: new URL(SITE_URL),
     title,
     description,
     keywords: keywords.length > 0 ? keywords : undefined,
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-snippet": -1,
+        "max-image-preview": "large",
+        "max-video-preview": -1,
+      },
+    },
     
     openGraph: {
       title: fullTitle,
@@ -217,16 +232,9 @@ export function createSEOMetadata(params: {
       description,
       images: [imageUrl],
     },
-    
-    alternates: {
-      canonical: canonicalUrl,
-    },
   };
 }
 
-/**
- * Create canonical URL
- */
 export function getCanonical(path: string): string {
   return `${SITE_URL}/${path.replace(/^\//, "")}`;
 }

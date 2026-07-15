@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Privacy Policy | LoveVerse - Your Privacy Matters",
   description:
     "Learn how LoveVerse collects, uses, and protects your information while providing premium romantic experiences, proposal ideas, quotes, and love stories.",
+  alternates: {
+    canonical: "https://myloveverse.com/privacy-policy",
+  },
 };
 
 const sections = [

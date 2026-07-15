@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "FAQ | LoveVerse - Frequently Asked Questions",
   description:
     "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
+  alternates: {
+    canonical: "https://myloveverse.com/faq",
+  },
 };
 
 const faqs = [

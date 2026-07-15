@@ -19,6 +19,9 @@ export const metadata: Metadata = {
     description:
       'Explore meaningful soulmate gifts, personalized keepsakes, luxury experiences, and unforgettable romantic ideas for your forever person.',
   },
+  alternates: {
+    canonical: "https://myloveverse.com/gifts/soulmate-gifts",
+  },
 };
 
 const finderWho = [

@@ -59,6 +59,9 @@ export const metadata: Metadata = {
       "Play the best free online love games for couples. Try Love Calculator, Couple Quiz, Would You Rather Couples, and more fun relationship games.",
     images: [{ url: "https://myloveverse.com/love-games", width: 1200, height: 630 }],
   },
+  alternates: {
+    canonical: "https://myloveverse.com/love-games",
+  },
 };
 
 const stats = [

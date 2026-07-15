@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import type { LoveStory, FAQItem } from "@/types/loveStories";
 
 import { realLoveStories } from "./data/realLoveStories";
@@ -360,6 +361,24 @@ export default function LoveStoriesPage() {
 
         {/* 11. INTERNAL LINKS HUB */}
         <InternalLinksHub />
+        
+        {/* 11b. BROWSE ALL CATEGORIES - Direct Links */}
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-[rgba(23,23,23,0.06)]">
+          <h2 className="font-playfair text-2xl sm:text-3xl text-[#1A1A2E] mb-6">Browse All Story Categories</h2>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <Link href="/love-stories/soulmate-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Soulmate Stories</Link>
+            <Link href="/love-stories/proposal-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Proposal Stories</Link>
+            <Link href="/love-stories/heartbreak-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Heartbreak Stories</Link>
+            <Link href="/love-stories/long-distance-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Long Distance Stories</Link>
+            <Link href="/love-stories/college-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">College Love Stories</Link>
+            <Link href="/love-stories/romantic-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Romantic Stories</Link>
+            <Link href="/love-stories/real-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Real Love Stories</Link>
+            <Link href="/love-stories/emotional-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Emotional Stories</Link>
+          </div>
+          <div className="flex justify-center mt-6">
+            <Link href="/love-stories/submit" className="inline-flex items-center gap-2 px-6 py-3 bg-[#1A1A2E] text-white rounded-xl text-sm hover:bg-[#2A2A4E] transition-all">Share Your Love Story</Link>
+          </div>
+        </section>
 
         {/* 12. LOVEVERSE PHILOSOPHY - Manifesto section */}
         <LoveVersePhilosophy />

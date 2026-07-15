@@ -85,7 +85,7 @@ const faqItems = [
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(instagramCaptions.length / QUOTES_PER_PAGE);
-  return Array.from({ length: totalPages }, (_, i) => ({ page: String(i + 1) }));
+  return Array.from({ length: Math.max(totalPages - 1, 0) }, (_, i) => ({ page: String(i + 2) }));
 }
 
 export async function generateMetadata({
@@ -99,7 +99,8 @@ export async function generateMetadata({
   const quotesPreview = instagramCaptions
     .slice(start, start + 3)
     .join(" • ");
-  const pageUrl = `https://myloveverse.com/quotes/instagram-captions/${page}`;
+  const basePath = "/quotes/instagram-captions";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
   const title =
     pageTitles[currentPage] ??
     `Instagram Captions - Page ${currentPage} | LoveVerse`;
@@ -128,7 +129,7 @@ export async function generateMetadata({
       canonical: pageUrl,
     },
     robots: {
-      index: currentPage === 1,
+      index: currentPage !== 1,
       follow: true,
     },
     openGraph: {
@@ -285,37 +286,37 @@ export default async function InstagramCaptionsPage({
                 {
                   title: "Anniversary Quotes",
                   label: "Romantic Collection",
-                  href: "/quotes/anniversary-quotes/1",
+                  href: "/quotes/anniversary-quotes",
                   desc: "Celebrate relationship milestones, forever moments and romantic memories with the most beautiful anniversary quotes.",
                 },
                 {
                   title: "Quotes For Wife",
                   label: "Wife Collection",
-                  href: "/quotes/quotes-for-wife/1",
+                  href: "/quotes/quotes-for-wife",
                   desc: "Romantic quotes for wife, heartfelt love messages, and emotional husband to wife sayings.",
                 },
                 {
                   title: "Quotes For Husband",
                   label: "Husband Collection",
-                  href: "/quotes/quotes-for-husband/1",
+                  href: "/quotes/quotes-for-husband",
                   desc: "Romantic quotes for husband, appreciation messages, and deep love words from wife to husband.",
                 },
                 {
                   title: "Cute Love Quotes",
                   label: "Cute Collection",
-                  href: "/quotes/cute-love-quotes/1",
+                  href: "/quotes/cute-love-quotes",
                   desc: "Adorable cute love quotes, sweet couple messages, and romantic relationship captions.",
                 },
                 {
                   title: "Heart Touching Quotes",
                   label: "Emotional Collection",
-                  href: "/quotes/heart-touching-love-quotes/1",
+                  href: "/quotes/heart-touching-love-quotes",
                   desc: "Deep emotional love messages, soulmate feelings, forever-love words and heartfelt romantic quotes.",
                 },
                 {
                   title: "Love Proposal Quotes",
                   label: "Proposal Collection",
-                  href: "/quotes/love-proposal-quotes/1",
+                  href: "/quotes/love-proposal-quotes",
                   desc: "Beautiful proposal quotes, romantic confession lines, and emotional words for unforgettable moments.",
                 },
               ].map((item) => (

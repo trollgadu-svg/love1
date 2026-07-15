@@ -1,0 +1,336 @@
+{
+  "generatedAt": "2026-07-15T18:32:56.433Z",
+  "expectedRedirectStatus": 301,
+  "expectedRedirects": [
+    {
+      "source": "https://myloveverse.com/quotes/anniversary-quotes/1",
+      "destination": "https://myloveverse.com/quotes/anniversary-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/cute-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/cute-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/deep-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/deep-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/friendship-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/friendship-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/funny-anniversary-quotes/1",
+      "destination": "https://myloveverse.com/quotes/funny-anniversary-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/good-morning-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/good-morning-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/heart-touching-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/heart-touching-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/i-love-you-quotes/1",
+      "destination": "https://myloveverse.com/quotes/i-love-you-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/instagram-anniversary-captions/1",
+      "destination": "https://myloveverse.com/quotes/instagram-anniversary-captions",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/instagram-captions/1",
+      "destination": "https://myloveverse.com/quotes/instagram-captions",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/long-distance-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/long-distance-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/love-proposal-quotes/1",
+      "destination": "https://myloveverse.com/quotes/love-proposal-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/marriage-quotes/1",
+      "destination": "https://myloveverse.com/quotes/marriage-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/missing-you-quotes/1",
+      "destination": "https://myloveverse.com/quotes/missing-you-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/quotes-for-husband/1",
+      "destination": "https://myloveverse.com/quotes/quotes-for-husband",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/quotes-for-wife/1",
+      "destination": "https://myloveverse.com/quotes/quotes-for-wife",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/relationship-quotes/1",
+      "destination": "https://myloveverse.com/quotes/relationship-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/romantic-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/romantic-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/sad-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/sad-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/short-anniversary-captions/1",
+      "destination": "https://myloveverse.com/quotes/short-anniversary-captions",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/short-love-quotes/1",
+      "destination": "https://myloveverse.com/quotes/short-love-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/quotes/soulmate-quotes/1",
+      "destination": "https://myloveverse.com/quotes/soulmate-quotes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/anniversary-messages/1",
+      "destination": "https://myloveverse.com/messages/anniversary-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/apology-messages/1",
+      "destination": "https://myloveverse.com/messages/apology-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/appreciation-messages/1",
+      "destination": "https://myloveverse.com/messages/appreciation-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/birthday-messages-for-boyfriend/1",
+      "destination": "https://myloveverse.com/messages/birthday-messages-for-boyfriend",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/birthday-messages-for-girlfriend/1",
+      "destination": "https://myloveverse.com/messages/birthday-messages-for-girlfriend",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/birthday-messages-for-husband/1",
+      "destination": "https://myloveverse.com/messages/birthday-messages-for-husband",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/birthday-messages-for-wife/1",
+      "destination": "https://myloveverse.com/messages/birthday-messages-for-wife",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/breakup-messages/1",
+      "destination": "https://myloveverse.com/messages/breakup-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/christmas-love-messages/1",
+      "destination": "https://myloveverse.com/messages/christmas-love-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/congratulations-messages/1",
+      "destination": "https://myloveverse.com/messages/congratulations-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/cute-text-messages/1",
+      "destination": "https://myloveverse.com/messages/cute-text-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/deep-love-messages/1",
+      "destination": "https://myloveverse.com/messages/deep-love-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/emotional-love-messages/1",
+      "destination": "https://myloveverse.com/messages/emotional-love-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/engagement-messages/1",
+      "destination": "https://myloveverse.com/messages/engagement-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/flirty-text-messages/1",
+      "destination": "https://myloveverse.com/messages/flirty-text-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/get-well-soon-love-messages/1",
+      "destination": "https://myloveverse.com/messages/get-well-soon-love-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/good-luck-messages/1",
+      "destination": "https://myloveverse.com/messages/good-luck-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/good-morning-messages/1",
+      "destination": "https://myloveverse.com/messages/good-morning-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/good-night-messages/1",
+      "destination": "https://myloveverse.com/messages/good-night-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/i-love-you-messages/1",
+      "destination": "https://myloveverse.com/messages/i-love-you-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/long-distance-messages/1",
+      "destination": "https://myloveverse.com/messages/long-distance-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/love-messages/1",
+      "destination": "https://myloveverse.com/messages/love-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/marriage-wishes/1",
+      "destination": "https://myloveverse.com/messages/marriage-wishes",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/miss-you-messages/1",
+      "destination": "https://myloveverse.com/messages/miss-you-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/morning-texts-for-her/1",
+      "destination": "https://myloveverse.com/messages/morning-texts-for-her",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/morning-texts-for-him/1",
+      "destination": "https://myloveverse.com/messages/morning-texts-for-him",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/new-year-love-messages/1",
+      "destination": "https://myloveverse.com/messages/new-year-love-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/night-texts-for-her/1",
+      "destination": "https://myloveverse.com/messages/night-texts-for-her",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/night-texts-for-him/1",
+      "destination": "https://myloveverse.com/messages/night-texts-for-him",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/paragraphs-for-boyfriend/1",
+      "destination": "https://myloveverse.com/messages/paragraphs-for-boyfriend",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/paragraphs-for-girlfriend/1",
+      "destination": "https://myloveverse.com/messages/paragraphs-for-girlfriend",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/paragraphs-for-husband/1",
+      "destination": "https://myloveverse.com/messages/paragraphs-for-husband",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/paragraphs-for-wife/1",
+      "destination": "https://myloveverse.com/messages/paragraphs-for-wife",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/proposal-messages/1",
+      "destination": "https://myloveverse.com/messages/proposal-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/relationship-messages/1",
+      "destination": "https://myloveverse.com/messages/relationship-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/romantic-messages/1",
+      "destination": "https://myloveverse.com/messages/romantic-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/sorry-messages/1",
+      "destination": "https://myloveverse.com/messages/sorry-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/soulmate-messages/1",
+      "destination": "https://myloveverse.com/messages/soulmate-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/thank-you-love-messages/1",
+      "destination": "https://myloveverse.com/messages/thank-you-love-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/thinking-of-you-messages/1",
+      "destination": "https://myloveverse.com/messages/thinking-of-you-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/valentine-messages/1",
+      "destination": "https://myloveverse.com/messages/valentine-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/wedding-anniversary-messages/1",
+      "destination": "https://myloveverse.com/messages/wedding-anniversary-messages",
+      "expectedStatus": 301
+    },
+    {
+      "source": "https://myloveverse.com/messages/wedding-wishes/1",
+      "destination": "https://myloveverse.com/messages/wedding-wishes",
+      "expectedStatus": 301
+    }
+  ],
+  "runtimeValidation": {
+    "status": "pending",
+    "note": "Runtime HTTP checks are added after local server validation.",
+    "results": []
+  }
+}

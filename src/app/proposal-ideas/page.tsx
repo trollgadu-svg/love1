@@ -117,6 +117,29 @@ export const metadata: Metadata = {
   },
 };
 
+import Link from "next/link";
+
 export default function Page() {
-  return <ProposalIdeasPage />;
+  return (
+    <>
+      <ProposalIdeasPage />
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-gray-200">
+        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Browse Proposal Categories</h2>
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+          <Link href="/proposal-ideas/romantic-proposals" className="px-4 py-3 bg-gray-50 rounded-xl text-sm text-gray-700 hover:bg-gray-900 hover:text-white transition-all text-center font-medium">Romantic Proposals</Link>
+          <Link href="/proposal-ideas/beach-proposals" className="px-4 py-3 bg-gray-50 rounded-xl text-sm text-gray-700 hover:bg-gray-900 hover:text-white transition-all text-center font-medium">Beach Proposals</Link>
+          <Link href="/proposal-ideas/adventure-proposals" className="px-4 py-3 bg-gray-50 rounded-xl text-sm text-gray-700 hover:bg-gray-900 hover:text-white transition-all text-center font-medium">Adventure Proposals</Link>
+          <Link href="/proposal-ideas/destination-proposals" className="px-4 py-3 bg-gray-50 rounded-xl text-sm text-gray-700 hover:bg-gray-900 hover:text-white transition-all text-center font-medium">Destination Proposals</Link>
+          <Link href="/proposal-ideas/surprise-proposals" className="px-4 py-3 bg-gray-50 rounded-xl text-sm text-gray-700 hover:bg-gray-900 hover:text-white transition-all text-center font-medium">Surprise Proposals</Link>
+        </div>
+        <div className="flex justify-center gap-4 mt-6">
+          <Link href="/proposal-ideas/page/2" className="px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-600 hover:bg-gray-200 transition-all">Page 2</Link>
+          <Link href="/proposal-ideas/page/3" className="px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-600 hover:bg-gray-200 transition-all">Page 3</Link>
+        </div>
+        <div className="flex justify-center mt-4">
+          <Link href="/my-proposals" className="px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-600 hover:bg-gray-200 transition-all">My Proposals</Link>
+        </div>
+      </section>
+    </>
+  );
 }

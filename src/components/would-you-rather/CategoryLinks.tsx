@@ -19,8 +19,8 @@ interface CategoryLinksProps {
 export default function CategoryLinks({ current, title = "Explore Other Categories" }: CategoryLinksProps) {
   return (
     <div className="mb-16">
-      <h2 className="text-2xl font-black text-white mb-6">{title}</h2>
-      <div className="flex flex-wrap gap-3">
+      <h2 className="text-2xl sm:text-3xl font-black text-white mb-6 text-center sm:text-left">{title}</h2>
+      <div className="flex flex-wrap justify-center sm:justify-start gap-3">
         {categories.map((cat) => {
           const isActive = current && cat.href === current;
           return (

@@ -2084,6 +2084,21 @@ export default function LoveLettersHub() {
           </div>
         </div>
       </section>
+
+      {/* More Love Letter Collections - Internal Links */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h2 className="text-2xl sm:text-3xl font-bold text-[#1A1A2E] font-playfair mb-6">More Love Letter Collections</h2>
+        <div className="flex flex-wrap gap-3">
+          <Link href="/love-letters/first-love-letter" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">First Love Letters</Link>
+          <Link href="/love-letters/long-love-letters" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">Long Love Letters</Link>
+          <Link href="/love-letters/short-love-letters" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">Short Love Letters</Link>
+          <Link href="/love-letters/valentines-love-letters" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">Valentine's Love Letters</Link>
+          <Link href="/love-letters/deep-love-letters" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">Deep Love Letters</Link>
+          <Link href="/love-letters/anniversary-love-letters" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">Anniversary Love Letters</Link>
+          <Link href="/love-letters/apology-love-letters" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">Apology Love Letters</Link>
+          <Link href="/love-letters/birthday-love-letters" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">Birthday Love Letters</Link>
+        </div>
+      </section>
     </main>
   );
 }

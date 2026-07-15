@@ -12,7 +12,7 @@ const quoteCategories = [
     title: "Proposal Quotes",
     description:
       "Romantic proposal words, forever promises and magical love confessions.",
-    href: "/quotes/love-proposal-quotes/1",
+    href: "/quotes/love-proposal-quotes",
     image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780911169/gift-habeshaw-Fs_c9Dh4BZU-unsplash_y3g2u5.jpg",
     preview:
       "Will you make my life beautiful forever?",
@@ -24,7 +24,7 @@ const quoteCategories = [
     title: "Sad Quotes",
     description:
       "Heart-touching emotional quotes about heartbreak, pain and memories.",
-    href: "/quotes/sad-love-quotes/1",
+    href: "/quotes/sad-love-quotes",
     image: 
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780911168/m-T9THJMIIMPM-unsplash_qbbttd.jpg",    preview:
       "Some memories never stop hurting.",
@@ -36,7 +36,7 @@ const quoteCategories = [
     title: "Marriage Quotes",
     description:
       "Beautiful forever promises, soulmate emotions and wedding memories.",
-    href: "/quotes/marriage-quotes/1",
+    href: "/quotes/marriage-quotes",
     image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780911169/drew-coffman-llWjwo200fo-unsplash_io4dng.jpg",
     preview:
@@ -49,7 +49,7 @@ const quoteCategories = [
     title: "Friendship Quotes",
     description:
       "Beautiful friendship bonds, loyal memories and emotional connections.",
-    href: "/quotes/friendship-love-quotes/1",
+    href: "/quotes/friendship-love-quotes",
     image:
       "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1400&auto=format&fit=crop",
     preview:
@@ -63,7 +63,7 @@ const quoteCategories = [
     title: "Cute Quotes",
     description:
       "Adorable romantic lines, sweet relationship moments and lovable words.",
-    href: "/quotes/cute-love-quotes/1",
+    href: "/quotes/cute-love-quotes",
     image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780911169/meiying-ng-OrwkD-iWgqg-unsplash_uxfqm4.jpg",
     preview:
@@ -76,7 +76,7 @@ const quoteCategories = [
     title: "Anniversary Quotes",
     description:
       "Celebrate relationship milestones, forever moments and romantic memories.",
-    href: "/quotes/anniversary-quotes/1",
+    href: "/quotes/anniversary-quotes",
     image:
       "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1400&auto=format&fit=crop",
     preview:
@@ -88,7 +88,7 @@ const quoteCategories = [
   title: "Heart Touching Quotes",
   description:
     "Deep emotional love words filled with unforgettable feelings and romantic emotions.",
-  href: "/quotes/heart-touching-love-quotes/1",
+  href: "/quotes/heart-touching-love-quotes",
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780911167/oleg-illarionov-Oy2DiS1XXGc-unsplash_mt4qxk.jpg",
   preview:
@@ -100,7 +100,7 @@ const quoteCategories = [
   title: "Good Morning Quotes",
   description:
     "Sweet romantic morning wishes and beautiful wake-up messages for your loved one.",
-  href: "/quotes/good-morning-love-quotes/1",
+  href: "/quotes/good-morning-love-quotes",
   image:
     "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1400&auto=format&fit=crop",
   preview:
@@ -112,7 +112,7 @@ const quoteCategories = [
   title: "Long Distance Quotes",
   description:
     "Heartfelt long distance relationship quotes about missing someone and forever love.",
-  href: "/quotes/long-distance-love-quotes/1",
+  href: "/quotes/long-distance-love-quotes",
   image:
   "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780911177/freestocks-mw6Onwg4frY-unsplash_izh5y6.jpg",
   preview:
@@ -124,7 +124,7 @@ const quoteCategories = [
   title: "Quotes For Husband",
   description:
     "Beautiful love quotes for husband, heartfelt wife to husband messages and romantic husband sayings.",
-  href: "/quotes/quotes-for-husband/1",
+  href: "/quotes/quotes-for-husband",
   image: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1400&auto=format&fit=crop",
   preview: "You are the anchor of my life and the love of my heart.",
   tag: "Husband Love",
@@ -134,7 +134,7 @@ const quoteCategories = [
   title: "Quotes For Wife",
   description:
     "Sweet romantic quotes for wife, husband to wife messages and emotional love words for your better half.",
-  href: "/quotes/quotes-for-wife/1",
+  href: "/quotes/quotes-for-wife",
   image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1400&auto=format&fit=crop",
   preview: "You are the woman my heart always dreamed of.",
   tag: "Wife Love",
@@ -144,7 +144,7 @@ const quoteCategories = [
   title: "Funny Anniversary Quotes",
   description:
     "Funny anniversary sayings, hilarious marriage quotes, and humorous couple captions for social media.",
-  href: "/quotes/funny-anniversary-quotes/1",
+  href: "/quotes/funny-anniversary-quotes",
   image: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1400&auto=format&fit=crop",
   preview: "I still like you even after all these years.",
   tag: "Funny Love",
@@ -154,7 +154,7 @@ const quoteCategories = [
   title: "Short Anniversary Captions",
   description:
     "Short sweet anniversary captions, brief love messages and concise romantic sayings for your special day.",
-  href: "/quotes/short-anniversary-captions/1",
+  href: "/quotes/short-anniversary-captions",
   image: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1400&auto=format&fit=crop",
   preview: "Still in love, still together, still us.",
   tag: "Short Love",
@@ -164,7 +164,7 @@ const quoteCategories = [
   title: "Instagram Anniversary Captions",
   description:
     "Trendy Instagram anniversary captions, social media love quotes and hashtag-ready romantic posts.",
-  href: "/quotes/instagram-anniversary-captions/1",
+  href: "/quotes/instagram-anniversary-captions",
   image: "https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=1400&auto=format&fit=crop",
   preview: "Another year of us. Still my forever person.",
   tag: "Instagram Love",
@@ -174,7 +174,7 @@ const quoteCategories = [
   title: "Romantic Love Quotes",
   description:
     "Heartfelt romantic love quotes, soulmate messages and deep relationship captions for couples.",
-  href: "/quotes/romantic-love-quotes/1",
+  href: "/quotes/romantic-love-quotes",
   image: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1400&auto=format&fit=crop",
   preview: "Every moment with you feels like a beautiful dream.",
   tag: "Romantic Love",
@@ -184,7 +184,7 @@ const quoteCategories = [
   title: "Deep Love Quotes",
   description:
     "Soul-stirring deep love quotes, profound connection messages and emotional captions for true soulmates.",
-  href: "/quotes/deep-love-quotes/1",
+  href: "/quotes/deep-love-quotes",
   image: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=1400&auto=format&fit=crop",
   preview: "Your love reaches places in my heart I never knew existed.",
   tag: "Deep Love",
@@ -194,7 +194,7 @@ const quoteCategories = [
   title: "I Love You Quotes",
   description:
     "Beautiful I love you quotes, romantic messages and emotional ways to express your love to someone special.",
-  href: "/quotes/i-love-you-quotes/1",
+  href: "/quotes/i-love-you-quotes",
   image: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1400&auto=format&fit=crop",
   preview: "I love you not only for who you are but for who I am when I'm with you.",
   tag: "Love Expression",
@@ -204,7 +204,7 @@ const quoteCategories = [
   title: "Soulmate Quotes",
   description:
     "Heartfelt soulmate quotes, twin flame messages and eternal love sayings for your one true love.",
-  href: "/quotes/soulmate-quotes/1",
+  href: "/quotes/soulmate-quotes",
   image: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1400&auto=format&fit=crop",
   preview: "Two souls, one heart, an unbreakable connection.",
   tag: "Soulmates",
@@ -214,7 +214,7 @@ const quoteCategories = [
   title: "Relationship Quotes",
   description:
     "Inspiring relationship quotes, love and trust messages, commitment captions and emotional couple sayings.",
-  href: "/quotes/relationship-quotes/1",
+  href: "/quotes/relationship-quotes",
   image: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1400&auto=format&fit=crop",
   preview: "A strong relationship is built on trust, respect and an unshakable bond.",
   tag: "Relationship Love",
@@ -224,7 +224,7 @@ const quoteCategories = [
   title: "Short Love Quotes",
   description:
     "Sweet short love quotes, cute romantic messages and powerful little captions perfect for any moment.",
-  href: "/quotes/short-love-quotes/1",
+  href: "/quotes/short-love-quotes",
   image: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1400&auto=format&fit=crop",
   preview: "You are my sun, my moon, and all my stars.",
   tag: "Short & Sweet",
@@ -234,7 +234,7 @@ const quoteCategories = [
   title: "Missing You Quotes",
   description:
     "Heartfelt missing you quotes, emotional long-distance love messages and I miss you captions for your loved one.",
-  href: "/quotes/missing-you-quotes/1",
+  href: "/quotes/missing-you-quotes",
   image: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=1400&auto=format&fit=crop",
   preview: "Distance means so little when someone means so much.",
   tag: "Missing You",

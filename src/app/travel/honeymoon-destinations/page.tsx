@@ -40,6 +40,9 @@ export const metadata = {
       "/travel/honeymoon-cover.jpg",
     ],
   },
+  alternates: {
+    canonical: "https://myloveverse.com/travel/honeymoon-destinations",
+  },
 };
 
 export default function Page() {

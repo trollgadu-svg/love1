@@ -87,36 +87,38 @@ export function MessageCollectionPage({
   const makeMessageText = (msg: string) =>
     `${msg}\n\nShare this beautiful LoveVerse message with someone special!\n${getShareUrl()}`;
 
-  const pageUrl = `${routeBase}/${currentPage}`;
   const isSecondOrLaterPage = currentPage > 1;
+  const pageUrl = isSecondOrLaterPage ? `${routeBase}/${currentPage}` : routeBase;
+  const previousPageUrl =
+    currentPage > 2 ? `${routeBase}/${currentPage - 1}` : routeBase;
 
   const messageCategories = useMemo(() => [
-    { name: "Love Messages", href: "/messages/love-messages/1", emoji: "💕" },
-    { name: "Romantic Messages", href: "/messages/romantic-messages/1", emoji: "❤️" },
-    { name: "Good Morning", href: "/messages/good-morning-messages/1", emoji: "🌅" },
-    { name: "Good Night", href: "/messages/good-night-messages/1", emoji: "🌙" },
-    { name: "Miss You", href: "/messages/miss-you-messages/1", emoji: "💗" },
-    { name: "Anniversary", href: "/messages/anniversary-messages/1", emoji: "🥂" },
+    { name: "Love Messages", href: "/messages/love-messages", emoji: "💕" },
+    { name: "Romantic Messages", href: "/messages/romantic-messages", emoji: "❤️" },
+    { name: "Good Morning", href: "/messages/good-morning-messages", emoji: "🌅" },
+    { name: "Good Night", href: "/messages/good-night-messages", emoji: "🌙" },
+    { name: "Miss You", href: "/messages/miss-you-messages", emoji: "💗" },
+    { name: "Anniversary", href: "/messages/anniversary-messages", emoji: "🥂" },
   ], []);
 
   const defaultInternalLinks = useMemo(() => [
-    { name: "Love Messages", href: "/messages/love-messages/1" },
-    { name: "Romantic Messages", href: "/messages/romantic-messages/1" },
-    { name: "Good Morning Messages", href: "/messages/good-morning-messages/1" },
-    { name: "Good Night Messages", href: "/messages/good-night-messages/1" },
-    { name: "Anniversary Messages", href: "/messages/anniversary-messages/1" },
-    { name: "Apology Messages", href: "/messages/apology-messages/1" },
+    { name: "Love Messages", href: "/messages/love-messages" },
+    { name: "Romantic Messages", href: "/messages/romantic-messages" },
+    { name: "Good Morning Messages", href: "/messages/good-morning-messages" },
+    { name: "Good Night Messages", href: "/messages/good-night-messages" },
+    { name: "Anniversary Messages", href: "/messages/anniversary-messages" },
+    { name: "Apology Messages", href: "/messages/apology-messages" },
   ], []);
 
   const defaultPeopleAlsoSearch = useMemo(() => [
-    { name: "Love Messages", href: "/messages/love-messages/1" },
-    { name: "Good Morning Texts", href: "/messages/good-morning-messages/1" },
-    { name: "Good Night Texts", href: "/messages/good-night-messages/1" },
-    { name: "Miss You Messages", href: "/messages/miss-you-messages/1" },
-    { name: "Anniversary Messages", href: "/messages/anniversary-messages/1" },
-    { name: "Birthday Messages", href: "/messages/birthday-messages-for-girlfriend/1" },
-    { name: "Romantic Texts", href: "/messages/romantic-messages/1" },
-    { name: "Flirty Texts", href: "/messages/flirty-text-messages/1" },
+    { name: "Love Messages", href: "/messages/love-messages" },
+    { name: "Good Morning Texts", href: "/messages/good-morning-messages" },
+    { name: "Good Night Texts", href: "/messages/good-night-messages" },
+    { name: "Miss You Messages", href: "/messages/miss-you-messages" },
+    { name: "Anniversary Messages", href: "/messages/anniversary-messages" },
+    { name: "Birthday Messages", href: "/messages/birthday-messages-for-girlfriend" },
+    { name: "Romantic Texts", href: "/messages/romantic-messages" },
+    { name: "Flirty Texts", href: "/messages/flirty-text-messages" },
   ], []);
 
   const mainSeoSections: SEOSection[] = [
@@ -612,7 +614,7 @@ export function MessageCollectionPage({
           <div className="flex items-center justify-center gap-2 sm:gap-3 mt-16 flex-wrap">
             {currentPage > 1 && (
               <Link
-                href={`${routeBase}/${currentPage - 1}`}
+                href={previousPageUrl}
                 className="w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center text-base font-medium bg-white border border-[#EDE8E2] text-[#6B7280] hover:border-[#D4AF37]/30 hover:text-[#1B1B1B] transition-all duration-300"
                 rel="prev"
                 aria-label={`Previous page: Page ${currentPage - 1}`}
@@ -621,7 +623,7 @@ export function MessageCollectionPage({
               </Link>
             )}
             <Link
-              href={`${routeBase}/1`}
+              href={routeBase}
               className={`w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center text-xs sm:text-sm font-medium transition-all duration-300 ${
                 currentPage === 1 ? "bg-[#1B1B1B] text-white shadow-md" : "bg-white border border-[#EDE8E2] text-[#6B7280] hover:border-[#D4AF37]/30 hover:text-[#1B1B1B]"
               }`}

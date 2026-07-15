@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: 'Best Gifts For Wife (2026): Romantic & Luxury Ideas | LoveVerse',
   description: 'Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.',
   keywords: 'gifts for wife, best gifts for wife, romantic gifts for wife, anniversary gifts for wife, luxury wife gifts',
+  alternates: {
+    canonical: "https://myloveverse.com/gifts/gifts-for-wife",
+  },
 };
 
 export default function GiftsForWifePage() {

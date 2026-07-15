@@ -7,6 +7,9 @@ export const metadata: Metadata = {
     'LoveVerse tools for couples, including quizzes, generators, and calculators to strengthen communication, trust, romance, and relationship health.',
   keywords:
     'relationship tools, love language quiz, compatibility quiz, relationship health quiz, proposal cost calculator, anniversary calculator, date generator, love percentage calculator',
+  alternates: {
+    canonical: "https://myloveverse.com/tools",
+  },
 };
 
 const tools = [

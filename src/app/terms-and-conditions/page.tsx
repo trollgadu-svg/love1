@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Terms & Conditions | LoveVerse - Legal Agreement",
   description:
     "Read the Terms & Conditions governing the use of LoveVerse, including premium proposal ideas, quotes, stories, games, and romantic experiences.",
+  alternates: {
+    canonical: "https://myloveverse.com/terms-and-conditions",
+  },
 };
 
 const sections = [

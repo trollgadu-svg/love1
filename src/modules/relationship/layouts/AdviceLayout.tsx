@@ -23,14 +23,7 @@ export function AdviceLayout({ children }: AdviceLayoutProps) {
       <ReadingProgress />
 
       <main className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-6 sm:py-8 lg:py-12">
-        {mounted ? children : (
-          <div className="flex items-center justify-center min-h-[60vh]">
-            <div className="flex flex-col items-center gap-4">
-              <div className="h-8 w-8 rounded-full border-2 border-rose-500/30 border-t-rose-400 animate-spin" />
-              <p className="text-sm text-slate-500">Loading LoveVerse...</p>
-            </div>
-          </div>
-        )}
+        {children}
       </main>
 
       {/* Back to top */}

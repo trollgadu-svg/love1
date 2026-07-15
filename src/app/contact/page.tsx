@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Contact Us | LoveVerse - Get In Touch",
   description:
     "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
+  alternates: {
+    canonical: "https://myloveverse.com/contact",
+  },
 };
 
 const contactInfo = [

@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-07-15T14:50:00+05:30",
+  "validationType": "static-code-analysis",
+  "summary": {
+    "totalPagesScanned": 294,
+    "pagesWithExplicitCanonical": 200,
+    "pagesUsingHelperFunctionsForCanonical": 9,
+    "dynamicPagesWithGenerateMetadata": 77,
+    "nonIndexablePagesSkipped": 8,
+    "pagesTrulyMissingCanonical": 0
+  },
+  "canonicalSources": {
+    "inlineMetadata": 38,
+    "spreadPatternsMessages": 65,
+    "helperFunctions": {
+      "createSEOMetadata": 8,
+      "buildHubMetadata": 1
+    },
+    "layoutFiles": 4,
+    "dynamicDataDriven": 27,
+    "reExportsFixed": 2
+  },
+  "fixesApplied": {
+    "rootLayoutAlternatesRemoved": 1,
+    "staticPagesFixed": 38,
+    "layoutFilesCreated": 4,
+    "reExportPagesFixed": 2,
+    "travelPagesFixed": 1
+  },
+  "verification": {
+    "sitemapRoutes": 196,
+    "sitemapAllSelfCanonicalize": true,
+    "noStaleHoneymoonRoutes": true,
+    "noRedirectSourceInSitemap": true,
+    "noPageCanonicalizesToHomepage": true
+  }
+}

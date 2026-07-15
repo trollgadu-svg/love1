@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: '35 Romantic Gifts Under ₹1,000 ($12) That Feel Premium and Thoughtful | LoveVerse',
   description: 'Discover beautiful romantic gifts under ₹1,000 ($12) for girlfriends, boyfriends, and couples. Affordable luxury gift ideas with premium presentation.',
   keywords: 'romantic gifts under 1000, gifts under 1000 for girlfriend, gifts under 1000 for boyfriend, affordable luxury gifts, premium gift ideas under 1000, best gifts under 1000',
+  alternates: {
+    canonical: "https://myloveverse.com/gifts/under-1000",
+  },
 };
 
 const PriceTag = ({ inr, size = 'lg' }: { inr: number; size?: 'sm' | 'lg' }) => (

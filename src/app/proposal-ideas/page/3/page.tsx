@@ -12,6 +12,9 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://myloveverse.com/proposal-ideas/page/3",
   },
+  alternates: {
+    canonical: "https://myloveverse.com/proposal-ideas/page/3",
+  },
 };
 
 export default function Page() {

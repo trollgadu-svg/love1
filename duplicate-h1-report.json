@@ -1,0 +1,7 @@
+{
+  "scannedAt": "2026-07-15T14:00:00.000Z",
+  "totalRoutesScanned": 205,
+  "pagesWithDuplicateH1": [],
+  "issue": "none",
+  "note": "No pages have duplicate H1 tags. Every page renders exactly one visible <h1>. The root layout (src/app/layout.tsx) does NOT contain an <h1> - the brand name 'LoveVerse' in the Navbar is rendered as <span>, not a heading element."
+}

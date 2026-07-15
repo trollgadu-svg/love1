@@ -1,8 +1,8 @@
 # Internal Links Audit Report
 
-- **Date:** 2026-07-14T20:07:49.964Z
+- **Date:** 2026-07-15T17:50:08.892Z
 - **Total Routes:** 294
-- **Files Scanned:** 132
+- **Files Scanned:** 136
 - **Issues Found:** 0
 
 ## Summary
@@ -332,6 +332,8 @@
 - `src\app\compare\maldives-vs-bali\page.tsx`
 - `src\app\compare\paris-vs-santorini\page.tsx`
 - `src\app\contact\page.tsx`
+- `src\app\couple-adventures\couple-dice\page.tsx`
+- `src\app\couple-adventures\page.tsx`
 - `src\app\date-ideas\page.tsx`
 - `src\app\date-ideas\[slug]\page.tsx`
 - `src\app\disclaimer\page.tsx`
@@ -369,6 +371,7 @@
 - `src\app\love-letters\page.tsx`
 - `src\app\love-stories\heartbreak-stories\page.tsx`
 - `src\app\love-stories\long-distance-love-stories\page.tsx`
+- `src\app\love-stories\page.tsx`
 - `src\app\love-stories\proposal-stories\page.tsx`
 - `src\app\love-tools\categories\compatibility-calculators\page.tsx`
 - `src\app\love-tools\categories\compatibility-tests\page.tsx`
@@ -388,6 +391,7 @@
 - `src\app\love-tools\zodiac-compatibility-calculator\page.tsx`
 - `src\app\messages\page.tsx`
 - `src\app\privacy-policy\page.tsx`
+- `src\app\proposal-ideas\page.tsx`
 - `src\app\proposal-ideas\[slug]\page.tsx`
 - `src\app\quotes\page.tsx`
 - `src\app\relationship-advice\not-found.tsx`

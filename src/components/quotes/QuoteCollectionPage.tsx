@@ -31,23 +31,23 @@ type QuoteCollectionPageProps = {
 };
 
 const quoteCategories = [
-  { name: "Quotes For Husband", href: "/quotes/quotes-for-husband/1", emoji: "💑" },
-  { name: "Quotes For Wife", href: "/quotes/quotes-for-wife/1", emoji: "💕" },
-  { name: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes/1", emoji: "😄" },
-  { name: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions/1", emoji: "✨" },
-  { name: "Instagram Captions", href: "/quotes/instagram-anniversary-captions/1", emoji: "📸" },
-  { name: "Deep Love Messages", href: "/quotes/heart-touching-love-quotes/1", emoji: "💗" },
+  { name: "Quotes For Husband", href: "/quotes/quotes-for-husband", emoji: "💑" },
+  { name: "Quotes For Wife", href: "/quotes/quotes-for-wife", emoji: "💕" },
+  { name: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes", emoji: "😄" },
+  { name: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions", emoji: "✨" },
+  { name: "Instagram Captions", href: "/quotes/instagram-anniversary-captions", emoji: "📸" },
+  { name: "Deep Love Messages", href: "/quotes/heart-touching-love-quotes", emoji: "💗" },
 ];
 
 const popularSearches = [
-  { name: "Love Quotes", href: "/quotes/cute-love-quotes/1" },
-  { name: "Quotes For Husband", href: "/quotes/quotes-for-husband/1" },
-  { name: "Quotes For Wife", href: "/quotes/quotes-for-wife/1" },
-  { name: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes/1" },
-  { name: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions/1" },
-  { name: "Instagram Captions", href: "/quotes/instagram-anniversary-captions/1" },
-  { name: "Marriage Quotes", href: "/quotes/marriage-quotes/1" },
-  { name: "Anniversary Quotes", href: "/quotes/anniversary-quotes/1" },
+  { name: "Love Quotes", href: "/quotes/cute-love-quotes" },
+  { name: "Quotes For Husband", href: "/quotes/quotes-for-husband" },
+  { name: "Quotes For Wife", href: "/quotes/quotes-for-wife" },
+  { name: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes" },
+  { name: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions" },
+  { name: "Instagram Captions", href: "/quotes/instagram-anniversary-captions" },
+  { name: "Marriage Quotes", href: "/quotes/marriage-quotes" },
+  { name: "Anniversary Quotes", href: "/quotes/anniversary-quotes" },
 ];
 
 export function QuoteCollectionPage({
@@ -72,8 +72,10 @@ export function QuoteCollectionPage({
   const makeQuoteText = (quote: string) =>
     `${quote}\n\nShare this beautiful LoveVerse quote with someone special!\n${getShareUrl()}`;
 
-  const pageUrl = `${routeBase}/${currentPage}`;
   const isSecondOrLaterPage = currentPage > 1;
+  const pageUrl = isSecondOrLaterPage ? `${routeBase}/${currentPage}` : routeBase;
+  const previousPageUrl =
+    currentPage > 2 ? `${routeBase}/${currentPage - 1}` : routeBase;
 
   // Reduced to 5 SEO sections
   const mainSeoSections: SEOSection[] = [
@@ -534,7 +536,7 @@ export function QuoteCollectionPage({
             {/* Previous */}
             {currentPage > 1 && (
               <Link
-                href={`${routeBase}/${currentPage - 1}`}
+                href={previousPageUrl}
                 className="w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center text-base font-medium bg-white border border-[#EDE8E2] text-[#6B7280] hover:border-[#D4AF37]/30 hover:text-[#1B1B1B] transition-all duration-300"
               >
                 ←
@@ -543,7 +545,7 @@ export function QuoteCollectionPage({
 
             {/* First Page */}
             <Link
-              href={`${routeBase}/1`}
+              href={routeBase}
               className={`w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center text-xs sm:text-sm font-medium transition-all duration-300 ${
                 currentPage === 1
                   ? "bg-[#1B1B1B] text-white shadow-md"

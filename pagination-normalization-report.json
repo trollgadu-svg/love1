@@ -1,0 +1,545 @@
+{
+  "generatedAt": "2026-07-15T18:32:56.433Z",
+  "objective": "Normalize pagination so page 1 has only one canonical URL.",
+  "canonicalPageOneRule": "Base collection URL is page 1; /1 redirects to the base URL.",
+  "sections": {
+    "quotes": 22,
+    "messages": 43
+  },
+  "totals": {
+    "normalizedRoutes": 65,
+    "redirectsConfigured": 65,
+    "internalPageOneLinksRemaining": 0,
+    "sitemapPageOneEntriesRemaining": 0,
+    "staticParamsPageOneEntriesRemaining": 12,
+    "staticParamsPageTwoPlusEntries": 65
+  },
+  "checks": {
+    "noInternalLinksPointToPageOne": true,
+    "sitemapExcludesPageOne": true,
+    "staticGenerationStartsAtPageTwo": false,
+    "baseUrlsRemainCanonicalPageOne": true
+  },
+  "routes": [
+    {
+      "route": "/quotes/anniversary-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/anniversary-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/anniversary-quotes/1",
+      "normalizedBehavior": "/quotes/anniversary-quotes/1 returns HTTP 301 to /quotes/anniversary-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/anniversary-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/cute-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/cute-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/cute-love-quotes/1",
+      "normalizedBehavior": "/quotes/cute-love-quotes/1 returns HTTP 301 to /quotes/cute-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/cute-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/deep-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/deep-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/deep-love-quotes/1",
+      "normalizedBehavior": "/quotes/deep-love-quotes/1 returns HTTP 301 to /quotes/deep-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/deep-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/friendship-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/friendship-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/friendship-love-quotes/1",
+      "normalizedBehavior": "/quotes/friendship-love-quotes/1 returns HTTP 301 to /quotes/friendship-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/friendship-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/funny-anniversary-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/funny-anniversary-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/funny-anniversary-quotes/1",
+      "normalizedBehavior": "/quotes/funny-anniversary-quotes/1 returns HTTP 301 to /quotes/funny-anniversary-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/funny-anniversary-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/good-morning-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/good-morning-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/good-morning-love-quotes/1",
+      "normalizedBehavior": "/quotes/good-morning-love-quotes/1 returns HTTP 301 to /quotes/good-morning-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/good-morning-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/heart-touching-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/heart-touching-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/heart-touching-love-quotes/1",
+      "normalizedBehavior": "/quotes/heart-touching-love-quotes/1 returns HTTP 301 to /quotes/heart-touching-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/heart-touching-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/i-love-you-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/i-love-you-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/i-love-you-quotes/1",
+      "normalizedBehavior": "/quotes/i-love-you-quotes/1 returns HTTP 301 to /quotes/i-love-you-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/i-love-you-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/instagram-anniversary-captions",
+      "canonicalUrl": "https://myloveverse.com/quotes/instagram-anniversary-captions",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/instagram-anniversary-captions/1",
+      "normalizedBehavior": "/quotes/instagram-anniversary-captions/1 returns HTTP 301 to /quotes/instagram-anniversary-captions",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/instagram-anniversary-captions/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/instagram-captions",
+      "canonicalUrl": "https://myloveverse.com/quotes/instagram-captions",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/instagram-captions/1",
+      "normalizedBehavior": "/quotes/instagram-captions/1 returns HTTP 301 to /quotes/instagram-captions",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/instagram-captions/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/long-distance-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/long-distance-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/long-distance-love-quotes/1",
+      "normalizedBehavior": "/quotes/long-distance-love-quotes/1 returns HTTP 301 to /quotes/long-distance-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/long-distance-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/love-proposal-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/love-proposal-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/love-proposal-quotes/1",
+      "normalizedBehavior": "/quotes/love-proposal-quotes/1 returns HTTP 301 to /quotes/love-proposal-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/love-proposal-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/marriage-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/marriage-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/marriage-quotes/1",
+      "normalizedBehavior": "/quotes/marriage-quotes/1 returns HTTP 301 to /quotes/marriage-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/marriage-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/missing-you-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/missing-you-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/missing-you-quotes/1",
+      "normalizedBehavior": "/quotes/missing-you-quotes/1 returns HTTP 301 to /quotes/missing-you-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/missing-you-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/quotes-for-husband",
+      "canonicalUrl": "https://myloveverse.com/quotes/quotes-for-husband",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/quotes-for-husband/1",
+      "normalizedBehavior": "/quotes/quotes-for-husband/1 returns HTTP 301 to /quotes/quotes-for-husband",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/quotes-for-husband/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/quotes-for-wife",
+      "canonicalUrl": "https://myloveverse.com/quotes/quotes-for-wife",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/quotes-for-wife/1",
+      "normalizedBehavior": "/quotes/quotes-for-wife/1 returns HTTP 301 to /quotes/quotes-for-wife",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/quotes-for-wife/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/relationship-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/relationship-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/relationship-quotes/1",
+      "normalizedBehavior": "/quotes/relationship-quotes/1 returns HTTP 301 to /quotes/relationship-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/relationship-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/romantic-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/romantic-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/romantic-love-quotes/1",
+      "normalizedBehavior": "/quotes/romantic-love-quotes/1 returns HTTP 301 to /quotes/romantic-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/romantic-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/sad-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/sad-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/sad-love-quotes/1",
+      "normalizedBehavior": "/quotes/sad-love-quotes/1 returns HTTP 301 to /quotes/sad-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/sad-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/short-anniversary-captions",
+      "canonicalUrl": "https://myloveverse.com/quotes/short-anniversary-captions",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/short-anniversary-captions/1",
+      "normalizedBehavior": "/quotes/short-anniversary-captions/1 returns HTTP 301 to /quotes/short-anniversary-captions",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/short-anniversary-captions/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/short-love-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/short-love-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/short-love-quotes/1",
+      "normalizedBehavior": "/quotes/short-love-quotes/1 returns HTTP 301 to /quotes/short-love-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/short-love-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/quotes/soulmate-quotes",
+      "canonicalUrl": "https://myloveverse.com/quotes/soulmate-quotes",
+      "duplicatePageOneUrl": "https://myloveverse.com/quotes/soulmate-quotes/1",
+      "normalizedBehavior": "/quotes/soulmate-quotes/1 returns HTTP 301 to /quotes/soulmate-quotes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/quotes/soulmate-quotes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/anniversary-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/anniversary-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/anniversary-messages/1",
+      "normalizedBehavior": "/messages/anniversary-messages/1 returns HTTP 301 to /messages/anniversary-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/anniversary-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/apology-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/apology-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/apology-messages/1",
+      "normalizedBehavior": "/messages/apology-messages/1 returns HTTP 301 to /messages/apology-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/apology-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/appreciation-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/appreciation-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/appreciation-messages/1",
+      "normalizedBehavior": "/messages/appreciation-messages/1 returns HTTP 301 to /messages/appreciation-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/appreciation-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/birthday-messages-for-boyfriend",
+      "canonicalUrl": "https://myloveverse.com/messages/birthday-messages-for-boyfriend",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/birthday-messages-for-boyfriend/1",
+      "normalizedBehavior": "/messages/birthday-messages-for-boyfriend/1 returns HTTP 301 to /messages/birthday-messages-for-boyfriend",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/birthday-messages-for-boyfriend/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/birthday-messages-for-girlfriend",
+      "canonicalUrl": "https://myloveverse.com/messages/birthday-messages-for-girlfriend",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/birthday-messages-for-girlfriend/1",
+      "normalizedBehavior": "/messages/birthday-messages-for-girlfriend/1 returns HTTP 301 to /messages/birthday-messages-for-girlfriend",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/birthday-messages-for-girlfriend/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/birthday-messages-for-husband",
+      "canonicalUrl": "https://myloveverse.com/messages/birthday-messages-for-husband",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/birthday-messages-for-husband/1",
+      "normalizedBehavior": "/messages/birthday-messages-for-husband/1 returns HTTP 301 to /messages/birthday-messages-for-husband",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/birthday-messages-for-husband/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/birthday-messages-for-wife",
+      "canonicalUrl": "https://myloveverse.com/messages/birthday-messages-for-wife",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/birthday-messages-for-wife/1",
+      "normalizedBehavior": "/messages/birthday-messages-for-wife/1 returns HTTP 301 to /messages/birthday-messages-for-wife",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/birthday-messages-for-wife/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/breakup-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/breakup-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/breakup-messages/1",
+      "normalizedBehavior": "/messages/breakup-messages/1 returns HTTP 301 to /messages/breakup-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/breakup-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/christmas-love-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/christmas-love-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/christmas-love-messages/1",
+      "normalizedBehavior": "/messages/christmas-love-messages/1 returns HTTP 301 to /messages/christmas-love-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/christmas-love-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/congratulations-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/congratulations-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/congratulations-messages/1",
+      "normalizedBehavior": "/messages/congratulations-messages/1 returns HTTP 301 to /messages/congratulations-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/congratulations-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/cute-text-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/cute-text-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/cute-text-messages/1",
+      "normalizedBehavior": "/messages/cute-text-messages/1 returns HTTP 301 to /messages/cute-text-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/cute-text-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/deep-love-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/deep-love-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/deep-love-messages/1",
+      "normalizedBehavior": "/messages/deep-love-messages/1 returns HTTP 301 to /messages/deep-love-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/deep-love-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/emotional-love-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/emotional-love-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/emotional-love-messages/1",
+      "normalizedBehavior": "/messages/emotional-love-messages/1 returns HTTP 301 to /messages/emotional-love-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/emotional-love-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/engagement-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/engagement-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/engagement-messages/1",
+      "normalizedBehavior": "/messages/engagement-messages/1 returns HTTP 301 to /messages/engagement-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/engagement-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/flirty-text-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/flirty-text-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/flirty-text-messages/1",
+      "normalizedBehavior": "/messages/flirty-text-messages/1 returns HTTP 301 to /messages/flirty-text-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/flirty-text-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/get-well-soon-love-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/get-well-soon-love-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/get-well-soon-love-messages/1",
+      "normalizedBehavior": "/messages/get-well-soon-love-messages/1 returns HTTP 301 to /messages/get-well-soon-love-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/get-well-soon-love-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/good-luck-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/good-luck-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/good-luck-messages/1",
+      "normalizedBehavior": "/messages/good-luck-messages/1 returns HTTP 301 to /messages/good-luck-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/good-luck-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/good-morning-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/good-morning-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/good-morning-messages/1",
+      "normalizedBehavior": "/messages/good-morning-messages/1 returns HTTP 301 to /messages/good-morning-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/good-morning-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/good-night-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/good-night-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/good-night-messages/1",
+      "normalizedBehavior": "/messages/good-night-messages/1 returns HTTP 301 to /messages/good-night-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/good-night-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/i-love-you-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/i-love-you-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/i-love-you-messages/1",
+      "normalizedBehavior": "/messages/i-love-you-messages/1 returns HTTP 301 to /messages/i-love-you-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/i-love-you-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/long-distance-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/long-distance-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/long-distance-messages/1",
+      "normalizedBehavior": "/messages/long-distance-messages/1 returns HTTP 301 to /messages/long-distance-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/long-distance-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/love-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/love-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/love-messages/1",
+      "normalizedBehavior": "/messages/love-messages/1 returns HTTP 301 to /messages/love-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/love-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/marriage-wishes",
+      "canonicalUrl": "https://myloveverse.com/messages/marriage-wishes",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/marriage-wishes/1",
+      "normalizedBehavior": "/messages/marriage-wishes/1 returns HTTP 301 to /messages/marriage-wishes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/marriage-wishes/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/miss-you-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/miss-you-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/miss-you-messages/1",
+      "normalizedBehavior": "/messages/miss-you-messages/1 returns HTTP 301 to /messages/miss-you-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/miss-you-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/morning-texts-for-her",
+      "canonicalUrl": "https://myloveverse.com/messages/morning-texts-for-her",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/morning-texts-for-her/1",
+      "normalizedBehavior": "/messages/morning-texts-for-her/1 returns HTTP 301 to /messages/morning-texts-for-her",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/morning-texts-for-her/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/morning-texts-for-him",
+      "canonicalUrl": "https://myloveverse.com/messages/morning-texts-for-him",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/morning-texts-for-him/1",
+      "normalizedBehavior": "/messages/morning-texts-for-him/1 returns HTTP 301 to /messages/morning-texts-for-him",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/morning-texts-for-him/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/new-year-love-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/new-year-love-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/new-year-love-messages/1",
+      "normalizedBehavior": "/messages/new-year-love-messages/1 returns HTTP 301 to /messages/new-year-love-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/new-year-love-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/night-texts-for-her",
+      "canonicalUrl": "https://myloveverse.com/messages/night-texts-for-her",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/night-texts-for-her/1",
+      "normalizedBehavior": "/messages/night-texts-for-her/1 returns HTTP 301 to /messages/night-texts-for-her",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/night-texts-for-her/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/night-texts-for-him",
+      "canonicalUrl": "https://myloveverse.com/messages/night-texts-for-him",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/night-texts-for-him/1",
+      "normalizedBehavior": "/messages/night-texts-for-him/1 returns HTTP 301 to /messages/night-texts-for-him",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/night-texts-for-him/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/paragraphs-for-boyfriend",
+      "canonicalUrl": "https://myloveverse.com/messages/paragraphs-for-boyfriend",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/paragraphs-for-boyfriend/1",
+      "normalizedBehavior": "/messages/paragraphs-for-boyfriend/1 returns HTTP 301 to /messages/paragraphs-for-boyfriend",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/paragraphs-for-boyfriend/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/paragraphs-for-girlfriend",
+      "canonicalUrl": "https://myloveverse.com/messages/paragraphs-for-girlfriend",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/paragraphs-for-girlfriend/1",
+      "normalizedBehavior": "/messages/paragraphs-for-girlfriend/1 returns HTTP 301 to /messages/paragraphs-for-girlfriend",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/paragraphs-for-girlfriend/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/paragraphs-for-husband",
+      "canonicalUrl": "https://myloveverse.com/messages/paragraphs-for-husband",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/paragraphs-for-husband/1",
+      "normalizedBehavior": "/messages/paragraphs-for-husband/1 returns HTTP 301 to /messages/paragraphs-for-husband",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/paragraphs-for-husband/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/paragraphs-for-wife",
+      "canonicalUrl": "https://myloveverse.com/messages/paragraphs-for-wife",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/paragraphs-for-wife/1",
+      "normalizedBehavior": "/messages/paragraphs-for-wife/1 returns HTTP 301 to /messages/paragraphs-for-wife",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/paragraphs-for-wife/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/proposal-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/proposal-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/proposal-messages/1",
+      "normalizedBehavior": "/messages/proposal-messages/1 returns HTTP 301 to /messages/proposal-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/proposal-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/relationship-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/relationship-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/relationship-messages/1",
+      "normalizedBehavior": "/messages/relationship-messages/1 returns HTTP 301 to /messages/relationship-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/relationship-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/romantic-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/romantic-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/romantic-messages/1",
+      "normalizedBehavior": "/messages/romantic-messages/1 returns HTTP 301 to /messages/romantic-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/romantic-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/sorry-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/sorry-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/sorry-messages/1",
+      "normalizedBehavior": "/messages/sorry-messages/1 returns HTTP 301 to /messages/sorry-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/sorry-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/soulmate-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/soulmate-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/soulmate-messages/1",
+      "normalizedBehavior": "/messages/soulmate-messages/1 returns HTTP 301 to /messages/soulmate-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/soulmate-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/thank-you-love-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/thank-you-love-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/thank-you-love-messages/1",
+      "normalizedBehavior": "/messages/thank-you-love-messages/1 returns HTTP 301 to /messages/thank-you-love-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/thank-you-love-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/thinking-of-you-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/thinking-of-you-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/thinking-of-you-messages/1",
+      "normalizedBehavior": "/messages/thinking-of-you-messages/1 returns HTTP 301 to /messages/thinking-of-you-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/thinking-of-you-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/valentine-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/valentine-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/valentine-messages/1",
+      "normalizedBehavior": "/messages/valentine-messages/1 returns HTTP 301 to /messages/valentine-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/valentine-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/wedding-anniversary-messages",
+      "canonicalUrl": "https://myloveverse.com/messages/wedding-anniversary-messages",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/wedding-anniversary-messages/1",
+      "normalizedBehavior": "/messages/wedding-anniversary-messages/1 returns HTTP 301 to /messages/wedding-anniversary-messages",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/wedding-anniversary-messages/2 and higher keep their own URLs when present"
+    },
+    {
+      "route": "/messages/wedding-wishes",
+      "canonicalUrl": "https://myloveverse.com/messages/wedding-wishes",
+      "duplicatePageOneUrl": "https://myloveverse.com/messages/wedding-wishes/1",
+      "normalizedBehavior": "/messages/wedding-wishes/1 returns HTTP 301 to /messages/wedding-wishes",
+      "baseUrlExpectedStatus": 200,
+      "pageTwoPlusPolicy": "/messages/wedding-wishes/2 and higher keep their own URLs when present"
+    }
+  ]
+}

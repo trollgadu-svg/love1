@@ -8,6 +8,9 @@ export const metadata: Metadata = {
     'Discover the best gifts for your husband in 2026, including birthday, anniversary, Christmas, and gifts for husbands who have everything. Find thoughtful, luxury, and personalized ideas for every personality.',
   keywords:
     'gifts for husband, best gifts for husband, birthday gifts for husband, christmas gifts for husband, first anniversary gifts for husband, valentines gifts for husband, husband gift ideas, luxury husband gifts, husband who has everything',
+  alternates: {
+    canonical: "https://myloveverse.com/gifts/gifts-for-husband",
+  },
 };
 
 export default function GiftsForHusbandPage() {

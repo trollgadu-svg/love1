@@ -137,6 +137,20 @@ const PERSONALITIES: PersonalityResult[] = [
   },
 ];
 
+const floatingOrbs = [
+  { className: "left-[6%] top-[12%] w-24 h-24", color: "bg-pink-500/10" },
+  { className: "left-[78%] top-[18%] w-32 h-32", color: "bg-amber-500/10" },
+  { className: "left-[16%] top-[68%] w-28 h-28", color: "bg-fuchsia-500/10" },
+  { className: "left-[72%] top-[64%] w-20 h-20", color: "bg-purple-500/10" },
+];
+
+const floatingHearts = [
+  { left: "8%", top: "22%", size: 18 },
+  { left: "88%", top: "28%", size: 16 },
+  { left: "18%", top: "82%", size: 20 },
+  { left: "82%", top: "78%", size: 18 },
+];
+
 /* ---- Personality Analysis ---- */
 function analyzePersonality(votes: VoteMap): PersonalityResult {
   const categories = new Map<string, number>();
@@ -407,7 +421,7 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
           </div>
 
           {/* Headline */}
-          <h2 className="text-5xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[1.05] mb-6 text-white">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.05] mb-6 text-white">
             Would You Rather?
             <br />
             <span className="bg-gradient-to-r from-pink-300 via-amber-200 to-[#D4AF37] bg-clip-text text-transparent">
@@ -416,15 +430,15 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
           </h2>
 
           {/* Subtitle */}
-          <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto mb-10 leading-relaxed font-medium">
+          <p className="text-base sm:text-lg md:text-xl text-white/70 max-w-3xl mx-auto mb-10 leading-relaxed font-medium">
             Discover new things about your partner through hundreds of romantic, funny, and thought-provoking questions.
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12 sm:mb-16">
             <button
               onClick={() => setPhase("playing")}
-              className="group relative inline-flex items-center justify-center gap-3 px-10 py-5 rounded-full bg-gradient-to-r from-pink-600 via-rose-500 to-amber-500 text-white font-bold text-lg shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:shadow-[0_20px_80px_rgba(217,70,239,0.4)] transition-all duration-500 hover:scale-105"
+              className="group relative inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 sm:px-10 py-4 sm:py-5 rounded-full bg-gradient-to-r from-pink-600 via-rose-500 to-amber-500 text-white font-bold text-base sm:text-lg shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:shadow-[0_20px_80px_rgba(217,70,239,0.4)] transition-all duration-500 hover:scale-[1.01]"
             >
               <span className="relative z-10 flex items-center gap-3">
                 <Play className="w-5 h-5 fill-white" />
@@ -434,7 +448,7 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
             </button>
             <button
               onClick={handleRandomQuestion}
-              className="inline-flex items-center gap-3 px-8 py-5 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl text-white/80 font-semibold text-lg hover:bg-white/10 transition-all duration-300"
+              className="inline-flex w-full sm:w-auto items-center justify-center gap-3 px-8 py-4 sm:py-5 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl text-white/80 font-semibold text-base sm:text-lg hover:bg-white/10 transition-all duration-300"
             >
               <Shuffle className="w-5 h-5" />
               Random Question
@@ -442,10 +456,10 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
           </div>
 
           {/* Preview Card */}
-          <div className="max-w-lg mx-auto">
+          <div className="max-w-2xl mx-auto">
             <div className="relative group">
               <div className="absolute -inset-1 bg-gradient-to-r from-pink-500/20 via-amber-500/20 to-pink-500/20 rounded-3xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-500" />
-              <div className="relative bg-gradient-to-b from-white/[0.06] to-white/[0.02] backdrop-blur-2xl border border-white/[0.08] rounded-3xl p-8 text-left">
+              <div className="relative bg-gradient-to-b from-white/[0.06] to-white/[0.02] backdrop-blur-2xl border border-white/[0.08] rounded-3xl p-6 sm:p-8 text-left">
                 <div className="flex items-center gap-3 mb-6">
                   <Heart className="w-5 h-5 text-pink-400 fill-pink-400/30" />
                   <span className="text-white/40 text-sm font-medium">Question Preview</span>
@@ -467,7 +481,7 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
           </div>
 
           {/* Stats */}
-          <div className="mt-16 flex flex-wrap justify-center gap-8 text-sm">
+          <div className="mt-12 sm:mt-16 flex flex-wrap justify-center gap-6 sm:gap-8 text-sm">
             <div className="text-center">
               <div className="text-3xl font-bold text-white mb-1">{questions.length.toLocaleString()}+</div>
               <div className="text-white/40">Questions</div>
@@ -555,11 +569,11 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
 
         {/* Question Area */}
         <div className="flex-1 flex items-center justify-center px-4 py-8">
-          <div className="w-full max-w-lg mx-auto">
+          <div className="w-full max-w-2xl mx-auto">
             {currentQuestion && (
               <div className="relative group">
                 <div className="absolute -inset-1 bg-gradient-to-r from-pink-500/10 via-amber-500/10 to-pink-500/10 rounded-3xl blur-xl opacity-50" />
-                <div className="relative bg-gradient-to-b from-white/[0.06] to-white/[0.02] backdrop-blur-2xl border border-white/[0.08] rounded-3xl p-8">
+                <div className="relative bg-gradient-to-b from-white/[0.06] to-white/[0.02] backdrop-blur-2xl border border-white/[0.08] rounded-3xl p-6 sm:p-8">
                   {/* Category Badge */}
                   <div className="flex items-center gap-2 mb-4">
                     <span className="text-xs font-bold px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/50 uppercase tracking-wider">
@@ -568,7 +582,7 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
                   </div>
 
                   {/* Question */}
-                  <h2 className="text-2xl sm:text-3xl font-bold text-white text-center my-8 leading-snug">
+                  <h2 className="text-2xl sm:text-3xl font-bold text-white text-center my-6 sm:my-8 leading-snug">
                     Would You Rather...
                   </h2>
 
@@ -632,7 +646,7 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
     return (
       <div className="min-h-screen bg-gradient-to-b from-[#0F172A] via-[#111827] to-[#1E293B]">
         <Confetti active={showConfetti} />
-        <div className="max-w-2xl mx-auto px-4 py-12">
+        <div className="max-w-4xl mx-auto px-4 py-10 sm:py-12">
           {/* Results Header */}
           <div className="text-center mb-12">
             <div className="text-7xl mb-4 animate-bounce-in" style={{ animation: "bounceIn 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55)" }}>

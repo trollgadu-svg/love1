@@ -20,7 +20,10 @@ import SectionDivider from "@/components/common/SectionDivider";
 export const metadata: Metadata = {
   title: "About LoveVerse | Premium Romantic Experiences & Love Stories",
   description:
-    "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories."
+    "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
+  alternates: {
+    canonical: "https://myloveverse.com/about",
+  },
 };
 
 const features = [
@@ -214,7 +217,9 @@ export default function AboutPage() {
                   <p className="mt-3 text-[#5F6675] leading-7 text-[14px]">
                     {feature.description}
                   </p>
-                </div>
+                
+      <Link href="/company" className="text-sm text-white/40 hover:text-white/60 transition-colors">Company Info</Link>
+</div>
               );
             })}
           </div>

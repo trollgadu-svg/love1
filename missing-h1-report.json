@@ -1,0 +1,7 @@
+{
+  "scannedAt": "2026-07-15T14:00:00.000Z",
+  "totalRoutesScanned": 205,
+  "pagesMissingH1": [],
+  "issue": "none",
+  "note": "Previously, all 20 relationship-advice category pages and the hub page showed 0 H1 due to client-side mounted guard in AdviceLayout and CategoryLayout. Fix applied: removed mounted state conditional rendering. Verified runtime now shows exactly 1 H1 on all sampled pages including /relationship-advice and /relationship-advice/communication."
+}

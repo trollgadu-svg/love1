@@ -21,7 +21,7 @@ const pageDescriptions: Record<number, string> = {
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(soulmateQuotes.length / QUOTES_PER_PAGE);
-  return Array.from({ length: totalPages }, (_, i) => ({ page: String(i + 1) }));
+  return Array.from({ length: Math.max(totalPages - 1, 0) }, (_, i) => ({ page: String(i + 2) }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
@@ -29,7 +29,8 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const currentPage = Number(page);
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = soulmateQuotes.slice(start, start + 3).join(" • ");
-  const pageUrl = `https://myloveverse.com/quotes/soulmate-quotes/${page}`;
+  const basePath = "/quotes/soulmate-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
   const title = pageTitles[currentPage] ?? `Soulmate Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful soulmate quotes, twin flame messages, and heartfelt wishes for soulmates. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -38,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["soulmate quotes","twin flame quotes","soulmate messages","destined love quotes","true love quotes","soul connection quotes","soulmate captions","twin soul quotes","forever love quotes","soulmate love quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage === 1, follow: true },
+    robots: { index: currentPage !== 1, follow: true },
     openGraph: {
       title,
       description,
@@ -119,7 +120,7 @@ export default async function SoulmateQuotesPage({ params }: { params: Promise<{
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 lg:gap-8">
-              {[{"title":"Romantic Love Quotes","label":"Romantic Collection","href":"/quotes/romantic-love-quotes/1","desc":"Romantic love quotes, emotional captions, relationship sayings, and beautiful words for couples deeply in love."},{"title":"Heart Touching Quotes","label":"Emotional Collection","href":"/quotes/heart-touching-love-quotes/1","desc":"Deep emotional love messages, soulmate feelings, forever-love words and heartfelt romantic quotes."},{"title":"Love Proposal Quotes","label":"Proposal Collection","href":"/quotes/love-proposal-quotes/1","desc":"Beautiful proposal quotes, romantic confession lines, and emotional words for unforgettable moments."},{"title":"Long Distance Quotes","label":"Distance Collection","href":"/quotes/long-distance-love-quotes/1","desc":"Emotional long-distance relationship quotes, missing-you captions and soulmate connection messages."},{"title":"Good Morning Quotes","label":"Morning Collection","href":"/quotes/good-morning-love-quotes/1","desc":"Sweet good morning love quotes, romantic sunrise wishes and heartfelt morning captions."},{"title":"Marriage Quotes","label":"Forever Collection","href":"/quotes/marriage-quotes/1","desc":"Timeless marriage quotes, forever-love sayings, wedding captions and emotional couple messages."}].map((item) => (
+              {[{"title":"Romantic Love Quotes","label":"Romantic Collection","href":"/quotes/romantic-love-quotes","desc":"Romantic love quotes, emotional captions, relationship sayings, and beautiful words for couples deeply in love."},{"title":"Heart Touching Quotes","label":"Emotional Collection","href":"/quotes/heart-touching-love-quotes","desc":"Deep emotional love messages, soulmate feelings, forever-love words and heartfelt romantic quotes."},{"title":"Love Proposal Quotes","label":"Proposal Collection","href":"/quotes/love-proposal-quotes","desc":"Beautiful proposal quotes, romantic confession lines, and emotional words for unforgettable moments."},{"title":"Long Distance Quotes","label":"Distance Collection","href":"/quotes/long-distance-love-quotes","desc":"Emotional long-distance relationship quotes, missing-you captions and soulmate connection messages."},{"title":"Good Morning Quotes","label":"Morning Collection","href":"/quotes/good-morning-love-quotes","desc":"Sweet good morning love quotes, romantic sunrise wishes and heartfelt morning captions."},{"title":"Marriage Quotes","label":"Forever Collection","href":"/quotes/marriage-quotes","desc":"Timeless marriage quotes, forever-love sayings, wedding captions and emotional couple messages."}].map((item) => (
                 <Link key={item.title} href={item.href} className="group relative rounded-[24px] sm:rounded-[32px] border border-white/40 bg-white/70 backdrop-blur-2xl p-6 sm:p-8 lg:p-10 h-full flex flex-col shadow-sm hover:shadow-lg transition-all duration-700 hover:-translate-y-2">
                   <div className="absolute inset-0 bg-gradient-to-br from-white/30 via-[#FAF8F5] to-[#FAF8F5]/20 opacity-0 group-hover:opacity-100 transition duration-700" />
                   <div className="absolute inset-0 rounded-[38px] border border-[#D4AF37]/20 opacity-0 group-hover:opacity-100 transition duration-700" />

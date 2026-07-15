@@ -73,6 +73,9 @@ export const metadata: Metadata = {
     description: "Take free love quizzes including the Love Language Quiz. Discover how you express love.",
     images: ["https://myloveverse.com/og/love-tools.jpg"],
   },
+  alternates: {
+    canonical: "https://myloveverse.com/love-tools/categories/quizzes",
+  },
 };
 
 export default function QuizzesPage() {

@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: '35+ Ultimate Luxury Gifts Under ₹10,000 ($120) for Girlfriend & Boyfriend [2026]',
   description: 'Discover ultimate luxury romantic gifts under ₹10,000 ($120) featuring fine jewelry, exclusive watches, bespoke experiences, and heirloom-quality pieces for couples.',
   keywords: 'romantic gifts under 10000, luxury gifts under 10000, premium romantic gifts, high-end gifts for couples, investment gift ideas, romantic gifts under $120, luxury gifts under $120',
+  alternates: {
+    canonical: "https://myloveverse.com/gifts/under-10000",
+  },
 };
 
 const topFeaturedGifts = [

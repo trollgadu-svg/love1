@@ -7,6 +7,9 @@ export const metadata: Metadata = {
     'Discover romantic surprise box ideas for girlfriends, boyfriends, wives, husbands, and long-distance relationships. Explore DIY gift boxes, luxury surprise boxes, memory boxes, anniversary packages, and personalized romantic gifts.',
   keywords:
     'romantic surprise box ideas, surprise box ideas, DIY romantic surprise box, luxury surprise box, personalized surprise box, memory box, anniversary box',
+  alternates: {
+    canonical: "https://myloveverse.com/gifts/romantic-surprise-box-ideas",
+  },
 };
 
 const recipients = ['Girlfriend', 'Boyfriend', 'Wife', 'Husband', 'Partner', 'Long Distance Partner'];

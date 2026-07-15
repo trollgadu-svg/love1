@@ -19,7 +19,7 @@ export default function FloatingCategoryPills() {
   return (
     <div className="sticky top-0 z-50 backdrop-blur-2xl bg-[#0F172A]/90 border-b border-white/5">
       <div className="max-w-6xl mx-auto px-4 py-3 overflow-x-auto">
-        <div className="flex items-center gap-2 min-w-max">
+        <div className="flex items-center justify-start sm:justify-center gap-2 min-w-max">
           <span className="text-white/40 text-xs font-semibold uppercase tracking-wider mr-1">Jump to:</span>
           {pills.map((pill) => {
             const isActive = pathname === pill.href;
