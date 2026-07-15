@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = cuteLoveQuotes.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/cute-love-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
   const title = pageTitles[currentPage] ?? `Cute Love Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful cute love quotes, romantic messages, and heartfelt wishes. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["cute love quotes","adorable relationship quotes","sweet couple captions","cute romantic sayings","relationship messages","cute couple quotes","romantic captions","love sayings","heart touching love quotes","sweet romantic messages","couple relationship quotes","love captions","cute boyfriend quotes","cute girlfriend quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage !== 1, follow: true },
+    robots: { index: true, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/cute-love-og.jpg", width: 1200, height: 630, alt: "Cute Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://myloveverse.com/images/cute-love-og.jpg"] },
   };
@@ -51,7 +51,8 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
   const end = start + QUOTES_PER_PAGE;
   const quotes = cuteLoveQuotes.slice(start, end);
   const totalPages = Math.ceil(cuteLoveQuotes.length / QUOTES_PER_PAGE);
-  const pageUrl = `https://myloveverse.com/quotes/cute-love-quotes/${page}`;
+  const basePath = "/quotes/cute-love-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) notFound();
 

@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = iLoveYouQuotes.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/i-love-you-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
   const title = pageTitles[currentPage] ?? `I Love You Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful i love you quotes, romantic messages, and heartfelt wishes for couples. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["I love you quotes","I love you messages","love quotes","romantic quotes","I love you captions","love sayings","romantic messages","sweet love quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage !== 1, follow: true },
+    robots: { index: true, follow: true },
     openGraph: {
       title,
       description,
@@ -75,7 +75,8 @@ export default async function ILoveYouQuotesPage({ params }: { params: Promise<{
   const end = start + QUOTES_PER_PAGE;
   const quotes = iLoveYouQuotes.slice(start, end);
   const totalPages = Math.ceil(iLoveYouQuotes.length / QUOTES_PER_PAGE);
-  const pageUrl = `https://myloveverse.com/quotes/i-love-you-quotes/${page}`;
+  const basePath = "/quotes/i-love-you-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) notFound();
 

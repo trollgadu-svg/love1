@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = soulmateQuotes.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/soulmate-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
   const title = pageTitles[currentPage] ?? `Soulmate Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful soulmate quotes, twin flame messages, and heartfelt wishes for soulmates. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["soulmate quotes","twin flame quotes","soulmate messages","destined love quotes","true love quotes","soul connection quotes","soulmate captions","twin soul quotes","forever love quotes","soulmate love quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage !== 1, follow: true },
+    robots: { index: true, follow: true },
     openGraph: {
       title,
       description,
@@ -67,7 +67,8 @@ export default async function SoulmateQuotesPage({ params }: { params: Promise<{
   const end = start + QUOTES_PER_PAGE;
   const quotes = soulmateQuotes.slice(start, end);
   const totalPages = Math.ceil(soulmateQuotes.length / QUOTES_PER_PAGE);
-  const pageUrl = `https://myloveverse.com/quotes/soulmate-quotes/${page}`;
+  const basePath = "/quotes/soulmate-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) notFound();
 

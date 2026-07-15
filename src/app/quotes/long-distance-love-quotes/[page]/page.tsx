@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = longDistanceLoveQuotes.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/long-distance-love-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
   const title = pageTitles[currentPage] ?? `Long Distance Love Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful long distance love quotes, romantic messages, and heartfelt wishes. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["long distance love quotes","long distance relationship quotes","missing you quotes","distance relationship captions","forever love quotes","love across distance","longing love messages","distance romance quotes","soulmate distance quotes","missing him quotes","emotional distance messages","love knows no distance"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage !== 1, follow: true },
+    robots: { index: true, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1463100099107-aa0980c362e6?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Long Distance Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1463100099107-aa0980c362e6?w=1200&h=630&fit=crop"] },
   };
@@ -51,7 +51,8 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
   const end = start + QUOTES_PER_PAGE;
   const quotes = longDistanceLoveQuotes.slice(start, end);
   const totalPages = Math.ceil(longDistanceLoveQuotes.length / QUOTES_PER_PAGE);
-  const pageUrl = `https://myloveverse.com/quotes/long-distance-love-quotes/${page}`;
+  const basePath = "/quotes/long-distance-love-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) notFound();
 

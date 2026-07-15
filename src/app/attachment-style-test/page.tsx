@@ -55,6 +55,10 @@ import {
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 
+const foamCardClass = "backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_20px_50px_rgba(15,23,42,0.08)]";
+const foamMutedTextClass = "text-slate-600";
+const foamHeadingTextClass = "text-slate-800";
+
 /* ---------- TYPES ---------- */
 type AttachmentType = "secure" | "anxious" | "avoidant" | "fearful-avoidant";
 
@@ -444,15 +448,27 @@ function AllSchemaMarkup() {
 
 /** Floating particles background */
 const ParticleBackground = memo(function ParticleBackground() {
+  const particles = useMemo(
+    () =>
+      Array.from({ length: 20 }, (_, i) => ({
+        id: i,
+        left: `${(i * 7) % 100}%`,
+        top: `${(i * 13) % 100}%`,
+        duration: 3 + (i % 5),
+        delay: (i % 7) * 0.6,
+      })),
+    []
+  );
+
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-      {[...Array(20)].map((_, i) => (
+      {particles.map((particle) => (
         <motion.div
-          key={i}
+          key={particle.id}
           className="absolute w-1 h-1 rounded-full bg-white/10"
           style={{
-            left: `${Math.random() * 100}%`,
-            top: `${Math.random() * 100}%`,
+            left: particle.left,
+            top: particle.top,
           }}
           animate={{
             y: [0, -30, 0],
@@ -460,9 +476,9 @@ const ParticleBackground = memo(function ParticleBackground() {
             scale: [0, 1.5, 0],
           }}
           transition={{
-            duration: 3 + Math.random() * 4,
+            duration: particle.duration,
             repeat: Infinity,
-            delay: Math.random() * 5,
+            delay: particle.delay,
             ease: "easeInOut",
           }}
         />
@@ -595,10 +611,10 @@ const TrustBadge = memo(function TrustBadge({ icon, text }: { icon: React.ReactN
   return (
     <motion.div
       whileHover={{ scale: 1.05 }}
-      className="flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm"
+      className={`flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full ${foamCardClass} backdrop-blur-sm`}
     >
       <span className="text-[#C6A969] shrink-0">{icon}</span>
-      <span className="text-xs sm:text-sm text-white/90 whitespace-nowrap">{text}</span>
+      <span className={`text-xs sm:text-sm ${foamMutedTextClass} whitespace-nowrap`}>{text}</span>
     </motion.div>
   );
 });
@@ -611,7 +627,7 @@ const SectionHeading = memo(function SectionHeading({ children, subtitle }: { ch
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="text-2xl sm:text-3xl md:text-4xl font-bold text-white"
+        className={`text-2xl sm:text-3xl md:text-4xl font-bold ${foamHeadingTextClass}`}
         style={{ fontFamily: "'Playfair Display', serif" }}
       >
         {children}
@@ -621,7 +637,7 @@ const SectionHeading = memo(function SectionHeading({ children, subtitle }: { ch
           initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mt-4 text-gray-400 max-w-2xl mx-auto text-sm sm:text-base"
+          className={`mt-4 ${foamMutedTextClass} max-w-2xl mx-auto text-sm sm:text-base`}
         >
           {subtitle}
         </motion.p>
@@ -656,11 +672,11 @@ const QuickBenefits = memo(function QuickBenefits() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.05 }}
-              className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-4 sm:p-5 text-center hover:bg-white/10 transition-all duration-300 group"
+              className={`backdrop-blur-xl bg-white/80 border border-[#f2e0cb] rounded-xl p-4 sm:p-5 text-center hover:bg-white/90 transition-all duration-300 group shadow-[0_16px_36px_rgba(15,23,42,0.06)]`}
             >
               <b.icon className="w-5 h-5 sm:w-6 sm:h-6 text-[#C6A969] mx-auto mb-2 group-hover:scale-110 transition-transform" />
-              <div className="text-white font-semibold text-xs sm:text-sm">{b.label}</div>
-              <div className="text-gray-400 text-[10px] sm:text-xs mt-0.5">{b.desc}</div>
+              <div className={`font-semibold text-xs sm:text-sm ${foamHeadingTextClass}`}>{b.label}</div>
+              <div className={`text-[10px] sm:text-xs mt-0.5 ${foamMutedTextClass}`}>{b.desc}</div>
             </motion.div>
           ))}
         </div>
@@ -678,28 +694,28 @@ const WhatIsAttachmentTheory = memo(function WhatIsAttachmentTheory() {
           What Is <span className="text-[#C6A969]">Attachment Theory</span>?
         </SectionHeading>
 
-        <div className="space-y-6 text-gray-300 leading-relaxed">
+        <div className={`space-y-6 ${foamMutedTextClass} leading-relaxed`}>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8"
+            className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_16px_36px_rgba(15,23,42,0.06)] rounded-2xl p-6 sm:p-8`}
           >
-            <h3 className="text-lg sm:text-xl font-semibold text-white mb-4 flex items-center gap-3">
+            <h3 className={`text-lg sm:text-xl font-semibold ${foamHeadingTextClass} mb-4 flex items-center gap-3`}>
               <BookHeart className="w-5 h-5 text-[#C6A969]" />
               Origins of Attachment Theory
             </h3>
             <p>Attachment theory was pioneered by British psychologist John Bowlby in the mid-20th century, who proposed that the bonds formed between infants and their primary caregivers have a profound impact on social, emotional, and cognitive development throughout life. Bowlby suggested that children are biologically predisposed to form attachments as a survival mechanism — staying close to a caregiver ensures protection, food, and safety.</p>
-            <p className="mt-4">Later, psychologist Mary Ainsworth expanded on Bowlby's work through her famous &ldquo;Strange Situation&rdquo; experiment, which identified distinct patterns of attachment in children: secure, anxious-ambivalent, and avoidant. A fourth category — disorganized attachment (later called fearful-avoidant) — was added by researchers Main and Solomon. These foundational categories form the basis of adult attachment styles we recognize today.</p>
+            <p className="mt-4">Later, psychologist Mary Ainsworth expanded on Bowlby&apos;s work through her famous &ldquo;Strange Situation&rdquo; experiment, which identified distinct patterns of attachment in children: secure, anxious-ambivalent, and avoidant. A fourth category — disorganized attachment (later called fearful-avoidant) — was added by researchers Main and Solomon. These foundational categories form the basis of adult attachment styles we recognize today.</p>
           </motion.div>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8"
+            className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_16px_36px_rgba(15,23,42,0.06)] rounded-2xl p-6 sm:p-8`}
           >
-            <h3 className="text-lg sm:text-xl font-semibold text-white mb-4 flex items-center gap-3">
+            <h3 className={`text-lg sm:text-xl font-semibold ${foamHeadingTextClass} mb-4 flex items-center gap-3`}>
               <Heart className="w-5 h-5 text-[#C6A969]" />
               How Childhood Influences Attachment
             </h3>
@@ -711,9 +727,9 @@ const WhatIsAttachmentTheory = memo(function WhatIsAttachmentTheory() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8"
+            className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_16px_36px_rgba(15,23,42,0.06)] rounded-2xl p-6 sm:p-8`}
           >
-            <h3 className="text-lg sm:text-xl font-semibold text-white mb-4 flex items-center gap-3">
+            <h3 className={`text-lg sm:text-xl font-semibold ${foamHeadingTextClass} mb-4 flex items-center gap-3`}>
               <Users className="w-5 h-5 text-[#C6A969]" />
               Attachment in Adult Relationships
             </h3>
@@ -725,14 +741,14 @@ const WhatIsAttachmentTheory = memo(function WhatIsAttachmentTheory() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8"
+            className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_16px_36px_rgba(15,23,42,0.06)] rounded-2xl p-6 sm:p-8`}
           >
-            <h3 className="text-lg sm:text-xl font-semibold text-white mb-4 flex items-center gap-3">
+            <h3 className={`text-lg sm:text-xl font-semibold ${foamHeadingTextClass} mb-4 flex items-center gap-3`}>
               <Shield className="w-5 h-5 text-[#C6A969]" />
               Why Attachment Matters
             </h3>
             <p>Understanding your attachment style is one of the most powerful tools for personal and relationship growth. It sheds light on why you react the way you do in relationships, why certain patterns keep repeating, and how to break free from cycles that no longer serve you. Attachment science offers a compassionate, non-judgmental framework for understanding yourself and your partner.</p>
-            <p className="mt-4">Whether you're single, dating, or in a long-term partnership, knowing your attachment style can transform how you navigate love, conflict, and connection. It's not about labeling or limiting yourself — it's about gaining awareness that opens the door to healing, growth, and more fulfilling relationships.</p>
+            <p className="mt-4">Whether you&apos;re single, dating, or in a long-term partnership, knowing your attachment style can transform how you navigate love, conflict, and connection. It&apos;s not about labeling or limiting yourself — it&apos;s about gaining awareness that opens the door to healing, growth, and more fulfilling relationships.</p>
           </motion.div>
         </div>
       </div>
@@ -804,18 +820,18 @@ const AttachmentStyleOverview = memo(function AttachmentStyleOverview() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="backdrop-blur-xl bg-gradient-to-br from-white/5 to-white/[0.02] border border-white/10 rounded-2xl p-6 sm:p-8 hover:scale-[1.02] transition-all duration-300 cursor-default group"
+              className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_16px_36px_rgba(15,23,42,0.06)] rounded-2xl p-6 sm:p-8 hover:scale-[1.02] transition-all duration-300 cursor-default group`}
             >
               <div className="flex items-start gap-4 mb-4">
                 <span className="text-2xl sm:text-3xl">{style.icon}</span>
                 <div className="flex-1">
-                  <h3 className="text-lg sm:text-xl font-bold text-white">{style.title}</h3>
-                  <p className="text-gray-400 text-xs sm:text-sm mt-1">{style.description}</p>
+                  <h3 className={`text-lg sm:text-xl font-bold ${foamHeadingTextClass}`}>{style.title}</h3>
+                  <p className={`text-xs sm:text-sm mt-1 ${foamMutedTextClass}`}>{style.description}</p>
                 </div>
               </div>
               <div className="flex flex-wrap gap-2 mt-4">
                 {style.traits.map((trait) => (
-                  <span key={trait} className="text-xs px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/80">
+                  <span key={trait} className={`text-xs px-3 py-1.5 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass}`}>
                     {trait}
                   </span>
                 ))}
@@ -851,17 +867,17 @@ const RelationshipExamplesSection = memo(function RelationshipExamplesSection() 
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8"
+              className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_16px_36px_rgba(15,23,42,0.06)] rounded-2xl p-6 sm:p-8`}
             >
-              <h3 className="text-lg font-semibold text-white mb-3">{ex.title}</h3>
-              <p className="text-gray-300 text-sm mb-4">{ex.description}</p>
-              <div className="bg-white/5 rounded-xl p-4 mb-3">
-                <p className="text-gray-400 text-xs font-medium mb-1">Typical Dynamic:</p>
-                <p className="text-gray-300 text-sm">{ex.dynamic}</p>
+              <h3 className={`text-lg font-semibold ${foamHeadingTextClass} mb-3`}>{ex.title}</h3>
+              <p className={`text-sm mb-4 ${foamMutedTextClass}`}>{ex.description}</p>
+              <div className="bg-white/80 rounded-xl p-4 mb-3 border border-[#f2e0cb]">
+                <p className={`text-xs font-medium mb-1 ${foamHeadingTextClass}`}>Typical Dynamic:</p>
+                <p className={`text-sm ${foamMutedTextClass}`}>{ex.dynamic}</p>
               </div>
-              <div className="bg-[#C6A969]/10 border border-[#C6A969]/20 rounded-xl p-4">
+              <div className="bg-[#fff6e7] border border-[#f0d2a4] rounded-xl p-4">
                 <p className="text-[#C6A969] text-xs font-medium mb-1">Advice:</p>
-                <p className="text-gray-300 text-sm">{ex.advice}</p>
+                <p className={`text-sm ${foamMutedTextClass}`}>{ex.advice}</p>
               </div>
             </motion.div>
           ))}
@@ -888,14 +904,14 @@ const ImproveAttachmentSection = memo(function ImproveAttachmentSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.05 }}
-              className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/[0.07] transition-all duration-300"
+              className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_16px_36px_rgba(15,23,42,0.06)] rounded-2xl p-6 hover:bg-[#fffaf4] transition-all duration-300`}
             >
               <tip.icon className="w-8 h-8 text-[#C6A969] mb-4" />
-              <h3 className="text-lg font-semibold text-white mb-2">{tip.title}</h3>
-              <p className="text-gray-400 text-sm mb-4">{tip.description}</p>
-              <div className="bg-[#C6A969]/10 border border-[#C6A969]/20 rounded-lg p-3">
+              <h3 className={`text-lg font-semibold ${foamHeadingTextClass} mb-2`}>{tip.title}</h3>
+              <p className={`text-sm mb-4 ${foamMutedTextClass}`}>{tip.description}</p>
+              <div className="bg-[#fff6e7] border border-[#f0d2a4] rounded-lg p-3">
                 <p className="text-[#C6A969] text-xs font-medium mb-0.5">Try This:</p>
-                <p className="text-gray-300 text-xs">{tip.action}</p>
+                <p className={`text-xs ${foamMutedTextClass}`}>{tip.action}</p>
               </div>
             </motion.div>
           ))}
@@ -922,16 +938,16 @@ const ExpertInsightsSection = memo(function ExpertInsightsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8"
+              className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_16px_36px_rgba(15,23,42,0.06)] rounded-2xl p-6 sm:p-8`}
             >
               <Quote className="w-8 h-8 text-[#C6A969]/30 mb-4" />
-              <blockquote className="text-gray-300 italic text-base sm:text-lg leading-relaxed mb-4">
+              <blockquote className={`italic text-base sm:text-lg leading-relaxed mb-4 ${foamMutedTextClass}`}>
                 &ldquo;{expert.quote}&rdquo;
               </blockquote>
               <div className="flex items-center justify-between">
                 <div>
-                  <p className="text-white font-medium text-sm">{expert.name}</p>
-                  <p className="text-gray-400 text-xs">{expert.credential}</p>
+                  <p className={`font-medium text-sm ${foamHeadingTextClass}`}>{expert.name}</p>
+                  <p className={`text-xs ${foamMutedTextClass}`}>{expert.credential}</p>
                 </div>
                 <a
                   href={expert.link}
@@ -952,8 +968,8 @@ const ExpertInsightsSection = memo(function ExpertInsightsSection() {
           viewport={{ once: true }}
           className="mt-8 text-center"
         >
-          <p className="text-xs text-gray-500">
-            <strong className="text-gray-400">Educational Disclaimer:</strong> The content on this page is for informational and educational purposes only. It is not a substitute for professional psychological or medical advice, diagnosis, or treatment. Always seek the advice of a qualified mental health professional with any questions you may have.
+          <p className={`text-xs ${foamMutedTextClass}`}>
+            <strong className={foamHeadingTextClass}>Educational Disclaimer:</strong> The content on this page is for informational and educational purposes only. It is not a substitute for professional psychological or medical advice, diagnosis, or treatment. Always seek the advice of a qualified mental health professional with any questions you may have.
           </p>
         </motion.div>
       </div>
@@ -983,12 +999,12 @@ const FAQSection = memo(function FAQSection() {
             >
               <button
                 onClick={() => setOpenIndex(openIndex === i ? null : i)}
-                className="w-full text-left backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-4 sm:p-5 hover:bg-white/[0.07] transition-all duration-300"
+                className={`w-full text-left backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_14px_30px_rgba(15,23,42,0.05)] rounded-xl p-4 sm:p-5 hover:bg-[#fffaf4] transition-all duration-300`}
                 aria-expanded={openIndex === i}
                 aria-controls={`faq-answer-${i}`}
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-white font-medium pr-4 text-sm sm:text-base">{faq.q}</span>
+                  <span className={`font-medium pr-4 text-sm sm:text-base ${foamHeadingTextClass}`}>{faq.q}</span>
                   <ChevronDown
                     className={`w-4 h-4 sm:w-5 sm:h-5 text-[#C6A969] flex-shrink-0 transition-transform duration-300 ${
                       openIndex === i ? "rotate-180" : ""
@@ -1005,7 +1021,7 @@ const FAQSection = memo(function FAQSection() {
                       transition={{ duration: 0.3 }}
                       className="overflow-hidden"
                     >
-                      <p className="mt-4 text-gray-300 leading-relaxed text-sm sm:text-base">{faq.a}</p>
+                      <p className={`mt-4 ${foamMutedTextClass} leading-relaxed text-sm sm:text-base`}>{faq.a}</p>
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -1053,10 +1069,10 @@ const RelatedToolsSection = memo(function RelatedToolsSection() {
             >
               <Link
                 href={tool.href}
-                className="flex flex-col items-center gap-2 backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-4 hover:bg-white/10 hover:border-[#C6A969]/30 transition-all duration-300 text-center group h-full"
+                className={`flex flex-col items-center gap-2 backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_14px_30px_rgba(15,23,42,0.05)] rounded-xl p-4 hover:bg-[#fffaf4] hover:border-[#C6A969]/30 transition-all duration-300 text-center group h-full`}
               >
                 <span className="text-xl sm:text-2xl group-hover:scale-110 transition-transform">{tool.emoji}</span>
-                <span className="text-xs text-gray-300 group-hover:text-white transition-colors leading-tight">{tool.label}</span>
+                <span className={`text-xs ${foamMutedTextClass} group-hover:text-[#C6A969] transition-colors leading-tight`}>{tool.label}</span>
               </Link>
             </motion.div>
           ))}
@@ -1099,11 +1115,11 @@ const RelatedArticlesSection = memo(function RelatedArticlesSection() {
             >
               <Link
                 href={article.href}
-                className="flex items-center gap-3 backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-4 hover:bg-white/10 hover:border-[#C6A969]/30 transition-all duration-300 group"
+                className={`flex items-center gap-3 backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_14px_30px_rgba(15,23,42,0.05)] rounded-xl p-4 hover:bg-[#fffaf4] hover:border-[#C6A969]/30 transition-all duration-300 group`}
               >
                 <div className="flex-1 min-w-0">
                   <span className="text-[10px] uppercase tracking-wider text-[#C6A969] font-medium">{article.category}</span>
-                  <p className="text-sm text-gray-300 group-hover:text-white transition-colors truncate">{article.label}</p>
+                  <p className={`text-sm ${foamMutedTextClass} group-hover:text-[#C6A969] transition-colors truncate`}>{article.label}</p>
                 </div>
                 <ArrowRight className="w-4 h-4 text-[#C6A969] shrink-0 opacity-0 group-hover:opacity-100 transition-all -translate-x-2 group-hover:translate-x-0" />
               </Link>
@@ -1125,13 +1141,13 @@ const FinalCTA = memo(function FinalCTA() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-3xl p-8 sm:p-12"
+          className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_20px_50px_rgba(15,23,42,0.08)] rounded-3xl p-8 sm:p-12`}
         >
           <Heart className="w-10 h-10 sm:w-12 sm:h-12 text-[#C6A969] mx-auto mb-6" />
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
+          <h2 className={`text-2xl sm:text-3xl md:text-4xl font-bold ${foamHeadingTextClass} mb-4`} style={{ fontFamily: "'Playfair Display', serif" }}>
             Begin Your <span className="text-[#C6A969]">Relationship</span> Journey
           </h2>
-          <p className="text-gray-300 mb-8 max-w-lg mx-auto text-sm sm:text-base">
+          <p className={`mb-8 max-w-lg mx-auto text-sm sm:text-base ${foamMutedTextClass}`}>
             Understanding your attachment style is the first step toward healthier, more fulfilling relationships. Take the test above and discover your path to secure love.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
@@ -1143,7 +1159,7 @@ const FinalCTA = memo(function FinalCTA() {
             </Link>
             <Link
               href="/relationship-advice"
-              className="px-6 sm:px-8 py-3 sm:py-4 border border-white/20 text-white font-medium rounded-xl hover:bg-white/5 transition-all duration-300 text-sm sm:text-base"
+              className={`px-6 sm:px-8 py-3 sm:py-4 border border-[#f2d8b9] ${foamHeadingTextClass} font-medium rounded-xl hover:bg-[#fff5e8] transition-all duration-300 text-sm sm:text-base`}
             >
               Read Relationship Guides
             </Link>
@@ -1288,10 +1304,10 @@ export default function AttachmentStyleTestPage() {
       {/* ===== HERO SECTION ===== */}
       <section className="relative min-h-[90vh] sm:min-h-[85vh] flex items-center px-4 sm:px-6 lg:px-10 pt-20 pb-12 sm:pb-16 overflow-hidden" aria-label="Hero">
         {/* Animated background layers */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0B1120] via-[#0F172A] to-[#162032]" />
-        <div className="absolute top-0 left-1/4 w-[800px] h-[800px] rounded-full bg-[#C6A969]/8 blur-[150px] animate-pulse" />
-        <div className="absolute bottom-0 right-1/4 w-[600px] h-[600px] rounded-full bg-emerald-500/5 blur-[120px] animate-pulse" style={{ animationDelay: "2s" }} />
-        <div className="absolute top-1/3 right-1/3 w-[400px] h-[400px] rounded-full bg-violet-500/5 blur-[100px] animate-pulse" style={{ animationDelay: "4s" }} />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(255,247,237,0.95),_rgba(255,250,245,0.95)_42%,_rgba(254,243,231,0.97))]" />
+        <div className="absolute top-0 left-1/4 w-[800px] h-[800px] rounded-full bg-[#f2cf9e]/35 blur-[150px] animate-pulse" />
+        <div className="absolute bottom-0 right-1/4 w-[600px] h-[600px] rounded-full bg-emerald-500/10 blur-[120px] animate-pulse" style={{ animationDelay: "2s" }} />
+        <div className="absolute top-1/3 right-1/3 w-[400px] h-[400px] rounded-full bg-violet-500/10 blur-[100px] animate-pulse" style={{ animationDelay: "4s" }} />
         <ParticleBackground />
 
         <div className="relative z-10 max-w-7xl mx-auto w-full">
@@ -1304,21 +1320,21 @@ export default function AttachmentStyleTestPage() {
                 transition={{ duration: 0.8 }}
               >
                 {/* Badge */}
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#C6A969]/10 border border-[#C6A969]/20 text-[#C6A969] text-xs sm:text-sm font-medium mb-4 sm:mb-6">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#fff4e7] border border-[#f2d8b9] text-[#b46b4a] text-xs sm:text-sm font-medium mb-4 sm:mb-6">
                   <Sparkles className="w-3.5 h-3.5" />
                   Based on Attachment Theory
                 </div>
 
                 <h1
-                  className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-4 sm:mb-6"
+                  className={`text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold ${foamHeadingTextClass} leading-tight mb-4 sm:mb-6`}
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
                   Discover Your{" "}
                   <span className="text-[#C6A969]">Attachment</span>{" "}
                   Style
                 </h1>
-                <p className="text-base sm:text-lg md:text-xl text-white/80 max-w-xl mb-4 sm:mb-6 leading-relaxed">
-                  Understand how you connect, love, trust, and build relationships through the lens of <strong className="text-white">attachment theory</strong>. Discover whether you lean toward <strong className="text-emerald-400">secure</strong>, <strong className="text-pink-400">anxious</strong>, <strong className="text-blue-400">avoidant</strong>, or <strong className="text-violet-400">fearful-avoidant</strong> attachment.
+                <p className={`text-base sm:text-lg md:text-xl ${foamMutedTextClass} max-w-xl mb-4 sm:mb-6 leading-relaxed`}>
+                  Understand how you connect, love, trust, and build relationships through the lens of <strong className={foamHeadingTextClass}>attachment theory</strong>. Discover whether you lean toward <strong className="text-emerald-500">secure</strong>, <strong className="text-pink-500">anxious</strong>, <strong className="text-blue-500">avoidant</strong>, or <strong className="text-violet-500">fearful-avoidant</strong> attachment.
                 </p>
               </motion.div>
 
@@ -1334,7 +1350,7 @@ export default function AttachmentStyleTestPage() {
                     <Star key={i} className="w-4 h-4 fill-[#C6A969] text-[#C6A969]" />
                   ))}
                 </div>
-                <span className="text-gray-400 text-xs sm:text-sm">Trusted by thousands of couples</span>
+                <span className={`text-xs sm:text-sm ${foamMutedTextClass}`}>Trusted by thousands of couples</span>
               </motion.div>
 
               {/* CTA Buttons */}
@@ -1360,7 +1376,7 @@ export default function AttachmentStyleTestPage() {
                 </button>
                 <a
                   href="#attachment-overview"
-                  className="px-6 sm:px-8 py-3 sm:py-4 border border-white/20 text-white font-medium rounded-xl hover:bg-white/5 transition-all duration-300 backdrop-blur-sm text-sm sm:text-base"
+                  className={`px-6 sm:px-8 py-3 sm:py-4 border border-[#f2d8b9] ${foamHeadingTextClass} font-medium rounded-xl hover:bg-[#fff5e8] transition-all duration-300 backdrop-blur-sm text-sm sm:text-base`}
                 >
                   Learn Attachment Styles
                 </a>
@@ -1433,8 +1449,8 @@ export default function AttachmentStyleTestPage() {
         className="relative py-16 sm:py-24 px-4"
         aria-label="Attachment Style Quiz"
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0F172A] via-[#111827] to-[#1E293B]" />
-        <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-[#C6A969]/5 to-transparent" />
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,_rgba(255,250,244,0.98),_rgba(255,244,231,0.96))]" />
+        <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-[#fff5e8] to-transparent" />
 
         <div className="relative z-10 max-w-3xl mx-auto">
           {!quizStarted && !quizComplete && (
@@ -1455,9 +1471,9 @@ export default function AttachmentStyleTestPage() {
               </p>
 
               {/* Scale preview */}
-              <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-4 sm:p-6 mb-8 max-w-md mx-auto">
-                <p className="text-sm text-gray-400 mb-3">Response Scale:</p>
-                <div className="flex justify-between text-[10px] sm:text-xs text-gray-400">
+              <div className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_18px_40px_rgba(15,23,42,0.06)] rounded-2xl p-4 sm:p-6 mb-8 max-w-md mx-auto`}>
+                <p className={`text-sm ${foamMutedTextClass} mb-3`}>Response Scale:</p>
+                <div className={`flex justify-between text-[10px] sm:text-xs ${foamMutedTextClass}`}>
                   <span>Strongly Disagree</span>
                   <span>Neutral</span>
                   <span>Strongly Agree</span>
@@ -1528,7 +1544,7 @@ export default function AttachmentStyleTestPage() {
                   exit={{ opacity: 0, x: -50 }}
                   transition={{ duration: 0.3, ease: "easeInOut" }}
                 >
-                  <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-6 sm:p-8 mb-6">
+                  <div className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_18px_40px_rgba(15,23,42,0.06)] rounded-2xl p-6 sm:p-8 mb-6`}>
                     {/* Dimension tag */}
                     <span
                       className="text-[10px] sm:text-xs px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full mb-3 sm:mb-4 inline-block font-medium"
@@ -1542,7 +1558,7 @@ export default function AttachmentStyleTestPage() {
                       {ATTACHMENT_INFO[currentQuestionData.dimension].label}
                     </span>
 
-                    <h3 className="text-lg sm:text-xl md:text-2xl text-white font-medium mb-6 sm:mb-8">
+                    <h3 className={`text-lg sm:text-xl md:text-2xl ${foamHeadingTextClass} font-medium mb-6 sm:mb-8`}>
                       {currentQuestionData.text}
                     </h3>
 
@@ -1556,10 +1572,10 @@ export default function AttachmentStyleTestPage() {
                             onClick={() => handleAnswer(value)}
                             role="radio"
                             aria-checked={isSelected}
-                            className={`w-full text-left p-3 sm:p-4 rounded-xl border transition-all duration-200 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A969] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0F172A] ${
+                            className={`w-full text-left p-3 sm:p-4 rounded-xl border transition-all duration-200 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6A969] focus-visible:ring-offset-2 focus-visible:ring-offset-[#fff7eb] ${
                               isSelected
-                                ? "border-[#C6A969] bg-[#C6A969]/10 shadow-lg shadow-[#C6A969]/10"
-                                : "border-white/10 bg-white/5 hover:border-white/20 hover:bg-white/[0.07]"
+                                ? "border-[#C6A969] bg-[#fff3e3] shadow-lg shadow-[#C6A969]/10"
+                                : "border-[#f2e0cb] bg-white/80 hover:border-[#e9cda3] hover:bg-[#fffaf4]"
                             }`}
                           >
                             <div className="flex items-center gap-3 sm:gap-4">
@@ -1567,7 +1583,7 @@ export default function AttachmentStyleTestPage() {
                                 className={`w-5 h-5 sm:w-6 sm:h-6 rounded-full border-2 flex items-center justify-center transition-all duration-200 ${
                                   isSelected
                                     ? "border-[#C6A969] bg-[#C6A969]"
-                                    : "border-white/30 group-hover:border-white/50"
+                                    : "border-[#f2d8b9] group-hover:border-[#e9cda3]"
                                 }`}
                               >
                                 {isSelected && (
@@ -1576,7 +1592,7 @@ export default function AttachmentStyleTestPage() {
                               </div>
                               <span
                                 className={`font-medium text-sm sm:text-base ${
-                                  isSelected ? "text-white" : "text-gray-300"
+                                  isSelected ? foamHeadingTextClass : foamMutedTextClass
                                 }`}
                               >
                                 {label}
@@ -1604,13 +1620,13 @@ export default function AttachmentStyleTestPage() {
                   initial={{ scale: 0.8 }}
                   animate={{ scale: 1 }}
                   transition={{ duration: 0.5, type: "spring" }}
-                  className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-3"
+                  className={`text-2xl sm:text-3xl md:text-4xl font-bold ${foamHeadingTextClass} mb-3`}
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
                   Your <span className="text-[#C6A969]">Results</span>
                 </motion.h2>
-                <p className="text-gray-400 text-sm">
-                  Here's how you scored across the four attachment styles
+                <p className={`text-sm ${foamMutedTextClass}`}>
+                  Here&apos;s how you scored across the four attachment styles
                 </p>
               </div>
 
@@ -1630,14 +1646,14 @@ export default function AttachmentStyleTestPage() {
                       transition={{ duration: 0.5 }}
                       className={`backdrop-blur-xl rounded-xl p-4 sm:p-5 border transition-all duration-500 ${
                         isWinner
-                          ? "bg-white/10 border-[#C6A969]/50 shadow-lg shadow-[#C6A969]/10"
-                          : "bg-white/5 border-white/10"
+                          ? "bg-[#fff7eb] border-[#C6A969]/40 shadow-lg shadow-[#C6A969]/10"
+                          : "bg-white/80 border-[#f2e0cb]"
                       }`}
                     >
                       <div className="flex items-center justify-between mb-2">
                         <div className="flex items-center gap-2">
                           <span className="text-lg sm:text-xl">{info.emoji}</span>
-                          <span className="text-white font-medium text-sm sm:text-base">{info.label}</span>
+                          <span className={`font-medium text-sm sm:text-base ${foamHeadingTextClass}`}>{info.label}</span>
                           {isWinner && (
                             <Crown className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#C6A969]" />
                           )}
@@ -1655,7 +1671,7 @@ export default function AttachmentStyleTestPage() {
                           transition={{ duration: 1, delay: 0.3, ease: "easeOut" }}
                         />
                       </div>
-                      <div className="flex justify-between mt-1 text-[10px] sm:text-xs text-gray-400">
+                      <div className={`flex justify-between mt-1 text-[10px] sm:text-xs ${foamMutedTextClass}`}>
                         <span>{percent}%</span>
                         <span>{info.description}</span>
                       </div>
@@ -1671,7 +1687,7 @@ export default function AttachmentStyleTestPage() {
                     initial={{ opacity: 0, y: 30, scale: 0.95 }}
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     transition={{ duration: 0.6, type: "spring" }}
-                    className="backdrop-blur-xl bg-gradient-to-br from-[#C6A969]/10 to-[#d4b87a]/5 border border-[#C6A969]/30 rounded-2xl p-6 sm:p-10 mb-8"
+                    className="backdrop-blur-xl bg-gradient-to-br from-[#fff7eb] to-[#fef3db] border border-[#f2d8b9] rounded-2xl p-6 sm:p-10 mb-8 shadow-[0_18px_40px_rgba(15,23,42,0.06)]"
                   >
                     <div className="text-center">
                       <motion.span
@@ -1683,7 +1699,7 @@ export default function AttachmentStyleTestPage() {
                         {ATTACHMENT_INFO[result].emoji}
                       </motion.span>
                       <h3
-                        className="text-xl sm:text-2xl md:text-3xl font-bold text-white mb-3"
+                        className={`text-xl sm:text-2xl md:text-3xl font-bold ${foamHeadingTextClass} mb-3`}
                         style={{ fontFamily: "'Playfair Display', serif" }}
                       >
                         You Have a{" "}
@@ -1691,7 +1707,7 @@ export default function AttachmentStyleTestPage() {
                           {ATTACHMENT_INFO[result].label}
                         </span>
                       </h3>
-                      <p className="text-gray-300 mb-4 max-w-md mx-auto text-sm sm:text-base">
+                      <p className={`mb-4 max-w-md mx-auto text-sm sm:text-base ${foamMutedTextClass}`}>
                         {ATTACHMENT_INFO[result].description}
                       </p>
                     </div>
@@ -1704,7 +1720,7 @@ export default function AttachmentStyleTestPage() {
                         </h4>
                         <ul className="space-y-1">
                           {ATTACHMENT_INFO[result].strengths.map((s) => (
-                            <li key={s} className="text-gray-300 text-xs sm:text-sm flex items-start gap-2">
+                            <li key={s} className={`text-xs sm:text-sm flex items-start gap-2 ${foamMutedTextClass}`}>
                               <span className="text-emerald-400 mt-0.5">•</span> {s}
                             </li>
                           ))}
@@ -1716,7 +1732,7 @@ export default function AttachmentStyleTestPage() {
                         </h4>
                         <ul className="space-y-1">
                           {ATTACHMENT_INFO[result].growthAreas.map((g) => (
-                            <li key={g} className="text-gray-300 text-xs sm:text-sm flex items-start gap-2">
+                            <li key={g} className={`text-xs sm:text-sm flex items-start gap-2 ${foamMutedTextClass}`}>
                               <span className="text-amber-400 mt-0.5">•</span> {g}
                             </li>
                           ))}
@@ -1732,30 +1748,30 @@ export default function AttachmentStyleTestPage() {
                       <div className="space-y-3 text-sm text-gray-300">
                         {result === "secure" && (
                           <>
-                            <p><strong className="text-white">For dating:</strong> Your secure foundation is attractive. Don't settle for partners who can't meet you at your level of emotional availability.</p>
+                            <p><strong className="text-white">For dating:</strong> Your secure foundation is attractive. Don&apos;t settle for partners who can&apos;t meet you at your level of emotional availability.</p>
                             <p><strong className="text-white">For partnerships:</strong> Use your security to create a safe space where your partner can grow. Your calm presence is healing.</p>
                             <p><strong className="text-white">Communication:</strong> Continue being direct and open. Help your partner feel safe enough to express their needs too.</p>
                           </>
                         )}
                         {result === "anxious" && (
                           <>
-                            <p><strong className="text-white">For dating:</strong> Notice when you're over-functioning to keep someone's interest. Let relationships unfold naturally.</p>
-                            <p><strong className="text-white">For partnerships:</strong> Practice self-soothing before seeking reassurance. Your partner's need for space isn't about you.</p>
+                            <p><strong className="text-white">For dating:</strong> Notice when you&apos;re over-functioning to keep someone&apos;s interest. Let relationships unfold naturally.</p>
+                            <p><strong className="text-white">For partnerships:</strong> Practice self-soothing before seeking reassurance. Your partner&apos;s need for space isn&apos;t about you.</p>
                             <p><strong className="text-white">Communication:</strong> Use &ldquo;I feel&rdquo; statements instead of protest behaviors. Ask for what you need directly.</p>
                           </>
                         )}
                         {result === "avoidant" && (
                           <>
-                            <p><strong className="text-white">For dating:</strong> Notice when you're pulling away because things feel &ldquo;too close.&rdquo; Stay a little longer in discomfort.</p>
-                            <p><strong className="text-white">For partnerships:</strong> Small daily acts of vulnerability build intimacy over time. You don't have to share everything at once.</p>
+                            <p><strong className="text-white">For dating:</strong> Notice when you&apos;re pulling away because things feel &ldquo;too close.&rdquo; Stay a little longer in discomfort.</p>
+                            <p><strong className="text-white">For partnerships:</strong> Small daily acts of vulnerability build intimacy over time. You don&apos;t have to share everything at once.</p>
                             <p><strong className="text-white">Communication:</strong> Let your partner know when you need space—frame it as self-care, not rejection.</p>
                           </>
                         )}
                         {result === "fearful-avoidant" && (
                           <>
                             <p><strong className="text-white">For dating:</strong> Go slow. Consistency from a safe partner can help you build trust. Notice when fear drives your decisions.</p>
-                            <p><strong className="text-white">For partnerships:</strong> Communicate your mixed feelings without shame. &ldquo;I want closeness AND I'm scared&rdquo; is honest and relatable.</p>
-                            <p><strong className="text-white">Communication:</strong> Name your pattern to your partner. When they understand the push-pull isn't about them, it creates space for healing.</p>
+                            <p><strong className="text-white">For partnerships:</strong> Communicate your mixed feelings without shame. &ldquo;I want closeness AND I&apos;m scared&rdquo; is honest and relatable.</p>
+                            <p><strong className="text-white">Communication:</strong> Name your pattern to your partner. When they understand the push-pull isn&apos;t about them, it creates space for healing.</p>
                           </>
                         )}
                       </div>
@@ -1766,7 +1782,7 @@ export default function AttachmentStyleTestPage() {
                       <h4 className="text-white font-semibold text-sm sm:text-base mb-3 flex items-center gap-2">
                         <Users className="w-4 h-4 text-[#C6A969]" /> Partner Compatibility Insights
                       </h4>
-                      <p className="text-gray-300 text-sm">
+                      <p className={`text-sm ${foamMutedTextClass}`}>
                         {result === "secure" && "Your secure attachment makes you compatible with a wide range of partners. You naturally help insecure partners feel safer, but ensure you're not becoming a caregiver rather than an equal partner."}
                         {result === "anxious" && "You may feel drawn to avoidant partners because the chase feels familiar. Consider dating securely attached individuals who can offer the consistent reassurance you need without playing hot-and-cold."}
                         {result === "avoidant" && "You may feel drawn to anxious partners who pursue you, but this often creates a push-pull dynamic. Consider dating securely attached individuals who respect your independence while offering steady warmth."}
@@ -1831,7 +1847,7 @@ export default function AttachmentStyleTestPage() {
                     <div className="text-center">
                       <button
                         onClick={resetQuiz}
-                        className="flex items-center gap-2 px-5 sm:px-6 py-3 text-gray-300 hover:text-white transition-colors mx-auto text-sm"
+                        className={`flex items-center gap-2 px-5 sm:px-6 py-3 ${foamMutedTextClass} hover:text-[#C6A969] transition-colors mx-auto text-sm`}
                       >
                         <RefreshCw className="w-4 h-4" />
                         Retake Test
@@ -1842,17 +1858,17 @@ export default function AttachmentStyleTestPage() {
               </AnimatePresence>
 
               {/* Internal Links after results */}
-              <div className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-2xl p-5 sm:p-6">
-                <h4 className="text-white font-medium mb-4 text-center text-sm sm:text-base">Explore More Relationship Tools</h4>
+              <div className={`backdrop-blur-xl bg-white/85 border border-[#f2e0cb] shadow-[0_18px_40px_rgba(15,23,42,0.06)] rounded-2xl p-5 sm:p-6`}>
+                <h4 className={`font-medium mb-4 text-center text-sm sm:text-base ${foamHeadingTextClass}`}>Explore More Relationship Tools</h4>
                 <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
-                  <Link href="/love-tools/green-flag-test" className="text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">Green Flag Test</Link>
-                  <Link href="/love-tools/red-flag-test" className="text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">Red Flag Test</Link>
-                  <Link href="/love-tools/love-language-quiz" className="text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">Love Language Quiz</Link>
-                  <Link href="/love-tools/relationship-compatibility-test" className="text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">Relationship Compatibility</Link>
-                  <Link href="/love-tools/toxic-relationship-test" className="text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">Toxic Relationship Test</Link>
-                  <Link href="/love-tools/soulmate-calculator" className="text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">Soulmate Calculator</Link>
-                  <Link href="/love-tools/love-bombing-test" className="text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">Love Bombing Test</Link>
-                  <Link href="/love-tools/relationship-readiness-test" className="text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all">Relationship Readiness</Link>
+                  <Link href="/love-tools/green-flag-test" className={`text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass} hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all`}>Green Flag Test</Link>
+                  <Link href="/love-tools/red-flag-test" className={`text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass} hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all`}>Red Flag Test</Link>
+                  <Link href="/love-tools/love-language-quiz" className={`text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass} hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all`}>Love Language Quiz</Link>
+                  <Link href="/love-tools/relationship-compatibility-test" className={`text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass} hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all`}>Relationship Compatibility</Link>
+                  <Link href="/love-tools/toxic-relationship-test" className={`text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass} hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all`}>Toxic Relationship Test</Link>
+                  <Link href="/love-tools/soulmate-calculator" className={`text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass} hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all`}>Soulmate Calculator</Link>
+                  <Link href="/love-tools/love-bombing-test" className={`text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass} hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all`}>Love Bombing Test</Link>
+                  <Link href="/love-tools/relationship-readiness-test" className={`text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-full bg-white/80 border border-[#f2e0cb] ${foamMutedTextClass} hover:text-[#C6A969] hover:border-[#C6A969]/30 transition-all`}>Relationship Readiness</Link>
                 </div>
               </div>
             </motion.div>
@@ -1889,21 +1905,21 @@ export default function AttachmentStyleTestPage() {
               href="/attachment-style/secure"
               className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-5 sm:p-6 hover:bg-white/10 hover:border-[#C6A969]/30 transition-all text-center group"
             >
-              <span className="text-[#C6A969] font-medium group-hover:text-white transition-colors text-sm sm:text-base">Secure vs Anxious</span>
+              <span className={`font-medium group-hover:text-[#C6A969] transition-colors text-sm sm:text-base ${foamHeadingTextClass}`}>Secure vs Anxious</span>
               <ChevronRight className="w-4 h-4 text-[#C6A969] mx-auto mt-2 opacity-0 group-hover:opacity-100 transition-all group-hover:translate-x-0.5" />
             </Link>
             <Link
               href="/attachment-style/secure"
               className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-5 sm:p-6 hover:bg-white/10 hover:border-[#C6A969]/30 transition-all text-center group"
             >
-              <span className="text-[#C6A969] font-medium group-hover:text-white transition-colors text-sm sm:text-base">Secure vs Avoidant</span>
+              <span className={`font-medium group-hover:text-[#C6A969] transition-colors text-sm sm:text-base ${foamHeadingTextClass}`}>Secure vs Avoidant</span>
               <ChevronRight className="w-4 h-4 text-[#C6A969] mx-auto mt-2 opacity-0 group-hover:opacity-100 transition-all group-hover:translate-x-0.5" />
             </Link>
             <Link
               href="/attachment-style/anxious"
               className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-xl p-5 sm:p-6 hover:bg-white/10 hover:border-[#C6A969]/30 transition-all text-center group"
             >
-              <span className="text-[#C6A969] font-medium group-hover:text-white transition-colors text-sm sm:text-base">Anxious vs Avoidant</span>
+              <span className={`font-medium group-hover:text-[#C6A969] transition-colors text-sm sm:text-base ${foamHeadingTextClass}`}>Anxious vs Avoidant</span>
               <ChevronRight className="w-4 h-4 text-[#C6A969] mx-auto mt-2 opacity-0 group-hover:opacity-100 transition-all group-hover:translate-x-0.5" />
             </Link>
           </div>

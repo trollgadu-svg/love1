@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = friendshipQuotes.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/friendship-love-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
   const title = pageTitles[currentPage] ?? `Beautiful Friendship Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful beautiful friendship quotes, romantic messages, and heartfelt wishes. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["friendship quotes","best friend quotes","friendship captions","heart touching friendship quotes","meaningful friendship sayings","bestie quotes","deep friendship messages","friendship love quotes","emotional friendship words","true friend quotes","friendship day quotes","quotes for best friends"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage !== 1, follow: true },
+    robots: { index: true, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/friendship-og.jpg", width: 1200, height: 630, alt: "Beautiful Friendship Quotes by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://myloveverse.com/images/friendship-og.jpg"] },
   };
@@ -51,7 +51,8 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
   const end = start + QUOTES_PER_PAGE;
   const quotes = friendshipQuotes.slice(start, end);
   const totalPages = Math.ceil(friendshipQuotes.length / QUOTES_PER_PAGE);
-  const pageUrl = `https://myloveverse.com/quotes/friendship-love-quotes/${page}`;
+  const basePath = "/quotes/friendship-love-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) notFound();
 

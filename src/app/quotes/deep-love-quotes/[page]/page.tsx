@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = deepLoveQuotes.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/deep-love-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
   const title = pageTitles[currentPage] ?? `Deep Love Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful deep love quotes, romantic messages, and heartfelt wishes for couples. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["deep love quotes","deep quotes","love quotes","soulmate quotes","deep love messages","relationship quotes","profound love quotes","emotional love quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage !== 1, follow: true },
+    robots: { index: true, follow: true },
     openGraph: {
       title,
       description,
@@ -73,7 +73,8 @@ export default async function DeepLoveQuotesPage({ params }: { params: Promise<{
   const end = start + QUOTES_PER_PAGE;
   const quotes = deepLoveQuotes.slice(start, end);
   const totalPages = Math.ceil(deepLoveQuotes.length / QUOTES_PER_PAGE);
-  const pageUrl = `https://myloveverse.com/quotes/deep-love-quotes/${page}`;
+  const basePath = "/quotes/deep-love-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) notFound();
 

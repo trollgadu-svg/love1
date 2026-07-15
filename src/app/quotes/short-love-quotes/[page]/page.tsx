@@ -53,7 +53,7 @@ export async function generateMetadata({
     .join(" • ");
 
   const basePath = "/quotes/short-love-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   const title = pageTitles[currentPage] ?? `Short Love Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful short love quotes, romantic messages, and heartfelt sayings. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
@@ -85,7 +85,7 @@ export async function generateMetadata({
     },
 
     robots: {
-      index: currentPage !== 1,
+      index: true,
       follow: true,
     },
 
@@ -146,7 +146,8 @@ export default async function ShortLoveQuotesPage({
       QUOTES_PER_PAGE
   );
 
-  const pageUrl = `https://myloveverse.com/quotes/short-love-quotes/${page}`;
+  const basePath = "/quotes/short-love-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) {
     notFound();

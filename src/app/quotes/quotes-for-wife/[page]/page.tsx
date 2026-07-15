@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = quotesForWife.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/quotes-for-wife";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
   const title = pageTitles[currentPage] ?? `Quotes For Wife - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful quotes for wife, romantic messages, and heartfelt wishes. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     description,
     keywords: ["quotes for wife","love quotes for wife","wife quotes","romantic quotes for wife","husband to wife quotes","love messages for wife","heartfelt wife quotes","emotional quotes for wife","romantic wife sayings","appreciation quotes for wife","marriage quotes for wife","soulmate wife quotes"],
     alternates: { canonical: pageUrl },
-    robots: { index: currentPage !== 1, follow: true },
+    robots: { index: true, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Quotes For Wife by LoveVerse" }], locale: "en_US", type: "article" },
     twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=1200&h=630&fit=crop"] },
   };
@@ -51,7 +51,8 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
   const end = start + QUOTES_PER_PAGE;
   const quotes = quotesForWife.slice(start, end);
   const totalPages = Math.ceil(quotesForWife.length / QUOTES_PER_PAGE);
-  const pageUrl = `https://myloveverse.com/quotes/quotes-for-wife/${page}`;
+  const basePath = "/quotes/quotes-for-wife";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) notFound();
 

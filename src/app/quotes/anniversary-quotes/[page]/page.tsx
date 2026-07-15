@@ -51,7 +51,7 @@ export async function generateMetadata({
     .join(" • ");
 
   const basePath = "/quotes/anniversary-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   const title = pageTitles[currentPage] ?? `Anniversary Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful anniversary quotes, romantic messages, and heartfelt wishes for couples. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
@@ -80,7 +80,7 @@ export async function generateMetadata({
     },
 
     robots: {
-      index: currentPage !== 1,
+      index: true,
       follow: true,
     },
 
@@ -141,7 +141,8 @@ export default async function AnniversaryQuotesPage({
       QUOTES_PER_PAGE
   );
 
-  const pageUrl = `https://myloveverse.com/quotes/anniversary-quotes/${page}`;
+  const basePath = "/quotes/anniversary-quotes";
+  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
 
   if (quotes.length === 0) {
     notFound();
