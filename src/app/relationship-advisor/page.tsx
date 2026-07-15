@@ -19,7 +19,7 @@ const jsonLd = {
     {
       '@type': 'WebPage',
       '@id': 'https://loveverse.com/relationship-advisor',
-      url: 'https://loveverse.com/relationship-advisor',
+      url: "https://myloveverse.com/relationship-advisor",
       name: 'LoveVerse Relationship Advisor — Personalized Guidance from Expert Guides',
       description:
         "Get personalized relationship advice powered by LoveVerse's expert relationship library. Describe your situation and receive guidance based on real articles from relationship experts.",

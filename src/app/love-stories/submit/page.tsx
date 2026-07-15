@@ -1,5 +1,1 @@
-import { permanentRedirect } from "next/navigation";
-
-export default function SubmitStoryRedirect() {
-  permanentRedirect("/share-your-story");
-}
+export { default, metadata } from "../../share-your-story/page";

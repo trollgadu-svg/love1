@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: 'Discover premium jewelry, luxury travel experiences, and unforgettable romantic gifts that tell a story.',
     images: [
       {
-        url: '/og/luxury-romantic-gifts.jpg',
+        url: "https://myloveverse.com/gifts/luxury-romantic-gifts",
         width: 1200,
         height: 630,
         alt: 'Luxury Romantic Gifts',
@@ -71,14 +71,14 @@ const editorialShowcase = [
     subtitle: 'The Ultimate Luxury Gift',
     description: 'A romantic city built for unforgettable gestures. Private Seine cruises, Michelin-starred dinners, and atelier appointments create a gift that feels cinematic, meaningful, and deeply personal.',
     image: 'https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=1200&q=80',
-    href: '/travel/romantic-destinations/paris-for-couples',
+    href: '/travel/romantic-destinations',
   },
   {
     title: 'Maldives',
     subtitle: 'Overwater Romance',
     description: 'A private island escape where luxury is quiet, immersive, and entirely dedicated to connection. Private villas, underwater dining, and endless ocean views make it a gift that is both rare and unforgettable.',
     image: 'https://images.unsplash.com/photo-1501959915551-4e8b313ec9b8?auto=format&fit=crop&w=1200&q=80',
-    href: '/travel/romantic-destinations/maldives-for-couples',
+    href: '/travel/romantic-destinations',
   },
   {
     title: 'Jewelry',
@@ -359,7 +359,7 @@ export default function LuxuryRomanticGiftsPage() {
               A romantic city built for unforgettable gestures. Private Seine cruises, couture shopping, and Michelin-starred dinners create a gift that becomes a story you still tell years later.
             </p>
             <Link
-              href="/travel/romantic-destinations/paris-for-couples"
+              href="/travel/romantic-destinations"
               className="inline-flex items-center gap-2 text-[#C9A96E] font-semibold hover:text-[#B8860B] transition-colors"
             >
               Discover Paris Luxury <ChevronRight className="w-4 h-4" />
@@ -384,7 +384,7 @@ export default function LuxuryRomanticGiftsPage() {
                 title: 'Santorini',
                 description: 'Whitewashed cliffs and cerulean sunsets create the backdrop for an unforgettable romantic escape.',
                 image: 'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80',
-                href: '/travel/romantic-destinations/santorini-romance-guide',
+                href: '/travel/romantic-destinations',
               },
               {
                 title: 'Venice',

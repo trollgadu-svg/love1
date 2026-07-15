@@ -1,0 +1,20 @@
+{
+  "changed": 15,
+  "files": [
+    "src\\app\\love-stories\\page.tsx",
+    "src\\app\\date-ideas\\page.tsx",
+    "src\\app\\gifts\\experience-gifts-for-couples\\page.tsx",
+    "src\\app\\gifts\\valentines-day-gifts\\page.tsx",
+    "src\\app\\gifts\\proposal-gifts\\page.tsx",
+    "src\\app\\gifts\\personalized-romantic-gifts\\page.tsx",
+    "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+    "src\\app\\travel\\honeymoon-destinations\\page.tsx",
+    "src\\app\\travel\\proposal-destinations\\page.tsx",
+    "src\\app\\travel\\proposal-destinations\\page.tsx",
+    "src\\app\\travel\\romantic-destinations\\page.tsx",
+    "src\\app\\travel\\romantic-destinations\\page.tsx",
+    "src\\app\\love-tools\\page.tsx",
+    "src\\app\\love-games\\page.tsx",
+    "src\\app\\relationship-advisor\\page.tsx"
+  ]
+}

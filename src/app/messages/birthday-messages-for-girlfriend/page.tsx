@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Birthday Messages for Girlfriend & Romantic Texts | LoveVerse", description: "Discover 500+ birthday messages for girlfriend, romantic birthday texts.", keywords: ["birthday messages for girlfriend", "girlfriend birthday texts", "happy birthday girlfriend", "birthday wishes for girlfriend", "girlfriend birthday love messages"], alternates: { canonical: "https://myloveverse.com/messages/birthday-messages-for-girlfriend" }, openGraph: { title: "500+ Birthday Messages for Girlfriend & Romantic Texts | LoveVerse", description: "Discover 500+ birthday messages for girlfriend, romantic birthday texts.", url: "https://myloveverse.com/messages/birthday-messages-for-girlfriend", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/birthday-messages-for-girlfriend-og.jpg", width: 1200, height: 630, alt: "500+ Birthday Messages for Girlfriend & Romantic Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Birthday Messages for Girlfriend & Romantic Texts | LoveVerse", description: "Discover 500+ birthday messages for girlfriend, romantic birthday texts.", images: ["https://myloveverse.com/og/birthday-messages-for-girlfriend-og.jpg"] } };
-export default function Page() { redirect("/messages/birthday-messages-for-girlfriend/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/birthday-messages-for-girlfriend";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

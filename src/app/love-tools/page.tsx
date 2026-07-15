@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Love Tools 2026 - Free Relationship Tests, Quizzes & Calculators",
     description: "Explore 15+ free relationship tests, compatibility calculators, love quizzes, and fun games for couples. Discover your love language, attachment style, and more.",
-    images: [{ url: "/og/love-tools.jpg", width: 1200, height: 630 }],
+    images: [{ url: "https://myloveverse.com/love-tools", width: 1200, height: 630 }],
   },
 };
 

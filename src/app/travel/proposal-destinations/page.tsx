@@ -31,7 +31,7 @@ export const metadata = {
 
     images: [
       {
-        url: "/travel/proposal-destinations-cover.jpg",
+        url: "https://myloveverse.com/travel/proposal-destinations",
         width: 1200,
         height: 630,
       },
@@ -54,7 +54,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "/travel/proposal-destinations",
+      "https://myloveverse.com/travel/proposal-destinations",
   },
 };
 

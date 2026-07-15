@@ -4,7 +4,7 @@ export const travelDateIdeas = [
 
   title: "Travel Date Ideas",
 
-  category: "date-ideas",
+  category: "Travel",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809765/resized_dino-reichmuth-A5rCN8626Ck-unsplash_i5lw8i.webp",

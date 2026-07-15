@@ -4,7 +4,7 @@ export const honeymoonDateIdeas = [
 
   title: "Honeymoon Date Ideas",
 
-  category: "date-ideas",
+  category: "Honeymoon",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811265/resized_darren-lawrence-EpeNGhitrlc-unsplash_wbdnn7.webp",

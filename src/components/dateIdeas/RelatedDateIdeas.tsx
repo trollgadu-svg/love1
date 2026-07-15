@@ -71,7 +71,7 @@ export default function RelatedDateIdeas({
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                 <div className="absolute bottom-1 left-1.5">
                   <span className="text-[6px] uppercase tracking-[0.15em] text-amber-400 font-semibold">
-                    {item.category.replace("-", " ")}
+                    {item.category}
                   </span>
                 </div>
               </div>
@@ -118,7 +118,7 @@ export default function RelatedDateIdeas({
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f]/60 to-transparent" />
                 <div className="absolute bottom-2 md:bottom-3 left-2 md:left-3">
                   <span className="inline-block rounded-full border border-amber-500/10 bg-amber-500/5 px-2.5 py-1 text-[8px] md:text-[10px] uppercase tracking-[0.2em] text-amber-400 font-semibold">
-                    {item.category.replace("-", " ")}
+                    {item.category}
                   </span>
                 </div>
               </div>

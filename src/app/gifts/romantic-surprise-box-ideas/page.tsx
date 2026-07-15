@@ -1063,7 +1063,7 @@ export default function RomanticSurpriseBoxPage() {
               Use these ideas, personalize every detail, and turn your next romantic celebration into an unforgettable LoveVerse moment.
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center">
-              <Link href="/gifts/create" className="inline-flex items-center justify-center rounded-full bg-amber-600 px-8 py-4 text-sm font-semibold text-white shadow-md hover:bg-amber-700">
+              <Link href="/gifts" className="inline-flex items-center justify-center rounded-full bg-amber-600 px-8 py-4 text-sm font-semibold text-white shadow-md hover:bg-amber-700">
                 Start Your Surprise Box
               </Link>
               <Link href="/gifts/gifts-for-girlfriend" className="inline-flex items-center justify-center rounded-full border border-amber-600 px-8 py-4 text-sm font-semibold text-amber-700 hover:bg-amber-50">

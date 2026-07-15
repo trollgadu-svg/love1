@@ -1,0 +1,33 @@
+{
+  "changed": 28,
+  "files": [
+    "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+    "src\\app\\love-stories\\proposal-stories\\page.tsx",
+    "src\\app\\messages\\engagement-messages\\[page]\\page.tsx",
+    "src\\app\\messages\\marriage-wishes\\[page]\\page.tsx",
+    "src\\app\\messages\\wedding-anniversary-messages\\[page]\\page.tsx",
+    "src\\app\\messages\\wedding-wishes\\[page]\\page.tsx",
+    "src\\app\\proposal-ideas\\[slug]\\page.tsx",
+    "src\\app\\quotes\\anniversary-quotes\\[page]\\page.tsx",
+    "src\\app\\quotes\\deep-love-quotes\\[page]\\page.tsx",
+    "src\\app\\quotes\\i-love-you-quotes\\[page]\\page.tsx",
+    "src\\app\\quotes\\marriage-quotes\\marriageQuotes.ts",
+    "src\\app\\quotes\\marriage-quotes\\page.tsx",
+    "src\\app\\quotes\\marriage-quotes\\[page]\\page.tsx",
+    "src\\app\\quotes\\missing-you-quotes\\[page]\\page.tsx",
+    "src\\app\\quotes\\page.tsx",
+    "src\\app\\quotes\\relationship-quotes\\[page]\\page.tsx",
+    "src\\app\\quotes\\romantic-love-quotes\\[page]\\page.tsx",
+    "src\\app\\quotes\\short-love-quotes\\[page]\\page.tsx",
+    "src\\app\\quotes\\soulmate-quotes\\[page]\\page.tsx",
+    "src\\app\\travel\\best-honeymoon-destinations.tsx",
+    "src\\app\\travel\\best-proposal-destination.tsx",
+    "src\\app\\travel\\best-proposal-destinations.tsx",
+    "src\\app\\travel\\best-romantic-destinations\\page.tsx",
+    "src\\components\\dateIdeas\\DateIdeaTravel.tsx",
+    "src\\components\\layout\\Navbar.tsx",
+    "src\\components\\quotes\\QuoteCollectionPage.tsx",
+    "src\\data\\messages\\messageSEOData.ts",
+    "src\\lib\\sitemap-data.ts"
+  ]
+}

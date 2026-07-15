@@ -347,4 +347,8 @@ export const staticPagePaths = [
   "/share-your-story",
   "/contact-us-surprise",
   "/relationship-advisor",
+
+  "/",
+  "/love-stories/submit",
+  "/tools",
 ];

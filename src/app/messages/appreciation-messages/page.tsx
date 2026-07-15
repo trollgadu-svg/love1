@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Appreciation Messages & Gratitude Love Texts | LoveVerse", description: "Discover 500+ appreciation messages and gratitude love texts.", keywords: ["appreciation messages", "appreciation texts for partner", "gratitude love messages", "value messages", "loving appreciation notes"], alternates: { canonical: "https://myloveverse.com/messages/appreciation-messages" }, openGraph: { title: "500+ Appreciation Messages & Gratitude Love Texts | LoveVerse", description: "Discover 500+ appreciation messages and gratitude love texts.", url: "https://myloveverse.com/messages/appreciation-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/appreciation-messages-og.jpg", width: 1200, height: 630, alt: "500+ Appreciation Messages & Gratitude Love Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Appreciation Messages & Gratitude Love Texts | LoveVerse", description: "Discover 500+ appreciation messages and gratitude love texts.", images: ["https://myloveverse.com/og/appreciation-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/appreciation-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/appreciation-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

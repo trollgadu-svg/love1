@@ -4,7 +4,7 @@ export const proposalDateIdeas = [
 
   title: "Proposal Date Ideas",
 
-  category: "date-ideas",
+  category: "Proposal",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781811625/resized_ani-kolleshi-O1fZYFpXvFQ-unsplash_b22909.webp",

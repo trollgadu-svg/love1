@@ -57,7 +57,7 @@ export const metadata: Metadata = createSEOMetadata({
 });
 
 const moreLinks = [
-  { name: "Love Calculator", path: "/love-tools/love-calculator" },
+  { name: "Love Calculator", path: "/love-games/love-calculator" },
   { name: "Soulmate Calculator", path: "/love-tools/soulmate-calculator" },
   { name: "Love Language Test", path: "/love-tools/love-language-quiz" },
   { name: "Attachment Style Test", path: "/attachment-style-test" },

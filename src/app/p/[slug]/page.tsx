@@ -163,9 +163,9 @@ export default function PublicProposalPage() {
 
           <div>
 
-            <h1 className="text-4xl sm:text-6xl font-bold text-pink-400 mb-6 sm:mb-8">
+            <h2 className="text-4xl sm:text-6xl font-bold text-pink-400 mb-6 sm:mb-8">
               YAYYYYY ❤️
-            </h1>
+            </h2>
 
             <p className="text-2xl sm:text-3xl leading-relaxed">
               {proposal.successMessage}

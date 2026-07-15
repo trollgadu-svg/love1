@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Breakup Messages & Moving On Texts | LoveVerse", description: "Discover 500+ breakup messages and moving on texts.", keywords: ["breakup messages", "breakup texts", "moving on messages", "goodbye love texts", "closure messages"], alternates: { canonical: "https://myloveverse.com/messages/breakup-messages" }, openGraph: { title: "500+ Breakup Messages & Moving On Texts | LoveVerse", description: "Discover 500+ breakup messages and moving on texts.", url: "https://myloveverse.com/messages/breakup-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/breakup-messages-og.jpg", width: 1200, height: 630, alt: "500+ Breakup Messages & Moving On Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Breakup Messages & Moving On Texts | LoveVerse", description: "Discover 500+ breakup messages and moving on texts.", images: ["https://myloveverse.com/og/breakup-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/breakup-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/breakup-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

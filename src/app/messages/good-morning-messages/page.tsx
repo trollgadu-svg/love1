@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Romantic Good Morning Messages & Sweet Texts | LoveVerse", description: "Discover 500+ romantic good morning messages, sweet wake-up texts, and heartfelt morning wishes.", keywords: ["good morning messages", "romantic morning texts", "sweet wake up messages", "good morning love messages", "morning wishes for lover"], alternates: { canonical: "https://myloveverse.com/messages/good-morning-messages" }, openGraph: { title: "500+ Romantic Good Morning Messages & Sweet Texts | LoveVerse", description: "Discover 500+ romantic good morning messages, sweet wake-up texts, and heartfelt morning wishes.", url: "https://myloveverse.com/messages/good-morning-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/good-morning-messages-og.jpg", width: 1200, height: 630, alt: "500+ Romantic Good Morning Messages & Sweet Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Romantic Good Morning Messages & Sweet Texts | LoveVerse", description: "Discover 500+ romantic good morning messages, sweet wake-up texts, and heartfelt morning wishes.", images: ["https://myloveverse.com/og/good-morning-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/good-morning-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/good-morning-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

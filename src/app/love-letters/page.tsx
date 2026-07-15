@@ -1827,7 +1827,7 @@ export default function LoveLettersHub() {
           </Link>
 
           <Link
-            href="/romantic-quotes"
+            href="/quotes/romantic-love-quotes"
             className="group relative overflow-hidden rounded-[24px] min-h-[180px] flex flex-col justify-end transition-all duration-500 hover:shadow-xl hover:-translate-y-0.5"
           >
             <Image

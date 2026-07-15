@@ -203,7 +203,7 @@ function HealthScoreWidget() {
         </div>
       </div>
       <p className="text-slate-300 text-sm">Your relationship health score</p>
-      <Link href="/love-tools/relationship-health" className="text-emerald-400 hover:text-emerald-300 text-sm mt-2 inline-block">
+      <Link href="/love-tools/categories/relationship-health" className="text-emerald-400 hover:text-emerald-300 text-sm mt-2 inline-block">
         Take full assessment →
       </Link>
     </div>

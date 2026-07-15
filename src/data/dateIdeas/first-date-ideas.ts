@@ -4,7 +4,7 @@ export const firstDateIdeas = [
 
   title: "First Date Ideas",
 
-  category: "date-ideas",
+  category: "First Date",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932091/jonathan-j-castellon-be8AmxavYp8-unsplash_pwjmzx.jpg",

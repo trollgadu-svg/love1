@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     description:
       'Discover the best Valentine\'s Day gifts for girlfriends, boyfriends, wives, husbands, and long-term partners. Explore luxury gifts, personalized keepsakes, romantic experiences, DIY ideas, and unforgettable Valentine\'s surprises.',
     type: 'article',
-    url: '/gifts/valentines-day-gifts',
+    url: "https://myloveverse.com/gifts/valentines-day-gifts",
     siteName: 'LoveVerse',
     images: [
       {
@@ -313,9 +313,9 @@ export default function ValentinesDayGiftsPage() {
                 <h1 className="text-6xl font-light tracking-tight text-white sm:text-7xl lg:text-8xl">
                   VALENTINE'S
                 </h1>
-                <h1 className="text-6xl font-light tracking-tight text-white sm:text-7xl lg:text-8xl">
+                <h2 className="text-6xl font-light tracking-tight text-white sm:text-7xl lg:text-8xl">
                   DAY GIFTS
-                </h1>
+                </h2>
               </div>
               <p className="mt-6 max-w-7xl text-2xl font-light leading-relaxed text-white/80">
                 101 Romantic, Luxury &<br />

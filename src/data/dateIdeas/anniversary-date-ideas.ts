@@ -4,7 +4,7 @@ export const anniversaryDateIdeas = [
 
   title: "Anniversary Date Ideas",
 
-  category: "date-ideas",
+  category: "Anniversary",
 
   image:"https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932094/jonathan-borba-kpfu1ZnaVBM-unsplash_x7qpa2.jpg", 
  
@@ -421,7 +421,7 @@ That kind of connection is what keeps love strong year after year.
 {
   slug: "sunset-sailboat-anniversary",
   title: "Sunset Sailboat Anniversary Date",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781118278/andrea-maiolo-QYPBn8jzFsg-unsplash_m7kutf.jpg",
   excerpt:
@@ -540,7 +540,7 @@ These small gestures turn an already special evening into a truly unforgettable 
 {
   slug: "private-cooking-class-anniversary",
   title: "Private Cooking Class Anniversary Date",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781969270/resized_jason-briscoe-n4ymhyyFY7A-unsplash_qcgwsw.webp",
   excerpt:
@@ -646,7 +646,7 @@ This shared meal becomes a reminder that cooking together is also loving togethe
 {
   slug: "luxury-spa-wellness-anniversary",
   title: "Luxury Spa and Wellness Anniversary Escape",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932089/manuel-moreno-DGa0LQ0yDPc-unsplash_h3febi.jpg",  excerpt:
     "Celebrate your anniversary with a luxury wellness escape featuring couples massages, private spa rituals and quiet relaxation for meaningful connection.",
@@ -756,7 +756,7 @@ These small rituals help the experience last beyond the day itself.
 {
   slug: "mountain-picnic-hike-anniversary",
   title: "Scenic Mountain Picnic and Hike Anniversary Date",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812029/resized_patrick-nguyen-Q5ZHf3jOW0c-unsplash_xfr82i.webp",
   excerpt:
@@ -861,7 +861,7 @@ These details make the anniversary more memorable and meaningful.
 {
   slug: "city-culture-evening-anniversary",
   title: "Cultural City Exploration Anniversary Evening",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781894144/resized_yoshitsugu-saito-ylVoOmwotG4-unsplash_ugiwod.webp",
   excerpt:
@@ -960,7 +960,7 @@ The right neighborhood makes the dinner feel like the heart of the celebration.
 {
   slug: "cozy-home-movie-night-anniversary",
   title: "Cozy At-Home Movie Night Anniversary",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720411/resized_pexels-pavel-danilyuk-7234322_id8j1c.webp",
   excerpt:
@@ -1062,7 +1062,7 @@ These small moments create the emotional depth that makes the night unforgettabl
 {
   slug: "vineyard-wine-tasting-anniversary",
   title: "Vineyard Wine Tasting Anniversary Date",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/kym-ellis-aF1NPSnDQLw-unsplash_ydjmkw.jpg",  excerpt:
     "Celebrate your anniversary among vines with a vineyard wine tasting date that blends elegant flavors, scenic views and romantic quiet time.",
@@ -1162,7 +1162,7 @@ These souvenirs help you revisit the anniversary long after the day ends.
 {
   slug: "rooftop-stargazing-anniversary",
   title: "Rooftop Stargazing Anniversary Dinner",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932082/brands-people-en-u6xqnbsg-unsplash_ztivry.jpg",  excerpt:
     "Create a magical rooftop anniversary with stargazing, candles, and a gourmet dinner under the open sky for an unforgettable romantic evening.",
@@ -1263,7 +1263,7 @@ These details help the stars become part of your anniversary story.
 {
   slug: "art-gallery-workshop-anniversary",
   title: "Art Gallery and Craft Workshop Anniversary Date",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932087/andrew-neel-acowe0pCVBg-unsplash_k62bry.jpg",
   excerpt:
@@ -1363,7 +1363,7 @@ This ritual turns your anniversaries into an evolving gallery of memories.
 {
   slug: "riverfront-sunset-cruise-anniversary",
   title: "Riverfront Sunset Cruise Anniversary Date",
-  category: "date-ideas",
+  category: "Anniversary",
   image:
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=774&q=80&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
   excerpt:

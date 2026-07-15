@@ -4,7 +4,7 @@ export const romanticDateIdeas = [
 
   title: "Romantic Date Ideas",
 
-  category: "date-ideas",
+  category: "Romantic",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932088/vows-on-the-move-p0vZplFhKYI-unsplash_sq5daj.jpg",

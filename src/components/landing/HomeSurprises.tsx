@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, useRef, useCallback } from "react";
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { latestSurprises } from "@/services/surpriseService";
 import {
   Heart,
@@ -391,11 +391,11 @@ function EditorialHero({ item }: { item: SurpriseItem }) {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
           }`}
         >
-          <h1 className="text-center font-black tracking-[-0.05em] leading-[0.92] mb-6">
+          <h2 className="text-center font-black tracking-[-0.05em] leading-[0.92] mb-6">
             <span className="block text-[40px] sm:text-[60px] md:text-[80px] lg:text-[96px] xl:text-[104px] bg-gradient-to-r from-[#631b32] via-[#8b1e3f] to-[#c2415d] bg-clip-text text-transparent">
               {item.title}
             </span>
-          </h1>
+          </h2>
         </div>
 
         {/* Couple Names / Type */}
@@ -904,12 +904,13 @@ function EditorialGallery({ mediaList }: { mediaList: MediaItem[] }) {
                     playsInline
                   />
                 ) : (
-                  <Image
+                  <SmartImage
                     src={media.mediaUrl}
                     alt={caption}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-1000"
                     sizes="(max-width: 768px) 50vw, 33vw"
+                    variant="gallery"
                   />
                 )}
 
@@ -1032,7 +1033,7 @@ function EditorialGallery({ mediaList }: { mediaList: MediaItem[] }) {
               </video>
             ) : (
               <div className="relative w-full h-[80vh] rounded-[32px] overflow-hidden shadow-[0_30px_100px_rgba(0,0,0,0.5)] border border-white/10">
-                <Image
+                <SmartImage
                   src={selectedMedia.mediaUrl}
                   alt={
                     GALLERY_CAPTIONS[selectedIndex % GALLERY_CAPTIONS.length]
@@ -1040,6 +1041,7 @@ function EditorialGallery({ mediaList }: { mediaList: MediaItem[] }) {
                   fill
                   className="object-contain"
                   sizes="100vw"
+                  variant="hero"
                 />
               </div>
             )}

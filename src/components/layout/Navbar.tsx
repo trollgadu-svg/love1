@@ -493,9 +493,9 @@ export default function Navbar() {
                 className="w-[52px] h-[52px] sm:w-[72px] sm:h-[72px] lg:w-[86px] lg:h-[86px] object-contain shrink-0"
               />
               <div className="leading-none min-w-0 flex flex-col">
-                <h1 className="text-[16px] sm:text-[27px] lg:text-[34px] font-black tracking-[-0.06em] text-[#09122C] truncate leading-none">
+                <span className="text-[16px] sm:text-[27px] lg:text-[34px] font-black tracking-[-0.06em] text-[#09122C] truncate leading-none">
                   LoveVerse
-                </h1>
+                </span>
                 <p className="flex items-center gap-1 text-[#ff2f7b] font-semibold text-[6px] xs:text-[7px] sm:text-[11px] lg:text-[12px] mt-[3px] whitespace-nowrap leading-none">
                   <span className="truncate">Curated Love Experiences</span>
                 </p>
@@ -556,9 +556,9 @@ export default function Navbar() {
                   className="w-[40px] h-[40px] sm:w-[56px] sm:h-[56px] lg:w-[66px] lg:h-[66px] object-contain shrink-0"
                 />
                 <div>
-                  <h2 className="text-[22px] font-black text-[#09122C] leading-none tracking-tight">
+                  <span className="block text-[22px] font-black text-[#09122C] leading-none tracking-tight">
                     LoveVerse
-                  </h2>
+                  </span>
                   <p className="text-[#ff2f7b] text-[10px] font-semibold mt-1.5 flex items-center gap-1">
                     Curated Love
                   </p>

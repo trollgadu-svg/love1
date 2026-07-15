@@ -90,11 +90,11 @@ export default function CoupleQuizResultPage() {
 
                 <Heart className="w-10 h-10 sm:w-12 sm:h-12 text-pink-500 fill-pink-500 mb-2 sm:mb-3" />
 
-                <h1 className="text-[36px] sm:text-[58px] font-black bg-gradient-to-r from-pink-500 to-rose-500 bg-clip-text text-transparent">
+                <h2 className="text-[36px] sm:text-[58px] font-black bg-gradient-to-r from-pink-500 to-rose-500 bg-clip-text text-transparent">
 
                   {result.compatibilityScore}%
 
-                </h1>
+                </h2>
 
               </div>
 

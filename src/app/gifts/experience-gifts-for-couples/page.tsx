@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1474552226712-ac0f0961a954?q=80&w=1200&h=630&fit=crop',
+        url: "https://myloveverse.com/gifts/experience-gifts-for-couples",
         width: 1200,
         height: 630,
         alt: 'Luxury experience gifts for couples from LoveVerse featuring romantic escapes and adventures',

@@ -1,75 +1,20 @@
-// src/app/quotes/romantic-love-quotes/page.tsx
-
 import type { Metadata } from "next";
-import { redirect } from "next/navigation";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/quotes/romantic-love-quotes";
 
-  title:
-    "500+ Romantic Love Quotes for Him, Her & Soulmates | LoveVerse",
-
-  description:
-    "Browse 500+ romantic love quotes, heartfelt messages, soulmate quotes, deep relationship sayings, cute couple captions, and forever love quotes to share with someone special.",
-
-  alternates: {
-    canonical:
-      "https://myloveverse.com/quotes/romantic-love-quotes",
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-video-preview": -1,
-      "max-snippet": -1,
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
     },
-  },
-
-  openGraph: {
-    title:
-      "500+ Romantic Love Quotes for Him, Her & Soulmates | LoveVerse",
-
-    description:
-      "Discover beautiful romantic love quotes, soulmate messages, forever love sayings, relationship captions, and heartfelt words for every romantic moment.",
-
-    url:
-      "https://myloveverse.com/quotes/romantic-love-quotes",
-
-    siteName: "LoveVerse",
-
-    locale: "en_US",
-
-    type: "website",
-
-    images: [
-      {
-        url: "https://myloveverse.com/images/romantic-og.jpg",
-        width: 1200,
-        height: 630,
-        alt: "500+ Romantic Love Quotes for Him, Her & Soulmates | LoveVerse",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title:
-      "500+ Romantic Love Quotes for Him, Her & Soulmates | LoveVerse",
-
-    description:
-      "Explore heartfelt romantic love quotes, soulmate messages, cute couple captions, and forever love sayings.",
-
-    images: [
-      "https://myloveverse.com/images/romantic-og.jpg",
-    ],
-  },
-};
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
 
 export default function Page() {
-  redirect("/quotes/romantic-love-quotes/1");
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
 }

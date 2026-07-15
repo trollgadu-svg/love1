@@ -134,7 +134,7 @@ export default function Footer() {
                   </Link>
 
                   <Link
-                    href="/love-quotes"
+                    href="/quotes/romantic-love-quotes"
                     className="text-sm text-white/60 hover:text-pink-400 transition"
                   >
                     Love Quotes

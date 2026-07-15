@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Paragraphs for Husband & Heartfelt Love Paragraphs | LoveVerse", description: "Discover 500+ paragraphs for husband and heartfelt messages.", keywords: ["paragraphs for husband", "long love paragraphs for husband", "heartfelt paragraphs for husband", "emotional paragraphs for husband", "deep love paragraphs for husband"], alternates: { canonical: "https://myloveverse.com/messages/paragraphs-for-husband" }, openGraph: { title: "500+ Paragraphs for Husband & Heartfelt Love Paragraphs | LoveVerse", description: "Discover 500+ paragraphs for husband and heartfelt messages.", url: "https://myloveverse.com/messages/paragraphs-for-husband", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/paragraphs-for-husband-og.jpg", width: 1200, height: 630, alt: "500+ Paragraphs for Husband & Heartfelt Love Paragraphs | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Paragraphs for Husband & Heartfelt Love Paragraphs | LoveVerse", description: "Discover 500+ paragraphs for husband and heartfelt messages.", images: ["https://myloveverse.com/og/paragraphs-for-husband-og.jpg"] } };
-export default function Page() { redirect("/messages/paragraphs-for-husband/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/paragraphs-for-husband";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

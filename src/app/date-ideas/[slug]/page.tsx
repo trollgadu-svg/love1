@@ -224,10 +224,10 @@ export default async function DateIdeaPage({
                 id="quick-ideas-heading"
                 className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]"
               >
-                Quick Birthday Date Ideas
+                Quick {idea.title}
               </h2>
               <p className="mt-3 text-[#5A5552] text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-                Looking for fast inspiration? Here are 10 quick birthday date ideas you can plan right now.
+                Looking for fast inspiration? Here are 10 quick {idea.title.toLowerCase()} you can plan right now.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-5xl mx-auto">
@@ -264,7 +264,7 @@ export default async function DateIdeaPage({
 
       {/* GALLERY */}
       <section className="overflow-hidden" aria-label="Date idea gallery">
-        <DateIdeaGallery images={idea.gallery} />
+        <DateIdeaGallery images={idea.gallery} ideaTitle={idea.title} />
       </section>
 
       {/* HIGHLIGHTS */}
@@ -324,14 +324,14 @@ export default async function DateIdeaPage({
                 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]"
               >
                 <span className="bg-gradient-to-r from-white via-amber-100 to-amber-200 bg-clip-text text-transparent">
-                  Birthday Date Budget Comparison
+                  {idea.title} Budget Comparison
                 </span>
               </h2>
             </div>
             <div className="overflow-x-auto max-w-4xl mx-auto">
               <table className="w-full text-left border-collapse">
                 <caption className="sr-only">
-                  Birthday date ideas comparison by budget, best option, and estimated time required
+                  {idea.title} comparison by budget, best option, and estimated time required
                 </caption>
                 <thead>
                   <tr className="border-b border-white/10">
@@ -382,7 +382,7 @@ export default async function DateIdeaPage({
                 id="paa-heading"
                 className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]"
               >
-                People Also Ask About Birthday Dates
+                People Also Ask About {idea.title}
               </h2>
             </div>
             <div className="space-y-4 max-w-4xl mx-auto">

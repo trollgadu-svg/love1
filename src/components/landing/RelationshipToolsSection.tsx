@@ -21,7 +21,7 @@ const featuredTools = [
     title: "Love Calculator",
     description:
       "Discover your romantic compatibility score instantly and generate beautiful shareable results.",
-    href: "/love-tools/love-calculator",
+    href: "/love-games/love-calculator",
     tag: "Most Popular",
     tagColor: "from-pink-500 to-rose-500",
     gradient: "from-pink-500/20 via-rose-500/10 to-transparent",
@@ -291,7 +291,7 @@ export default function RelationshipToolsSection() {
             </h2>
             <p className="text-white/50 text-[11px] sm:text-[13px] md:text-[15px] lg:text-[16px] leading-[1.5] md:leading-[1.9] max-w-7xl mx-auto">
               LoveVerse offers one of the largest collections of online relationship tools including{" "}
-              <Link href="/love-tools/love-calculator" className="text-pink-400 hover:text-pink-300 underline underline-offset-2">
+              <Link href="/love-games/love-calculator" className="text-pink-400 hover:text-pink-300 underline underline-offset-2">
                 compatibility calculators
               </Link>
               ,{" "}

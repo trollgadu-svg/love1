@@ -1,4 +1,4 @@
-import { notFound, permanentRedirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Bot, Check, Mail, Sparkles } from "lucide-react";
 import { SmartImage } from "@/components/ui/SmartImage";
@@ -56,7 +56,7 @@ export default async function ArticlePage({ params }: Props) {
   const article = getArticleBySlug(slug);
   if (!article) notFound();
   if (article.category.slug !== category) {
-    permanentRedirect(hubPath.article(article.category.slug, article.slug));
+    notFound();
   }
 
   const toc = buildTableOfContents(article.content);

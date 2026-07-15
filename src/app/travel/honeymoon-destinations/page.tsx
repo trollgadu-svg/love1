@@ -20,7 +20,7 @@ export const metadata = {
 
     images: [
       {
-        url: "/travel/honeymoon-cover.jpg",
+        url: "https://myloveverse.com/travel/honeymoon-destinations",
         width: 1200,
         height: 630,
       },

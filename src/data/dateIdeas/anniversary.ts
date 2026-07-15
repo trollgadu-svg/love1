@@ -4,7 +4,7 @@ export const anniversaryDateIdeas = [
 
   title: "Anniversary Date Ideas",
 
-  category: "date-ideas",
+  category: "Anniversary",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/joel-overbeck-fGPGd9PFd3w-unsplash_zooupa.jpg",

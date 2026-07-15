@@ -18,10 +18,10 @@ export function RelationshipHero() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-10 md:py-14">
         {/* Headline - Single line */}
-        <h1 className="font-['Playfair_Display'] text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.15] mb-3">
+        <h2 className="font-['Playfair_Display'] text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.15] mb-3">
           <span className="text-gray-900">Relationship </span>
           <span className="bg-gradient-to-r from-rose-600 via-purple-600 to-rose-600 bg-clip-text text-transparent">Advice Hub</span>
-        </h1>
+        </h2>
 
         {/* Subtitle - 2 lines max */}
         <p className="max-w-7xl mx-auto text-sm sm:text-base md:text-lg text-gray-500 mb-6 leading-relaxed line-clamp-2">

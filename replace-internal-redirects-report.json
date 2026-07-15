@@ -1,0 +1,105 @@
+{
+  "filesScannedCount": 1014,
+  "filesChanged": [
+    {
+      "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\love-stories\\proposal-stories\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\messages\\engagement-messages\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\messages\\marriage-wishes\\[page]\\page.tsx",
+      "bytesChanged": 21
+    },
+    {
+      "file": "src\\app\\messages\\wedding-anniversary-messages\\[page]\\page.tsx",
+      "bytesChanged": 14
+    },
+    {
+      "file": "src\\app\\messages\\wedding-wishes\\[page]\\page.tsx",
+      "bytesChanged": 28
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\[slug]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\anniversary-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\deep-love-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\i-love-you-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\marriageQuotes.ts",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\[page]\\page.tsx",
+      "bytesChanged": 21
+    },
+    {
+      "file": "src\\app\\quotes\\missing-you-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\relationship-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\romantic-love-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\short-love-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\soulmate-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\components\\layout\\Navbar.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\components\\proposal\\ProposalCategoryTemplate.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\components\\quotes\\QuoteCollectionPage.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "bytesChanged": 70
+    },
+    {
+      "file": "src\\lib\\seo-utils.ts",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\lib\\sitemap-data.ts",
+      "bytesChanged": 14
+    }
+  ]
+}

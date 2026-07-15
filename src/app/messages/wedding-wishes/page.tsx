@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Beautiful Wedding Wishes & Congratulations Texts | LoveVerse", description: "Discover 500+ beautiful wedding wishes and congratulations texts.", keywords: ["wedding wishes", "wedding messages", "wedding congratulations", "wedding blessing texts", "marriage wishes for couple"], alternates: { canonical: "https://myloveverse.com/messages/wedding-wishes" }, openGraph: { title: "500+ Beautiful Wedding Wishes & Congratulations Texts | LoveVerse", description: "Discover 500+ beautiful wedding wishes and congratulations texts.", url: "https://myloveverse.com/messages/wedding-wishes", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/wedding-wishes-og.jpg", width: 1200, height: 630, alt: "500+ Beautiful Wedding Wishes & Congratulations Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Beautiful Wedding Wishes & Congratulations Texts | LoveVerse", description: "Discover 500+ beautiful wedding wishes and congratulations texts.", images: ["https://myloveverse.com/og/wedding-wishes-og.jpg"] } };
-export default function Page() { redirect("/messages/wedding-wishes/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/wedding-wishes";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

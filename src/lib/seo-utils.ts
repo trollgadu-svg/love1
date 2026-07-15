@@ -40,7 +40,7 @@ export const OG_IMAGE_MAP: Record<string, string> = {
   "love-bombing-test": "/og/love-bombing-test.jpg",
 
   // Quotes - dedicated images
-  "love-quotes": "/og/love-quotes.jpg",
+  "love-quotes": "/og/quotes/romantic-love-quotes.jpg",
   "anniversary-quotes": "/og/anniversary-quotes.jpg",
   "romantic-quotes": "/og/romantic-quotes.jpg",
   "romantic-love-quotes": "/og/romantic-quotes.jpg",
@@ -64,7 +64,7 @@ export const OG_IMAGE_MAP: Record<string, string> = {
   "instagram-captions": "/og/instagram-captions.jpg",
   "quotes-for-husband": "/og/quotes-for-husband.jpg",
   "quotes-for-wife": "/og/quotes-for-wife.jpg",
-  "marriage-quotes": "/og/marriage-quotes.jpg",
+  "marriage-quotes": "/og/quotes/quotes/quotes/marriage-quotes.jpg",
   "romantic-quotes-main": "/og/romantic-quotes-main.jpg",
 
   // Proposal pages

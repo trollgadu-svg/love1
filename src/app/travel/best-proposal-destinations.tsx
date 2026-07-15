@@ -1259,8 +1259,8 @@ export default function BestProposalDestinationsPage() {
         <h2 className="text-3xl font-black mb-6">Proposal Ideas & Romantic Destinations</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            ["/travel/romantic-destinations/paris-for-couples", "Paris Romantic Guide"],
-            ["/travel/romantic-destinations/santorini-romance-guide", "Santorini Romantic Guide"],
+            ["/travel/romantic-destinations", "Paris Romantic Guide"],
+            ["/travel/romantic-destinations", "Santorini Romantic Guide"],
             ["/travel/romantic-destinations/bali-romance", "Bali Romantic Guide"],
             ["/travel/romantic-destinations/kashmir-romance", "Kashmir Romantic Guide"],
           ].map(([href, title]) => (
@@ -1489,7 +1489,7 @@ export default function BestProposalDestinationsPage() {
           <Link href="/travel/honeymoon-destinations" className="bg-white rounded-2xl p-4 shadow text-center">Best Honeymoon Destinations</Link>
           <Link href="/love-stories" className="bg-white rounded-2xl p-4 shadow text-center">Love Stories</Link>
           <Link href="/travel/proposal-destinations/paris-proposal-guide" className="bg-white rounded-2xl p-4 shadow text-center">Paris Proposal Guide</Link>
-          <Link href="/travel/quotes/love-proposal-quotes" className="bg-white rounded-2xl p-4 shadow text-center">Proposal Quotes</Link>
+          <Link href="/quotes/love-proposal-quotes" className="bg-white rounded-2xl p-4 shadow text-center">Proposal Quotes</Link>
         </div>
       </section>
 

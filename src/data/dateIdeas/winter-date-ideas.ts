@@ -4,7 +4,7 @@ export const winterDateIdeas = [
 
   title: "Winter Date Ideas",
 
-  category: "date-ideas",
+  category: "Winter",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804186/resized_colby-thomas-r6TLRDY4Ll0-unsplash_mkg3vs.webp",

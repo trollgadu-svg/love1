@@ -4,7 +4,7 @@ export const outdoorDateIdeas = [
 
   title: "Outdoor Date Ideas",
 
-  category: "date-ideas",
+  category: "Outdoor",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720414/resized_pexels-lebele-19158787_huj17b.webp",

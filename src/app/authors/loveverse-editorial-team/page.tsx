@@ -143,11 +143,11 @@ const faqItems = [
 
 const internalLinks = [
   { href: "/proposal-ideas", label: "Proposal Ideas" },
-  { href: "/proposal-quotes", label: "Proposal Quotes" },
+  { href: "/quotes/love-proposal-quotes", label: "Proposal Quotes" },
   { href: "/love-stories", label: "Love Stories" },
   { href: "/relationship-advice", label: "Relationship Advice" },
   { href: "/love-games/love-calculator", label: "Love Calculator" },
-  { href: "/marriage-quotes", label: "Marriage Quotes" },
+  { href: "/quotes/quotes/quotes/marriage-quotes", label: "Marriage Quotes" },
   { href: "/date-ideas", label: "Date Ideas" },
   { href: "/contact", label: "Contact" },
   { href: "/about", label: "About" },

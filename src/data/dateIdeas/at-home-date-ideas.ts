@@ -4,7 +4,7 @@ export const atHomeDateIdeas = [
 
   title: "At Home Date Ideas",
 
-  category: "date-ideas",
+  category: "At Home",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812025/resized_sj-b1B7NEtoyBk-unsplash_wt3iwf.webp",
@@ -124,6 +124,67 @@ export const atHomeDateIdeas = [
     }
   ],
 
+  quickIdeas: [
+    "Cook dinner together",
+    "Indoor picnic",
+    "Movie marathon",
+    "Board game night",
+    "DIY pizza date",
+    "Bake desserts together",
+    "Wine and cheese tasting",
+    "Home spa evening",
+    "Paint together",
+    "Relationship question cards"
+  ],
+
+  perfectFor: [
+    "Married couples",
+    "Long-term relationships",
+    "Rainy days",
+    "Budget-friendly dates",
+    "Winter evenings"
+  ],
+
+  howToPlan: `
+Choose one activity.
+Prepare the room.
+Turn off phones.
+Cook together.
+Finish with meaningful conversation.
+`,
+
+  budgetGuide: [
+    { tier: "Budget-Friendly", range: "₹500", description: "Movie + popcorn", icon: "💰" },
+    { tier: "Mid-Range", range: "₹1,500", description: "Dinner + candles + dessert", icon: "🍽️" },
+    { tier: "Premium", range: "₹5,000", description: "Luxury home spa + gourmet dinner", icon: "✨" }
+  ],
+
+  peopleAlsoAsk: [
+    {
+      question: "What are romantic things to do at home?",
+      answer: "Romantic things to do at home include candlelight dinners, movie marathons with cozy blankets, cooking together, home spa experiences, indoor picnics, board game nights, and stargazing from a balcony. The key is creating a distraction-free environment where you can focus entirely on each other."
+    },
+    {
+      question: "How do I surprise my partner at home?",
+      answer: "Surprise your partner at home by decorating the room with candles and fairy lights, preparing their favorite meal, arranging a movie setup with all their favorite snacks, or creating a themed date night based on a shared memory or inside joke. Small thoughtful gestures often have the biggest impact."
+    },
+    {
+      question: "Are at-home dates better than going out?",
+      answer: "At-home dates offer unique advantages over going out, including complete privacy, lower cost, no travel time, and the ability to create a fully personalized atmosphere. Many couples find that home dates lead to deeper conversations and more meaningful connection because distractions are minimized."
+    },
+    {
+      question: "How often should couples have date night?",
+      answer: "Relationship experts recommend couples schedule date nights at least once a week, though the ideal frequency depends on each couple's schedule and needs. The consistency matters more than the frequency, whether it is a weekly ritual or a bi-weekly special evening."
+    },
+    {
+      question: "What is the cheapest romantic date idea?",
+      answer: "The cheapest romantic date ideas include cooking a meal together using ingredients you already have, having a picnic in your living room, watching a movie with homemade popcorn, taking a sunset walk followed by tea, or playing board games. These experiences focus on connection rather than spending."
+    }
+  ],
+
+  eeatNote:
+    "Every at-home date idea is reviewed by the LoveVerse Editorial Team and designed to help couples build meaningful connection regardless of budget.",
+
   storyIntro: `
 Many people believe romance requires travel.
 
@@ -207,15 +268,15 @@ The simplicity of being at home removes many distractions and allows relationshi
       title: "The Psychology Of Shared Experiences",
 
       content: `
-Research consistently shows that shared experiences strengthen emotional bonds.
+Shared experiences trigger the release of oxytocin, often called the bonding hormone.
 
-When couples engage in enjoyable activities together,
-they create positive memories associated with one another.
+When couples engage in activities together, their brains synchronize through mirror neurons, creating a sense of unity that strengthens emotional attachment.
 
-These memories become emotional anchors within the relationship.
+Studies in relationship psychology show that couples who regularly share novel experiences report higher satisfaction than those who stick to routine interactions.
 
-Over time,
-small moments accumulate and contribute to a stronger sense of connection and intimacy.
+True bonding happens when couples actively engage, communicate, and respond to each other rather than simply coexisting.
+
+Every shared laugh, collaborative task, and moment of mutual attention builds a neurological foundation of trust and intimacy that deepens over time.
 `
     },
 
@@ -339,13 +400,19 @@ These discussions often strengthen emotional intimacy and trust.
       title: "Budget-Friendly Romance",
 
       content: `
-One of the greatest advantages of at-home date nights is affordability.
+Romance does not require a large budget, and some of the most creative dates cost almost nothing.
 
-Meaningful experiences do not require large budgets.
+Stargazing from a balcony or backyard.
 
-Simple activities often create the strongest memories.
+A DIY craft night where you paint or build something together.
 
-The value of a date comes from connection rather than cost.
+A homemade tasting menu using ingredients already in your kitchen.
+
+A scavenger hunt around your home with small surprise notes hidden in advance.
+
+The constraint of a small budget often sparks more creativity than unlimited resources.
+
+Couples who prioritize connection over cost frequently discover that the simplest experiences create the deepest and most lasting memories.
 `
     },
 
@@ -371,20 +438,17 @@ They become part of a couple's unique story.
       title: "Why Presence Matters More Than Perfection",
 
       content: `
-Many people worry about creating the perfect date.
+The most romantic quality a partner can offer is full, undivided attention.
 
-In reality,
-presence matters far more than perfection.
+Presence means putting away phones, maintaining eye contact, and truly listening to what the other person is saying.
 
-Being attentive.
+It means noticing small details, responding with genuine curiosity, and creating space for vulnerability.
 
-Listening carefully.
+Research shows that couples who practice mindful attention during conversations report significantly higher relationship satisfaction.
 
-Showing appreciation.
+Perfect lighting and elaborate decorations cannot replace the feeling of being truly seen and heard by a partner.
 
-These qualities have a greater impact than elaborate plans.
-
-The strongest relationships are built through consistent effort rather than occasional grand gestures.
+An imperfect evening with full presence will always feel more romantic than a perfectly planned date with divided attention.
 `
     },
 
@@ -392,18 +456,17 @@ The strongest relationships are built through consistent effort rather than occa
       title: "Creating Memories That Last A Lifetime",
 
       content: `
-Years from now,
-many couples will not remember every detail of an expensive trip.
+The memories that endure are not always the grandest gestures, but rather the moments couples choose to preserve together.
 
-But they often remember simple evenings spent together.
+Consider starting a shared journal where you both write about each date night.
 
-The laughter.
+Create a memory jar filled with notes about favorite moments.
 
-The conversations.
+Photographs, ticket stubs, and small souvenirs from date nights become physical anchors for emotional memories.
 
-The feeling of being completely understood.
+Couples who intentionally document their shared experiences build a richer relationship narrative that strengthens their connection over time.
 
-Those moments become lasting memories because they are rooted in genuine connection.
+The act of remembering together and reflecting on shared experiences reinforces the emotional bonds created during those moments.
 `
     },
 

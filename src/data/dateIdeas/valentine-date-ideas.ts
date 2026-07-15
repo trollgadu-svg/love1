@@ -4,7 +4,7 @@ export const valentineDateIdeas = [
 
   title: "Valentine Date Ideas",
 
-  category: "date-ideas",
+  category: "Valentine's Day",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808875/resized_michael-blake-WPMAaIbnhQU-unsplash_tgww5l.webp",

@@ -1,77 +1,20 @@
-// src/app/quotes/instagram-anniversary-captions/page.tsx
-
 import type { Metadata } from "next";
-import { redirect } from "next/navigation";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
 
-export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/quotes/instagram-anniversary-captions";
 
-  title:
-    "500+ Instagram Anniversary Captions for Couples | LoveVerse",
-
-  description:
-    "Browse 500+ Instagram anniversary captions for couples, romantic anniversary captions, wedding anniversary captions, cute love captions, and heartfelt messages perfect for Instagram posts, reels, and stories.",
-
-  alternates: {
-    canonical:
-      "https://myloveverse.com/quotes/instagram-anniversary-captions",
-  },
-
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-video-preview": -1,
-      "max-snippet": -1,
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
     },
-  },
-
-  openGraph: {
-    title:
-      "500+ Instagram Anniversary Captions for Couples | LoveVerse",
-
-    description:
-      "Discover romantic Instagram anniversary captions, wedding anniversary captions, couple captions, cute love captions, and beautiful words for celebrating every milestone.",
-
-    url:
-      "https://myloveverse.com/quotes/instagram-anniversary-captions",
-
-    siteName: "LoveVerse",
-
-    locale: "en_US",
-
-    type: "website",
-
-    images: [
-      {
-        url:
-          "https://myloveverse.com/images/instagram-anniversary-captions-og.jpg",
-        width: 1200,
-        height: 630,
-        alt:
-          "500+ Instagram Anniversary Captions for Couples | LoveVerse",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title:
-      "500+ Instagram Anniversary Captions for Couples | LoveVerse",
-
-    description:
-      "Explore romantic anniversary captions, wedding anniversary captions, couple captions, and heartfelt Instagram caption ideas.",
-
-    images: [
-      "https://myloveverse.com/images/instagram-anniversary-captions-og.jpg",
-    ],
-  },
-};
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
 
 export default function Page() {
-  redirect("/quotes/instagram-anniversary-captions/1");
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
 }

@@ -5,7 +5,7 @@ import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { dateIdeas } from "@/data/dateIdeas";
 
-const CATEGORIES = ["All", "Romantic", "Luxury", "Anniversary", "Beach", "Travel", "Indoor", "Outdoor", "Cheap", "Cute", "Valentine", "Proposal", "Honeymoon", "Summer", "Winter"] as const;
+const CATEGORIES = ["All", "Romantic", "Luxury", "Anniversary", "Beach", "Travel", "Indoor", "Outdoor", "Cheap", "Cute", "Valentine's Day", "Proposal", "Honeymoon", "Summer", "Winter"] as const;
 
 const INITIAL_VISIBLE = 19; // 1 featured + 18 grid items
 const LOAD_MORE_COUNT = 12;
@@ -16,7 +16,7 @@ function getRomanceStars(score: number) {
 }
 
 function formatSlugForDisplay(category: string) {
-  return category.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  return category;
 }
 
 function ArrowRightIcon({ className }: { className?: string }) {

@@ -4,7 +4,7 @@ export const birthdayDateIdeas = [
 
   title: "Birthday Date Ideas",
 
-  category: "date-ideas",
+  category: "Birthday",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807489/resized_nick-fewings-kmLUcvhqhSo-unsplash_y3vg0l.webp",

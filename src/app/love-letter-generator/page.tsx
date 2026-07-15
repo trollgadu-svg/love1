@@ -1938,7 +1938,7 @@ export default function LoveLetterGenerator() {
       <section className="py-16 border-t border-[#EFE7DB]">
         <div className="max-w-6xl mx-auto px-4">
           <article className="prose prose-rose max-w-none">
-            <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 font-playfair mb-8 text-center">Love Letter Generator — Create Beautiful Romantic Letters Instantly</h1>
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 font-playfair mb-8 text-center">Love Letter Generator — Create Beautiful Romantic Letters Instantly</h2>
 
             {/* How to Write a Love Letter - Editorial Section */}
             <section className="py-16 border-t border-[#EFE7DB]">

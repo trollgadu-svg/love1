@@ -4,7 +4,7 @@ export const cheapDateIdeas = [
 
   title: "Cheap Date Ideas",
 
-  category: "date-ideas",
+  category: "Cheap Date Ideas",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
@@ -13,9 +13,9 @@ export const cheapDateIdeas = [
 
   romanceScore: 8.5,
 
-  budget: "₹100 - ₹1000 ($1 - $10)",
+  budget: "₹100 – ₹5,000 ($1 – $50)",
 
-  duration: "1-4 Hours",
+  duration: "1–4 Hours",
 
   bestTime: "Year Round",
 
@@ -489,10 +489,10 @@ And love becomes the only currency that matters.
   perfectFor: ["Budget-Conscious Couples", "Students", "Saving For Big Goals", "Everyday Romance"],
 
   budgetGuide: [
-    { tier: "Minimal", range: "₹0 - ₹500", description: "Sunset watching, stargazing, walks in nature and free community events.", icon: "🌟" },
-    { tier: "Simple", range: "₹500 - ₹1,000", description: "Homemade dinner, picnic in the park, board game night with snacks.", icon: "🧺" },
-    { tier: "Moderate", range: "₹1,000 - ₹2,500", description: "Movie night supplies, bike ride adventure, DIY spa night ingredients.", icon: "🎬" },
-    { tier: "Treat Yourself", range: "₹2,500 - ₹5,000", description: "Farmers market date, cooking class ingredients, photography walk with lunch.", icon: "🍽️" }
+    { tier: "Minimal", range: "₹0 – ₹500", description: "Sunset watching, stargazing, walks in nature and free community events.", icon: "🌟" },
+    { tier: "Simple", range: "₹500 – ₹1,000", description: "Homemade dinner, picnic in the park, board game night with snacks.", icon: "🧺" },
+    { tier: "Moderate", range: "₹1,000 – ₹2,500", description: "Movie night supplies, bike ride adventure, DIY spa night ingredients.", icon: "🎬" },
+    { tier: "Treat Yourself", range: "₹2,500 – ₹5,000", description: "Farmers market date, cooking class ingredients, photography walk with lunch.", icon: "🍽️" }
   ],
 
   lastingMemories: `
@@ -571,7 +571,7 @@ These qualities make any date unforgettable.
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720410/resized_pexels-beccacorreiaph-8487027_zjq7wn.webp",
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720411/resized_pexels-roman-odintsov-5912362_abbqjo.webp",
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720413/resized_pexels-hadyanphotograph-1296664_w0fdfz.webp",
-"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720413/resized_pexels-olly-3973943_cqamvc.webp",  
+"https://res.cloudinary.com/dsxxjksi2/image/upload/v1781720413/resized_pexels-olly-3973943_cqamvc.webp",
 ],
 
   tips: [

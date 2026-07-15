@@ -1,3 +1,4 @@
+import { notFound } from "next/navigation";
 import { proposalIdeas } from "@/data/proposalIdeas";
 import type { ProposalIdea } from "@/data/proposalIdeas";
 
@@ -145,7 +146,7 @@ export default async function ProposalDetailPage({ params }: Props) {
   const proposal = proposalIdeas.find((item) => item.slug === slug);
 
   if (!proposal) {
-    return <div className="pt-40 text-center font-['Playfair_Display'] text-2xl text-[#B76E79]">Proposal not found</div>;
+    notFound();
   }
 
   const readingTime = calculateReadingTime(getAllTextContent(proposal));
@@ -434,8 +435,8 @@ export default async function ProposalDetailPage({ params }: Props) {
   // ── Internal Links Ecosystem ───────────────────────────────────
   const internalLinks = [
     { href: "/proposal-ideas", label: "Proposal Ideas" },
-    { href: "/proposal-quotes", label: "Proposal Quotes" },
-    { href: "/proposal-letters", label: "Proposal Letters" },
+    { href: "/quotes/love-proposal-quotes", label: "Proposal Quotes" },
+    { href: "/love-letters/proposal-love-letters", label: "Proposal Letters" },
     { href: "/gifts/proposal-gifts", label: "Proposal Gifts" },
     { href: "/love-stories", label: "Love Stories" },
     { href: "/quotes/marriage-quotes", label: "Marriage Quotes" },
@@ -656,7 +657,7 @@ export default async function ProposalDetailPage({ params }: Props) {
                 Plan Proposal
               </Link>
               <Link
-                href="/proposal-quotes"
+                href="/quotes/love-proposal-quotes"
                 className="flex items-center gap-2 rounded-lg border border-[#B76E79]/20 px-4 py-2.5 text-[11px] font-medium text-[#171717] transition-all hover:border-[#B76E79]/40 hover:bg-[#B76E79]/5"
               >
                 <Quote size={13} className="text-[#B76E79]" />
@@ -700,7 +701,7 @@ export default async function ProposalDetailPage({ params }: Props) {
                 ) : (
                   <p>
                     {proposal.description}{" "}
-                    <Link href="/proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                    <Link href="/quotes/love-proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
                       Explore proposal quotes
                     </Link>{" "}
                     for speech inspiration.
@@ -718,7 +719,7 @@ export default async function ProposalDetailPage({ params }: Props) {
                   {index === 0 && (
                     <>
                       {paragraph}{" "}
-                      <Link href="/proposal-letters" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
+                      <Link href="/love-letters/proposal-love-letters" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">
                         Browse our proposal letter collection
                       </Link>{" "}
                       to complement your speech with a written keepsake.
@@ -1063,7 +1064,7 @@ export default async function ProposalDetailPage({ params }: Props) {
               </h2>
               <p className="mt-3 text-[15px] leading-[1.8] text-[#4a4a4a]">
                 Before practicing your speech, read our{" "}
-                <Link href="/proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">Proposal Quotes collection</Link>{" "}
+                <Link href="/quotes/love-proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">Proposal Quotes collection</Link>{" "}
                 for inspiration. If you are unsure what to say, our{" "}
                 <Link href="/love-letter-generator" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">Love Letter Generator</Link>{" "}
                 can help you craft something personal. After the proposal, celebrate with thoughtful{" "}
@@ -1087,8 +1088,8 @@ export default async function ProposalDetailPage({ params }: Props) {
               <div className="mt-8 rounded-xl border border-[#B76E79]/20 bg-[#FFF9F5] p-6">
                 <p className="text-[14px] leading-[1.8] text-[#4a4a4a]">
                   <strong>Need the perfect words?</strong> Explore our{" "}
-                  <Link href="/proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">proposal quotes</Link> and{" "}
-                  <Link href="/proposal-letters" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">proposal letters</Link> for more inspiration, or use our{" "}
+                  <Link href="/quotes/love-proposal-quotes" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">proposal quotes</Link> and{" "}
+                  <Link href="/love-letters/proposal-love-letters" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">proposal letters</Link> for more inspiration, or use our{" "}
                   <Link href="/love-letter-generator" className="text-[#B76E79] underline underline-offset-2 hover:no-underline">love letter generator</Link> to craft something unique.
                 </p>
               </div>

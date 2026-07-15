@@ -1,19 +1,14 @@
-# City Date Idea Pages - SEO Metadata Upgrade
+# Date Ideas - Dynamic Categories & Headings
 
-## Pages to update (8 total):
-- [x] delhi/page.tsx
-- [x] mumbai/page.tsx
-- [x] bangalore/page.tsx
-- [x] hyderabad/page.tsx
-- [x] goa/page.tsx
-- [x] paris/page.tsx
-- [x] santorini/page.tsx
-- [x] bali/page.tsx
-
-## For each page:
-- [x] Add metadataBase, authors, creator, publisher, applicationName, category
-- [x] Add robots with googleBot config
-- [x] Add icons
-- [x] Add OpenGraph locale, publishedTime, modifiedTime, section, tags
-- [x] Add Twitter image alt text
-- [x] Build verified - zero errors, all pages generated
+## Tasks
+- [x] Update slug page template to use dynamic headings instead of hardcoded "Birthday"
+  - [x] "Quick Birthday Date Ideas" → dynamic
+  - [x] "People Also Ask About Birthday Dates" → dynamic
+  - [x] "Birthday Date Budget Comparison" → dynamic
+  - [x] Screen reader caption for comparison table → dynamic
+  - [x] Quick ideas subtitle text → dynamic
+- [x] Update `category` field in all data files from `"date-ideas"` to specific values
+- [x] Update components referencing `category` with string manipulation (replace("-", " "))
+  - [x] DateIdeasGrid.tsx
+  - [x] RelatedDateIdeas.tsx
+- [x] Build and verify no errors

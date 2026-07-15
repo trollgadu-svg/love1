@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: 'https://myloveverse.com/images/proposal-gifts-cover.jpg',
+        url: "https://myloveverse.com/gifts/proposal-gifts",
         width: 1200,
         height: 630,
         alt: 'LoveVerse Proposal Gift Collection',
@@ -247,19 +247,19 @@ export default function ProposalGiftsPage() {
               {
                 title: 'Paris',
                 image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200',
-                href: '/travel/romantic-destinations/paris',
+                href: '/travel/romantic-destinations',
                 description: 'Eiffel Tower at dusk',
               },
               {
                 title: 'Maldives',
                 image: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200',
-                href: '/travel/romantic-destinations/maldives',
+                href: '/travel/romantic-destinations',
                 description: 'Overwater villas at sunrise',
               },
               {
                 title: 'Santorini',
                 image: 'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200',
-                href: '/travel/romantic-destinations/santorini',
+                href: '/travel/romantic-destinations',
                 description: 'Caldera views in gold light',
               },
               {
@@ -624,19 +624,19 @@ export default function ProposalGiftsPage() {
             {[
               {
                 label: 'Paris',
-                href: '/travel/romantic-destinations/paris',
+                href: '/travel/romantic-destinations',
                 image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200',
                 description: 'Iconic romance beneath the city lights.',
               },
               {
                 label: 'Maldives',
-                href: '/travel/romantic-destinations/maldives',
+                href: '/travel/romantic-destinations',
                 image: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200',
                 description: 'A dream escape on private shores.',
               },
               {
                 label: 'Santorini',
-                href: '/travel/romantic-destinations/santorini',
+                href: '/travel/romantic-destinations',
                 image: 'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200',
                 description: 'Sunset views and whitewashed charm.',
               },

@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Get Well Soon Love Messages & Healing Texts | LoveVerse", description: "Discover 500+ get well soon love messages and healing texts.", keywords: ["get well soon messages", "get well soon love texts", "recovery messages for partner", "sick partner messages", "healing love texts"], alternates: { canonical: "https://myloveverse.com/messages/get-well-soon-love-messages" }, openGraph: { title: "500+ Get Well Soon Love Messages & Healing Texts | LoveVerse", description: "Discover 500+ get well soon love messages and healing texts.", url: "https://myloveverse.com/messages/get-well-soon-love-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/get-well-soon-love-messages-og.jpg", width: 1200, height: 630, alt: "500+ Get Well Soon Love Messages & Healing Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Get Well Soon Love Messages & Healing Texts | LoveVerse", description: "Discover 500+ get well soon love messages and healing texts.", images: ["https://myloveverse.com/og/get-well-soon-love-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/get-well-soon-love-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/get-well-soon-love-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

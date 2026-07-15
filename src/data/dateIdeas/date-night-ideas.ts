@@ -4,7 +4,7 @@ export const dateNightIdeas = [
 
   title: "Date Night Ideas",
 
-  category: "date-ideas",
+  category: "Date Night",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781812022/resized_siednji-leon-WIAzM82tO88-unsplash_gmtkgd.webp",

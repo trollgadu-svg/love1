@@ -30,7 +30,7 @@ const FAQAccordion: FC<{ faqs: FAQ[] }> = ({ faqs }) => {
       ))}
 
       <div className="text-center mt-2">
-        <Link href="/faqs" className="text-pink-600 font-semibold">View All FAQs →</Link>
+        <Link href="/faq" className="text-pink-600 font-semibold">View All FAQs →</Link>
       </div>
     </div>
   );

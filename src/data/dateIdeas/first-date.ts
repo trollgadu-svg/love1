@@ -4,7 +4,7 @@ export const dateIdeas = [
 
   title: "First Date Ideas",
 
-  category: "date-ideas",
+  category: "First Date",
 
   image:
     "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1600&auto=format&fit=crop",

@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Apology Messages & Forgiveness Texts | LoveVerse", description: "Discover 500+ apology messages, forgiveness texts, and sincere regret notes.", keywords: ["apology messages", "sorry texts", "forgiveness messages", "regret texts", "make up messages"], alternates: { canonical: "https://myloveverse.com/messages/apology-messages" }, openGraph: { title: "500+ Apology Messages & Forgiveness Texts | LoveVerse", description: "Discover 500+ apology messages, forgiveness texts, and sincere regret notes.", url: "https://myloveverse.com/messages/apology-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/apology-messages-og.jpg", width: 1200, height: 630, alt: "500+ Apology Messages & Forgiveness Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Apology Messages & Forgiveness Texts | LoveVerse", description: "Discover 500+ apology messages, forgiveness texts, and sincere regret notes.", images: ["https://myloveverse.com/og/apology-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/apology-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/apology-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

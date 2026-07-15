@@ -1794,7 +1794,7 @@ export default function RelationshipCompatibilityTestPage() {
                     Zodiac Compatibility
                   </a>
                   <a
-                    href="/love-games/love-language-quiz"
+                    href="/love-tools/love-language-quiz"
                     className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-400"
                   >
                     <Sparkles className="w-4 h-4" aria-hidden="true" />

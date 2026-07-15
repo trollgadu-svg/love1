@@ -1,0 +1,1315 @@
+{
+  "routes": [
+    {
+      "type": "static",
+      "path": "/"
+    },
+    {
+      "type": "static",
+      "path": "/about"
+    },
+    {
+      "type": "static",
+      "path": "/admin"
+    },
+    {
+      "type": "static",
+      "path": "/admin/dashboard"
+    },
+    {
+      "type": "static",
+      "path": "/admin/loveverseadmin"
+    },
+    {
+      "type": "static",
+      "path": "/admin/surprises"
+    },
+    {
+      "type": "static",
+      "path": "/attachment-style-test"
+    },
+    {
+      "type": "static",
+      "path": "/attachment-style/anxious"
+    },
+    {
+      "type": "static",
+      "path": "/attachment-style/avoidant"
+    },
+    {
+      "type": "static",
+      "path": "/attachment-style/fearful-avoidant"
+    },
+    {
+      "type": "static",
+      "path": "/attachment-style/secure"
+    },
+    {
+      "type": "static",
+      "path": "/authors/loveverse-editorial-team"
+    },
+    {
+      "type": "static",
+      "path": "/company"
+    },
+    {
+      "type": "static",
+      "path": "/compare/goa-vs-maldives"
+    },
+    {
+      "type": "static",
+      "path": "/compare/kashmir-vs-manali"
+    },
+    {
+      "type": "static",
+      "path": "/compare/maldives-vs-bali"
+    },
+    {
+      "type": "static",
+      "path": "/compare/paris-vs-santorini"
+    },
+    {
+      "type": "static",
+      "path": "/contact"
+    },
+    {
+      "type": "static",
+      "path": "/contact-us-surprise"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures/couple-dice"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures/daily-challenge"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures/date-roulette"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures/future-together"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures/lucky-wheel"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures/memory-quest"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures/midnight-questions"
+    },
+    {
+      "type": "static",
+      "path": "/couple-adventures/secret-mission"
+    },
+    {
+      "type": "static",
+      "path": "/dashboard"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/[slug]"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/bali"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/bangalore"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/delhi"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/goa"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/hyderabad"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/mumbai"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/paris"
+    },
+    {
+      "type": "static",
+      "path": "/date-ideas/santorini"
+    },
+    {
+      "type": "static",
+      "path": "/disclaimer"
+    },
+    {
+      "type": "static",
+      "path": "/faq"
+    },
+    {
+      "type": "static",
+      "path": "/gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/anniversary-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/apology-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/birthday-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/christmas-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/experience-gifts-for-couples"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/gifts-for-boyfriend"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/gifts-for-girlfriend"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/gifts-for-husband"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/gifts-for-wife"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/long-distance-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/luxury-romantic-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/personalized-romantic-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/proposal-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/romantic-surprise-box-ideas"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/soulmate-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/under-1000"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/under-10000"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/under-2000"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/under-500"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/under-5000"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/valentines-day-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/gifts/wedding-gifts"
+    },
+    {
+      "type": "static",
+      "path": "/login"
+    },
+    {
+      "type": "static",
+      "path": "/love-games"
+    },
+    {
+      "type": "static",
+      "path": "/love-games/couple-quiz"
+    },
+    {
+      "type": "static",
+      "path": "/love-games/couple-quiz/result/[shareId]"
+    },
+    {
+      "type": "static",
+      "path": "/love-games/love-calculator"
+    },
+    {
+      "type": "static",
+      "path": "/love-games/love-calculator/result/[shareId]"
+    },
+    {
+      "type": "static",
+      "path": "/love-letter-generator"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/anniversary-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/apology-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/birthday-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/deep-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/first-love-letter"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/good-morning-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/good-night-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/long-distance-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/long-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/love-letters-for-boyfriend"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/love-letters-for-girlfriend"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/love-letters-for-husband"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/love-letters-for-wife"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/missing-you-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/proposal-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/romantic-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/short-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-letters/valentines-love-letters"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/[slug]"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/college-love-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/emotional-love-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/heartbreak-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/long-distance-love-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/proposal-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/real-love-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/romantic-love-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/soulmate-stories"
+    },
+    {
+      "type": "static",
+      "path": "/love-stories/submit"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/categories/compatibility-calculators"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/categories/compatibility-tests"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/categories/quizzes"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/categories/relationship-health"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/crush-compatibility-test"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/first-kiss-calculator"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/flirting-style-quiz"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/green-flag-test"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/love-bombing-test"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/love-language-quiz"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/love-percentage-calculator"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/marriage-compatibility-test"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/red-flag-test"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/relationship-compatibility-test"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/relationship-readiness-test"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/soulmate-calculator"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/soulmate-initial-predictor"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/toxic-relationship-test"
+    },
+    {
+      "type": "static",
+      "path": "/love-tools/zodiac-compatibility-calculator"
+    },
+    {
+      "type": "static",
+      "path": "/messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/anniversary-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/anniversary-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/apology-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/apology-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/appreciation-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/appreciation-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/birthday-messages-for-boyfriend"
+    },
+    {
+      "type": "static",
+      "path": "/messages/birthday-messages-for-boyfriend/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/birthday-messages-for-girlfriend"
+    },
+    {
+      "type": "static",
+      "path": "/messages/birthday-messages-for-girlfriend/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/birthday-messages-for-husband"
+    },
+    {
+      "type": "static",
+      "path": "/messages/birthday-messages-for-husband/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/birthday-messages-for-wife"
+    },
+    {
+      "type": "static",
+      "path": "/messages/birthday-messages-for-wife/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/breakup-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/breakup-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/christmas-love-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/christmas-love-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/congratulations-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/congratulations-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/cute-text-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/cute-text-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/deep-love-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/deep-love-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/emotional-love-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/emotional-love-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/engagement-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/engagement-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/flirty-text-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/flirty-text-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/get-well-soon-love-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/get-well-soon-love-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/good-luck-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/good-luck-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/good-morning-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/good-morning-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/good-night-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/good-night-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/i-love-you-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/i-love-you-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/long-distance-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/long-distance-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/love-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/love-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/marriage-wishes"
+    },
+    {
+      "type": "static",
+      "path": "/messages/marriage-wishes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/miss-you-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/miss-you-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/morning-texts-for-her"
+    },
+    {
+      "type": "static",
+      "path": "/messages/morning-texts-for-her/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/morning-texts-for-him"
+    },
+    {
+      "type": "static",
+      "path": "/messages/morning-texts-for-him/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/new-year-love-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/new-year-love-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/night-texts-for-her"
+    },
+    {
+      "type": "static",
+      "path": "/messages/night-texts-for-her/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/night-texts-for-him"
+    },
+    {
+      "type": "static",
+      "path": "/messages/night-texts-for-him/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/paragraphs-for-boyfriend"
+    },
+    {
+      "type": "static",
+      "path": "/messages/paragraphs-for-boyfriend/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/paragraphs-for-girlfriend"
+    },
+    {
+      "type": "static",
+      "path": "/messages/paragraphs-for-girlfriend/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/paragraphs-for-husband"
+    },
+    {
+      "type": "static",
+      "path": "/messages/paragraphs-for-husband/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/paragraphs-for-wife"
+    },
+    {
+      "type": "static",
+      "path": "/messages/paragraphs-for-wife/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/proposal-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/proposal-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/relationship-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/relationship-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/romantic-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/romantic-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/sorry-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/sorry-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/soulmate-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/soulmate-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/thank-you-love-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/thank-you-love-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/thinking-of-you-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/thinking-of-you-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/valentine-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/valentine-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/wedding-anniversary-messages"
+    },
+    {
+      "type": "static",
+      "path": "/messages/wedding-anniversary-messages/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/messages/wedding-wishes"
+    },
+    {
+      "type": "static",
+      "path": "/messages/wedding-wishes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/my-proposals"
+    },
+    {
+      "type": "static",
+      "path": "/p/[slug]"
+    },
+    {
+      "type": "static",
+      "path": "/privacy-policy"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/[slug]"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/adventure-proposals"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/beach-proposals"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/destination-proposals"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/page/1"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/page/2"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/page/3"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/romantic-proposals"
+    },
+    {
+      "type": "static",
+      "path": "/proposal-ideas/surprise-proposals"
+    },
+    {
+      "type": "static",
+      "path": "/quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/anniversary-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/anniversary-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/cute-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/cute-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/deep-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/deep-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/friendship-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/friendship-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/funny-anniversary-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/funny-anniversary-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/good-morning-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/good-morning-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/heart-touching-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/heart-touching-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/i-love-you-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/i-love-you-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/instagram-anniversary-captions"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/instagram-anniversary-captions/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/instagram-captions"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/instagram-captions/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/long-distance-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/long-distance-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/love-proposal-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/love-proposal-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/marriage-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/marriage-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/missing-you-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/missing-you-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/quotes-for-husband"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/quotes-for-husband/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/quotes-for-wife"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/quotes-for-wife/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/relationship-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/relationship-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/romantic-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/romantic-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/sad-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/sad-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/short-anniversary-captions"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/short-anniversary-captions/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/short-love-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/short-love-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/soulmate-quotes"
+    },
+    {
+      "type": "static",
+      "path": "/quotes/soulmate-quotes/[page]"
+    },
+    {
+      "type": "static",
+      "path": "/register"
+    },
+    {
+      "type": "static",
+      "path": "/relationship-advice"
+    },
+    {
+      "type": "static",
+      "path": "/relationship-advice/[category]"
+    },
+    {
+      "type": "static",
+      "path": "/relationship-advice/[category]/[slug]"
+    },
+    {
+      "type": "static",
+      "path": "/relationship-advisor"
+    },
+    {
+      "type": "static",
+      "path": "/share-your-story"
+    },
+    {
+      "type": "static",
+      "path": "/sitemap"
+    },
+    {
+      "type": "static",
+      "path": "/terms-and-conditions"
+    },
+    {
+      "type": "static",
+      "path": "/tools"
+    },
+    {
+      "type": "static",
+      "path": "/tools/[tool]"
+    },
+    {
+      "type": "static",
+      "path": "/travel"
+    },
+    {
+      "type": "static",
+      "path": "/travel/best-honeymoon-destinations"
+    },
+    {
+      "type": "static",
+      "path": "/travel/best-proposal-destinations"
+    },
+    {
+      "type": "static",
+      "path": "/travel/best-romantic-destinations"
+    },
+    {
+      "type": "static",
+      "path": "/travel/honeymoon-destinations"
+    },
+    {
+      "type": "static",
+      "path": "/travel/honeymoon-destinations/[slug]"
+    },
+    {
+      "type": "static",
+      "path": "/travel/proposal-destinations"
+    },
+    {
+      "type": "static",
+      "path": "/travel/proposal-destinations/[slug]"
+    },
+    {
+      "type": "static",
+      "path": "/travel/romantic-destinations"
+    },
+    {
+      "type": "static",
+      "path": "/travel/romantic-destinations/[slug]"
+    },
+    {
+      "type": "static",
+      "path": "/would-you-rather-couples"
+    },
+    {
+      "type": "static",
+      "path": "/would-you-rather-couples-deep"
+    },
+    {
+      "type": "static",
+      "path": "/would-you-rather-couples-funny"
+    },
+    {
+      "type": "static",
+      "path": "/would-you-rather-couples-long-distance"
+    },
+    {
+      "type": "static",
+      "path": "/would-you-rather-couples-married"
+    },
+    {
+      "type": "static",
+      "path": "/would-you-rather-couples-romantic"
+    },
+    {
+      "type": "static",
+      "path": "/would-you-rather-couples-spicy"
+    },
+    {
+      "type": "static",
+      "path": "/would-you-rather-new-couples"
+    }
+  ],
+  "allIssues": [],
+  "processedFiles": [
+    "src\\app\\about\\page.tsx",
+    "src\\app\\admin\\dashboard\\page.tsx",
+    "src\\app\\attachment-style\\anxious\\page.tsx",
+    "src\\app\\attachment-style\\avoidant\\page.tsx",
+    "src\\app\\attachment-style\\fearful-avoidant\\page.tsx",
+    "src\\app\\attachment-style\\secure\\page.tsx",
+    "src\\app\\attachment-style-test\\page.tsx",
+    "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
+    "src\\app\\compare\\goa-vs-maldives\\page.tsx",
+    "src\\app\\compare\\kashmir-vs-manali\\page.tsx",
+    "src\\app\\compare\\maldives-vs-bali\\page.tsx",
+    "src\\app\\compare\\paris-vs-santorini\\page.tsx",
+    "src\\app\\contact\\page.tsx",
+    "src\\app\\date-ideas\\page.tsx",
+    "src\\app\\date-ideas\\[slug]\\page.tsx",
+    "src\\app\\disclaimer\\page.tsx",
+    "src\\app\\faq\\page.tsx",
+    "src\\app\\gifts\\anniversary-gifts\\page.tsx",
+    "src\\app\\gifts\\apology-gifts\\page.tsx",
+    "src\\app\\gifts\\birthday-gifts\\page.tsx",
+    "src\\app\\gifts\\christmas-gifts\\page.tsx",
+    "src\\app\\gifts\\experience-gifts-for-couples\\page.tsx",
+    "src\\app\\gifts\\gifts-for-boyfriend\\ClientInteractive.tsx",
+    "src\\app\\gifts\\gifts-for-boyfriend\\page.tsx",
+    "src\\app\\gifts\\gifts-for-girlfriend\\page.tsx",
+    "src\\app\\gifts\\gifts-for-husband\\page.tsx",
+    "src\\app\\gifts\\gifts-for-wife\\page.tsx",
+    "src\\app\\gifts\\long-distance-gifts\\page.tsx",
+    "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+    "src\\app\\gifts\\page.tsx",
+    "src\\app\\gifts\\personalized-romantic-gifts\\page.tsx",
+    "src\\app\\gifts\\proposal-gifts\\page.tsx",
+    "src\\app\\gifts\\romantic-surprise-box-ideas\\page.tsx",
+    "src\\app\\gifts\\soulmate-gifts\\page.tsx",
+    "src\\app\\gifts\\under-1000\\page.tsx",
+    "src\\app\\gifts\\under-10000\\page.tsx",
+    "src\\app\\gifts\\under-2000\\page.tsx",
+    "src\\app\\gifts\\under-500\\page.tsx",
+    "src\\app\\gifts\\under-5000\\page.tsx",
+    "src\\app\\gifts\\valentines-day-gifts\\page.tsx",
+    "src\\app\\gifts\\wedding-gifts\\page.tsx",
+    "src\\app\\love-games\\couple-quiz\\page.tsx",
+    "src\\app\\love-games\\couple-quiz\\result\\[shareId]\\page.tsx",
+    "src\\app\\love-games\\love-calculator\\page.tsx",
+    "src\\app\\love-games\\love-calculator\\result\\[shareId]\\page.tsx",
+    "src\\app\\love-games\\page.tsx",
+    "src\\app\\love-letter-generator\\page.tsx",
+    "src\\app\\love-letters\\page.tsx",
+    "src\\app\\love-stories\\heartbreak-stories\\page.tsx",
+    "src\\app\\love-stories\\long-distance-love-stories\\page.tsx",
+    "src\\app\\love-stories\\proposal-stories\\page.tsx",
+    "src\\app\\love-tools\\categories\\compatibility-calculators\\page.tsx",
+    "src\\app\\love-tools\\categories\\compatibility-tests\\page.tsx",
+    "src\\app\\love-tools\\categories\\quizzes\\page.tsx",
+    "src\\app\\love-tools\\categories\\relationship-health\\page.tsx",
+    "src\\app\\love-tools\\crush-compatibility-test\\page.tsx",
+    "src\\app\\love-tools\\first-kiss-calculator\\page.tsx",
+    "src\\app\\love-tools\\green-flag-test\\page.tsx",
+    "src\\app\\love-tools\\love-bombing-test\\page.tsx",
+    "src\\app\\love-tools\\love-percentage-calculator\\page.tsx",
+    "src\\app\\love-tools\\page.tsx",
+    "src\\app\\love-tools\\relationship-compatibility-test\\page.tsx",
+    "src\\app\\love-tools\\relationship-readiness-test\\page.tsx",
+    "src\\app\\love-tools\\soulmate-calculator\\page.tsx",
+    "src\\app\\love-tools\\soulmate-initial-predictor\\page.tsx",
+    "src\\app\\love-tools\\toxic-relationship-test\\ToxicRelationshipTestClient.tsx",
+    "src\\app\\love-tools\\zodiac-compatibility-calculator\\page.tsx",
+    "src\\app\\messages\\page.tsx",
+    "src\\app\\privacy-policy\\page.tsx",
+    "src\\app\\proposal-ideas\\[slug]\\page.tsx",
+    "src\\app\\quotes\\page.tsx",
+    "src\\app\\relationship-advice\\not-found.tsx",
+    "src\\app\\relationship-advice\\page.tsx",
+    "src\\app\\relationship-advice\\[category]\\error.tsx",
+    "src\\app\\relationship-advice\\[category]\\page.tsx",
+    "src\\app\\relationship-advice\\[category]\\[slug]\\page.tsx",
+    "src\\app\\terms-and-conditions\\page.tsx",
+    "src\\app\\tools\\[tool]\\page.tsx",
+    "src\\app\\travel\\best-honeymoon-destinations\\page.tsx",
+    "src\\app\\travel\\best-honeymoon-destinations.tsx",
+    "src\\app\\travel\\best-proposal-destination.tsx",
+    "src\\app\\travel\\best-proposal-destinations\\page.tsx",
+    "src\\app\\travel\\best-proposal-destinations.tsx",
+    "src\\app\\travel\\best-romantic-destinations\\page.tsx",
+    "src\\app\\travel\\page.tsx",
+    "src\\components\\dateIdeas\\DateIdeasLocationPage.tsx",
+    "src\\components\\dateIdeas\\RomanticCTA.tsx",
+    "src\\components\\editorial\\AuthorSection.tsx",
+    "src\\components\\editorial\\BreadcrumbNav.tsx",
+    "src\\components\\editorial\\EditorialCategoryPage.tsx",
+    "src\\components\\gifts\\FAQAccordion.tsx",
+    "src\\components\\home\\MarketingMode.tsx",
+    "src\\components\\landing\\contact-us-surprise.tsx",
+    "src\\components\\landing\\DateIdeasShowcase.tsx",
+    "src\\components\\landing\\FinalCTASection.tsx",
+    "src\\components\\landing\\Footer.tsx",
+    "src\\components\\landing\\GiftIdeasShowcase.tsx",
+    "src\\components\\landing\\Hero.tsx",
+    "src\\components\\landing\\LoveLetterGeneratorSection.tsx",
+    "src\\components\\landing\\LoveStoriesSection.tsx",
+    "src\\components\\landing\\LoveStoriesShowcase.tsx",
+    "src\\components\\landing\\LoveVerseIntroPage.tsx",
+    "src\\components\\landing\\ProposalIdeasHomeSection.tsx",
+    "src\\components\\landing\\QuotesPreviewSection.tsx",
+    "src\\components\\landing\\RelationshipToolsSection.tsx",
+    "src\\components\\landing\\SurpriseMomentsSection.tsx",
+    "src\\components\\landing\\TravelShowcase.tsx",
+    "src\\components\\layout\\Navbar.tsx",
+    "src\\components\\loveLetters\\LoveLettersCategoryPage.tsx",
+    "src\\components\\loveStories\\SubmitStoryCTA.tsx",
+    "src\\components\\proposal\\ProposalCategoryTemplate.tsx",
+    "src\\components\\proposal\\ProposalCTA.tsx",
+    "src\\components\\proposal\\ProposalDestinations.tsx",
+    "src\\components\\proposal\\ProposalIdeasPage.tsx",
+    "src\\components\\travel\\DestinationCTA.tsx",
+    "src\\components\\travel\\RelatedDestinations.tsx",
+    "src\\components\\travel\\TravelHero.tsx",
+    "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\RelatedAdventures.tsx",
+    "src\\modules\\couple-adventures\\date-roulette\\page.tsx",
+    "src\\modules\\couple-adventures\\home\\CoupleAdventuresHome.tsx",
+    "src\\modules\\couple-adventures\\midnight-questions\\MidnightQuestionsExperience.tsx",
+    "src\\modules\\couple-adventures\\placeholders\\ComingSoonPlaceholder.tsx",
+    "src\\modules\\couple-adventures\\secret-mission\\SecretMissionExperience.tsx",
+    "src\\modules\\home\\components\\RelationshipHub\\AIAdvisorCard.tsx",
+    "src\\modules\\home\\components\\RelationshipHub\\RelationshipHero.tsx",
+    "src\\modules\\relationship\\components\\CompanionPanel\\CompanionPanel.tsx",
+    "src\\modules\\relationship\\components\\RelationshipAdvisor\\RelationshipAdvisor.tsx",
+    "src\\modules\\relationship\\components\\RightSidebar\\PremiumCompanionPanel.tsx",
+    "src\\modules\\relationship\\components\\Sidebar\\Sidebar.tsx",
+    "src\\modules\\relationship\\components\\WidgetPanel\\WidgetPanel.tsx",
+    "src\\modules\\relationship\\layouts\\PremiumArticleLayout.tsx",
+    "src\\data\\dateIdeas\\beach-date-ideas.ts"
+  ]
+}

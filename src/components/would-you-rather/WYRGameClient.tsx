@@ -407,13 +407,13 @@ export default function WYRGameClient({ categorySlug }: WYRGameClientProps) {
           </div>
 
           {/* Headline */}
-          <h1 className="text-5xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[1.05] mb-6 text-white">
+          <h2 className="text-5xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[1.05] mb-6 text-white">
             Would You Rather?
             <br />
             <span className="bg-gradient-to-r from-pink-300 via-amber-200 to-[#D4AF37] bg-clip-text text-transparent">
               Couples Edition
             </span>
-          </h1>
+          </h2>
 
           {/* Subtitle */}
           <p className="text-lg sm:text-xl text-white/60 max-w-2xl mx-auto mb-10 leading-relaxed font-medium">

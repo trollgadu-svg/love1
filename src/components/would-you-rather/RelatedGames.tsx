@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Heart, Sparkles, Brain, Flame, MapPin, Stars, PartyPopper } from "lucide-react";
 
 const relatedTools = [
-  { href: "/love-tools/love-calculator", label: "Love Calculator", emoji: "❤️", desc: "Calculate your love compatibility" },
+  { href: "/love-games/love-calculator", label: "Love Calculator", emoji: "❤️", desc: "Calculate your love compatibility" },
   { href: "/love-tools/soulmate-calculator", label: "Soulmate Calculator", emoji: "💎", desc: "Find your soulmate match" },
   { href: "/love-tools/love-language-quiz", label: "Love Language Test", emoji: "🗣️", desc: "Discover your love language" },
   { href: "/love-tools/relationship-compatibility-test", label: "Compatibility Test", emoji: "🔮", desc: "Test your relationship" },

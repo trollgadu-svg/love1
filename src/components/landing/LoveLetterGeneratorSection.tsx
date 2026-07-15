@@ -611,14 +611,14 @@ export default function LoveLetterGeneratorSection() {
               </span>
             </div>
 
-            {/* H1 */}
-            <h1 className="text-white font-serif text-[2rem] sm:text-[2.5rem] lg:text-[3.3rem] leading-[1.15] tracking-[-0.03em] mb-4 sm:mb-5">
+            {/* Section heading */}
+            <h2 className="text-white font-serif text-[2rem] sm:text-[2.5rem] lg:text-[3.3rem] leading-[1.15] tracking-[-0.03em] mb-4 sm:mb-5">
               Love Letters That Feel
               <br />
               <span className="bg-gradient-to-r from-[#D16D8A] via-[#E8929A] to-[#D16D8A] bg-clip-text text-transparent">
                 Personal, Not Generated.
               </span>
-            </h1>
+            </h2>
 
             {/* Description */}
             <p className="text-white/50 text-[13px] sm:text-[15px] leading-8 sm:leading-9 max-w-xl mb-6 sm:mb-7">

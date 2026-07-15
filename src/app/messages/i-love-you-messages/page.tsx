@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ I Love You Messages & Romantic Love Confessions | LoveVerse", description: "Discover 500+ i love you messages and romantic love confessions.", keywords: ["i love you messages", "i love you texts", "love confession messages", "ways to say i love you", "romantic love confessions"], alternates: { canonical: "https://myloveverse.com/messages/i-love-you-messages" }, openGraph: { title: "500+ I Love You Messages & Romantic Love Confessions | LoveVerse", description: "Discover 500+ i love you messages and romantic love confessions.", url: "https://myloveverse.com/messages/i-love-you-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/i-love-you-messages-og.jpg", width: 1200, height: 630, alt: "500+ I Love You Messages & Romantic Love Confessions | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ I Love You Messages & Romantic Love Confessions | LoveVerse", description: "Discover 500+ i love you messages and romantic love confessions.", images: ["https://myloveverse.com/og/i-love-you-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/i-love-you-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/i-love-you-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

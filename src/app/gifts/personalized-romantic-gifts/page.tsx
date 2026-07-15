@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: 'https://myloveverse.com/images/personalized-gifts-cover.jpg',
+        url: "https://myloveverse.com/gifts/personalized-romantic-gifts",
         width: 1200,
         height: 630,
         alt: 'Personalized romantic gift collection from LoveVerse featuring custom jewelry and keepsakes',

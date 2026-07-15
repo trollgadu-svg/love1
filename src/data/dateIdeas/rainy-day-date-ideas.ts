@@ -4,7 +4,7 @@ export const rainyDayDateIdeas = [
 
   title: "Rainy Day Date Ideas",
 
-  category: "date-ideas",
+  category: "Rainy Day",
 
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/joel-overbeck-fGPGd9PFd3w-unsplash_zooupa.jpg",

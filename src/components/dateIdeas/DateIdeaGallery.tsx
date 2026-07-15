@@ -11,7 +11,7 @@ const defaultGalleryImages = [
   "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?q=80&w=1200",
 ];
 
-export default function DateIdeaGallery({ images }: { images?: string[] }) {
+export default function DateIdeaGallery({ images, ideaTitle }: { images?: string[]; ideaTitle?: string }) {
   const galleryImages = images && images.length > 0 ? images : defaultGalleryImages;
   // Only show up to 3 images
   const displayImages = galleryImages.slice(0, 3);
@@ -29,7 +29,7 @@ export default function DateIdeaGallery({ images }: { images?: string[] }) {
           return (
             <div key={`${src}-${index}`} className="overflow-hidden rounded-[32px] bg-slate-950/5 shadow-[0_30px_60px_rgba(15,23,42,0.12)] transition duration-700 hover:-translate-y-1 hover:shadow-[0_40px_90px_rgba(15,23,42,0.18)]">
               <div className="relative w-full overflow-hidden" style={{ minHeight: heights[index] }}>
-                <SmartImage src={src} alt="Luxury date idea" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" variant="gallery" />
+                <SmartImage src={src} alt={`${ideaTitle || "Date idea"} — romantic visual inspiration for couples`} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" variant="gallery" />
               </div>
             </div>
           );

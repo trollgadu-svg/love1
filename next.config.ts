@@ -64,6 +64,22 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+
+  async redirects() {
+    return [
+      { source: '/love-quotes', destination: '/quotes/romantic-love-quotes', permanent: true },
+      { source: '/proposal-quotes', destination: '/quotes/love-proposal-quotes', permanent: true },
+      { source: '/proposal-letters', destination: '/love-letters/proposal-love-letters', permanent: true },
+      { source: '/travel/romantic-destinations/goa-romance-guide', destination: '/travel/romantic-destinations', permanent: true },
+      { source: '/travel/romantic-destinations/mumbai-romance-guide', destination: '/travel/romantic-destinations', permanent: true },
+      { source: '/travel/romantic-destinations/bangalore-romance-guide', destination: '/travel/romantic-destinations', permanent: true },
+      { source: '/travel/romantic-destinations/maldives-romance-guide', destination: '/travel/romantic-destinations', permanent: true },
+      { source: '/love-tools/love-calculator', destination: '/love-games/love-calculator', permanent: true },
+      { source: '/love-tools/attachment-style-quiz', destination: '/attachment-style-test', permanent: true },
+      { source: '/quotes/wedding-quotes/1', destination: '/quotes/marriage-quotes/1', permanent: true },
+      { source: '/gifts/romantic-gifts', destination: '/gifts', permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

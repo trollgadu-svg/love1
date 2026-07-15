@@ -4,7 +4,7 @@ export const beachDateIdeas = [
 
   title: "Beach Date Ideas",
 
-  category: "date-ideas",
+  category: "Beach Date Ideas",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-2_fgcbli.webp",
@@ -14,7 +14,7 @@ export const beachDateIdeas = [
 
   romanceScore: 10,
 
-  budget: "₹₹1000 - ₹₹50000 ($20 - $1000)",
+  budget: "₹1,000 – ₹50,000 ($12 – $600)",
 
   duration: "2 Hours - Full Day",
 
@@ -92,6 +92,41 @@ export const beachDateIdeas = [
     }
   ],
 
+  quickIdeas: [
+    "Sunset beach walk",
+    "Seaside picnic",
+    "Beach bonfire evening",
+    "Candlelight dinner by the shore",
+    "Early morning sunrise date",
+    "Snorkeling adventure",
+    "Beach volleyball for two",
+    "Sandcastle building together",
+    "Stargazing on the sand",
+    "Sunset photography session"
+  ],
+
+  perfectFor: [
+    "First dates",
+    "Anniversary celebrations",
+    "Honeymoon travelers",
+    "Proposal planning",
+    "Weekend getaways"
+  ],
+
+  howToPlan: `
+Choose a beach with sunset views.
+Check the tide timing.
+Pack a blanket, snacks, water and sunscreen.
+Arrive at least one hour before sunset.
+End the evening with a calm walk or stargazing.
+`,
+
+  budgetGuide: [
+    { tier: "Budget-Friendly", range: "₹1,000", description: "Sunset walk + picnic", icon: "🌅" },
+    { tier: "Mid-Range", range: "₹10,000", description: "Dinner + bonfire setup", icon: "🔥" },
+    { tier: "Premium", range: "₹50,000", description: "Luxury resort + private dining", icon: "✨" }
+  ],
+
   tips: [
     "Arrive before sunset for the most beautiful views.",
     "Bring a blanket for comfort.",
@@ -125,6 +160,32 @@ export const beachDateIdeas = [
         "A blanket, snacks, water, sunscreen and a camera are great additions to most beach dates."
     }
   ],
+
+  peopleAlsoAsk: [
+    {
+      question: "What is the most romantic thing to do at the beach?",
+      answer: "The most romantic thing to do at the beach is watching the sunset together while sharing a quiet conversation. Many couples also enjoy candlelight dinners on the sand, moonlit walks along the shoreline, and stargazing after dark. The combination of natural beauty and uninterrupted time together creates an unforgettable romantic experience."
+    },
+    {
+      question: "How can I make a beach date special?",
+      answer: "Make a beach date special by arriving early to find the perfect spot, bringing a comfortable blanket and pillows, packing a thoughtful picnic with your partner's favorite snacks, playing soft music from a portable speaker, and staying after sunset to watch the stars appear. Small personal touches like a handwritten note or their favorite dessert can elevate the experience significantly."
+    },
+    {
+      question: "What should I wear on a beach date?",
+      answer: "For a daytime beach date, wear comfortable casual clothing like linen shorts, sundresses, or swimwear with a cover-up. For sunset or evening dates, bring a light jacket or sweater as the temperature drops near the water. Comfortable sandals or barefoot-friendly footwear work best, and don't forget sunglasses and a hat for sun protection."
+    },
+    {
+      question: "Are beach dates good for first dates?",
+      answer: "Yes, beach dates can be excellent for first dates because the relaxed environment helps ease nervousness and the natural setting provides plenty of conversation starters. The open space and calming sounds of waves make it easier to connect without the pressure of formal dinner settings. A casual beach walk followed by coffee or ice cream is a perfect low-pressure first date."
+    },
+    {
+      question: "What time of day is best for a beach date?",
+      answer: "Late afternoon to sunset is the most popular time for beach dates because the lighting is beautiful, temperatures are cooler, and the sunset creates a naturally romantic atmosphere. Early morning sunrise dates are also wonderful for couples who prefer quieter beaches and peaceful moments together. Midday can be enjoyable too, especially for water activities like swimming or snorkeling."
+    }
+  ],
+
+  eeatNote:
+    "Every beach date idea is reviewed by the LoveVerse Editorial Team and crafted to help couples create meaningful, romantic experiences by the ocean.",
 
   storyIntro: `
 Few places feel as naturally romantic as a beach.
@@ -273,6 +334,9 @@ Private dining experiences.
 These moments elevate romance while preserving the natural beauty that makes beaches special.
 
 The combination of comfort and ocean scenery creates exceptional memories.
+
+If you are planning a special milestone,
+explore our <a href="/date-ideas/anniversary-date-ideas" class="text-[#B76E79] underline font-semibold hover:opacity-80 transition-opacity">anniversary date ideas</a> for more inspiration.
 `
     },
 
@@ -310,6 +374,8 @@ surfing and sailing together.
 Shared adventures create excitement and strengthen emotional bonds.
 
 These experiences become stories that couples continue sharing for years.
+
+For more active date inspiration, browse our <a href="/date-ideas/outdoor-date-ideas" class="text-[#B76E79] underline font-semibold hover:opacity-80 transition-opacity">outdoor date ideas</a> collection.
 `
     },
 
@@ -364,8 +430,10 @@ So can a simple walk along the shore.
 
 The value of the experience comes from connection rather than cost.
 
-Whether spending ₹500 or ₹50,000,
+Whether spending ₹1,000 or ₹50,000,
 the most important element remains the time spent together.
+
+Looking for budget-friendly options? Check our <a href="/date-ideas/romantic-date-ideas" class="text-[#B76E79] underline font-semibold hover:opacity-80 transition-opacity">romantic date ideas</a> for more affordable inspiration.
 `
     },
 
@@ -389,17 +457,17 @@ Photographs become reminders of experiences shared together.
       title: "The Emotional Impact Of The Ocean",
 
       content: `
-Many people feel calmer near the ocean.
+The ocean has a profoundly calming effect on the human mind.
 
-The rhythmic sound of waves has a naturally relaxing effect.
+The rhythmic sound of waves triggers a relaxation response that lowers cortisol levels and reduces stress.
 
-Stress decreases.
+The negative ions present in sea air are believed to increase serotonin production, naturally lifting mood and creating feelings of wellbeing.
 
-Attention improves.
+The vastness of the ocean encourages perspective, helping couples let go of daily worries and become more present with each other.
 
-Conversations become easier.
+Simply watching the waves can create a meditative state that quietens the mind and opens the heart to deeper connection.
 
-This emotional impact contributes significantly to why beach dates feel so romantic and memorable.
+This natural stress reduction is one of the reasons why time spent by the ocean feels restorative and why beach dates create such lasting positive memories.
 `
     },
 
@@ -418,6 +486,8 @@ Arrive before sunset.
 And allow room for unexpected moments.
 
 Sometimes the most memorable parts of a date are the moments that were never planned.
+
+For those considering a once-in-a-lifetime moment, our <a href="/love-stories/sunset-proposal-ideas" class="text-[#B76E79] underline font-semibold hover:opacity-80 transition-opacity">sunset proposal ideas</a> offer beautiful inspiration for beach proposals.
 `
     },
 
@@ -439,6 +509,8 @@ The sunset.
 The feeling of being completely present with someone they love.
 
 Those moments become lasting memories because they are rooted in genuine connection.
+
+If you are planning a romantic getaway, explore our <a href="/love-stories/honeymoon-ideas" class="text-[#B76E79] underline font-semibold hover:opacity-80 transition-opacity">honeymoon ideas</a> for extended beachside romance.
 `
     },
 

@@ -1213,7 +1213,7 @@ export default function SoulmateCalculatorPage() {
                     Proposal Ideas
                   </a>
                   <a
-                    href="/quotes/romantic"
+                    href="/quotes/romantic-love-quotes"
                     className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
                     <Sparkles className="w-4 h-4" />

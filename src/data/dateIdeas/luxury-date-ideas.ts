@@ -4,7 +4,7 @@ export const luxuryDateIdeas = [
 
   title: "Luxury Date Ideas",
 
-  category: "date-ideas",
+  category: "Luxury",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804683/resized_zero-take-t4yzxOtDZgQ-unsplash_psli0g.webp",

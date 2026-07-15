@@ -98,7 +98,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/og/loveverse-og.jpg",
+        url: "https://myloveverse.com/love-stories",
         width: 1200,
         height: 630,
         alt: "LoveVerse Love Stories Collection - Real Romantic Journeys",

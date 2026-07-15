@@ -4,7 +4,7 @@ export const longDistanceDateIdeas = [
 
   title: "Long Distance Date Ideas",
 
-  category: "date-ideas",
+  category: "Long Distance",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781810681/resized_kelly-sikkema-4le7k9XVYjE-unsplash_j43s7d.webp",

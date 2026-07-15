@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Cute Text Messages & Sweet Love Texts | LoveVerse", description: "Discover 500+ cute text messages and sweet love texts.", keywords: ["cute text messages", "cute texts for him", "cute texts for her", "adorable love messages", "sweet relationship texts"], alternates: { canonical: "https://myloveverse.com/messages/cute-text-messages" }, openGraph: { title: "500+ Cute Text Messages & Sweet Love Texts | LoveVerse", description: "Discover 500+ cute text messages and sweet love texts.", url: "https://myloveverse.com/messages/cute-text-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/cute-text-messages-og.jpg", width: 1200, height: 630, alt: "500+ Cute Text Messages & Sweet Love Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Cute Text Messages & Sweet Love Texts | LoveVerse", description: "Discover 500+ cute text messages and sweet love texts.", images: ["https://myloveverse.com/og/cute-text-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/cute-text-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/cute-text-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

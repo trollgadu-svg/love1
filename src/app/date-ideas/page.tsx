@@ -96,13 +96,13 @@ export default function DateIdeasPage() {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "LoveVerse",
-      "url": "https://myloveverse.com"
+      "url": "https://myloveverse.com/date-ideas"
     },
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "LoveVerse",
-      "url": "https://myloveverse.com"
+      "url": "https://myloveverse.com/date-ideas"
     },
     {
       "@context": "https://schema.org",

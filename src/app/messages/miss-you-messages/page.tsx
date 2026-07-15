@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Miss You Messages & Emotional I Miss You Texts | LoveVerse", description: "Discover 500+ miss you messages, emotional i miss you texts, and heartfelt long-distance love notes.", keywords: ["miss you messages", "i miss you texts", "missing you love messages", "long distance missing you", "emotional miss you notes"], alternates: { canonical: "https://myloveverse.com/messages/miss-you-messages" }, openGraph: { title: "500+ Miss You Messages & Emotional I Miss You Texts | LoveVerse", description: "Discover 500+ miss you messages, emotional i miss you texts, and heartfelt long-distance love notes.", url: "https://myloveverse.com/messages/miss-you-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/miss-you-messages-og.jpg", width: 1200, height: 630, alt: "500+ Miss You Messages & Emotional I Miss You Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Miss You Messages & Emotional I Miss You Texts | LoveVerse", description: "Discover 500+ miss you messages, emotional i miss you texts, and heartfelt long-distance love notes.", images: ["https://myloveverse.com/og/miss-you-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/miss-you-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/miss-you-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}

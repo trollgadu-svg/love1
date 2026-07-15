@@ -1,4 +1,20 @@
-import { Metadata } from "next";
-import { redirect } from "next/navigation";
-export const metadata: Metadata = { title: "500+ Soulmate Messages & Twin Flame Love Texts | LoveVerse", description: "Discover 500+ soulmate messages and twin flame texts.", keywords: ["soulmate messages", "twin flame texts", "soul connection messages", "eternal love texts", "soulmate love messages"], alternates: { canonical: "https://myloveverse.com/messages/soulmate-messages" }, openGraph: { title: "500+ Soulmate Messages & Twin Flame Love Texts | LoveVerse", description: "Discover 500+ soulmate messages and twin flame texts.", url: "https://myloveverse.com/messages/soulmate-messages", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/og/soulmate-messages-og.jpg", width: 1200, height: 630, alt: "500+ Soulmate Messages & Twin Flame Love Texts | LoveVerse" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "500+ Soulmate Messages & Twin Flame Love Texts | LoveVerse", description: "Discover 500+ soulmate messages and twin flame texts.", images: ["https://myloveverse.com/og/soulmate-messages-og.jpg"] } };
-export default function Page() { redirect("/messages/soulmate-messages/1"); }
+import type { Metadata } from "next";
+import PageComponent, { generateMetadata as generateCollectionMetadata } from "./[page]/page";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
+  const canonicalUrl = "https://myloveverse.com/messages/soulmate-messages";
+
+  return {
+    ...metadata,
+    alternates: {
+      ...(metadata.alternates ?? {}),
+      canonical: canonicalUrl,
+    },
+    openGraph: metadata.openGraph ? { ...metadata.openGraph, url: canonicalUrl } : metadata.openGraph,
+  };
+}
+
+export default function Page() {
+  return <PageComponent params={Promise.resolve({ page: "1" })} />;
+}
