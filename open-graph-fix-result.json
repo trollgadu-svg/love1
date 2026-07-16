@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-07-16T10:57:35.279Z",
+  "totalIssues": 101,
+  "filesFixed": 8,
+  "filesFailed": 93,
+  "fixedFiles": [
+    "src\\app\\contact-us-surprise\\page.tsx",
+    "src\\app\\couple-adventures\\daily-challenge\\page.tsx",
+    "src\\app\\couple-adventures\\date-roulette\\page.tsx",
+    "src\\app\\couple-adventures\\page.tsx",
+    "src\\app\\date-ideas\\page.tsx",
+    "src\\app\\gifts\\soulmate-gifts\\page.tsx",
+    "src\\app\\gifts\\wedding-gifts\\page.tsx",
+    "src\\app\\share-your-story\\page.tsx"
+  ],
+  "failedFiles": [
+    {
+      "file": "src\\app\\about\\page.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\attachment-style\\anxious\\layout.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\attachment-style\\avoidant\\layout.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\attachment-style\\fearful-avoidant\\layout.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\attachment-style\\secure\\layout.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\contact\\page.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\couple-dice\\page.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\future-together\\page.tsx",
+      "reason": "Could not apply fix"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\lucky-wheel\\page.tsx",
+      "reason": "Could not apply fix"
+    }
+  ],
+  "successRate": "7.92%"
+}

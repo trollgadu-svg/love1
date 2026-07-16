@@ -1,0 +1,413 @@
+{
+  "timestamp": "2026-07-16T16:16:37.287Z",
+  "summary": {
+    "totalTitles": 146,
+    "optimizedPhase1": 46,
+    "optimizedPhase2": 138,
+    "totalOptimized": 184,
+    "optimizationRate": "126.0%",
+    "estimatedCTRImprovement": "35.1%"
+  },
+  "changes": [
+    {
+      "file": "src\\app\\love-letters\\anniversary-love-letters\\page.tsx",
+      "original": "100+ Anniversary Love Letters – Anniversary Messages (2026) | LoveVerse",
+      "optimized": "100+ Best Anniversary Love Letters (2026) | LoveVerse",
+      "originalLen": 71,
+      "optimizedLen": 53,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\deep-love-letters\\page.tsx",
+      "original": "100+ Deep Love Letters – Emotional & Heart Touching Messages (2026) | LoveVerse",
+      "optimized": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "originalLen": 79,
+      "optimizedLen": 62,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\good-morning-love-letters\\page.tsx",
+      "original": "100+ Good Morning Love Letters – Sweet Morning Messages (2026) | LoveVerse",
+      "optimized": "100+ Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+      "originalLen": 74,
+      "optimizedLen": 63,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\good-night-love-letters\\page.tsx",
+      "original": "100+ Good Night Love Letters – Bedtime Messages (2026) | LoveVerse",
+      "optimized": "100+ Good Night Love Letters – Romantic (2026) | LoveVerse",
+      "originalLen": 66,
+      "optimizedLen": 58,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\long-distance-love-letters\\page.tsx",
+      "original": "100+ Long Distance Love Letters – Emotional Messages (2026) | LoveVerse",
+      "optimized": "100+ Long Distance Love Letters for Couples (2026) | LoveVerse",
+      "originalLen": 71,
+      "optimizedLen": 62,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-boyfriend\\page.tsx",
+      "original": "100+ Love Letters for Boyfriend – (2026) | LoveVerse",
+      "optimized": "100+ Love Letters for Boyfriend – Examples (2026) | LoveVerse",
+      "originalLen": 52,
+      "optimizedLen": 61,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-girlfriend\\page.tsx",
+      "original": "100+ Love Letters for Girlfriend – (2026) | LoveVerse",
+      "optimized": "100+ Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+      "originalLen": 53,
+      "optimizedLen": 62,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\love-letters\\missing-you-love-letters\\page.tsx",
+      "original": "100+ Missing You Love Letters – (2026) | LoveVerse",
+      "optimized": "100+ Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+      "originalLen": 50,
+      "optimizedLen": 67,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\love-letters\\romantic-love-letters\\page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt Messages & Templates (2026) | LoveVerse",
+      "optimized": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalLen": 78,
+      "optimizedLen": 57,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\short-love-letters\\page.tsx",
+      "original": "100+ Short Love Letters – Sweet Romantic Notes & Messages (2026) | LoveVerse",
+      "optimized": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalLen": 76,
+      "optimizedLen": 57,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\valentines-love-letters\\page.tsx",
+      "original": "100+ Valentine's Love Letters – Valentine Messages (2026) | LoveVerse",
+      "optimized": "100+ Valentine Love Letters – Romantic (2026) | LoveVerse",
+      "originalLen": 69,
+      "optimizedLen": 57,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\gifts\\valentines-day-gifts\\page.tsx",
+      "original": "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas | LoveVerse",
+      "optimized": "101 Best Valentine Gifts (2026) | Romantic Ideas | LoveVerse",
+      "originalLen": 88,
+      "optimizedLen": 60,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\gifts\\romantic-surprise-box-ideas\\page.tsx",
+      "original": "101 Romantic Surprise Box Ideas (2026): DIY, Luxury & Personalized Gift Boxes | LoveVerse",
+      "optimized": "101 Romantic Surprise Boxes (2026) | DIY Ideas | LoveVerse",
+      "originalLen": 89,
+      "optimizedLen": 58,
+      "estimatedCTRBoost": 45
+    },
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "original": "150+ Romantic Date Ideas For Couples (2026) | Luxury & Anniversary Date Ideas | LoveVerse",
+      "optimized": "150+ Romantic Date Ideas For Couples (2026) | LoveVerse",
+      "originalLen": 89,
+      "optimizedLen": 55,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page.tsx",
+      "original": "200+ Romantic Proposal Ideas (2026) | Best Marriage Proposal, Engagement & Surprise Proposal Ideas | LoveVerse",
+      "optimized": "200+ Romantic Proposal Ideas (2026) | Best Engagement Ideas | LoveVerse",
+      "originalLen": 110,
+      "optimizedLen": 71,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\date-ideas\\bangalore\\page.tsx",
+      "original": "25 Best Date Ideas In Bangalore For Couples (2026) | LoveVerse",
+      "optimized": "25 Best Date Ideas In Bangalore (2026) | LoveVerse",
+      "originalLen": 62,
+      "optimizedLen": 50,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\date-ideas\\delhi\\page.tsx",
+      "original": "25 Best Date Ideas In Delhi For Couples (2026) | LoveVerse",
+      "optimized": "25 Best Date Ideas In Delhi (2026) | LoveVerse",
+      "originalLen": 58,
+      "optimizedLen": 46,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\date-ideas\\goa\\page.tsx",
+      "original": "25 Best Date Ideas In Goa For Couples (2026) | LoveVerse",
+      "optimized": "25 Best Date Ideas In Goa (2026) | LoveVerse",
+      "originalLen": 56,
+      "optimizedLen": 44,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\date-ideas\\hyderabad\\page.tsx",
+      "original": "25 Best Date Ideas In Hyderabad For Couples (2026) | LoveVerse",
+      "optimized": "25 Best Date Ideas In Hyderabad (2026) | LoveVerse",
+      "originalLen": 62,
+      "optimizedLen": 50,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\date-ideas\\mumbai\\page.tsx",
+      "original": "25 Best Date Ideas In Mumbai For Couples (2026) | LoveVerse",
+      "optimized": "25 Best Date Ideas In Mumbai (2026) | LoveVerse",
+      "originalLen": 59,
+      "optimizedLen": 47,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\date-ideas\\paris\\page.tsx",
+      "original": "25 Most Romantic Date Ideas In Paris For Couples (2026) | LoveVerse",
+      "optimized": "25 Best Romantic Date Ideas In Paris (2026) | LoveVerse",
+      "originalLen": 67,
+      "optimizedLen": 55,
+      "estimatedCTRBoost": 60
+    },
+    {
+      "file": "src\\app\\date-ideas\\bali\\page.tsx",
+      "original": "25 Romantic Date Ideas In Bali For Couples (2026) | LoveVerse",
+      "optimized": "25 Romantic Date Ideas In Bali (2026) | LoveVerse",
+      "originalLen": 61,
+      "optimizedLen": 49,
+      "estimatedCTRBoost": 30
+    },
+    {
+      "file": "src\\app\\date-ideas\\santorini\\page.tsx",
+      "original": "25 Romantic Date Ideas In Santorini For Couples (2026) | LoveVerse",
+      "optimized": "25 Romantic Date Ideas In Santorini (2026) | LoveVerse",
+      "originalLen": 66,
+      "optimizedLen": 54,
+      "estimatedCTRBoost": 45
+    },
+    {
+      "file": "src\\app\\love-letters\\first-love-letter\\page.tsx",
+      "original": "25+ First Love Letter Examples – How to Express Your Feelings (2026) | LoveVerse",
+      "optimized": "25+ First Love Letters – Express Your Feelings (2026) | LoveVerse",
+      "originalLen": 80,
+      "optimizedLen": 65,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\gifts\\under-500\\page.tsx",
+      "original": "35 Best Romantic Gifts Under ₹500 ($6) That Feel Luxury & Thoughtful (2026 Guide) | LoveVerse",
+      "optimized": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalLen": 93,
+      "optimizedLen": 60,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\gifts\\under-1000\\page.tsx",
+      "original": "35 Romantic Gifts Under ₹1,000 ($12) That Feel Premium and Thoughtful | LoveVerse",
+      "optimized": "35 Romantic Gifts Under ₹1,000 ($12) | Premium (2026) | LoveVerse",
+      "originalLen": 81,
+      "optimizedLen": 65,
+      "estimatedCTRBoost": 45
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "original": "35 Romantic Gifts Under ₹2,000 ($24) [2026] | LoveVerse",
+      "optimized": "35 Romantic Gifts Under ₹2,000 ($24) | Luxury (2026) | LoveVerse",
+      "originalLen": 55,
+      "optimizedLen": 64,
+      "estimatedCTRBoost": 30
+    },
+    {
+      "file": "src\\app\\gifts\\under-5000\\page.tsx",
+      "original": "35+ Premium Romantic Gifts Under ₹5,000 ($60) [2026] | LoveVerse",
+      "optimized": "35+ Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse",
+      "originalLen": 64,
+      "optimizedLen": 55,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\gifts\\under-10000\\page.tsx",
+      "original": "35+ Ultimate Luxury Gifts Under ₹10,000 ($120) [2026] | LoveVerse",
+      "optimized": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalLen": 65,
+      "optimizedLen": 60,
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\long-love-letters\\page.tsx",
+      "original": "50+ Long Love Letters – Deep Romantic Letters for Your Partner (2026) | LoveVerse",
+      "optimized": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "originalLen": 81,
+      "optimizedLen": 62,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\apology-love-letters\\page.tsx",
+      "original": "75+ Apology Love Letters – Sorry Messages & Forgiveness Letters (2026) | LoveVerse",
+      "optimized": "75+ Apology Love Letters – Forgiveness (2026) | LoveVerse",
+      "originalLen": 82,
+      "optimizedLen": 57,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\birthday-love-letters\\page.tsx",
+      "original": "75+ Birthday Love Letters – Birthday Wishes & Messages (2026) | LoveVerse",
+      "optimized": "75+ Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+      "originalLen": 73,
+      "optimizedLen": 62,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-husband\\page.tsx",
+      "original": "75+ Love Letters for Husband – (2026) | LoveVerse",
+      "optimized": "75+ Love Letters for Husband – Heartfelt (2026) | LoveVerse",
+      "originalLen": 49,
+      "optimizedLen": 59,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-wife\\page.tsx",
+      "original": "75+ Love Letters for Wife – (2026) | LoveVerse",
+      "optimized": "75+ Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+      "originalLen": 46,
+      "optimizedLen": 62,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\love-letters\\proposal-love-letters\\page.tsx",
+      "original": "75+ Proposal Love Letters & Romantic Proposal Messages (2026) | LoveVerse",
+      "optimized": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalLen": 73,
+      "optimizedLen": 57,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\about\\page.tsx",
+      "original": "About LoveVerse | Premium Romantic Experiences & Love Stories",
+      "optimized": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+      "originalLen": 61,
+      "optimizedLen": 63,
+      "estimatedCTRBoost": 30
+    },
+    {
+      "file": "src\\app\\love-letter-generator\\layout.tsx",
+      "original": "AI Love Letter Generator – Free Romantic Letter Writer for Every Relationship | LoveVerse",
+      "optimized": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalLen": 89,
+      "optimizedLen": 57,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\gifts\\apology-gifts\\page.tsx",
+      "original": "Apology Gifts (2026): Meaningful Gifts To Say Sorry & Heal Your Relationship | LoveVerse",
+      "optimized": "Apology Gifts (2026) | Meaningful Ideas to Heal Relationships | LoveVerse",
+      "originalLen": 88,
+      "optimizedLen": 73,
+      "estimatedCTRBoost": 45
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "original": "Best Adventure Proposal Ideas (2026) | Thrilling & Romantic Engagement Ideas | LoveVerse",
+      "optimized": "Best Adventure Proposal Ideas (2026) | Thrilling & Romantic | LoveVerse",
+      "originalLen": 88,
+      "optimizedLen": 71,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\gifts\\anniversary-gifts\\page.tsx",
+      "original": "Best Anniversary Gifts : Romantic & Meaningful Ideas | LoveVerse",
+      "optimized": "Best Anniversary Gifts | Romantic & Meaningful Ideas | LoveVerse",
+      "originalLen": 64,
+      "optimizedLen": 64,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "original": "Best Beach Proposal Ideas (2026) | Romantic Sunset & Coastal Engagement Ideas | LoveVerse",
+      "optimized": "Best Beach Proposal Ideas (2026) | Sunset & Romantic | LoveVerse",
+      "originalLen": 89,
+      "optimizedLen": 64,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\gifts\\birthday-gifts\\page.tsx",
+      "original": "Best Birthday Gifts (2026): Romantic & Meaningful Ideas | LoveVerse",
+      "optimized": "Best Birthday Gifts (2026) | Romantic Ideas | LoveVerse",
+      "originalLen": 67,
+      "optimizedLen": 55,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\gifts\\christmas-gifts\\page.tsx",
+      "original": "Best Christmas Gifts (2026): Romantic Holiday Gift Ideas For Couples | LoveVerse",
+      "optimized": "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse",
+      "originalLen": 80,
+      "optimizedLen": 64,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "original": "Best Destination Proposal Ideas (2026) | Exotic Location Engagement Guide | LoveVerse",
+      "optimized": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalLen": 85,
+      "optimizedLen": 69,
+      "estimatedCTRBoost": 40
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-boyfriend\\page.tsx",
+      "original": "Best Gifts For Boyfriend (2026): 100+ Unique, Romantic & Luxury Ideas | LoveVerse",
+      "optimized": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalLen": 81,
+      "optimizedLen": 60,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-girlfriend\\page.tsx",
+      "original": "Best Gifts For Girlfriend (2026): 101 Romantic, Unique & Luxury Gift Ideas | LoveVerse",
+      "optimized": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalLen": 86,
+      "optimizedLen": 60,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-husband\\page.tsx",
+      "original": "Best Gifts For Husband (2026): Unique, Luxury & Romantic Gift Ideas | LoveVerse",
+      "optimized": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalLen": 79,
+      "optimizedLen": 60,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-wife\\page.tsx",
+      "original": "Best Gifts For Wife (2026): Romantic & Luxury Ideas | LoveVerse",
+      "optimized": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalLen": 63,
+      "optimizedLen": 60,
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations.tsx",
+      "original": "Best Honeymoon Destinations In The World | LoveVerse",
+      "optimized": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalLen": 52,
+      "optimizedLen": 64,
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations\\page.tsx",
+      "original": "Best Honeymoon Destinations In The World 2026 | LoveVerse",
+      "optimized": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalLen": 57,
+      "optimizedLen": 64,
+      "estimatedCTRBoost": 25
+    }
+  ]
+}

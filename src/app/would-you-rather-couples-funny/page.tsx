@@ -1,4 +1,5 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -18,6 +19,7 @@ const questions = getQuestionsByCategory("Funny");
 const count = questions.length;
 const content = categoryContent["would-you-rather-couples-funny"];
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = createSEOMetadata({
   title: `Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)`,
   description: `Laugh together with ${count}+ funny would you rather questions for couples. Hilarious, silly, and entertaining questions perfect for game night, date night, and relationship bonding.`,
@@ -32,7 +34,7 @@ export default function WouldYouRatherFunnyPage() {
       <JsonLd data={faqPageSchema(content.faq)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Would You Rather", url: "/would-you-rather-couples" }, { name: "Funny Would You Rather", url: "/would-you-rather-couples-funny" }])} />
       <JsonLd data={gameSchema({ name: "Funny Would You Rather for Couples", description: `A hilarious ${count}+ question game for couples.`, url: "/would-you-rather-couples-funny", genre: "Party Game" })} />
-      <JsonLd data={articleSchema({ title: "Funny Would You Rather Questions for Couples", description: `${count}+ hilarious would you rather questions designed to make couples laugh.`, url: "/would-you-rather-couples-funny", image: "/og/would-you-rather-funny.jpg" })} />
+      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Funny Would You Rather Questions for Couples | LoveVerse", description: `${count}+ hilarious would you rather questions designed to make couples laugh.`, url: "/would-you-rather-couples-funny", image: "/og/would-you-rather-funny.jpg" })} />
       <JsonLd data={itemListSchema({ name: "Funny Would You Rather Questions", description: `${count} funny questions for couples`, url: "/would-you-rather-couples-funny", numberOfItems: count })} />
       <FloatingCategoryPills />
       <CategoryHero emoji={content.emoji} title={content.title} subtitle={content.subtitle} questionCount={count} features={content.features} />

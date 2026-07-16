@@ -39,7 +39,7 @@ const dateIdeaLinks = [
   {
     title: "Picnic Date Ideas",
     description: "Romantic outdoor dining experiences for couples.",
-    href: "/date-ideas/picnic-date-ideas",
+    href: "/date-ideas/outdoor-date-ideas",
     icon: Sun,
   },
   {

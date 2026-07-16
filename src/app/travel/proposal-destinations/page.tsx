@@ -2,11 +2,13 @@ import TravelCategoryPage from "@/components/travel/TravelCategoryPage";
 
 import {
   proposalDestinations,
-} from "@/data/travel/proposalDestinations";
+} from "@/data/travel/proposalDestinations"
+import { getSEOTitle } from '@/lib/seo-utils';
+
+const optimizedTitle = getSEOTitle(__filename);
 
 export const metadata = {
-  title:
-    "Best Proposal Destinations | Romantic Places To Propose | LoveVerse",
+  title: optimizedTitle || "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
 
   description:
     "Discover the world's most romantic proposal destinations. Explore Paris, Santorini, Maldives, Bali, Kashmir, Udaipur, Ooty and unforgettable places to plan the perfect proposal.",

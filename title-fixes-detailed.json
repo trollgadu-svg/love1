@@ -1,0 +1,524 @@
+{
+  "summary": {
+    "totalFixes": 21,
+    "byType": [
+      {
+        "type": "Variable Placeholder",
+        "count": 9
+      },
+      {
+        "type": "Missing Branding",
+        "count": 14
+      },
+      {
+        "type": "Too Long",
+        "count": 7
+      },
+      {
+        "type": "Weak CTR",
+        "count": 5
+      },
+      {
+        "type": "Too Short",
+        "count": 2
+      },
+      {
+        "type": "Wrong Domain",
+        "count": 1
+      },
+      {
+        "type": "Generic",
+        "count": 0
+      }
+    ]
+  },
+  "grouped": {
+    "Variable Placeholder": [
+      {
+        "file": "src\\data\\messages\\messageSEOData.ts",
+        "current": "${config.categoryName} Messages - Page ${currentPage} | LoveVerse",
+        "suggested": "${config.categoryName} Messages - Page ${currentPage} | LoveVerse",
+        "issue": "Variable Placeholder",
+        "length": "N/A",
+        "note": "Template should resolve at build time - currently shows variables"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+        "current": "Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)",
+        "suggested": "50+ Deep Would You Rather Questions for Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 82,
+        "note": "Resolve ${count}+ to 50+, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+        "current": "Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)",
+        "suggested": "50+ Funny Would You Rather Questions for Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 76,
+        "note": "Resolve ${count}+, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+        "current": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)",
+        "suggested": "50+ Long Distance Would You Rather Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding + Too Long",
+        "length": 81,
+        "note": "Simplify, resolve variables, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+        "current": "Married Would You Rather Questions (${count}+ Fun Questions for Married Couples)",
+        "suggested": "50+ Married Couples Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 79,
+        "note": "Resolve variables, trim redundancy, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+        "current": "Romantic Would You Rather Questions for Couples (${count}+ Sweet Questions)",
+        "suggested": "50+ Romantic Would You Rather Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 75,
+        "note": "Resolve variables, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+        "current": "Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)",
+        "suggested": "50+ Spicy Would You Rather Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 74,
+        "note": "Resolve variables, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples\\page.tsx",
+        "current": "Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)",
+        "suggested": "100+ Would You Rather Questions for Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 80,
+        "note": "Resolve variables, trim categories, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+        "current": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)",
+        "suggested": "50+ Would You Rather Questions for New Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding + Too Long",
+        "length": 90,
+        "note": "Resolve variables, trim redundancy, add branding"
+      }
+    ],
+    "Missing Branding": [
+      {
+        "file": "src\\app\\date-ideas\\page.tsx",
+        "current": "150+ Romantic Date Ideas For Couples (2026) | Luxury & Anniversary Date Ideas",
+        "suggested": "150+ Romantic Date Ideas For Couples (2026) | LoveVerse",
+        "issue": "Missing Branding + Too Long",
+        "length": 77,
+        "note": "Missing LoveVerse branding, secondary info instead of brand"
+      },
+      {
+        "file": "src\\app\\date-ideas\\paris\\page.tsx",
+        "current": "25 Most Romantic Date Ideas In Paris For Couples (2026)",
+        "suggested": "25 Best Date Ideas In Paris (2026) | LoveVerse",
+        "issue": "Missing Branding",
+        "length": 53,
+        "note": "Missing branding, redundant \"romantic\""
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+        "current": "Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)",
+        "suggested": "50+ Deep Would You Rather Questions for Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 82,
+        "note": "Resolve ${count}+ to 50+, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+        "current": "Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)",
+        "suggested": "50+ Funny Would You Rather Questions for Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 76,
+        "note": "Resolve ${count}+, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+        "current": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)",
+        "suggested": "50+ Long Distance Would You Rather Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding + Too Long",
+        "length": 81,
+        "note": "Simplify, resolve variables, add branding"
+      },
+      {
+        "file": "src\\app\\love-games\\page.tsx",
+        "current": "Love Games for Couples (2026) - Free Online Romantic Games & Couple Quizzes",
+        "suggested": "50+ Love Games for Couples (2026) | Free Quizzes | LoveVerse",
+        "issue": "Missing Branding + Weak CTR",
+        "length": 75,
+        "note": "Add number, improve format, add branding"
+      },
+      {
+        "file": "src\\app\\love-tools\\page.tsx",
+        "current": "Love Tools 2026 - Free Relationship Tests, Quizzes & Compatibility Calculators",
+        "suggested": "Love Tools – 100+ Free Compatibility Tests & Quizzes | LoveVerse",
+        "issue": "Missing Branding + Too Long",
+        "length": 78,
+        "note": "Add number, reorganize, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+        "current": "Married Would You Rather Questions (${count}+ Fun Questions for Married Couples)",
+        "suggested": "50+ Married Couples Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 79,
+        "note": "Resolve variables, trim redundancy, add branding"
+      },
+      {
+        "file": "src\\modules\\relationship\\data\\seo.ts",
+        "current": "Relationship Advice Hub",
+        "suggested": "Free Relationship Advice & Expert Guides | LoveVerse",
+        "issue": "Weak CTR + Missing Branding",
+        "length": 23,
+        "note": "Generic, add power words (Free) and branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+        "current": "Romantic Would You Rather Questions for Couples (${count}+ Sweet Questions)",
+        "suggested": "50+ Romantic Would You Rather Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 75,
+        "note": "Resolve variables, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+        "current": "Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)",
+        "suggested": "50+ Spicy Would You Rather Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 74,
+        "note": "Resolve variables, add branding"
+      },
+      {
+        "file": "src\\app\\love-letters\\page.tsx",
+        "current": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
+        "suggested": "The Ultimate Love Letters Guide (2026) | Examples & Templates | LoveVerse",
+        "issue": "Missing Branding + Too Long",
+        "length": 90,
+        "note": "Keep \"Ultimate\" power word, reorganize, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples\\page.tsx",
+        "current": "Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)",
+        "suggested": "100+ Would You Rather Questions for Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding",
+        "length": 80,
+        "note": "Resolve variables, trim categories, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+        "current": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)",
+        "suggested": "50+ Would You Rather Questions for New Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding + Too Long",
+        "length": 90,
+        "note": "Resolve variables, trim redundancy, add branding"
+      }
+    ],
+    "Too Long": [
+      {
+        "file": "src\\app\\love-letters\\missing-you-love-letters\\page.tsx",
+        "current": "100+ Missing You Love Letters – Emotional Messages for Someone You Miss (2026) | LoveVerse",
+        "suggested": "100+ Missing You Love Letters (2026) | LoveVerse",
+        "issue": "Too Long",
+        "length": 90,
+        "note": "Cut redundant \"Emotional Messages for Someone You Miss\""
+      },
+      {
+        "file": "src\\app\\date-ideas\\page.tsx",
+        "current": "150+ Romantic Date Ideas For Couples (2026) | Luxury & Anniversary Date Ideas",
+        "suggested": "150+ Romantic Date Ideas For Couples (2026) | LoveVerse",
+        "issue": "Missing Branding + Too Long",
+        "length": 77,
+        "note": "Missing LoveVerse branding, secondary info instead of brand"
+      },
+      {
+        "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+        "current": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)",
+        "suggested": "50+ Long Distance Would You Rather Questions | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding + Too Long",
+        "length": 81,
+        "note": "Simplify, resolve variables, add branding"
+      },
+      {
+        "file": "src\\app\\love-tools\\page.tsx",
+        "current": "Love Tools 2026 - Free Relationship Tests, Quizzes & Compatibility Calculators",
+        "suggested": "Love Tools – 100+ Free Compatibility Tests & Quizzes | LoveVerse",
+        "issue": "Missing Branding + Too Long",
+        "length": 78,
+        "note": "Add number, reorganize, add branding"
+      },
+      {
+        "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+        "current": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas For Every Relationship | myloveverse.com",
+        "suggested": "Luxury Romantic Gifts (2026): 101 Premium Ideas | LoveVerse",
+        "issue": "Wrong Domain + Too Long",
+        "length": 91,
+        "note": "Fix domain to LoveVerse, trim redundancy"
+      },
+      {
+        "file": "src\\app\\love-letters\\page.tsx",
+        "current": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
+        "suggested": "The Ultimate Love Letters Guide (2026) | Examples & Templates | LoveVerse",
+        "issue": "Missing Branding + Too Long",
+        "length": 90,
+        "note": "Keep \"Ultimate\" power word, reorganize, add branding"
+      },
+      {
+        "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+        "current": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)",
+        "suggested": "50+ Would You Rather Questions for New Couples | LoveVerse",
+        "issue": "Variable Placeholder + Missing Branding + Too Long",
+        "length": 90,
+        "note": "Resolve variables, trim redundancy, add branding"
+      }
+    ],
+    "Weak CTR": [
+      {
+        "file": "src\\app\\company\\page.tsx",
+        "current": "Company | LoveVerse",
+        "suggested": "About LoveVerse – Premium Romantic Experiences & Love Stories",
+        "issue": "Too Short + Weak CTR",
+        "length": 19,
+        "note": "Too generic, add value proposition"
+      },
+      {
+        "file": "src\\app\\couple-adventures\\page.tsx",
+        "current": "Couple Adventures | LoveVerse",
+        "suggested": "Couple Adventures - 10+ Fun Games & Challenges | LoveVerse",
+        "issue": "Weak CTR",
+        "length": 28,
+        "note": "Add numbers and power words for CTR"
+      },
+      {
+        "file": "src\\app\\love-tools\\green-flag-test\\layout.tsx",
+        "current": "Green Flag Test | LoveVerse",
+        "suggested": "Free Green Flag Test - Identify Healthy Relationships | LoveVerse",
+        "issue": "Weak CTR",
+        "length": 27,
+        "note": "Add \"Free\" and benefit statement"
+      },
+      {
+        "file": "src\\app\\love-games\\page.tsx",
+        "current": "Love Games for Couples (2026) - Free Online Romantic Games & Couple Quizzes",
+        "suggested": "50+ Love Games for Couples (2026) | Free Quizzes | LoveVerse",
+        "issue": "Missing Branding + Weak CTR",
+        "length": 75,
+        "note": "Add number, improve format, add branding"
+      },
+      {
+        "file": "src\\modules\\relationship\\data\\seo.ts",
+        "current": "Relationship Advice Hub",
+        "suggested": "Free Relationship Advice & Expert Guides | LoveVerse",
+        "issue": "Weak CTR + Missing Branding",
+        "length": 23,
+        "note": "Generic, add power words (Free) and branding"
+      }
+    ],
+    "Too Short": [
+      {
+        "file": "src\\app\\company\\page.tsx",
+        "current": "Company | LoveVerse",
+        "suggested": "About LoveVerse – Premium Romantic Experiences & Love Stories",
+        "issue": "Too Short + Weak CTR",
+        "length": 19,
+        "note": "Too generic, add value proposition"
+      },
+      {
+        "file": "src\\app\\sitemap\\page.tsx",
+        "current": "Sitemap | LoveVerse",
+        "suggested": "Sitemap - All Pages & Resources | LoveVerse",
+        "issue": "Too Short",
+        "length": 19,
+        "note": "Utility page, keep simple but descriptive"
+      }
+    ],
+    "Wrong Domain": [
+      {
+        "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+        "current": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas For Every Relationship | myloveverse.com",
+        "suggested": "Luxury Romantic Gifts (2026): 101 Premium Ideas | LoveVerse",
+        "issue": "Wrong Domain + Too Long",
+        "length": 91,
+        "note": "Fix domain to LoveVerse, trim redundancy"
+      }
+    ],
+    "Generic": []
+  },
+  "allFixes": [
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "current": "${config.categoryName} Messages - Page ${currentPage} | LoveVerse",
+      "suggested": "${config.categoryName} Messages - Page ${currentPage} | LoveVerse",
+      "issue": "Variable Placeholder",
+      "length": "N/A",
+      "note": "Template should resolve at build time - currently shows variables"
+    },
+    {
+      "file": "src\\app\\love-letters\\missing-you-love-letters\\page.tsx",
+      "current": "100+ Missing You Love Letters – Emotional Messages for Someone You Miss (2026) | LoveVerse",
+      "suggested": "100+ Missing You Love Letters (2026) | LoveVerse",
+      "issue": "Too Long",
+      "length": 90,
+      "note": "Cut redundant \"Emotional Messages for Someone You Miss\""
+    },
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "current": "150+ Romantic Date Ideas For Couples (2026) | Luxury & Anniversary Date Ideas",
+      "suggested": "150+ Romantic Date Ideas For Couples (2026) | LoveVerse",
+      "issue": "Missing Branding + Too Long",
+      "length": 77,
+      "note": "Missing LoveVerse branding, secondary info instead of brand"
+    },
+    {
+      "file": "src\\app\\date-ideas\\paris\\page.tsx",
+      "current": "25 Most Romantic Date Ideas In Paris For Couples (2026)",
+      "suggested": "25 Best Date Ideas In Paris (2026) | LoveVerse",
+      "issue": "Missing Branding",
+      "length": 53,
+      "note": "Missing branding, redundant \"romantic\""
+    },
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "current": "Company | LoveVerse",
+      "suggested": "About LoveVerse – Premium Romantic Experiences & Love Stories",
+      "issue": "Too Short + Weak CTR",
+      "length": 19,
+      "note": "Too generic, add value proposition"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "current": "Couple Adventures | LoveVerse",
+      "suggested": "Couple Adventures - 10+ Fun Games & Challenges | LoveVerse",
+      "issue": "Weak CTR",
+      "length": 28,
+      "note": "Add numbers and power words for CTR"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "current": "Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)",
+      "suggested": "50+ Deep Would You Rather Questions for Couples | LoveVerse",
+      "issue": "Variable Placeholder + Missing Branding",
+      "length": 82,
+      "note": "Resolve ${count}+ to 50+, add branding"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+      "current": "Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)",
+      "suggested": "50+ Funny Would You Rather Questions for Couples | LoveVerse",
+      "issue": "Variable Placeholder + Missing Branding",
+      "length": 76,
+      "note": "Resolve ${count}+, add branding"
+    },
+    {
+      "file": "src\\app\\love-tools\\green-flag-test\\layout.tsx",
+      "current": "Green Flag Test | LoveVerse",
+      "suggested": "Free Green Flag Test - Identify Healthy Relationships | LoveVerse",
+      "issue": "Weak CTR",
+      "length": 27,
+      "note": "Add \"Free\" and benefit statement"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+      "current": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)",
+      "suggested": "50+ Long Distance Would You Rather Questions | LoveVerse",
+      "issue": "Variable Placeholder + Missing Branding + Too Long",
+      "length": 81,
+      "note": "Simplify, resolve variables, add branding"
+    },
+    {
+      "file": "src\\app\\love-games\\page.tsx",
+      "current": "Love Games for Couples (2026) - Free Online Romantic Games & Couple Quizzes",
+      "suggested": "50+ Love Games for Couples (2026) | Free Quizzes | LoveVerse",
+      "issue": "Missing Branding + Weak CTR",
+      "length": 75,
+      "note": "Add number, improve format, add branding"
+    },
+    {
+      "file": "src\\app\\love-tools\\page.tsx",
+      "current": "Love Tools 2026 - Free Relationship Tests, Quizzes & Compatibility Calculators",
+      "suggested": "Love Tools – 100+ Free Compatibility Tests & Quizzes | LoveVerse",
+      "issue": "Missing Branding + Too Long",
+      "length": 78,
+      "note": "Add number, reorganize, add branding"
+    },
+    {
+      "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+      "current": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas For Every Relationship | myloveverse.com",
+      "suggested": "Luxury Romantic Gifts (2026): 101 Premium Ideas | LoveVerse",
+      "issue": "Wrong Domain + Too Long",
+      "length": 91,
+      "note": "Fix domain to LoveVerse, trim redundancy"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+      "current": "Married Would You Rather Questions (${count}+ Fun Questions for Married Couples)",
+      "suggested": "50+ Married Couples Questions | LoveVerse",
+      "issue": "Variable Placeholder + Missing Branding",
+      "length": 79,
+      "note": "Resolve variables, trim redundancy, add branding"
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "current": "Relationship Advice Hub",
+      "suggested": "Free Relationship Advice & Expert Guides | LoveVerse",
+      "issue": "Weak CTR + Missing Branding",
+      "length": 23,
+      "note": "Generic, add power words (Free) and branding"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+      "current": "Romantic Would You Rather Questions for Couples (${count}+ Sweet Questions)",
+      "suggested": "50+ Romantic Would You Rather Questions | LoveVerse",
+      "issue": "Variable Placeholder + Missing Branding",
+      "length": 75,
+      "note": "Resolve variables, add branding"
+    },
+    {
+      "file": "src\\app\\sitemap\\page.tsx",
+      "current": "Sitemap | LoveVerse",
+      "suggested": "Sitemap - All Pages & Resources | LoveVerse",
+      "issue": "Too Short",
+      "length": 19,
+      "note": "Utility page, keep simple but descriptive"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+      "current": "Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)",
+      "suggested": "50+ Spicy Would You Rather Questions | LoveVerse",
+      "issue": "Variable Placeholder + Missing Branding",
+      "length": 74,
+      "note": "Resolve variables, add branding"
+    },
+    {
+      "file": "src\\app\\love-letters\\page.tsx",
+      "current": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
+      "suggested": "The Ultimate Love Letters Guide (2026) | Examples & Templates | LoveVerse",
+      "issue": "Missing Branding + Too Long",
+      "length": 90,
+      "note": "Keep \"Ultimate\" power word, reorganize, add branding"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples\\page.tsx",
+      "current": "Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)",
+      "suggested": "100+ Would You Rather Questions for Couples | LoveVerse",
+      "issue": "Variable Placeholder + Missing Branding",
+      "length": 80,
+      "note": "Resolve variables, trim categories, add branding"
+    },
+    {
+      "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+      "current": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)",
+      "suggested": "50+ Would You Rather Questions for New Couples | LoveVerse",
+      "issue": "Variable Placeholder + Missing Branding + Too Long",
+      "length": 90,
+      "note": "Resolve variables, trim redundancy, add branding"
+    }
+  ]
+}

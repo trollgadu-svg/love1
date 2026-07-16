@@ -1,0 +1,714 @@
+{
+  "timestamp": "2026-07-16T10:55:57.208Z",
+  "totalFilesScanned": 322,
+  "filesNeedingFix": 101,
+  "issues": [
+    {
+      "file": "src\\app\\about\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/about",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\attachment-style\\anxious\\layout.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/attachment-style/anxious",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\attachment-style\\avoidant\\layout.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/attachment-style/avoidant",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\attachment-style\\fearful-avoidant\\layout.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/attachment-style/fearful-avoidant",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\attachment-style\\secure\\layout.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/attachment-style/secure",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/company",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\contact\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/contact",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\contact-us-surprise\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": "https://myloveverse.com/contact-us-surprise",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\couple-dice\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/couple-adventures/couple-dice",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\daily-challenge\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": "https://myloveverse.com/couple-adventures/daily-challenge",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\date-roulette\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": "https://myloveverse.com/couple-adventures/date-roulette",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\future-together\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/couple-adventures/future-together",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\lucky-wheel\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/couple-adventures/lucky-wheel",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\memory-quest\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/couple-adventures/memory-quest",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\midnight-questions\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/couple-adventures/midnight-questions",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": "https://myloveverse.com/couple-adventures",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\couple-adventures\\secret-mission\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/couple-adventures/secret-mission",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/date-ideas",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\disclaimer\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/disclaimer",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\faq\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/faq",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-husband\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts/gifts-for-husband",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-wife\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts/gifts-for-wife",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\romantic-surprise-box-ideas\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts/romantic-surprise-box-ideas",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\soulmate-gifts\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": "https://myloveverse.com/gifts/soulmate-gifts",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\under-1000\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts/under-1000",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\under-10000\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts/under-10000",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts/under-2000",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\under-500\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts/under-500",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\under-5000\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/gifts/under-5000",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\gifts\\wedding-gifts\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": "https://myloveverse.com/gifts/wedding-gifts",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\love-stories\\submit\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/love-stories/submit",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\anniversary-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\apology-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\appreciation-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-boyfriend\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-girlfriend\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-husband\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-wife\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\breakup-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\christmas-love-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\congratulations-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\cute-text-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\deep-love-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\emotional-love-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\engagement-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\flirty-text-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\get-well-soon-love-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\good-luck-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\good-morning-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\good-night-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\i-love-you-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\long-distance-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\love-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\marriage-wishes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\miss-you-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\morning-texts-for-her\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\morning-texts-for-him\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\new-year-love-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\night-texts-for-her\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\night-texts-for-him\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-boyfriend\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-girlfriend\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-husband\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-wife\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\proposal-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\relationship-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\romantic-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\sorry-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\soulmate-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\thank-you-love-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\thinking-of-you-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\valentine-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\wedding-anniversary-messages\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\messages\\wedding-wishes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\privacy-policy\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/privacy-policy",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\anniversary-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\cute-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\deep-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\friendship-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\funny-anniversary-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\good-morning-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\heart-touching-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\i-love-you-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\instagram-anniversary-captions\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\instagram-captions\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\long-distance-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\love-proposal-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\missing-you-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\quotes-for-husband\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\quotes-for-wife\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\relationship-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\romantic-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\sad-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\short-anniversary-captions\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\short-love-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\quotes\\soulmate-quotes\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\relationship-advice\\[category]\\[slug]\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": null,
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\share-your-story\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": true,
+      "canonical": "https://myloveverse.com/share-your-story",
+      "hasOgUrl": false
+    },
+    {
+      "file": "src\\app\\terms-and-conditions\\page.tsx",
+      "hasAlternates": true,
+      "hasOpenGraph": false,
+      "canonical": "https://myloveverse.com/terms-and-conditions",
+      "hasOgUrl": false
+    }
+  ]
+}

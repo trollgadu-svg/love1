@@ -1,0 +1,1138 @@
+{
+  "generatedAt": "2026-07-16T15:38:58.823Z",
+  "count": 146,
+  "titles": [
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "title": "Romantic Messages - Page ${currentPage} | LoveVerse",
+      "originalTitle": "Romantic Messages - Page ${currentPage} | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\anniversary-love-letters\\page.tsx",
+      "title": "100+ Best Anniversary Love Letters (2026) | LoveVerse",
+      "originalTitle": "100+ Best Anniversary Love Letters (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\deep-love-letters\\page.tsx",
+      "title": "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "originalTitle": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\good-morning-love-letters\\page.tsx",
+      "title": "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+      "originalTitle": "100+ Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\good-night-love-letters\\page.tsx",
+      "title": "100+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
+      "originalTitle": "100+ Good Night Love Letters – Romantic (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\long-distance-love-letters\\page.tsx",
+      "title": "100+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
+      "originalTitle": "100+ Long Distance Love Letters for Couples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-boyfriend\\page.tsx",
+      "title": "100+ Best Love Letters for Boyfriend – Examples (2026) | LoveVerse",
+      "originalTitle": "100+ Love Letters for Boyfriend – Examples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-girlfriend\\page.tsx",
+      "title": "100+ Best Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+      "originalTitle": "100+ Love Letters for Girlfriend – Examples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\missing-you-love-letters\\page.tsx",
+      "title": "100+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+      "originalTitle": "100+ Missing You Love Letters – Express Feelings (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\romantic-love-letters\\page.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\short-love-letters\\page.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\valentines-love-letters\\page.tsx",
+      "title": "100+ Best Valentine Love Letters – Romantic (2026) | LoveVerse",
+      "originalTitle": "100+ Valentine Love Letters – Romantic (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\valentines-day-gifts\\page.tsx",
+      "title": "101 Best Valentine Gifts (2026) | Romantic Ideas | LoveVerse",
+      "originalTitle": "101 Best Valentine Gifts (2026) | Romantic Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\romantic-surprise-box-ideas\\page.tsx",
+      "title": "101 Romantic Surprise Boxes (2026) | DIY Ideas | LoveVerse",
+      "originalTitle": "101 Romantic Surprise Boxes (2026) | DIY Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "title": "150+ Romantic Date Ideas For Couples (2026) | LoveVerse",
+      "originalTitle": "150+ Romantic Date Ideas For Couples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page.tsx",
+      "title": "200+ Romantic Proposal Ideas (2026) | Best Engagement Ideas | LoveVerse",
+      "originalTitle": "200+ Romantic Proposal Ideas (2026) | Best Engagement Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\bangalore\\page.tsx",
+      "title": "25 Best Date Ideas In Bangalore (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Bangalore (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\delhi\\page.tsx",
+      "title": "25 Best Date Ideas In Delhi (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Delhi (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\goa\\page.tsx",
+      "title": "25 Best Date Ideas In Goa (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Goa (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\hyderabad\\page.tsx",
+      "title": "25 Best Date Ideas In Hyderabad (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Hyderabad (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\mumbai\\page.tsx",
+      "title": "25 Best Date Ideas In Mumbai (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Mumbai (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\paris\\page.tsx",
+      "title": "25 Best Romantic Date Ideas In Paris (2026) | LoveVerse",
+      "originalTitle": "25 Best Romantic Date Ideas In Paris (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\bali\\page.tsx",
+      "title": "25 Romantic Date Ideas In Bali (2026) | LoveVerse",
+      "originalTitle": "25 Romantic Date Ideas In Bali (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\santorini\\page.tsx",
+      "title": "25 Romantic Date Ideas In Santorini (2026) | LoveVerse",
+      "originalTitle": "25 Romantic Date Ideas In Santorini (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\first-love-letter\\page.tsx",
+      "title": "25+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
+      "originalTitle": "25+ First Love Letters – Express Your Feelings (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-500\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-1000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹1,000 ($12) | Premium (2026) | LoveVerse",
+      "originalTitle": "35 Romantic Gifts Under ₹1,000 ($12) | Premium (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹2,000 ($24) | Luxury (2026) | LoveVerse",
+      "originalTitle": "35 Romantic Gifts Under ₹2,000 ($24) | Luxury (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-5000\\page.tsx",
+      "title": "35+ Best Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse",
+      "originalTitle": "35+ Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-10000\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\long-love-letters\\page.tsx",
+      "title": "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "originalTitle": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\messages\\page.tsx",
+      "title": "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse",
+      "originalTitle": "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse"
+    },
+    {
+      "file": "src\\app\\quotes\\page.tsx",
+      "title": "5000+ Romantic Love Quotes, Captions & Emotional Messages | LoveVerse",
+      "originalTitle": "5000+ Romantic Love Quotes, Captions & Emotional Messages | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\apology-love-letters\\page.tsx",
+      "title": "75+ Best Apology Love Letters – Forgiveness (2026) | LoveVerse",
+      "originalTitle": "75+ Apology Love Letters – Forgiveness (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\birthday-love-letters\\page.tsx",
+      "title": "75+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+      "originalTitle": "75+ Birthday Love Letters – Romantic Wishes (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-husband\\page.tsx",
+      "title": "75+ Best Love Letters for Husband – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "75+ Love Letters for Husband – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-wife\\page.tsx",
+      "title": "75+ Best Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+      "originalTitle": "75+ Love Letters for Wife – Deep & Romantic (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\proposal-love-letters\\page.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\about\\page.tsx",
+      "title": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+      "originalTitle": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letter-generator\\layout.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\apology-gifts\\page.tsx",
+      "title": "Apology Gifts (2026) | Meaningful Ideas to Heal Relationships | LoveVerse",
+      "originalTitle": "Apology Gifts (2026) | Meaningful Ideas to Heal Relationships | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Adventure Proposal Ideas (2026) | Thrilling & Romantic | LoveVerse",
+      "originalTitle": "Best Adventure Proposal Ideas (2026) | Thrilling & Romantic | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\anniversary-gifts\\page.tsx",
+      "title": "Best Anniversary Gifts | Romantic Ideas | LoveVerse",
+      "originalTitle": "Best Anniversary Gifts | Romantic & Meaningful Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Beach Proposal Ideas (2026) | Sunset & Romantic | LoveVerse",
+      "originalTitle": "Best Beach Proposal Ideas (2026) | Sunset & Romantic | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\birthday-gifts\\page.tsx",
+      "title": "Best Birthday Gifts (2026) | Romantic Ideas | LoveVerse",
+      "originalTitle": "Best Birthday Gifts (2026) | Romantic Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\christmas-gifts\\page.tsx",
+      "title": "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse",
+      "originalTitle": "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-boyfriend\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-girlfriend\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-husband\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-wife\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations.tsx",
+      "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalTitle": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations\\page.tsx",
+      "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalTitle": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\proposal-destinations\\page.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destination.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations\\page.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-romantic-destinations\\page.tsx",
+      "title": "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
+      "originalTitle": "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\page.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Surprise Proposal Ideas (2026) | Creative & Unexpected | LoveVerse",
+      "originalTitle": "Best Surprise Proposal Ideas (2026) | Creative & Unexpected | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\wedding-gifts\\page.tsx",
+      "title": "Best Wedding Gifts (2026) | 101 Luxury Ideas | LoveVerse",
+      "originalTitle": "Best Wedding Gifts (2026) | 101 Luxury Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\college-love-stories\\page.tsx",
+      "title": "College Love Stories | Campus Romance & First Love | LoveVerse",
+      "originalTitle": "College Love Stories | Campus Romance & First Love | LoveVerse"
+    },
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "title": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+      "originalTitle": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-calculators\\page.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\page.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\contact\\page.tsx",
+      "title": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
+      "originalTitle": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse"
+    },
+    {
+      "file": "src\\app\\contact-us-surprise\\page.tsx",
+      "title": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
+      "originalTitle": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "title": "Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalTitle": "Couple Adventures – 10+ Fun Games & LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\couple-dice\\page.tsx",
+      "title": "Couple Dice | Fun Games for Couples | LoveVerse",
+      "originalTitle": "Couple Dice | Fun Games for Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-games\\couple-quiz\\layout.tsx",
+      "title": "Free Couple Quiz Challenge | How Well Do You Know Your Partner? | LoveVerse",
+      "originalTitle": "Couple Quiz Challenge | How Well Do You Know Your Partner? | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\daily-challenge\\page.tsx",
+      "title": "Daily Love Challenge | Couple Adventures | LoveVerse",
+      "originalTitle": "Daily Love Challenge | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\date-roulette\\page.tsx",
+      "title": "Date Roulette | Couples Game & Adventure | LoveVerse",
+      "originalTitle": "Date Roulette | Couples Game & Adventure | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "title": "50+ Deep Would You Rather Questions for Couples | LoveVerse",
+      "originalTitle": "50+ Deep Would You Rather Questions for Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\disclaimer\\page.tsx",
+      "title": "Disclaimer | LoveVerse – Legal Information | LoveVerse",
+      "originalTitle": "Disclaimer | LoveVerse – Legal Information | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\honeymoon-destinations\\page.tsx",
+      "title": "Dream Honeymoon Destinations | Best Locations | LoveVerse",
+      "originalTitle": "Dream Honeymoon Destinations | Best Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\emotional-love-stories\\page.tsx",
+      "title": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+      "originalTitle": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\page.tsx",
+      "title": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+      "originalTitle": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\experience-gifts-for-couples\\page.tsx",
+      "title": "Experience Gifts for Couples | Luxury Romantic Escapes | LoveVerse",
+      "originalTitle": "Experience Gifts for Couples | Luxury Romantic Escapes | LoveVerse"
+    },
+    {
+      "file": "src\\app\\faq\\page.tsx",
+      "title": "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+      "originalTitle": "FAQ | LoveVerse – Frequently Asked Questions & Help | LoveVerse"
+    },
+    {
+      "file": "src\\app\\attachment-style-test\\layout.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-calculators\\layout.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\layout.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\crush-compatibility-test\\layout.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\first-kiss-calculator\\layout.tsx",
+      "title": "Free First Kiss Calculator | Predict Your Kiss | LoveVerse",
+      "originalTitle": "Free First Kiss Calculator | Predict Your Kiss | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\flirting-style-quiz\\layout.tsx",
+      "title": "Free Flirting Style Quiz | Find Your Style | LoveVerse",
+      "originalTitle": "Free Flirting Style Quiz | Discover Your Style | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\quizzes\\layout.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\marriage-compatibility-test\\layout.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-compatibility-test\\layout.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-readiness-test\\layout.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\soulmate-calculator\\layout.tsx",
+      "title": "Free Soulmate Calculator | Find Your Match | LoveVerse",
+      "originalTitle": "Free Soulmate Calculator | Discover Your Match | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\soulmate-initial-predictor\\layout.tsx",
+      "title": "Free Soulmate Calculator | Find Your Match | LoveVerse",
+      "originalTitle": "Free Soulmate Calculator | Discover Your Match | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\toxic-relationship-test\\layout.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\zodiac-compatibility-calculator\\layout.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+      "title": "50+ Funny Would You Rather Questions for Couples | LoveVerse",
+      "originalTitle": "50+ Funny Would You Rather Questions for Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\future-together\\page.tsx",
+      "title": "Future Together | Couple Planning Adventure | LoveVerse",
+      "originalTitle": "Future Together | Couple Planning Adventure | LoveVerse"
+    },
+    {
+      "file": "src\\app\\compare\\goa-vs-maldives\\page.tsx",
+      "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalTitle": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\green-flag-test\\layout.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\heartbreak-stories\\page.tsx",
+      "title": "Heartbreak Stories – Real Breakup Recovery Stories & Emotional Healing | LoveVerse",
+      "originalTitle": "Heartbreak Stories – Real Breakup Recovery Stories & Emotional Healing | LoveVerse"
+    },
+    {
+      "file": "src\\app\\compare\\kashmir-vs-manali\\page.tsx",
+      "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalTitle": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\long-distance-love-stories\\page.tsx",
+      "title": "Long Distance Love Stories | Trust & Communication | LoveVerse",
+      "originalTitle": "Long Distance Love Stories | Trust & Communication | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\long-distance-gifts\\page.tsx",
+      "title": "Long Distance Gifts (2026) | 50+ Thoughtful Ideas | LoveVerse",
+      "originalTitle": "Long Distance Gifts (2026) | 50+ Thoughtful Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+      "title": "50+ Long Distance Would You Rather Fun Questions | LoveVerse",
+      "originalTitle": "50+ Long Distance Would You Rather Questions | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\love-bombing-test\\layout.tsx",
+      "title": "Love Bombing Test | Free Quiz – Are You Being Love Bombed? | LoveVerse",
+      "originalTitle": "Love Bombing Test | Free Quiz – Are You Being Love Bombed? | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-games\\love-calculator\\layout.tsx",
+      "title": "Love Calculator | Free Love Percentage Calculator | LoveVerse",
+      "originalTitle": "Love Calculator | Free Love Percentage Calculator | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-games\\page.tsx",
+      "title": "50+ Love Games for Couples (2026) | Free Quizzes & Challenges | LoveVerse",
+      "originalTitle": "50+ Love Games for Couples (2026) | Free Quizzes & Challenges | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\love-language-quiz\\layout.tsx",
+      "title": "Love Language Quiz (Free) | Find Your Love Language | LoveVerse",
+      "originalTitle": "Love Language Quiz (Free) | Discover Your Love Language | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\love-percentage-calculator\\layout.tsx",
+      "title": "Love Calculator | Free Love Percentage Calculator | LoveVerse",
+      "originalTitle": "Love Calculator | Free Love Percentage Calculator | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\quizzes\\page.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\page.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
+      "title": "LoveVerse Editorial Team | Relationship & Wedding Experts | LoveVerse",
+      "originalTitle": "LoveVerse Editorial Team | Relationship & Wedding Experts | LoveVerse"
+    },
+    {
+      "file": "src\\app\\relationship-advisor\\page.tsx",
+      "title": "LoveVerse Relationship Advisor | Expert Personalized Guidance | LoveVerse",
+      "originalTitle": "LoveVerse Relationship Advisor | Expert Personalized Guidance | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\lucky-wheel\\page.tsx",
+      "title": "Lucky Wheel | Couple Game & Adventure | LoveVerse",
+      "originalTitle": "Lucky Wheel | Couple Game & Adventure | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\compare\\maldives-vs-bali\\page.tsx",
+      "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalTitle": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+      "title": "50+ Married Couples Fun Questions | Would You Rather | LoveVerse",
+      "originalTitle": "50+ Married Couples Questions | Would You Rather | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\memory-quest\\page.tsx",
+      "title": "Memory Quest | Couple Game & Adventure | LoveVerse",
+      "originalTitle": "Memory Quest | Couple Game & Adventure | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\midnight-questions\\page.tsx",
+      "title": "Midnight Fun Questions | Couple Adventure | LoveVerse",
+      "originalTitle": "Midnight Questions | Couple Adventure | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Most Romantic Proposal Ideas (2026) | Heartfelt Inspiration | LoveVerse",
+      "originalTitle": "Most Romantic Proposal Ideas (2026) | Heartfelt Inspiration | LoveVerse"
+    },
+    {
+      "file": "src\\app\\compare\\paris-vs-santorini\\page.tsx",
+      "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalTitle": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\personalized-romantic-gifts\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\privacy-policy\\page.tsx",
+      "title": "Privacy Policy | LoveVerse – Your Privacy Matters | LoveVerse",
+      "originalTitle": "Privacy Policy | LoveVerse – Your Privacy Matters | LoveVerse"
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page\\1\\page.tsx",
+      "title": "Proposal Ideas Page 1 | Romantic Inspiration | LoveVerse",
+      "originalTitle": "Proposal Ideas Page 1 | Romantic Inspiration | LoveVerse"
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page\\2\\page.tsx",
+      "title": "Proposal Ideas Page 2 | Engagement Ideas | LoveVerse",
+      "originalTitle": "Proposal Ideas Page 2 | Engagement Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page\\3\\page.tsx",
+      "title": "Proposal Ideas Page 3 | Best Engagement Planning | LoveVerse",
+      "originalTitle": "Proposal Ideas Page 3 | Best Engagement Planning | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\proposal-stories\\page.tsx",
+      "title": "Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
+      "originalTitle": "Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\real-love-stories\\page.tsx",
+      "title": "Real Love Stories | True Relationship Stories & Romance | LoveVerse",
+      "originalTitle": "Real Love Stories | True Relationship Stories & Romance | LoveVerse"
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\relationship-health\\layout.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\relationship-health\\page.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\romantic-destinations\\page.tsx",
+      "title": "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
+      "originalTitle": "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\romantic-love-stories\\page.tsx",
+      "title": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+      "originalTitle": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+      "title": "50+ Romantic Would You Rather Fun Questions for Couples | LoveVerse",
+      "originalTitle": "50+ Romantic Would You Rather Questions for Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\secret-mission\\page.tsx",
+      "title": "Secret Mission | Couple Game & Adventure | LoveVerse",
+      "originalTitle": "Secret Mission | Couple Game & Adventure | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\submit\\page.tsx",
+      "title": "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
+      "originalTitle": "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse"
+    },
+    {
+      "file": "src\\app\\share-your-story\\page.tsx",
+      "title": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+      "originalTitle": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\sitemap\\page.tsx",
+      "title": "Sitemap | LoveVerse – All Pages & Resources | LoveVerse",
+      "originalTitle": "Sitemap | LoveVerse – All Pages & Resources | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\soulmate-gifts\\page.tsx",
+      "title": "Soulmate Gifts (2026) | 101 Deep Ideas | LoveVerse",
+      "originalTitle": "Soulmate Gifts (2026) | 101 Deep & Meaningful Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\soulmate-stories\\page.tsx",
+      "title": "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+      "originalTitle": "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+      "title": "50+ Spicy Would You Rather Fun Questions for Couples | LoveVerse",
+      "originalTitle": "50+ Spicy Would You Rather Questions for Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\terms-and-conditions\\page.tsx",
+      "title": "Terms & Conditions | LoveVerse – Legal Agreement | LoveVerse",
+      "originalTitle": "Terms & Conditions | LoveVerse – Legal Agreement | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\page.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\red-flag-test\\layout.tsx",
+      "title": "Free Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse",
+      "originalTitle": "Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\proposal-gifts\\page.tsx",
+      "title": "Will You Marry Me? | Ultimate Proposal Gift Collection | LoveVerse",
+      "originalTitle": "Will You Marry Me? | Ultimate Proposal Gift Collection | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples\\page.tsx",
+      "title": "50+ Deep Would You Rather Questions for Couples | LoveVerse",
+      "originalTitle": "50+ Deep Would You Rather Questions for Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+      "title": "50+ Would You Rather Fun Questions for New Couples | LoveVerse",
+      "originalTitle": "50+ Would You Rather Questions for New Couples | LoveVerse"
+    }
+  ],
+  "topTitles": [
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "title": "Romantic Messages - Page ${currentPage} | LoveVerse",
+      "originalTitle": "Romantic Messages - Page ${currentPage} | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\anniversary-love-letters\\page.tsx",
+      "title": "100+ Best Anniversary Love Letters (2026) | LoveVerse",
+      "originalTitle": "100+ Best Anniversary Love Letters (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\deep-love-letters\\page.tsx",
+      "title": "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "originalTitle": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\good-morning-love-letters\\page.tsx",
+      "title": "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+      "originalTitle": "100+ Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\good-night-love-letters\\page.tsx",
+      "title": "100+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
+      "originalTitle": "100+ Good Night Love Letters – Romantic (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\long-distance-love-letters\\page.tsx",
+      "title": "100+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
+      "originalTitle": "100+ Long Distance Love Letters for Couples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-boyfriend\\page.tsx",
+      "title": "100+ Best Love Letters for Boyfriend – Examples (2026) | LoveVerse",
+      "originalTitle": "100+ Love Letters for Boyfriend – Examples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-girlfriend\\page.tsx",
+      "title": "100+ Best Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+      "originalTitle": "100+ Love Letters for Girlfriend – Examples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\missing-you-love-letters\\page.tsx",
+      "title": "100+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+      "originalTitle": "100+ Missing You Love Letters – Express Feelings (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\romantic-love-letters\\page.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\short-love-letters\\page.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\valentines-love-letters\\page.tsx",
+      "title": "100+ Best Valentine Love Letters – Romantic (2026) | LoveVerse",
+      "originalTitle": "100+ Valentine Love Letters – Romantic (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\valentines-day-gifts\\page.tsx",
+      "title": "101 Best Valentine Gifts (2026) | Romantic Ideas | LoveVerse",
+      "originalTitle": "101 Best Valentine Gifts (2026) | Romantic Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\romantic-surprise-box-ideas\\page.tsx",
+      "title": "101 Romantic Surprise Boxes (2026) | DIY Ideas | LoveVerse",
+      "originalTitle": "101 Romantic Surprise Boxes (2026) | DIY Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "title": "150+ Romantic Date Ideas For Couples (2026) | LoveVerse",
+      "originalTitle": "150+ Romantic Date Ideas For Couples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page.tsx",
+      "title": "200+ Romantic Proposal Ideas (2026) | Best Engagement Ideas | LoveVerse",
+      "originalTitle": "200+ Romantic Proposal Ideas (2026) | Best Engagement Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\bangalore\\page.tsx",
+      "title": "25 Best Date Ideas In Bangalore (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Bangalore (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\delhi\\page.tsx",
+      "title": "25 Best Date Ideas In Delhi (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Delhi (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\goa\\page.tsx",
+      "title": "25 Best Date Ideas In Goa (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Goa (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\hyderabad\\page.tsx",
+      "title": "25 Best Date Ideas In Hyderabad (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Hyderabad (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\mumbai\\page.tsx",
+      "title": "25 Best Date Ideas In Mumbai (2026) | LoveVerse",
+      "originalTitle": "25 Best Date Ideas In Mumbai (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\paris\\page.tsx",
+      "title": "25 Best Romantic Date Ideas In Paris (2026) | LoveVerse",
+      "originalTitle": "25 Best Romantic Date Ideas In Paris (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\bali\\page.tsx",
+      "title": "25 Romantic Date Ideas In Bali (2026) | LoveVerse",
+      "originalTitle": "25 Romantic Date Ideas In Bali (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\santorini\\page.tsx",
+      "title": "25 Romantic Date Ideas In Santorini (2026) | LoveVerse",
+      "originalTitle": "25 Romantic Date Ideas In Santorini (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\first-love-letter\\page.tsx",
+      "title": "25+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
+      "originalTitle": "25+ First Love Letters – Express Your Feelings (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-500\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-1000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹1,000 ($12) | Premium (2026) | LoveVerse",
+      "originalTitle": "35 Romantic Gifts Under ₹1,000 ($12) | Premium (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹2,000 ($24) | Luxury (2026) | LoveVerse",
+      "originalTitle": "35 Romantic Gifts Under ₹2,000 ($24) | Luxury (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-5000\\page.tsx",
+      "title": "35+ Best Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse",
+      "originalTitle": "35+ Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-10000\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\long-love-letters\\page.tsx",
+      "title": "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "originalTitle": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\messages\\page.tsx",
+      "title": "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse",
+      "originalTitle": "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse"
+    },
+    {
+      "file": "src\\app\\quotes\\page.tsx",
+      "title": "5000+ Romantic Love Quotes, Captions & Emotional Messages | LoveVerse",
+      "originalTitle": "5000+ Romantic Love Quotes, Captions & Emotional Messages | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\apology-love-letters\\page.tsx",
+      "title": "75+ Best Apology Love Letters – Forgiveness (2026) | LoveVerse",
+      "originalTitle": "75+ Apology Love Letters – Forgiveness (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\birthday-love-letters\\page.tsx",
+      "title": "75+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+      "originalTitle": "75+ Birthday Love Letters – Romantic Wishes (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-husband\\page.tsx",
+      "title": "75+ Best Love Letters for Husband – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "75+ Love Letters for Husband – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-wife\\page.tsx",
+      "title": "75+ Best Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+      "originalTitle": "75+ Love Letters for Wife – Deep & Romantic (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letters\\proposal-love-letters\\page.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\about\\page.tsx",
+      "title": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+      "originalTitle": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-letter-generator\\layout.tsx",
+      "title": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "originalTitle": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\apology-gifts\\page.tsx",
+      "title": "Apology Gifts (2026) | Meaningful Ideas to Heal Relationships | LoveVerse",
+      "originalTitle": "Apology Gifts (2026) | Meaningful Ideas to Heal Relationships | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Adventure Proposal Ideas (2026) | Thrilling & Romantic | LoveVerse",
+      "originalTitle": "Best Adventure Proposal Ideas (2026) | Thrilling & Romantic | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\anniversary-gifts\\page.tsx",
+      "title": "Best Anniversary Gifts | Romantic Ideas | LoveVerse",
+      "originalTitle": "Best Anniversary Gifts | Romantic & Meaningful Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Beach Proposal Ideas (2026) | Sunset & Romantic | LoveVerse",
+      "originalTitle": "Best Beach Proposal Ideas (2026) | Sunset & Romantic | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\birthday-gifts\\page.tsx",
+      "title": "Best Birthday Gifts (2026) | Romantic Ideas | LoveVerse",
+      "originalTitle": "Best Birthday Gifts (2026) | Romantic Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\christmas-gifts\\page.tsx",
+      "title": "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse",
+      "originalTitle": "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-boyfriend\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-girlfriend\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-husband\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-wife\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      "originalTitle": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations.tsx",
+      "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalTitle": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations\\page.tsx",
+      "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+      "originalTitle": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\proposal-destinations\\page.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destination.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations\\page.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\best-romantic-destinations\\page.tsx",
+      "title": "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
+      "originalTitle": "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\page.tsx",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "originalTitle": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Surprise Proposal Ideas (2026) | Creative & Unexpected | LoveVerse",
+      "originalTitle": "Best Surprise Proposal Ideas (2026) | Creative & Unexpected | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\wedding-gifts\\page.tsx",
+      "title": "Best Wedding Gifts (2026) | 101 Luxury Ideas | LoveVerse",
+      "originalTitle": "Best Wedding Gifts (2026) | 101 Luxury Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\college-love-stories\\page.tsx",
+      "title": "College Love Stories | Campus Romance & First Love | LoveVerse",
+      "originalTitle": "College Love Stories | Campus Romance & First Love | LoveVerse"
+    },
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "title": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+      "originalTitle": "Romantic Love Stories | Forever Memories & Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-calculators\\page.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\page.tsx",
+      "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse",
+      "originalTitle": "Free Compatibility Calculators | Relationship Tests | LoveVerse"
+    },
+    {
+      "file": "src\\app\\contact\\page.tsx",
+      "title": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
+      "originalTitle": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse"
+    },
+    {
+      "file": "src\\app\\contact-us-surprise\\page.tsx",
+      "title": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
+      "originalTitle": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "title": "Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalTitle": "Couple Adventures – 10+ Fun Games & LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\couple-dice\\page.tsx",
+      "title": "Couple Dice | Fun Games for Couples | LoveVerse",
+      "originalTitle": "Couple Dice | Fun Games for Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-games\\couple-quiz\\layout.tsx",
+      "title": "Free Couple Quiz Challenge | How Well Do You Know Your Partner? | LoveVerse",
+      "originalTitle": "Couple Quiz Challenge | How Well Do You Know Your Partner? | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\daily-challenge\\page.tsx",
+      "title": "Daily Love Challenge | Couple Adventures | LoveVerse",
+      "originalTitle": "Daily Love Challenge | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\date-roulette\\page.tsx",
+      "title": "Date Roulette | Couples Game & Adventure | LoveVerse",
+      "originalTitle": "Date Roulette | Couples Game & Adventure | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "title": "50+ Deep Would You Rather Questions for Couples | LoveVerse",
+      "originalTitle": "50+ Deep Would You Rather Questions for Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\disclaimer\\page.tsx",
+      "title": "Disclaimer | LoveVerse – Legal Information | LoveVerse",
+      "originalTitle": "Disclaimer | LoveVerse – Legal Information | LoveVerse"
+    },
+    {
+      "file": "src\\app\\travel\\honeymoon-destinations\\page.tsx",
+      "title": "Dream Honeymoon Destinations | Best Locations | LoveVerse",
+      "originalTitle": "Dream Honeymoon Destinations | Best Locations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\emotional-love-stories\\page.tsx",
+      "title": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+      "originalTitle": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\page.tsx",
+      "title": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+      "originalTitle": "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\experience-gifts-for-couples\\page.tsx",
+      "title": "Experience Gifts for Couples | Luxury Romantic Escapes | LoveVerse",
+      "originalTitle": "Experience Gifts for Couples | Luxury Romantic Escapes | LoveVerse"
+    },
+    {
+      "file": "src\\app\\faq\\page.tsx",
+      "title": "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+      "originalTitle": "FAQ | LoveVerse – Frequently Asked Questions & Help | LoveVerse"
+    },
+    {
+      "file": "src\\app\\attachment-style-test\\layout.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
+      "originalTitle": "Free Relationship Compatibility Test | Couple Quiz | LoveVerse"
+    }
+  ]
+}

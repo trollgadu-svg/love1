@@ -1,4 +1,5 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -18,6 +19,7 @@ const questions = getQuestionsByCategory("New Couples");
 const count = questions.length;
 const content = categoryContent["would-you-rather-new-couples"];
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = createSEOMetadata({
   title: `Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)`,
   description: `Get to know each other with ${count}+ would you rather questions for new couples. Fun, lighthearted, and meaningful questions perfect for the early stages of dating and building a connection.`,
@@ -41,7 +43,7 @@ export default function NewCouplesPage() {
       <JsonLd data={faqPageSchema(content.faq)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Would You Rather", url: "/would-you-rather-couples" }, { name: "New Couples Would You Rather", url: "/would-you-rather-new-couples" }])} />
       <JsonLd data={gameSchema({ name: "New Couples Would You Rather", description: `${count}+ questions for new couples to get to know each other.`, url: "/would-you-rather-new-couples", genre: "Getting to Know You" })} />
-      <JsonLd data={articleSchema({ title: "Would You Rather Questions for New Couples", description: `${count}+ fun and meaningful questions designed for new couples building their connection.`, url: "/would-you-rather-new-couples", image: "/og/would-you-rather-new-couples.jpg" })} />
+      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Would You Rather Fun Questions for New Couples | LoveVerse", description: `${count}+ fun and meaningful questions designed for new couples building their connection.`, url: "/would-you-rather-new-couples", image: "/og/would-you-rather-new-couples.jpg" })} />
       <JsonLd data={itemListSchema({ name: "New Couples Would You Rather Questions", description: `${count} questions for new couples`, url: "/would-you-rather-new-couples", numberOfItems: count })} />
       <FloatingCategoryPills />
       <CategoryHero emoji={content.emoji} title={content.title} subtitle={content.subtitle} questionCount={count} features={content.features} />

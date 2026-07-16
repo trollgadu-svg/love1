@@ -1,5 +1,6 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
-import { longDistanceStories } from "../data/longDistanceStories";
+import { longDistanceStories } from "../data/longDistanceStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://myloveverse.com";
@@ -14,9 +15,10 @@ const dateModified = (() => {
   return dates.sort((a, b) => b.getTime() - a.getTime())[0].toISOString().split("T")[0];
 })();
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: "Long Distance Love Stories – Trust, Communication & Reunion Journeys | LoveVerse",
+  title: optimizedTitle || "Long Distance Love Stories | Trust & Communication | LoveVerse",
   description: "Read emotional long distance love stories about trust, communication, patience, and the beautiful moment when distance finally ends in reunion. Explore real LDR stories, love across miles, and couples who prove distance can't break true love.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",

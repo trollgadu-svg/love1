@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import {
   ArrowRight,
   Heart,
@@ -30,8 +31,9 @@ import {
   websiteSchema,
 } from "@/lib/schema-utils";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Relationship Health Tests & Quizzes | Free Healthy Relationship Assessments | LoveVerse",
+  title: optimizedTitle || "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
   description: "Take free relationship health tests including Red Flag Test, Green Flag Test, Toxic Relationship Test, and Love Bombing Test. Assess communication, trust, emotional safety, and overall relationship wellbeing. Free, instant, and private.",
   keywords: [
     "relationship health test",

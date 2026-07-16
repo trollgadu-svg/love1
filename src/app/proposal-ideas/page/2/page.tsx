@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import ProposalIdeasPage from "@/components/proposal/ProposalIdeasPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Proposal Ideas Page 2 | Romantic Engagement Inspiration | LoveVerse",
+  title: optimizedTitle || "Proposal Ideas Page 2 | Engagement Ideas | LoveVerse",
   description:
     "Explore page 2 of romantic proposal ideas filled with luxury moments, surprise engagement plans and romantic inspiration for your ideal proposal.",
   openGraph: {

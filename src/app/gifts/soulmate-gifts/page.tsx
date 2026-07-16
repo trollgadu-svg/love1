@@ -1,14 +1,17 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { Heart, Sparkles, Crown, MapPin, Gift, Globe, ChevronRight, ArrowRight } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Soulmate Gifts (2026): 101 Deep & Meaningful Gift Ideas For Your Forever Person | LoveVerse',
+  title: optimizedTitle || "Soulmate Gifts (2026) | 101 Deep Ideas | LoveVerse",
   description:
     'Discover soulmate gifts that celebrate deep connection, destiny, and forever love. Explore meaningful keepsakes, personalized gifts, luxury experiences, memory gifts, and romantic soulmate gift ideas.',
   keywords:
     'soulmate gifts, meaningful gifts for soulmate, gifts for my forever person, deep romantic gifts, soulmate jewelry, memory gifts for soulmate, luxury romantic gifts',
   openGraph: {
+    url: "https://myloveverse.com/gifts/soulmate-gifts",
     title: 'Soulmate Gifts (2026): 101 Deep & Meaningful Gift Ideas For Your Forever Person | LoveVerse',
     description:
       'Discover soulmate gifts that celebrate connection, destiny, memories, and forever love through keepsakes, experiences, jewelry, and personalized ideas.',

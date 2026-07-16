@@ -8,6 +8,7 @@
  */
 
 import type { Metadata } from "next";
+import { normalizeTitleForMetadata } from "@/lib/seo-utils";
 import type { Article, BreadcrumbItem, Category, FAQ } from "../types";
 import {
   HUB_BASE_PATH,
@@ -70,9 +71,14 @@ function buildMetadata(input: BaseMetaInput): Metadata {
   const image = absoluteUrl(input.ogImage ?? OG_IMAGE_ABS);
   const imageAlt = input.ogImageAlt ?? input.title;
 
+  const normalizedTitle = normalizeTitleForMetadata(input.title, {
+    appendBrand: true,
+    maxLength: 60,
+  });
+
   return {
     metadataBase: new URL(SITE_URL),
-    title: input.title,
+    title: normalizedTitle,
     description: input.description,
     keywords: input.keywords,
     applicationName: SITE_NAME,
@@ -84,7 +90,7 @@ function buildMetadata(input: BaseMetaInput): Metadata {
     category: input.category,
     alternates: { canonical: input.canonical },
     openGraph: {
-      title: input.title,
+      title: normalizedTitle,
       description: input.description,
       url: input.canonical,
       siteName: SITE_NAME,
@@ -103,7 +109,7 @@ function buildMetadata(input: BaseMetaInput): Metadata {
     },
     twitter: {
       card: "summary_large_image",
-      title: input.title,
+      title: normalizedTitle,
       description: input.description,
       images: [{ url: image, width: 1200, height: 630, alt: imageAlt }],
     },
@@ -124,7 +130,7 @@ function buildMetadata(input: BaseMetaInput): Metadata {
 /** Metadata for the hub home page. */
 export function buildHubMetadata(): Metadata {
   return buildMetadata({
-    title: "Relationship Advice Hub — Expert Guides | LoveVerse",
+    title: "Relationship Advice Hub",
     description: HUB_DESCRIPTION,
     canonical: HUB_URL,
     ogImageAlt: "LoveVerse Relationship Advice Hub",
@@ -152,7 +158,7 @@ export function buildHubMetadata(): Metadata {
 export function buildCategoryMetadata(category: Category): Metadata {
   return buildMetadata({
     title:
-      category.metaTitle ?? `${category.name} Advice & Guides | LoveVerse`,
+      category.metaTitle ?? `${category.name} Advice & Guides`,
     description: category.metaDescription ?? category.description,
     canonical: hubUrl.category(category.slug),
     ogImage: category.heroImage,

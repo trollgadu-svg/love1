@@ -1,9 +1,11 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, Watch, Flower, Camera, Wine, DollarSign, Lightbulb, AlertCircle, HelpCircle, Sun } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Best Gifts For Wife (2026): Romantic & Luxury Ideas | LoveVerse',
+  title: optimizedTitle || "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
   description: 'Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.',
   keywords: 'gifts for wife, best gifts for wife, romantic gifts for wife, anniversary gifts for wife, luxury wife gifts',
   alternates: {

@@ -1,9 +1,11 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
-  title: "25 Romantic Date Ideas In Bali For Couples (2026) | LoveVerse",
+  title: optimizedTitle || "25 Romantic Date Ideas In Bali (2026) | LoveVerse",
   description:
     "Private villas, tropical sunsets and unforgettable island experiences make Bali one of the world's most romantic destinations. Discover 25 curated romantic date ideas in Bali for couples.",
   keywords: [

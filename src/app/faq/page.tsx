@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { ChevronDown, HelpCircle, Search, MessageCircle, Sparkles, Heart, BookOpen, Mail, ArrowRight } from "lucide-react";
+import { ChevronDown, HelpCircle, Search, MessageCircle, Sparkles, Heart, BookOpen, Mail, ArrowRight } from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "FAQ | LoveVerse - Frequently Asked Questions",
+  title: optimizedTitle || "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
   description:
     "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
   alternates: {

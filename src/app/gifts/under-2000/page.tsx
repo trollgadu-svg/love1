@@ -1,11 +1,13 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, ArrowRight, Star, Award, TrendingUp, Calendar, Search, Quote, BookOpen } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: '35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]',
+  title: optimizedTitle || "35 Romantic Gifts Under ₹2,000 ($24) | Luxury (2026) | LoveVerse",
   description: '35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.',
   keywords: 'romantic gifts under 2000, gifts under 2000 for girlfriend, gifts under 2000 for boyfriend, luxury gifts under 2000, premium romantic gifts, romantic gifts under $25, gifts under $25, anniversary gifts under 2000, luxury gifts under $25',
   alternates: {
@@ -144,10 +146,10 @@ export default function Under2000Page() {
         ]})
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: '35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]', description: 'Discover premium romantic gifts under ₹2,000 ($24) for couples. Luxury gift ideas with exquisite presentation and lasting sentimental value.', author: { '@type': 'Organization', name: 'LoveVerse' }, datePublished: '2026-01-01', dateModified: '2026-06-01' })
+        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', headline: 'Best Romantic Gifts Under ₹2,000 (2026) | LoveVerse', description: 'Discover premium romantic gifts under ₹2,000 ($24) for couples. Luxury gift ideas with exquisite presentation and lasting sentimental value.', author: { '@type': 'Organization', name: 'LoveVerse' }, datePublished: '2026-01-01', dateModified: '2026-06-01' })
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: '35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]', description: '35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.', numberOfItems: allGifts.length, itemListElement: allGifts.map((gift, index) => ({ '@type': 'ListItem', position: index + 1, name: gift.title })) })
+        __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Best Romantic Gifts Under ₹2,000 (2026) | LoveVerse', description: '35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.', numberOfItems: allGifts.length, itemListElement: allGifts.map((gift, index) => ({ '@type': 'ListItem', position: index + 1, name: gift.title })) })
       }} />
 
       {/* ===== 1. ROYAL PURPLE HERO ===== */}

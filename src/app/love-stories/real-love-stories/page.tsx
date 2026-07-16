@@ -1,13 +1,15 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
-import { realLoveStories } from "../data/realLoveStories";
+import { realLoveStories } from "../data/realLoveStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-ian-panelo-9838085_cf6giq.webp";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: "Real Love Stories – True Relationship Stories & Authentic Romance | LoveVerse",
+  title: optimizedTitle || "Real Love Stories | True Relationship Stories & Romance | LoveVerse",
   description: "Read real love stories from genuine couples—authentic relationship journeys, true romantic experiences, and emotional moments that celebrate real connection. Explore true stories about love, relationships, and the beauty of authentic romance.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",

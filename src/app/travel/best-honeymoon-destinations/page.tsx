@@ -1,6 +1,9 @@
+const pageUrl = "https://myloveverse.com/travel/best-honeymoon-destinations";
+
 import Link from "next/link";
 import Script from "next/script";
-import { SmartImage } from "@/components/ui/SmartImage";
+import { SmartImage } from "@/components/ui/SmartImage"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { Metadata } from "next";
 import {
   Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
@@ -11,8 +14,9 @@ import {
 import InteractiveFilterSection from "./InteractiveFilterSection";
 import StoryBlocksCarousel from "@/components/travel/StoryBlocksCarousel";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Best Honeymoon Destinations In The World 2026 | LoveVerse",
+  title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
   description: "Discover the world's most romantic honeymoon destinations for couples. Expert guide to Maldives, Paris, Bali, Santorini, Switzerland and more — with budget tips, season guides and comparison tools.",
   keywords: [
     "best honeymoon destinations",
@@ -28,7 +32,7 @@ export const metadata: Metadata = {
     "Santorini honeymoon",
     "LoveVerse",
   ],
-  alternates: { canonical: "https://myloveverse.com/travel/best-honeymoon-destinations" },
+  alternates: { canonical: pageUrl },
   openGraph: {
     title: "Best Honeymoon Destinations In The World 2026",
     description: "Discover the world's most romantic honeymoon destinations for couples — from Maldives to Paris, expert travel guides and comparison tools.",

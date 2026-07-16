@@ -1,10 +1,15 @@
+const pageUrl = "https://myloveverse.com/messages";
+
 // src/app/messages/page.tsx
 
 import Link from "next/link";
-import { ArrowRight, Heart, Sunrise, Moon, Sparkles, Gift, Users, Star } from "lucide-react";
+import { ArrowRight, Heart, Sunrise, Moon, Sparkles, Gift, Users, Star } from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';
 import Script from "next/script";
 import { Metadata } from "next";
 import SectionDivider from "@/components/common/SectionDivider";
+
+const optimizedTitle = getSEOTitle(__filename);
 
 interface MessageCategory {
   title: string;
@@ -18,7 +23,7 @@ interface MessageCategory {
 const messageCategories: MessageCategory[] = [
   // Daily Messages
   {
-    title: "Good Morning Messages",
+    title: optimizedTitle || "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse",
     description: "Sweet romantic morning wishes and beautiful wake-up messages",
     href: "/messages/good-morning-messages",
     tag: "Morning Romance",
@@ -414,7 +419,7 @@ const quickJumpLinks = [
 ];
 
 export const metadata: Metadata = {
-  title: "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse",
+  title: optimizedTitle || "Love Messages for Him & Her | 5000+ Romantic Texts",
   description: "Explore romantic love messages, good morning texts, good night wishes, anniversary messages, birthday texts, apology notes, flirty messages, emotional paragraphs and heartfelt love notes for every relationship moment on LoveVerse.",
   keywords: [
     "love messages",
@@ -459,8 +464,7 @@ export const metadata: Metadata = {
     "christmas love messages",
     "new year love messages",
   ],
-  alternates: {
-    canonical: "https://myloveverse.com/messages",
+  alternates: { canonical: pageUrl,
   },
   openGraph: {
     title: "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse",

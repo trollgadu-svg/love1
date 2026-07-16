@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "100+ Good Night Love Letters – Romantic Bedtime Messages (2026) | LoveVerse",
+  title: optimizedTitle || "100+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
 
   description:
     "Discover 100+ good night love letters, romantic bedtime messages, heartfelt letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special.",

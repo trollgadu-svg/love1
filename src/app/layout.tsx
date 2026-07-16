@@ -40,7 +40,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
   title: {
-    default: "LoveVerse | Romantic Proposal Ideas, Love Games & Relationship Tools",
+    default: "LoveVerse |Love Surprises, Relationship Advice & Proposal Ideas",
     template: "%s | LoveVerse",
   },
   description:
@@ -99,7 +99,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "LoveVerse",
-    title: "LoveVerse - Romantic Love Experiences & Proposal Ideas",
+    title: "LoveVerse |Love Surprises, Relationship Advice & Proposal Ideas",
     description:
       "Create unforgettable romantic proposals, surprise pages, love letters, and discover curated date ideas, gifts, quotes, and travel destinations for couples.",
     images: [

@@ -14,15 +14,20 @@ import {
   Globe,
   Users,
   Award
-} from "lucide-react";
+} from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import SectionDivider from "@/components/common/SectionDivider";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "About LoveVerse | Premium Romantic Experiences & Love Stories",
+  title: optimizedTitle || "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
   description:
     "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
   alternates: {
     canonical: "https://myloveverse.com/about",
+  },
+  openGraph: {
+    url: "https://myloveverse.com/about",
   },
 };
 

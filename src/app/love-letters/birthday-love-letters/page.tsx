@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "75+ Birthday Love Letters – Romantic Birthday Wishes & Messages (2026) | LoveVerse",
+  title: optimizedTitle || "75+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
 
   description:
     "Discover 75+ romantic birthday love letters, heartfelt birthday messages, emotional letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, or husband to make their special day unforgettable.",

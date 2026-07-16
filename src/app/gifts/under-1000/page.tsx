@@ -1,11 +1,13 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, HelpCircle, ArrowRight, Star, Award, TrendingUp, Search, Calendar, BookOpen, Quote, ChevronRight } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: '35 Romantic Gifts Under ₹1,000 ($12) That Feel Premium and Thoughtful | LoveVerse',
+  title: optimizedTitle || "35 Romantic Gifts Under ₹1,000 (Best Romantic Gifts Under ₹1,000 (2026) | LoveVerse2) | Premium (2026) | LoveVerse",
   description: 'Discover beautiful romantic gifts under ₹1,000 ($12) for girlfriends, boyfriends, and couples. Affordable luxury gift ideas with premium presentation.',
   keywords: 'romantic gifts under 1000, gifts under 1000 for girlfriend, gifts under 1000 for boyfriend, affordable luxury gifts, premium gift ideas under 1000, best gifts under 1000',
   alternates: {

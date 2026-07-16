@@ -1,13 +1,15 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
-import { romanticLoveStories } from "../data/romanticLoveStories";
+import { romanticLoveStories } from "../data/romanticLoveStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-2997777-6272270_rpcmqk.webp";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: "Romantic Love Stories – Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
+  title: optimizedTitle || "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
   description: "Read emotional romantic love stories filled with unforgettable memories, passionate moments, and heartfelt relationship journeys that celebrate true romance. Explore passionate love stories, romantic moments, and beautiful relationship experiences.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",

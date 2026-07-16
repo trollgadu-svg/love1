@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import {
   ArrowRight,
   Heart,
@@ -27,8 +28,9 @@ import {
 } from "lucide-react";
 import { loveTools } from "@/data/loveTools";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Love Quizzes for Couples - Free Relationship Quizzes Online 2026 | LoveVerse",
+  title: optimizedTitle || "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
   description: "Take free love quizzes for couples including the Love Language Quiz. Discover how you express love, learn about your partner, strengthen your emotional connection. Used by 400K+ couples.",
   keywords: [
     "love quizzes",

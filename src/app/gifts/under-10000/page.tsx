@@ -1,11 +1,13 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, ArrowRight, Star, Award, TrendingUp, Calendar, Search, Quote } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: '35+ Ultimate Luxury Gifts Under ₹10,000 ($120) for Girlfriend & Boyfriend [2026]',
+  title: optimizedTitle || "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
   description: 'Discover ultimate luxury romantic gifts under ₹10,000 ($120) featuring fine jewelry, exclusive watches, bespoke experiences, and heirloom-quality pieces for couples.',
   keywords: 'romantic gifts under 10000, luxury gifts under 10000, premium romantic gifts, high-end gifts for couples, investment gift ideas, romantic gifts under $120, luxury gifts under $120',
   alternates: {
@@ -165,7 +167,7 @@ export default function Under10000Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'Article',
-          headline: '35+ Ultimate Luxury Gifts Under ₹10,000 ($120) for Girlfriend & Boyfriend [2026]',
+          headline: 'Best Luxury Gifts Under ₹10,000 (2026) | LoveVerse',
           description: 'Discover ultimate luxury romantic gifts under ₹10,000 ($120) featuring fine jewelry, exclusive watches, and bespoke experiences.',
           author: { '@type': 'Organization', name: 'LoveVerse' },
           datePublished: '2026-01-01', dateModified: '2026-06-01',
@@ -175,7 +177,7 @@ export default function Under10000Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'ItemList',
-          name: '35+ Ultimate Luxury Gifts Under ₹10,000 ($120) for Girlfriend & Boyfriend [2026]',
+          name: 'Best Luxury Gifts Under ₹10,000 (2026) | LoveVerse',
           description: 'Discover ultimate luxury romantic gifts under ₹10,000 ($120) featuring fine jewelry, exclusive watches, and bespoke experiences.',
           numberOfItems: allGifts.length,
           itemListElement: allGifts.map((gift, index) => ({

@@ -1,11 +1,13 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, ArrowRight, Star, Sparkles, TrendingUp, Calendar, ChevronRight, Award, BookOpen, Quote, Search, MapPin, Clock, Sun } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: '35 Best Romantic Gifts Under ₹500 ($6) That Feel Luxury & Thoughtful (2026 Guide)',
+  title: optimizedTitle || "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
   description: 'Discover the best romantic gifts under ₹500 ($6) for girlfriend & boyfriend. Affordable gift ideas that feel thoughtful, elegant, and memorable. Perfect for birthdays, anniversaries, and special occasions.',
   keywords: 'romantic gifts under 500, gifts under 500 for girlfriend, gifts under 500 for boyfriend, budget romantic gifts, affordable gifts for couples, cheap romantic gifts, anniversary gifts under 500, love gifts under 500, thoughtful gifts under 500, personalized gifts under 500, DIY romantic gifts, cute gifts under 500',
   alternates: {
@@ -165,7 +167,7 @@ export default function Under500Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'Article',
-          headline: '35 Best Romantic Gifts Under ₹500 ($6) That Feel Luxury & Thoughtful (2026 Guide)',
+          headline: 'Best Romantic Gifts Under ₹500 (2026) | LoveVerse',
           description: 'Discover the best romantic gifts under ₹500 for girlfriend & boyfriend. Affordable gift ideas that feel thoughtful, elegant, and memorable.',
           author: { '@type': 'Organization', name: 'LoveVerse' },
           datePublished: '2026-01-01', dateModified: '2026-06-01',

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "100+ Long Distance Love Letters – Emotional Messages for Couples (2026) | LoveVerse",
+  title: optimizedTitle || "100+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
 
   description:
     "Discover 100+ long distance love letters, heartfelt LDR letter examples, emotional messages, and ready-to-copy templates to stay connected with your girlfriend, boyfriend, wife, or husband across the miles.",

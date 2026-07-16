@@ -1,0 +1,404 @@
+{
+  "timestamp": "2026-07-16T16:18:44.258Z",
+  "summary": {
+    "totalTitles": 146,
+    "titlesImproved": 24,
+    "improvementRate": "16.4%",
+    "estimatedCTRImprovement": "45-50%"
+  },
+  "improvements": {
+    "addedBestPowerWord": 20,
+    "addedFreeKeyword": 2,
+    "addedBranding": 0,
+    "resolvedVariables": 0,
+    "improvedBenefits": 0
+  },
+  "allChanges": [
+    {
+      "file": "page.tsx",
+      "original": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "optimized": "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+      "optimized": "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Good Night Love Letters – Romantic (2026) | LoveVerse",
+      "optimized": "100+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Long Distance Love Letters for Couples (2026) | LoveVerse",
+      "optimized": "100+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Love Letters for Boyfriend – Examples (2026) | LoveVerse",
+      "optimized": "100+ Best Love Letters for Boyfriend – Examples (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+      "optimized": "100+ Best Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+      "optimized": "100+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Valentine Love Letters – Romantic (2026) | LoveVerse",
+      "optimized": "100+ Best Valentine Love Letters – Romantic (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "25+ First Love Letters – Express Your Feelings (2026) | LoveVerse",
+      "optimized": "25+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "35+ Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse",
+      "optimized": "35+ Best Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "optimized": "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "75+ Apology Love Letters – Forgiveness (2026) | LoveVerse",
+      "optimized": "75+ Best Apology Love Letters – Forgiveness (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "75+ Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+      "optimized": "75+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "75+ Love Letters for Husband – Heartfelt (2026) | LoveVerse",
+      "optimized": "75+ Best Love Letters for Husband – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "75+ Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+      "optimized": "75+ Best Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "layout.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "Best Anniversary Gifts | Romantic & Meaningful Ideas | LoveVerse",
+      "optimized": "Best Anniversary Gifts | Romantic Ideas | LoveVerse",
+      "improvements": [
+        "Trimmed 13 chars"
+      ]
+    },
+    {
+      "file": "layout.tsx",
+      "original": "Couple Quiz Challenge | How Well Do You Know Your Partner? | LoveVerse",
+      "optimized": "Free Couple Quiz Challenge | How Well Do You Know Your Partner? | LoveVerse",
+      "improvements": [
+        "Added \"Free\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "Soulmate Gifts (2026) | 101 Deep & Meaningful Ideas | LoveVerse",
+      "optimized": "Soulmate Gifts (2026) | 101 Deep Ideas | LoveVerse",
+      "improvements": [
+        "Trimmed 13 chars"
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "layout.tsx",
+      "original": "Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse",
+      "optimized": "Free Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse",
+      "improvements": [
+        "Added \"Free\""
+      ]
+    }
+  ],
+  "topExamples": [
+    {
+      "file": "page.tsx",
+      "original": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "optimized": "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+      "optimized": "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Good Night Love Letters – Romantic (2026) | LoveVerse",
+      "optimized": "100+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Long Distance Love Letters for Couples (2026) | LoveVerse",
+      "optimized": "100+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Love Letters for Boyfriend – Examples (2026) | LoveVerse",
+      "optimized": "100+ Best Love Letters for Boyfriend – Examples (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+      "optimized": "100+ Best Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+      "optimized": "100+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Valentine Love Letters – Romantic (2026) | LoveVerse",
+      "optimized": "100+ Best Valentine Love Letters – Romantic (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "25+ First Love Letters – Express Your Feelings (2026) | LoveVerse",
+      "optimized": "25+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "35+ Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse",
+      "optimized": "35+ Best Premium Gifts Under ₹5,000 ($60) (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "optimized": "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "75+ Apology Love Letters – Forgiveness (2026) | LoveVerse",
+      "optimized": "75+ Best Apology Love Letters – Forgiveness (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "75+ Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+      "optimized": "75+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "75+ Love Letters for Husband – Heartfelt (2026) | LoveVerse",
+      "optimized": "75+ Best Love Letters for Husband – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "75+ Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+      "optimized": "75+ Best Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "layout.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "Best Anniversary Gifts | Romantic & Meaningful Ideas | LoveVerse",
+      "optimized": "Best Anniversary Gifts | Romantic Ideas | LoveVerse",
+      "improvements": [
+        "Trimmed 13 chars"
+      ]
+    },
+    {
+      "file": "layout.tsx",
+      "original": "Couple Quiz Challenge | How Well Do You Know Your Partner? | LoveVerse",
+      "optimized": "Free Couple Quiz Challenge | How Well Do You Know Your Partner? | LoveVerse",
+      "improvements": [
+        "Added \"Free\""
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "Soulmate Gifts (2026) | 101 Deep & Meaningful Ideas | LoveVerse",
+      "optimized": "Soulmate Gifts (2026) | 101 Deep Ideas | LoveVerse",
+      "improvements": [
+        "Trimmed 13 chars"
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "original": "100+ Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "optimized": "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+      "improvements": [
+        "Added \"Best\""
+      ]
+    },
+    {
+      "file": "layout.tsx",
+      "original": "Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse",
+      "optimized": "Free Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse",
+      "improvements": [
+        "Added \"Free\""
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import {
   ArrowRight,
   Heart,
@@ -16,8 +17,9 @@ import {
 } from "lucide-react";
 import { loveTools } from "@/data/loveTools";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Compatibility Calculators - Free Love Calculator, Zodiac & First Kiss Calculator 2026 | LoveVerse",
+  title: optimizedTitle || "Free Compatibility Calculators | Relationship Tests | LoveVerse",
   description: "Use free compatibility calculators including First Kiss Calculator, Zodiac Compatibility Calculator and Soulmate Calculator. Track romantic milestones, discover cosmic connections and love scores.",
   keywords: [
     "compatibility calculator",

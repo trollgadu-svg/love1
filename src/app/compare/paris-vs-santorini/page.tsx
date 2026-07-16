@@ -1,7 +1,10 @@
 import Link from "next/link";
-import { SmartImage } from "@/components/ui/SmartImage";
+import { SmartImage } from "@/components/ui/SmartImage"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
+const pageUrl = "https://myloveverse.com/compare/paris-vs-santorini";
+
 import {
   Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
   Gem, ArrowRight, Mountain, Building2, Sailboat,
@@ -9,8 +12,9 @@ import {
   CheckCircle, Star, Award, TrendingUp
 } from "lucide-react";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Paris vs Santorini: Best Honeymoon Destination Comparison 2026 | LoveVerse",
+  title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
   description: "Detailed Paris vs Santorini comparison for honeymoon 2026 — compare cost, romance, weather, luxury hotels, food scene, and choose the perfect romantic escape for your love story.",
   keywords: [
     "Paris vs Santorini",
@@ -27,7 +31,7 @@ export const metadata: Metadata = {
     "Santorini honeymoon guide",
     "LoveVerse",
   ],
-  alternates: { canonical: "https://myloveverse.com/compare/paris-vs-santorini" },
+  alternates: { canonical: pageUrl },
   openGraph: {
     title: "Paris vs Santorini: Best Honeymoon Destination Comparison 2026",
     description: "Compare Paris and Santorini honeymoons — cost, romance, weather, luxury hotels, food scene and choose the perfect romantic escape.",
@@ -129,8 +133,8 @@ const footerHubLinks = [
     { title: "Romantic Destinations", href: "/travel/romantic-destinations" },
     { title: "Honeymoon Destinations", href: "/travel/honeymoon-destinations" },
     { title: "Proposal Destinations", href: "/travel/proposal-destinations" },
-    { title: "Paris Guide", href: "/travel/paris-for-couples" },
-    { title: "Santorini Guide", href: "/travel/santorini-romantic-guide" },
+    { title: "Paris Guide", href: "/travel/romantic-destinations/paris-for-couples" },
+    { title: "Santorini Guide", href: "/travel/romantic-destinations/santorini-romance-guide" },
   ]},
   { category: "Comparisons", links: [
     { title: "Maldives vs Bali", href: "/compare/maldives-vs-bali" },

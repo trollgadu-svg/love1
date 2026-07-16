@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { Shield, Lock, Eye, FileText, Server, Cookie, Users, Globe, RefreshCw, Heart, Mail, ArrowRight, Scale } from "lucide-react";
+import { Shield, Lock, Eye, FileText, Server, Cookie, Users, Globe, RefreshCw, Heart, Mail, ArrowRight, Scale } from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Privacy Policy | LoveVerse - Your Privacy Matters",
+  title: optimizedTitle || "Privacy Policy | LoveVerse – Your Privacy Matters | LoveVerse",
   description:
     "Learn how LoveVerse collects, uses, and protects your information while providing premium romantic experiences, proposal ideas, quotes, and love stories.",
   alternates: {

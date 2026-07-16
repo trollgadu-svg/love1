@@ -1,14 +1,17 @@
-import { Metadata } from 'next';
+const pageUrl = "https://myloveverse.com/gifts/gifts-for-girlfriend";
+
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
 import { realLoveStories } from '../../love-stories/data/realLoveStories';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Best Gifts For Girlfriend (2026): 101 Romantic, Unique & Luxury Gift Ideas | LoveVerse',
+  title: optimizedTitle || "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
   description: 'Discover the best gifts for your girlfriend, from romantic surprises and luxury presents to personalized keepsakes, anniversary gifts, birthday ideas, and unforgettable experiences.',
   keywords: 'gifts for girlfriend, best gifts for girlfriend, romantic gifts for girlfriend, gift ideas for girlfriend, unique gifts for girlfriend, luxury gifts for girlfriend, birthday gifts for girlfriend, anniversary gifts for girlfriend, personalized gifts for girlfriend',
-  alternates: {
-    canonical: 'https://myloveverse.com/gifts/gifts-for-girlfriend',
+  alternates: { canonical: pageUrl,
   },
   openGraph: {
     title: 'Best Gifts For Girlfriend (2026): 101 Romantic, Unique & Luxury Gift Ideas | LoveVerse',
@@ -70,34 +73,34 @@ export default function GiftsForGirlfriendPage() {
   const realLoveStoryCards = realLoveStories.filter((story) => story.featured).slice(0, 3);
 
   const romanticDestinations = [
-    { 
-      label: 'Paris', 
-      href: '/travel/paris',
+    {
+      label: 'Paris',
+      href: '/travel/romantic-destinations/paris-for-couples',
       image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg'
     },
-    { 
-      label: 'Maldives', 
-      href: '/travel/maldives',
+    {
+      label: 'Maldives',
+      href: '/travel/romantic-destinations/maldives-honeymoon-guide',
       image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg'
     },
-    { 
-      label: 'Bali', 
-      href: '/travel/bali',
+    {
+      label: 'Bali',
+      href: '/travel/romantic-destinations/bali-for-couples',
       image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg'
     },
-    { 
-      label: 'Santorini', 
-      href: '/travel/santorini',
+    {
+      label: 'Santorini',
+      href: '/travel/romantic-destinations/santorini-romance-guide',
       image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781076409/pexels-diego-f-parra-33199-15532995_viqiq8.jpg'
     },
-    { 
-      label: 'Venice', 
-      href: '/travel/venice',
+    {
+      label: 'Venice',
+      href: '/travel/romantic-destinations/venice-for-couples',
       image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781076407/pexels-gryziu-36406197_o2us9x.jpg'
     },
-    { 
-      label: 'Kyoto', 
-      href: '/travel/kyoto',
+    {
+      label: 'Kyoto',
+      href: '/travel/romantic-destinations/kyoto-romance-guide',
       image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947422/david-edelstein-N4DbvTUDikw-unsplash_vvfckj.jpg'
     },
   ];

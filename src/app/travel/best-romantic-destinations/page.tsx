@@ -1,7 +1,10 @@
 ﻿import Link from "next/link";
 import Script from "next/script";
-import { SmartImage } from "@/components/ui/SmartImage";
+import { SmartImage } from "@/components/ui/SmartImage"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { Metadata } from "next";
+const pageUrl = "https://myloveverse.com/travel/best-romantic-destinations";
+
 import {
   Heart, Sparkles, Gem, Plane, Ship, Wine, PartyPopper,
   ArrowRight, Mountain, Building2, Sailboat,
@@ -11,8 +14,9 @@ import {
 import InteractiveFilterSection from "../best-proposal-destinations/InteractiveFilterSection";
 import StoryBlocksCarousel from "@/components/travel/StoryBlocksCarousel";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Best Romantic Destinations For Couples In 2026 | LoveVerse",
+  title: optimizedTitle || "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
   description: "Discover the best romantic destinations for couples, anniversaries and private getaways. Expert guide to Paris, Maldives, Bali, Venice and more — with budget tips, season guides and comparison tools.",
   keywords: [
     "Best Romantic Destinations",
@@ -46,7 +50,7 @@ export const metadata: Metadata = {
     "Romantic Travel Tips",
     "Couples Getaways",
   ],
-  alternates: { canonical: "https://myloveverse.com/travel/best-romantic-destinations" },
+  alternates: { canonical: pageUrl },
   openGraph: {
     title: "Best Romantic Destinations For Couples In 2026",
     description: "Explore the most romantic destinations worldwide for couple travel, anniversaries and intimate escapes.",
@@ -67,7 +71,7 @@ export const metadata: Metadata = {
 
 const destinations = [
   { name: "Paris", score: "10/10", budget: "₹2,55,000 ($3,000) - ₹10,20,000+ ($12,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg", alt: "Paris romantic city destination for couples", href: "/travel/romantic-destinations" },
-  { name: "Maldives", score: "10/10", budget: "₹4,25,000 ($5,000) - ₹21,25,000+ ($25,000+)", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives romantic beach destination for couples", href: "/travel/romantic-destinations-honeymoon-guide" },
+  { name: "Maldives", score: "10/10", budget: "₹4,25,000 ($5,000) - ₹21,25,000+ ($25,000+)", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives romantic beach destination for couples", href: "/travel/romantic-destinations/maldives-honeymoon-guide" },
   { name: "Santorini", score: "10/10", budget: "₹2,98,000 ($3,500) - ₹13,60,000+ ($16,000+)", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", alt: "Santorini romantic island destination for couples", href: "/travel/romantic-destinations" },
   { name: "Bali", score: "9.8/10", budget: "₹1,70,000 ($2,000) - ₹8,50,000+ ($10,000+)", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", alt: "Bali romantic destination for couples", href: "/travel/romantic-destinations/bali-for-couples" },
   { name: "Venice", score: "9.9/10", budget: "₹2,55,000 ($3,000) - ₹11,90,000+ ($14,000+)", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1200", alt: "Venice romantic canal destination for couples", href: "/travel/romantic-destinations/venice-for-couples" },
@@ -82,7 +86,7 @@ const destinations = [
 
 const detailedBreakdown = [
   { name: "Paris", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1200", alt: "Paris romantic destination", href: "/travel/romantic-destinations", highlight: "Iconic city romance with Seine-side suites and Michelin dining.", description: "Paris offers a romantic escape filled with intimate river cruises, art-filled afternoons and candlelit dinners.", bestFor: "Cultural couples", season: "Spring & autumn" },
-  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives romantic destination", href: "/travel/romantic-destinations-honeymoon-guide", highlight: "Private overwater villas and sunset beach dinners.", description: "The Maldives delivers unmatched privacy with crystal lagoons and world-class resort romance.", bestFor: "Beach seclusion", season: "November - April" },
+  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives romantic destination", href: "/travel/romantic-destinations/maldives-honeymoon-guide", highlight: "Private overwater villas and sunset beach dinners.", description: "The Maldives delivers unmatched privacy with crystal lagoons and world-class resort romance.", bestFor: "Beach seclusion", season: "November - April" },
   { name: "Santorini", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", alt: "Santorini romantic destination", href: "/travel/romantic-destinations", highlight: "Sunset cliffs, whitewashed villas and Aegean magic.", description: "Santorini brings dramatic sunset moments and cliffside suites with private plunge pools.", bestFor: "Scenic seaside romance", season: "Late spring & early autumn" },
   { name: "Bali", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", alt: "Bali romantic destination", href: "/travel/romantic-destinations/bali-for-couples", highlight: "Beach temples, private villas and wellness retreats.", description: "Bali blends luxury villas, private yoga sessions and cultural ceremonies for a deeply romantic escape.", bestFor: "Balanced adventure & relaxation", season: "May to September" },
   { name: "Venice", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1200", alt: "Venice romantic destination", href: "/travel/romantic-destinations/venice-for-couples", highlight: "Gondola rides, canal-side dining and historic palace stays.", description: "Venice offers iconic canals, intimate restaurants and timeless charm for couples seeking romance.", bestFor: "Canal romance", season: "Spring & fall" },
@@ -116,7 +120,7 @@ const comparisonPages = [
 
 const featuredDestinations = [
   { name: "Paris", image: "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1400", href: "/travel/romantic-destinations", tagline: "Timeless city romance" },
-  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1400", href: "/travel/romantic-destinations-honeymoon-guide", tagline: "Overwater seclusion" },
+  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1400", href: "/travel/romantic-destinations/maldives-honeymoon-guide", tagline: "Overwater seclusion" },
   { name: "Santorini", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1400", href: "/travel/romantic-destinations", tagline: "Cliffside sunsets" },
   { name: "Bali", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1400", href: "/travel/romantic-destinations/bali-for-couples", tagline: "Tropical wellness" },
   { name: "Venice", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1400", href: "/travel/romantic-destinations/venice-for-couples", tagline: "Canal-side elegance" },

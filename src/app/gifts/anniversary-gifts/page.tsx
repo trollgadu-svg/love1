@@ -1,8 +1,10 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Best Anniversary Gifts : Romantic & Meaningful Ideas | LoveVerse',
+  title: optimizedTitle || "Best Anniversary Gifts | Romantic Ideas | LoveVerse",
   description: 'Celebrate your relationship milestone with the best anniversary gifts. From luxury experiences to personalized keepsakes — curated gifts for wife, husband, and every love story.',
   keywords: 'anniversary gifts, best anniversary gifts, romantic anniversary gifts, anniversary gift ideas for wife, anniversary gifts for husband, luxury anniversary gifts, personalized anniversary gifts',
   openGraph: {

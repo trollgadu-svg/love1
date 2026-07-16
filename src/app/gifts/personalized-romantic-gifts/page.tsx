@@ -1,11 +1,13 @@
-import { SmartImage } from '@/components/ui/SmartImage';
+import { SmartImage } from '@/components/ui/SmartImage'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { Metadata } from 'next';
 import Link from 'next/link';
 
 const pageUrl = 'https://myloveverse.com/gifts/personalized-romantic-gifts';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Personalized Romantic Gifts — Custom Love Story Keepsakes & Luxury Gifts | LoveVerse',
+  title: optimizedTitle || "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
   description:
     'Discover exquisitely personalized romantic gifts: custom jewelry, love story books, memory keepsakes, and luxury experiences crafted for one extraordinary love — yours.',
   keywords:

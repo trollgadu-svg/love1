@@ -1,13 +1,16 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Best Wedding Gifts (2026): 101 Thoughtful, Luxury & Meaningful Ideas For Newlyweds | LoveVerse',
+  title: optimizedTitle || "Best Wedding Gifts (2026) | 101 Luxury Ideas | LoveVerse",
   description:
     'Discover the best wedding gifts for newlyweds, couples, friends, and family. Explore personalized keepsakes, luxury wedding gifts, registry favorites, experience gifts, and meaningful ideas that celebrate a lifetime of love.',
   keywords:
     'best wedding gifts, wedding gifts 2026, wedding gifts for newlyweds, luxury wedding gifts, personalized wedding gifts, wedding registry gifts, wedding keepsakes, wedding experience gifts',
   openGraph: {
+    url: "https://myloveverse.com/gifts/wedding-gifts",
     title: 'Best Wedding Gifts (2026): 101 Thoughtful, Luxury & Meaningful Ideas For Newlyweds | LoveVerse',
     description:
       'Discover the best wedding gifts for newlyweds, couples, friends, and family. Explore personalized keepsakes, luxury wedding gifts, registry favorites, experience gifts, and meaningful ideas that celebrate a lifetime of love.',

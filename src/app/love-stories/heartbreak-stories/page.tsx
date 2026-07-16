@@ -1,13 +1,15 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
-import { heartbreakStories } from "../data/heartbreakStories";
+import { heartbreakStories } from "../data/heartbreakStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889969/pexels-israyosoy-30938085_xgowap.jpg";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: "Heartbreak Stories – Real Breakup Recovery Stories & Emotional Healing | LoveVerse",
+  title: optimizedTitle || "Heartbreak Stories – Real Breakup Recovery Stories & Emotional Healing | LoveVerse",
   description: "Read real heartbreak stories about breakup recovery, moving on after heartbreak, and emotional healing. Explore authentic breakup experiences, sad love stories, and the quiet strength found after love ends.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",

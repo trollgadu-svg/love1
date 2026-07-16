@@ -1,13 +1,15 @@
 ﻿import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
-import { collegeLoveStories } from "../data/collegeLoveStories";
+import { collegeLoveStories } from "../data/collegeLoveStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-vietfotos-21766326_eiyrsu.webp";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: "College Love Stories – Campus Romance, University Relationships & First Love | LoveVerse",
+  title: optimizedTitle || "College Love Stories | Campus Romance & First Love | LoveVerse",
   description: "Read emotional college love stories about campus romance, university relationships, first love experiences, and unforgettable student memories. Explore real college romance, young love stories, and the beauty of finding love during your academic years.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",

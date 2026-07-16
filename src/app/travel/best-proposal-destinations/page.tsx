@@ -1,6 +1,9 @@
+const pageUrl = "https://myloveverse.com/travel/best-proposal-destinations";
+
 ﻿import Link from "next/link";
 import Script from "next/script";
-import { SmartImage } from "@/components/ui/SmartImage";
+import { SmartImage } from "@/components/ui/SmartImage"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { Metadata } from "next";
 import {
   Heart, Sparkles, Gem, Plane, Ship, Wine, PartyPopper,
@@ -11,8 +14,9 @@ import {
 import InteractiveFilterSection from "./InteractiveFilterSection";
 import StoryBlocksCarousel from "@/components/travel/StoryBlocksCarousel";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Best Proposal Destinations In The World & India (2026) | LoveVerse",
+  title: optimizedTitle || "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
   description: "Discover the world's most romantic proposal destinations for couples. Expert guide to Maldives, Paris, Bali, Santorini, Switzerland and more — with budget tips, season guides and comparison tools.",
   keywords: [
     "best proposal destinations",
@@ -33,7 +37,7 @@ export const metadata: Metadata = {
     "maldives vs bali proposal",
     "paris vs santorini proposal",
   ],
-  alternates: { canonical: "https://myloveverse.com/travel/best-proposal-destinations" },
+  alternates: { canonical: pageUrl },
   openGraph: {
     title: "Best Proposal Destinations In The World & India (2026) | LoveVerse",
     description: "Explore the world's most romantic proposal destinations for couples. From Maldives to Kashmir — luxury escapes for every couple.",
@@ -83,23 +87,22 @@ const destinations = [
   { name: "Bali", score: "9.8/10", budget: "₹1,70,000 ($2,000) - ₹8,50,000+ ($10,000+)", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", alt: "Bali proposal destination for couples", href: "/travel/proposal-destinations/bali-proposal-guide" },
   { name: "Goa", score: "9.5/10", budget: "₹80,000 ($950) - ₹8,00,000 ($9,500)", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200", alt: "Goa proposal destination for couples", href: "/travel/proposal-destinations/goa-proposal-guide" },
   { name: "Manali", score: "9.8/10", budget: "₹1,00,000 ($1,185) - ₹10,00,000 ($11,850)", image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1200", alt: "Manali proposal destination for couples", href: "/travel/proposal-destinations/manali-proposal-guide" },
-  { name: "Switzerland", score: "9.9/10", budget: "₹4,25,000 ($5,000) - ₹17,00,000+ ($20,000+)", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", alt: "Switzerland proposal destination for couples", href: "/travel/proposal-destinations/switzerland-proposal-guide" },
-  { name: "Bora Bora", score: "9.9/10", budget: "₹6,80,000 ($8,000) - ₹34,00,000+ ($40,000+)", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200", alt: "Bora Bora proposal destination for couples", href: "/travel/proposal-destinations/bora-bora-proposal-guide" },
+  { name: "Dubai", score: "9.7/10", budget: "₹2,00,000 ($2,400) - ₹10,00,000 ($12,000+)", image: "https://images.unsplash.com/photo-1518684029980-cf91eb079b1f?q=80&w=1200", alt: "Dubai proposal destination for couples", href: "/travel/proposal-destinations/dubai-proposal-guide" },
   { name: "Kashmir", score: "9.6/10", budget: "₹1,50,000 ($1,775) - ₹8,00,000 ($9,500)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780984410/naweedey-XHG0uFAlEGM-unsplash_gc4dnt.jpg", alt: "Kashmir proposal destination for couples", href: "/travel/proposal-destinations/kashmir-proposal-guide" },
   { name: "Udaipur", score: "9.2/10", budget: "₹1,20,000 ($1,420) - ₹12,00,000 ($14,200)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg", alt: "Udaipur proposal destination for couples", href: "/travel/proposal-destinations/udaipur-proposal-guide" },
-  { name: "Andaman Islands", score: "9.4/10", budget: "₹1,20,000 ($1,420) - ₹8,00,000 ($9,500)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941518/nopparuj-lamaikul-5rRWneZHerU-unsplash_na1jbe.jpg", alt: "Andaman Islands proposal destination for couples", href: "/travel/proposal-destinations/andaman-proposal-guide" },
+  { name: "Ooty", score: "9.0/10", budget: "₹90,000 ($1,065) - ₹7,00,000 ($8,300)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781806707/vishal-anand-el-_M5_HPuI-unsplash_lysgm1.jpg", alt: "Ooty proposal destination for couples", href: "/travel/proposal-destinations/ooty-proposal-guide" },
   { name: "Munnar", score: "9.0/10", budget: "₹90,000 ($1,065) - ₹7,00,000 ($8,300)", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", alt: "Munnar proposal destination for couples", href: "/travel/proposal-destinations/munnar-proposal-guide" },
 ];
 
 const indiaDestinations = ["Goa", "Kashmir", "Udaipur", "Andaman Islands", "Munnar", "Manali"];
-const internationalDestinations = ["Maldives", "Paris", "Santorini", "Bali", "Switzerland", "Bora Bora"];
+const internationalDestinations = ["Maldives", "Paris", "Santorini", "Bali", "Dubai"];
 
 const detailedBreakdown = [
   { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives proposal destination", href: "/travel/proposal-destinations/maldives-proposal-guide", highlight: "Overwater villas and private deck proposal dinners.", description: "The Maldives offers the ultimate proposal setting with crystal lagoons, private butler service and sunset cruises.", bestFor: "Luxury beach proposals", season: "November - April" },
   { name: "Paris", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1200", alt: "Paris proposal destination", href: "/travel/proposal-destinations/paris-proposal-guide", highlight: "Eiffel Tower views, Seine river proposals and Michelin dining.", description: "Paris delivers timeless romance with chic hotels, candlelit dinners and iconic streets made for popping the question.", bestFor: "City romance proposals", season: "Spring & autumn" },
   { name: "Santorini", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", alt: "Santorini proposal destination", href: "/travel/proposal-destinations/santorini-proposal-guide", highlight: "Cliffside sunset proposals with caldera views.", description: "Santorini brings cinematic proposal moments with boutique hotels, private catamaran cruises and endless golden hour light.", bestFor: "Scenic sunset proposals", season: "Late spring & early autumn" },
   { name: "Bali", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", alt: "Bali proposal destination", href: "/travel/proposal-destinations/bali-proposal-guide", highlight: "Private pool villas, temple ceremonies and wellness retreats.", description: "Bali blends affordable luxury with spiritual rituals and private villas for couples who want a meaningful proposal setting.", bestFor: "Wellness & culture proposals", season: "April - October" },
-  { name: "Switzerland", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", alt: "Switzerland proposal destination", href: "/travel/proposal-destinations/switzerland-proposal-guide", highlight: "Alpine chalet proposals with lake and mountain views.", description: "Switzerland offers crisp mountain air, scenic rail journeys and elegant chalets perfect for an alpine proposal.", bestFor: "Alpine adventure proposals", season: "June - September / December - March" },
+  { name: "Dubai", image: "https://images.unsplash.com/photo-1518684029980-cf91eb079b1f?q=80&w=1200", alt: "Dubai proposal destination", href: "/travel/proposal-destinations/dubai-proposal-guide", highlight: "Luxury desert proposals and iconic skyline moments.", description: "Dubai offers ultra-modern luxury, desert adventures and sky-high proposal experiences for couples seeking glamour.", bestFor: "Luxury urban proposals", season: "November - March" },
   { name: "Goa", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200", alt: "Goa proposal destination", href: "/travel/proposal-destinations/goa-proposal-guide", highlight: "Sunset beach proposals and boutique coastal resorts.", description: "Goa mixes lively beach culture with quiet boutique resorts for couples seeking a relaxed, sun-soaked proposal experience.", bestFor: "Beachfront proposals", season: "November - February" },
   { name: "Kashmir", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780984410/naweedey-XHG0uFAlEGM-unsplash_gc4dnt.jpg", alt: "Kashmir proposal destination", href: "/travel/proposal-destinations/kashmir-proposal-guide", highlight: "Houseboat proposals and flower-scented garden evenings.", description: "Kashmir offers lakeside houseboats, saffron-scented evenings and dramatic mountain scenery for a truly unique proposal.", bestFor: "Houseboat romance proposals", season: "April - October" },
   { name: "Udaipur", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg", alt: "Udaipur proposal destination", href: "/travel/proposal-destinations/udaipur-proposal-guide", highlight: "Palace hotel proposals and sunset lake cruises.", description: "Udaipur delivers regal romance with palace stays, heritage dining and boat rides on shimmering lakes for a fairy-tale proposal.", bestFor: "Royal palace proposals", season: "October - February" },
@@ -107,11 +110,11 @@ const detailedBreakdown = [
 
 const monthSections = [
   { id: "july", title: "Best Proposal Destinations In July", subtitle: "Summer romance escapes for sun, sea and soft evenings.", highlights: ["Maldives overwater luxury", "Santorini sunsets with cooler evenings", "Bali beach and cultural rhythms"], summary: "July is one of the most exciting months for proposal planning, offering warm, clear destinations and exclusive romantic escapes." },
-  { id: "august", title: "Best Proposal Destinations In August", subtitle: "Top picks for late-summer luxury and sun-soaked romance.", highlights: ["Switzerland alpine beauty", "Bora Bora private lagoons", "Udaipur royal palaces"], summary: "August extends summer with luxury mountain air, island calm, and intimate cultural stops for a memorable proposal." },
+  { id: "august", title: "Best Proposal Destinations In August", subtitle: "Top picks for late-summer luxury and sun-soaked romance.", highlights: ["Dubai luxury escapes", "Alleppey houseboat retreats", "Udaipur royal palaces"], summary: "August extends summer with luxury urban air, backwater calm, and intimate cultural stops for a memorable proposal." },
   { id: "september", title: "Best Proposal Destinations In September", subtitle: "Quieter crowds, softer light, and romantic discovery.", highlights: ["Santorini's golden glow", "Paris autumn alleys", "Bali rice terrace privacy"], summary: "September is the proposal sweet spot: fewer tourists, gentler weather, and perfectly balanced destinations." },
-  { id: "october", title: "Best Proposal Destinations In October", subtitle: "Dreamy escapes for post-peak luxury and autumn romance.", highlights: ["Switzerland crisp elegance", "Maldives calm lagoons", "Paris cozy cafe culture"], summary: "October offers clear skies without the crowds — perfect for a proposal in comfort and style." },
+  { id: "october", title: "Best Proposal Destinations In October", subtitle: "Dreamy escapes for post-peak luxury and autumn romance.", highlights: ["Dubai crisp elegance", "Maldives calm lagoons", "Paris cozy cafe culture"], summary: "October offers clear skies without the crowds — perfect for a proposal in comfort and style." },
   { id: "november", title: "Best Proposal Destinations In November", subtitle: "Warm-weather luxury and destination variety.", highlights: ["Bali sunsets and spa rituals", "Maldives calm luxury", "India's gentle winter season"], summary: "November is excellent for warm-weather proposals with private resort time." },
-  { id: "december", title: "Best Proposal Destinations In December", subtitle: "Magic escapes for festive romance and winter proposal glow.", highlights: ["Switzerland snow-capped luxury", "Bora Bora overwater romance", "Paris holiday sparkle"], summary: "December transforms a proposal into a cinematic celebration." },
+  { id: "december", title: "Best Proposal Destinations In December", subtitle: "Magic escapes for festive romance and winter proposal glow.", highlights: ["Dubai desert luxury", "Ooty misty hills", "Paris holiday sparkle"], summary: "December transforms a proposal into a cinematic celebration." },
 ];
 
 const countrySections = [
@@ -120,7 +123,6 @@ const countrySections = [
   { id: "asia", title: "Best Proposal Destinations In Asia", subtitle: "Tropical temples, luxury beaches, and culture-rich escapes.", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", description: "Asia offers intimate beach proposals in Bali and dramatic clifftop proposals in Thailand." },
   { id: "maldives", title: "Best Proposal Destinations In Maldives", subtitle: "Overwater villas, crystal lagoons and private island luxury.", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200", description: "The Maldives is the world's top proposal destination for overwater villa romance." },
   { id: "greece", title: "Best Proposal Destinations In Greece", subtitle: "Whitewashed islands, dramatic sunsets, and Mediterranean magic.", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", description: "Greece is a proposal haven with iconic sunsets and cliffside suites." },
-  { id: "switzerland", title: "Best Proposal Destinations In Switzerland", subtitle: "Alpine chalets, lake views and luxury winter escapes.", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", description: "Switzerland offers breathtaking mountain proposals with elegant chalets and scenic rail journeys." },
 ];
 
 const comparisonPages = [
@@ -135,7 +137,7 @@ const featuredDestinations = [
   { name: "Paris", image: "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1200", href: "/travel/proposal-destinations/paris-proposal-guide", label: "Most Romantic" },
   { name: "Santorini", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", href: "/travel/proposal-destinations/santorini-proposal-guide", label: "Luxury Escape" },
   { name: "Bali", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", href: "/travel/proposal-destinations/bali-proposal-guide", label: "Best Value" },
-  { name: "Switzerland", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", href: "/travel/proposal-destinations/switzerland-proposal-guide", label: "Alpine Dream" },
+  { name: "Dubai", image: "https://images.unsplash.com/photo-1518684029980-cf91eb079b1f?q=80&w=1200", href: "/travel/proposal-destinations/dubai-proposal-guide", label: "Urban Luxury" },
 ];
 
 const userStories = [
@@ -153,11 +155,10 @@ const destinationTagMap: Record<string, string[]> = {
   Bali: ["Beach", "Adventure", "Asia", "Budget"],
   Goa: ["Beach", "India", "Budget", "Nightlife"],
   Manali: ["Adventure", "India", "Mountain", "Budget"],
-  Switzerland: ["Luxury", "Europe", "Mountain", "Winter"],
-  "Bora Bora": ["Beach", "Luxury", "International", "Island"],
+  Dubai: ["Luxury", "Urban", "Desert", "International"],
   Kashmir: ["Adventure", "India", "Mountain", "Nature"],
   Udaipur: ["Culture", "India", "Romance", "Luxury"],
-  "Andaman Islands": ["Beach", "India", "Island", "Secluded"],
+  Ooty: ["Nature", "India", "Hill", "Budget"],
   Munnar: ["Budget", "India", "Nature", "Hills"],
 };
 
@@ -191,7 +192,7 @@ const storyBlocks = [
   { id: "paris", label: "02", name: "Paris", headline: "City Romance For Stylish Couples", text: "Paris is the perfect proposal city for intimate museum days, Michelin meals and moonlit Seine walks.", highlights: ["Chic boutique hotels in Le Marais", "Gourmet dinners and wine bars", "Iconic streets and riverboat nights"], budget: "₹2,55,000 ($3,000) - ₹12,75,000+ ($15,000+)", months: "April - June / September - October", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1400", quote: "I proposed at the Louvre pyramid at golden hour. Paris gave us a memory we'll cherish forever.", quoteAuthor: "Arjun & Neha" },
   { id: "santorini", label: "03", name: "Santorini", headline: "Sunset Rituals On The Caldera", text: "Santorini blends dramatic cliffside views with boutique hotels and endless golden-hour moments.", highlights: ["Caldera-view suites and pools", "Private catamaran cruises", "Volcanic wine tasting"], budget: "₹2,98,000 ($3,500) - ₹15,30,000+ ($18,000+)", months: "May - June / September", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1400", quote: "Dropping to one knee as the sun set over the caldera was the most romantic moment of our lives.", quoteAuthor: "Ananya & Vikram" },
   { id: "switzerland", label: "04", name: "Switzerland", headline: "Alpine Romance In Luxury Chalets", text: "Switzerland is for couples who want crisp mountain air, stunning lakes and elegant chalet proposals.", highlights: ["Luxury mountain lodges", "Scenic rail journeys", "Spa and snow-side dinners"], budget: "₹4,25,000 ($5,000) - ₹17,00,000+ ($20,000+)", months: "June - September / December - March", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1400", quote: "Getting engaged overlooking Lake Lucerne was absolutely breathtaking.", quoteAuthor: "Nina & Kabir" },
-  { id: "bora-bora", label: "05", name: "Bora Bora", headline: "Lagoon Seclusion and Overwater Romance", text: "Bora Bora is the dream of private bungalows, quiet lagoons and personalised proposal experiences.", highlights: ["Overwater villas with private decks", "Lagoon snorkeling and private sails", "Intimate in-villa dining"], budget: "₹6,80,000 ($8,000) - ₹34,00,000+ ($40,000+)", months: "May - October", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400", quote: "Proposing in Bora Bora with the lagoon beneath our bungalow was pure magic.", quoteAuthor: "Sneha & Rohan" },
+  { id: "dubai", label: "05", name: "Dubai", headline: "Luxury Urban Proposals and Desert Magic", text: "Dubai offers the perfect blend of modern luxury, desert adventures and world-class hospitality for unforgettable proposals.", highlights: ["Luxury hotels and sky-high dining", "Desert safari adventures", "Iconic skyline and waterfront experiences"], budget: "₹2,00,000 ($2,400) - ₹10,00,000 ($12,000+)", months: "October - April", image: "https://images.unsplash.com/photo-1518684029980-cf91eb079b1f?q=80&w=1400", quote: "Proposing in Dubai with the desert and skyline all around us was absolutely magical.", quoteAuthor: "Priya & Rohan" },
   { id: "bali", label: "06", name: "Bali", headline: "Tropical Wellness and Cultural Discovery", text: "Bali blends affordable luxury with spiritual wellness, private villas and a lively arts scene.", highlights: ["Private pool villas", "Rice-terrace walks and temples", "Wellness rituals and spa days"], budget: "₹1,70,000 ($2,000) - ₹8,50,000+ ($10,000+)", months: "April - October", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg", quote: "Bali gave us the perfect mix of adventure and romance for our proposal trip.", quoteAuthor: "Meera & Arjun" },
   { id: "goa", label: "07", name: "Goa", headline: "Coastal Charm and Laidback Luxury", text: "Goa mixes lively beach culture with quiet boutique resorts for relaxed proposal vibes.", highlights: ["Beachfront resorts and shacks", "Portuguese history and cuisine", "Sunset cruises"], budget: "₹80,000 ($950) - ₹8,00,000 ($9,500)", months: "November - February", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1400", quote: "A private dinner on a Goa beach with fairy lights was the perfect setting for my proposal.", quoteAuthor: "Karan & Shreya" },
   { id: "kashmir", label: "08", name: "Kashmir", headline: "Valley Houseboats and Alpine Meadows", text: "Kashmir offers lakeside houseboats, saffron-scented evenings and dramatic mountain scenery.", highlights: ["Shikara rides on Dal Lake", "Meadow walks and mountain vistas", "Heritage stays with local cuisine"], budget: "₹1,50,000 ($1,775) - ₹8,00,000 ($9,500)", months: "April - October", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941369/isa-72GwiojCwoI-unsplash_mdfrjx.jpg", quote: "Proposing on a houseboat in Kashmir with the mountains in the background was unforgettable.", quoteAuthor: "Aditya & Pallavi" },

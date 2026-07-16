@@ -1,8 +1,10 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: '101 Romantic Surprise Box Ideas (2026): DIY, Luxury & Personalized Gift Boxes | LoveVerse',
+  title: optimizedTitle || "101 Romantic Surprise Boxes (2026) | DIY Ideas | LoveVerse",
   description:
     'Discover romantic surprise box ideas for girlfriends, boyfriends, wives, husbands, and long-distance relationships. Explore DIY gift boxes, luxury surprise boxes, memory boxes, anniversary packages, and personalized romantic gifts.',
   keywords:
@@ -103,7 +105,7 @@ const structuredData = {
     },
     {
       '@type': 'Article',
-      headline: '101 Romantic Surprise Box Ideas (2026): DIY, Luxury & Personalized Gift Boxes | LoveVerse',
+      headline: '101 Romantic Surprise Box Ideas for Couples (2026) | LoveVerse',
       description:
         'Discover romantic surprise box ideas for girlfriends, boyfriends, wives, husbands, and long-distance relationships. Explore DIY gift boxes, luxury surprise boxes, memory boxes, anniversary packages, and personalized romantic gifts.',
       image: ['https://myloveverse.com/og-image.jpg'],

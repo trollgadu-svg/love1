@@ -1,11 +1,13 @@
-import { SmartImage } from '@/components/ui/SmartImage';
+import { SmartImage } from '@/components/ui/SmartImage'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { Metadata } from 'next';
 import Link from 'next/link';
 
 const pageUrl = 'https://myloveverse.com/gifts/proposal-gifts';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Will You Marry Me? — The Ultimate Proposal Gift Collection | LoveVerse',
+  title: optimizedTitle || "Will You Marry Me? | Ultimate Proposal Gift Collection | LoveVerse",
   description:
     'Curated for extraordinary love stories. Discover luxury proposal gifts, destination experiences, personalized keepsakes, and unforgettable engagement moments at LoveVerse.',
   keywords:

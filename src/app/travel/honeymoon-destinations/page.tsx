@@ -2,18 +2,20 @@ import TravelCategoryPage from "@/components/travel/TravelCategoryPage";
 
 import {
   honeymoonDestinations,
-} from "@/data/travel/honeymoonDestinations";
+} from "@/data/travel/honeymoonDestinations"
+import { getSEOTitle } from '@/lib/seo-utils';
+
+const optimizedTitle = getSEOTitle(__filename);
 
 export const metadata = {
-  title:
-    "Dream Honeymoon Destinations | LoveVerse",
+  title: optimizedTitle || "Dream Honeymoon Destinations | Best Locations | LoveVerse",
 
   description:
     "Discover luxury honeymoon destinations, romantic escapes, beach resorts and unforgettable journeys for newlyweds.",
 
   openGraph: {
     title:
-      "Dream Honeymoon Destinations | LoveVerse",
+      "Dream Honeymoon Destinations for Couples (2026) | LoveVerse",
 
     description:
       "Explore the world's most romantic honeymoon destinations.",
@@ -31,7 +33,7 @@ export const metadata = {
     card: "summary_large_image",
 
     title:
-      "Dream Honeymoon Destinations | LoveVerse",
+      "Dream Honeymoon Destinations for Couples (2026) | LoveVerse",
 
     description:
       "Luxury honeymoon guides and romantic travel inspiration.",

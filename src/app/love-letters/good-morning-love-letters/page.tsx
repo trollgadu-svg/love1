@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "100+ Good Morning Love Letters – Sweet Morning Messages (2026) | LoveVerse",
+  title: optimizedTitle || "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
 
   description:
     "Discover 100+ good morning love letters, sweet morning messages, romantic good morning wishes, and heartfelt letter templates for your girlfriend, boyfriend, wife, or husband to brighten every morning.",

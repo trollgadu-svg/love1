@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { LoveStory, FAQItem } from "@/types/loveStories";
 
-import { realLoveStories } from "./data/realLoveStories";
+import { realLoveStories } from "./data/realLoveStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { heartbreakStories } from "./data/heartbreakStories";
 import { emotionalStories } from "./data/emotionalStories";
 import { romanticLoveStories } from "./data/romanticLoveStories";
@@ -37,10 +38,10 @@ import {
 /*  TYPED METADATA                                                     */
 /* ------------------------------------------------------------------ */
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
-  title:
-    "Emotional Love Stories: 50+ Heart Touching & Heartbreaking Love Stories (2026) | LoveVerse",
+  title: optimizedTitle || "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
   description:
     "Discover 50+ emotional love stories that will touch your heart. Read heartbreaking real love stories, sad love stories, touching romantic stories and deep soulmate connections. Experience love, loss, and healing through authentic narratives.",
   applicationName: "LoveVerse",

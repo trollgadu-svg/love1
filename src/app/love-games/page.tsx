@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import {
   ArrowRight,
   Heart,
@@ -25,8 +26,9 @@ import {
   Crown,
 } from "lucide-react";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Love Games for Couples (2026) - Free Online Romantic Games & Couple Quizzes",
+  title: optimizedTitle || "Love Games for Couples (2026) - Free Online Romantic Games & Quizzes | LoveVerse",
   description:
     "Play the best free online love games for couples. Try Love Calculator, Couple Quiz, Would You Rather Couples, Soulmate Calculator, Love Percentage Calculator and First Kiss Calculator. Discover compatibility, strengthen your bond and have fun together.",
   keywords: [
@@ -54,7 +56,7 @@ export const metadata: Metadata = {
     "free online games for couples",
   ],
   openGraph: {
-    title: "Love Games for Couples (2026) - Free Online Romantic Games & Couple Quizzes",
+    title: "Love Games for Couples | Free Romantic Quizzes & Tests",
     description:
       "Play the best free online love games for couples. Try Love Calculator, Couple Quiz, Would You Rather Couples, and more fun relationship games.",
     images: [{ url: "https://myloveverse.com/love-games", width: 1200, height: 630 }],

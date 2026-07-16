@@ -1,6 +1,9 @@
+const pageUrl = "https://myloveverse.com/love-letters";
+
 import Link from "next/link";
 import Image from "next/image";
-import { SmartImage } from "@/components/ui/SmartImage";
+import { SmartImage } from "@/components/ui/SmartImage"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { loveLetterCategories } from "@/data/loveLetters";
 import {
   Heart,
@@ -46,8 +49,10 @@ const isoDate = today.toISOString().split("T")[0];
 const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const updatedDate = `${months[today.getMonth()]} ${today.getDate()}, ${today.getFullYear()}`;
 
+const optimizedTitle = getSEOTitle(__filename);
+
 export const metadata = {
-  title: "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
+  title: optimizedTitle || "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
   description:
     "Discover the complete guide to love letters — from history and psychology to how-to guides, templates, examples, and expert tips. Explore 400+ romantic letters, heartfelt messages, love notes, and relationship letters for every occasion. Reviewed by relationship experts.",
   keywords: [
@@ -75,15 +80,14 @@ export const metadata = {
     "love letter guide",
     "LoveVerse",
   ],
-  alternates: {
-    canonical: "https://myloveverse.com/love-letters",
+  alternates: { canonical: pageUrl,
   },
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
+    title: "Love Letters Guide (2026) - Examples, Templates & Romantic Messages | LoveVerse",
     description:
       "Discover the complete guide to love letters — from history and psychology to how-to guides, templates, examples, and expert tips. 400+ romantic letters for every occasion. Reviewed by relationship experts.",
     url: "https://myloveverse.com/love-letters",

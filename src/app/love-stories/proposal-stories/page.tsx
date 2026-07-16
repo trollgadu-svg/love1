@@ -1,13 +1,15 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
-import { proposalStories } from "../data/proposalStories";
+import { proposalStories } from "../data/proposalStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889691/resized_pexels-10-star-321296-912473_xqispe.webp";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: "Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
+  title: optimizedTitle || "Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
   description: "Read emotional proposal stories, romantic engagement journeys, and unforgettable forever moments from real couples who found the courage to ask the question. Explore marriage proposal ideas, engagement experiences, and beautiful love promises.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",

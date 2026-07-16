@@ -1,0 +1,656 @@
+{
+  "summary": {
+    "totalTitles": 146,
+    "titlesImproved": 46,
+    "improvementRate": "31.5",
+    "totalCTRPotential": "26.4",
+    "averageCTRBoostPerTitle": "26.4%"
+  },
+  "changes": [
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "original": "${config.categoryName} Messages - Page ${currentPage} | LoveVerse",
+      "optimized": "Romantic Messages - Page ${currentPage} | LoveVerse",
+      "originalLength": 65,
+      "optimizedLength": 51,
+      "issues": {
+        "variables": true,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 35
+    },
+    {
+      "file": "src\\app\\love-letters\\anniversary-love-letters\\page.tsx",
+      "original": "100+ Anniversary Love Letters – Romantic Anniversary Messages (2026) | LoveVerse",
+      "optimized": "100+ Anniversary Love Letters – Anniversary Messages (2026) | LoveVerse",
+      "originalLength": 80,
+      "optimizedLength": 71,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\good-night-love-letters\\page.tsx",
+      "original": "100+ Good Night Love Letters – Romantic Bedtime Messages (2026) | LoveVerse",
+      "optimized": "100+ Good Night Love Letters – Bedtime Messages (2026) | LoveVerse",
+      "originalLength": 75,
+      "optimizedLength": 66,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\long-distance-love-letters\\page.tsx",
+      "original": "100+ Long Distance Love Letters – Emotional Messages for Couples (2026) | LoveVerse",
+      "optimized": "100+ Long Distance Love Letters – Emotional Messages (2026) | LoveVerse",
+      "originalLength": 83,
+      "optimizedLength": 71,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-boyfriend\\page.tsx",
+      "original": "100+ Love Letters for Boyfriend – Romantic Examples & Templates (2026) | LoveVerse",
+      "optimized": "100+ Love Letters for Boyfriend – (2026) | LoveVerse",
+      "originalLength": 82,
+      "optimizedLength": 52,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-girlfriend\\page.tsx",
+      "original": "100+ Love Letters for Girlfriend – Romantic Examples & Templates (2026) | LoveVerse",
+      "optimized": "100+ Love Letters for Girlfriend – (2026) | LoveVerse",
+      "originalLength": 83,
+      "optimizedLength": 53,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\missing-you-love-letters\\page.tsx",
+      "original": "100+ Missing You Love Letters – Emotional Messages for Someone You Miss (2026) | LoveVerse",
+      "optimized": "100+ Missing You Love Letters – (2026) | LoveVerse",
+      "originalLength": 90,
+      "optimizedLength": 50,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\valentines-love-letters\\page.tsx",
+      "original": "100+ Valentine's Love Letters – Romantic Valentine Messages (2026) | LoveVerse",
+      "optimized": "100+ Valentine's Love Letters – Valentine Messages (2026) | LoveVerse",
+      "originalLength": 78,
+      "optimizedLength": 69,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "original": "150+ Romantic Date Ideas For Couples (2026) | Luxury & Anniversary Date Ideas",
+      "optimized": "150+ Romantic Date Ideas For Couples (2026) | Luxury & Anniversary Date Ideas | LoveVerse",
+      "originalLength": 77,
+      "optimizedLength": 89,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\date-ideas\\paris\\page.tsx",
+      "original": "25 Most Romantic Date Ideas In Paris For Couples (2026)",
+      "optimized": "25 Most Romantic Date Ideas In Paris For Couples (2026) | LoveVerse",
+      "originalLength": 55,
+      "optimizedLength": 67,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 35
+    },
+    {
+      "file": "src\\app\\gifts\\under-500\\page.tsx",
+      "original": "35 Best Romantic Gifts Under ₹500 ($6) That Feel Luxury & Thoughtful (2026 Guide)",
+      "optimized": "35 Best Romantic Gifts Under ₹500 ($6) That Feel Luxury & Thoughtful (2026 Guide) | LoveVerse",
+      "originalLength": 81,
+      "optimizedLength": 93,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "original": "35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]",
+      "optimized": "35 Romantic Gifts Under ₹2,000 ($24) [2026] | LoveVerse",
+      "originalLength": 70,
+      "optimizedLength": 55,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 45
+    },
+    {
+      "file": "src\\app\\gifts\\under-5000\\page.tsx",
+      "original": "35+ Premium Romantic Gifts Under ₹5,000 ($60) for Girlfriend & Boyfriend [2026]",
+      "optimized": "35+ Premium Romantic Gifts Under ₹5,000 ($60) [2026] | LoveVerse",
+      "originalLength": 79,
+      "optimizedLength": 64,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\gifts\\under-10000\\page.tsx",
+      "original": "35+ Ultimate Luxury Gifts Under ₹10,000 ($120) for Girlfriend & Boyfriend [2026]",
+      "optimized": "35+ Ultimate Luxury Gifts Under ₹10,000 ($120) [2026] | LoveVerse",
+      "originalLength": 80,
+      "optimizedLength": 65,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\love-letters\\birthday-love-letters\\page.tsx",
+      "original": "75+ Birthday Love Letters – Romantic Birthday Wishes & Messages (2026) | LoveVerse",
+      "optimized": "75+ Birthday Love Letters – Birthday Wishes & Messages (2026) | LoveVerse",
+      "originalLength": 82,
+      "optimizedLength": 73,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-husband\\page.tsx",
+      "original": "75+ Love Letters for Husband – Heartfelt Romantic Letters (2026) | LoveVerse",
+      "optimized": "75+ Love Letters for Husband – (2026) | LoveVerse",
+      "originalLength": 76,
+      "optimizedLength": 49,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-wife\\page.tsx",
+      "original": "75+ Love Letters for Wife – Deep Romantic Messages (2026) | LoveVerse",
+      "optimized": "75+ Love Letters for Wife – (2026) | LoveVerse",
+      "originalLength": 69,
+      "optimizedLength": 46,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\gifts\\birthday-gifts\\page.tsx",
+      "original": "Best Birthday Gifts (2026): Romantic & Meaningful Ideas For Her & Him | LoveVerse",
+      "optimized": "Best Birthday Gifts (2026): Romantic & Meaningful Ideas | LoveVerse",
+      "originalLength": 81,
+      "optimizedLength": 67,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "original": "Company | LoveVerse",
+      "optimized": "About LoveVerse – Premium Romantic Experiences & Love Stories",
+      "originalLength": 19,
+      "optimizedLength": 61,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\page.tsx",
+      "original": "Compatibility Tests for Couples — Free Relationship & Love Compatibility Quizzes | LoveVerse",
+      "optimized": "Compatibility Tests — Free Relationship & Love Compatibility Quizzes | LoveVerse",
+      "originalLength": 92,
+      "optimizedLength": 80,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "original": "Couple Adventures | LoveVerse",
+      "optimized": "Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 29,
+      "optimizedLength": 45,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\couple-adventures\\couple-dice\\page.tsx",
+      "original": "Couple Dice | Couple Adventures | LoveVerse",
+      "optimized": "Couple Dice | Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 43,
+      "optimizedLength": 59,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\couple-adventures\\daily-challenge\\page.tsx",
+      "original": "Daily Love Challenge | Couple Adventures | LoveVerse",
+      "optimized": "Daily Love Challenge | Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 52,
+      "optimizedLength": 68,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\couple-adventures\\date-roulette\\page.tsx",
+      "original": "Date Roulette | Couple Adventures | LoveVerse",
+      "optimized": "Date Roulette | Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 45,
+      "optimizedLength": 61,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "original": "Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)",
+      "optimized": "Deep Would You Rather Questions (50+ Thought-Provoking Questions) | LoveVerse",
+      "originalLength": 83,
+      "optimizedLength": 77,
+      "issues": {
+        "variables": true,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 60
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\layout.tsx",
+      "original": "Free Compatibility Tests for Couples — Love, Relationship & Soulmate Quizzes | LoveVerse",
+      "optimized": "Free Compatibility Tests — Love, Relationship & Soulmate Quizzes | LoveVerse",
+      "originalLength": 88,
+      "optimizedLength": 76,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+      "original": "Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)",
+      "optimized": "Funny Would You Rather Questions (50+ Hilarious Questions) | LoveVerse",
+      "originalLength": 76,
+      "optimizedLength": 70,
+      "issues": {
+        "variables": true,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 60
+    },
+    {
+      "file": "src\\app\\couple-adventures\\future-together\\page.tsx",
+      "original": "Future Together | Couple Adventures | LoveVerse",
+      "optimized": "Future Together | Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 47,
+      "optimizedLength": 63,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\love-tools\\green-flag-test\\layout.tsx",
+      "original": "Green Flag Test | LoveVerse",
+      "optimized": "Free Green Flag Test – Identify Healthy Relationships | LoveVerse",
+      "originalLength": 27,
+      "optimizedLength": 65,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+      "original": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)",
+      "optimized": "Long Distance Would You Rather Questions (50+ Fun Questions for LDR Couples) | LoveVerse",
+      "originalLength": 82,
+      "optimizedLength": 88,
+      "issues": {
+        "variables": true,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 60
+    },
+    {
+      "file": "src\\app\\love-games\\page.tsx",
+      "original": "Love Games for Couples (2026) - Free Online Romantic Games & Couple Quizzes",
+      "optimized": "Love Games (2026) - Free Online Romantic Games & Couple Quizzes | LoveVerse",
+      "originalLength": 75,
+      "optimizedLength": 75,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\quizzes\\page.tsx",
+      "original": "Love Quizzes for Couples - Free Relationship Quizzes Online 2026 | LoveVerse",
+      "optimized": "Love Quizzes - Free Relationship Quizzes Online 2026 | LoveVerse",
+      "originalLength": 76,
+      "optimizedLength": 64,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 10
+    },
+    {
+      "file": "src\\app\\love-tools\\page.tsx",
+      "original": "Love Tools 2026 - Free Relationship Tests, Quizzes & Compatibility Calculators",
+      "optimized": "Love Tools 2026 - Free Relationship Tests, Quizzes & Compatibility Calculators | LoveVerse",
+      "originalLength": 78,
+      "optimizedLength": 90,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\couple-adventures\\lucky-wheel\\page.tsx",
+      "original": "Lucky Wheel | Couple Adventures | LoveVerse",
+      "optimized": "Lucky Wheel | Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 43,
+      "optimizedLength": 59,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+      "original": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas For Every Relationship | myloveverse.com",
+      "optimized": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas | LoveVerse",
+      "originalLength": 93,
+      "optimizedLength": 64,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 30
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+      "original": "Married Would You Rather Questions (${count}+ Fun Questions for Married Couples)",
+      "optimized": "Married Would You Rather Questions (50+ Fun Questions for Married Couples) | LoveVerse",
+      "originalLength": 80,
+      "optimizedLength": 86,
+      "issues": {
+        "variables": true,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 60
+    },
+    {
+      "file": "src\\app\\couple-adventures\\memory-quest\\page.tsx",
+      "original": "Memory Quest | Couple Adventures | LoveVerse",
+      "optimized": "Memory Quest | Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 44,
+      "optimizedLength": 60,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\couple-adventures\\midnight-questions\\page.tsx",
+      "original": "Midnight Questions | Couple Adventures | LoveVerse",
+      "optimized": "Midnight Questions | Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 50,
+      "optimizedLength": 66,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "original": "Relationship Advice Hub",
+      "optimized": "Free Relationship Advice & Expert Guides | LoveVerse",
+      "originalLength": 23,
+      "optimizedLength": 52,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 35
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+      "original": "Romantic Would You Rather Questions for Couples (${count}+ Sweet Questions)",
+      "optimized": "Romantic Would You Rather Questions (50+ Sweet Questions) | LoveVerse",
+      "originalLength": 75,
+      "optimizedLength": 69,
+      "issues": {
+        "variables": true,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 60
+    },
+    {
+      "file": "src\\app\\couple-adventures\\secret-mission\\page.tsx",
+      "original": "Secret Mission | Couple Adventures | LoveVerse",
+      "optimized": "Secret Mission | Couple Adventures – 10+ Fun Games & LoveVerse",
+      "originalLength": 46,
+      "optimizedLength": 62,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\sitemap\\page.tsx",
+      "original": "Sitemap | LoveVerse",
+      "optimized": "Sitemap – All Pages & Resources | LoveVerse",
+      "originalLength": 19,
+      "optimizedLength": 43,
+      "issues": {
+        "variables": false,
+        "missingBrand": false,
+        "weakCTR": true,
+        "tooLong": false
+      },
+      "estimatedCTRBoost": 20
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+      "original": "Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)",
+      "optimized": "Spicy Would You Rather Questions (50+ Exciting Questions) | LoveVerse",
+      "originalLength": 75,
+      "optimizedLength": 69,
+      "issues": {
+        "variables": true,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 60
+    },
+    {
+      "file": "src\\app\\love-letters\\page.tsx",
+      "original": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
+      "optimized": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages | LoveVerse",
+      "originalLength": 90,
+      "optimizedLength": 102,
+      "issues": {
+        "variables": false,
+        "missingBrand": true,
+        "weakCTR": false,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 25
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples\\page.tsx",
+      "original": "Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)",
+      "optimized": "Would You Rather Questions (50+ Romantic, Fun & Deep Questions) | LoveVerse",
+      "originalLength": 81,
+      "optimizedLength": 75,
+      "issues": {
+        "variables": true,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 60
+    },
+    {
+      "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+      "original": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)",
+      "optimized": "Would You Rather Questions for New Couples (50+ Fun & Getting-to-Know-You Questions) | LoveVerse",
+      "originalLength": 90,
+      "optimizedLength": 96,
+      "issues": {
+        "variables": true,
+        "missingBrand": true,
+        "weakCTR": true,
+        "tooLong": true
+      },
+      "estimatedCTRBoost": 60
+    }
+  ],
+  "timestamp": "2026-07-16T16:15:48.105Z"
+}

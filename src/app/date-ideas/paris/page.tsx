@@ -1,9 +1,11 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
-  title: "25 Most Romantic Date Ideas In Paris For Couples (2026)",
+  title: optimizedTitle || "25 Best Romantic Date Ideas In Paris (2026) | LoveVerse",
   description:
     "The city of love offers unforgettable date experiences, from Seine cruises to Eiffel Tower sunsets and candlelit dinners. Discover 25 curated romantic date ideas in Paris for couples.",
   keywords: [

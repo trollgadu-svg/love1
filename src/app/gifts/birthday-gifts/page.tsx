@@ -1,10 +1,12 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
 import { ArrowRight, Gift, Heart, Sparkles } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Best Birthday Gifts (2026): Romantic & Meaningful Ideas For Her & Him | LoveVerse',
+  title: optimizedTitle || "Best Birthday Gifts (2026) | Romantic Ideas | LoveVerse",
   description: 'Discover the best birthday gifts for girlfriend, boyfriend, wife, and husband. From luxury experiences to personalized keepsakes and surprise ideas curated by LoveVerse.',
   keywords: [
     "birthday gifts",

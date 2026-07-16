@@ -40,7 +40,7 @@ export async function generateMetadata({
     return {};
   }
 
-  const url = `https://myloveverse.com/honeymoon/${destination.slug}`;
+  const url = `https://myloveverse.com/travel/honeymoon-destinations/${destination.slug}`;
 
   return {
     title: destination.seoTitle,
@@ -130,7 +130,7 @@ const schema = {
   name: destination.title,
   description: destination.seoDescription,
   image: destination.image,
-  url: `https://myloveverse.com/honeymoon/${destination.slug}`,
+  url: `https://myloveverse.com/travel/honeymoon-destinations/${destination.slug}`,
   author: {
     "@type": "Organization",
     name: "LoveVerse",
@@ -167,13 +167,13 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 2,
       name: "Honeymoon Guides",
-      item: "https://myloveverse.com/honeymoon",
+      item: "https://myloveverse.com/travel/honeymoon-destinations",
     },
     {
       "@type": "ListItem",
       position: 3,
       name: destination.title,
-      item: `https://myloveverse.com/honeymoon/${destination.slug}`,
+      item: `https://myloveverse.com/travel/honeymoon-destinations/${destination.slug}`,
     },
   ],
 };

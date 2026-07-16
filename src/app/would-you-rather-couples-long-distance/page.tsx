@@ -1,4 +1,5 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -18,6 +19,7 @@ const questions = getQuestionsByCategory("Long Distance");
 const count = questions.length;
 const content = categoryContent["would-you-rather-couples-long-distance"];
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = createSEOMetadata({
   title: `Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)`,
   description: `Stay connected with ${count}+ long distance would you rather questions for couples. Fun, romantic, and meaningful questions designed to keep the spark alive across the miles.`,
@@ -41,7 +43,7 @@ export default function LDPage() {
       <JsonLd data={faqPageSchema(content.faq)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Would You Rather", url: "/would-you-rather-couples" }, { name: "Long Distance Would You Rather", url: "/would-you-rather-couples-long-distance" }])} />
       <JsonLd data={gameSchema({ name: "Long Distance Would You Rather for Couples", description: `${count}+ questions designed for long distance couples to stay connected.`, url: "/would-you-rather-couples-long-distance", genre: "Social Game" })} />
-      <JsonLd data={articleSchema({ title: "Long Distance Would You Rather Questions for Couples", description: `${count}+ fun and romantic questions for LDR couples to stay connected across the miles.`, url: "/would-you-rather-couples-long-distance", image: "/og/would-you-rather-long-distance.jpg" })} />
+      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Long Distance Would You Rather Fun Questions | LoveVerse", description: `${count}+ fun and romantic questions for LDR couples to stay connected across the miles.`, url: "/would-you-rather-couples-long-distance", image: "/og/would-you-rather-long-distance.jpg" })} />
       <JsonLd data={itemListSchema({ name: "Long Distance Would You Rather Questions", description: `${count} questions for long distance couples`, url: "/would-you-rather-couples-long-distance", numberOfItems: count })} />
       <FloatingCategoryPills />
       <CategoryHero emoji={content.emoji} title={content.title} subtitle={content.subtitle} questionCount={count} features={content.features} />

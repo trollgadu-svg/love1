@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "75+ Love Letters for Husband – Heartfelt Romantic Letters (2026) | LoveVerse",
+  title: optimizedTitle || "75+ Best Love Letters for Husband – Heartfelt (2026) | LoveVerse",
 
   description:
     "Discover 75+ heartfelt love letters for your husband, romantic letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, gratitude, and deepest feelings.",

@@ -1,15 +1,18 @@
+const pageUrl = "https://myloveverse.com/quotes";
+
 // src/app/quotes/page.tsx
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';;
 
 import Navbar from "@/components/layout/Navbar";;
 import Script from "next/script";
 
 const quoteCategories = [
   {
-    title: "Proposal Quotes",
+    title: "5000+ Romantic Love Quotes, Captions & Emotional Messages | LoveVerse",
     description:
       "Romantic proposal words, forever promises and magical love confessions.",
     href: "/quotes/love-proposal-quotes",
@@ -245,9 +248,9 @@ const quoteCategories = [
 import { Metadata } from "next";
 import SectionDivider from "@/components/common/SectionDivider";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title:
-    "5000+ Romantic Love Quotes, Captions & Emotional Messages | LoveVerse",
+  title: optimizedTitle || "Romantic Love Quotes | 5000+ Heartfelt Captions",
 
   description:
     "Explore romantic love quotes, anniversary wishes, proposal quotes, heartbreak messages, cute relationship captions, soulmate sayings, emotional love words and unforgettable romantic feelings on LoveVerse.",
@@ -288,14 +291,12 @@ export const metadata: Metadata = {
     "anniversary captions for instagram",
   ],
 
-  alternates: {
-    canonical:
-      "https://myloveverse.com/quotes",
+  alternates: { canonical: pageUrl,
   },
 
   openGraph: {
     title:
-      "5000+ Romantic Love Quotes & Emotional Messages | LoveVerse",
+      "Romantic Love Quotes | 5000+ Heartfelt Captions",
 
     description:
       "Discover proposal quotes, anniversary wishes, heartbreak feelings, cute relationship captions and unforgettable romantic emotions.",
@@ -327,7 +328,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
 
     title:
-      "5000+ Romantic Love Quotes | LoveVerse",
+      "Romantic Love Quotes | 5000+ Heartfelt Captions",
 
     description:
       "Explore emotional love quotes, romantic captions, proposal sayings and unforgettable relationship messages.",

@@ -1,4 +1,5 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -18,6 +19,7 @@ const questions = getQuestionsByCategory("Deep");
 const count = questions.length;
 const content = categoryContent["would-you-rather-couples-deep"];
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = createSEOMetadata({
   title: `Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)`,
   description: `Connect on a deeper level with ${count}+ deep would you rather questions for couples. Thought-provoking, introspective questions designed to strengthen emotional intimacy and understanding.`,
@@ -41,7 +43,7 @@ export default function DeepPage() {
       <JsonLd data={faqPageSchema(content.faq)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Would You Rather", url: "/would-you-rather-couples" }, { name: "Deep Would You Rather", url: "/would-you-rather-couples-deep" }])} />
       <JsonLd data={gameSchema({ name: "Deep Would You Rather for Couples", description: `${count}+ deep thought-provoking questions for couples.`, url: "/would-you-rather-couples-deep", genre: "Conversation Game" })} />
-      <JsonLd data={articleSchema({ title: "Deep Would You Rather Questions for Couples", description: `${count}+ deep questions designed to bring couples closer through meaningful conversation.`, url: "/would-you-rather-couples-deep", image: "/og/would-you-rather-deep.jpg" })} />
+      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Deep Would You Rather Questions for Couples | LoveVerse", description: `${count}+ deep questions designed to bring couples closer through meaningful conversation.`, url: "/would-you-rather-couples-deep", image: "/og/would-you-rather-deep.jpg" })} />
       <JsonLd data={itemListSchema({ name: "Deep Would You Rather Questions", description: `${count} deep thought-provoking questions for couples`, url: "/would-you-rather-couples-deep", numberOfItems: count })} />
       <FloatingCategoryPills />
       <CategoryHero emoji={content.emoji} title={content.title} subtitle={content.subtitle} questionCount={count} features={content.features} />

@@ -1,13 +1,15 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
-import { soulmateStories } from "../data/soulmateStories";
+import { soulmateStories } from "../data/soulmateStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889696/resized_pexels-asadphoto-1024981_tyw38o.webp";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+  title: optimizedTitle || "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
   description: "Read emotional soulmate stories about destiny, twin flame connections, forever love, and the unforgettable moment two souls recognize each other across time. Explore destined love, soulmate connections, and the beauty of finding your person.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",

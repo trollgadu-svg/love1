@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { proposalIdeas } from "@/data/proposalIdeas";
+import { proposalIdeas } from "@/data/proposalIdeas"
+import { getSEOTitle } from '@/lib/seo-utils';
 import { memo } from "react";
 
 // ─── Static Data ────────────────────────────────────────────────────────────
@@ -10,9 +11,11 @@ const PAGE_URL = `${SITE_URL}/authors/loveverse-editorial-team`;
 const LOGO_URL = `${SITE_URL}/logo.png`;
 const SITE_NAME = "LoveVerse";
 
+const optimizedTitle = getSEOTitle(__filename);
+
 const expertise = [
   {
-    title: "Proposal Planning",
+    title: optimizedTitle || "LoveVerse Editorial Team | Relationship & Wedding Experts | LoveVerse",
     desc: "200+ detailed proposal guides covering every style, budget, and destination.",
   },
   {
@@ -147,7 +150,7 @@ const internalLinks = [
   { href: "/love-stories", label: "Love Stories" },
   { href: "/relationship-advice", label: "Relationship Advice" },
   { href: "/love-games/love-calculator", label: "Love Calculator" },
-  { href: "/quotes/quotes/quotes/marriage-quotes", label: "Marriage Quotes" },
+  { href: "/quotes/marriage-quotes", label: "Marriage Quotes" },
   { href: "/date-ideas", label: "Date Ideas" },
   { href: "/contact", label: "Contact" },
   { href: "/about", label: "About" },
@@ -158,7 +161,7 @@ const internalLinks = [
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title:
-    "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists",
+    optimizedTitle || "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists",
   description:
     "Meet the LoveVerse Editorial Team — relationship experts, wedding planners, and proposal specialists dedicated to helping you create the perfect engagement moment with expert-backed, independently researched guides.",
   applicationName: SITE_NAME,

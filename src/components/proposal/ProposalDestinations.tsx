@@ -17,7 +17,7 @@ const categoryDestinations: Record<string, Destination[]> = {
     { name: "Maldives", slug: "maldives-honeymoon-guide", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg", description: "Private beaches, luxury resorts, sunset villas and ocean views." },
     { name: "Bali", slug: "bali-for-couples", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg", description: "Clifftop proposals and romantic sunset dinners." },
     { name: "Santorini", slug: "santorini-romance-guide", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781076409/pexels-diego-f-parra-33199-15532995_viqiq8.jpg", description: "Whitewashed cliffs, caldera views and golden hour magic." },
-    { name: "Goa", slug: "goa-romance-guide", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941518/nopparuj-lamaikul-5rRWneZHerU-unsplash_na1jbe.jpg", description: "Secluded coves, coastal luxury and tropical charm." },
+    { name: "Mauritius", slug: "mauritius-romance-guide", image: "https://images.unsplash.com/photo-1546026423-cc4642628d2b?q=80&w=800", description: "Crystal lagoons, overwater suites and island bliss." },
     { name: "Mauritius", slug: "mauritius-romance-guide", image: "https://images.unsplash.com/photo-1546026423-cc4642628d2b?q=80&w=800", description: "Crystal lagoons, overwater suites and island bliss." },
     { name: "Andaman Islands", slug: "andaman-islands-for-couples", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800", description: "White sand shores, coral reefs and secluded escapes." },
   ],

@@ -1,7 +1,10 @@
 import Link from "next/link";
-import { SmartImage } from "@/components/ui/SmartImage";
+import { SmartImage } from "@/components/ui/SmartImage"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
+const pageUrl = "https://myloveverse.com/compare/maldives-vs-bali";
+
 import {
   Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
   Gem, ArrowRight, Mountain, Building2, Sailboat,
@@ -9,8 +12,9 @@ import {
   CheckCircle, Star, Award, TrendingUp
 } from "lucide-react";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Maldives vs Bali: Best Honeymoon Destination Comparison 2026 | LoveVerse",
+  title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
   description: "Detailed Maldives vs Bali comparison for honeymoon 2026 — compare cost, romance, weather, luxury resorts, food scene, and choose the perfect tropical escape for your love story.",
   keywords: [
     "Maldives vs Bali",
@@ -26,7 +30,7 @@ export const metadata: Metadata = {
     "best island honeymoon guide",
     "LoveVerse",
   ],
-  alternates: { canonical: "https://myloveverse.com/compare/maldives-vs-bali" },
+  alternates: { canonical: pageUrl },
   openGraph: {
     title: "Maldives vs Bali: Best Honeymoon Destination Comparison 2026",
     description: "Compare Maldives and Bali honeymoons — cost, romance, weather, luxury resorts, food scene and choose the perfect tropical escape.",
@@ -128,8 +132,8 @@ const footerHubLinks = [
     { title: "Romantic Destinations", href: "/travel/romantic-destinations" },
     { title: "Honeymoon Destinations", href: "/travel/honeymoon-destinations" },
     { title: "Proposal Destinations", href: "/travel/proposal-destinations" },
-    { title: "Bali Guide", href: "/travel/bali-romantic-guide" },
-    { title: "Maldives Guide", href: "/travel/maldives-honeymoon-guide" },
+    { title: "Bali Guide", href: "/travel/romantic-destinations/bali-for-couples" },
+    { title: "Maldives Guide", href: "/travel/romantic-destinations/maldives-honeymoon-guide" },
   ]},
   { category: "Comparisons", links: [
     { title: "Paris vs Santorini", href: "/compare/paris-vs-santorini" },

@@ -1,11 +1,13 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, ArrowRight, Star, Award, TrendingUp, Calendar, Search, Quote } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: '35+ Premium Romantic Gifts Under ₹5,000 ($60) for Girlfriend & Boyfriend [2026]',
+  title: optimizedTitle || "Best Premium Gifts Under ₹5,000 (2026) | LoveVerse",
   description: 'Discover premium romantic gifts under ₹5,000 ($60) featuring luxury jewelry, exclusive experiences, and bespoke gifts for couples. Curated by LoveVerse editors.',
   keywords: 'romantic gifts under 5000, luxury gifts under 5000, premium gift ideas',
   alternates: {

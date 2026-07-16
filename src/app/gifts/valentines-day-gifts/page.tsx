@@ -1,4 +1,5 @@
 ﻿import { Metadata } from 'next';
+import { getSEOTitle } from '@/lib/seo-utils';
 import Link from 'next/link';
 import {
   Heart,
@@ -27,8 +28,10 @@ import {
   Wrench,
 } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
+
 export const metadata: Metadata = {
-  title: "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas | LoveVerse",
+  title: optimizedTitle || "101 Best Valentine's Day Gifts for Couples (2026) | LoveVerse",
   description:
     'Discover the best Valentine\'s Day gifts for girlfriends, boyfriends, wives, husbands, and long-term partners. Explore luxury gifts, personalized keepsakes, romantic experiences, DIY ideas, and unforgettable Valentine\'s surprises.',
   keywords:
@@ -38,7 +41,7 @@ export const metadata: Metadata = {
     canonical: 'https://myloveverse.com/gifts/valentines-day-gifts',
   },
   openGraph: {
-    title: "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas | LoveVerse",
+    title: "101 Best Valentine's Day Gifts for Couples (2026) | LoveVerse",
     description:
       'Discover the best Valentine\'s Day gifts for girlfriends, boyfriends, wives, husbands, and long-term partners. Explore luxury gifts, personalized keepsakes, romantic experiences, DIY ideas, and unforgettable Valentine\'s surprises.',
     type: 'article',

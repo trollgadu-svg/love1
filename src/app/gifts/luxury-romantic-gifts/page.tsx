@@ -1,4 +1,5 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import {
@@ -8,8 +9,9 @@ import {
   Sparkles,
 } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Luxury Romantic Gifts (2026): 101 Premium Gift Ideas For Every Relationship | myloveverse.com',
+  title: optimizedTitle || "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
   description: 'Discover luxury romantic gifts for girlfriends, boyfriends, wives, husbands, anniversaries, proposals, and special occasions. Explore premium jewelry, luxury travel experiences, designer gifts, and unforgettable romantic surprises.',
   keywords: 'luxury romantic gifts, premium gift ideas, luxury gifts for wife, luxury gifts for husband, luxury anniversary gifts, luxury proposal gifts',
   alternates: {

@@ -3,8 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "Free Green Flag Test | Discover Healthy Relationship Signs | LoveVerse",
+  title: "Green Flag Test | LoveVerse",
 
   description:
     "Take our free Green Flag Test to discover healthy relationship signs in just 3–5 minutes. Get instant insights into trust, communication, emotional safety, respect, and long-term relationship compatibility.",

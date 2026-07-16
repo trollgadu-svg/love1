@@ -154,14 +154,54 @@ const nextConfig: NextConfig = {
       { source: '/love-quotes', destination: '/quotes/romantic-love-quotes', permanent: true },
       { source: '/proposal-quotes', destination: '/quotes/love-proposal-quotes', permanent: true },
       { source: '/proposal-letters', destination: '/love-letters/proposal-love-letters', permanent: true },
+      { source: '/soulmate-connection', destination: '/love-tools/soulmate-calculator', permanent: true },
+      { source: '/marriage-quotes', destination: '/quotes/marriage-quotes', permanent: true },
+      
+      // Legacy honeymoon paths
+      { source: '/honeymoon/:slug', destination: '/travel/honeymoon-destinations/:slug', permanent: true },
+      { source: '/honeymoon', destination: '/travel/honeymoon-destinations', permanent: true },
+      
+      // Old travel route formats
+      { source: '/travel/maldives-honeymoon-guide', destination: '/travel/honeymoon-destinations/maldives-honeymoon-guide', permanent: true },
+      { source: '/travel/santorini-romantic-guide', destination: '/travel/romantic-destinations/santorini-romance-guide', permanent: true },
+      { source: '/travel/bali-romantic-guide', destination: '/travel/romantic-destinations/bali-for-couples', permanent: true },
+      { source: '/travel/paris-for-couples', destination: '/travel/romantic-destinations/paris-for-couples', permanent: true },
+      
+      // Stale romantic-destination guides
       { source: '/travel/romantic-destinations/goa-romance-guide', destination: '/travel/romantic-destinations', permanent: true },
       { source: '/travel/romantic-destinations/mumbai-romance-guide', destination: '/travel/romantic-destinations', permanent: true },
       { source: '/travel/romantic-destinations/bangalore-romance-guide', destination: '/travel/romantic-destinations', permanent: true },
       { source: '/travel/romantic-destinations/maldives-romance-guide', destination: '/travel/romantic-destinations', permanent: true },
+      { source: '/travel/romantic-destinations/bali-romance', destination: '/travel/romantic-destinations/bali-for-couples', permanent: true },
+      { source: '/travel/romantic-destinations/kashmir-romance', destination: '/travel/romantic-destinations/kashmir-for-couples', permanent: true },
+      
+      // Proposal destination redirects
+      { source: '/travel/proposal-destinations/switzerland-proposal-guide', destination: '/travel/proposal-destinations/dubai-proposal-guide', permanent: true },
+      { source: '/travel/proposal-destinations/bora-bora-proposal-guide', destination: '/travel/proposal-destinations/dubai-proposal-guide', permanent: true },
+      { source: '/travel/proposal-destinations/andaman-proposal-guide', destination: '/travel/proposal-destinations/ooty-proposal-guide', permanent: true },
+      
+      // Love Tools redirects
       { source: '/love-tools/love-calculator', destination: '/love-games/love-calculator', permanent: true },
       { source: '/love-tools/attachment-style-quiz', destination: '/attachment-style-test', permanent: true },
+      { source: '/love-tools/relationship-advice', destination: '/relationship-advice', permanent: true },
+      { source: '/love-tools/marriage-advice', destination: '/relationship-advice/marriage', permanent: true },
+      { source: '/love-tools/communication-tips', destination: '/relationship-advice', permanent: true },
+      { source: '/love-tools/trust-building', destination: '/relationship-advice', permanent: true },
+      { source: '/love-tools/couples-therapy', destination: '/relationship-advice', permanent: true },
+      { source: '/love-tools/communication-style-test', destination: '/love-tools/communication-style-test-new', permanent: true },
+      { source: '/love-tools/anniversary-calculator', destination: '/love-tools/anniversary-events-calculator', permanent: true },
+      
+      // Quote/Gift redirects
       { source: '/quotes/wedding-quotes/1', destination: '/quotes/marriage-quotes', statusCode: 301 },
       { source: '/gifts/romantic-gifts', destination: '/gifts', permanent: true },
+      
+      // Other page redirects
+      { source: '/wedding-planning', destination: '/gifts/wedding-gifts', permanent: true },
+      { source: '/bedtime-stories', destination: '/love-stories', permanent: true },
+      { source: '/reunion-ideas', destination: '/date-ideas', permanent: true },
+      { source: '/date-ideas/virtual-date-ideas', destination: '/date-ideas', permanent: true },
+      { source: '/love-stories/true-love-stories', destination: '/love-stories/real-love-stories', permanent: true },
+      { source: '/love-tools/attachment-style-test', destination: '/attachment-style-test', permanent: true },      
       ...pageOneRedirects,
     ];
   },

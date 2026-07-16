@@ -1,8 +1,12 @@
-import type { Metadata } from 'next';
-import { RelationshipAdvisor } from '@/modules/relationship/components/RelationshipAdvisor/RelationshipAdvisor';
+const pageUrl = "https://myloveverse.com/relationship-advisor";
 
+import type { Metadata } from 'next';
+import { RelationshipAdvisor } from '@/modules/relationship/components/RelationshipAdvisor/RelationshipAdvisor'
+import { getSEOTitle } from '@/lib/seo-utils';;
+
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'LoveVerse Relationship Advisor — Personalized Guidance from Expert Guides',
+  title: optimizedTitle || "LoveVerse Relationship Advisor | Personalized Couples Guidance | Personalized Couples Guidance | Expert Personalized Guidance | LoveVerse",
   description:
     "Get personalized relationship advice powered by LoveVerse's expert relationship library. Describe your situation and receive guidance based on real articles from relationship experts.",
   openGraph: {
@@ -11,8 +15,7 @@ export const metadata: Metadata = {
       'Personalized relationship guidance based on LoveVerse expert articles. Free, private, and available 24/7.',
     type: 'website',
   },
-  alternates: {
-    canonical: "https://myloveverse.com/relationship-advisor",
+  alternates: { canonical: pageUrl,
   },
 };
 

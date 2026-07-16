@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
-import { Shield, AlertTriangle, Info, ExternalLink, Scale, FileText, BookOpen, ArrowRight, Heart } from "lucide-react";
+import { Shield, AlertTriangle, Info, ExternalLink, Scale, FileText, BookOpen, ArrowRight, Heart } from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Disclaimer | LoveVerse - Legal Information",
+  title: optimizedTitle || "Disclaimer | LoveVerse – Legal Information | LoveVerse",
   description:
     "Read the LoveVerse disclaimer regarding proposal ideas, quotes, stories, romantic experiences, and website content.",
   alternates: {

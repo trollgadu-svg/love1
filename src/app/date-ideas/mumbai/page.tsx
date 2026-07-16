@@ -1,9 +1,11 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
-  title: "25 Best Date Ideas In Mumbai For Couples (2026) | LoveVerse",
+  title: optimizedTitle || "25 Best Date Ideas In Mumbai (2026) | LoveVerse",
   description:
     "From Marine Drive sunsets and luxury rooftop dinners to hidden cafés and romantic staycations, discover the most unforgettable date ideas in Mumbai for couples. Explore 25 curated romantic experiences in the city of dreams.",
   keywords: [

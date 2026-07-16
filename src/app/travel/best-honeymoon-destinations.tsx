@@ -1,3 +1,5 @@
+const pageUrl = "https://myloveverse.com/travel/best-honeymoon-destinations";
+
 import Link from "next/link";
 import { Metadata } from "next";
 import { Heart, Star, ArrowRight, Plane, Camera, MapPin } from "lucide-react";
@@ -30,8 +32,7 @@ export const metadata: Metadata = {
     "international honeymoon destinations",
     "honeymoon packages",
   ],
-  alternates: {
-    canonical: "https://myloveverse.com/travel/best-honeymoon-destinations",
+  alternates: { canonical: pageUrl,
   },
   openGraph: {
     title: "Best Honeymoon Destinations In The World",
@@ -698,10 +699,10 @@ export default function BestHoneymoonDestinationsPage() {
         <h2 className="text-3xl font-black mb-6">Best Romantic Destinations</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            ["/travel/romantic-destinations","Paris Romantic Guide"],
-            ["/travel/romantic-destinations","Santorini Romantic Guide"],
-            ["/travel/romantic-destinations/bali-romance","Bali Romantic Guide"],
-            ["/travel/romantic-destinations/kashmir-romance","Kashmir Romantic Guide"],
+            ["/travel/romantic-destinations/paris-for-couples","Paris Romantic Guide"],
+            ["/travel/romantic-destinations/santorini-romance-guide","Santorini Romantic Guide"],
+            ["/travel/romantic-destinations/bali-for-couples","Bali Romantic Guide"],
+            ["/travel/romantic-destinations/udaipur-romance-guide","Udaipur Romantic Guide"],
           ].map(([href, title]) => (
             <Link key={href} href={href} className="bg-white rounded-2xl p-6 shadow">
               <MapPin className="w-8 h-8 mb-3 text-pink-600" />

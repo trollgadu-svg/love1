@@ -1,10 +1,12 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
 import { ArrowRight, Gift, Heart, Sparkles } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Best Christmas Gifts (2026): Romantic Holiday Gift Ideas For Couples | LoveVerse',
+  title: optimizedTitle || "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse",
   description: 'Discover romantic Christmas gifts for couples, girlfriend, boyfriend, wife, and husband. From cozy experiences to luxury holiday keepsakes curated by LoveVerse.',
   keywords: [
     "christmas gifts",

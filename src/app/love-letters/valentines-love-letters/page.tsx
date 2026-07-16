@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from "@/lib/seo-utils";
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
+
+const optimizedTitle = getSEOTitle(__filename);
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
   title:
-    "100+ Valentine's Love Letters – Romantic Valentine Messages (2026) | LoveVerse",
+    optimizedTitle || "100+ Valentine's Love Letters for Couples (2026) | LoveVerse",
 
   description:
     "Discover 100+ Valentine's love letters, romantic Valentine messages, heartfelt letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special on Valentine's Day.",
@@ -66,7 +69,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Valentine's Love Letters – Romantic Valentine Messages (2026) | LoveVerse",
+      "100+ Valentine's Love Letters for Couples (2026) | LoveVerse",
 
     description:
       "Read romantic Valentine's love letters, heartfelt messages, emotional letter examples, and meaningful templates to celebrate Valentine's Day with someone you love.",

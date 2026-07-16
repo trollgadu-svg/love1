@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { Mail, MessageCircle, Heart, Sparkles, Clock, HelpCircle, BookOpen, Share2, Star, Shield, CheckCircle, Users, Award, Globe, HeadphonesIcon, ExternalLink, ArrowRight } from "lucide-react";
+import { Mail, MessageCircle, Heart, Sparkles, Clock, HelpCircle, BookOpen, Share2, Star, Shield, CheckCircle, Users, Award, Globe, HeadphonesIcon, ExternalLink, ArrowRight } from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Contact Us | LoveVerse - Get In Touch",
+  title: optimizedTitle || "Contact LoveVerse | Customer Support & Romantic Surprise Assistance",
   description:
     "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
   alternates: {

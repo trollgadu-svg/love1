@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';;
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Sitemap | LoveVerse",
+  title: optimizedTitle || "LoveVerse Sitemap | All Pages & Resources – All Pages & Resources | LoveVerse",
   description:
     "Browse all major LoveVerse pages including relationship advice, proposal ideas, love quotes, romantic stories, games, and legal pages.",
   alternates: {
     canonical: "https://myloveverse.com/sitemap",
   },
   openGraph: {
-    title: "Sitemap | LoveVerse",
+    title: "LoveVerse Sitemap | All Pages & Resources",
     description:
       "Browse all major LoveVerse pages including relationship advice, proposal ideas, love quotes, romantic stories, games, and legal pages.",
     type: "website",

@@ -1,0 +1,894 @@
+{
+  "missingLoveVerse": [
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "title": "150+ Romantic Date Ideas For Couples (2026) | Luxury & Anniversary Date Ideas"
+    },
+    {
+      "file": "src\\app\\date-ideas\\paris\\page.tsx",
+      "title": "25 Most Romantic Date Ideas In Paris For Couples (2026)"
+    },
+    {
+      "file": "src\\app\\gifts\\under-500\\page.tsx",
+      "title": "35 Best Romantic Gifts Under ₹500 ($6) That Feel Luxury & Thoughtful (2026 Guide)"
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]"
+    },
+    {
+      "file": "src\\app\\gifts\\under-5000\\page.tsx",
+      "title": "35+ Premium Romantic Gifts Under ₹5,000 ($60) for Girlfriend & Boyfriend [2026]"
+    },
+    {
+      "file": "src\\app\\gifts\\under-10000\\page.tsx",
+      "title": "35+ Ultimate Luxury Gifts Under ₹10,000 ($120) for Girlfriend & Boyfriend [2026]"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "title": "Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+      "title": "Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+      "title": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)"
+    },
+    {
+      "file": "src\\app\\love-games\\page.tsx",
+      "title": "Love Games for Couples (2026) - Free Online Romantic Games & Couple Quizzes"
+    },
+    {
+      "file": "src\\app\\love-tools\\page.tsx",
+      "title": "Love Tools 2026 - Free Relationship Tests, Quizzes & Compatibility Calculators"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+      "title": "Married Would You Rather Questions (${count}+ Fun Questions for Married Couples)"
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "title": "Relationship Advice Hub"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+      "title": "Romantic Would You Rather Questions for Couples (${count}+ Sweet Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+      "title": "Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)"
+    },
+    {
+      "file": "src\\app\\love-letters\\page.tsx",
+      "title": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples\\page.tsx",
+      "title": "Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+      "title": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)"
+    }
+  ],
+  "variablePlaceholders": [
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "title": "${config.categoryName} Messages - Page ${currentPage} | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "title": "Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+      "title": "Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+      "title": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+      "title": "Married Would You Rather Questions (${count}+ Fun Questions for Married Couples)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+      "title": "Romantic Would You Rather Questions for Couples (${count}+ Sweet Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+      "title": "Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples\\page.tsx",
+      "title": "Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+      "title": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)"
+    }
+  ],
+  "tooLong": [
+    {
+      "file": "src\\app\\love-letters\\anniversary-love-letters\\page.tsx",
+      "title": "100+ Anniversary Love Letters – Romantic Anniversary Messages (2026) | LoveVerse",
+      "length": 80
+    },
+    {
+      "file": "src\\app\\love-letters\\deep-love-letters\\page.tsx",
+      "title": "100+ Deep Love Letters – Emotional & Heart Touching Messages (2026) | LoveVerse",
+      "length": 79
+    },
+    {
+      "file": "src\\app\\love-letters\\good-morning-love-letters\\page.tsx",
+      "title": "100+ Good Morning Love Letters – Sweet Morning Messages (2026) | LoveVerse",
+      "length": 74
+    },
+    {
+      "file": "src\\app\\love-letters\\good-night-love-letters\\page.tsx",
+      "title": "100+ Good Night Love Letters – Romantic Bedtime Messages (2026) | LoveVerse",
+      "length": 75
+    },
+    {
+      "file": "src\\app\\love-letters\\long-distance-love-letters\\page.tsx",
+      "title": "100+ Long Distance Love Letters – Emotional Messages for Couples (2026) | LoveVerse",
+      "length": 83
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-boyfriend\\page.tsx",
+      "title": "100+ Love Letters for Boyfriend – Romantic Examples & Templates (2026) | LoveVerse",
+      "length": 82
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-girlfriend\\page.tsx",
+      "title": "100+ Love Letters for Girlfriend – Romantic Examples & Templates (2026) | LoveVerse",
+      "length": 83
+    },
+    {
+      "file": "src\\app\\love-letters\\missing-you-love-letters\\page.tsx",
+      "title": "100+ Missing You Love Letters – Emotional Messages for Someone You Miss (2026) | LoveVerse",
+      "length": 90
+    },
+    {
+      "file": "src\\app\\love-letters\\romantic-love-letters\\page.tsx",
+      "title": "100+ Romantic Love Letters – Heartfelt Messages & Templates (2026) | LoveVerse",
+      "length": 78
+    },
+    {
+      "file": "src\\app\\love-letters\\short-love-letters\\page.tsx",
+      "title": "100+ Short Love Letters – Sweet Romantic Notes & Messages (2026) | LoveVerse",
+      "length": 76
+    },
+    {
+      "file": "src\\app\\love-letters\\valentines-love-letters\\page.tsx",
+      "title": "100+ Valentine's Love Letters – Romantic Valentine Messages (2026) | LoveVerse",
+      "length": 78
+    },
+    {
+      "file": "src\\app\\gifts\\valentines-day-gifts\\page.tsx",
+      "title": "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas | LoveVerse",
+      "length": 88
+    },
+    {
+      "file": "src\\app\\gifts\\romantic-surprise-box-ideas\\page.tsx",
+      "title": "101 Romantic Surprise Box Ideas (2026): DIY, Luxury & Personalized Gift Boxes | LoveVerse",
+      "length": 89
+    },
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "title": "150+ Romantic Date Ideas For Couples (2026) | Luxury & Anniversary Date Ideas",
+      "length": 77
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page.tsx",
+      "title": "200+ Romantic Proposal Ideas (2026) | Best Marriage Proposal, Engagement & Surprise Proposal Ideas | LoveVerse",
+      "length": 110
+    },
+    {
+      "file": "src\\app\\date-ideas\\santorini\\page.tsx",
+      "title": "25 Romantic Date Ideas In Santorini For Couples (2026) | LoveVerse",
+      "length": 66
+    },
+    {
+      "file": "src\\app\\love-letters\\first-love-letter\\page.tsx",
+      "title": "25+ First Love Letter Examples – How to Express Your Feelings (2026) | LoveVerse",
+      "length": 80
+    },
+    {
+      "file": "src\\app\\gifts\\under-500\\page.tsx",
+      "title": "35 Best Romantic Gifts Under ₹500 ($6) That Feel Luxury & Thoughtful (2026 Guide)",
+      "length": 81
+    },
+    {
+      "file": "src\\app\\gifts\\under-1000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹1,000 ($12) That Feel Premium and Thoughtful | LoveVerse",
+      "length": 81
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]",
+      "length": 70
+    },
+    {
+      "file": "src\\app\\gifts\\under-5000\\page.tsx",
+      "title": "35+ Premium Romantic Gifts Under ₹5,000 ($60) for Girlfriend & Boyfriend [2026]",
+      "length": 79
+    },
+    {
+      "file": "src\\app\\gifts\\under-10000\\page.tsx",
+      "title": "35+ Ultimate Luxury Gifts Under ₹10,000 ($120) for Girlfriend & Boyfriend [2026]",
+      "length": 80
+    },
+    {
+      "file": "src\\app\\love-letters\\long-love-letters\\page.tsx",
+      "title": "50+ Long Love Letters – Deep Romantic Letters for Your Partner (2026) | LoveVerse",
+      "length": 81
+    },
+    {
+      "file": "src\\app\\quotes\\page.tsx",
+      "title": "5000+ Romantic Love Quotes, Captions & Emotional Messages | LoveVerse",
+      "length": 69
+    },
+    {
+      "file": "src\\app\\love-letters\\apology-love-letters\\page.tsx",
+      "title": "75+ Apology Love Letters – Sorry Messages & Forgiveness Letters (2026) | LoveVerse",
+      "length": 82
+    },
+    {
+      "file": "src\\app\\love-letters\\birthday-love-letters\\page.tsx",
+      "title": "75+ Birthday Love Letters – Romantic Birthday Wishes & Messages (2026) | LoveVerse",
+      "length": 82
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-husband\\page.tsx",
+      "title": "75+ Love Letters for Husband – Heartfelt Romantic Letters (2026) | LoveVerse",
+      "length": 76
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-wife\\page.tsx",
+      "title": "75+ Love Letters for Wife – Deep Romantic Messages (2026) | LoveVerse",
+      "length": 69
+    },
+    {
+      "file": "src\\app\\love-letters\\proposal-love-letters\\page.tsx",
+      "title": "75+ Proposal Love Letters & Romantic Proposal Messages (2026) | LoveVerse",
+      "length": 73
+    },
+    {
+      "file": "src\\app\\love-letter-generator\\layout.tsx",
+      "title": "AI Love Letter Generator – Free Romantic Letter Writer for Every Relationship | LoveVerse",
+      "length": 89
+    },
+    {
+      "file": "src\\app\\gifts\\apology-gifts\\page.tsx",
+      "title": "Apology Gifts (2026): Meaningful Gifts To Say Sorry & Heal Your Relationship | LoveVerse",
+      "length": 88
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Adventure Proposal Ideas (2026) | Thrilling & Romantic Engagement Ideas | LoveVerse",
+      "length": 88
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Beach Proposal Ideas (2026) | Romantic Sunset & Coastal Engagement Ideas | LoveVerse",
+      "length": 89
+    },
+    {
+      "file": "src\\app\\gifts\\birthday-gifts\\page.tsx",
+      "title": "Best Birthday Gifts (2026): Romantic & Meaningful Ideas For Her & Him | LoveVerse",
+      "length": 81
+    },
+    {
+      "file": "src\\app\\gifts\\christmas-gifts\\page.tsx",
+      "title": "Best Christmas Gifts (2026): Romantic Holiday Gift Ideas For Couples | LoveVerse",
+      "length": 80
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Location Engagement Guide | LoveVerse",
+      "length": 85
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-boyfriend\\page.tsx",
+      "title": "Best Gifts For Boyfriend (2026): 100+ Unique, Romantic & Luxury Ideas | LoveVerse",
+      "length": 81
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-girlfriend\\page.tsx",
+      "title": "Best Gifts For Girlfriend (2026): 101 Romantic, Unique & Luxury Gift Ideas | LoveVerse",
+      "length": 86
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-husband\\page.tsx",
+      "title": "Best Gifts For Husband (2026): Unique, Luxury & Romantic Gift Ideas | LoveVerse",
+      "length": 79
+    },
+    {
+      "file": "src\\app\\travel\\proposal-destinations\\page.tsx",
+      "title": "Best Proposal Destinations | Romantic Places To Propose | LoveVerse",
+      "length": 67
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations\\page.tsx",
+      "title": "Best Proposal Destinations In The World & India (2026) | LoveVerse",
+      "length": 66
+    },
+    {
+      "file": "src\\app\\travel\\page.tsx",
+      "title": "Best Romantic Destinations, Honeymoon Guides & Proposal Ideas | LoveVerse",
+      "length": 73
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Best Surprise Proposal Ideas (2026) | Creative & Unexpected Engagement Ideas | LoveVerse",
+      "length": 88
+    },
+    {
+      "file": "src\\app\\gifts\\wedding-gifts\\page.tsx",
+      "title": "Best Wedding Gifts (2026): 101 Thoughtful, Luxury & Meaningful Ideas For Newlyweds | LoveVerse",
+      "length": 94
+    },
+    {
+      "file": "src\\app\\love-stories\\college-love-stories\\page.tsx",
+      "title": "College Love Stories – Campus Romance, University Relationships & First Love | LoveVerse",
+      "length": 88
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-calculators\\page.tsx",
+      "title": "Compatibility Calculators - Free Love Calculator, Zodiac & First Kiss Calculator 2026 | LoveVerse",
+      "length": 97
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\page.tsx",
+      "title": "Compatibility Tests for Couples — Free Relationship & Love Compatibility Quizzes | LoveVerse",
+      "length": 92
+    },
+    {
+      "file": "src\\app\\love-games\\couple-quiz\\layout.tsx",
+      "title": "Couple Quiz Challenge - How Well Do You Know Your Partner? | LoveVerse",
+      "length": 70
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "title": "Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)",
+      "length": 83
+    },
+    {
+      "file": "src\\app\\love-stories\\emotional-love-stories\\page.tsx",
+      "title": "Emotional Love Stories – Deep Connection Stories & Emotional Romance | LoveVerse",
+      "length": 80
+    },
+    {
+      "file": "src\\app\\love-stories\\page.tsx",
+      "title": "Emotional Love Stories: 50+ Heart Touching & Heartbreaking Love Stories (2026) | LoveVerse",
+      "length": 90
+    },
+    {
+      "file": "src\\app\\gifts\\experience-gifts-for-couples\\page.tsx",
+      "title": "Experience Gifts For Couples — Luxury Romantic Escapes & Adventures | LoveVerse",
+      "length": 79
+    },
+    {
+      "file": "src\\app\\attachment-style-test\\layout.tsx",
+      "title": "Free Attachment Style Test | Discover Your Relationship Style | LoveVerse",
+      "length": 73
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-calculators\\layout.tsx",
+      "title": "Free Compatibility Calculators | Love, Relationship & Soulmate Tools | LoveVerse",
+      "length": 80
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\layout.tsx",
+      "title": "Free Compatibility Tests for Couples — Love, Relationship & Soulmate Quizzes | LoveVerse",
+      "length": 88
+    },
+    {
+      "file": "src\\app\\love-tools\\crush-compatibility-test\\layout.tsx",
+      "title": "Free Crush Compatibility Test | Love Match Quiz & Compatibility Score | LoveVerse",
+      "length": 81
+    },
+    {
+      "file": "src\\app\\love-tools\\flirting-style-quiz\\layout.tsx",
+      "title": "Free Flirting Style Quiz | Discover Your Flirting Personality | LoveVerse",
+      "length": 73
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\quizzes\\layout.tsx",
+      "title": "Free Love Quizzes | Romantic, Relationship & Personality Tests | LoveVerse",
+      "length": 74
+    },
+    {
+      "file": "src\\app\\love-tools\\marriage-compatibility-test\\layout.tsx",
+      "title": "Free Marriage Compatibility Test | Marriage Match Quiz | LoveVerse",
+      "length": 66
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-compatibility-test\\layout.tsx",
+      "title": "Free Relationship Compatibility Test | Couple Match Quiz | LoveVerse",
+      "length": 68
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-readiness-test\\layout.tsx",
+      "title": "Free Relationship Readiness Test | Am I Ready for Love? | LoveVerse",
+      "length": 67
+    },
+    {
+      "file": "src\\app\\love-tools\\soulmate-calculator\\layout.tsx",
+      "title": "Free Soulmate Calculator | Discover Your Soulmate Match | LoveVerse",
+      "length": 67
+    },
+    {
+      "file": "src\\app\\love-tools\\soulmate-initial-predictor\\layout.tsx",
+      "title": "Free Soulmate Initial Predictor | Future Partner Initial Quiz | LoveVerse",
+      "length": 73
+    },
+    {
+      "file": "src\\app\\love-tools\\toxic-relationship-test\\layout.tsx",
+      "title": "Free Toxic Relationship Test | Is Your Relationship Healthy? | LoveVerse",
+      "length": 72
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+      "title": "Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)",
+      "length": 76
+    },
+    {
+      "file": "src\\app\\compare\\goa-vs-maldives\\page.tsx",
+      "title": "Goa vs Maldives: Best Honeymoon Destination Comparison 2026 | LoveVerse",
+      "length": 71
+    },
+    {
+      "file": "src\\app\\love-stories\\heartbreak-stories\\page.tsx",
+      "title": "Heartbreak Stories – Real Breakup Recovery Stories & Emotional Healing | LoveVerse",
+      "length": 82
+    },
+    {
+      "file": "src\\app\\compare\\kashmir-vs-manali\\page.tsx",
+      "title": "Kashmir vs Manali: Best Honeymoon Destination Comparison 2026 | LoveVerse",
+      "length": 73
+    },
+    {
+      "file": "src\\app\\love-stories\\long-distance-love-stories\\page.tsx",
+      "title": "Long Distance Love Stories – Trust, Communication & Reunion Journeys | LoveVerse",
+      "length": 80
+    },
+    {
+      "file": "src\\app\\gifts\\long-distance-gifts\\page.tsx",
+      "title": "Long Distance Relationship Gifts (2026): Thoughtful Ideas For LDR Couples | LoveVerse",
+      "length": 85
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+      "title": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)",
+      "length": 82
+    },
+    {
+      "file": "src\\app\\love-tools\\love-bombing-test\\layout.tsx",
+      "title": "Love Bombing Test – Free Quiz: Are You Being Love Bombed? | LoveVerse",
+      "length": 69
+    },
+    {
+      "file": "src\\app\\love-games\\love-calculator\\layout.tsx",
+      "title": "Love Calculator | Free Love Percentage Calculator by Name | LoveVerse",
+      "length": 69
+    },
+    {
+      "file": "src\\app\\love-games\\page.tsx",
+      "title": "Love Games for Couples (2026) - Free Online Romantic Games & Couple Quizzes",
+      "length": 75
+    },
+    {
+      "file": "src\\app\\love-tools\\love-language-quiz\\layout.tsx",
+      "title": "Love Language Quiz (Free) - Discover Your 5 Love Languages | LoveVerse",
+      "length": 70
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\quizzes\\page.tsx",
+      "title": "Love Quizzes for Couples - Free Relationship Quizzes Online 2026 | LoveVerse",
+      "length": 76
+    },
+    {
+      "file": "src\\app\\love-tools\\page.tsx",
+      "title": "Love Tools 2026 - Free Relationship Tests, Quizzes & Compatibility Calculators",
+      "length": 78
+    },
+    {
+      "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
+      "title": "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists",
+      "length": 78
+    },
+    {
+      "file": "src\\app\\relationship-advisor\\page.tsx",
+      "title": "LoveVerse Relationship Advisor — Personalized Guidance from Expert Guides",
+      "length": 73
+    },
+    {
+      "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas For Every Relationship | myloveverse.com",
+      "length": 93
+    },
+    {
+      "file": "src\\app\\compare\\maldives-vs-bali\\page.tsx",
+      "title": "Maldives vs Bali: Best Honeymoon Destination Comparison 2026 | LoveVerse",
+      "length": 72
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+      "title": "Married Would You Rather Questions (${count}+ Fun Questions for Married Couples)",
+      "length": 80
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Most Romantic Proposal Ideas (2026) | Heartfelt Engagement Inspiration | LoveVerse",
+      "length": 82
+    },
+    {
+      "file": "src\\app\\compare\\paris-vs-santorini\\page.tsx",
+      "title": "Paris vs Santorini: Best Honeymoon Destination Comparison 2026 | LoveVerse",
+      "length": 74
+    },
+    {
+      "file": "src\\app\\gifts\\personalized-romantic-gifts\\page.tsx",
+      "title": "Personalized Romantic Gifts — Custom Love Story Keepsakes & Luxury Gifts | LoveVerse",
+      "length": 84
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page\\2\\page.tsx",
+      "title": "Proposal Ideas Page 2 | Romantic Engagement Inspiration | LoveVerse",
+      "length": 67
+    },
+    {
+      "file": "src\\app\\love-stories\\proposal-stories\\page.tsx",
+      "title": "Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
+      "length": 87
+    },
+    {
+      "file": "src\\app\\love-stories\\real-love-stories\\page.tsx",
+      "title": "Real Love Stories – True Relationship Stories & Authentic Romance | LoveVerse",
+      "length": 77
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\relationship-health\\layout.tsx",
+      "title": "Relationship Health Tests & Quizzes | Free Healthy Relationship Assessments | LoveVerse",
+      "length": 87
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\relationship-health\\page.tsx",
+      "title": "Relationship Health Tests & Quizzes | Free Healthy Relationship Assessments | LoveVerse",
+      "length": 87
+    },
+    {
+      "file": "src\\app\\travel\\romantic-destinations\\page.tsx",
+      "title": "Romantic Destinations For Couples | Best Romantic Places In The World | LoveVerse",
+      "length": 81
+    },
+    {
+      "file": "src\\app\\love-stories\\romantic-love-stories\\page.tsx",
+      "title": "Romantic Love Stories – Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse",
+      "length": 95
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+      "title": "Romantic Would You Rather Questions for Couples (${count}+ Sweet Questions)",
+      "length": 75
+    },
+    {
+      "file": "src\\app\\gifts\\soulmate-gifts\\page.tsx",
+      "title": "Soulmate Gifts (2026): 101 Deep & Meaningful Gift Ideas For Your Forever Person | LoveVerse",
+      "length": 91
+    },
+    {
+      "file": "src\\app\\love-stories\\soulmate-stories\\page.tsx",
+      "title": "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
+      "length": 74
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+      "title": "Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)",
+      "length": 75
+    },
+    {
+      "file": "src\\app\\love-letters\\page.tsx",
+      "title": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
+      "length": 90
+    },
+    {
+      "file": "src\\app\\love-tools\\red-flag-test\\layout.tsx",
+      "title": "Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse",
+      "length": 67
+    },
+    {
+      "file": "src\\app\\gifts\\proposal-gifts\\page.tsx",
+      "title": "Will You Marry Me? — The Ultimate Proposal Gift Collection | LoveVerse",
+      "length": 70
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples\\page.tsx",
+      "title": "Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)",
+      "length": 81
+    },
+    {
+      "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+      "title": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)",
+      "length": 90
+    }
+  ],
+  "tooShort": [
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "title": "Company | LoveVerse",
+      "length": 19
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "title": "Couple Adventures | LoveVerse",
+      "length": 29
+    },
+    {
+      "file": "src\\app\\love-tools\\green-flag-test\\layout.tsx",
+      "title": "Green Flag Test | LoveVerse",
+      "length": 27
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "title": "Relationship Advice Hub",
+      "length": 23
+    },
+    {
+      "file": "src\\app\\sitemap\\page.tsx",
+      "title": "Sitemap | LoveVerse",
+      "length": 19
+    }
+  ],
+  "weakCTR": [
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "title": "${config.categoryName} Messages - Page ${currentPage} | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\romantic-surprise-box-ideas\\page.tsx",
+      "title": "101 Romantic Surprise Box Ideas (2026): DIY, Luxury & Personalized Gift Boxes | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\paris\\page.tsx",
+      "title": "25 Most Romantic Date Ideas In Paris For Couples (2026)"
+    },
+    {
+      "file": "src\\app\\date-ideas\\bali\\page.tsx",
+      "title": "25 Romantic Date Ideas In Bali For Couples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\date-ideas\\santorini\\page.tsx",
+      "title": "25 Romantic Date Ideas In Santorini For Couples (2026) | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-1000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹1,000 ($12) That Feel Premium and Thoughtful | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "title": "35 Romantic Gifts Under ₹2,000 ($24) for Girlfriend & Boyfriend [2026]"
+    },
+    {
+      "file": "src\\app\\about\\page.tsx",
+      "title": "About LoveVerse | Premium Romantic Experiences & Love Stories"
+    },
+    {
+      "file": "src\\app\\gifts\\apology-gifts\\page.tsx",
+      "title": "Apology Gifts (2026): Meaningful Gifts To Say Sorry & Heal Your Relationship | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\college-love-stories\\page.tsx",
+      "title": "College Love Stories – Campus Romance, University Relationships & First Love | LoveVerse"
+    },
+    {
+      "file": "src\\app\\contact\\page.tsx",
+      "title": "Contact Us | LoveVerse - Get In Touch"
+    },
+    {
+      "file": "src\\app\\contact-us-surprise\\page.tsx",
+      "title": "Contact Us Surprise | LoveVerse - Create A Romantic Surprise"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "title": "Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\couple-dice\\page.tsx",
+      "title": "Couple Dice | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\daily-challenge\\page.tsx",
+      "title": "Daily Love Challenge | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\date-roulette\\page.tsx",
+      "title": "Date Roulette | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-deep\\page.tsx",
+      "title": "Deep Would You Rather Questions for Couples (${count}+ Thought-Provoking Questions)"
+    },
+    {
+      "file": "src\\app\\disclaimer\\page.tsx",
+      "title": "Disclaimer | LoveVerse - Legal Information"
+    },
+    {
+      "file": "src\\app\\travel\\honeymoon-destinations\\page.tsx",
+      "title": "Dream Honeymoon Destinations | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\emotional-love-stories\\page.tsx",
+      "title": "Emotional Love Stories – Deep Connection Stories & Emotional Romance | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\experience-gifts-for-couples\\page.tsx",
+      "title": "Experience Gifts For Couples — Luxury Romantic Escapes & Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-funny\\page.tsx",
+      "title": "Funny Would You Rather Questions for Couples (${count}+ Hilarious Questions)"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\future-together\\page.tsx",
+      "title": "Future Together | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-tools\\green-flag-test\\layout.tsx",
+      "title": "Green Flag Test | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\heartbreak-stories\\page.tsx",
+      "title": "Heartbreak Stories – Real Breakup Recovery Stories & Emotional Healing | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\long-distance-love-stories\\page.tsx",
+      "title": "Long Distance Love Stories – Trust, Communication & Reunion Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\long-distance-gifts\\page.tsx",
+      "title": "Long Distance Relationship Gifts (2026): Thoughtful Ideas For LDR Couples | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-long-distance\\page.tsx",
+      "title": "Long Distance Would You Rather Questions (${count}+ Fun Questions for LDR Couples)"
+    },
+    {
+      "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
+      "title": "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\lucky-wheel\\page.tsx",
+      "title": "Lucky Wheel | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas For Every Relationship | myloveverse.com"
+    },
+    {
+      "file": "src\\app\\gifts\\page.tsx",
+      "title": "Luxury Romantic Gifts & Gift Ideas For Every Occasion | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-married\\page.tsx",
+      "title": "Married Would You Rather Questions (${count}+ Fun Questions for Married Couples)"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\memory-quest\\page.tsx",
+      "title": "Memory Quest | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\midnight-questions\\page.tsx",
+      "title": "Midnight Questions | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "title": "Most Romantic Proposal Ideas (2026) | Heartfelt Engagement Inspiration | LoveVerse"
+    },
+    {
+      "file": "src\\app\\gifts\\personalized-romantic-gifts\\page.tsx",
+      "title": "Personalized Romantic Gifts — Custom Love Story Keepsakes & Luxury Gifts | LoveVerse"
+    },
+    {
+      "file": "src\\app\\privacy-policy\\page.tsx",
+      "title": "Privacy Policy | LoveVerse - Your Privacy Matters"
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page\\1\\page.tsx",
+      "title": "Proposal Ideas Page 1 | Romantic Proposal Inspiration | LoveVerse"
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page\\2\\page.tsx",
+      "title": "Proposal Ideas Page 2 | Romantic Engagement Inspiration | LoveVerse"
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page\\3\\page.tsx",
+      "title": "Proposal Ideas Page 3 | Engagement Planning Ideas | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\proposal-stories\\page.tsx",
+      "title": "Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\real-love-stories\\page.tsx",
+      "title": "Real Love Stories – True Relationship Stories & Authentic Romance | LoveVerse"
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "title": "Relationship Advice Hub"
+    },
+    {
+      "file": "src\\app\\love-stories\\romantic-love-stories\\page.tsx",
+      "title": "Romantic Love Stories – Emotional Romance, Forever Memories & Relationship Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-romantic\\page.tsx",
+      "title": "Romantic Would You Rather Questions for Couples (${count}+ Sweet Questions)"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\secret-mission\\page.tsx",
+      "title": "Secret Mission | Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\submit\\page.tsx",
+      "title": "Share Your Love Story | LoveVerse"
+    },
+    {
+      "file": "src\\app\\share-your-story\\page.tsx",
+      "title": "Share Your Love Story | LoveVerse - Premium Romantic Experiences"
+    },
+    {
+      "file": "src\\app\\gifts\\soulmate-gifts\\page.tsx",
+      "title": "Soulmate Gifts (2026): 101 Deep & Meaningful Gift Ideas For Your Forever Person | LoveVerse"
+    },
+    {
+      "file": "src\\app\\love-stories\\soulmate-stories\\page.tsx",
+      "title": "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples-spicy\\page.tsx",
+      "title": "Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)"
+    },
+    {
+      "file": "src\\app\\terms-and-conditions\\page.tsx",
+      "title": "Terms & Conditions | LoveVerse - Legal Agreement"
+    },
+    {
+      "file": "src\\app\\love-tools\\red-flag-test\\layout.tsx",
+      "title": "Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse"
+    },
+    {
+      "file": "src\\app\\would-you-rather-couples\\page.tsx",
+      "title": "Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)"
+    },
+    {
+      "file": "src\\app\\would-you-rather-new-couples\\page.tsx",
+      "title": "Would You Rather Questions for New Couples (${count}+ Fun & Getting-to-Know-You Questions)"
+    }
+  ],
+  "generic": [
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "title": "Company | LoveVerse"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "title": "Couple Adventures | LoveVerse"
+    },
+    {
+      "file": "src\\app\\sitemap\\page.tsx",
+      "title": "Sitemap | LoveVerse"
+    }
+  ],
+  "wrongDomain": [
+    {
+      "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+      "title": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas For Every Relationship | myloveverse.com"
+    }
+  ]
+}

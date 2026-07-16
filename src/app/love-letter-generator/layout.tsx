@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Love Letter Generator – Free Romantic Letter Writer for Every Relationship | LoveVerse",
+  title: "AI Love Letter Generator – Free Romantic Letter Writer (2026) | LoveVerse",
   description:
     "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
   authors: [{ name: "LoveVerse" }],

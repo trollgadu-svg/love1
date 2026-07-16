@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import { Shield, FileText, Scale, AlertTriangle, BookOpen, ExternalLink, Gavel, RefreshCw, Heart, Mail, ArrowRight, CheckCircle } from "lucide-react";
+import { Shield, FileText, Scale, AlertTriangle, BookOpen, ExternalLink, Gavel, RefreshCw, Heart, Mail, ArrowRight, CheckCircle } from "lucide-react"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Terms & Conditions | LoveVerse - Legal Agreement",
+  title: optimizedTitle || "Terms & Conditions | LoveVerse – Legal Agreement | LoveVerse",
   description:
     "Read the Terms & Conditions governing the use of LoveVerse, including premium proposal ideas, quotes, stories, games, and romantic experiences.",
   alternates: {

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "50+ Long Love Letters – Deep Romantic Letters for Your Partner (2026) | LoveVerse",
+  title: optimizedTitle || "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
 
   description:
     "Discover 50+ long love letters, deep romantic letter examples, heartfelt messages, and ready-to-copy templates to express your deepest feelings to your girlfriend, boyfriend, wife, husband, or someone special.",

@@ -1,4 +1,5 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -18,6 +19,7 @@ const questions = getQuestionsByCategory("Spicy");
 const count = questions.length;
 const content = categoryContent["would-you-rather-couples-spicy"];
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = createSEOMetadata({
   title: `Spicy Would You Rather Questions for Couples (${count}+ Exciting Questions)`,
   description: `Turn up the heat with ${count}+ spicy would you rather questions for couples. Flirty, exciting, and fun questions designed to add passion and playfulness to your relationship.`,
@@ -41,7 +43,7 @@ export default function SpicyPage() {
       <JsonLd data={faqPageSchema(content.faq)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Would You Rather", url: "/would-you-rather-couples" }, { name: "Spicy Would You Rather", url: "/would-you-rather-couples-spicy" }])} />
       <JsonLd data={gameSchema({ name: "Spicy Would You Rather for Couples", description: `${count}+ spicy questions to turn up the heat in your relationship.`, url: "/would-you-rather-couples-spicy", genre: "Romance Game" })} />
-      <JsonLd data={articleSchema({ title: "Spicy Would You Rather Questions for Couples", description: `${count}+ flirty and exciting questions designed to add passion to your relationship.`, url: "/would-you-rather-couples-spicy", image: "/og/would-you-rather-spicy.jpg" })} />
+      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Spicy Would You Rather Fun Questions for Couples | LoveVerse", description: `${count}+ flirty and exciting questions designed to add passion to your relationship.`, url: "/would-you-rather-couples-spicy", image: "/og/would-you-rather-spicy.jpg" })} />
       <JsonLd data={itemListSchema({ name: "Spicy Would You Rather Questions", description: `${count} spicy questions for couples`, url: "/would-you-rather-couples-spicy", numberOfItems: count })} />
       <FloatingCategoryPills />
       <CategoryHero emoji={content.emoji} title={content.title} subtitle={content.subtitle} questionCount={count} features={content.features} />

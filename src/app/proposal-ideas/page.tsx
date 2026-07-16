@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import ProposalIdeasPage from "@/components/proposal/ProposalIdeasPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "200+ Romantic Proposal Ideas (2026) | Best Marriage Proposal, Engagement & Surprise Proposal Ideas | LoveVerse",
+  title: optimizedTitle || "200+ Romantic Proposal Ideas (2026) | Best Engagement Ideas | LoveVerse",
 
   description:
     "Discover 200+ romantic proposal ideas for every couple. Explore beach proposals, rooftop proposals, luxury engagement ideas, surprise proposals, proposal speeches, proposal planning tips, ring ideas, indoor and outdoor proposal setups, and unforgettable ways to propose in 2026.",

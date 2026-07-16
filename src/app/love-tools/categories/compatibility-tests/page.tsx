@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import {
   ArrowRight,
   Heart,
@@ -38,8 +39,9 @@ import {
   websiteSchema,
 } from "@/lib/schema-utils";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Compatibility Tests for Couples — Free Relationship & Love Compatibility Quizzes | LoveVerse",
+  title: optimizedTitle || "Free Compatibility Calculators | Relationship Tests | LoveVerse",
   description: "Take free compatibility tests for couples. Deep-dive assessments to understand your alignment in values, communication, lifestyle, emotional connection, and future goals. Free, instant, and expert-designed.",
   keywords: [
     "compatibility tests for couples",

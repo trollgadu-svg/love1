@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "25+ First Love Letter Examples – How to Express Your Feelings (2026) | LoveVerse",
+  title: optimizedTitle || "25+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
 
   description:
     "Discover 25+ first love letter examples, heartfelt templates, and romantic messages to express your feelings for the first time. Find ready-to-use letters for your girlfriend, boyfriend, crush, or someone special.",

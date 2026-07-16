@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "100+ Short Love Letters – Sweet Romantic Notes & Messages (2026) | LoveVerse",
+  title: optimizedTitle || "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
 
   description:
     "Discover 100+ short love letters, sweet romantic notes, heartfelt message examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special.",

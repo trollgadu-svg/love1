@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import {
   ArrowRight,
   Heart,
@@ -56,8 +57,9 @@ const catIconMap: Record<string, React.ReactNode> = {
   MoonStar: <MoonStar className="w-5 h-5 sm:w-7 sm:h-7" />,
 };
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Love Tools 2026 - Free Relationship Tests, Quizzes & Compatibility Calculators",
+  title: optimizedTitle || "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
   description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
   keywords: [
     "love tools", "relationship tests", "compatibility test for couples",
@@ -146,6 +148,12 @@ export default function LoveToolsPage() {
             >
               Browse All Tools
             </Link>
+            <Link
+              href="/love-tools"
+              className="inline-flex items-center gap-2 rounded-full border border-amber-400 bg-amber-50 px-4 py-2 text-xs md:text-sm font-bold text-amber-700 hover:bg-amber-100 transition"
+            >
+              Classic Tools
+            </Link>
           </div>
 
           {/* Stats */}
@@ -153,8 +161,8 @@ export default function LoveToolsPage() {
             {[
               { value: "15+", label: "Love Tools" },
               { value: "4", label: "Categories" },
-              { value: "2M+", label: "Tests Taken" },
-              { value: "1M+", label: "Couples Helped" },
+              { value: "20k+", label: "Tests Taken" },
+              { value: "40k+", label: "Couples Helped" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <p className="text-2xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">{stat.value}</p>

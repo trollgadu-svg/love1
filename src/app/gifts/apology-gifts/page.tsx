@@ -1,10 +1,12 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
 import { ArrowRight, Gift, Heart } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Apology Gifts (2026): Meaningful Gifts To Say Sorry & Heal Your Relationship | LoveVerse',
+  title: optimizedTitle || "Apology Gifts (2026) | Meaningful Ideas to Heal Relationships | LoveVerse",
   description: 'Discover the most meaningful apology gifts to show you care. From personalized keepsakes to heartfelt experiences, find the perfect sorry gift for girlfriend, boyfriend, wife, or husband.',
   keywords: [
     "apology gifts",

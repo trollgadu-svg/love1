@@ -1,4 +1,5 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -31,6 +32,7 @@ const lastUpdated = "July 7, 2026";
 const totalCategories = 7;
 const personalityTypes = 12;
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = createSEOMetadata({
   title: `Would You Rather Questions for Couples (${count}+ Romantic, Fun & Deep Questions)`,
   description: `Play the ultimate Would You Rather Couples Game with ${count}+ romantic, funny, deep and relationship-building questions for date night. 7 categories, 12 personality types, 100% free. Strengthen your bond today.`,
@@ -154,7 +156,7 @@ export default function WouldYouRatherPage() {
         genre: "Party Game",
       })} />
       <JsonLd data={articleSchema({
-        title: "Would You Rather Questions for Couples",
+        title: optimizedTitle || "50+ Deep Would You Rather Questions for Couples | LoveVerse",
         description: `The ultimate collection of ${count}+ would you rather questions for couples across ${totalCategories} categories — romantic, funny, deep, spicy, long distance, married & new couples.`,
         url: "/would-you-rather-couples",
         datePublished: "2025-01-15",

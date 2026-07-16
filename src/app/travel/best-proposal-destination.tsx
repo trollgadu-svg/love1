@@ -1,3 +1,5 @@
+const pageUrl = "https://myloveverse.com/travel/best-proposal-destinations";
+
 import Link from "next/link";
 import { Metadata } from "next";
 import { Heart, Sparkles, Plane, Camera, MapPin, ArrowRight, Star } from "lucide-react";
@@ -25,8 +27,7 @@ export const metadata: Metadata = {
     "cheap proposal destinations",
     "international proposal destinations",
   ],
-  alternates: {
-    canonical: "https://myloveverse.com/travel/best-proposal-destinations",
+  alternates: { canonical: pageUrl,
   },
   openGraph: {
     title: "Best Proposal Destinations In The World",
@@ -528,8 +529,8 @@ export default function BestProposalDestinationPage() {
           {[
             ["/travel/romantic-destinations", "Paris Romantic Guide"],
             ["/travel/romantic-destinations", "Santorini Romantic Guide"],
-            ["/travel/romantic-destinations/bali-romance", "Bali Romantic Guide"],
-            ["/travel/romantic-destinations/kashmir-romance", "Kashmir Romantic Guide"],
+            ["/travel/romantic-destinations/bali-for-couples", "Bali Romantic Guide"],
+            ["/travel/romantic-destinations/udaipur-romance-guide", "Udaipur Romantic Guide"],
           ].map(([href, title]) => (
             <Link key={href} href={href} className="bg-white rounded-2xl p-6 shadow hover:-translate-y-1 transition-transform">
               <MapPin className="w-8 h-8 mb-3 text-pink-600" />

@@ -1,10 +1,12 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
 const pageUrl = 'https://myloveverse.com/gifts/experience-gifts-for-couples';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Experience Gifts For Couples — Luxury Romantic Escapes & Adventures | LoveVerse',
+  title: optimizedTitle || "Experience Gifts for Couples | Luxury Romantic Escapes | LoveVerse",
   description:
     'Discover curated experience gifts for couples: luxury romantic escapes, adventure experiences, private yacht days, hot air balloon rides, spa retreats, and bucket-list memories designed for two.',
   keywords:

@@ -1,9 +1,11 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, Watch, Compass, Briefcase, DollarSign, Lightbulb, AlertCircle, HelpCircle, Trophy } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Best Gifts For Husband (2026): Unique, Luxury & Romantic Gift Ideas | LoveVerse',
+  title: optimizedTitle || "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
   description:
     'Discover the best gifts for your husband in 2026, including birthday, anniversary, Christmas, and gifts for husbands who have everything. Find thoughtful, luxury, and personalized ideas for every personality.',
   keywords:

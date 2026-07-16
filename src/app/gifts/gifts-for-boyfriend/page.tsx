@@ -1,14 +1,17 @@
-﻿import { Metadata } from 'next';
+﻿import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
 import { realLoveStories } from '../../love-stories/data/realLoveStories';
+const pageUrl = "https://myloveverse.com/gifts/gifts-for-boyfriend";
 
+
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Best Gifts For Boyfriend (2026): 100+ Unique, Romantic & Luxury Ideas | LoveVerse',
+  title: optimizedTitle || "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
   description: 'Complete guide to the best gifts for boyfriend. 100+ gift ideas organized by budget, occasion, and personality. Personalized, luxury, tech, romantic, and experience gifts curated by LoveVerse editors. Expert gift guides, FAQs, and recommendations for every relationship stage.',
   keywords: 'gifts for boyfriend, best gifts for boyfriend, romantic gifts for boyfriend, gift ideas for boyfriend, unique gifts for boyfriend, luxury gifts for boyfriend, personalized gifts, anniversary gifts, birthday gifts, Christmas gifts, Valentines gifts, long distance gifts, tech gifts, experience gifts',
-  alternates: {
-    canonical: 'https://myloveverse.com/gifts/gifts-for-boyfriend',
+  alternates: { canonical: pageUrl,
   },
   openGraph: {
     title: 'Best Gifts For Boyfriend (2026): 100+ Unique, Romantic & Luxury Ideas | LoveVerse',

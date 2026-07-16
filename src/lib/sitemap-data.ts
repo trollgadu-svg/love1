@@ -350,5 +350,4 @@ export const staticPagePaths = [
 
   "/",
   "/love-stories/submit",
-  "/tools",
 ];

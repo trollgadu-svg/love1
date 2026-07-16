@@ -1,4 +1,7 @@
-import { romanticDestinations } from "@/data/travel/romanticDestinations";
+const pageUrl = "https://myloveverse.com/travel";
+
+import { romanticDestinations } from "@/data/travel/romanticDestinations"
+import { getSEOTitle } from '@/lib/seo-utils';
 import { honeymoonDestinations } from "@/data/travel/honeymoonDestinations";
 import { proposalDestinations } from "@/data/travel/proposalDestinations";
 import Link from "next/link";
@@ -11,9 +14,10 @@ import {
   CheckCircle
 } from "lucide-react";
 
+const optimizedTitle = getSEOTitle(__filename);
+
 export const metadata = {
-  title:
-    "Best Romantic Destinations, Honeymoon Guides & Proposal Ideas | LoveVerse",
+  title: optimizedTitle || "Best Romantic Destinations & Honeymoon Guides for Couples (2026) | LoveVerse",
 
   description:
     "Discover romantic destinations, honeymoon guides, proposal destinations, luxury couple getaways, travel itineraries and unforgettable love-inspired adventures worldwide.",
@@ -31,8 +35,7 @@ export const metadata = {
     "LoveVerse",
   ],
 
-  alternates: {
-    canonical: "https://myloveverse.com/travel",
+  alternates: { canonical: pageUrl,
   },
 
   openGraph: {
@@ -116,10 +119,11 @@ const footerHubLinks = [
     { title: "Honeymoon Destinations", href: "/travel/honeymoon-destinations" },
     { title: "Proposal Destinations", href: "/travel/proposal-destinations" },
     { title: "Travel Date Ideas", href: "/date-ideas/travel-date-ideas" },
-    { title: "Paris Guide", href: "/travel/paris-for-couples" },
-    { title: "Maldives Guide", href: "/travel/maldives-honeymoon-guide" },
-    { title: "Bali Guide", href: "/travel/bali-romantic-guide" },
-    { title: "Santorini Guide", href: "/travel/santorini-romantic-guide" },
+    { title: "Paris Guide", href: "/travel/romantic-destinations/paris-for-couples" },
+    { title: "Maldives Guide", href: "/travel/romantic-destinations/maldives-honeymoon-guide" },
+    { title: "Bali Guide", href: "/travel/romantic-destinations/bali-for-couples" },
+    { title: "Santorini Guide", href: "/travel/romantic-destinations/santorini-romance-guide" },
+    { title: "Stargazing For Couples", href: "/travel/romantic-destinations/stargazing-for-couples" },
   ]},
   { category: "Relationships", links: [
     { title: "Date Ideas", href: "/date-ideas" },

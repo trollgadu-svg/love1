@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title:
-    "100+ Love Letters for Boyfriend – Romantic Examples & Templates (2026) | LoveVerse",
+  title: optimizedTitle || "100+ Best Love Letters for Boyfriend – Examples (2026) | LoveVerse",
 
   description:
     "Discover 100+ romantic love letters for your boyfriend, heartfelt letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, and deepest feelings.",

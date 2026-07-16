@@ -1,9 +1,11 @@
-import { Metadata } from "next";
+import { Metadata } from "next"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import DateIdeasLocationPage, { LocationData } from "@/components/dateIdeas/DateIdeasLocationPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
-  title: "25 Best Date Ideas In Goa For Couples (2026) | LoveVerse",
+  title: optimizedTitle || "25 Best Date Ideas In Goa (2026) | LoveVerse",
   description:
     "From private beach dinners and luxury resorts to sunset cruises and hidden cafés, Goa is one of India's most romantic destinations. Discover 25 curated date ideas in Goa for couples.",
   keywords: [

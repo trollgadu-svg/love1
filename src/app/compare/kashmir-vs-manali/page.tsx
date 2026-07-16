@@ -1,7 +1,10 @@
 import Link from "next/link";
-import { SmartImage } from "@/components/ui/SmartImage";
+import { SmartImage } from "@/components/ui/SmartImage"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
+const pageUrl = "https://myloveverse.com/compare/kashmir-vs-manali";
+
 import {
   Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
   Gem, ArrowRight, Mountain, Building2, Sailboat,
@@ -9,8 +12,9 @@ import {
   CheckCircle, Star, Award, TrendingUp
 } from "lucide-react";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: "Kashmir vs Manali: Best Honeymoon Destination Comparison 2026 | LoveVerse",
+  title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
   description: "Detailed Kashmir vs Manali comparison for honeymoon 2026 — compare cost, romance, weather, luxury hotels, food scene, and choose the perfect mountain escape for your love story.",
   keywords: [
     "Kashmir vs Manali",
@@ -27,7 +31,7 @@ export const metadata: Metadata = {
     "adventure honeymoon destinations",
     "LoveVerse",
   ],
-  alternates: { canonical: "https://myloveverse.com/compare/kashmir-vs-manali" },
+  alternates: { canonical: pageUrl },
   openGraph: {
     title: "Kashmir vs Manali: Best Honeymoon Destination Comparison 2026",
     description: "Compare Kashmir and Manali honeymoons — cost, romance, weather, luxury hotels, food scene and choose the perfect mountain escape.",

@@ -1,3 +1,5 @@
+const pageUrl = "/love-tools/love-language-quiz";
+
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -31,8 +33,7 @@ export const metadata: Metadata = {
     "relationship advice",
   ],
 
-  alternates: {
-    canonical: "/love-tools/love-language-quiz",
+  alternates: { canonical: pageUrl,
   },
 
   robots: {

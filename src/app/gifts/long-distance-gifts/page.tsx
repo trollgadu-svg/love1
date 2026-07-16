@@ -1,10 +1,12 @@
-import { Metadata } from 'next';
+import { Metadata } from 'next'
+import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
 import { ArrowRight, Gift, Heart } from 'lucide-react';
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: 'Long Distance Relationship Gifts (2026): Thoughtful Ideas For LDR Couples | LoveVerse',
+  title: optimizedTitle || "Long Distance Gifts (2026) | 50+ Thoughtful Ideas | LoveVerse",
   description: 'Discover the best long distance relationship gifts to bridge the miles. From personalized keepsakes and surprise care packages to experience gifts for LDR couples curated by LoveVerse.',
   keywords: 'long distance gifts, long distance relationship gifts, LDR gifts, gifts for long distance couples, long distance gifts for girlfriend, long distance gifts for boyfriend, long distance gifts for wife, long distance gifts for husband, personalized long distance gifts, romantic long distance gifts, care package ideas, missing you gifts, virtual date gifts, long distance anniversary gifts, best long distance gifts 2026, LDR care package, long distance couple gifts, long distance birthday gifts',
   openGraph: {

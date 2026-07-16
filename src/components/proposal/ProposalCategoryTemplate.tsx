@@ -282,7 +282,7 @@ function InternalLinksSection() {
     { label: "Proposal Quotes", href: "/quotes/love-proposal-quotes" },
     { label: "Proposal Gifts", href: "/gifts/proposal-gifts" },
     { label: "Love Calculator", href: "/love-games/love-calculator" },
-    { label: "Marriage Quotes", href: "/quotes/quotes/quotes/marriage-quotes" },
+    { label: "Marriage Quotes", href: "/quotes/marriage-quotes" },
     { label: "Date Ideas", href: "/date-ideas" },
     { label: "Proposal Letters", href: "/love-letters" },
     { label: "All Proposal Ideas", href: "/proposal-ideas" },

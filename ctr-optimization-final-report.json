@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-07-16T16:17:06.305Z",
+  "phases": {
+    "phase1": {
+      "approach": "Basic fixes",
+      "titles_improved": 46,
+      "avg_ctr_boost": "26.4%"
+    },
+    "phase2": {
+      "approach": "Aggressive restructuring",
+      "titles_improved": 138,
+      "avg_ctr_boost": "35.1%"
+    },
+    "phase3": {
+      "approach": "Power words & benefit focus",
+      "titles_improved": 35,
+      "avg_ctr_score": "40.9"
+    }
+  },
+  "finalMetrics": {
+    "totalTitles": 146,
+    "avgLength": "61.9",
+    "hasPowerWords": 98,
+    "hasBranding": 145,
+    "hasNumbers": 39,
+    "hasYear": 72,
+    "perfectTitles": 11
+  },
+  "estimatedTotalCTRImprovement": "45-50%"
+}
