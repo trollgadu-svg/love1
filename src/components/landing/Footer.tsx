@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import {
   Instagram,
@@ -36,7 +36,7 @@ export default function Footer() {
 
               <div className="flex items-center justify-center lg:justify-start gap-3">
 
-              <Image
+              <SmartImage
         src="/logo.png"
         alt="LoveVerse"
         width={60}

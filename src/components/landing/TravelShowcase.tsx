@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -67,7 +67,7 @@ export default function TravelShowcase() {
             className="lg:col-span-2 relative overflow-hidden rounded-[20px] sm:rounded-[40px] min-h-[280px] sm:min-h-[550px] lg:min-h-[650px] group"
           >
             <div className="absolute inset-0">
-              <Image
+              <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780857649/azrul-aziz-DsvY9NRykRg-unsplash_ttbkjt.jpg"
                 alt="Best Romantic Destinations - Dreamy travel experiences for couples on LoveVerse"
                 fill

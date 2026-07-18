@@ -49,7 +49,7 @@ import {
   Music,
   MessageSquare,
 } from "lucide-react";
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 
 // ── Sub-menu definitions ──────────────────────────────────────────
 interface SubItem {
@@ -239,9 +239,7 @@ const NAV_SECTIONS: NavSection[] = [
       // By Type
       { label: "— By Type —", href: "#", icon: <Plane className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Long Distance Date Ideas", href: "/date-ideas/long-distance-date-ideas", icon: <MapPin className="w-[15px] h-[15px]" /> },
-      { label: "Travel Date Ideas", href: "/date-ideas/travel-date-ideas", icon: <Plane className="w-[15px] h-[15px]" /> },
-      { label: "Honeymoon Date Ideas", href: "/date-ideas/travel/honeymoon-destinations-date-ideas", icon: <Ship className="w-[15px] h-[15px]" /> },
-      // City Guides
+            // City Guides
       { label: "— City Guides —", href: "#", icon: <MapPin className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Mumbai", href: "/date-ideas/mumbai", icon: <MapPin className="w-[15px] h-[15px]" /> },
       { label: "Delhi", href: "/date-ideas/delhi", icon: <MapPin className="w-[15px] h-[15px]" /> },
@@ -484,7 +482,7 @@ export default function Navbar() {
               href="/"
               className="flex items-center gap-2 sm:gap-3 min-w-0"
             >
-              <Image
+              <SmartImage
                 src="/logo.png"
                 alt="LoveVerse"
                 width={70}
@@ -548,7 +546,7 @@ export default function Navbar() {
             {/* ── TOP HEADER ── */}
             <div className="flex items-center justify-between mb-6 px-1 pt-1">
               <div className="flex items-center gap-3">
-                <Image
+                <SmartImage
                   src="/logo.png"
                   alt="LoveVerse"
                   width={70}

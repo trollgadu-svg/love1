@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -72,7 +72,7 @@ export default function ProposalIdeasHomeSection() {
             className="lg:col-span-2 relative overflow-hidden rounded-[20px] sm:rounded-[40px] min-h-[280px] sm:min-h-[550px] lg:min-h-[650px] group"
           >
             <div className="absolute inset-0">
-              <Image
+              <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780858392/quino-al-mBQIfKlvowM-unsplash_d7gfr9.jpg"
                 alt="Beach Sunset Proposal - Dreamy romantic proposal ideas on LoveVerse"
                 fill
