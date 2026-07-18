@@ -35,7 +35,7 @@ export const metadata: Metadata = createSEOMetadata({
     "deep date night questions",
   ],
   ogImage: "/og/would-you-rather-deep.jpg",
-});
+  });
 
 export default function DeepPage() {
   return (

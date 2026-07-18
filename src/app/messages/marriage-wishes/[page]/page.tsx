@@ -1,5 +1,6 @@
 // src/app/messages/marriage-wishes/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { marriage_wishes } from "../marriage-wishesMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/marriage-wishes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Marriage Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more marriage messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"marriage","context":"Marriage messages related to marriage"},{"entity":"wedding","context":"Marriage messages related to wedding"},{"entity":"blessings","context":"Marriage messages related to blessings"},{"entity":"love","context":"Marriage messages related to love"},{"entity":"couple","context":"Marriage messages related to couple"},{"entity":"commitment","context":"Marriage messages related to commitment"},{"entity":"joy","context":"Marriage messages related to joy"},{"entity":"union","context":"Marriage messages related to union"},{"entity":"future","context":"Marriage messages related to future"},{"entity":"happiness","context":"Marriage messages related to happiness"},{"entity":"togetherness","context":"Marriage messages related to togetherness"}];
   const keywordCluster = ["marriage wishes","marriage blessings","married couple messages","newlywed wishes","marriage congratulations","marriage quotes","marriage captions","marriage SMS","marriage status","marriage Instagram captions","marriage Facebook status","marriage WhatsApp status","marriage wishes for couple","marriage messages for daughter","marriage messages for son","marriage messages for friend","newlywed messages","married life wishes","marriage love messages","marriage poems","marriage prayers","marriage celebration texts","marriage card messages","marriage advice messages","happy marriage wishes","strong marriage messages","marriage commitment texts","marriage forever texts","marriage joy texts","marriage happiness texts","marriage growth texts","marriage partnership texts","marriage understanding texts","marriage love notes","LoveVerse marriage wishes"];
   const basePath = "/messages/marriage-wishes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Marriage Wishes", description: "Discover 500+ marriage wishes, couple blessings and romantic messages for newlyweds and married couples.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

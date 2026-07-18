@@ -1,5 +1,6 @@
 // src/app/messages/morning-texts-for-him/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { morning_texts_for_him } from "../morning-texts-for-himMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/morning-texts-for-him";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Morning Texts for Him Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more morning texts for him messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"morning","context":"Morning Texts for Him messages related to morning"},{"entity":"love","context":"Morning Texts for Him messages related to love"},{"entity":"romance","context":"Morning Texts for Him messages related to romance"},{"entity":"encouragement","context":"Morning Texts for Him messages related to encouragement"},{"entity":"caring","context":"Morning Texts for Him messages related to caring"},{"entity":"relationship","context":"Morning Texts for Him messages related to relationship"},{"entity":"motivation","context":"Morning Texts for Him messages related to motivation"},{"entity":"happiness","context":"Morning Texts for Him messages related to happiness"},{"entity":"devotion","context":"Morning Texts for Him messages related to devotion"},{"entity":"attention","context":"Morning Texts for Him messages related to attention"},{"entity":"kindness","context":"Morning Texts for Him messages related to kindness"}];
   const keywordCluster = ["morning texts for him","good morning messages for him","romantic morning texts for boyfriend","wake up texts for him","morning wishes for him","sweet good morning for him","morning love notes for him","good morning boyfriend texts","morning SMS for him","LoveVerse morning for him","cute morning texts for him","good morning handsome texts","morning paragraphs for him","motivational morning texts for him"];
   const basePath = "/messages/morning-texts-for-him";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Morning Texts for Him", description: "Discover 500+ morning texts for him, sweet good morning messages and romantic wake-up notes for the man you love.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

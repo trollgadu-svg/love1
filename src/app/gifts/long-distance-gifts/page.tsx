@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Long Distance Relationship Gifts That Bridge The Miles | LoveVerse',
+    title: "Long Distance Gifts (2026) | 50+ Thoughtful Ideas | LoveVerse",
     description: 'Personalized keepsakes, surprise care packages, and experience gifts for long distance couples curated by LoveVerse.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998542/harper-sunday-uRuF9ABj0NY-unsplash_lzjp6i.jpg'],
   },
@@ -34,8 +34,8 @@ const images = {
   img3: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg',
   img4: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998537/nexaro-studio-FgTgTAyCgwQ-unsplash_adq5en.jpg',
   img5: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/carlos-esteves-1MWbwTaeJIA-unsplash_egsyva.jpg',
-  img6: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998545/jonathan-borba-HB0bE23amYY-unsplash_fez7dy.jpg',
-  candles: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998549/micheile-henderson-SbyQ8bLrLpU-unsplash_kp9dtz.jpg',
+  img6: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1200&auto=format&fit=crop',
+  candles: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop',
 };
 
 const SectionDivider = () => (

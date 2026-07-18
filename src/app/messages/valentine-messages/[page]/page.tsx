@@ -1,5 +1,6 @@
 // src/app/messages/valentine-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { valentine_messages } from "../valentine-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/valentine-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Valentine Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more valentine messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -49,7 +50,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"valentine","context":"Valentine messages related to valentine"},{"entity":"love","context":"Valentine messages related to love"},{"entity":"romance","context":"Valentine messages related to romance"},{"entity":"passion","context":"Valentine messages related to passion"},{"entity":"relationship","context":"Valentine messages related to relationship"},{"entity":"affection","context":"Valentine messages related to affection"},{"entity":"celebration","context":"Valentine messages related to celebration"},{"entity":"devotion","context":"Valentine messages related to devotion"},{"entity":"heart","context":"Valentine messages related to heart"},{"entity":"desire","context":"Valentine messages related to desire"},{"entity":"commitment","context":"Valentine messages related to commitment"}];
   const keywordCluster = ["valentine messages","valentine texts","valentine wishes","valentine love messages","valentine quotes","valentine captions","valentine SMS","valentine status","valentine Instagram captions","valentine Facebook status","valentine WhatsApp status","valentine messages for him","valentine messages for her","valentine messages for boyfriend","valentine messages for girlfriend","valentine messages for husband","valentine messages for wife","valentine love quotes","valentine paragraphs","valentine poems","valentine letters","valentine day messages","valentine day wishes","valentine day quotes","valentine day SMS","LoveVerse valentine messages","happy valentine messages","valentine romance texts","valentine surprise texts","valentine love notes","valentine greetings","valentine wishes for lover","valentine day love messages","valentine celebration texts","valentine heart messages"];
   const basePath = "/messages/valentine-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Valentine Messages", description: "Discover 500+ Valentine messages, romantic love texts and heartfelt wishes for your special someone on Valentine's Day.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

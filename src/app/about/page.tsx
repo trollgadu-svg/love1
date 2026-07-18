@@ -26,9 +26,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/about",
   },
-  openGraph: {
-    url: "https://myloveverse.com/about",
-  },
+  
+    openGraph: {
+      title: "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
+      description: "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
+      url: "https://myloveverse.com/about",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/about-og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
+        },
+      ],
+    },
+
+    twitter: {
+      card: "summary_large_image",
+      title: "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
+      description: "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
+      images: ["/og/about-og.jpg"],
+    },
 };
 
 const features = [
@@ -116,7 +136,7 @@ export default function AboutPage() {
 
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link
-                href="/proposal-ideas/page/1"
+                href="/proposal-ideas"
                 className="group inline-flex items-center justify-center gap-3 rounded-full bg-[#09122C] px-8 py-4 text-white font-bold text-sm sm:text-base shadow-lg hover:scale-105 transition-all duration-300"
               >
                 Explore LoveVerse
@@ -335,7 +355,7 @@ export default function AboutPage() {
 
               <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Link
-                  href="/proposal-ideas/page/1"
+                  href="/proposal-ideas"
                   className="group inline-flex items-center justify-center gap-3 rounded-full bg-white px-8 py-4 text-[#09122C] font-bold text-sm sm:text-base shadow-lg hover:scale-105 transition-all duration-300"
                 >
                   Explore Premium Ideas

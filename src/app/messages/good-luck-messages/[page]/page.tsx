@@ -1,5 +1,6 @@
 // src/app/messages/good-luck-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { good_luck_messages } from "../good-luck-messagesMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/good-luck-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Good Luck Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more good luck messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"success","context":"Good Luck messages related to success"},{"entity":"encouragement","context":"Good Luck messages related to encouragement"},{"entity":"support","context":"Good Luck messages related to support"},{"entity":"confidence","context":"Good Luck messages related to confidence"},{"entity":"love","context":"Good Luck messages related to love"},{"entity":"belief","context":"Good Luck messages related to belief"},{"entity":"motivation","context":"Good Luck messages related to motivation"},{"entity":"growth","context":"Good Luck messages related to growth"},{"entity":"achievement","context":"Good Luck messages related to achievement"},{"entity":"partnership","context":"Good Luck messages related to partnership"},{"entity":"positivity","context":"Good Luck messages related to positivity"}];
   const keywordCluster = ["good luck messages","encouragement texts","supportive messages","good luck wishes for boyfriend","good luck wishes for girlfriend","good luck wishes for husband","good luck wishes for wife","success messages for partner","you can do it texts","best of luck messages","exam wishes for partner","interview wishes for partner","LoveVerse good luck messages","good luck quotes","encouragement quotes","support quotes","good luck SMS","good luck captions","good luck paragraphs","good luck prayers","good luck blessings","good luck for exam texts","good luck for interview texts","good luck for presentation texts","good luck for competition texts","good luck for new job texts","good luck for new beginning texts"];
   const basePath = "/messages/good-luck-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Good Luck Messages", description: "Discover 500+ good luck messages, encouragement texts and supportive wishes for your partner's success.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

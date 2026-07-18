@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Apology Gifts That Speak From The Heart | LoveVerse',
+    title: "Apology Gifts (2026) | Meaningful Ideas to Heal Relationships | LoveVerse",
     description: 'Curated apology gifts to help you express regret and rebuild connection with a meaningful keepsake or experience.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg'],
   },
@@ -51,7 +51,7 @@ const images = {
   img3: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998544/kira-auf-der-heide-IPx7J1n_xUc-unsplash_gep3lq.jpg',
   img4: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998537/nexaro-studio-FgTgTAyCgwQ-unsplash_adq5en.jpg',
   img5: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/carlos-esteves-1MWbwTaeJIA-unsplash_egsyva.jpg',
-  proposal: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998545/jonathan-borba-HB0bE23amYY-unsplash_fez7dy.jpg',
+  proposal: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop',
 };
 
 const SectionDivider = () => (

@@ -510,7 +510,7 @@ The feeling of being completely present with someone they love.
 
 Those moments become lasting memories because they are rooted in genuine connection.
 
-If you are planning a romantic getaway, explore our <a href="/love-stories/honeymoon-ideas" class="text-[#B76E79] underline font-semibold hover:opacity-80 transition-opacity">honeymoon ideas</a> for extended beachside romance.
+If you are planning a romantic getaway, explore our <a href="/love-stories/travel/honeymoon-destinations-ideas" class="text-[#B76E79] underline font-semibold hover:opacity-80 transition-opacity">honeymoon ideas</a> for extended beachside romance.
 `
     },
 

@@ -78,7 +78,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Compatibility Tests for Couples — Free Relationship & Love Compatibility Quizzes",
+    title: "Free Compatibility Calculators | Relationship Tests | LoveVerse",
     description: "Take free relationship compatibility tests. Understand alignment in values, communication, lifestyle, and future goals.",
     images: ["https://myloveverse.com/og/love-tools.jpg"],
   },

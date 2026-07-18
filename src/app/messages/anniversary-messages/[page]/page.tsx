@@ -1,5 +1,6 @@
 // src/app/messages/anniversary-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { anniversary_messages } from "../anniversary-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/anniversary-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Anniversary Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more anniversary messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"marriage","context":"Anniversary messages related to marriage"},{"entity":"couples","context":"Anniversary messages related to couples"},{"entity":"commitment","context":"Anniversary messages related to commitment"},{"entity":"relationship","context":"Anniversary messages related to relationship"},{"entity":"celebration","context":"Anniversary messages related to celebration"},{"entity":"love","context":"Anniversary messages related to love"},{"entity":"romance","context":"Anniversary messages related to romance"},{"entity":"wedding","context":"Anniversary messages related to wedding"},{"entity":"dating","context":"Anniversary messages related to dating"},{"entity":"memories","context":"Anniversary messages related to memories"},{"entity":"milestones","context":"Anniversary messages related to milestones"}];
   const keywordCluster = ["anniversary messages","romantic anniversary wishes","happy anniversary messages","anniversary captions","wedding anniversary wishes","anniversary quotes","relationship anniversary","anniversary text","anniversary greetings","anniversary status","anniversary message for husband","anniversary message for wife","love anniversary wishes","milestone anniversary messages","anniversary love notes","wedding celebration texts","couple anniversary wishes","romantic anniversary texts","anniversary sayings","anniversary love letters","anniversary wishes for couples","happy wedding anniversary","anniversary blessing","anniversary poems","anniversary reminder","anniversary prayer","anniversary vows","golden anniversary wishes","silver anniversary wishes","anniversary card messages","1st anniversary wishes","10th anniversary wishes","25th anniversary wishes","50th anniversary wishes","LoveVerse anniversary messages","anniversary Instagram captions","anniversary Facebook status","anniversary SMS","anniversary WhatsApp messages","romantic celebration texts"];
   const basePath = "/messages/anniversary-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

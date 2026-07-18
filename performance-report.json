@@ -1,0 +1,310 @@
+{
+  "generatedAt": "2026-07-18T10:39:08.780Z",
+  "summary": {
+    "totalPages": 427,
+    "averageResponseTime": "8820ms",
+    "maxResponseTime": "38266ms",
+    "minResponseTime": "0ms",
+    "averagePageSize": "482.1KB",
+    "maxPageSize": "1236.2KB",
+    "minPageSize": "0.0KB",
+    "redirectChains": 0,
+    "slowPagesCount": 404,
+    "statusDistribution": {
+      "200": 416,
+      "error": 11
+    }
+  },
+  "slowPages": [
+    {
+      "url": "https://myloveverse.com",
+      "time": 38266
+    },
+    {
+      "url": "https://myloveverse.com",
+      "time": 38209
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/luxury-date-ideas",
+      "time": 29796
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/summer-date-ideas",
+      "time": 28547
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/anniversary-date-ideas",
+      "time": 26844
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/art-gallery-workshop-anniversary",
+      "time": 25645
+    },
+    {
+      "url": "https://myloveverse.com/gifts/gifts-for-husband",
+      "time": 25256
+    },
+    {
+      "url": "https://myloveverse.com/gifts/personalized-romantic-gifts",
+      "time": 25164
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas",
+      "time": 25110
+    },
+    {
+      "url": "https://myloveverse.com/travel/romantic-destinations/stargazing-for-couples",
+      "time": 24080
+    },
+    {
+      "url": "https://myloveverse.com/gifts/luxury-romantic-gifts",
+      "time": 23921
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/first-date-ideas",
+      "time": 22348
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/romantic-date-ideas",
+      "time": 22150
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/riverfront-sunset-cruise-anniversary",
+      "time": 22014
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/mumbai",
+      "time": 21486
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/christmas-date-ideas",
+      "time": 21168
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/goa",
+      "time": 20879
+    },
+    {
+      "url": "https://myloveverse.com/gifts/proposal-gifts",
+      "time": 20845
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/double-date-ideas",
+      "time": 20790
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/mountain-picnic-hike-anniversary",
+      "time": 20555
+    },
+    {
+      "url": "https://myloveverse.com/love-games/couple-quiz",
+      "time": 20342
+    },
+    {
+      "url": "https://myloveverse.com/love-letters/anniversary-love-letters",
+      "time": 20248
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/city-culture-evening-anniversary",
+      "time": 20144
+    },
+    {
+      "url": "https://myloveverse.com/love-games/love-calculator",
+      "time": 20063
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/cozy-home-movie-night-anniversary",
+      "time": 19987
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/paris",
+      "time": 19872
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/outdoor-date-ideas",
+      "time": 19165
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/rainy-day-date-ideas",
+      "time": 19003
+    },
+    {
+      "url": "https://myloveverse.com/compare/goa-vs-maldives",
+      "time": 18629
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/proposal-date-ideas",
+      "time": 18593
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/cute-date-ideas",
+      "time": 18452
+    },
+    {
+      "url": "https://myloveverse.com/gifts/under-2000",
+      "time": 18313
+    },
+    {
+      "url": "https://myloveverse.com/love-letters",
+      "time": 18169
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/private-cooking-class-anniversary",
+      "time": 17833
+    },
+    {
+      "url": "https://myloveverse.com/compare/kashmir-vs-manali",
+      "time": 17531
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/winter-date-ideas",
+      "time": 16810
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/date-night-ideas",
+      "time": 16710
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/hyderabad",
+      "time": 16590
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/vineyard-wine-tasting-anniversary",
+      "time": 16483
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/honeymoon-date-ideas",
+      "time": 16126
+    },
+    {
+      "url": "https://myloveverse.com/gifts/under-500",
+      "time": 15656
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/delhi",
+      "time": 15553
+    },
+    {
+      "url": "https://myloveverse.com/disclaimer",
+      "time": 15553
+    },
+    {
+      "url": "https://myloveverse.com/date-ideas/indoor-date-ideas",
+      "time": 15488
+    },
+    {
+      "url": "https://myloveverse.com/gifts/under-10000",
+      "time": 15372
+    },
+    {
+      "url": "https://myloveverse.com/attachment-style/fearful-avoidant",
+      "time": 14749
+    },
+    {
+      "url": "https://myloveverse.com/love-letter-generator",
+      "time": 14446
+    },
+    {
+      "url": "https://myloveverse.com/contact-us-surprise",
+      "time": 14148
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/some-goodbyes-never-end",
+      "time": 14139
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/emotional-love-stories",
+      "time": 13905
+    }
+  ],
+  "redirectChains": [],
+  "pageSizeRanking": [
+    {
+      "url": "https://myloveverse.com/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
+      "sizeKB": "1236.2"
+    },
+    {
+      "url": "https://myloveverse.com/relationship-advice/communication/how-to-be-a-better-partner",
+      "sizeKB": "991.2"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-map-of-places-we-never-planned",
+      "sizeKB": "813.7"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-photograph-that-waited-twenty-years",
+      "sizeKB": "812.3"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-stargazing-night-that-changed-everything",
+      "sizeKB": "811.9"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-coffee-shop-promise",
+      "sizeKB": "811.3"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-voice-note-i-never-deleted",
+      "sizeKB": "810.9"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-bench-by-the-river-where-we-found-each-other",
+      "sizeKB": "810.7"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-lighthouse-sunset-love-story",
+      "sizeKB": "810.5"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-notes-she-never-knew-i-kept",
+      "sizeKB": "810.0"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-seat-27a-love-story",
+      "sizeKB": "809.5"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-project-partner-i-never-forgot",
+      "sizeKB": "808.5"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-wrong-number-that-became-my-forever",
+      "sizeKB": "808.3"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-canteen-table-by-the-window",
+      "sizeKB": "807.9"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-lost-wallet-that-found-love",
+      "sizeKB": "807.7"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-train-to-college-and-her",
+      "sizeKB": "807.3"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-bookstore-date-we-never-planned",
+      "sizeKB": "806.9"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-lake-house-weekend-that-became-forever",
+      "sizeKB": "806.5"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-sunflower-garden-promise",
+      "sizeKB": "806.3"
+    },
+    {
+      "url": "https://myloveverse.com/love-stories/the-letter-she-wrote-before-we-met",
+      "sizeKB": "805.6"
+    }
+  ],
+  "responseTimeDistribution": {
+    "under1s": 0,
+    "under2s": 2,
+    "under3s": 10,
+    "under5s": 29,
+    "over5s": 375
+  }
+}

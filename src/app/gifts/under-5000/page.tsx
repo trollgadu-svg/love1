@@ -13,7 +13,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts/under-5000",
   },
-};
+
+    openGraph: {
+      title: "Premium Designer Watch",
+      description: "Discover premium romantic gifts under ₹5,000 ($60) featuring luxury jewelry, exclusive experiences, and bespoke gifts for couples. Curated by LoveVerse editors.",
+      url: "https://myloveverse.com/gifts/under-5000",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Premium Designer Watch",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Best Premium Gifts Under ₹5,000 (2026) | LoveVerse",
+      description: "Discover premium romantic gifts under ₹5,000 ($60) featuring luxury jewelry, exclusive experiences, and bespoke gifts for couples. Curated by LoveVerse editors.",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 const PriceTag = ({ inr }: { inr: number }) => (
   <span className="flex items-baseline gap-1.5">

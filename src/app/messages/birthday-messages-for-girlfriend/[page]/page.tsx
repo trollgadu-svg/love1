@@ -1,5 +1,6 @@
 // src/app/messages/birthday-messages-for-girlfriend/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { birthday_messages_for_girlfriend } from "../birthday-messages-for-girlfriendMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/birthday-messages-for-girlfriend";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Birthday Girlfriend Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more birthday girlfriend messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"birthday","context":"Birthday Girlfriend messages related to birthday"},{"entity":"celebration","context":"Birthday Girlfriend messages related to celebration"},{"entity":"love","context":"Birthday Girlfriend messages related to love"},{"entity":"girlfriend","context":"Birthday Girlfriend messages related to girlfriend"},{"entity":"romance","context":"Birthday Girlfriend messages related to romance"},{"entity":"joy","context":"Birthday Girlfriend messages related to joy"},{"entity":"happiness","context":"Birthday Girlfriend messages related to happiness"},{"entity":"affection","context":"Birthday Girlfriend messages related to affection"},{"entity":"appreciation","context":"Birthday Girlfriend messages related to appreciation"},{"entity":"special","context":"Birthday Girlfriend messages related to special"},{"entity":"relationship","context":"Birthday Girlfriend messages related to relationship"}];
   const keywordCluster = ["birthday messages for girlfriend","birthday wishes for girlfriend","girlfriend birthday texts","happy birthday girlfriend","birthday love messages for her","birthday SMS for girlfriend","birthday captions for girlfriend","birthday quotes for girlfriend","girlfriend birthday paragraphs","LoveVerse birthday girlfriend"];
   const basePath = "/messages/birthday-messages-for-girlfriend";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Birthday Messages for Girlfriend", description: "Discover 500+ birthday messages for girlfriend, romantic birthday wishes and sweet texts for her special day.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

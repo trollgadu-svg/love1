@@ -44,27 +44,17 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Love Bombing Test – Free Quiz: Are You Being Love Bombed?",
+    title: "Love Bombing Test – Free Quiz: Are You Being Love Bombed? | LoveVerse",
     description:
       "Take this free love bombing test to discover if you're experiencing emotional manipulation. Get instant results and personalized advice.",
     images: ["/og/love-tools.jpg"],
   },
-  alternates: {
-    canonical: "https://myloveverse.com/love-tools/love-bombing-test",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
-  },
 };
 
-export default function Layout({ children }: { children: React.ReactNode }) {
+export default function Layout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return <>{children}</>;
 }

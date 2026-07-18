@@ -1,5 +1,6 @@
 // src/app/messages/soulmate-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { soulmate_messages } from "../soulmate-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/soulmate-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Soulmate Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more soulmate messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"soulmate","context":"Soulmate messages related to soulmate"},{"entity":"twin flame","context":"Soulmate messages related to twin flame"},{"entity":"soul","context":"Soulmate messages related to soul"},{"entity":"destiny","context":"Soulmate messages related to destiny"},{"entity":"love","context":"Soulmate messages related to love"},{"entity":"connection","context":"Soulmate messages related to connection"},{"entity":"eternal","context":"Soulmate messages related to eternal"},{"entity":"spiritual","context":"Soulmate messages related to spiritual"},{"entity":"fate","context":"Soulmate messages related to fate"},{"entity":"bond","context":"Soulmate messages related to bond"},{"entity":"kindred spirit","context":"Soulmate messages related to kindred spirit"}];
   const keywordCluster = ["soulmate messages","twin flame texts","soul connection messages","eternal love notes","soulmate quotes","twin flame messages","soulmate texts for him","soulmate texts for her","soul connection texts","kindred spirit messages","soulmate love letters","LoveVerse soulmate messages"];
   const basePath = "/messages/soulmate-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

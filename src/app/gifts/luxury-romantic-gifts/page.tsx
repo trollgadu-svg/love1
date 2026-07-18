@@ -17,23 +17,27 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://myloveverse.com/gifts/luxury-romantic-gifts',
   },
-  openGraph: {
-    title: 'Luxury Romantic Gifts (2026): 101 Premium Gift Ideas | LoveVerse',
-    description: 'Discover premium jewelry, luxury travel experiences, and unforgettable romantic gifts that tell a story.',
-    images: [
-      {
-        url: "https://myloveverse.com/gifts/luxury-romantic-gifts",
-        width: 1200,
-        height: 630,
-        alt: 'Luxury Romantic Gifts',
-      },
-    ],
-  },
+  
+    openGraph: {
+      title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      description: "Discover luxury romantic gifts for girlfriends, boyfriends, wives, husbands, anniversaries, proposals, and special occasions. Explore premium jewelry, luxury travel experiences, designer gifts, and unforgettable romantic surprises.",
+      url: "/og/gifts.jpg",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+        },
+      ],
+    },
   twitter: {
     card: 'summary_large_image',
-    title: 'Luxury Romantic Gifts — LoveVerse',
+    title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
     description: 'Premium gift ideas and curated luxury experiences for couples.',
-    images: ['/og/luxury-romantic-gifts.jpg'],
+    images: ['/og/gifts.jpg'],
   },
 };
 
@@ -54,7 +58,7 @@ const editorPicks = [
     title: 'Best Luxury Experience',
     item: 'Maldives Overwater Villa',
     description: 'A private water villa retreat where romance meets flawless service, ocean views, and memorable indulgence.',
-    image: 'https://images.unsplash.com/photo-1501959915551-4e8b313ec9b8?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80',
   },
 ];
 
@@ -79,14 +83,14 @@ const editorialShowcase = [
     title: 'Maldives',
     subtitle: 'Overwater Romance',
     description: 'A private island escape where luxury is quiet, immersive, and entirely dedicated to connection. Private villas, underwater dining, and endless ocean views make it a gift that is both rare and unforgettable.',
-    image: 'https://images.unsplash.com/photo-1501959915551-4e8b313ec9b8?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80',
     href: '/travel/romantic-destinations',
   },
   {
     title: 'Jewelry',
     subtitle: 'A Legacy In Every Detail',
     description: 'Luxury jewelry is more than sparkle. It is a story captured in metal and gemstones — a gift that becomes a daily reminder of love, intention, and the moment you chose to make it permanent.',
-    image: 'https://images.unsplash.com/photo-1515562141589-94f89774d06a?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1520333789090-1afc82db536a?auto=format&fit=crop&w=1200&q=80',
     href: '/gifts/proposal-gifts',
   },
 ];
@@ -151,7 +155,7 @@ const exploreCollections = [
   {
     title: 'Romantic Travel',
     description: 'Curated destinations for the ultimate luxury romantic escape.',
-    image: 'https://images.unsplash.com/photo-1501959915551-4e8b313ec9b8?auto=format&fit=crop&w=600&q=80',
+    image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80',
     href: '/travel/romantic-destinations',
   },
 ];
@@ -172,7 +176,7 @@ export default function LuxuryRomanticGiftsPage() {
     '@type': 'WebPage',
     name: 'Luxury Romantic Gifts (2026): 101 Premium Gift Ideas | LoveVerse',
     description: 'Discover luxury romantic gifts for girlfriends, boyfriends, wives, husbands, anniversaries, proposals, and special occasions.',
-    url: 'https://myloveverse.com/gifts/luxury-romantic-gifts',
+    url: "/og/gifts.jpg",
     author: { '@type': 'Organization', name: 'LoveVerse Editorial Team' },
     publisher: {
       '@type': 'Organization',
@@ -427,7 +431,7 @@ export default function LuxuryRomanticGiftsPage() {
       {/* 6. Luxury Jewelry Story */}
       <section id="jewelry-story" className="relative h-[450px] lg:h-[550px] overflow-hidden">
         <SmartImage
-          src="https://images.unsplash.com/photo-1515562141589-94f89774d06a?auto=format&fit=crop&w=1920&q=90"
+          src="https://images.unsplash.com/photo-1520333789090-1afc82db536a?auto=format&fit=crop&w=1920&q=90"
           alt="Luxury jewelry"
           fill
           className="object-cover scale-110 transition-all duration-700 hover:scale-125"

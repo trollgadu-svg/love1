@@ -545,7 +545,7 @@ Soon we would finally see each other again.
   title: "The Weekend That Felt Like A Lifetime",
 
   image:
-    "https://images.unsplash.com/photo-1516589091380-5d6017b3c1f8?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop",
 
   content: `
  
@@ -750,7 +750,7 @@ As her train slowly disappeared from view, I realized a completely new chapter o
   title: "A Relationship Inside Screens",
 
   image:
-    "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop",
 
   content: `
  
@@ -1685,7 +1685,7 @@ Neither of us realized it would eventually become our emotional lifeline.
   title: "Different Countries, Same Routine",
 
   image:
-    "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop",
 
   content: `
  
@@ -2072,7 +2072,7 @@ And much more important.
   title: "When Calls Weren't Enough",
 
   image:
-    "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop",
 
   content: `
  

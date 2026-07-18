@@ -199,7 +199,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "LoveVerse Editorial Team | Relationship Experts",
+    title: "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists",
     description:
       "Meet the LoveVerse Editorial Team — relationship experts, wedding planners, and proposal specialists.",
     images: [LOGO_URL],

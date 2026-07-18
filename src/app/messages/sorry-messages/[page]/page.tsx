@@ -1,5 +1,6 @@
 // src/app/messages/sorry-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { sorry_messages } from "../sorry-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/sorry-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Sorry Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more sorry messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -49,7 +50,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"apology","context":"Sorry messages related to apology"},{"entity":"regret","context":"Sorry messages related to regret"},{"entity":"remorse","context":"Sorry messages related to remorse"},{"entity":"relationship","context":"Sorry messages related to relationship"},{"entity":"healing","context":"Sorry messages related to healing"},{"entity":"forgiveness","context":"Sorry messages related to forgiveness"},{"entity":"trust","context":"Sorry messages related to trust"},{"entity":"honesty","context":"Sorry messages related to honesty"},{"entity":"vulnerability","context":"Sorry messages related to vulnerability"},{"entity":"reconciliation","context":"Sorry messages related to reconciliation"},{"entity":"love","context":"Sorry messages related to love"}];
   const keywordCluster = ["sorry messages","apology texts","regret messages","i am sorry texts","sorry for hurting you","sorry messages for partner","sorry texts for boyfriend","sorry texts for girlfriend","sorry texts for husband","sorry texts for wife","heartfelt sorry messages","sincere apology texts","sorry love notes","regret love messages","sorry paragraphs","sorry quotes","sorry SMS","sorry captions","LoveVerse sorry messages","meaningful sorry texts","sorry for my mistake","please forgive me texts","sorry for everything","deeply sorry messages","sorry for hurting your feelings","sorry my love","forgive me messages","sorry for being wrong","sorry for the pain","sorry for the fight","sorry for the argument","sorry for disappointing you","sorry for letting you down","sorry for breaking your trust","sorry for the distance","sorry for the silence","sorry for the words I said","sorry for not listening","sorry for not understanding"];
   const basePath = "/messages/sorry-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Sorry Messages", description: "Discover 500+ sorry messages, apology texts and regret notes to express your remorse and heal your relationship.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

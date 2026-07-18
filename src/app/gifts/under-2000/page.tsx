@@ -13,7 +13,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts/under-2000",
   },
-};
+
+    openGraph: {
+      title: "Designer Jewelry Collection",
+      description: "35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.",
+      url: "https://myloveverse.com/gifts/under-2000",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Designer Jewelry Collection",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "35 Romantic Gifts Under ₹2,000 ($24) | Luxury (2026) | LoveVerse",
+      description: "35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 const PriceTag = ({ inr, size = 'lg' }: { inr: number; size?: 'sm' | 'lg' }) => (
   <span className={`flex items-baseline gap-1.5`}>

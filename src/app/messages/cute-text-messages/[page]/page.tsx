@@ -1,5 +1,6 @@
 // src/app/messages/cute-text-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { cute_text_messages } from "../cute-text-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/cute-text-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Cute Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more cute messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -49,7 +50,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"cute","context":"Cute messages related to cute"},{"entity":"adorable","context":"Cute messages related to adorable"},{"entity":"sweet","context":"Cute messages related to sweet"},{"entity":"love","context":"Cute messages related to love"},{"entity":"romance","context":"Cute messages related to romance"},{"entity":"playful","context":"Cute messages related to playful"},{"entity":"affection","context":"Cute messages related to affection"},{"entity":"joy","context":"Cute messages related to joy"},{"entity":"happiness","context":"Cute messages related to happiness"},{"entity":"smile","context":"Cute messages related to smile"},{"entity":"relationship","context":"Cute messages related to relationship"}];
   const keywordCluster = ["cute text messages","cute love texts","adorable messages","sweet texts","cute messages for him","cute messages for her","cute love notes","sweet romantic texts","cute paragraphs","cute texts for boyfriend","cute texts for girlfriend","cute love quotes","adorable love notes","sweet messages for partner","cute SMS","cute captions","cute WhatsApp messages","LoveVerse cute texts","heart melting messages","cute good morning texts","cute good night texts","cute flirty texts","cute relationship texts","sweet nothings","cute love letters","cute romantic texts","cute sayings","cute love status","cute Instagram captions","cute texts to make her smile","cute texts to make him smile","cute love paragraphs","cute relationship messages","cute couple texts","cute love SMS","cute romantic notes","cute love wishes","cute sweet messages","cute love expressions","LoveVerse cute love"];
   const basePath = "/messages/cute-text-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Cute Text Messages", description: "Discover 500+ cute text messages, adorable love notes and sweet romantic texts to make your partner smile.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

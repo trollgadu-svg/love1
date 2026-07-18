@@ -65,8 +65,8 @@ const collections = [
     importFile: 'quotesForHusband',
     title: 'Quotes For Husband',
     tag: 'Husband Collection',
-    heroImage: 'https://images.unsplash.com/photo-1560252809-5f28c6b2b5c7?w=1200&h=500&fit=crop',
-    ogImage: 'https://images.unsplash.com/photo-1560252809-5f28c6b2b5c7?w=1200&h=630&fit=crop',
+    heroImage: 'https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?w=1200&h=500&fit=crop',
+    ogImage: 'https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?w=1200&h=630&fit=crop',
     description: 'Discover heartfelt quotes for husband, love messages for your husband, romantic wife to husband sayings, appreciation quotes, and beautiful words to celebrate your marriage.',
     pageTitles: {
       1: "500+ Romantic Quotes For Husband | LoveVerse",
@@ -237,7 +237,7 @@ const collections = [
     importFile: 'friendshipQuotes',
     title: 'Beautiful Friendship Quotes',
     tag: 'Friendship Collection',
-    heroImage: 'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1200&h=500&fit=crop',
+    heroImage: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&h=500&fit=crop',
     ogImage: 'https://myloveverse.com/images/friendship-og.jpg',
     description: 'Explore beautiful friendship quotes, heart touching best friend messages, emotional friendship captions, deep true friend sayings, and meaningful words for your bestie.',
     pageTitles: {
@@ -452,8 +452,8 @@ const collections = [
     importFile: 'funnyAnniversaryQuotes',
     title: 'Funny Anniversary Quotes',
     tag: 'Humorous Collection',
-    heroImage: 'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1200&h=500&fit=crop',
-    ogImage: 'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?w=1200&h=630&fit=crop',
+    heroImage: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&h=500&fit=crop',
+    ogImage: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&h=630&fit=crop',
     description: 'Discover funny anniversary quotes, hilarious marriage sayings, humorous couple captions, witty love messages, and playful anniversary wishes to make your partner smile and laugh.',
     pageTitles: {
       1: "500+ Funny Anniversary Quotes for Couples | LoveVerse",

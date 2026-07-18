@@ -1,5 +1,6 @@
 // src/app/messages/breakup-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { breakup_messages } from "../breakup-messagesMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/breakup-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Breakup Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more breakup messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"breakup","context":"Breakup messages related to breakup"},{"entity":"heartbreak","context":"Breakup messages related to heartbreak"},{"entity":"healing","context":"Breakup messages related to healing"},{"entity":"closure","context":"Breakup messages related to closure"},{"entity":"moving on","context":"Breakup messages related to moving on"},{"entity":"goodbye","context":"Breakup messages related to goodbye"},{"entity":"love","context":"Breakup messages related to love"},{"entity":"growth","context":"Breakup messages related to growth"},{"entity":"self care","context":"Breakup messages related to self care"},{"entity":"acceptance","context":"Breakup messages related to acceptance"},{"entity":"new beginnings","context":"Breakup messages related to new beginnings"}];
   const keywordCluster = ["breakup messages","moving on texts","goodbye love messages","breakup quotes","ending relationship texts","heartbreak messages","breakup texts","moving on quotes","closure messages","letting go texts","breakup paragraphs","LoveVerse breakup messages"];
   const basePath = "/messages/breakup-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Breakup Messages", description: "Discover 500+ breakup messages, moving on texts and emotional goodbye notes for finding closure.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

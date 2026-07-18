@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Paris vs Santorini: Best Honeymoon Destination Comparison",
+    title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
     description: "Compare Paris and Santorini for your dream honeymoon — expert analysis on cost, romance, weather, hotels and food.",
     images: ["https://myloveverse.com/images/paris-vs-santorini-compare.jpg"],
   },

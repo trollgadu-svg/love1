@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     tags: ["Bangalore", "Date Ideas", "Romantic Places Bangalore", "Couple Activities Bangalore"],
     images: [
       {
-        url: "https://images.unsplash.com/photo-1596178060671-7a80dc8053e7?q=80&w=1800&auto=format&fit=crop",
+        url: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1800&auto=format&fit=crop",
         width: 1200,
         height: 630,
         alt: "Date Ideas In Bangalore",
@@ -73,12 +73,12 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "25 Best Date Ideas In Bangalore For Couples (2026)",
+    title: "25 Best Date Ideas In Bangalore (2026) | LoveVerse",
     description:
       "Romantic cafés, rooftop restaurants, garden escapes and luxury experiences designed for couples in Bangalore. Explore 25 curated date ideas.",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1596178060671-7a80dc8053e7?q=80&w=1800&auto=format&fit=crop",
+        url: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1800&auto=format&fit=crop",
         alt: "Date Ideas In Bangalore",
       },
     ],
@@ -95,7 +95,7 @@ const bangaloreData: LocationData = {
   heroText:
     "Romantic cafés, rooftop restaurants, garden escapes and luxury experiences designed for couples in Bangalore.",
   heroImage:
-    "https://images.unsplash.com/photo-1596178060671-7a80dc8053e7?q=80&w=2000&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2000&auto=format&fit=crop",
   heroImageAlt: "Romantic Date Ideas In Bangalore",
   editorIntro:
     "Bangalore, India's garden city, is a paradise for couples seeking memorable date experiences. With its pleasant year-round weather, lush green spaces like Cubbon Park, vibrant café culture, and sophisticated rooftop dining scenes, the city offers endless romantic possibilities. From watching the sunrise at Nandi Hills and wine tasting at local vineyards to luxury couple spa days and weekend staycations at boutique resorts, our curated guide features 25 unforgettable date ideas in Bangalore that will help you and your partner create lasting memories in this beautiful city.",
@@ -104,7 +104,7 @@ const bangaloreData: LocationData = {
     {
       title: "Cubbon Park Walk",
       description: "Stroll hand-in-hand through Bangalore's iconic green lung. Perfect for morning or evening walks amidst lush greenery.",
-      image: "https://images.unsplash.com/photo-1596178060671-7a80dc8053e7?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -116,7 +116,7 @@ const bangaloreData: LocationData = {
     {
       title: "Wine Tasting Date",
       description: "Visit a local winery in the Nandi Hills region for a romantic wine tasting session with vineyard views.",
-      image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -134,7 +134,7 @@ const bangaloreData: LocationData = {
     {
       title: "Couple Spa Day",
       description: "Indulge in a luxury couple spa treatment at one of Bangalore's finest wellness retreats.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -152,7 +152,7 @@ const bangaloreData: LocationData = {
     {
       title: "Botanical Garden Date",
       description: "Explore the lush Lalbagh Botanical Garden with your partner, famous for its flower shows and serene lake.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -173,7 +173,7 @@ const bangaloreData: LocationData = {
     {
       title: "Luxury Spa at The Oberoi",
       description: "World-class couple spa treatments with personalized wellness therapies at Bangalore's finest luxury hotel.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
     {
@@ -188,7 +188,7 @@ const bangaloreData: LocationData = {
     {
       title: "Cubbon Park Picnic",
       description: "Pack a simple picnic and enjoy a relaxing afternoon at Cubbon Park with your partner.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
     {
@@ -200,7 +200,7 @@ const bangaloreData: LocationData = {
     {
       title: "Commercial Street Shopping",
       description: "Browse through vibrant markets on Commercial Street for unique finds and street food.",
-      image: "https://images.unsplash.com/photo-1517451330947-7809deb78f7e?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
   ],

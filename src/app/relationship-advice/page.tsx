@@ -78,6 +78,28 @@ const TRUST_PILLARS = [
     color: "from-rose-500/20 to-rose-400/5",
     border: "border-rose-500/20",
     iconColor: "text-rose-400",
+  
+    openGraph: {
+      title: "Research-Backed",
+      description: "Every guide is grounded in established therapeutic frameworks including Gottman Method and attachment theory.",
+      url: "https://myloveverse.com/relationship-advice",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/loveverse-og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Research-Backed",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Research-Backed",
+      description: "Every guide is grounded in established therapeutic frameworks including Gottman Method and attachment theory.",
+      images: ["/og/loveverse-og.jpg"],
+    },
   },
   {
     icon: (

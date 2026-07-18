@@ -1,5 +1,6 @@
 // src/app/messages/thinking-of-you-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { thinking_of_you_messages } from "../thinking-of-you-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/thinking-of-you-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Thinking of You Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more thinking of you messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -49,7 +50,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"thoughts","context":"Thinking of You messages related to thoughts"},{"entity":"love","context":"Thinking of You messages related to love"},{"entity":"surprise","context":"Thinking of You messages related to surprise"},{"entity":"romance","context":"Thinking of You messages related to romance"},{"entity":"affection","context":"Thinking of You messages related to affection"},{"entity":"connection","context":"Thinking of You messages related to connection"},{"entity":"joy","context":"Thinking of You messages related to joy"},{"entity":"spontaneity","context":"Thinking of You messages related to spontaneity"},{"entity":"caring","context":"Thinking of You messages related to caring"},{"entity":"relationship","context":"Thinking of You messages related to relationship"},{"entity":"happiness","context":"Thinking of You messages related to happiness"}];
   const keywordCluster = ["thinking of you messages","thinking of you texts","random love notes","unexpected romantic texts","thinking of you quotes","thinking of you for him","thinking of you for her","just because texts","random I love you texts","surprise love messages","thinking of you paragraphs","thinking of you captions","thinking of you SMS","LoveVerse thinking of you","popped into my head texts","can't stop thinking about you","you crossed my mind texts","thinking of you love notes","sweet surprise texts","random romantic messages","thinking of you wishes","thinking of you status","thinking of you quotes for him","thinking of you quotes for her","thinking of you my love","thinking of you always","thinking of you today","thinking of you and smiling","thinking of you poems","thinking of you letters"];
   const basePath = "/messages/thinking-of-you-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Thinking of You Messages", description: "Discover 500+ thinking of you messages, random love notes and unexpected romantic texts to surprise your partner.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

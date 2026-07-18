@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: "https://myloveverse.com/gifts/personalized-romantic-gifts",
+        url: "/og/gifts.jpg",
         width: 1200,
         height: 630,
         alt: 'Personalized romantic gift collection from LoveVerse featuring custom jewelry and keepsakes',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Personalized Romantic Gifts — Custom Love Story Keepsakes | LoveVerse',
+    title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
     description:
       'Discover exquisitely personalized romantic gifts: custom jewelry, love story books, memory keepsakes, and luxury experiences crafted for one extraordinary love.',
     images: ['https://myloveverse.com/images/personalized-gifts-cover.jpg'],

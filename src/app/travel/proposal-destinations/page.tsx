@@ -24,27 +24,27 @@ export const metadata = {
     "best places to propose",
   ],
 
-  openGraph: {
-    title:
-      "Best Proposal Destinations | LoveVerse",
-
-    description:
-      "Explore unforgettable proposal destinations, luxury engagement locations and romantic places to ask the most important question.",
-
-    images: [
-      {
-        url: "https://myloveverse.com/travel/proposal-destinations",
-        width: 1200,
-        height: 630,
-      },
-    ],
-  },
+  
+    openGraph: {
+      title: "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      description: "Discover the world",
+      url: "https://myloveverse.com/travel/proposal-destinations",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/loveverse-og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+        },
+      ],
+    },
 
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Best Proposal Destinations | LoveVerse",
+    title: "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
 
     description:
       "Discover the world's most romantic proposal destinations and engagement locations.",

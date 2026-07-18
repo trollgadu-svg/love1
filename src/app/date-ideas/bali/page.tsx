@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "25 Romantic Date Ideas In Bali For Couples (2026)",
+    title: "25 Romantic Date Ideas In Bali (2026) | LoveVerse",
     description:
       "Private villas, tropical sunsets and unforgettable island experiences make Bali one of the world's most romantic destinations.",
     images: [
@@ -127,19 +127,19 @@ const baliData: LocationData = {
     {
       title: "Couple Spa",
       description: "Experience world-renowned Balinese couple spa treatments with flower baths and traditional massage therapies.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Waterfall Adventure",
       description: "Visit hidden waterfalls like Tegenungan or Sekumpul with your partner for a refreshing tropical adventure.",
-      image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Rice Terrace Walk",
       description: "Stroll through the emerald-green Tegallalang Rice Terraces hand-in-hand, a UNESCO World Heritage site.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -151,7 +151,7 @@ const baliData: LocationData = {
     {
       title: "Sunset Cruise",
       description: "Sail into the Bali sunset on a private catamaran with champagne, canapés, and live music.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -172,13 +172,13 @@ const baliData: LocationData = {
     {
       title: "Couple Spa at Fivelements",
       description: "Award-winning holistic couple spa retreat in Ubud with Ayurvedic treatments and river-view therapy rooms.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
     {
       title: "Private Yacht Charter",
       description: "Charter a luxury yacht for a private day trip exploring Bali's coastline, snorkeling spots, and hidden beaches.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
   ],
@@ -187,7 +187,7 @@ const baliData: LocationData = {
     {
       title: "Ubud Market Browsing",
       description: "Explore the vibrant Ubud Art Market hand-in-hand, discovering handmade crafts, batik, and souvenirs.",
-      image: "https://images.unsplash.com/photo-1517451330947-7809deb78f7e?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
     {
@@ -214,7 +214,7 @@ const baliData: LocationData = {
     {
       title: "Afternoon Rice Terrace Walk",
       description: "Explore the Tegallalang Rice Terraces in the golden afternoon light for stunning photos.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "time",
     },
     {

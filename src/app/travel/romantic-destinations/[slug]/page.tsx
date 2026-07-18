@@ -18,15 +18,15 @@ import DestinationBestTime from "@/components/travel/DestinationBestTime";
 import DestinationGallery from "@/components/travel/DestinationGallery";
 import DestinationRichContent from "@/components/travel/DestinationRichContent";
 
+// ── Build-time Map for O(1) lookups ──────────────────────────────
+const destinationMap = new Map(
+  romanticDestinations
+    .filter((item) => item.category === "romantic-destination")
+    .map((item) => [item.slug, item])
+);
+
 export async function generateStaticParams() {
-  return romanticDestinations
-    .filter(
-      (item) =>
-        item.category === "romantic-destination" &&
-        typeof item.slug === "string" &&
-        item.slug.length > 0
-    )
-    .map((item) => ({ slug: item.slug }));
+  return Array.from(destinationMap.keys()).map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
@@ -36,9 +36,7 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
 
-  const destination = romanticDestinations.find(
-    (item) => item.slug === slug
-  );
+  const destination = destinationMap.get(slug);
 
   if (!destination) {
     return {};
@@ -110,14 +108,14 @@ export default async function Page({
 }) {
   const { slug } = await params;
 
-  const destination = romanticDestinations.find(
-    (item) => item.slug === slug
-  );
+  // O(1) lookup via Map
+  const destination = destinationMap.get(slug);
 
   if (!destination) {
     notFound();
   }
 
+  // ── Related Destinations (filtered once) ────────────────────────
   const relatedDestinations = romanticDestinations
     .filter(
   (item) =>
@@ -125,6 +123,7 @@ export default async function Page({
     item.romanceScore >= 9
 )
 .slice(0, 3);
+
     const schema = {
   "@context": "https://schema.org",
   "@type": "TravelGuide",

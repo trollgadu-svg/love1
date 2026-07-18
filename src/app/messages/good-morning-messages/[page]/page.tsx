@@ -1,5 +1,6 @@
 // src/app/messages/good-morning-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { good_morning_messages } from "../good-morning-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/good-morning-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Good Morning Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more good morning messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"morning","context":"Good Morning messages related to morning"},{"entity":"sunrise","context":"Good Morning messages related to sunrise"},{"entity":"love","context":"Good Morning messages related to love"},{"entity":"relationship","context":"Good Morning messages related to relationship"},{"entity":"romance","context":"Good Morning messages related to romance"},{"entity":"happiness","context":"Good Morning messages related to happiness"},{"entity":"connection","context":"Good Morning messages related to connection"},{"entity":"affection","context":"Good Morning messages related to affection"},{"entity":"routine","context":"Good Morning messages related to routine"},{"entity":"caring","context":"Good Morning messages related to caring"},{"entity":"thoughtfulness","context":"Good Morning messages related to thoughtfulness"}];
   const keywordCluster = ["good morning messages","morning texts","romantic good morning wishes","sweet morning messages","good morning love","morning SMS","wake up messages","good morning quotes","morning love notes","good morning texts for him","good morning texts for her","good morning messages for boyfriend","good morning messages for girlfriend","good morning wishes for husband","good morning wishes for wife","cute good morning texts","romantic morning greetings","morning wishes for lover","good morning love messages","sunrise messages","beautiful morning texts","sweet wake up texts","good morning paragraphs","morning love quotes","good morning captions","morning Instagram captions","morning WhatsApp status","good morning SMS for partner","morning romance texts","LoveVerse good morning messages","wake up love notes","flirty good morning texts","sweet good morning wishes"];
   const basePath = "/messages/good-morning-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

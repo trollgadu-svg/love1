@@ -21,7 +21,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts",
   },
-};
+
+    openGraph: {
+      title: "Gifts For Girlfriend",
+      description: "Discover romantic gifts for girlfriend, boyfriend, anniversary, birthday, Valentine\\",
+      url: "https://myloveverse.com/gifts",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Gifts For Girlfriend",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "101 Romantic Gift Ideas for Couples (2026) | LoveVerse",
+      description: "Discover romantic gifts for girlfriend, boyfriend, anniversary, birthday, Valentine\\",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 const images = {
   hero: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998544/kira-auf-der-heide-IPx7J1n_xUc-unsplash_gep3lq.jpg',
@@ -31,9 +53,9 @@ const images = {
   img4: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998537/nexaro-studio-FgTgTAyCgwQ-unsplash_adq5en.jpg',
   img5: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/carlos-esteves-1MWbwTaeJIA-unsplash_egsyva.jpg',
   img6: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/sabrianna-AhIQL2CKq7g-unsplash_ipff5t.jpg',
-  candles: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998549/micheile-henderson-SbyQ8bLrLpU-unsplash_kp9dtz.jpg',
-  proposal: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998545/jonathan-borba-HB0bE23amYY-unsplash_fez7dy.jpg',
-  wedding: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998545/sasha-freemind-WM4N5maE33o-unsplash_ydpftr.jpg',
+  candles: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop',
+  proposal: 'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1200&auto=format&fit=crop',
+  wedding: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop',
   anniversary: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781442821/resized_travis-grossen--CaJIE1MiA4-unsplash_ttfkgk.webp',
   cta: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998544/kira-auf-der-heide-IPx7J1n_xUc-unsplash_gep3lq.jpg',
 };

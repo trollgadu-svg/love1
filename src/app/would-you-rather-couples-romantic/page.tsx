@@ -26,7 +26,7 @@ export const metadata: Metadata = createSEOMetadata({
   path: "would-you-rather-couples-romantic",
   keywords: ["romantic would you rather questions for couples", "romantic couple questions", "love questions for couples", "romantic date night questions", "sweet questions for couples"],
   ogImage: "/og/would-you-rather-romantic.jpg",
-});
+  });
 
 export default function RomanticPage() {
   return (

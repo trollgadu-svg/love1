@@ -46,14 +46,14 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Couple Quiz Challenge - How Well Do You Know Your Partner?",
+    title: "Couple Quiz Challenge - How Well Do You Know Your Partner? | LoveVerse",
     description:
       "Take the ultimate relationship challenge and discover your couple compatibility score.",
     images: ["/og/couple-quiz.jpg"],
   },
 };
 
-export default function CoupleQuizLayout({
+export default function Layout({
   children,
 }: {
   children: React.ReactNode;

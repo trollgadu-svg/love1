@@ -1,5 +1,6 @@
 // src/app/messages/paragraphs-for-girlfriend/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { paragraphs_for_girlfriend } from "../paragraphs-for-girlfriendMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/paragraphs-for-girlfriend";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Paragraphs for Girlfriend Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more paragraphs for girlfriend messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"love","context":"Paragraphs for Girlfriend messages related to love"},{"entity":"emotion","context":"Paragraphs for Girlfriend messages related to emotion"},{"entity":"paragraphs","context":"Paragraphs for Girlfriend messages related to paragraphs"},{"entity":"relationship","context":"Paragraphs for Girlfriend messages related to relationship"},{"entity":"connection","context":"Paragraphs for Girlfriend messages related to connection"},{"entity":"devotion","context":"Paragraphs for Girlfriend messages related to devotion"},{"entity":"feelings","context":"Paragraphs for Girlfriend messages related to feelings"},{"entity":"intimacy","context":"Paragraphs for Girlfriend messages related to intimacy"},{"entity":"vulnerability","context":"Paragraphs for Girlfriend messages related to vulnerability"},{"entity":"appreciation","context":"Paragraphs for Girlfriend messages related to appreciation"},{"entity":"romance","context":"Paragraphs for Girlfriend messages related to romance"}];
   const keywordCluster = ["paragraphs for girlfriend","long love messages for her","emotional paragraphs for girlfriend","love letters for girlfriend","deep paragraphs for her","sweet paragraphs for girlfriend","heartfelt paragraphs for girlfriend","long distance paragraphs for her","relationship paragraphs for girlfriend","LoveVerse paragraphs girlfriend"];
   const basePath = "/messages/paragraphs-for-girlfriend";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Paragraphs for Girlfriend", description: "Discover 500+ paragraphs for girlfriend, long love letters and emotional messages to express your deepest feelings.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

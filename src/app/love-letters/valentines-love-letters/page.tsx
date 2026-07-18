@@ -96,8 +96,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Valentine's Love Letters – Romantic Valentine Messages (2026) | LoveVerse",
+    title: "100+ Valentine",
 
     description:
       "Discover romantic Valentine's love letters, heartfelt messages, and beautiful templates to make Valentine's Day unforgettable.",

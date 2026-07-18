@@ -26,27 +26,27 @@ export const metadata = {
     "romantic cities",
   ],
 
-  openGraph: {
-    title:
-      "Romantic Destinations For Couples | LoveVerse",
-
-    description:
-      "Explore breathtaking romantic destinations, luxury escapes, coastal retreats and unforgettable journeys designed for couples.",
-
-    images: [
-      {
-        url: "https://myloveverse.com/travel/romantic-destinations",
-        width: 1200,
-        height: 630,
-      },
-    ],
-  },
+  
+    openGraph: {
+      title: "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
+      description: "Discover the world",
+      url: "https://myloveverse.com/travel/romantic-destinations",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/loveverse-og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
+        },
+      ],
+    },
 
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Romantic Destinations For Couples | LoveVerse",
+    title: "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
 
     description:
       "Discover the world's most romantic destinations and unforgettable experiences for couples.",

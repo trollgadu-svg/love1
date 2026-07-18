@@ -1,5 +1,6 @@
 // src/app/messages/christmas-love-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { christmas_love_messages } from "../christmas-love-messagesMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/christmas-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Christmas Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more christmas messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"christmas","context":"Christmas messages related to christmas"},{"entity":"holiday","context":"Christmas messages related to holiday"},{"entity":"love","context":"Christmas messages related to love"},{"entity":"romance","context":"Christmas messages related to romance"},{"entity":"joy","context":"Christmas messages related to joy"},{"entity":"celebration","context":"Christmas messages related to celebration"},{"entity":"family","context":"Christmas messages related to family"},{"entity":"togetherness","context":"Christmas messages related to togetherness"},{"entity":"magic","context":"Christmas messages related to magic"},{"entity":"peace","context":"Christmas messages related to peace"},{"entity":"happiness","context":"Christmas messages related to happiness"}];
   const keywordCluster = ["christmas love messages","christmas texts for partner","holiday love messages","christmas wishes for boyfriend","christmas wishes for girlfriend","christmas wishes for husband","christmas wishes for wife","romantic christmas texts","christmas love quotes","christmas captions","christmas SMS","LoveVerse christmas messages"];
   const basePath = "/messages/christmas-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Christmas Love Messages", description: "Discover 500+ Christmas love messages, romantic holiday texts and heartfelt festive wishes for your partner.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

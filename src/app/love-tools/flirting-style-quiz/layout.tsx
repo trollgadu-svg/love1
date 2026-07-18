@@ -97,24 +97,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Flirting Style Quiz | LoveVerse",
+    title: "Free Flirting Style Quiz | Discover Your Flirting Personality | LoveVerse",
 
     description:
       "Take our free Flirting Style Quiz and discover your flirting personality with instant personalized insights.",
 
     images: ["/og/love-tools.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
-export default function FlirtingStyleQuizLayout({
+export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

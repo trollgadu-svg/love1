@@ -13,7 +13,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts/under-1000",
   },
-};
+
+    openGraph: {
+      title: "Personalized Jewelry Box",
+      description: "Discover beautiful romantic gifts under ₹1,000 ($12) for girlfriends, boyfriends, and couples. Affordable luxury gift ideas with premium presentation.",
+      url: "https://myloveverse.com/gifts/under-1000",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Personalized Jewelry Box",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "35 Romantic Gifts Under ₹1,000 (Best Romantic Gifts Under ₹1,000 (2026) | LoveVerse2) | Premium (2026) | LoveVerse",
+      description: "Discover beautiful romantic gifts under ₹1,000 ($12) for girlfriends, boyfriends, and couples. Affordable luxury gift ideas with premium presentation.",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 const PriceTag = ({ inr, size = 'lg' }: { inr: number; size?: 'sm' | 'lg' }) => (
   <span className={`flex items-baseline gap-1.5`}>

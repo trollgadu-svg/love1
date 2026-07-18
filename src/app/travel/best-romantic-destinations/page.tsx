@@ -61,7 +61,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Romantic Destinations For Couples In 2026 | LoveVerse",
+    title: "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
     description: "Plan your next romantic escape with the top destinations, planning advice and couple travel inspiration.",
     images: ["https://myloveverse.com/images/romantic-destinations-cover.jpg"],
   },
@@ -78,10 +78,10 @@ const destinations = [
   { name: "Udaipur", score: "9.4/10", budget: "₹2,12,000 ($2,500) - ₹11,90,000+ ($14,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg", alt: "Udaipur romantic palace destination for couples", href: "/travel/romantic-destinations/udaipur-romance-guide" },
   { name: "Goa", score: "9.1/10", budget: "₹80,000 ($950) - ₹4,00,000 ($4,750)", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200", alt: "Goa romantic beach destination for couples", href: "/travel/romantic-destinations" },
   { name: "Kashmir", score: "9.2/10", budget: "₹1,20,000 ($1,420) - ₹8,00,000 ($9,500)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941369/isa-72GwiojCwoI-unsplash_mdfrjx.jpg", alt: "Kashmir romantic mountain destination for couples", href: "/travel/romantic-destinations/kashmir-for-couples" },
-  { name: "Munnar", score: "8.9/10", budget: "₹90,000 ($1,065) - ₹6,50,000 ($7,700)", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", alt: "Munnar romantic hill station destination for couples", href: "/travel/romantic-destinations" },
+  { name: "Munnar", score: "8.9/10", budget: "₹90,000 ($1,065) - ₹6,50,000 ($7,700)", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200", alt: "Munnar romantic hill station destination for couples", href: "/travel/romantic-destinations" },
   { name: "Kyoto", score: "9.3/10", budget: "₹2,12,000 ($2,500) - ₹10,20,000+ ($12,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947422/david-edelstein-N4DbvTUDikw-unsplash_vvfckj.jpg", alt: "Kyoto romantic destination for couples", href: "/travel/romantic-destinations/kyoto-romance-guide" },
   { name: "Prague", score: "9.0/10", budget: "₹2,12,000 ($2,500) - ₹9,35,000+ ($11,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947430/martin-krchnacek-OyoaCpMCR0U-unsplash_dnq6ms.jpg", alt: "Prague romantic destination for couples", href: "/travel/romantic-destinations/prague-romance-guide" },
-  { name: "Mauritius", score: "9.5/10", budget: "₹3,40,000 ($4,000) - ₹15,30,000+ ($18,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg", alt: "Mauritius romantic island destination for couples", href: "/travel/romantic-destinations/mauritius-romance-guide" },
+  { name: "Mauritius", score: "9.5/10", budget: "₹3,40,000 ($4,000) - ₹15,30,000+ ($18,000+)", image: "https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?q=80&w=1200&auto=format&fit=crop", alt: "Mauritius romantic island destination for couples", href: "/travel/romantic-destinations/mauritius-romance-guide" },
 ];
 
 const detailedBreakdown = [
@@ -107,7 +107,7 @@ const countrySections = [
   { id: "asia", title: "Best Romantic Destinations In Asia", subtitle: "Lush islands, cultural journeys and luxurious resorts.", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", description: "Asia blends tropical luxury, cultural discovery, and elegant hospitality for couple trips." },
   { id: "india", title: "Best Romantic Destinations In India", subtitle: "Palaces, hills, beaches and riverside romance.", image: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1200", description: "India offers regal hotels, mountain retreats and beach hideaways for a deeply romantic escape." },
   { id: "islands", title: "Best Romantic Island Destinations", subtitle: "Private beaches, overwater villas and sunset views.", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200", description: "Islands are built for romance with water villas, beach dinners, and quiet mornings beside the sea." },
-  { id: "mountains", title: "Best Romantic Mountain Destinations", subtitle: "Cozy lodges, scenic hikes and crisp alpine air.", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", description: "Mountain escapes create warmth, privacy and dramatic views for nature-centered trips." },
+  { id: "mountains", title: "Best Romantic Mountain Destinations", subtitle: "Cozy lodges, scenic hikes and crisp alpine air.", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200", description: "Mountain escapes create warmth, privacy and dramatic views for nature-centered trips." },
   { id: "city", title: "Best Romantic City Destinations", subtitle: "Iconic landmarks, elegant dining and cultural nights.", image: "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1200", description: "City destinations offer luxury hotels, art-filled days, and romantic evenings in iconic neighborhoods." },
 ];
 
@@ -152,8 +152,8 @@ const destinationTagMap: Record<string, string[]> = {
 const additionalDeepDives = [
   { name: "Udaipur", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg", alt: "Udaipur romantic palace destination", href: "/travel/romantic-destinations/udaipur-romance-guide", description: "Royal lakeside palaces, heritage hotels and sunset cruises make Udaipur a top romantic destination." },
   { name: "Goa", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200", alt: "Goa romantic beach destination", href: "/travel/romantic-destinations", description: "Lively beaches, private resorts and sunset dining give Goa a relaxed romantic edge." },
-  { name: "Kashmir", image: "https://images.unsplash.com/photo-1502920917128-1aa500764b2f?q=80&w=1200", alt: "Kashmir romantic mountain destination", href: "/travel/romantic-destinations/kashmir-for-couples", description: "Houseboats, alpine meadows and quiet valley views create a deeply romantic experience." },
-  { name: "Kyoto", image: "https://images.unsplash.com/photo-1532915629724-1e88f8d0a09f?q=80&w=1200", alt: "Kyoto romantic cultural destination", href: "/travel/romantic-destinations/kyoto-romance-guide", description: "Temple gardens, tea ceremonies and autumn leaves offer unforgettable couple moments." },
+  { name: "Kashmir", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200", alt: "Kashmir romantic mountain destination", href: "/travel/romantic-destinations/kashmir-for-couples", description: "Houseboats, alpine meadows and quiet valley views create a deeply romantic experience." },
+  { name: "Kyoto", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", alt: "Kyoto romantic cultural destination", href: "/travel/romantic-destinations/kyoto-romance-guide", description: "Temple gardens, tea ceremonies and autumn leaves offer unforgettable couple moments." },
 ];
 
 const richTable = [
@@ -288,7 +288,7 @@ export default function BestRomanticDestinationsPage() {
         <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
           <div className="absolute inset-0">
             <SmartImage
-              src="https://images.unsplash.com/photo-1543832926-1b638b59d9c7?q=80&w=2000&auto=format&fit=crop"
+              src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=2000&auto=format&fit=crop"
               alt="Best Romantic Destinations"
               className="object-cover scale-105"
               priority

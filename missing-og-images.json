@@ -1,0 +1,832 @@
+{
+  "timestamp": "2026-07-17T10:47:15.171Z",
+  "totalMissing": 99,
+  "missingPages": [
+    {
+      "file": "admin/dashboard/page.tsx",
+      "route": "/admin/dashboard",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "admin/loveverseadmin/page.tsx",
+      "route": "/admin/loveverseadmin",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "admin/page.tsx",
+      "route": "/admin",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "admin/surprises/page.tsx",
+      "route": "/admin/surprises",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "attachment-style/anxious/page.tsx",
+      "route": "/attachment-style/anxious",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "attachment-style/avoidant/page.tsx",
+      "route": "/attachment-style/avoidant",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "attachment-style/fearful-avoidant/page.tsx",
+      "route": "/attachment-style/fearful-avoidant",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "attachment-style/secure/page.tsx",
+      "route": "/attachment-style/secure",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "attachment-style-test/page.tsx",
+      "route": "/attachment-style-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "dashboard/page.tsx",
+      "route": "/dashboard",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "login/page.tsx",
+      "route": "/login",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-games/couple-quiz/page.tsx",
+      "route": "/love-games/couple-quiz",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-games/love-calculator/page.tsx",
+      "route": "/love-games/love-calculator",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-letter-generator/page.tsx",
+      "route": "/love-letter-generator",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-stories/layout.tsx",
+      "route": "/love-stories",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/crush-compatibility-test/page.tsx",
+      "route": "/love-tools/crush-compatibility-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/first-kiss-calculator/page.tsx",
+      "route": "/love-tools/first-kiss-calculator",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/flirting-style-quiz/page.tsx",
+      "route": "/love-tools/flirting-style-quiz",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/green-flag-test/page.tsx",
+      "route": "/love-tools/green-flag-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/love-bombing-test/page.tsx",
+      "route": "/love-tools/love-bombing-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/love-language-quiz/page.tsx",
+      "route": "/love-tools/love-language-quiz",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/love-percentage-calculator/page.tsx",
+      "route": "/love-tools/love-percentage-calculator",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/marriage-compatibility-test/page.tsx",
+      "route": "/love-tools/marriage-compatibility-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/red-flag-test/page.tsx",
+      "route": "/love-tools/red-flag-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/relationship-compatibility-test/page.tsx",
+      "route": "/love-tools/relationship-compatibility-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/relationship-readiness-test/page.tsx",
+      "route": "/love-tools/relationship-readiness-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/soulmate-calculator/page.tsx",
+      "route": "/love-tools/soulmate-calculator",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/soulmate-initial-predictor/page.tsx",
+      "route": "/love-tools/soulmate-initial-predictor",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/toxic-relationship-test/page.tsx",
+      "route": "/love-tools/toxic-relationship-test",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "love-tools/zodiac-compatibility-calculator/page.tsx",
+      "route": "/love-tools/zodiac-compatibility-calculator",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/anniversary-messages/page.tsx",
+      "route": "/messages/anniversary-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/apology-messages/page.tsx",
+      "route": "/messages/apology-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/appreciation-messages/page.tsx",
+      "route": "/messages/appreciation-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/birthday-messages-for-boyfriend/page.tsx",
+      "route": "/messages/birthday-messages-for-boyfriend",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/birthday-messages-for-girlfriend/page.tsx",
+      "route": "/messages/birthday-messages-for-girlfriend",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/birthday-messages-for-husband/page.tsx",
+      "route": "/messages/birthday-messages-for-husband",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/birthday-messages-for-wife/page.tsx",
+      "route": "/messages/birthday-messages-for-wife",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/breakup-messages/page.tsx",
+      "route": "/messages/breakup-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/christmas-love-messages/page.tsx",
+      "route": "/messages/christmas-love-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/congratulations-messages/page.tsx",
+      "route": "/messages/congratulations-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/cute-text-messages/page.tsx",
+      "route": "/messages/cute-text-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/deep-love-messages/page.tsx",
+      "route": "/messages/deep-love-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/emotional-love-messages/page.tsx",
+      "route": "/messages/emotional-love-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/engagement-messages/page.tsx",
+      "route": "/messages/engagement-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/flirty-text-messages/page.tsx",
+      "route": "/messages/flirty-text-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/get-well-soon-love-messages/page.tsx",
+      "route": "/messages/get-well-soon-love-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/good-luck-messages/page.tsx",
+      "route": "/messages/good-luck-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/good-morning-messages/page.tsx",
+      "route": "/messages/good-morning-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/good-night-messages/page.tsx",
+      "route": "/messages/good-night-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/i-love-you-messages/page.tsx",
+      "route": "/messages/i-love-you-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/layout.tsx",
+      "route": "/messages",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/long-distance-messages/page.tsx",
+      "route": "/messages/long-distance-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/love-messages/page.tsx",
+      "route": "/messages/love-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/marriage-wishes/page.tsx",
+      "route": "/messages/marriage-wishes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/miss-you-messages/page.tsx",
+      "route": "/messages/miss-you-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/morning-texts-for-her/page.tsx",
+      "route": "/messages/morning-texts-for-her",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/morning-texts-for-him/page.tsx",
+      "route": "/messages/morning-texts-for-him",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/new-year-love-messages/page.tsx",
+      "route": "/messages/new-year-love-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/night-texts-for-her/page.tsx",
+      "route": "/messages/night-texts-for-her",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/night-texts-for-him/page.tsx",
+      "route": "/messages/night-texts-for-him",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/paragraphs-for-boyfriend/page.tsx",
+      "route": "/messages/paragraphs-for-boyfriend",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/paragraphs-for-girlfriend/page.tsx",
+      "route": "/messages/paragraphs-for-girlfriend",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/paragraphs-for-husband/page.tsx",
+      "route": "/messages/paragraphs-for-husband",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/paragraphs-for-wife/page.tsx",
+      "route": "/messages/paragraphs-for-wife",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/proposal-messages/page.tsx",
+      "route": "/messages/proposal-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/relationship-messages/page.tsx",
+      "route": "/messages/relationship-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/romantic-messages/page.tsx",
+      "route": "/messages/romantic-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/sorry-messages/page.tsx",
+      "route": "/messages/sorry-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/soulmate-messages/page.tsx",
+      "route": "/messages/soulmate-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/thank-you-love-messages/page.tsx",
+      "route": "/messages/thank-you-love-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/thinking-of-you-messages/page.tsx",
+      "route": "/messages/thinking-of-you-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/valentine-messages/page.tsx",
+      "route": "/messages/valentine-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/wedding-anniversary-messages/page.tsx",
+      "route": "/messages/wedding-anniversary-messages",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "messages/wedding-wishes/page.tsx",
+      "route": "/messages/wedding-wishes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "my-proposals/page.tsx",
+      "route": "/my-proposals",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "page.tsx",
+      "route": "/page.tsx",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/anniversary-quotes/page.tsx",
+      "route": "/quotes/anniversary-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/cute-love-quotes/page.tsx",
+      "route": "/quotes/cute-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/deep-love-quotes/page.tsx",
+      "route": "/quotes/deep-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/friendship-love-quotes/page.tsx",
+      "route": "/quotes/friendship-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/funny-anniversary-quotes/page.tsx",
+      "route": "/quotes/funny-anniversary-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/good-morning-love-quotes/page.tsx",
+      "route": "/quotes/good-morning-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/heart-touching-love-quotes/page.tsx",
+      "route": "/quotes/heart-touching-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/i-love-you-quotes/page.tsx",
+      "route": "/quotes/i-love-you-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/instagram-anniversary-captions/page.tsx",
+      "route": "/quotes/instagram-anniversary-captions",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/instagram-captions/page.tsx",
+      "route": "/quotes/instagram-captions",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/long-distance-love-quotes/page.tsx",
+      "route": "/quotes/long-distance-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/love-proposal-quotes/page.tsx",
+      "route": "/quotes/love-proposal-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/marriage-quotes/page.tsx",
+      "route": "/quotes/marriage-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/missing-you-quotes/page.tsx",
+      "route": "/quotes/missing-you-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/quotes-for-husband/page.tsx",
+      "route": "/quotes/quotes-for-husband",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/quotes-for-wife/page.tsx",
+      "route": "/quotes/quotes-for-wife",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/relationship-quotes/page.tsx",
+      "route": "/quotes/relationship-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/romantic-love-quotes/page.tsx",
+      "route": "/quotes/romantic-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/sad-love-quotes/page.tsx",
+      "route": "/quotes/sad-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/short-anniversary-captions/page.tsx",
+      "route": "/quotes/short-anniversary-captions",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/short-love-quotes/page.tsx",
+      "route": "/quotes/short-love-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "quotes/soulmate-quotes/page.tsx",
+      "route": "/quotes/soulmate-quotes",
+      "missingFields": [
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    },
+    {
+      "file": "register/page.tsx",
+      "route": "/register",
+      "missingFields": [
+        "NO_METADATA_EXPORT",
+        "MISSING_OPENGRAPH",
+        "MISSING_TWITTER"
+      ]
+    }
+  ]
+}

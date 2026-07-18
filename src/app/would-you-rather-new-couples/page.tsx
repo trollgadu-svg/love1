@@ -35,7 +35,7 @@ export const metadata: Metadata = createSEOMetadata({
     "couple bonding questions early dating",
   ],
   ogImage: "/og/would-you-rather-new-couples.jpg",
-});
+  });
 
 export default function NewCouplesPage() {
   return (

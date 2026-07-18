@@ -1,5 +1,6 @@
 // src/app/messages/night-texts-for-her/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { night_texts_for_her } from "../night-texts-for-herMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/night-texts-for-her";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Night Texts for Her Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more night texts for her messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"night","context":"Night Texts for Her messages related to night"},{"entity":"dreams","context":"Night Texts for Her messages related to dreams"},{"entity":"love","context":"Night Texts for Her messages related to love"},{"entity":"romance","context":"Night Texts for Her messages related to romance"},{"entity":"peace","context":"Night Texts for Her messages related to peace"},{"entity":"caring","context":"Night Texts for Her messages related to caring"},{"entity":"relationship","context":"Night Texts for Her messages related to relationship"},{"entity":"affection","context":"Night Texts for Her messages related to affection"},{"entity":"thoughtfulness","context":"Night Texts for Her messages related to thoughtfulness"},{"entity":"devotion","context":"Night Texts for Her messages related to devotion"},{"entity":"happiness","context":"Night Texts for Her messages related to happiness"}];
   const keywordCluster = ["night texts for her","good night messages for her","romantic night texts for girlfriend","bedtime texts for her","night wishes for her","sweet good night for her","night love notes for her","good night girlfriend texts","night SMS for her","LoveVerse night for her","sweet dreams texts for her","romantic bedtime messages","night paragraphs for her"];
   const basePath = "/messages/night-texts-for-her";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Night Texts for Her", description: "Discover 500+ night texts for her, sweet good night messages and romantic bedtime wishes for the woman you love.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

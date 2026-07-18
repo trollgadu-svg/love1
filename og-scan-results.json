@@ -1,0 +1,1280 @@
+[
+  {
+    "file": "about/page.tsx",
+    "route": "/about",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "admin/dashboard/page.tsx",
+    "route": "/admin/dashboard",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "admin/loveverseadmin/page.tsx",
+    "route": "/admin/loveverseadmin",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "admin/page.tsx",
+    "route": "/admin",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "admin/surprises/page.tsx",
+    "route": "/admin/surprises",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "attachment-style/anxious/page.tsx",
+    "route": "/attachment-style/anxious",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "attachment-style/avoidant/page.tsx",
+    "route": "/attachment-style/avoidant",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "attachment-style/fearful-avoidant/page.tsx",
+    "route": "/attachment-style/fearful-avoidant",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "attachment-style/secure/page.tsx",
+    "route": "/attachment-style/secure",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "attachment-style-test/page.tsx",
+    "route": "/attachment-style-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "authors/loveverse-editorial-team/page.tsx",
+    "route": "/authors/loveverse-editorial-team",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "company/page.tsx",
+    "route": "/company",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "compare/goa-vs-maldives/page.tsx",
+    "route": "/compare/goa-vs-maldives",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "compare/kashmir-vs-manali/page.tsx",
+    "route": "/compare/kashmir-vs-manali",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "compare/maldives-vs-bali/page.tsx",
+    "route": "/compare/maldives-vs-bali",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "compare/paris-vs-santorini/page.tsx",
+    "route": "/compare/paris-vs-santorini",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "contact/page.tsx",
+    "route": "/contact",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "contact-us-surprise/page.tsx",
+    "route": "/contact-us-surprise",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "couple-adventures/couple-dice/page.tsx",
+    "route": "/couple-adventures/couple-dice",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "couple-adventures/daily-challenge/page.tsx",
+    "route": "/couple-adventures/daily-challenge",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "couple-adventures/date-roulette/page.tsx",
+    "route": "/couple-adventures/date-roulette",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "couple-adventures/future-together/page.tsx",
+    "route": "/couple-adventures/future-together",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "couple-adventures/lucky-wheel/page.tsx",
+    "route": "/couple-adventures/lucky-wheel",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "couple-adventures/memory-quest/page.tsx",
+    "route": "/couple-adventures/memory-quest",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "couple-adventures/midnight-questions/page.tsx",
+    "route": "/couple-adventures/midnight-questions",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "couple-adventures/page.tsx",
+    "route": "/couple-adventures",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "couple-adventures/secret-mission/page.tsx",
+    "route": "/couple-adventures/secret-mission",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "dashboard/page.tsx",
+    "route": "/dashboard",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "date-ideas/bali/page.tsx",
+    "route": "/date-ideas/bali",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "date-ideas/bangalore/page.tsx",
+    "route": "/date-ideas/bangalore",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "date-ideas/delhi/page.tsx",
+    "route": "/date-ideas/delhi",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "date-ideas/goa/page.tsx",
+    "route": "/date-ideas/goa",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "date-ideas/hyderabad/page.tsx",
+    "route": "/date-ideas/hyderabad",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "date-ideas/mumbai/page.tsx",
+    "route": "/date-ideas/mumbai",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "date-ideas/page.tsx",
+    "route": "/date-ideas",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "date-ideas/paris/page.tsx",
+    "route": "/date-ideas/paris",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "date-ideas/santorini/page.tsx",
+    "route": "/date-ideas/santorini",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "disclaimer/page.tsx",
+    "route": "/disclaimer",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "faq/page.tsx",
+    "route": "/faq",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/anniversary-gifts/page.tsx",
+    "route": "/gifts/anniversary-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/apology-gifts/page.tsx",
+    "route": "/gifts/apology-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/birthday-gifts/page.tsx",
+    "route": "/gifts/birthday-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/christmas-gifts/page.tsx",
+    "route": "/gifts/christmas-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/experience-gifts-for-couples/page.tsx",
+    "route": "/gifts/experience-gifts-for-couples",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/gifts-for-boyfriend/page.tsx",
+    "route": "/gifts/gifts-for-boyfriend",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/gifts-for-girlfriend/page.tsx",
+    "route": "/gifts/gifts-for-girlfriend",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/gifts-for-husband/page.tsx",
+    "route": "/gifts/gifts-for-husband",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/gifts-for-wife/page.tsx",
+    "route": "/gifts/gifts-for-wife",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/long-distance-gifts/page.tsx",
+    "route": "/gifts/long-distance-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/luxury-romantic-gifts/page.tsx",
+    "route": "/gifts/luxury-romantic-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/page.tsx",
+    "route": "/gifts",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/personalized-romantic-gifts/page.tsx",
+    "route": "/gifts/personalized-romantic-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/proposal-gifts/page.tsx",
+    "route": "/gifts/proposal-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/romantic-surprise-box-ideas/page.tsx",
+    "route": "/gifts/romantic-surprise-box-ideas",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/soulmate-gifts/page.tsx",
+    "route": "/gifts/soulmate-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/under-1000/page.tsx",
+    "route": "/gifts/under-1000",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/under-10000/page.tsx",
+    "route": "/gifts/under-10000",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/under-2000/page.tsx",
+    "route": "/gifts/under-2000",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/under-500/page.tsx",
+    "route": "/gifts/under-500",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/under-5000/page.tsx",
+    "route": "/gifts/under-5000",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "gifts/valentines-day-gifts/page.tsx",
+    "route": "/gifts/valentines-day-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "gifts/wedding-gifts/page.tsx",
+    "route": "/gifts/wedding-gifts",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "login/page.tsx",
+    "route": "/login",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-games/couple-quiz/page.tsx",
+    "route": "/love-games/couple-quiz",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-games/love-calculator/page.tsx",
+    "route": "/love-games/love-calculator",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-games/page.tsx",
+    "route": "/love-games",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letter-generator/page.tsx",
+    "route": "/love-letter-generator",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-letters/anniversary-love-letters/page.tsx",
+    "route": "/love-letters/anniversary-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/apology-love-letters/page.tsx",
+    "route": "/love-letters/apology-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/birthday-love-letters/page.tsx",
+    "route": "/love-letters/birthday-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/deep-love-letters/page.tsx",
+    "route": "/love-letters/deep-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/first-love-letter/page.tsx",
+    "route": "/love-letters/first-love-letter",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/good-morning-love-letters/page.tsx",
+    "route": "/love-letters/good-morning-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/good-night-love-letters/page.tsx",
+    "route": "/love-letters/good-night-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/long-distance-love-letters/page.tsx",
+    "route": "/love-letters/long-distance-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/long-love-letters/page.tsx",
+    "route": "/love-letters/long-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/love-letters-for-boyfriend/page.tsx",
+    "route": "/love-letters/love-letters-for-boyfriend",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/love-letters-for-girlfriend/page.tsx",
+    "route": "/love-letters/love-letters-for-girlfriend",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/love-letters-for-husband/page.tsx",
+    "route": "/love-letters/love-letters-for-husband",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/love-letters-for-wife/page.tsx",
+    "route": "/love-letters/love-letters-for-wife",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/missing-you-love-letters/page.tsx",
+    "route": "/love-letters/missing-you-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/page.tsx",
+    "route": "/love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/proposal-love-letters/page.tsx",
+    "route": "/love-letters/proposal-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/romantic-love-letters/page.tsx",
+    "route": "/love-letters/romantic-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/short-love-letters/page.tsx",
+    "route": "/love-letters/short-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-letters/valentines-love-letters/page.tsx",
+    "route": "/love-letters/valentines-love-letters",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/college-love-stories/page.tsx",
+    "route": "/love-stories/college-love-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/emotional-love-stories/page.tsx",
+    "route": "/love-stories/emotional-love-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/heartbreak-stories/page.tsx",
+    "route": "/love-stories/heartbreak-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/long-distance-love-stories/page.tsx",
+    "route": "/love-stories/long-distance-love-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/page.tsx",
+    "route": "/love-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/proposal-stories/page.tsx",
+    "route": "/love-stories/proposal-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/real-love-stories/page.tsx",
+    "route": "/love-stories/real-love-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/romantic-love-stories/page.tsx",
+    "route": "/love-stories/romantic-love-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/soulmate-stories/page.tsx",
+    "route": "/love-stories/soulmate-stories",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-stories/submit/page.tsx",
+    "route": "/love-stories/submit",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/categories/compatibility-calculators/page.tsx",
+    "route": "/love-tools/categories/compatibility-calculators",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-tools/categories/compatibility-tests/page.tsx",
+    "route": "/love-tools/categories/compatibility-tests",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-tools/categories/quizzes/page.tsx",
+    "route": "/love-tools/categories/quizzes",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-tools/categories/relationship-health/page.tsx",
+    "route": "/love-tools/categories/relationship-health",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-tools/crush-compatibility-test/page.tsx",
+    "route": "/love-tools/crush-compatibility-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/first-kiss-calculator/page.tsx",
+    "route": "/love-tools/first-kiss-calculator",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/flirting-style-quiz/page.tsx",
+    "route": "/love-tools/flirting-style-quiz",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/green-flag-test/page.tsx",
+    "route": "/love-tools/green-flag-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/love-bombing-test/page.tsx",
+    "route": "/love-tools/love-bombing-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/love-language-quiz/page.tsx",
+    "route": "/love-tools/love-language-quiz",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/love-percentage-calculator/page.tsx",
+    "route": "/love-tools/love-percentage-calculator",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/marriage-compatibility-test/page.tsx",
+    "route": "/love-tools/marriage-compatibility-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/page.tsx",
+    "route": "/love-tools",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "love-tools/red-flag-test/page.tsx",
+    "route": "/love-tools/red-flag-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/relationship-compatibility-test/page.tsx",
+    "route": "/love-tools/relationship-compatibility-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/relationship-readiness-test/page.tsx",
+    "route": "/love-tools/relationship-readiness-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/soulmate-calculator/page.tsx",
+    "route": "/love-tools/soulmate-calculator",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/soulmate-initial-predictor/page.tsx",
+    "route": "/love-tools/soulmate-initial-predictor",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/toxic-relationship-test/page.tsx",
+    "route": "/love-tools/toxic-relationship-test",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "love-tools/zodiac-compatibility-calculator/page.tsx",
+    "route": "/love-tools/zodiac-compatibility-calculator",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "messages/anniversary-messages/page.tsx",
+    "route": "/messages/anniversary-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/apology-messages/page.tsx",
+    "route": "/messages/apology-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/appreciation-messages/page.tsx",
+    "route": "/messages/appreciation-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/birthday-messages-for-boyfriend/page.tsx",
+    "route": "/messages/birthday-messages-for-boyfriend",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/birthday-messages-for-girlfriend/page.tsx",
+    "route": "/messages/birthday-messages-for-girlfriend",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/birthday-messages-for-husband/page.tsx",
+    "route": "/messages/birthday-messages-for-husband",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/birthday-messages-for-wife/page.tsx",
+    "route": "/messages/birthday-messages-for-wife",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/breakup-messages/page.tsx",
+    "route": "/messages/breakup-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/christmas-love-messages/page.tsx",
+    "route": "/messages/christmas-love-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/congratulations-messages/page.tsx",
+    "route": "/messages/congratulations-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/cute-text-messages/page.tsx",
+    "route": "/messages/cute-text-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/deep-love-messages/page.tsx",
+    "route": "/messages/deep-love-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/emotional-love-messages/page.tsx",
+    "route": "/messages/emotional-love-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/engagement-messages/page.tsx",
+    "route": "/messages/engagement-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/flirty-text-messages/page.tsx",
+    "route": "/messages/flirty-text-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/get-well-soon-love-messages/page.tsx",
+    "route": "/messages/get-well-soon-love-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/good-luck-messages/page.tsx",
+    "route": "/messages/good-luck-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/good-morning-messages/page.tsx",
+    "route": "/messages/good-morning-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/good-night-messages/page.tsx",
+    "route": "/messages/good-night-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/i-love-you-messages/page.tsx",
+    "route": "/messages/i-love-you-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/long-distance-messages/page.tsx",
+    "route": "/messages/long-distance-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/love-messages/page.tsx",
+    "route": "/messages/love-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/marriage-wishes/page.tsx",
+    "route": "/messages/marriage-wishes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/miss-you-messages/page.tsx",
+    "route": "/messages/miss-you-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/morning-texts-for-her/page.tsx",
+    "route": "/messages/morning-texts-for-her",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/morning-texts-for-him/page.tsx",
+    "route": "/messages/morning-texts-for-him",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/new-year-love-messages/page.tsx",
+    "route": "/messages/new-year-love-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/night-texts-for-her/page.tsx",
+    "route": "/messages/night-texts-for-her",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/night-texts-for-him/page.tsx",
+    "route": "/messages/night-texts-for-him",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/page.tsx",
+    "route": "/messages",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "messages/paragraphs-for-boyfriend/page.tsx",
+    "route": "/messages/paragraphs-for-boyfriend",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/paragraphs-for-girlfriend/page.tsx",
+    "route": "/messages/paragraphs-for-girlfriend",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/paragraphs-for-husband/page.tsx",
+    "route": "/messages/paragraphs-for-husband",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/paragraphs-for-wife/page.tsx",
+    "route": "/messages/paragraphs-for-wife",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/proposal-messages/page.tsx",
+    "route": "/messages/proposal-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/relationship-messages/page.tsx",
+    "route": "/messages/relationship-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/romantic-messages/page.tsx",
+    "route": "/messages/romantic-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/sorry-messages/page.tsx",
+    "route": "/messages/sorry-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/soulmate-messages/page.tsx",
+    "route": "/messages/soulmate-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/thank-you-love-messages/page.tsx",
+    "route": "/messages/thank-you-love-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/thinking-of-you-messages/page.tsx",
+    "route": "/messages/thinking-of-you-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/valentine-messages/page.tsx",
+    "route": "/messages/valentine-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/wedding-anniversary-messages/page.tsx",
+    "route": "/messages/wedding-anniversary-messages",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "messages/wedding-wishes/page.tsx",
+    "route": "/messages/wedding-wishes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "my-proposals/page.tsx",
+    "route": "/my-proposals",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "page.tsx",
+    "route": "/page.tsx",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "privacy-policy/page.tsx",
+    "route": "/privacy-policy",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "proposal-ideas/adventure-proposals/page.tsx",
+    "route": "/proposal-ideas/adventure-proposals",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "proposal-ideas/beach-proposals/page.tsx",
+    "route": "/proposal-ideas/beach-proposals",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "proposal-ideas/destination-proposals/page.tsx",
+    "route": "/proposal-ideas/destination-proposals",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "proposal-ideas/page.tsx",
+    "route": "/proposal-ideas",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "proposal-ideas/romantic-proposals/page.tsx",
+    "route": "/proposal-ideas/romantic-proposals",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "proposal-ideas/surprise-proposals/page.tsx",
+    "route": "/proposal-ideas/surprise-proposals",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "quotes/anniversary-quotes/page.tsx",
+    "route": "/quotes/anniversary-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/cute-love-quotes/page.tsx",
+    "route": "/quotes/cute-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/deep-love-quotes/page.tsx",
+    "route": "/quotes/deep-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/friendship-love-quotes/page.tsx",
+    "route": "/quotes/friendship-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/funny-anniversary-quotes/page.tsx",
+    "route": "/quotes/funny-anniversary-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/good-morning-love-quotes/page.tsx",
+    "route": "/quotes/good-morning-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/heart-touching-love-quotes/page.tsx",
+    "route": "/quotes/heart-touching-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/i-love-you-quotes/page.tsx",
+    "route": "/quotes/i-love-you-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/instagram-anniversary-captions/page.tsx",
+    "route": "/quotes/instagram-anniversary-captions",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/instagram-captions/page.tsx",
+    "route": "/quotes/instagram-captions",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/long-distance-love-quotes/page.tsx",
+    "route": "/quotes/long-distance-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/love-proposal-quotes/page.tsx",
+    "route": "/quotes/love-proposal-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/marriage-quotes/page.tsx",
+    "route": "/quotes/marriage-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/missing-you-quotes/page.tsx",
+    "route": "/quotes/missing-you-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/page.tsx",
+    "route": "/quotes",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "quotes/quotes-for-husband/page.tsx",
+    "route": "/quotes/quotes-for-husband",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/quotes-for-wife/page.tsx",
+    "route": "/quotes/quotes-for-wife",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/relationship-quotes/page.tsx",
+    "route": "/quotes/relationship-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/romantic-love-quotes/page.tsx",
+    "route": "/quotes/romantic-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/sad-love-quotes/page.tsx",
+    "route": "/quotes/sad-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/short-anniversary-captions/page.tsx",
+    "route": "/quotes/short-anniversary-captions",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/short-love-quotes/page.tsx",
+    "route": "/quotes/short-love-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "quotes/soulmate-quotes/page.tsx",
+    "route": "/quotes/soulmate-quotes",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "register/page.tsx",
+    "route": "/register",
+    "hasMetadata": false,
+    "hasOG": false
+  },
+  {
+    "file": "relationship-advice/page.tsx",
+    "route": "/relationship-advice",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "relationship-advisor/page.tsx",
+    "route": "/relationship-advisor",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "share-your-story/page.tsx",
+    "route": "/share-your-story",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "sitemap/page.tsx",
+    "route": "/sitemap",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "terms-and-conditions/page.tsx",
+    "route": "/terms-and-conditions",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "travel/best-honeymoon-destinations/page.tsx",
+    "route": "/travel/best-honeymoon-destinations",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "travel/best-proposal-destinations/page.tsx",
+    "route": "/travel/best-proposal-destinations",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "travel/best-romantic-destinations/page.tsx",
+    "route": "/travel/best-romantic-destinations",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "travel/honeymoon-destinations/page.tsx",
+    "route": "/travel/honeymoon-destinations",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "travel/page.tsx",
+    "route": "/travel",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "travel/proposal-destinations/page.tsx",
+    "route": "/travel/proposal-destinations",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "travel/romantic-destinations/page.tsx",
+    "route": "/travel/romantic-destinations",
+    "hasMetadata": true,
+    "hasOG": true
+  },
+  {
+    "file": "would-you-rather-couples/page.tsx",
+    "route": "/would-you-rather-couples",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "would-you-rather-couples-deep/page.tsx",
+    "route": "/would-you-rather-couples-deep",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "would-you-rather-couples-funny/page.tsx",
+    "route": "/would-you-rather-couples-funny",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "would-you-rather-couples-long-distance/page.tsx",
+    "route": "/would-you-rather-couples-long-distance",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "would-you-rather-couples-married/page.tsx",
+    "route": "/would-you-rather-couples-married",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "would-you-rather-couples-romantic/page.tsx",
+    "route": "/would-you-rather-couples-romantic",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "would-you-rather-couples-spicy/page.tsx",
+    "route": "/would-you-rather-couples-spicy",
+    "hasMetadata": true,
+    "hasOG": false
+  },
+  {
+    "file": "would-you-rather-new-couples/page.tsx",
+    "route": "/would-you-rather-new-couples",
+    "hasMetadata": true,
+    "hasOG": false
+  }
+]

@@ -1,5 +1,6 @@
 // src/app/messages/birthday-messages-for-boyfriend/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { birthday_messages_for_boyfriend } from "../birthday-messages-for-boyfriendMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/birthday-messages-for-boyfriend";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Birthday Boyfriend Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more birthday boyfriend messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"birthday","context":"Birthday Boyfriend messages related to birthday"},{"entity":"celebration","context":"Birthday Boyfriend messages related to celebration"},{"entity":"love","context":"Birthday Boyfriend messages related to love"},{"entity":"boyfriend","context":"Birthday Boyfriend messages related to boyfriend"},{"entity":"relationship","context":"Birthday Boyfriend messages related to relationship"},{"entity":"joy","context":"Birthday Boyfriend messages related to joy"},{"entity":"happiness","context":"Birthday Boyfriend messages related to happiness"},{"entity":"romance","context":"Birthday Boyfriend messages related to romance"},{"entity":"affection","context":"Birthday Boyfriend messages related to affection"},{"entity":"appreciation","context":"Birthday Boyfriend messages related to appreciation"},{"entity":"special","context":"Birthday Boyfriend messages related to special"}];
   const keywordCluster = ["birthday messages for boyfriend","birthday wishes for boyfriend","boyfriend birthday texts","happy birthday boyfriend","birthday love messages for him","birthday SMS for boyfriend","birthday captions for boyfriend","birthday quotes for boyfriend","boyfriend birthday paragraphs","LoveVerse birthday boyfriend"];
   const basePath = "/messages/birthday-messages-for-boyfriend";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Birthday Messages for Boyfriend", description: "Discover 500+ birthday messages for boyfriend, romantic birthday wishes and sweet texts for his special day.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

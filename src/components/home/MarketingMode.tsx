@@ -87,7 +87,7 @@ const DEMO_CONFIG: SurpriseConfig = {
     },
     {
       id: "2",
-      src: "https://images.unsplash.com/photo-1522673607200-1645062cd958?w=800&h=600&fit=crop",
+      src: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&h=600&fit=crop",
       caption: "Sunset together",
       alt: "Couple at sunset",
     },
@@ -113,7 +113,7 @@ const DEMO_CONFIG: SurpriseConfig = {
       date: new Date("2023-06-15"),
       title: "First Trip Together",
       description: "Adventure called and we answered",
-      image: "https://images.unsplash.com/photo-1522673607200-1645062cd958?w=800&h=600&fit=crop",
+      image: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&h=600&fit=crop",
     },
     {
       id: "3",

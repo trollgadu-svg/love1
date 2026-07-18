@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "College Love Stories – Campus Romance, University Relationships & First Love | LoveVerse",
+    title: "College Love Stories | Campus Romance & First Love | LoveVerse",
     description: "Explore college love stories, campus romance, and unforgettable university relationship journeys.",
     images: [HERO_IMAGE],
   },

@@ -13,7 +13,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts/under-500",
   },
-};
+
+    openGraph: {
+      title: "Handwritten Love Letters",
+      description: "Discover the best romantic gifts under ₹500 ($6) for girlfriend & boyfriend. Affordable gift ideas that feel thoughtful, elegant, and memorable. Perfect for birthdays, anniversaries, and special occasions.",
+      url: "https://myloveverse.com/gifts/under-500",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Handwritten Love Letters",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      description: "Discover the best romantic gifts under ₹500 ($6) for girlfriend & boyfriend. Affordable gift ideas that feel thoughtful, elegant, and memorable. Perfect for birthdays, anniversaries, and special occasions.",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 const PriceTag = ({ inr, size = 'lg' }: { inr: number; size?: 'sm' | 'lg' }) => (
   <span className={`flex items-baseline gap-1.5 ${size === 'sm' ? '' : ''}`}>

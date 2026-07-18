@@ -1,5 +1,6 @@
 // src/app/messages/appreciation-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { appreciation_messages } from "../appreciation-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/appreciation-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Appreciation Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more appreciation messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"gratitude","context":"Appreciation messages related to gratitude"},{"entity":"appreciation","context":"Appreciation messages related to appreciation"},{"entity":"love","context":"Appreciation messages related to love"},{"entity":"relationship","context":"Appreciation messages related to relationship"},{"entity":"thanks","context":"Appreciation messages related to thanks"},{"entity":"kindness","context":"Appreciation messages related to kindness"},{"entity":"value","context":"Appreciation messages related to value"},{"entity":"respect","context":"Appreciation messages related to respect"},{"entity":"affection","context":"Appreciation messages related to affection"},{"entity":"blessings","context":"Appreciation messages related to blessings"},{"entity":"joy","context":"Appreciation messages related to joy"}];
   const keywordCluster = ["appreciation messages","gratitude texts","thank you love messages","appreciation texts for partner","grateful love messages","thank you texts for him","thank you texts for her","appreciation notes","gratitude love notes","thanks for everything messages","appreciation paragraphs","gratitude quotes","thank you boyfriend","thank you girlfriend","thank you husband","thank you wife","appreciation captions","grateful heart messages","LoveVerse appreciation messages","sweet thank you texts","thank you love paragraphs","appreciation SMS","gratitude captions","thanks my love","appreciation for partner","thank you sweetheart","you are amazing texts","I appreciate you messages","grateful for you messages","thank you for loving me","appreciation romance texts","meaningful thank you texts","heartfelt appreciation","gratitude relationship messages","you mean so much to me","blessed to have you texts","thank you for everything love","appreciation love notes","cherish you messages","gratitude love quotes"];
   const basePath = "/messages/appreciation-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Appreciation Messages", description: "Discover 500+ appreciation messages, gratitude love texts and heartfelt thank you notes for your partner.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

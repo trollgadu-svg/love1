@@ -102,24 +102,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Love Calculator by Name | Free Compatibility Test | LoveVerse",
+    title: "Love Calculator | Free Love Percentage Calculator by Name | LoveVerse",
 
     description:
       "Check your love percentage, relationship compatibility, and soulmate match instantly with the free LoveVerse Love Calculator.",
 
     images: ["/og/love-calculator.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
-export default function LoveCalculatorLayout({
+export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

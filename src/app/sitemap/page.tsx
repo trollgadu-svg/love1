@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sitemap | LoveVerse",
+    title: "LoveVerse Sitemap | All Pages & Resources – All Pages & Resources | LoveVerse",
     description:
       "Browse all major LoveVerse pages including relationship advice, proposal ideas, love quotes, romantic stories, games, and legal pages.",
     images: ["/og/loveverse-og.jpg"],
@@ -35,7 +35,7 @@ const sections = [
     title: "Romantic Content",
     links: [
       { name: "Relationship Advice", href: "/relationship-advice" },
-      { name: "Proposal Ideas", href: "/proposal-ideas/page/1"},
+      { name: "Proposal Ideas", href: "/proposal-ideas"},
       { name: "Love Quotes", href: "/quotes" },
       { name: "Love Stories", href: "/love-stories" },
       { name: "Love Games", href: "/love-games" },

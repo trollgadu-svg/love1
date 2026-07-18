@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import paginationRedirects from "./pagination-redirects.json";
 
 const securityHeaders = [
   {
@@ -119,6 +120,7 @@ const nextConfig: NextConfig = {
   compress: true,
 
   images: {
+    formats: ['image/avif', 'image/webp'],
     qualities: [70, 75],
     remotePatterns: [
       {
@@ -188,8 +190,8 @@ const nextConfig: NextConfig = {
       { source: '/love-tools/communication-tips', destination: '/relationship-advice', permanent: true },
       { source: '/love-tools/trust-building', destination: '/relationship-advice', permanent: true },
       { source: '/love-tools/couples-therapy', destination: '/relationship-advice', permanent: true },
-      { source: '/love-tools/communication-style-test', destination: '/love-tools/communication-style-test-new', permanent: true },
-      { source: '/love-tools/anniversary-calculator', destination: '/love-tools/anniversary-events-calculator', permanent: true },
+      { source: '/love-tools/communication-style-test', destination: '/love-tools', permanent: true },
+      { source: '/love-tools/anniversary-calculator', destination: '/love-tools', permanent: true },
       
       // Quote/Gift redirects
       { source: '/quotes/wedding-quotes/1', destination: '/quotes/marriage-quotes', statusCode: 301 },
@@ -203,6 +205,7 @@ const nextConfig: NextConfig = {
       { source: '/love-stories/true-love-stories', destination: '/love-stories/real-love-stories', permanent: true },
       { source: '/love-tools/attachment-style-test', destination: '/attachment-style-test', permanent: true },      
       ...pageOneRedirects,
+      ...paginationRedirects,
     ];
   },
 };

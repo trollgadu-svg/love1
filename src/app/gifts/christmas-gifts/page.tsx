@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Romantic Christmas Gifts That Warm The Heart | LoveVerse',
+    title: "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse",
     description: 'Romantic Christmas gifts for couples — holiday keepsakes, experiences, and surprises curated by LoveVerse.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg'],
   },
@@ -54,7 +54,7 @@ const images = {
   img4: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998537/nexaro-studio-FgTgTAyCgwQ-unsplash_adq5en.jpg',
   img5: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/carlos-esteves-1MWbwTaeJIA-unsplash_egsyva.jpg',
   img6: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/sabrianna-AhIQL2CKq7g-unsplash_ipff5t.jpg',
-  candles: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998549/micheile-henderson-SbyQ8bLrLpU-unsplash_kp9dtz.jpg',
+  candles: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200&auto=format&fit=crop',
 };
 
 const SectionDivider = () => (

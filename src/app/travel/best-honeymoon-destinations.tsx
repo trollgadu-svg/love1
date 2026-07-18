@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://myloveverse.com/images/honeymoon-cover.jpg",
+        url: "https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Best Honeymoon Destinations",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Best Honeymoon Destinations In The World",
     description: "Discover the world's most romantic honeymoon destinations.",
-    images: ["https://myloveverse.com/images/honeymoon-cover.jpg"],
+    images: ["https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg"],
   },
   other: {
     "article:published_time": "2026-06-04",
@@ -126,7 +126,7 @@ const destinations = [
     score: "9.9/10",
     budget: "$5,000 - $20,000+",
     image:
-      "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200",
     alt: "Switzerland honeymoon destination for couples",
     href: "/travel/honeymoon-destinations/switzerland-honeymoon-guide",
   },
@@ -144,7 +144,7 @@ const destinations = [
     score: "9.6/10",
     budget: "₹1,50,000 - ₹8,00,000+",
     image:
-      "https://images.unsplash.com/photo-1502920917128-1aa500764b2f?q=80&w=1200",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200",
     alt: "Kashmir honeymoon destination for couples",
     href: "/travel/honeymoon-destinations/kashmir-honeymoon-guide",
   },
@@ -153,7 +153,7 @@ const destinations = [
     score: "9.2/10",
     budget: "₹1,20,000 - ₹12,00,000+",
     image:
-      "https://images.unsplash.com/photo-1526481280698-7f0f4b2a9b3b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200",
     alt: "Udaipur honeymoon destination for couples",
     href: "/travel/honeymoon-destinations/udaipur-honeymoon-guide",
   },
@@ -171,7 +171,7 @@ const destinations = [
     score: "9.0/10",
     budget: "₹90,000 - ₹7,00,000+",
     image:
-      "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200",
     alt: "Munnar honeymoon destination for couples",
     href: "/travel/honeymoon-destinations/munnar-honeymoon-guide",
   },
@@ -270,7 +270,7 @@ export default function BestHoneymoonDestinationsPage() {
     "@type": "Article",
     headline: "Best Honeymoon Destinations In The World",
     description: "Discover the world's most romantic honeymoon destinations.",
-    image: "https://myloveverse.com/images/honeymoon-cover.jpg",
+    image: "https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg",
     author: {
       "@type": "Organization",
       name: "LoveVerse",

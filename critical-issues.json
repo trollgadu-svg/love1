@@ -1,0 +1,2601 @@
+{
+  "generatedAt": "2026-07-18T10:39:08.763Z",
+  "totalCriticalIssues": 10,
+  "note": "All issues have been validated against the rendered DOM. Confidence validation was applied.",
+  "falsePositivesEliminated": 0,
+  "issues": {
+    "missingTitles": {
+      "severity": "critical",
+      "count": 11,
+      "description": "Pages missing <title> tag",
+      "items": [
+        {
+          "url": "https://myloveverse.com/about"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/beach-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/birthday-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cheap-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/santorini"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/sunset-sailboat-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/travel-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/valentine-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/experience-gifts-for-couples"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-girlfriend"
+        }
+      ]
+    },
+    "missingDescriptions": {
+      "severity": "critical",
+      "count": 11,
+      "description": "Pages missing meta description",
+      "items": [
+        {
+          "url": "https://myloveverse.com/about"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/beach-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/birthday-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cheap-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/santorini"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/sunset-sailboat-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/travel-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/valentine-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/experience-gifts-for-couples"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-girlfriend"
+        }
+      ]
+    },
+    "missingH1": {
+      "severity": "critical",
+      "count": 11,
+      "description": "Pages without H1 tag",
+      "items": [
+        {
+          "url": "https://myloveverse.com/about"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/beach-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/birthday-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cheap-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/santorini"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/sunset-sailboat-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/travel-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/valentine-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/experience-gifts-for-couples"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-girlfriend"
+        }
+      ]
+    },
+    "missingCanonical": {
+      "severity": "warning",
+      "count": 13,
+      "description": "Pages missing canonical URL",
+      "items": [
+        {
+          "url": "https://myloveverse.com"
+        },
+        {
+          "url": "https://myloveverse.com"
+        },
+        {
+          "url": "https://myloveverse.com/about"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/beach-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/birthday-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cheap-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/santorini"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/sunset-sailboat-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/travel-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/valentine-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/experience-gifts-for-couples"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-girlfriend"
+        }
+      ]
+    },
+    "missingOG": {
+      "severity": "warning",
+      "count": 11,
+      "description": "Pages missing all Open Graph tags",
+      "items": [
+        {
+          "url": "https://myloveverse.com/about"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/beach-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/birthday-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cheap-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/santorini"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/sunset-sailboat-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/travel-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/valentine-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/experience-gifts-for-couples"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-girlfriend"
+        }
+      ]
+    },
+    "missingTwitter": {
+      "severity": "warning",
+      "count": 11,
+      "description": "Pages missing all Twitter Card tags",
+      "items": [
+        {
+          "url": "https://myloveverse.com/about"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/beach-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/birthday-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cheap-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/santorini"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/sunset-sailboat-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/travel-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/valentine-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/experience-gifts-for-couples"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-girlfriend"
+        }
+      ]
+    },
+    "missingJsonld": {
+      "severity": "info",
+      "count": 11,
+      "description": "Pages without JSON-LD structured data",
+      "items": [
+        {
+          "url": "https://myloveverse.com/about"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/beach-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/birthday-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cheap-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/santorini"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/sunset-sailboat-anniversary"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/travel-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/valentine-date-ideas"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/experience-gifts-for-couples"
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-girlfriend"
+        }
+      ]
+    },
+    "brokenImages": {
+      "severity": "warning",
+      "count": 103,
+      "description": "Broken images found",
+      "items": [
+        {
+          "url": "https://myloveverse.com/date-ideas/bali",
+          "brokenImages": [
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/bangalore",
+          "brokenImages": [
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1596178060671-7a80dc8053e7%3Fq%3D80%26w%3D2000%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1596178060671-7a80dc8053e7%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/delhi",
+          "brokenImages": [
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492691527719-f9d1a23fb0e1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492691527719-f9d1a23fb0e1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492691527719-f9d1a23fb0e1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/goa",
+          "brokenImages": [
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492691527719-f9d1a23fb0e1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/hyderabad",
+          "brokenImages": [
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1599571234902-2a6e522c76fe%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1599571234902-2a6e522c76fe%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492691527719-f9d1a23fb0e1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/mumbai",
+          "brokenImages": [
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1590650516494-0c7e4a4dd67e%3Fq%3D80%26w%3D2000%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1563903530908-af12d6415a2b%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1590650516494-0c7e4a4dd67e%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1567157577861-959c1520e7c1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492691527719-f9d1a23fb0e1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1563903530908-af12d6415a2b%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/paris",
+          "brokenImages": [
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492691527719-f9d1a23fb0e1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1540555700478-4be289fbec6d%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1492691527719-f9d1a23fb0e1%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            },
+            {
+              "src": "/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1485735662985-b5c1133042f8%3Fq%3D80%26w%3D1800%26auto%3Dformat%26fit%3Dcrop&w=3840&q=75",
+              "status": 402
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/gifts/apology-gifts",
+          "brokenImages": [
+            {
+              "src": "https://res.cloudinary.com/dsxxjksi2/image/upload/f_auto,q_68,c_limit,w_960/v1780998545/jonathan-borba-HB0bE23amYY-unsplash_fez7dy.jpg",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/gifts/christmas-gifts",
+          "brokenImages": [
+            {
+              "src": "https://res.cloudinary.com/dsxxjksi2/image/upload/f_auto,q_68,c_limit,w_960/v1780998549/micheile-henderson-SbyQ8bLrLpU-unsplash_kp9dtz.jpg",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/gifts/long-distance-gifts",
+          "brokenImages": [
+            {
+              "src": "https://res.cloudinary.com/dsxxjksi2/image/upload/f_auto,q_68,c_limit,w_960/v1780998549/micheile-henderson-SbyQ8bLrLpU-unsplash_kp9dtz.jpg",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/gifts/luxury-romantic-gifts",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1501959915551-4e8b313ec9b8?auto=format&fit=crop&w=1200&q=80",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1515562141589-94f89774d06a?auto=format&fit=crop&w=1920&q=90",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1501959915551-4e8b313ec9b8?auto=format&fit=crop&w=1200&q=80",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1515562141589-94f89774d06a?auto=format&fit=crop&w=1200&q=80",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1501959915551-4e8b313ec9b8?auto=format&fit=crop&w=600&q=80",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-calendar-full-of-countdowns",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-city-lights-we-watched-through-screens",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1516589091380-5d6017b3c1f8?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-house-we-planned-but-never-built",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1516589091380-5d6017b3c1f8?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-map-covered-in-pins",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-map-of-places-we-never-planned",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1526778548025-fa2f459cd5ce?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-photograph-i-could-never-delete",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1516589091380-5d6017b3c1f8?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-shared-journal-across-oceans",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1516321310764-8d4b5d4c6e77?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-wedding-invitation-with-her-name",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1516589091380-5d6017b3c1f8?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/aquarium-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1523779105321-8f6c9d5b9ec9?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1517502166878-35c93a0072bb?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/bookstore-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1496104679561-38d2f0c249c0?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/candlelight-dinner-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/cinema-hall-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1517604975220-1491dc0f4a5b?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1513161455079-7dc1de15ef2b?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/drone-proposal-idea",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1511185301747-d6fb2aa8f4d2?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://res.cloudinary.com/dsxxjksi2/image/upload/f_auto,q_68,c_limit,w_960/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpghttps://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/fairy-light-balcony-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/flash-mob-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1533121987310-03528af4b001?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1533121987310-03528af4b001?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/helicopter-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/hot-air-balloon-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1519919652124-6e4a26a1be8e?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/luxury-hotel-room-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/mountain-view-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1497803917211-5581c4b84d1b?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/museum-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1496497247926-0bfca975d9b9?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/private-island-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/proposal-during-concert",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/rooftop-candlelight-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/snowfall-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1516673871331-5f8863f2d7af?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/starry-night-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1496479903677-0bd33a27e868?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/sunflower-field-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1505773278895-bf21571d1f60?q=80&w=1600&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/yacht-proposal",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1534105615253-0afc5846d0bb?q=80&w=800",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/quotes/quotes-for-husband",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1560252809-5f28c6b2b5c7?w=1200&h=500&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/attachment-styles",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1490480340262-2d7a3a9fc9ab?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1490480340262-2d7a3a9fc9ab?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/attachment-styles/attachment-styles-in-relationships",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1490480340262-2d7a3a9fc9ab?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/boundaries",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1454894144555-b2e6c0c5d3a6?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1454894144555-b2e6c0c5d3a6?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/boundaries/healthy-boundaries-in-relationships",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1454894144555-b2e6c0c5d3a6?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/family-relationships/family-relationships-for-couples",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1454894144555-b2e6c0c5d3a6?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/long-distance",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1502035618526-6dba94e7a168?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/self-love/self-love-in-relationships",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1454894144555-b2e6c0c5d3a6?q=80&w=1800&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/best-proposal-destinations",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1518684029980-cf91eb079b1f?q=80&w=1200",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/best-romantic-destinations",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1543832926-1b638b59d9c7?q=80&w=2000&auto=format&fit=crop",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/kyoto-romance-guide",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1526481280698-7f0f4b2a9b3b?q=80&w=1600",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1505765064962-51778b7bb36f?q=80&w=1600",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/mauritius-romance-guide",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1506773090268-1c7ff8965c25?q=80&w=1600",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/ooty-romance-guide",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/prague-romance-guide",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600",
+              "status": 404
+            },
+            {
+              "src": "https://images.unsplash.com/photo-1464934282818-1298d62b77a5?q=80&w=1600",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/santorini-romance-guide",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/top-romantic-lake-como-getaway-for-couples",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600",
+              "status": 404
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/udaipur-romance-guide",
+          "brokenImages": [
+            {
+              "src": "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600",
+              "status": 404
+            }
+          ]
+        }
+      ]
+    },
+    "crawlErrors": {
+      "severity": "critical",
+      "count": 11,
+      "description": "Pages that failed to crawl",
+      "items": [
+        {
+          "url": "https://myloveverse.com/about",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/about\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/beach-date-ideas",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/date-ideas/beach-date-ideas\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/birthday-date-ideas",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/date-ideas/birthday-date-ideas\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cheap-date-ideas",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/date-ideas/cheap-date-ideas\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/date-ideas/rooftop-stargazing-anniversary\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/santorini",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/date-ideas/santorini\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/sunset-sailboat-anniversary",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/date-ideas/sunset-sailboat-anniversary\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/travel-date-ideas",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/date-ideas/travel-date-ideas\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/valentine-date-ideas",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/date-ideas/valentine-date-ideas\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/gifts/experience-gifts-for-couples",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/gifts/experience-gifts-for-couples\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-girlfriend",
+          "errors": [
+            {
+              "type": "crawl_error",
+              "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://myloveverse.com/gifts/gifts-for-girlfriend\", waiting until \"networkidle\"\u001b[22m\n"
+            }
+          ]
+        }
+      ]
+    },
+    "slowPages": {
+      "severity": "warning",
+      "count": 375,
+      "description": "Very slow pages (>5s)",
+      "items": [
+        {
+          "url": "https://myloveverse.com",
+          "time": 38266
+        },
+        {
+          "url": "https://myloveverse.com",
+          "time": 38209
+        },
+        {
+          "url": "https://myloveverse.com/attachment-style-test",
+          "time": 13539
+        },
+        {
+          "url": "https://myloveverse.com/attachment-style/anxious",
+          "time": 12035
+        },
+        {
+          "url": "https://myloveverse.com/attachment-style/avoidant",
+          "time": 7505
+        },
+        {
+          "url": "https://myloveverse.com/attachment-style/fearful-avoidant",
+          "time": 14749
+        },
+        {
+          "url": "https://myloveverse.com/attachment-style/secure",
+          "time": 10585
+        },
+        {
+          "url": "https://myloveverse.com/company",
+          "time": 11802
+        },
+        {
+          "url": "https://myloveverse.com/compare/goa-vs-maldives",
+          "time": 18629
+        },
+        {
+          "url": "https://myloveverse.com/compare/kashmir-vs-manali",
+          "time": 17531
+        },
+        {
+          "url": "https://myloveverse.com/compare/maldives-vs-bali",
+          "time": 13330
+        },
+        {
+          "url": "https://myloveverse.com/compare/paris-vs-santorini",
+          "time": 7040
+        },
+        {
+          "url": "https://myloveverse.com/contact",
+          "time": 10255
+        },
+        {
+          "url": "https://myloveverse.com/contact-us-surprise",
+          "time": 14148
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas",
+          "time": 25110
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/anniversary-date-ideas",
+          "time": 26844
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/art-gallery-workshop-anniversary",
+          "time": 25645
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/at-home-date-ideas",
+          "time": 13583
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/bali",
+          "time": 12117
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/bangalore",
+          "time": 12088
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/christmas-date-ideas",
+          "time": 21168
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/city-culture-evening-anniversary",
+          "time": 20144
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cozy-home-movie-night-anniversary",
+          "time": 19987
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/cute-date-ideas",
+          "time": 18452
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/date-night-ideas",
+          "time": 16710
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/delhi",
+          "time": 15553
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/double-date-ideas",
+          "time": 20790
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/first-date-ideas",
+          "time": 22348
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/goa",
+          "time": 20879
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/honeymoon-date-ideas",
+          "time": 16126
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/hyderabad",
+          "time": 16590
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/indoor-date-ideas",
+          "time": 15488
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/luxury-date-ideas",
+          "time": 29796
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/mountain-picnic-hike-anniversary",
+          "time": 20555
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/mumbai",
+          "time": 21486
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/outdoor-date-ideas",
+          "time": 19165
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/paris",
+          "time": 19872
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/private-cooking-class-anniversary",
+          "time": 17833
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/proposal-date-ideas",
+          "time": 18593
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/rainy-day-date-ideas",
+          "time": 19003
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/riverfront-sunset-cruise-anniversary",
+          "time": 22014
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/romantic-date-ideas",
+          "time": 22150
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/summer-date-ideas",
+          "time": 28547
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/vineyard-wine-tasting-anniversary",
+          "time": 16483
+        },
+        {
+          "url": "https://myloveverse.com/date-ideas/winter-date-ideas",
+          "time": 16810
+        },
+        {
+          "url": "https://myloveverse.com/disclaimer",
+          "time": 15553
+        },
+        {
+          "url": "https://myloveverse.com/faq",
+          "time": 9954
+        },
+        {
+          "url": "https://myloveverse.com/gifts/apology-gifts",
+          "time": 9771
+        },
+        {
+          "url": "https://myloveverse.com/gifts/christmas-gifts",
+          "time": 9954
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-boyfriend",
+          "time": 11658
+        },
+        {
+          "url": "https://myloveverse.com/gifts/gifts-for-husband",
+          "time": 25256
+        },
+        {
+          "url": "https://myloveverse.com/gifts/luxury-romantic-gifts",
+          "time": 23921
+        },
+        {
+          "url": "https://myloveverse.com/gifts/personalized-romantic-gifts",
+          "time": 25164
+        },
+        {
+          "url": "https://myloveverse.com/gifts/proposal-gifts",
+          "time": 20845
+        },
+        {
+          "url": "https://myloveverse.com/gifts/romantic-surprise-box-ideas",
+          "time": 10900
+        },
+        {
+          "url": "https://myloveverse.com/gifts/soulmate-gifts",
+          "time": 11898
+        },
+        {
+          "url": "https://myloveverse.com/gifts/under-1000",
+          "time": 10856
+        },
+        {
+          "url": "https://myloveverse.com/gifts/under-10000",
+          "time": 15372
+        },
+        {
+          "url": "https://myloveverse.com/gifts/under-2000",
+          "time": 18313
+        },
+        {
+          "url": "https://myloveverse.com/gifts/under-500",
+          "time": 15656
+        },
+        {
+          "url": "https://myloveverse.com/gifts/valentines-day-gifts",
+          "time": 13563
+        },
+        {
+          "url": "https://myloveverse.com/gifts/wedding-gifts",
+          "time": 12859
+        },
+        {
+          "url": "https://myloveverse.com/love-games",
+          "time": 7550
+        },
+        {
+          "url": "https://myloveverse.com/love-games/couple-quiz",
+          "time": 20342
+        },
+        {
+          "url": "https://myloveverse.com/love-games/love-calculator",
+          "time": 20063
+        },
+        {
+          "url": "https://myloveverse.com/love-letter-generator",
+          "time": 14446
+        },
+        {
+          "url": "https://myloveverse.com/love-letters",
+          "time": 18169
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/anniversary-love-letters",
+          "time": 20248
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/apology-love-letters",
+          "time": 6716
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/birthday-love-letters",
+          "time": 7555
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/deep-love-letters",
+          "time": 6357
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/good-night-love-letters",
+          "time": 9287
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/long-distance-love-letters",
+          "time": 9259
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/long-love-letters",
+          "time": 9327
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/love-letters-for-boyfriend",
+          "time": 8913
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/love-letters-for-girlfriend",
+          "time": 7282
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/love-letters-for-wife",
+          "time": 6928
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/missing-you-love-letters",
+          "time": 8350
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/proposal-love-letters",
+          "time": 8224
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/romantic-love-letters",
+          "time": 8264
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/short-love-letters",
+          "time": 11772
+        },
+        {
+          "url": "https://myloveverse.com/love-letters/valentines-love-letters",
+          "time": 11792
+        },
+        {
+          "url": "https://myloveverse.com/love-stories",
+          "time": 6138
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/college-love-stories",
+          "time": 11318
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/eight-thousand-kilometers-between-us",
+          "time": 7146
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/emotional-love-stories",
+          "time": 13905
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/heartbreak-stories",
+          "time": 10094
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/i-still-look-for-her-in-crowds",
+          "time": 10680
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/long-distance-love-stories",
+          "time": 8568
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/proposal-stories",
+          "time": 5134
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/romantic-love-stories",
+          "time": 10150
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/some-goodbyes-never-end",
+          "time": 14139
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/soulmate-stories",
+          "time": 7659
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/submit",
+          "time": 5101
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-airport-goodbye-that-lasted-forever",
+          "time": 9161
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-art-gallery-with-one-final-picture",
+          "time": 8889
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-bench-by-the-lake",
+          "time": 8346
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-bench-by-the-river-where-we-found-each-other",
+          "time": 8431
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-bookstore-date-we-never-planned",
+          "time": 7376
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-calendar-full-of-countdowns",
+          "time": 7310
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-canteen-table-by-the-window",
+          "time": 9445
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-cinema-screen-that-changed-our-lives",
+          "time": 9179
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-city-lights-we-watched-through-screens",
+          "time": 7129
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-coffee-shop-promise",
+          "time": 8276
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-college-days-that-changed-us",
+          "time": 8121
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-girl-from-the-last-bench",
+          "time": 8784
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-girl-who-felt-like-home",
+          "time": 11001
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-house-we-planned-but-never-built",
+          "time": 8017
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-lake-house-weekend-that-became-forever",
+          "time": 9317
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-last-message-i-never-sent",
+          "time": 6363
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-last-message-she-never-replied-to",
+          "time": 7054
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-letter-hidden-in-every-place",
+          "time": 7587
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-letter-i-found-ten-years-later",
+          "time": 5068
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-library-note-that-found-me",
+          "time": 7553
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-lighthouse-at-the-edge-of-the-sea",
+          "time": 9526
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-lighthouse-sunset-love-story",
+          "time": 8503
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-lost-wallet-that-found-love",
+          "time": 8329
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-map-covered-in-pins",
+          "time": 5080
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-map-of-places-we-never-planned",
+          "time": 7399
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-night-we-danced-under-city-lights",
+          "time": 6552
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-notes-she-never-knew-i-kept",
+          "time": 8439
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-phone-number-i-still-remember",
+          "time": 8632
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-photograph-i-could-never-delete",
+          "time": 8635
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-photograph-that-waited-twenty-years",
+          "time": 6273
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-project-partner-i-never-forgot",
+          "time": 8168
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-ring-hidden-inside-the-book",
+          "time": 7283
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-seat-27a-love-story",
+          "time": 8596
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-shared-journal-across-oceans",
+          "time": 8354
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-song-i-still-skip",
+          "time": 7519
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-song-we-kept-finding",
+          "time": 8128
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-stargazing-night-that-changed-everything",
+          "time": 7938
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-stars-spelled-will-you-marry-me",
+          "time": 6674
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-sunflower-garden-promise",
+          "time": 9093
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-train-station-that-changed-my-life",
+          "time": 7022
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-train-to-college-and-her",
+          "time": 8099
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-two-coffees-we-drank-alone",
+          "time": 7264
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-voice-note-i-never-deleted",
+          "time": 7912
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-wedding-invitation-with-her-name",
+          "time": 6402
+        },
+        {
+          "url": "https://myloveverse.com/love-stories/the-wrong-number-that-became-my-forever",
+          "time": 10153
+        },
+        {
+          "url": "https://myloveverse.com/love-tools",
+          "time": 7515
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/categories/compatibility-calculators",
+          "time": 11336
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/categories/compatibility-tests",
+          "time": 6015
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/categories/quizzes",
+          "time": 7206
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/categories/relationship-health",
+          "time": 6173
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/crush-compatibility-test",
+          "time": 7037
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/flirting-style-quiz",
+          "time": 6577
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/green-flag-test",
+          "time": 8944
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/love-bombing-test",
+          "time": 8916
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/love-language-quiz",
+          "time": 6327
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/marriage-compatibility-test",
+          "time": 6221
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/soulmate-calculator",
+          "time": 7905
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/soulmate-initial-predictor",
+          "time": 6820
+        },
+        {
+          "url": "https://myloveverse.com/love-tools/zodiac-compatibility-calculator",
+          "time": 6277
+        },
+        {
+          "url": "https://myloveverse.com/messages/anniversary-messages",
+          "time": 5405
+        },
+        {
+          "url": "https://myloveverse.com/messages/birthday-messages-for-husband",
+          "time": 5886
+        },
+        {
+          "url": "https://myloveverse.com/messages/birthday-messages-for-wife",
+          "time": 7840
+        },
+        {
+          "url": "https://myloveverse.com/messages/breakup-messages",
+          "time": 10307
+        },
+        {
+          "url": "https://myloveverse.com/messages/christmas-love-messages",
+          "time": 5902
+        },
+        {
+          "url": "https://myloveverse.com/messages/deep-love-messages",
+          "time": 5974
+        },
+        {
+          "url": "https://myloveverse.com/messages/emotional-love-messages",
+          "time": 5657
+        },
+        {
+          "url": "https://myloveverse.com/messages/engagement-messages",
+          "time": 7172
+        },
+        {
+          "url": "https://myloveverse.com/messages/flirty-text-messages",
+          "time": 7627
+        },
+        {
+          "url": "https://myloveverse.com/messages/get-well-soon-love-messages",
+          "time": 5750
+        },
+        {
+          "url": "https://myloveverse.com/messages/good-luck-messages",
+          "time": 5938
+        },
+        {
+          "url": "https://myloveverse.com/messages/good-night-messages",
+          "time": 6416
+        },
+        {
+          "url": "https://myloveverse.com/messages/i-love-you-messages",
+          "time": 6766
+        },
+        {
+          "url": "https://myloveverse.com/messages/long-distance-messages",
+          "time": 6499
+        },
+        {
+          "url": "https://myloveverse.com/messages/miss-you-messages",
+          "time": 5295
+        },
+        {
+          "url": "https://myloveverse.com/messages/morning-texts-for-her",
+          "time": 7175
+        },
+        {
+          "url": "https://myloveverse.com/messages/morning-texts-for-him",
+          "time": 6506
+        },
+        {
+          "url": "https://myloveverse.com/messages/new-year-love-messages",
+          "time": 5444
+        },
+        {
+          "url": "https://myloveverse.com/messages/night-texts-for-her",
+          "time": 5752
+        },
+        {
+          "url": "https://myloveverse.com/messages/night-texts-for-him",
+          "time": 6730
+        },
+        {
+          "url": "https://myloveverse.com/messages/paragraphs-for-boyfriend",
+          "time": 6109
+        },
+        {
+          "url": "https://myloveverse.com/messages/paragraphs-for-girlfriend",
+          "time": 6945
+        },
+        {
+          "url": "https://myloveverse.com/messages/paragraphs-for-husband",
+          "time": 6172
+        },
+        {
+          "url": "https://myloveverse.com/messages/paragraphs-for-wife",
+          "time": 6321
+        },
+        {
+          "url": "https://myloveverse.com/messages/proposal-messages",
+          "time": 6096
+        },
+        {
+          "url": "https://myloveverse.com/messages/relationship-messages",
+          "time": 6782
+        },
+        {
+          "url": "https://myloveverse.com/messages/romantic-messages",
+          "time": 11336
+        },
+        {
+          "url": "https://myloveverse.com/messages/sorry-messages",
+          "time": 6526
+        },
+        {
+          "url": "https://myloveverse.com/messages/soulmate-messages",
+          "time": 7093
+        },
+        {
+          "url": "https://myloveverse.com/messages/thank-you-love-messages",
+          "time": 5299
+        },
+        {
+          "url": "https://myloveverse.com/messages/thinking-of-you-messages",
+          "time": 6302
+        },
+        {
+          "url": "https://myloveverse.com/messages/valentine-messages",
+          "time": 5529
+        },
+        {
+          "url": "https://myloveverse.com/messages/wedding-anniversary-messages",
+          "time": 6095
+        },
+        {
+          "url": "https://myloveverse.com/messages/wedding-wishes",
+          "time": 6234
+        },
+        {
+          "url": "https://myloveverse.com/privacy-policy",
+          "time": 6793
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas",
+          "time": 8420
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/adventure-proposals",
+          "time": 8575
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/airport-surprise-proposal",
+          "time": 7419
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/aquarium-proposal",
+          "time": 6902
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/beach-picnic-proposal",
+          "time": 7031
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/beach-proposals",
+          "time": 7749
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/beach-sunset-proposal",
+          "time": 7918
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/boat-lake-proposal",
+          "time": 8645
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/bookstore-proposal",
+          "time": 6821
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/cafe-surprise-proposal",
+          "time": 9195
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/campfire-proposal",
+          "time": 7332
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/candlelight-dinner-proposal",
+          "time": 7190
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/car-boot-proposal",
+          "time": 8565
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/cinema-hall-proposal",
+          "time": 8130
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/destination-proposals",
+          "time": 8557
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/drone-proposal-idea",
+          "time": 6694
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/fairy-light-balcony-proposal",
+          "time": 6280
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/flash-mob-proposal",
+          "time": 7204
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/garden-proposal-setup",
+          "time": 11358
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/helicopter-proposal",
+          "time": 7872
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/home-decoration-proposal",
+          "time": 6808
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/hot-air-balloon-proposal",
+          "time": 7181
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/library-proposal",
+          "time": 7105
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/luxury-hotel-room-proposal",
+          "time": 5959
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/memory-lane-proposal",
+          "time": 8292
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/mountain-view-proposal",
+          "time": 7922
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/museum-proposal",
+          "time": 7204
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/photo-gallery-proposal",
+          "time": 6897
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/private-island-proposal",
+          "time": 7394
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/proposal-during-concert",
+          "time": 7437
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/proposal-during-vacation",
+          "time": 6747
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/proposal-under-fireworks",
+          "time": 6380
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/rain-proposal-idea",
+          "time": 6281
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/road-trip-proposal",
+          "time": 7906
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/romantic-proposals",
+          "time": 8023
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/rooftop-candlelight-proposal",
+          "time": 7961
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/snowfall-proposal",
+          "time": 7471
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/starry-night-proposal",
+          "time": 7769
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/sunflower-field-proposal",
+          "time": 6646
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/surprise-proposals",
+          "time": 8602
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/surprise-ring-box-proposal",
+          "time": 8134
+        },
+        {
+          "url": "https://myloveverse.com/proposal-ideas/yacht-proposal",
+          "time": 9077
+        },
+        {
+          "url": "https://myloveverse.com/quotes",
+          "time": 8900
+        },
+        {
+          "url": "https://myloveverse.com/quotes/anniversary-quotes",
+          "time": 6256
+        },
+        {
+          "url": "https://myloveverse.com/quotes/cute-love-quotes",
+          "time": 6722
+        },
+        {
+          "url": "https://myloveverse.com/quotes/deep-love-quotes",
+          "time": 5960
+        },
+        {
+          "url": "https://myloveverse.com/quotes/friendship-love-quotes",
+          "time": 7095
+        },
+        {
+          "url": "https://myloveverse.com/quotes/funny-anniversary-quotes",
+          "time": 5635
+        },
+        {
+          "url": "https://myloveverse.com/quotes/good-morning-love-quotes",
+          "time": 5856
+        },
+        {
+          "url": "https://myloveverse.com/quotes/heart-touching-love-quotes",
+          "time": 6985
+        },
+        {
+          "url": "https://myloveverse.com/quotes/i-love-you-quotes",
+          "time": 5672
+        },
+        {
+          "url": "https://myloveverse.com/quotes/instagram-anniversary-captions",
+          "time": 6022
+        },
+        {
+          "url": "https://myloveverse.com/quotes/instagram-captions",
+          "time": 7296
+        },
+        {
+          "url": "https://myloveverse.com/quotes/long-distance-love-quotes",
+          "time": 6570
+        },
+        {
+          "url": "https://myloveverse.com/quotes/love-proposal-quotes",
+          "time": 5407
+        },
+        {
+          "url": "https://myloveverse.com/quotes/marriage-quotes",
+          "time": 6541
+        },
+        {
+          "url": "https://myloveverse.com/quotes/missing-you-quotes",
+          "time": 8180
+        },
+        {
+          "url": "https://myloveverse.com/quotes/quotes-for-husband",
+          "time": 6094
+        },
+        {
+          "url": "https://myloveverse.com/quotes/quotes-for-wife",
+          "time": 6107
+        },
+        {
+          "url": "https://myloveverse.com/quotes/relationship-quotes",
+          "time": 7814
+        },
+        {
+          "url": "https://myloveverse.com/quotes/romantic-love-quotes",
+          "time": 6931
+        },
+        {
+          "url": "https://myloveverse.com/quotes/sad-love-quotes",
+          "time": 7408
+        },
+        {
+          "url": "https://myloveverse.com/quotes/short-anniversary-captions",
+          "time": 7281
+        },
+        {
+          "url": "https://myloveverse.com/quotes/short-love-quotes",
+          "time": 8665
+        },
+        {
+          "url": "https://myloveverse.com/quotes/soulmate-quotes",
+          "time": 5946
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice",
+          "time": 5224
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/attachment-styles",
+          "time": 8396
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/attachment-styles/attachment-styles-in-relationships",
+          "time": 10195
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/boundaries/healthy-relationship-boundaries",
+          "time": 5871
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/breakups",
+          "time": 5024
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/breakups/how-to-get-over-a-breakup",
+          "time": 7254
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide",
+          "time": 5281
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/breakups/no-contact-rule",
+          "time": 7714
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/communication/how-to-be-a-better-partner",
+          "time": 5300
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/communication/how-to-save-a-relationship",
+          "time": 9358
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/communication/how-to-stop-fighting",
+          "time": 6081
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/communication/how-to-strengthen-a-relationship",
+          "time": 5821
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/communication/relationship-communication-tips",
+          "time": 8701
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/communication/why-relationships-fail",
+          "time": 8657
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/conflict-resolution",
+          "time": 5203
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/conflict-resolution/how-to-resolve-conflict",
+          "time": 5934
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips",
+          "time": 10111
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips/dating-tips-for-introverts",
+          "time": 5541
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips/first-date-questions",
+          "time": 7190
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips/first-date-tips",
+          "time": 9598
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips/how-to-flirt",
+          "time": 6471
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips/how-to-plan-a-first-date",
+          "time": 7216
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips/signs-she-likes-you",
+          "time": 7860
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips/signs-someone-is-losing-interest",
+          "time": 5855
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
+          "time": 5779
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/emotional-intimacy",
+          "time": 5511
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy",
+          "time": 5513
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved",
+          "time": 7676
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/emotional-intimacy/love-languages",
+          "time": 7451
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/family-relationships",
+          "time": 6553
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/family-relationships/family-relationships-for-couples",
+          "time": 5755
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/first-relationships",
+          "time": 5639
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/first-relationships/first-relationship-advice",
+          "time": 5947
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/green-flags",
+          "time": 6059
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/green-flags/green-flags-healthy-relationship",
+          "time": 5604
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/healthy-relationships",
+          "time": 6651
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/healthy-relationships/is-my-relationship-healthy",
+          "time": 7500
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/healthy-relationships/relationship-goals",
+          "time": 7874
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/long-distance",
+          "time": 8146
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/long-distance/long-distance-relationship-advice",
+          "time": 8029
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/love-and-attraction",
+          "time": 6793
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-someone-is-your-soulmate",
+          "time": 6347
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-someone-loves-you",
+          "time": 7280
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-you-are-in-love",
+          "time": 7929
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/maintenance",
+          "time": 6138
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
+          "time": 7089
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/marriage",
+          "time": 5053
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/marriage/marriage-advice-for-lasting-love",
+          "time": 8779
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/problem-solving",
+          "time": 6202
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/problem-solving/how-to-fix-a-relationship",
+          "time": 5638
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/red-flags",
+          "time": 9309
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/red-flags/relationship-red-flags",
+          "time": 6659
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/red-flags/signs-of-a-toxic-relationship",
+          "time": 10095
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/relationship-health",
+          "time": 10856
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/relationship-health/healthy-relationship-checklist",
+          "time": 5782
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/relationship-health/signs-of-unhealthy-relationship",
+          "time": 8799
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/self-love",
+          "time": 6087
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/self-love/self-love-in-relationships",
+          "time": 9576
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/trust",
+          "time": 9295
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/trust/how-to-apologize",
+          "time": 8641
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/trust/how-to-build-trust",
+          "time": 7937
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/trust/how-to-build-trust-in-a-relationship",
+          "time": 8502
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/trust/how-to-deal-with-jealousy-in-a-relationship",
+          "time": 9060
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship",
+          "time": 7775
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/trust/rebuilding-trust-after-betrayal",
+          "time": 7181
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advice/trust/relationship-anxiety",
+          "time": 7983
+        },
+        {
+          "url": "https://myloveverse.com/relationship-advisor",
+          "time": 6533
+        },
+        {
+          "url": "https://myloveverse.com/share-your-story",
+          "time": 5743
+        },
+        {
+          "url": "https://myloveverse.com/sitemap",
+          "time": 6408
+        },
+        {
+          "url": "https://myloveverse.com/terms-and-conditions",
+          "time": 5390
+        },
+        {
+          "url": "https://myloveverse.com/travel",
+          "time": 6496
+        },
+        {
+          "url": "https://myloveverse.com/travel/best-honeymoon-destinations",
+          "time": 7610
+        },
+        {
+          "url": "https://myloveverse.com/travel/best-proposal-destinations",
+          "time": 7333
+        },
+        {
+          "url": "https://myloveverse.com/travel/best-romantic-destinations",
+          "time": 7203
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations",
+          "time": 7354
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/bali-honeymoon-guide",
+          "time": 6865
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/dubai-honeymoon-guide",
+          "time": 7948
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/goa-honeymoon-guide",
+          "time": 6739
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/kashmir-honeymoon-guide",
+          "time": 6596
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/kerala-honeymoon-guide",
+          "time": 6360
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/maldives-honeymoon-guide",
+          "time": 6308
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/manali-honeymoon-guide",
+          "time": 7124
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/munnar-honeymoon-guide",
+          "time": 8643
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/paris-honeymoon-guide",
+          "time": 7122
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/santorini-honeymoon-guide",
+          "time": 7329
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/switzerland-honeymoon-guide",
+          "time": 7229
+        },
+        {
+          "url": "https://myloveverse.com/travel/honeymoon-destinations/udaipur-honeymoon-guide",
+          "time": 6674
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations",
+          "time": 7052
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/alleppey-proposal-guide",
+          "time": 7287
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/bali-proposal-guide",
+          "time": 6997
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/coorg-proposal-guide",
+          "time": 8200
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/dubai-proposal-guide",
+          "time": 8707
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/goa-proposal-guide",
+          "time": 7541
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/kashmir-proposal-guide",
+          "time": 7684
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/maldives-proposal-guide",
+          "time": 6963
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/manali-proposal-guide",
+          "time": 9142
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/munnar-proposal-guide",
+          "time": 6382
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/ooty-proposal-guide",
+          "time": 7968
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/santorini-proposal-guide",
+          "time": 6789
+        },
+        {
+          "url": "https://myloveverse.com/travel/proposal-destinations/udaipur-proposal-guide",
+          "time": 6655
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations",
+          "time": 6940
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/amalfi-coast-for-couples",
+          "time": 8482
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/andaman-islands-for-couples",
+          "time": 8448
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/bali-for-couples",
+          "time": 8414
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/bora-bora-for-couples",
+          "time": 8902
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/kashmir-for-couples",
+          "time": 9488
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/kyoto-romance-guide",
+          "time": 9232
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/maldives-honeymoon-guide",
+          "time": 8330
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/mauritius-romance-guide",
+          "time": 8490
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/munnar-romance-guide",
+          "time": 10284
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/ooty-romance-guide",
+          "time": 7832
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/paris-for-couples",
+          "time": 7955
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/prague-romance-guide",
+          "time": 6757
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/santorini-romance-guide",
+          "time": 12626
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/stargazing-for-couples",
+          "time": 24080
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/top-romantic-lake-como-getaway-for-couples",
+          "time": 9351
+        },
+        {
+          "url": "https://myloveverse.com/travel/romantic-destinations/venice-for-couples",
+          "time": 5791
+        },
+        {
+          "url": "https://myloveverse.com/would-you-rather-couples",
+          "time": 5674
+        },
+        {
+          "url": "https://myloveverse.com/would-you-rather-couples-married",
+          "time": 5549
+        },
+        {
+          "url": "https://myloveverse.com/would-you-rather-couples-romantic",
+          "time": 5650
+        },
+        {
+          "url": "https://myloveverse.com/would-you-rather-couples-spicy",
+          "time": 8762
+        },
+        {
+          "url": "https://myloveverse.com/would-you-rather-new-couples",
+          "time": 6448
+        }
+      ]
+    }
+  }
+}

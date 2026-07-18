@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Deep Love Letters – Emotional & Heart Touching Messages (2026) | LoveVerse",
+    title: "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
 
     description:
       "Discover deep love letters, emotional messages, and heart touching letter templates to express your deepest feelings.",

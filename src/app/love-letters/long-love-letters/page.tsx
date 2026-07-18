@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "50+ Long Love Letters – Deep Romantic Letters for Your Partner (2026) | LoveVerse",
+    title: "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
 
     description:
       "Discover long love letters, heartfelt romantic messages, and emotional templates to express your deepest feelings.",

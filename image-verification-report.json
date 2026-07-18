@@ -1,0 +1,19 @@
+{
+  "scan_date": "2026-07-17T16:34:52.559Z",
+  "images_scanned": 888,
+  "verified_http200": 888,
+  "broken_count": 0,
+  "broken_by_type": {
+    "not_found_404": 0,
+    "forbidden_403": 0,
+    "timeout": 0,
+    "errors": 0,
+    "other": 0
+  },
+  "broken_urls": [],
+  "summary": {
+    "unsplash_urls": 489,
+    "cloudinary_urls": 399,
+    "other_urls": 0
+  }
+}

@@ -56,7 +56,7 @@ export default function FinalCTASection() {
           </Link>
 
           <Link
-            href="/proposal-ideas/page/1"
+            href="/proposal-ideas"
             className="inline-flex items-center justify-center gap-3 rounded-full border border-white/20 bg-white/[0.04] backdrop-blur-xl px-10 py-4 text-white/80 font-semibold text-sm sm:text-base transition-all duration-300 hover:bg-white/10 hover:text-white min-w-[180px]"
           >
             Proposal Ideas

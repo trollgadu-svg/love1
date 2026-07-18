@@ -1,0 +1,19 @@
+best-honeymoon-destinations/
+  [page.tsx]
+best-proposal-destinations/
+  [page.tsx]
+best-romantic-destinations/
+  [page.tsx]
+honeymoon-destinations/
+  [page.tsx]
+  [slug]/
+    [page.tsx]
+[page.tsx]
+proposal-destinations/
+  [page.tsx]
+  [slug]/
+    [page.tsx]
+romantic-destinations/
+  [page.tsx]
+  [slug]/
+    [page.tsx]

@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = missingYouQuotes.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/missing-you-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? `Missing You Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful missing you quotes, romantic messages, and heartfelt wishes for couples. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -70,7 +71,7 @@ export default async function MissingYouQuotesPage({ params }: { params: Promise
   const quotes = missingYouQuotes.slice(start, end);
   const totalPages = Math.ceil(missingYouQuotes.length / QUOTES_PER_PAGE);
   const basePath = "/quotes/missing-you-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
 
   if (quotes.length === 0) notFound();
 

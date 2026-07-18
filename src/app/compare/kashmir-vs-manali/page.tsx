@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kashmir vs Manali: Best Honeymoon Destination Comparison",
+    title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
     description: "Compare Kashmir and Manali for your dream honeymoon — expert analysis on cost, romance, weather, hotels and food.",
     images: ["https://myloveverse.com/images/kashmir-vs-manali-compare.jpg"],
   },

@@ -1,6 +1,7 @@
 // src/app/quotes/short-love-quotes/[page]/page.tsx
 
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -53,7 +54,7 @@ export async function generateMetadata({
     .join(" • ");
 
   const basePath = "/quotes/short-love-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
 
   const title = pageTitles[currentPage] ?? `Short Love Quotes - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful short love quotes, romantic messages, and heartfelt sayings. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
@@ -147,7 +148,7 @@ export default async function ShortLoveQuotesPage({
   );
 
   const basePath = "/quotes/short-love-quotes";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
 
   if (quotes.length === 0) {
     notFound();

@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Long Distance Love Letters – Emotional Messages for Couples (2026) | LoveVerse",
+    title: "100+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
 
     description:
       "Discover heartfelt long distance love letters, emotional LDR messages, and romantic templates to stay connected with the one you love.",

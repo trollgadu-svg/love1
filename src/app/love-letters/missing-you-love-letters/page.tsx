@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Missing You Love Letters – Emotional Messages for Someone You Miss (2026) | LoveVerse",
+    title: "100+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
 
     description:
       "Discover heartfelt missing you love letters, emotional messages, and romantic templates to tell someone how much you miss them.",

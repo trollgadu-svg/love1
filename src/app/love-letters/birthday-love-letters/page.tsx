@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "75+ Birthday Love Letters – Romantic Birthday Wishes & Messages (2026) | LoveVerse",
+    title: "75+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
 
     description:
       "Discover romantic birthday love letters, heartfelt birthday wishes, emotional messages, and ready-to-use birthday letter templates for your loved one.",

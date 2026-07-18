@@ -10,4 +10,26 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/love-stories/submit",
   },
-};
+
+    openGraph: {
+      title: "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
+      description: "Share your love story with LoveVerse and inspire others with your romantic journey.",
+      url: "https://myloveverse.com/love-stories/submit",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/love-stories.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
+      description: "Share your love story with LoveVerse and inspire others with your romantic journey.",
+      images: ["/og/love-stories.jpg"],
+    },
+  };

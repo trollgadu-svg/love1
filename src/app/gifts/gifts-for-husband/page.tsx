@@ -13,7 +13,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts/gifts-for-husband",
   },
-};
+
+    openGraph: {
+      title: "Luxury Watch or Timepiece",
+      description: "Discover the best gifts for your husband in 2026, including birthday, anniversary, Christmas, and gifts for husbands who have everything. Find thoughtful, luxury, and personalized ideas for every personality.",
+      url: "https://myloveverse.com/gifts/gifts-for-husband",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Luxury Watch or Timepiece",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      description: "Discover the best gifts for your husband in 2026, including birthday, anniversary, Christmas, and gifts for husbands who have everything. Find thoughtful, luxury, and personalized ideas for every personality.",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 export default function GiftsForHusbandPage() {
   const topGifts = [

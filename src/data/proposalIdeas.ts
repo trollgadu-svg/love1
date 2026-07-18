@@ -2230,8 +2230,8 @@ Long after the proposal ends, movie nights will never feel ordinary again becaus
 
   gallery: [
     "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1517604975220-1491dc0f4a5b?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1513161455079-7dc1de15ef2b?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520333789090-1afc82db536a?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop",
   ],
 
   tips: [
@@ -2308,7 +2308,7 @@ Years later, every drone flying across the sky will remind you of this exact eve
 
   gallery: [
     "https://images.unsplash.com/photo-1473968512647-3e447244af8f?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1511185301747-d6fb2aa8f4d2?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop",
   ],
 
@@ -2954,7 +2954,7 @@ Long after the performance ends, every song from that moment, every dance move a
   ],
 
   gallery: [
-    "https://images.unsplash.com/photo-1533121987310-03528af4b001?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1524499982521-1ffd58dd89ea?q=80&w=1600&auto=format&fit=crop",
   ],
@@ -3483,7 +3483,7 @@ The proposal becomes forever connected to the symbolism of new beginnings, hope 
 
   gallery: [
     "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1497803917211-5581c4b84d1b?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1600&auto=format&fit=crop",
   ],
 
@@ -3542,7 +3542,7 @@ Years later, every snowfall will remind you of this exact evening — the night 
 
   gallery: [
     "https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1516673871331-5f8863f2d7af?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1600&auto=format&fit=crop",
   ],
 
@@ -3624,7 +3624,7 @@ Years later, every bookstore visit, every handwritten note and every favorite no
   gallery: [
     "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1496104679561-38d2f0c249c0?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=1600&auto=format&fit=crop",
   ],
 
   tips: [
@@ -3687,7 +3687,7 @@ The answer arrives through emotional embraces while the night sky becomes foreve
   gallery: [
     "https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1496479903677-0bd33a27e868?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop",
   ],
 
   tips: [
@@ -3768,7 +3768,7 @@ Long after the proposal ends, every museum visit, every quiet gallery and every 
   gallery: [
     "https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1496497247926-0bfca975d9b9?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1600&auto=format&fit=crop",
   ],
 
   tips: [
@@ -3887,8 +3887,8 @@ The answer arrives beneath glowing blue lights while the aquarium itself becomes
 
   gallery: [
     "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1523779105321-8f6c9d5b9ec9?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1517502166878-35c93a0072bb?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=1600&auto=format&fit=crop",
   ],
 
   tips: [
@@ -4031,7 +4031,7 @@ Long after the proposal ends, every sunflower, every golden sunset and every war
   gallery: [
     "https://images.unsplash.com/photo-1473773508845-188df298d2d1?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1505773278895-bf21571d1f60?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=1600&auto=format&fit=crop",
   ],
 
   tips: [
@@ -4208,7 +4208,7 @@ The answer arrives while the balloon continues floating peacefully above the wor
   gallery: [
     "https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=1600&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1519919652124-6e4a26a1be8e?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600&auto=format&fit=crop",
   ],
 
   tips: [

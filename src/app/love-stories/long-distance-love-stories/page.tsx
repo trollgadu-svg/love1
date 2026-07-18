@@ -83,7 +83,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Long Distance Love Stories – Trust, Communication & Reunion Journeys | LoveVerse",
+    title: "Long Distance Love Stories | Trust & Communication | LoveVerse",
     description: "Explore long distance love stories about trust, patience, and the emotional journey of hearts separated by miles.",
     images: [HERO_IMAGE],
   },

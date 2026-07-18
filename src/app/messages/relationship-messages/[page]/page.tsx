@@ -1,5 +1,6 @@
 // src/app/messages/relationship-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { relationship_messages } from "../relationship-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/relationship-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Relationship Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more relationship messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -49,7 +50,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"relationship","context":"Relationship messages related to relationship"},{"entity":"commitment","context":"Relationship messages related to commitment"},{"entity":"love","context":"Relationship messages related to love"},{"entity":"trust","context":"Relationship messages related to trust"},{"entity":"communication","context":"Relationship messages related to communication"},{"entity":"partnership","context":"Relationship messages related to partnership"},{"entity":"bond","context":"Relationship messages related to bond"},{"entity":"connection","context":"Relationship messages related to connection"},{"entity":"respect","context":"Relationship messages related to respect"},{"entity":"understanding","context":"Relationship messages related to understanding"},{"entity":"growth","context":"Relationship messages related to growth"}];
   const keywordCluster = ["relationship messages","commitment texts","couple messages","relationship texts","love and commitment messages","relationship quotes","couple love texts","relationship goals messages","strong relationship texts","relationship advice messages","healthy relationship texts","relationship captions","relationship status","relationship SMS","LoveVerse relationship messages","couple goals texts","relationship affirmations","relationship building texts","trust in relationship texts","communication in relationship texts","respect in relationship texts","understanding texts","partnership messages","together forever texts","relationship milestones","growing together texts","relationship strength texts","bonding messages","connection texts","relationship love notes","couple bonding texts","relationship paragraphs","relationship wishes","relationship blessings","relationship prayers"];
   const basePath = "/messages/relationship-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Relationship Messages", description: "Discover 500+ relationship messages, commitment texts and heartfelt couple notes to strengthen your bond.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

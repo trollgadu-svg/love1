@@ -7,15 +7,32 @@ export const metadata: Metadata = {
   title: optimizedTitle || "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
   description:
     "Send your romantic wishes, birthday messages, anniversary stories, or proposal ideas to LoveVerse and we'll transform them into a luxury cinematic surprise page for your loved one.",
-  openGraph: {
-    url: "https://myloveverse.com/contact-us-surprise",
-    title: "Surprise Someone Beautifully | LoveVerse",
-    description: "Create a luxury cinematic surprise page for your loved one with LoveVerse.",
-    type: "website",
-  },
+  
+    openGraph: {
+      title: "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
+      description: "Send your romantic wishes, birthday messages, anniversary stories, or proposal ideas to LoveVerse and we",
+      url: "https://myloveverse.com/contact-us-surprise",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/loveverse-og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
+        },
+      ],
+    },
   alternates: {
     canonical: "https://myloveverse.com/contact-us-surprise",
   },
+
+    twitter: {
+      card: "summary_large_image",
+      title: "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
+      description: "Send your romantic wishes, birthday messages, anniversary stories, or proposal ideas to LoveVerse and we",
+      images: ["/og/loveverse-og.jpg"],
+    },
 };
 
 export default function Page() {

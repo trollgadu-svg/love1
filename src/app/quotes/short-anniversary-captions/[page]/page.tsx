@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = shortAnniversaryCaptions.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/short-anniversary-captions";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? `Short Anniversary Captions - Page ${currentPage} | LoveVerse`;
   const description = `Explore short anniversary captions, sweet love sayings, brief romantic messages and small forever wishes. ${currentPage > 1 ? `Page ${currentPage}.` : ""} Featuring captions like: ${quotesPreview}`;
 

@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Good Night Love Letters – Romantic Bedtime Messages (2026) | LoveVerse",
+    title: "100+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
 
     description:
       "Discover romantic good night love letters, heartfelt bedtime messages, and beautiful templates to end your loved one's day with love.",

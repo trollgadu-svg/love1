@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: 'https://myloveverse.com/LoveVerse.png',
+        url: "/og/gifts.jpg",
         width: 1200,
         height: 630,
         alt: "Valentine's Day Gifts - LoveVerse",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "101 Best Valentine's Day Gifts | LoveVerse",
+    title: "101 Best Valentine",
     description:
       'Explore romantic, luxury, personalized, DIY, and last-minute Valentine\'s Day gift ideas for everyone you love.',
     images: ['https://myloveverse.com/LoveVerse.png'],
@@ -250,7 +250,7 @@ const schema = {
     {
       '@type': 'ImageObject',
       '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#hero-image',
-      url: 'https://myloveverse.com/LoveVerse.png',
+      url: "/og/gifts.jpg",
       width: 1200,
       height: 630,
       caption: "Valentine's Day Gifts - LoveVerse",

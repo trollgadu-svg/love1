@@ -1,5 +1,6 @@
 // src/app/messages/birthday-messages-for-wife/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { birthday_messages_for_wife } from "../birthday-messages-for-wifeMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/birthday-messages-for-wife";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Birthday Wife Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more birthday wife messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"birthday","context":"Birthday Wife messages related to birthday"},{"entity":"marriage","context":"Birthday Wife messages related to marriage"},{"entity":"wife","context":"Birthday Wife messages related to wife"},{"entity":"love","context":"Birthday Wife messages related to love"},{"entity":"celebration","context":"Birthday Wife messages related to celebration"},{"entity":"romance","context":"Birthday Wife messages related to romance"},{"entity":"joy","context":"Birthday Wife messages related to joy"},{"entity":"partnership","context":"Birthday Wife messages related to partnership"},{"entity":"devotion","context":"Birthday Wife messages related to devotion"},{"entity":"family","context":"Birthday Wife messages related to family"},{"entity":"happiness","context":"Birthday Wife messages related to happiness"}];
   const keywordCluster = ["birthday messages for wife","birthday wishes for wife","wife birthday texts","happy birthday wife","birthday love messages for wife","birthday SMS for wife","birthday captions for wife","birthday quotes for wife","wife birthday paragraphs","LoveVerse birthday wife"];
   const basePath = "/messages/birthday-messages-for-wife";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Birthday Messages for Wife", description: "Discover 500+ birthday messages for wife, romantic birthday wishes and heartfelt texts for your better half.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

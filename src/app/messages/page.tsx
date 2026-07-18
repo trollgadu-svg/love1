@@ -484,7 +484,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "5000+ Romantic Love Messages | LoveVerse",
+    title: "Love Messages for Him & Her | 5000+ Romantic Texts",
     description: "Explore emotional love messages, romantic texts, heartfelt notes and unforgettable relationship messages.",
     images: ["https://myloveverse.com/og/messages-og.jpg"],
   },

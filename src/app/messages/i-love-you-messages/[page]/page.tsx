@@ -1,5 +1,6 @@
 // src/app/messages/i-love-you-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { i_love_you_messages } from "../i-love-you-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/i-love-you-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "I Love You Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more i love you messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"love","context":"I Love You messages related to love"},{"entity":"confession","context":"I Love You messages related to confession"},{"entity":"romance","context":"I Love You messages related to romance"},{"entity":"relationship","context":"I Love You messages related to relationship"},{"entity":"affection","context":"I Love You messages related to affection"},{"entity":"emotion","context":"I Love You messages related to emotion"},{"entity":"connection","context":"I Love You messages related to connection"},{"entity":"devotion","context":"I Love You messages related to devotion"},{"entity":"commitment","context":"I Love You messages related to commitment"},{"entity":"passion","context":"I Love You messages related to passion"},{"entity":"sincerity","context":"I Love You messages related to sincerity"}];
   const keywordCluster = ["i love you messages","love confessions","i love you texts","ways to say i love you","romantic i love you messages","i love you quotes","i love you paragraphs","i love you notes","saying i love you","i love you for him","i love you for her","i love you captions","creative i love you","i love you status","i love you SMS","LoveVerse i love you messages","i love you more","i love you always","i love you forever"];
   const basePath = "/messages/i-love-you-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

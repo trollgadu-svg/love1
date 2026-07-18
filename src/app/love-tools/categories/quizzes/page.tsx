@@ -71,7 +71,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Love Quizzes for Couples - Free Relationship Quizzes Online",
+    title: "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
     description: "Take free love quizzes including the Love Language Quiz. Discover how you express love.",
     images: ["https://myloveverse.com/og/love-tools.jpg"],
   },

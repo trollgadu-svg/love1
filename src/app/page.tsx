@@ -19,6 +19,12 @@ import TravelShowcase from "@/components/landing/TravelShowcase";
 import { RelationshipHubSection } from "@/modules/home/components/RelationshipHub/RelationshipHubSection";
 import LuxurySurpriseSection from "@/components/home/LuxurySurpriseSection";
 
+export const metadata = {
+  alternates: {
+    canonical: "https://myloveverse.com",
+  },
+};
+
 export default function HomePage() {
   return (
     <main className="min-h-screen relative overflow-hidden">

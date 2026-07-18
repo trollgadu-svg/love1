@@ -1,5 +1,6 @@
 // src/app/messages/birthday-messages-for-husband/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { birthday_messages_for_husband } from "../birthday-messages-for-husbandMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/birthday-messages-for-husband";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Birthday Husband Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more birthday husband messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"birthday","context":"Birthday Husband messages related to birthday"},{"entity":"marriage","context":"Birthday Husband messages related to marriage"},{"entity":"husband","context":"Birthday Husband messages related to husband"},{"entity":"love","context":"Birthday Husband messages related to love"},{"entity":"celebration","context":"Birthday Husband messages related to celebration"},{"entity":"appreciation","context":"Birthday Husband messages related to appreciation"},{"entity":"joy","context":"Birthday Husband messages related to joy"},{"entity":"partnership","context":"Birthday Husband messages related to partnership"},{"entity":"commitment","context":"Birthday Husband messages related to commitment"},{"entity":"family","context":"Birthday Husband messages related to family"},{"entity":"happiness","context":"Birthday Husband messages related to happiness"}];
   const keywordCluster = ["birthday messages for husband","birthday wishes for husband","husband birthday texts","happy birthday husband","birthday love messages for husband","birthday SMS for husband","birthday captions for husband","birthday quotes for husband","husband birthday paragraphs","LoveVerse birthday husband"];
   const basePath = "/messages/birthday-messages-for-husband";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Birthday Messages for Husband", description: "Discover 500+ birthday messages for husband, loving birthday wishes and heartfelt texts for your life partner.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

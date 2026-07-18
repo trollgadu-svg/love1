@@ -91,9 +91,13 @@ export const metadata: Metadata = {
     ],
   },
 
-  twitter: {
-    card: "summary_large_image",
-  },
+  
+    twitter: {
+      card: "summary_large_image",
+      title: "Free Zodiac Compatibility Calculator | LoveVerse",
+      description: "Use our free zodiac compatibility calculator by birth date to discover your astrology love match. Get soulmate insights, moon sign, rising sign, and relationship compatibility scores instantly.",
+      images: ["/og/love-tools.jpg"],
+    },
 };
 
 export default function ZodiacCompatibilityLayout({

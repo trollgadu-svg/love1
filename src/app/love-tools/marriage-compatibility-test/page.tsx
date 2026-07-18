@@ -986,7 +986,7 @@ export default function MarriageCompatibilityTestPage() {
                   { href: "/love-tools/relationship-compatibility-test", label: "Relationship Compatibility Test", icon: <Heart className="w-4 h-4" /> },
                   { href: "/love-tools/love-percentage-calculator", label: "Love Percentage Calculator", icon: <Star className="w-4 h-4" /> },
                   { href: "/love-tools/love-language-quiz", label: "Love Language Quiz", icon: <BookHeart className="w-4 h-4" /> },
-                  { href: "/love-tools/attachment-style-test", label: "Attachment Style Test", icon: <Brain className="w-4 h-4" /> },
+                  { href: "/attachment-style-test", label: "Attachment Style Test", icon: <Brain className="w-4 h-4" /> },
                   { href: "/love-tools/red-flag-test", label: "Red Flag Test", icon: <AlertCircle className="w-4 h-4" /> },
                   { href: "/love-tools/green-flag-test", label: "Green Flag Test", icon: <CheckCircle2 className="w-4 h-4" /> },
                   { href: "/love-tools/soulmate-calculator", label: "Soulmate Calculator", icon: <Gem className="w-4 h-4" /> },

@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Love Letters for Boyfriend – Romantic Examples & Templates (2026) | LoveVerse",
+    title: "100+ Best Love Letters for Boyfriend – Examples (2026) | LoveVerse",
 
     description:
       "Discover romantic love letters for your boyfriend, heartfelt messages, and emotional templates to express your love beautifully.",

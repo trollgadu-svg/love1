@@ -1,5 +1,6 @@
 // src/app/messages/new-year-love-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { new_year_love_messages } from "../new-year-love-messagesMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/new-year-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "New Year Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more new year messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"new year","context":"New Year messages related to new year"},{"entity":"fresh start","context":"New Year messages related to fresh start"},{"entity":"love","context":"New Year messages related to love"},{"entity":"romance","context":"New Year messages related to romance"},{"entity":"hope","context":"New Year messages related to hope"},{"entity":"celebration","context":"New Year messages related to celebration"},{"entity":"future","context":"New Year messages related to future"},{"entity":"goals","context":"New Year messages related to goals"},{"entity":"renewal","context":"New Year messages related to renewal"},{"entity":"commitment","context":"New Year messages related to commitment"},{"entity":"happiness","context":"New Year messages related to happiness"}];
   const keywordCluster = ["new year love messages","new year texts for partner","new year wishes for boyfriend","new year wishes for girlfriend","new year wishes for husband","new year wishes for wife","romantic new year texts","new year love quotes","new year captions","new year SMS","new year relationship goals","LoveVerse new year messages"];
   const basePath = "/messages/new-year-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "New Year Love Messages", description: "Discover 500+ New Year love messages, fresh start texts and romantic wishes for the coming year.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

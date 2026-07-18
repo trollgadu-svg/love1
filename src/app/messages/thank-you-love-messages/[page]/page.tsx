@@ -1,5 +1,6 @@
 // src/app/messages/thank-you-love-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { thank_you_love_messages } from "../thank-you-love-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/thank-you-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Thank You Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more thank you messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -49,7 +50,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"gratitude","context":"Thank You messages related to gratitude"},{"entity":"thanks","context":"Thank You messages related to thanks"},{"entity":"appreciation","context":"Thank You messages related to appreciation"},{"entity":"love","context":"Thank You messages related to love"},{"entity":"relationship","context":"Thank You messages related to relationship"},{"entity":"blessings","context":"Thank You messages related to blessings"},{"entity":"joy","context":"Thank You messages related to joy"},{"entity":"kindness","context":"Thank You messages related to kindness"},{"entity":"value","context":"Thank You messages related to value"},{"entity":"respect","context":"Thank You messages related to respect"},{"entity":"happiness","context":"Thank You messages related to happiness"}];
   const keywordCluster = ["thank you love messages","thank you texts for partner","gratitude love texts","thank you boyfriend","thank you girlfriend","thank you husband","thank you wife","thank you for everything texts","grateful for you messages","thank you my love","thank you sweetheart","appreciation thank you texts","thank you paragraphs","thank you quotes for partner","thank you SMS","thank you captions","LoveVerse thank you messages","blessed to have you texts","thank you for loving me","thank you for being you","thank you for your love","thank you for your support","thank you for understanding","thank you for being there","thank you for making me happy","thank you for everything my love","grateful for your love","thank you for the memories","thank you for the little things","thank you for always being there","thank you for believing in me","thank you for your patience","thank you for your kindness","thank you for your care","thank you for your time","thank you for your heart"];
   const basePath = "/messages/thank-you-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Thank You Love Messages", description: "Discover 500+ thank you love messages, gratitude texts for partner and heartfelt appreciation notes.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

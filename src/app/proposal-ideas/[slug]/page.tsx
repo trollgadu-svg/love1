@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import { proposalIdeas } from "@/data/proposalIdeas";
 import type { ProposalIdea } from "@/data/proposalIdeas";
+import ProposalIdeasPage from "@/components/proposal/ProposalIdeasPage";
+import type { Metadata } from "next";
 
 import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage";
@@ -15,11 +17,149 @@ type Props = {
 };
 
 export async function generateStaticParams() {
-  return proposalIdeas.map((proposal) => ({
+  const paths = proposalIdeas.map((proposal) => ({
     slug: proposal.slug,
   }));
+  paths.push({ slug: "2" });
+  paths.push({ slug: "3" });
+  return paths;
 }
 
+// Helper to check if slug is a pagination page
+function isPaginationPage(slug: string): boolean {
+  const pageNum = parseInt(slug, 10);
+  return !isNaN(pageNum) && pageNum >= 2 && pageNum <= 3;
+}
+
+function getProposalDate(proposal: ProposalIdea): { published: string; modified: string } | null {
+  if ((proposal as any).datePublished || (proposal as any).dateModified) {
+    return {
+      published: (proposal as any).datePublished ?? "2026-01-15",
+      modified: (proposal as any).dateModified ?? "2026-07-11",
+    };
+  }
+  return null;
+}
+
+// ── Build-time constants ──────────────────────────────────────────
+const BUILD_DATE = "July 17, 2026";
+
+const PAGINATION_TITLES: Record<number, string> = {
+  2: "Romantic Proposal Ideas – Page 2 | LoveVerse",
+  3: "Romantic Proposal Ideas – Page 3 | LoveVerse",
+};
+
+const PAGINATION_DESCRIPTIONS: Record<number, string> = {
+  2: "Discover more romantic proposal ideas on page 2. Explore luxury engagement setups, surprise proposals, and creative ways to pop the question.",
+  3: "Browse additional romantic proposal ideas on page 3. Find beach proposals, rooftop engagements, destination proposals, and more inspiration.",
+};
+
+const DEFAULT_QUICK_FACTS: Array<{ label: string; value: string }> = [
+  { label: "BEST FOR", value: "Romantic Couples" },
+  { label: "PLANNING TIME", value: "2-3 Weeks" },
+  { label: "BUDGET RANGE", value: "$200 - $10,000+" },
+  { label: "DIFFICULTY", value: "Moderate" },
+  { label: "PRIVACY LEVEL", value: "Medium-High" },
+  { label: "PHOTO READY", value: "★★★★★" },
+];
+
+const DEFAULT_PROS_CONS = {
+  pros: [
+    "Breathtaking natural or architectural backdrop that requires minimal decoration",
+    "Versatile — works for intimate elopements or fully styled luxury setups",
+    "Natural lighting creates flattering, professional-quality photos",
+    "Memorable experience that feels expansive and deeply personal",
+    "Adaptable to any budget with DIY or premium vendor options",
+  ],
+  cons: [
+    "Weather-dependent — outdoor settings require a solid backup plan",
+    "Privacy can be limited at popular public locations during peak seasons",
+    "Logistics may be more complex than indoor venue proposals",
+    "Travel and setup costs can add up for remote or luxury destinations",
+  ],
+};
+
+const DEFAULT_COMPARISON_ROWS = [
+  { feature: "Privacy", budget: "Low (public)", mid: "Medium (semi-private)", luxury: "High (private access)", bestValue: "mid" },
+  { feature: "Budget", budget: "$200-$500", mid: "$500-$2,000", luxury: "$2,000-$10,000+", bestValue: "budget" },
+  { feature: "Difficulty", budget: "Easy (DIY)", mid: "Moderate (partial planner)", luxury: "Complex (full planner)", bestValue: "budget" },
+  { feature: "Planning Time", budget: "1-2 weeks", mid: "2-4 weeks", luxury: "4-8 weeks", bestValue: "budget" },
+  { feature: "Photography", budget: "Smartphone or 1 photographer", mid: "1-2 photographers", luxury: "Full crew + drone", recommended: "luxury" },
+  { feature: "Decor", budget: "Minimal (candles, flowers)", mid: "Moderate (arch, lounge)", luxury: "Full production (floral, lighting, furniture)", recommended: "luxury" },
+];
+
+const DEFAULT_LUXURY_TIPS = [
+  "Private violinist for the moment you pop the question",
+  "Drone photography to capture the full cinematic scene",
+  "Luxury picnic setup with champagne and gourmet bites",
+  "Private fireworks or sparkler send-off after the yes",
+  "Personalized vow books or love letter exchange",
+];
+
+const DEFAULT_REFERENCES = [
+  { name: "WeddingWire", url: "https://www.weddingwire.com/", description: "Wedding planning marketplace with vendor reviews and proposal planning resources." },
+  { name: "The Knot", url: "https://www.theknot.com/", description: "Leading wedding planning platform with proposal ideas and engagement guides." },
+  { name: "Brides", url: "https://www.brides.com/", description: "Wedding and engagement publication covering proposal trends and etiquette." },
+  { name: "APA Communication Studies", url: "https://www.apa.org/", description: "Research-backed insights on relationship communication and commitment." },
+];
+
+const DEFAULT_TOC_ITEMS = [
+  { id: "story", label: "Story" },
+  { id: "quick-facts", label: "Quick Facts" },
+  { id: "perfect-for", label: "Perfect For" },
+  { id: "pros-cons", label: "Pros & Cons" },
+  { id: "planning-guide", label: "Planning" },
+  { id: "comparison", label: "Comparison" },
+  { id: "photography-tips", label: "Photography" },
+  { id: "luxury-tips", label: "Luxury Tips" },
+  { id: "timeline", label: "Timeline" },
+  { id: "budget", label: "Budget" },
+  { id: "speech", label: "Speech" },
+  { id: "faq", label: "FAQ" },
+];
+
+const DEFAULT_INTERNAL_LINKS = [
+  { href: "/proposal-ideas", label: "Proposal Ideas" },
+  { href: "/quotes/love-proposal-quotes", label: "Proposal Quotes" },
+  { href: "/love-letters/proposal-love-letters", label: "Proposal Letters" },
+  { href: "/gifts/proposal-gifts", label: "Proposal Gifts" },
+  { href: "/love-stories", label: "Love Stories" },
+  { href: "/quotes/marriage-quotes", label: "Marriage Quotes" },
+  { href: "/love-games/love-calculator", label: "Love Calculator" },
+  { href: "/love-tools/soulmate-calculator", label: "Soulmate Calculator" },
+  { href: "/love-tools/relationship-compatibility-test", label: "Relationship Compatibility Test" },
+  { href: "/date-ideas", label: "Date Ideas" },
+  { href: "/relationship-advice", label: "Relationship Advice" },
+  { href: "/love-letter-generator", label: "Love Letter Generator" },
+];
+
+const DEFAULT_TIMELINE = [
+  "Planning Week", "Book Location", "Prepare Decorations", "Sunset Arrival", "Proposal Moment", "Celebrate Together",
+];
+
+const DEFAULT_BUDGET_BREAKDOWN = [
+  { label: "Budget Friendly", range: "$200-$500" },
+  { label: "Mid Range", range: "$500-$2000" },
+  { label: "Luxury", range: "$2000-$10000+" },
+  { label: "Ultra Luxury", range: "$10000+" },
+];
+
+const DEFAULT_SPEECH_TABS = [
+  { id: "short", label: "Short" },
+  { id: "romantic", label: "Romantic" },
+  { id: "luxury", label: "Luxury" },
+  { id: "emotional", label: "Emotional" },
+];
+
+const DEFAULT_PLANNING_STEPS = [
+  `Choose a location that feels personal and fitting for your proposal. Look for a setting with natural beauty, privacy and enough space for your setup.`,
+  `Book vendors at least 2-3 weeks in advance. Reserve the venue, photographer and any decorators. If outdoors, check weather patterns and have a backup plan.`,
+  `Prepare your proposal speech. Write from the heart, focusing on your shared story and why you want to spend your life together.`,
+  `Arrange decorations that support the mood without overwhelming it. Focus on one or two details: candles, flowers, fairy lights or a floral arch.`,
+  `Plan the timeline. Schedule arrival, the proposal moment and celebration. Allow buffer time for unexpected delays.`,
+];
+
+// ── Memoized helpers ──────────────────────────────────────────────
 const readingTimeCache = new Map<string, string>();
 function calculateReadingTime(text: string): string {
   if (readingTimeCache.has(text)) return readingTimeCache.get(text)!;
@@ -30,36 +170,9 @@ function calculateReadingTime(text: string): string {
   return result;
 }
 
-function getDefaultFaqItems(proposal: ProposalIdea) {
-  return [
-    {
-      question: `What makes a ${proposal.title} romantic?`,
-      answer: `A ${proposal.title} proposal pairs a stunning setting with intimate personal touches. The exclusive location amplifies the emotion, making the moment feel both luxurious and deeply personal.`,
-    },
-    {
-      question: `How much does a ${proposal.title} cost?`,
-      answer: `Costs range from under $500 (budget-friendly) to $5,000+ (luxury). Mid-range experiences with photography, decorations and catering run $1,000–$3,000. The biggest cost drivers are venue, photographer and decor.`,
-    },
-    {
-      question: `What should I wear for a ${proposal.title}?`,
-      answer: `Elegant, weather-appropriate attire that complements the setting. Light layers for outdoors, formal wear for luxury venues. Neutral tones photograph beautifully and keep the focus on the moment.`,
-    },
-    {
-      question: `Can I do a ${proposal.title} on a budget?`,
-      answer: `Yes. Focus on the emotional elements — your speech, the location and the ring — instead of expensive add-ons. Use public spaces, DIY decorations and natural lighting to keep costs low.`,
-    },
-    {
-      question: `Do I need a photographer for a ${proposal.title}?`,
-      answer: `Highly recommended. A hidden photographer captures genuine reactions and wide shots of the setting. Professional photos preserve the memory and give you quality images for announcements.`,
-    },
-    {
-      question: `What is the best season for a ${proposal.title}?`,
-      answer: `Late spring through early fall offers warm weather, longer daylight and reliable conditions. For tropical or indoor settings, any season works with proper planning and weather backups.`,
-    },
-  ];
-}
-
+const textContentCache = new Map<string, string>();
 function getAllTextContent(proposal: ProposalIdea): string {
+  if (textContentCache.has(proposal.slug)) return textContentCache.get(proposal.slug)!;
   const parts = [
     proposal.content,
     proposal.longStory,
@@ -77,22 +190,81 @@ function getAllTextContent(proposal: ProposalIdea): string {
     proposal.mistakesToAvoidGuide ?? "",
     proposal.afterProposalGuide ?? "",
   ];
-  return parts.join(" ");
+  const result = parts.join(" ");
+  if (textContentCache.size < 200) textContentCache.set(proposal.slug, result);
+  return result;
 }
 
-function getProposalDate(proposal: ProposalIdea): { published: string; modified: string } | null {
-  if ((proposal as any).datePublished || (proposal as any).dateModified) {
+// ── Build-time proposal map for O(1) lookups ──────────────────────
+const proposalMap = new Map(proposalIdeas.map((p) => [p.slug, p]));
+
+// ── Category slug lookup map ──────────────────────────────────────
+const categorySlugMap: Record<string, string[]> = {
+  beach: ["sunset-proposal", "boat-proposal", "island-proposal"],
+  adventure: ["mountain-proposal", "sunset-proposal", "road-trip-proposal"],
+  destination: ["paris-proposal", "santorini-proposal", "maldives-proposal"],
+  romantic: ["sunset-proposal", "hot-air-balloon-proposal", "private-dinner-proposal"],
+  surprise: ["flash-mob-proposal", "scavenger-hunt-proposal", "hidden-photographer-proposal"],
+};
+
+// Generate metadata for pagination pages
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+
+  // Check if this is a pagination page
+  if (isPaginationPage(slug)) {
+    const page = parseInt(slug, 10);
+    const baseUrl = "https://myloveverse.com/proposal-ideas";
+    const pageUrl = `${baseUrl}/${page}`;
+
+    const title = PAGINATION_TITLES[page] || `Romantic Proposal Ideas – Page ${page} | LoveVerse`;
+    const description = PAGINATION_DESCRIPTIONS[page] || `Explore page ${page} of romantic proposal ideas for your engagement.`;
+
     return {
-      published: (proposal as any).datePublished ?? "2026-01-15",
-      modified: (proposal as any).dateModified ?? "2026-07-11",
+      metadataBase: new URL("https://myloveverse.com"),
+      title,
+      description,
+      alternates: {
+        canonical: pageUrl,
+      },
+      robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+          index: true,
+          follow: true,
+          "max-image-preview": "large",
+          "max-video-preview": -1,
+          "max-snippet": -1,
+        },
+      },
+      openGraph: {
+        title,
+        description,
+        url: pageUrl,
+        siteName: "LoveVerse",
+        locale: "en_US",
+        type: "website",
+        images: [
+          {
+            url: "/og/proposal-ideas.jpg",
+            width: 1200,
+            height: 630,
+            alt: title,
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title,
+        description,
+        images: ["/og/proposal-ideas.jpg"],
+      },
     };
   }
-  return null;
-}
 
-export async function generateMetadata({ params }: Props) {
-  const { slug } = await params;
-  const proposal = proposalIdeas.find((item) => item.slug === slug);
+  // O(1) lookup via Map
+  const proposal = proposalMap.get(slug);
   if (!proposal) return {};
 
   const url = `https://myloveverse.com/proposal-ideas/${proposal.slug}`;
@@ -141,9 +313,46 @@ export async function generateMetadata({ params }: Props) {
   };
 }
 
+function getDefaultFaqItems(proposal: ProposalIdea) {
+  return [
+    {
+      question: `What makes a ${proposal.title} romantic?`,
+      answer: `A ${proposal.title} proposal pairs a stunning setting with intimate personal touches. The exclusive location amplifies the emotion, making the moment feel both luxurious and deeply personal.`,
+    },
+    {
+      question: `How much does a ${proposal.title} cost?`,
+      answer: `Costs range from under $500 (budget-friendly) to $5,000+ (luxury). Mid-range experiences with photography, decorations and catering run $1,000–$3,000. The biggest cost drivers are venue, photographer and decor.`,
+    },
+    {
+      question: `What should I wear for a ${proposal.title}?`,
+      answer: `Elegant, weather-appropriate attire that complements the setting. Light layers for outdoors, formal wear for luxury venues. Neutral tones photograph beautifully and keep the focus on the moment.`,
+    },
+    {
+      question: `Can I do a ${proposal.title} on a budget?`,
+      answer: `Yes. Focus on the emotional elements — your speech, the location and the ring — instead of expensive add-ons. Use public spaces, DIY decorations and natural lighting to keep costs low.`,
+    },
+    {
+      question: `Do I need a photographer for a ${proposal.title}?`,
+      answer: `Highly recommended. A hidden photographer captures genuine reactions and wide shots of the setting. Professional photos preserve the memory and give you quality images for announcements.`,
+    },
+    {
+      question: `What is the best season for a ${proposal.title}?`,
+      answer: `Late spring through early fall offers warm weather, longer daylight and reliable conditions. For tropical or indoor settings, any season works with proper planning and weather backups.`,
+    },
+  ];
+}
+
 export default async function ProposalDetailPage({ params }: Props) {
   const { slug } = await params;
-  const proposal = proposalIdeas.find((item) => item.slug === slug);
+
+  // Check if this is a pagination page
+  if (isPaginationPage(slug)) {
+    const page = parseInt(slug, 10);
+    return <ProposalIdeasPage currentPage={page} />;
+  }
+
+  // O(1) lookup via Map
+  const proposal = proposalMap.get(slug);
 
   if (!proposal) {
     notFound();
@@ -157,18 +366,7 @@ export default async function ProposalDetailPage({ params }: Props) {
   const shareUrl = encodeURIComponent(canonicalUrl);
 
   // ── Schema.org Markup ──────────────────────────────────────────
-  const articleSchema: {
-    "@context": string;
-    "@type": string;
-    headline: string;
-    description: string;
-    image: string;
-    author: { "@type": string; name: string; url: string; sameAs: string };
-    publisher: { "@type": string; name: string; url: string; logo: string };
-    mainEntityOfPage: string;
-    datePublished?: string;
-    dateModified?: string;
-  } = {
+  const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal`,
@@ -189,8 +387,8 @@ export default async function ProposalDetailPage({ params }: Props) {
     mainEntityOfPage: canonicalUrl,
   };
   if (proposalDate) {
-    articleSchema.datePublished = proposalDate.published;
-    articleSchema.dateModified = proposalDate.modified;
+    (articleSchema as any).datePublished = proposalDate.published;
+    (articleSchema as any).dateModified = proposalDate.modified;
   }
 
   const breadcrumbSchema = {
@@ -293,26 +491,13 @@ export default async function ProposalDetailPage({ params }: Props) {
 
   const galleryImages = proposal.gallery.length ? proposal.gallery.slice(0, 4) : [proposal.image, proposal.image, proposal.image, proposal.image];
 
-  const proposalTimeline = proposal.timeline ?? [
-    "Planning Week", "Book Location", "Prepare Decorations", "Sunset Arrival", "Proposal Moment", "Celebrate Together",
-  ];
+  const proposalTimeline = proposal.timeline ?? DEFAULT_TIMELINE;
 
-  const budgetBreakdown = proposal.budgetBreakdown ?? [
-    { label: "Budget Friendly", range: "$200-$500" },
-    { label: "Mid Range", range: "$500-$2000" },
-    { label: "Luxury", range: "$2000-$10000+" },
-    { label: "Ultra Luxury", range: "$10000+" },
-  ];
+  const budgetBreakdown = proposal.budgetBreakdown ?? DEFAULT_BUDGET_BREAKDOWN;
 
   const planningSteps = proposal.planningGuide
     ? proposal.planningGuide.split("\n\n").filter((p) => p.trim().length > 0)
-    : [
-        `Choose a location that feels personal and fitting for your ${proposal.title} proposal. Look for a setting with natural beauty, privacy and enough space for your setup.`,
-        `Book vendors at least 2-3 weeks in advance. Reserve the venue, photographer and any decorators. If outdoors, check weather patterns and have a backup plan.`,
-        `Prepare your proposal speech. Write from the heart, focusing on your shared story and why you want to spend your life together.`,
-        `Arrange decorations that support the mood without overwhelming it. Focus on one or two details: candles, flowers, fairy lights or a floral arch.`,
-        `Plan the timeline. Schedule arrival, the proposal moment and celebration. Allow buffer time for unexpected delays.`,
-      ];
+    : DEFAULT_PLANNING_STEPS;
 
   const proposalSpeech = proposal.proposalSpeech ?? {
     short: `Start with the moment you first knew this was the person you wanted to spend your life with. Mention the details that prove you were paying attention — the way they laugh, the support they give and the small routines that mean the most. Then ask them to marry you. Keep it honest, sincere and grounded in your shared story.`,
@@ -321,12 +506,10 @@ export default async function ProposalDetailPage({ params }: Props) {
     emotional: `Start with a memory that shaped you — a challenge you faced, the first time you said "I love you," or the way they were there when you needed them most. Describe how those moments made you certain that your lives are better together.`,
   };
 
-  const speechTabs = [
-    { id: "short", label: "Short", text: proposalSpeech.short },
-    { id: "romantic", label: "Romantic", text: proposalSpeech.romantic },
-    { id: "luxury", label: "Luxury", text: proposalSpeech.luxury },
-    { id: "emotional", label: "Emotional", text: proposalSpeech.emotional },
-  ];
+  const speechTabs = DEFAULT_SPEECH_TABS.map((tab) => ({
+    ...tab,
+    text: proposalSpeech[tab.id as keyof typeof proposalSpeech],
+  }));
 
   const faqItems = proposal.faqs ?? getDefaultFaqItems(proposal);
 
@@ -363,109 +546,38 @@ export default async function ProposalDetailPage({ params }: Props) {
   const nextProposal = currentIndex < proposalIdeas.length - 1 ? proposalIdeas[currentIndex + 1] : null;
 
   // ── Quick Facts ────────────────────────────────────────────────
-  const quickFacts = proposal.quickFacts ?? [
-    { label: "BEST FOR", value: proposal.perfectFor?.split(",")[0]?.trim() ?? "Romantic Couples" },
-    { label: "PLANNING TIME", value: "2-3 Weeks" },
-    { label: "BUDGET RANGE", value: "$200 - $10,000+" },
-    { label: "DIFFICULTY", value: "Moderate" },
-    { label: "PRIVACY LEVEL", value: "Medium-High" },
-    { label: "PHOTO READY", value: "★★★★★" },
-  ];
+  const quickFacts = proposal.quickFacts ?? DEFAULT_QUICK_FACTS.map((f) => ({
+    ...f,
+    value: f.label === "BEST FOR" ? (proposal.perfectFor?.split(",")[0]?.trim() ?? "Romantic Couples") : f.value,
+  }));
 
   // ── Pros & Cons ────────────────────────────────────────────────
-  const prosCons = {
-    pros: [
-      "Breathtaking natural or architectural backdrop that requires minimal decoration",
-      "Versatile — works for intimate elopements or fully styled luxury setups",
-      "Natural lighting creates flattering, professional-quality photos",
-      "Memorable experience that feels expansive and deeply personal",
-      "Adaptable to any budget with DIY or premium vendor options",
-    ],
-    cons: [
-      "Weather-dependent — outdoor settings require a solid backup plan",
-      "Privacy can be limited at popular public locations during peak seasons",
-      "Logistics may be more complex than indoor venue proposals",
-      "Travel and setup costs can add up for remote or luxury destinations",
-    ],
-  };
+  const prosCons = DEFAULT_PROS_CONS;
 
   // ── Comparison Table ───────────────────────────────────────────
-  const comparisonRows = [
-    { feature: "Privacy", budget: "Low (public)", mid: "Medium (semi-private)", luxury: "High (private access)", bestValue: "mid" },
-    { feature: "Budget", budget: "$200-$500", mid: "$500-$2,000", luxury: "$2,000-$10,000+", bestValue: "budget" },
-    { feature: "Difficulty", budget: "Easy (DIY)", mid: "Moderate (partial planner)", luxury: "Complex (full planner)", bestValue: "budget" },
-    { feature: "Planning Time", budget: "1-2 weeks", mid: "2-4 weeks", luxury: "4-8 weeks", bestValue: "budget" },
-    { feature: "Photography", budget: "Smartphone or 1 photographer", mid: "1-2 photographers", luxury: "Full crew + drone", recommended: "luxury" },
-    { feature: "Decor", budget: "Minimal (candles, flowers)", mid: "Moderate (arch, lounge)", luxury: "Full production (floral, lighting, furniture)", recommended: "luxury" },
-  ];
+  const comparisonRows = DEFAULT_COMPARISON_ROWS;
 
   // ── Luxury Tips ────────────────────────────────────────────────
-  const luxuryTips = proposal.luxuryUpgrades ?? [
-    "Private violinist for the moment you pop the question",
-    "Drone photography to capture the full cinematic scene",
-    "Luxury picnic setup with champagne and gourmet bites",
-    "Private fireworks or sparkler send-off after the yes",
-    "Personalized vow books or love letter exchange",
-  ];
+  const luxuryTips = proposal.luxuryUpgrades ?? DEFAULT_LUXURY_TIPS;
 
   // ── References ────────────────────────────────────────────────
-  const references = [
-    { name: "WeddingWire", url: "https://www.weddingwire.com/", description: "Wedding planning marketplace with vendor reviews and proposal planning resources." },
-    { name: "The Knot", url: "https://www.theknot.com/", description: "Leading wedding planning platform with proposal ideas and engagement guides." },
-    { name: "Brides", url: "https://www.brides.com/", description: "Wedding and engagement publication covering proposal trends and etiquette." },
-    { name: "APA Communication Studies", url: "https://www.apa.org/", description: "Research-backed insights on relationship communication and commitment." },
-  ];
+  const references = DEFAULT_REFERENCES;
 
   // ── TOC ────────────────────────────────────────────────────────
-  const tocItems = [
-    { id: "story", label: "Story" },
-    { id: "quick-facts", label: "Quick Facts" },
-    { id: "perfect-for", label: "Perfect For" },
-    { id: "pros-cons", label: "Pros & Cons" },
-    { id: "planning-guide", label: "Planning" },
-    { id: "comparison", label: "Comparison" },
-    { id: "photography-tips", label: "Photography" },
-    { id: "luxury-tips", label: "Luxury Tips" },
-    { id: "timeline", label: "Timeline" },
-    { id: "budget", label: "Budget" },
-    { id: "speech", label: "Speech" },
-    { id: "faq", label: "FAQ" },
-  ];
+  const tocItems = DEFAULT_TOC_ITEMS;
 
   // ── Internal Links Ecosystem ───────────────────────────────────
-  const internalLinks = [
-    { href: "/proposal-ideas", label: "Proposal Ideas" },
-    { href: "/quotes/love-proposal-quotes", label: "Proposal Quotes" },
-    { href: "/love-letters/proposal-love-letters", label: "Proposal Letters" },
-    { href: "/gifts/proposal-gifts", label: "Proposal Gifts" },
-    { href: "/love-stories", label: "Love Stories" },
-    { href: "/quotes/marriage-quotes", label: "Marriage Quotes" },
-    { href: "/love-games/love-calculator", label: "Love Calculator" },
-    { href: "/love-tools/soulmate-calculator", label: "Soulmate Calculator" },
-    { href: "/love-tools/relationship-compatibility-test", label: "Relationship Compatibility Test" },
-    { href: "/date-ideas", label: "Date Ideas" },
-    { href: "/relationship-advice", label: "Relationship Advice" },
-    { href: "/love-letter-generator", label: "Love Letter Generator" },
-  ];
+  const internalLinks = DEFAULT_INTERNAL_LINKS;
 
   // ── Category-Specific "You May Also Like" ────────────────────
-  const categorySlugs = proposal.category.toLowerCase().includes("beach")
-    ? ["sunset-proposal", "boat-proposal", "island-proposal"]
-    : proposal.category.toLowerCase().includes("adventure")
-    ? ["mountain-proposal", "sunset-proposal", "road-trip-proposal"]
-    : proposal.category.toLowerCase().includes("destination")
-    ? ["paris-proposal", "santorini-proposal", "maldives-proposal"]
-    : proposal.category.toLowerCase().includes("romantic")
-    ? ["sunset-proposal", "hot-air-balloon-proposal", "private-dinner-proposal"]
-    : proposal.category.toLowerCase().includes("surprise")
-    ? ["flash-mob-proposal", "scavenger-hunt-proposal", "hidden-photographer-proposal"]
-    : [];
+  const categoryKey = Object.keys(categorySlugMap).find((key) =>
+    proposal.category.toLowerCase().includes(key)
+  );
+  const categorySlugs = categoryKey ? categorySlugMap[categoryKey] : [];
 
   const youMayAlsoLike = proposalIdeas
     .filter((item) => categorySlugs.includes(item.slug) && item.slug !== proposal.slug)
     .slice(0, 4);
-
-  const todayStr = new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 
   return (
     <section className="bg-[#FFFDF9] pt-[120px] pb-32" aria-labelledby="page-heading">
@@ -1163,7 +1275,7 @@ export default async function ProposalDetailPage({ params }: Props) {
               {/* Editorial review line */}
               <div className="mt-6 flex items-center gap-2 text-[12px] text-[#4a4a4a]/50">
                 <Shield size={12} aria-hidden="true" />
-                <span>Last reviewed by <Link href="/authors/loveverse-editorial-team" className="text-[#B76E79] hover:underline">LoveVerse Editorial Team</Link> — {todayStr}</span>
+                <span>Last reviewed by <Link href="/authors/loveverse-editorial-team" className="text-[#B76E79] hover:underline">LoveVerse Editorial Team</Link> — {BUILD_DATE}</span>
               </div>
             </section>
 

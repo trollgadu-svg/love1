@@ -1,5 +1,6 @@
 // src/app/messages/morning-texts-for-her/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { morning_texts_for_her } from "../morning-texts-for-herMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/morning-texts-for-her";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Morning Texts for Her Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more morning texts for her messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"morning","context":"Morning Texts for Her messages related to morning"},{"entity":"love","context":"Morning Texts for Her messages related to love"},{"entity":"romance","context":"Morning Texts for Her messages related to romance"},{"entity":"affection","context":"Morning Texts for Her messages related to affection"},{"entity":"thoughtfulness","context":"Morning Texts for Her messages related to thoughtfulness"},{"entity":"caring","context":"Morning Texts for Her messages related to caring"},{"entity":"relationship","context":"Morning Texts for Her messages related to relationship"},{"entity":"happiness","context":"Morning Texts for Her messages related to happiness"},{"entity":"devotion","context":"Morning Texts for Her messages related to devotion"},{"entity":"attention","context":"Morning Texts for Her messages related to attention"},{"entity":"kindness","context":"Morning Texts for Her messages related to kindness"}];
   const keywordCluster = ["morning texts for her","good morning messages for her","romantic morning texts for girlfriend","wake up texts for her","morning wishes for her","sweet good morning for her","morning love notes for her","good morning girlfriend texts","morning SMS for her","LoveVerse morning for her","cute morning texts for her","romantic wake up messages","good morning beautiful texts","sunrise messages for her","morning paragraphs for her"];
   const basePath = "/messages/morning-texts-for-her";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Morning Texts for Her", description: "Discover 500+ morning texts for her, sweet good morning messages and romantic wake-up notes for the woman you love.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

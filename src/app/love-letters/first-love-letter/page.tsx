@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "25+ First Love Letter Examples – How to Express Your Feelings (2026) | LoveVerse",
+    title: "25+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
 
     description:
       "Discover first love letter examples, romantic confession messages, and heartfelt templates to express your feelings for the first time.",

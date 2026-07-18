@@ -9,27 +9,27 @@ content = content.replace(
   '  images: [],',
   '  images: [\n' +
   '    {\n' +
-  '      src: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783012456/conflict-escalation-cycle_l4m3xw.webp",\n' +
+  '      src: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1200&auto=format&fit=crop",\n' +
   '      alt: "Conflict escalation cycle diagram showing trigger, interpretation, activation, response, reaction, and escalation stages",\n' +
   '      caption: "Understanding the conflict escalation cycle helps couples interrupt patterns before they spiral.",\n' +
   '    },\n' +
   '    {\n' +
-  '      src: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783012456/healthy-vs-toxic-communication_xy7kzp.webp",\n' +
+  '      src: "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200&auto=format&fit=crop",\n' +
   '      alt: "Healthy vs toxic communication comparison showing I-statements vs you-statements, soft vs harsh startups",\n' +
   '      caption: "Small shifts in how you communicate determine whether conflict strengthens or damages your relationship.",\n' +
   '    },\n' +
   '    {\n' +
-  '      src: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783012456/conflict-styles-comparison_qw3bnt.webp",\n' +
+  '      src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop",\n' +
   '      alt: "Five conflict styles comparison chart: avoider, accommodator, competitor, compromiser, and collaborator",\n' +
   '      caption: "Knowing your conflict style and your partner\\\'s is the first step to breaking destructive patterns.",\n' +
   '    },\n' +
   '    {\n' +
-  '      src: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783012456/repair-conversation-flow_ck8m2p.webp",\n' +
+  '      src: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop",\n' +
   '      alt: "Five-step repair conversation flow: regret, need, acknowledge, agree, reconnect",\n' +
   '      caption: "The repair conversation is the most important conversation you will have after a fight.",\n' +
   '    },\n' +
   '    {\n' +
-  '      src: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783012456/weekly-relationship-checkin_mk9r4d.webp",\n' +
+  '      src: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1200&auto=format&fit=crop",\n' +
   '      alt: "Weekly relationship check-in template with sections for appreciations, logistics, challenges, and connection",\n' +
   '      caption: "A structured weekly check-in prevents small issues from becoming big fights.",\n' +
   '    },\n' +

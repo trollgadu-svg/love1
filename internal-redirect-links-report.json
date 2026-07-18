@@ -1,0 +1,219 @@
+{
+  "generatedAt": "2026-07-17T09:14:24.254Z",
+  "redirectsProcessed": 111,
+  "filesScannedCount": 1013,
+  "filesChanged": [
+    {
+      "file": "src\\app\\attachment-style-test\\layout.tsx",
+      "bytesChanged": -34
+    },
+    {
+      "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\compare\\goa-vs-maldives\\page.tsx",
+      "bytesChanged": 100
+    },
+    {
+      "file": "src\\app\\compare\\kashmir-vs-manali\\page.tsx",
+      "bytesChanged": 80
+    },
+    {
+      "file": "src\\app\\compare\\maldives-vs-bali\\page.tsx",
+      "bytesChanged": 80
+    },
+    {
+      "file": "src\\app\\compare\\paris-vs-santorini\\page.tsx",
+      "bytesChanged": 80
+    },
+    {
+      "file": "src\\app\\love-stories\\proposal-stories\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\love-tools\\first-kiss-calculator\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\love-tools\\love-percentage-calculator\\page.tsx",
+      "bytesChanged": -4
+    },
+    {
+      "file": "src\\app\\love-tools\\marriage-compatibility-test\\page.tsx",
+      "bytesChanged": -11
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-readiness-test\\page.tsx",
+      "bytesChanged": 4
+    },
+    {
+      "file": "src\\app\\messages\\engagement-messages\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\messages\\marriage-wishes\\[page]\\page.tsx",
+      "bytesChanged": 21
+    },
+    {
+      "file": "src\\app\\messages\\page.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\app\\messages\\wedding-anniversary-messages\\[page]\\page.tsx",
+      "bytesChanged": 14
+    },
+    {
+      "file": "src\\app\\messages\\wedding-wishes\\[page]\\page.tsx",
+      "bytesChanged": 48
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\[slug]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\anniversary-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\deep-love-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\i-love-you-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\marriageQuotes.ts",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\[page]\\page.tsx",
+      "bytesChanged": 21
+    },
+    {
+      "file": "src\\app\\quotes\\missing-you-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\page.tsx",
+      "bytesChanged": 27
+    },
+    {
+      "file": "src\\app\\quotes\\relationship-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\romantic-love-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\short-love-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\quotes\\soulmate-quotes\\[page]\\page.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations\\page.tsx",
+      "bytesChanged": 600
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations.tsx",
+      "bytesChanged": 340
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destination.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations\\page.tsx",
+      "bytesChanged": 57
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\app\\travel\\best-romantic-destinations\\page.tsx",
+      "bytesChanged": 40
+    },
+    {
+      "file": "src\\app\\travel\\honeymoon-destinations\\page.tsx",
+      "bytesChanged": 80
+    },
+    {
+      "file": "src\\app\\travel\\honeymoon-destinations\\[slug]\\page.tsx",
+      "bytesChanged": 100
+    },
+    {
+      "file": "src\\app\\travel\\page.tsx",
+      "bytesChanged": 160
+    },
+    {
+      "file": "src\\components\\dateIdeas\\DateIdeaInternalLinks.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\components\\editorial\\DestinationShowcase.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\components\\editorial\\EditorialCategoryPage.tsx",
+      "bytesChanged": 40
+    },
+    {
+      "file": "src\\components\\editorial\\RomanticDestinations.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\components\\landing\\TravelShowcase.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\components\\layout\\Navbar.tsx",
+      "bytesChanged": 47
+    },
+    {
+      "file": "src\\components\\proposal\\ProposalCategoryTemplate.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\components\\quotes\\QuoteCollectionPage.tsx",
+      "bytesChanged": 7
+    },
+    {
+      "file": "src\\components\\travel\\TravelCard.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\components\\travel\\TravelHero.tsx",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\data\\dateIdeas\\beach-date-ideas.ts",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\data\\dateIdeas\\index.ts",
+      "bytesChanged": 20
+    },
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "bytesChanged": 90
+    },
+    {
+      "file": "src\\lib\\seo-utils.ts",
+      "bytesChanged": 27
+    },
+    {
+      "file": "src\\lib\\sitemap-data.ts",
+      "bytesChanged": 74
+    }
+  ]
+}

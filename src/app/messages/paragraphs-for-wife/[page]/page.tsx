@@ -1,5 +1,6 @@
 // src/app/messages/paragraphs-for-wife/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { paragraphs_for_wife } from "../paragraphs-for-wifeMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/paragraphs-for-wife";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Paragraphs for Wife Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more paragraphs for wife messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"marriage","context":"Paragraphs for Wife messages related to marriage"},{"entity":"love","context":"Paragraphs for Wife messages related to love"},{"entity":"wife","context":"Paragraphs for Wife messages related to wife"},{"entity":"emotion","context":"Paragraphs for Wife messages related to emotion"},{"entity":"paragraphs","context":"Paragraphs for Wife messages related to paragraphs"},{"entity":"relationship","context":"Paragraphs for Wife messages related to relationship"},{"entity":"devotion","context":"Paragraphs for Wife messages related to devotion"},{"entity":"gratitude","context":"Paragraphs for Wife messages related to gratitude"},{"entity":"romance","context":"Paragraphs for Wife messages related to romance"},{"entity":"partnership","context":"Paragraphs for Wife messages related to partnership"},{"entity":"intimacy","context":"Paragraphs for Wife messages related to intimacy"}];
   const keywordCluster = ["paragraphs for wife","long love messages for wife","emotional paragraphs for wife","love letters for wife","deep paragraphs for wife","sweet paragraphs for wife","heartfelt paragraphs for wife","marriage paragraphs for wife","relationship paragraphs for wife","LoveVerse paragraphs wife"];
   const basePath = "/messages/paragraphs-for-wife";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Paragraphs for Wife", description: "Discover 500+ paragraphs for wife, long love letters and emotional messages for your better half.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

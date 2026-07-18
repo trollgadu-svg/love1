@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "75+ Apology Love Letters – Sorry Messages & Forgiveness Letters (2026) | LoveVerse",
+    title: "75+ Best Apology Love Letters – Forgiveness (2026) | LoveVerse",
 
     description:
       "Discover heartfelt apology love letters, sincere sorry messages, and forgiveness letter templates to heal your relationship.",

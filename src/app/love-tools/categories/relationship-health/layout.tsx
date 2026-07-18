@@ -102,24 +102,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Relationship Health Tests | LoveVerse",
+    title: "Relationship Health Tests & Quizzes | Free Healthy Relationship Assessments | LoveVerse",
 
     description:
       "Explore relationship health quizzes covering communication, trust, green flags, red flags, toxic relationships, and emotional wellbeing.",
 
     images: ["/og/relationship-health-tests.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
 export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

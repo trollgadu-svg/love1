@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "25 Best Date Ideas In Goa For Couples (2026)",
+    title: "25 Best Date Ideas In Goa (2026) | LoveVerse",
     description:
       "From private beach dinners and luxury resorts to sunset cruises and hidden cafés, discover the most romantic date ideas in Goa for couples.",
     images: [
@@ -122,7 +122,7 @@ const goaData: LocationData = {
     {
       title: "Sunset Cruise",
       description: "Sail on a romantic sunset cruise along the Mandovi River with live music, drinks, and stunning views.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -134,13 +134,13 @@ const goaData: LocationData = {
     {
       title: "Couple Spa Day",
       description: "Indulge in rejuvenating couple spa treatments using Ayurvedic therapies at a beachfront wellness retreat.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Old Goa Walk",
       description: "Explore the historic churches and architecture of Old Goa, including the magnificent Basilica of Bom Jesus.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -152,7 +152,7 @@ const goaData: LocationData = {
     {
       title: "Island Picnic",
       description: "Take a boat to Butterfly Beach or Grande Island for a private picnic on pristine, secluded sands.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -179,7 +179,7 @@ const goaData: LocationData = {
     {
       title: "Luxury Yacht Charter",
       description: "Charter a private luxury yacht for a day exploring Goa's coastline, hidden beaches, and dolphins.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
   ],
@@ -194,7 +194,7 @@ const goaData: LocationData = {
     {
       title: "Anjuna Flea Market",
       description: "Browse the iconic Wednesday Anjuna Flea Market hand-in-hand for unique souvenirs and bohemian finds.",
-      image: "https://images.unsplash.com/photo-1517451330947-7809deb78f7e?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
     {
@@ -215,7 +215,7 @@ const goaData: LocationData = {
     {
       title: "Afternoon Spa Retreat",
       description: "Enjoy a relaxing afternoon couple spa session at a beachfront Ayurvedic wellness center.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "time",
     },
     {

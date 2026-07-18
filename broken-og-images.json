@@ -1,0 +1,222 @@
+{
+  "timestamp": "2026-07-17T10:47:15.175Z",
+  "totalBroken": 36,
+  "brokenImages": [
+    {
+      "file": "compare/goa-vs-maldives/page.tsx",
+      "route": "/compare/goa-vs-maldives",
+      "imageUrl": "https://myloveverse.com/images/goa-vs-maldives-compare.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "compare/kashmir-vs-manali/page.tsx",
+      "route": "/compare/kashmir-vs-manali",
+      "imageUrl": "https://myloveverse.com/images/kashmir-vs-manali-compare.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "compare/maldives-vs-bali/page.tsx",
+      "route": "/compare/maldives-vs-bali",
+      "imageUrl": "https://myloveverse.com/images/maldives-vs-bali-compare.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "compare/paris-vs-santorini/page.tsx",
+      "route": "/compare/paris-vs-santorini",
+      "imageUrl": "https://myloveverse.com/images/paris-vs-santorini-compare.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "date-ideas/bali/page.tsx",
+      "route": "/date-ideas/bali",
+      "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1800&auto=format&fit=crop",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "date-ideas/bangalore/page.tsx",
+      "route": "/date-ideas/bangalore",
+      "imageUrl": "https://images.unsplash.com/photo-1596178060671-7a80dc8053e7?q=80&w=1800&auto=format&fit=crop",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "date-ideas/delhi/page.tsx",
+      "route": "/date-ideas/delhi",
+      "imageUrl": "https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=1800&auto=format&fit=crop",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "date-ideas/goa/page.tsx",
+      "route": "/date-ideas/goa",
+      "imageUrl": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1800&auto=format&fit=crop",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "date-ideas/hyderabad/page.tsx",
+      "route": "/date-ideas/hyderabad",
+      "imageUrl": "https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=1800&auto=format&fit=crop",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "date-ideas/mumbai/page.tsx",
+      "route": "/date-ideas/mumbai",
+      "imageUrl": "https://images.unsplash.com/photo-1590650516494-0c7e4a4dd67e?q=80&w=1800&auto=format&fit=crop",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "date-ideas/paris/page.tsx",
+      "route": "/date-ideas/paris",
+      "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1800&auto=format&fit=crop",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "date-ideas/santorini/page.tsx",
+      "route": "/date-ideas/santorini",
+      "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1800&auto=format&fit=crop",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "gifts/anniversary-gifts/page.tsx",
+      "route": "/gifts/anniversary-gifts",
+      "imageUrl": "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781977769/natalie-kinnear--PjKfs_mbII-unsplash_ubwnpc.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "gifts/apology-gifts/page.tsx",
+      "route": "/gifts/apology-gifts",
+      "imageUrl": "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "gifts/birthday-gifts/page.tsx",
+      "route": "/gifts/birthday-gifts",
+      "imageUrl": "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "gifts/christmas-gifts/page.tsx",
+      "route": "/gifts/christmas-gifts",
+      "imageUrl": "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "gifts/long-distance-gifts/page.tsx",
+      "route": "/gifts/long-distance-gifts",
+      "imageUrl": "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998542/harper-sunday-uRuF9ABj0NY-unsplash_lzjp6i.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-letter-generator/layout.tsx",
+      "route": "/love-letter-generator",
+      "imageUrl": "https://myloveverse.com/og/love-letter-generator.webp",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-letters/page.tsx",
+      "route": "/love-letters",
+      "imageUrl": "https://myloveverse.com/og/love-letters.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-stories/page.tsx",
+      "route": "/love-stories",
+      "imageUrl": "https://myloveverse.com/love-stories",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/categories/compatibility-calculators/layout.tsx",
+      "route": "/love-tools/categories/compatibility-calculators",
+      "imageUrl": "/og/compatibility-calculators.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/categories/compatibility-calculators/page.tsx",
+      "route": "/love-tools/categories/compatibility-calculators",
+      "imageUrl": "https://myloveverse.com/og/love-tools.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/categories/compatibility-tests/layout.tsx",
+      "route": "/love-tools/categories/compatibility-tests",
+      "imageUrl": "/og/compatibility-tests.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/categories/compatibility-tests/page.tsx",
+      "route": "/love-tools/categories/compatibility-tests",
+      "imageUrl": "https://myloveverse.com/og/love-tools.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/categories/quizzes/layout.tsx",
+      "route": "/love-tools/categories/quizzes",
+      "imageUrl": "/og/love-quizzes.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/categories/quizzes/page.tsx",
+      "route": "/love-tools/categories/quizzes",
+      "imageUrl": "https://myloveverse.com/og/love-tools.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/categories/relationship-health/layout.tsx",
+      "route": "/love-tools/categories/relationship-health",
+      "imageUrl": "/og/relationship-health-tests.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/categories/relationship-health/page.tsx",
+      "route": "/love-tools/categories/relationship-health",
+      "imageUrl": "https://myloveverse.com/og/love-tools.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/marriage-compatibility-test/layout.tsx",
+      "route": "/love-tools/marriage-compatibility-test",
+      "imageUrl": "/og/marriage-compatibility-test.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/relationship-readiness-test/layout.tsx",
+      "route": "/love-tools/relationship-readiness-test",
+      "imageUrl": "/og/relationship-readiness-test.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "love-tools/soulmate-initial-predictor/layout.tsx",
+      "route": "/love-tools/soulmate-initial-predictor",
+      "imageUrl": "/og/soulmate-initial-predictor.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "messages/page.tsx",
+      "route": "/messages",
+      "imageUrl": "https://myloveverse.com/og/messages-og.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "quotes/page.tsx",
+      "route": "/quotes",
+      "imageUrl": "https://myloveverse.com/images/quotes-og.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "travel/best-honeymoon-destinations/page.tsx",
+      "route": "/travel/best-honeymoon-destinations",
+      "imageUrl": "https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "travel/best-proposal-destinations/page.tsx",
+      "route": "/travel/best-proposal-destinations",
+      "imageUrl": "https://myloveverse.com/images/Proposal-cover.jpg",
+      "reason": "FILE_NOT_FOUND"
+    },
+    {
+      "file": "travel/best-romantic-destinations/page.tsx",
+      "route": "/travel/best-romantic-destinations",
+      "imageUrl": "https://myloveverse.com/images/romantic-destinations-cover.jpg",
+      "reason": "FILE_NOT_FOUND"
+    }
+  ]
+}

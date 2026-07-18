@@ -1,5 +1,6 @@
 const pageUrl = "https://myloveverse.com/love-letters";
 
+import dynamic from 'next/dynamic';
 import Link from "next/link";
 import Image from "next/image";
 import { SmartImage } from "@/components/ui/SmartImage"
@@ -97,7 +98,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples & Templates",
+    title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
     description:
       "Complete guide to love letters — history, psychology, how-to guides, templates & 400+ examples. Expert-reviewed.",
     images: ["https://myloveverse.com/og/love-letters.jpg"],

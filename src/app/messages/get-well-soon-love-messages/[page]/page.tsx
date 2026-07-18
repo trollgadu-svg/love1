@@ -1,5 +1,6 @@
 // src/app/messages/get-well-soon-love-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { get_well_soon_love_messages } from "../get-well-soon-love-messagesMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/get-well-soon-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Get Well Soon Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more get well soon messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"healing","context":"Get Well Soon messages related to healing"},{"entity":"care","context":"Get Well Soon messages related to care"},{"entity":"love","context":"Get Well Soon messages related to love"},{"entity":"recovery","context":"Get Well Soon messages related to recovery"},{"entity":"health","context":"Get Well Soon messages related to health"},{"entity":"support","context":"Get Well Soon messages related to support"},{"entity":"comfort","context":"Get Well Soon messages related to comfort"},{"entity":"wellness","context":"Get Well Soon messages related to wellness"},{"entity":"strength","context":"Get Well Soon messages related to strength"},{"entity":"hope","context":"Get Well Soon messages related to hope"},{"entity":"kindness","context":"Get Well Soon messages related to kindness"}];
   const keywordCluster = ["get well soon love messages","get well texts for partner","recovery wishes for boyfriend","recovery wishes for girlfriend","recovery wishes for husband","recovery wishes for wife","caring texts for sick partner","comforting messages for partner","healing wishes for loved one","get well soon quotes","LoveVerse get well soon","get well soon paragraphs","get well soon prayers","get well soon blessings","get well soon SMS"];
   const basePath = "/messages/get-well-soon-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Get Well Soon Love Messages", description: "Discover 500+ get well soon love messages, caring recovery texts and comforting wishes for your sick partner.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

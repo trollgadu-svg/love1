@@ -97,24 +97,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free First Kiss Calculator | LoveVerse",
+    title: "Free First Kiss Calculator | Predict Your First Kiss | LoveVerse",
 
     description:
       "Discover when your first kiss could happen with our free First Kiss Calculator and instant personalized romance insights.",
 
     images: ["/og/love-tools.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
 export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

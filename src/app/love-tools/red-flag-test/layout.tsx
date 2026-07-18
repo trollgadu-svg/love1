@@ -37,19 +37,17 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Toxic Relationship Test – Am I in a Toxic Relationship?",
+    title: "Toxic Relationship Test – Am I in a Toxic Relationship? | LoveVerse",
     description:
       "Take this clinically-informed toxic relationship test to identify warning signs, emotional abuse patterns, gaslighting, and control issues across 7 key relationship categories.",
     images: ["/og/love-tools.jpg"],
   },
-  alternates: { canonical: "https://myloveverse.com/love-tools/red-flag-test" },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
-  },
 };
 
-export default function Layout({ children }: { children: React.ReactNode }) {
+export default function Layout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return <>{children}</>;
 }

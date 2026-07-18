@@ -64,7 +64,7 @@ export const OG_IMAGE_MAP: Record<string, string> = {
   "instagram-captions": "/og/instagram-captions.jpg",
   "quotes-for-husband": "/og/quotes-for-husband.jpg",
   "quotes-for-wife": "/og/quotes-for-wife.jpg",
-  "marriage-quotes": "/og/marriage-quotes.jpg",
+  "marriage-quotes": "/og/quotes/marriage-quotes.jpg",
   "romantic-quotes-main": "/og/romantic-quotes-main.jpg",
 
   // Proposal pages
@@ -79,7 +79,7 @@ export const OG_IMAGE_MAP: Record<string, string> = {
 
   // Travel pages
   "romantic-destinations": "/og/romantic-destinations.jpg",
-  "honeymoon-destinations": "/og/honeymoon-destinations.jpg",
+  "honeymoon-destinations": "/og/travel/honeymoon-destinations-destinations.jpg",
   "proposal-destinations": "/og/proposal-destinations.jpg",
   "best-romantic-destinations": "/og/best-romantic-destinations.jpg",
   "best-honeymoon-destinations": "/og/best-honeymoon-destinations.jpg",
@@ -271,6 +271,16 @@ export function createSEOMetadata(params: {
 
 export function getCanonical(path: string): string {
   return `${SITE_URL}/${path.replace(/^\//, "")}`;
+}
+
+export function buildPaginationCanonicalUrl(basePath: string, page: number | string): string {
+  const normalizedPage = Number(page);
+
+  if (!Number.isFinite(normalizedPage) || normalizedPage <= 1) {
+    return `${SITE_URL}${basePath}`;
+  }
+
+  return `${SITE_URL}${basePath}/${normalizedPage}`;
 }
 
 /**

@@ -70,31 +70,18 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Love Percentage Calculator | Free Love Calculator",
+    title: "Love Percentage Calculator | Free Love Calculator | LoveVerse",
     description:
       "Calculate your love percentage instantly with LoveVerse's free Love Calculator. Discover your compatibility score, love match, romantic compatibility, and relationship insights in seconds.",
     images: ["/og/love-percentage-calculator.jpg"],
     site: "@loveverse",
   },
-  alternates: {
-    canonical: "https://myloveverse.com/love-tools/love-percentage-calculator",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-      "max-video-preview": -1,
-    },
-  },
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
-export default function Layout({ children }: { children: React.ReactNode }) {
+export default function Layout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return <>{children}</>;
 }

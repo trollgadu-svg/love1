@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Compatibility Calculators - Free Love Calculator, Zodiac & Soulmate",
+    title: "Free Compatibility Calculators | Relationship Tests | LoveVerse",
     description: "Discover cosmic connections with free compatibility calculators including Zodiac and Soulmate Calculator.",
     images: ["https://myloveverse.com/og/love-tools.jpg"],
   },

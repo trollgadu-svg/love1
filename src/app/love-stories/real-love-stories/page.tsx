@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Real Love Stories – True Relationship Stories & Authentic Romance | LoveVerse",
+    title: "Real Love Stories | True Relationship Stories & Romance | LoveVerse",
     description: "Explore authentic love stories from real people—true romance, genuine emotion, and unforgettable relationship moments.",
     images: [HERO_IMAGE],
   },

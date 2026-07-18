@@ -12,7 +12,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/faq",
   },
-};
+
+    openGraph: {
+      title: "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+      description: "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
+      url: "https://myloveverse.com/faq",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/faq.jpg",
+          width: 1200,
+          height: 630,
+          alt: "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+      description: "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
+      images: ["/og/faq.jpg"],
+    },
+  };
 
 const faqs = [
   {

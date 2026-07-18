@@ -1,5 +1,6 @@
 // src/app/messages/love-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { love_messages } from "../love-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Love Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more love messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"love","context":"Love messages related to love"},{"entity":"relationship","context":"Love messages related to relationship"},{"entity":"affection","context":"Love messages related to affection"},{"entity":"emotion","context":"Love messages related to emotion"},{"entity":"romance","context":"Love messages related to romance"},{"entity":"connection","context":"Love messages related to connection"},{"entity":"devotion","context":"Love messages related to devotion"},{"entity":"intimacy","context":"Love messages related to intimacy"},{"entity":"gratitude","context":"Love messages related to gratitude"},{"entity":"commitment","context":"Love messages related to commitment"},{"entity":"happiness","context":"Love messages related to happiness"}];
   const keywordCluster = ["love messages","romantic love texts","heartfelt love notes","i love you texts","deep romantic messages","love SMS","love text messages","expressing love","love paragraphs","love letters","true love messages","love wishes","love quotes","love captions","love status","love sayings","romantic love words","sweet love messages","emotional love texts","love notes for partner","love messages for him","love messages for her","love messages for boyfriend","love messages for girlfriend","love messages for husband","love messages for wife","cute love texts","tender love messages","heart touching love messages","love messages for soulmate","love notes for lover","LoveVerse love messages","beautiful love texts"];
   const basePath = "/messages/love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

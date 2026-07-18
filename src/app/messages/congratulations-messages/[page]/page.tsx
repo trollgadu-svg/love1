@@ -1,5 +1,6 @@
 // src/app/messages/congratulations-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { congratulations_messages } from "../congratulations-messagesMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/congratulations-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Congratulations Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more congratulations messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"achievement","context":"Congratulations messages related to achievement"},{"entity":"success","context":"Congratulations messages related to success"},{"entity":"pride","context":"Congratulations messages related to pride"},{"entity":"celebration","context":"Congratulations messages related to celebration"},{"entity":"love","context":"Congratulations messages related to love"},{"entity":"support","context":"Congratulations messages related to support"},{"entity":"encouragement","context":"Congratulations messages related to encouragement"},{"entity":"growth","context":"Congratulations messages related to growth"},{"entity":"milestone","context":"Congratulations messages related to milestone"},{"entity":"happiness","context":"Congratulations messages related to happiness"},{"entity":"partnership","context":"Congratulations messages related to partnership"}];
   const keywordCluster = ["congratulations messages","proud partner texts","celebration wishes","congratulations texts for boyfriend","congratulations texts for girlfriend","congratulations texts for husband","congratulations texts for wife","achievement messages","success quotes for partner","proud of you texts","celebration captions","well done messages","LoveVerse congratulations messages"];
   const basePath = "/messages/congratulations-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Congratulations Messages", description: "Discover 500+ congratulations messages, proud partner texts and celebration wishes for achievements and milestones.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

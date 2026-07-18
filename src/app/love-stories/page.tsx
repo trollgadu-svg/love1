@@ -109,8 +109,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "Real Love Stories, Romantic Stories & Emotional Love Journeys",
+    title: "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
     description:
       "Discover emotional and romantic stories from around the world on LoveVerse.",
     images: ["/og/loveverse-og.jpg"],

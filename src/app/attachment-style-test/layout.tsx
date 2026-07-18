@@ -59,9 +59,6 @@ export const metadata: Metadata = {
   alternates: {
     canonical:
       "https://myloveverse.com/attachment-style-test",
-    // Change to:
-    // https://myloveverse.com/love-tools/attachment-style-test
-    // if that's your real route.
   },
 
   robots: {
@@ -105,24 +102,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Attachment Style Test | LoveVerse",
+    title: "Free Attachment Style Test | Discover Your Relationship Style | LoveVerse",
 
     description:
       "Take our free Attachment Style Test and discover your relationship attachment style with instant personalized insights.",
 
     images: ["/og/attachment-style-test.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
-export default function Layout({
+export default function AttachmentStyleTestLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

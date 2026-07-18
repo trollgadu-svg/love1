@@ -35,7 +35,7 @@ export const metadata: Metadata = createSEOMetadata({
     "long distance love games",
   ],
   ogImage: "/og/would-you-rather-long-distance.jpg",
-});
+  });
 
 export default function LDPage() {
   return (

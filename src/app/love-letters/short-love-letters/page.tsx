@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Short Love Letters – Sweet Romantic Notes & Messages (2026) | LoveVerse",
+    title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
 
     description:
       "Discover short love letters, romantic notes, heartfelt messages, and beautiful templates to express your love in just a few words.",

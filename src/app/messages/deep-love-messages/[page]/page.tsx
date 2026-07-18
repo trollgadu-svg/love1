@@ -1,5 +1,6 @@
 // src/app/messages/deep-love-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { deep_love_messages } from "../deep-love-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/deep-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Deep Love Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more deep love messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"soul","context":"Deep Love messages related to soul"},{"entity":"depth","context":"Deep Love messages related to depth"},{"entity":"connection","context":"Deep Love messages related to connection"},{"entity":"love","context":"Deep Love messages related to love"},{"entity":"spiritual","context":"Deep Love messages related to spiritual"},{"entity":"relationship","context":"Deep Love messages related to relationship"},{"entity":"emotion","context":"Deep Love messages related to emotion"},{"entity":"profound","context":"Deep Love messages related to profound"},{"entity":"transformative","context":"Deep Love messages related to transformative"},{"entity":"soulmate","context":"Deep Love messages related to soulmate"},{"entity":"true love","context":"Deep Love messages related to true love"}];
   const keywordCluster = ["deep love messages","profound love texts","soul connection messages","deep romantic texts","emotional depth messages","meaningful love texts","deep feelings messages","soul stirring love texts","profound relationship messages","deep love paragraphs","soulmate love texts","deep love quotes","true love messages","deep emotional texts","heartfelt deep love","deep love for him","deep love for her","LoveVerse deep love"];
   const basePath = "/messages/deep-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

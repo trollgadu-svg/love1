@@ -102,24 +102,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Soulmate Initial Predictor | LoveVerse",
+    title: "Free Soulmate Initial Predictor | Future Partner Initial Quiz | LoveVerse",
 
     description:
       "Discover your future partner's predicted first initial with our fun Soulmate Initial Predictor and receive instant personalized relationship insights.",
 
     images: ["/og/soulmate-initial-predictor.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
-export default function SoulmateInitialPredictorLayout({
+export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

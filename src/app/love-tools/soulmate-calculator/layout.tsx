@@ -102,24 +102,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Soulmate Calculator | LoveVerse",
+    title: "Free Soulmate Calculator | Discover Your Soulmate Match | LoveVerse",
 
     description:
       "Take our free Soulmate Calculator and discover your compatibility with instant personalized relationship insights.",
 
     images: ["/og/soulmate-calculator.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
-export default function SoulmateCalculatorLayout({
+export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

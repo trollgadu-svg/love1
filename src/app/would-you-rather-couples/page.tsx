@@ -56,7 +56,7 @@ export const metadata: Metadata = createSEOMetadata({
     "spicy questions for couples",
   ],
   ogImage: "/og/would-you-rather-og.jpg",
-});
+  });
 
 const moreLinks = [
   { name: "Love Calculator", path: "/love-games/love-calculator" },

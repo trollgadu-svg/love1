@@ -11,7 +11,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts/gifts-for-wife",
   },
-};
+
+    openGraph: {
+      title: "Luxury Jewelry With Personal Meaning",
+      description: "Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.",
+      url: "https://myloveverse.com/gifts/gifts-for-wife",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Luxury Jewelry With Personal Meaning",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      description: "Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 export default function GiftsForWifePage() {
   const topGifts = [

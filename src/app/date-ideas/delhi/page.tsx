@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "25 Best Date Ideas In Delhi For Couples (2026)",
+    title: "25 Best Date Ideas In Delhi (2026) | LoveVerse",
     description:
       "Explore romantic places in Delhi with luxury restaurants, heritage walks, rooftop evenings and unforgettable date experiences.",
     images: [
@@ -110,7 +110,7 @@ const delhiData: LocationData = {
     {
       title: "Lodhi Garden Date",
       description: "Stroll hand-in-hand through Lodhi Garden's historical tombs, flowering trees, and peaceful walking paths.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -128,13 +128,13 @@ const delhiData: LocationData = {
     {
       title: "Couple Spa Day",
       description: "Indulge in world-class couple spa treatments at Delhi's luxury hotels like The Imperial or The Oberoi.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Heritage Walk",
       description: "Explore Delhi's rich history together with guided heritage walks through Mehrauli or Shahjahanabad.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -152,13 +152,13 @@ const delhiData: LocationData = {
     {
       title: "Art Gallery Visit",
       description: "Explore contemporary art together at Delhi's galleries like the National Gallery of Modern Art.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Romantic Picnic",
       description: "Pack a picnic and spend a relaxing afternoon at the serene Garden of Five Senses or Sanjay Van.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
   ],
@@ -173,7 +173,7 @@ const delhiData: LocationData = {
     {
       title: "Luxury Spa at The Imperial",
       description: "World-class couple spa treatments with colonial-era elegance and personalized wellness therapies.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
     {
@@ -188,7 +188,7 @@ const delhiData: LocationData = {
     {
       title: "India Gate Picnic",
       description: "Enjoy an inexpensive evening at India Gate with street food like golgappa and chuski from nearby vendors.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
     {
@@ -209,13 +209,13 @@ const delhiData: LocationData = {
     {
       title: "Morning Walk At Lodhi Garden",
       description: "Start your day with a peaceful morning walk through Lodhi Garden's serene pathways.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "time",
     },
     {
       title: "Afternoon Museum Date",
       description: "Explore the National Museum or National Gallery of Modern Art in the afternoon.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "time",
     },
     {

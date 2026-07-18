@@ -240,7 +240,7 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "— By Type —", href: "#", icon: <Plane className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Long Distance Date Ideas", href: "/date-ideas/long-distance-date-ideas", icon: <MapPin className="w-[15px] h-[15px]" /> },
       { label: "Travel Date Ideas", href: "/date-ideas/travel-date-ideas", icon: <Plane className="w-[15px] h-[15px]" /> },
-      { label: "Honeymoon Date Ideas", href: "/date-ideas/honeymoon-date-ideas", icon: <Ship className="w-[15px] h-[15px]" /> },
+      { label: "Honeymoon Date Ideas", href: "/date-ideas/travel/honeymoon-destinations-date-ideas", icon: <Ship className="w-[15px] h-[15px]" /> },
       // City Guides
       { label: "— City Guides —", href: "#", icon: <MapPin className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Mumbai", href: "/date-ideas/mumbai", icon: <MapPin className="w-[15px] h-[15px]" /> },

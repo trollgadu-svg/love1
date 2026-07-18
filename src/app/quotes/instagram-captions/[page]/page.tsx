@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -100,7 +101,7 @@ export async function generateMetadata({
     .slice(start, start + 3)
     .join(" • ");
   const basePath = "/quotes/instagram-captions";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title =
     pageTitles[currentPage] ??
     `Instagram Captions - Page ${currentPage} | LoveVerse`;
@@ -176,7 +177,7 @@ export default async function InstagramCaptionsPage({
   const quotes = instagramCaptions.slice(start, end);
   const totalPages = Math.ceil(instagramCaptions.length / QUOTES_PER_PAGE);
   const basePath = "/quotes/instagram-captions";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
 
   if (quotes.length === 0) {
     notFound();

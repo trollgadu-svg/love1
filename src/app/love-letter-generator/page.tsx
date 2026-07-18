@@ -1,5 +1,7 @@
 "use client";
 
+// CODE-SPLIT: Consider code-splitting this large component
+import dynamic from 'next/dynamic';
 import { useState, useMemo, useCallback, useRef, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
@@ -590,11 +592,11 @@ export default function LoveLetterGenerator() {
   return (
     <main className="bg-[#FFFDF9] min-h-screen overflow-x-hidden">
       {/* Open Graph */}
-      <meta property="og:image" content="https://myloveverse.com/og/love-letter-generator.jpg" />
+      <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:image:alt" content="AI Love Letter Generator - Create Beautiful Romantic Letters Instantly" />
-      <meta name="twitter:image" content="https://myloveverse.com/og/love-letter-generator.jpg" />
+      <meta name="twitter:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" />
       <meta name="twitter:image:alt" content="AI Love Letter Generator - Create Beautiful Romantic Letters Instantly" />
 
       {/* Schema.org structured data */}

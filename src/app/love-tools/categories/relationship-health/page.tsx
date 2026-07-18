@@ -74,7 +74,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Relationship Health Tests | Free Healthy Relationship Quizzes",
+    title: "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
     description: "Take free relationship health tests. Assess communication, trust, emotional safety, and overall relationship wellbeing.",
     images: ["https://myloveverse.com/og/love-tools.jpg"],
   },

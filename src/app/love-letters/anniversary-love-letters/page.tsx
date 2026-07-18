@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Anniversary Love Letters – Romantic Anniversary Messages (2026) | LoveVerse",
+    title: "100+ Best Anniversary Love Letters (2026) | LoveVerse",
 
     description:
       "Read 100+ romantic anniversary love letters, heartfelt anniversary messages, and emotional letter templates for every relationship.",

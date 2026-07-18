@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Love Letters for Girlfriend – Romantic Examples & Templates (2026) | LoveVerse",
+    title: "100+ Best Love Letters for Girlfriend – Examples (2026) | LoveVerse",
 
     description:
       "Discover romantic love letters for your girlfriend, heartfelt messages, and emotional templates to express your love beautifully.",

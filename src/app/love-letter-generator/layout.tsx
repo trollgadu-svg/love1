@@ -42,13 +42,17 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Love Letter Generator – Free Romantic Letter for Every Relationship | LoveVerse",
+    title: "AI Love Letter Generator – Free Romantic Letter Writer (2026) | LoveVerse",
     description:
       "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
     images: ["https://myloveverse.com/og/love-letter-generator.webp"],
   },
 };
 
-export default function Layout({ children }: { children: React.ReactNode }) {
-  return children;
+export default function Layout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return <>{children}</>;
 }

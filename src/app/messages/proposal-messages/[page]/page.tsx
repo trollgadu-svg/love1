@@ -1,5 +1,6 @@
 // src/app/messages/proposal-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { proposal_messages } from "../proposal-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/proposal-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Proposal Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more proposal messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -49,7 +50,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"proposal","context":"Proposal messages related to proposal"},{"entity":"engagement","context":"Proposal messages related to engagement"},{"entity":"marriage","context":"Proposal messages related to marriage"},{"entity":"love","context":"Proposal messages related to love"},{"entity":"commitment","context":"Proposal messages related to commitment"},{"entity":"forever","context":"Proposal messages related to forever"},{"entity":"romance","context":"Proposal messages related to romance"},{"entity":"celebration","context":"Proposal messages related to celebration"},{"entity":"joy","context":"Proposal messages related to joy"},{"entity":"future","context":"Proposal messages related to future"},{"entity":"wedding","context":"Proposal messages related to wedding"}];
   const keywordCluster = ["proposal messages","engagement texts","will you marry me messages","proposal quotes","engagement messages","proposal texts for him","proposal texts for her","marry me texts","proposal captions","engagement captions","proposal SMS","engagement SMS","LoveVerse proposal messages","proposal paragraphs","proposal love letters","engagement wishes","proposal ideas texts","proposal speech","proposal words","engagement announcement texts","proposal status","engagement status","proposal Instagram captions","engagement Instagram captions","proposal Facebook status","engagement Facebook status","proposal WhatsApp status","engagement WhatsApp status","proposal poems","engagement poems","proposal prayers","engagement blessings","proposal surprise texts","engagement celebration texts","proposal congratulations texts"];
   const basePath = "/messages/proposal-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Proposal Messages", description: "Discover 500+ proposal messages, engagement texts and romantic will you marry me notes for the perfect proposal.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

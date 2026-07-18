@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maldives vs Bali: Best Honeymoon Destination Comparison",
+    title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
     description: "Compare Maldives and Bali for your dream honeymoon — expert analysis on cost, romance, weather, resorts and food.",
     images: ["https://myloveverse.com/images/maldives-vs-bali-compare.jpg"],
   },

@@ -102,24 +102,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Compatibility Calculators | LoveVerse",
+    title: "Free Compatibility Calculators | Love, Relationship & Soulmate Tools | LoveVerse",
 
     description:
       "Explore free love, relationship, soulmate, marriage, and zodiac compatibility calculators with instant personalized results.",
 
     images: ["/og/compatibility-calculators.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
 export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

@@ -1,5 +1,6 @@
 // src/app/messages/romantic-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { romantic_messages } from "../romantic-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/romantic-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Romantic Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more romantic messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"passion","context":"Romantic messages related to passion"},{"entity":"romance","context":"Romantic messages related to romance"},{"entity":"love","context":"Romantic messages related to love"},{"entity":"desire","context":"Romantic messages related to desire"},{"entity":"relationship","context":"Romantic messages related to relationship"},{"entity":"intimacy","context":"Romantic messages related to intimacy"},{"entity":"affection","context":"Romantic messages related to affection"},{"entity":"connection","context":"Romantic messages related to connection"},{"entity":"emotion","context":"Romantic messages related to emotion"},{"entity":"devotion","context":"Romantic messages related to devotion"},{"entity":"soulmate","context":"Romantic messages related to soulmate"}];
   const keywordCluster = ["romantic messages","passionate love texts","romance notes","heartfelt romantic texts","deep love messages","sexy love texts","romantic texts for him","romantic texts for her","love messages for partner","romantic SMS","romantic love notes","passionate messages","seductive texts","romantic paragraphs","romantic long texts","love letters romantic","romantic text messages","romantic quotes","romantic wishes","romantic good morning texts","romantic good night texts","romantic love poems","expressing love texts","romantic relationship messages","passionate romance texts","heart melting messages","romantic words","romantic sayings","romantic captions","romantic Instagram captions","romantic WhatsApp status","romantic messages for boyfriend","romantic messages for girlfriend","romantic messages for husband","romantic messages for wife","LoveVerse romantic messages","romantic love collection","romantic evening texts","romantic surprise texts"];
   const basePath = "/messages/romantic-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

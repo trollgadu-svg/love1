@@ -35,7 +35,7 @@ export const metadata: Metadata = createSEOMetadata({
     "husband and wife games",
   ],
   ogImage: "/og/would-you-rather-married.jpg",
-});
+  });
 
 export default function MarriedPage() {
   return (

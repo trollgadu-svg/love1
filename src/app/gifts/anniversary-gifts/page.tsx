@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Anniversary Gifts That Tell Your Story | LoveVerse',
+    title: "Best Anniversary Gifts | Romantic Ideas | LoveVerse",
     description: 'Curated luxury, personalized, and experience gifts for every anniversary milestone.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1781977768/vitaly-gariev-RF92O0I3yUg-unsplash_lgkxpw.jpg'],
   },

@@ -1,5 +1,6 @@
 // src/app/messages/paragraphs-for-boyfriend/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { paragraphs_for_boyfriend } from "../paragraphs-for-boyfriendMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/paragraphs-for-boyfriend";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Paragraphs for Boyfriend Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more paragraphs for boyfriend messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"love","context":"Paragraphs for Boyfriend messages related to love"},{"entity":"emotion","context":"Paragraphs for Boyfriend messages related to emotion"},{"entity":"paragraphs","context":"Paragraphs for Boyfriend messages related to paragraphs"},{"entity":"relationship","context":"Paragraphs for Boyfriend messages related to relationship"},{"entity":"connection","context":"Paragraphs for Boyfriend messages related to connection"},{"entity":"devotion","context":"Paragraphs for Boyfriend messages related to devotion"},{"entity":"feelings","context":"Paragraphs for Boyfriend messages related to feelings"},{"entity":"intimacy","context":"Paragraphs for Boyfriend messages related to intimacy"},{"entity":"vulnerability","context":"Paragraphs for Boyfriend messages related to vulnerability"},{"entity":"appreciation","context":"Paragraphs for Boyfriend messages related to appreciation"},{"entity":"romance","context":"Paragraphs for Boyfriend messages related to romance"}];
   const keywordCluster = ["paragraphs for boyfriend","long love messages for him","emotional paragraphs for boyfriend","love letters for boyfriend","deep paragraphs for him","sweet paragraphs for boyfriend","heartfelt paragraphs for boyfriend","long distance paragraphs for him","relationship paragraphs for boyfriend","LoveVerse paragraphs boyfriend"];
   const basePath = "/messages/paragraphs-for-boyfriend";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Paragraphs for Boyfriend", description: "Discover 500+ paragraphs for boyfriend, long love letters and emotional messages to express your deepest feelings.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

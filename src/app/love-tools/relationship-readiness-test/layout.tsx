@@ -102,24 +102,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Relationship Readiness Test | LoveVerse",
+    title: "Free Relationship Readiness Test | Am I Ready for Love? | LoveVerse",
 
     description:
       "Take our free Relationship Readiness Test and discover your readiness for a healthy, committed relationship with instant personalized insights.",
 
     images: ["/og/relationship-readiness-test.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
 export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

@@ -13,22 +13,28 @@ export const metadata: Metadata = {
   keywords: 'gifts for boyfriend, best gifts for boyfriend, romantic gifts for boyfriend, gift ideas for boyfriend, unique gifts for boyfriend, luxury gifts for boyfriend, personalized gifts, anniversary gifts, birthday gifts, Christmas gifts, Valentines gifts, long distance gifts, tech gifts, experience gifts',
   alternates: { canonical: pageUrl,
   },
-  openGraph: {
-    title: 'Best Gifts For Boyfriend (2026): 100+ Unique, Romantic & Luxury Ideas | LoveVerse',
-    description: 'Complete guide to the best gifts for boyfriend. 100+ gift ideas organized by budget, occasion, and personality. Personalized, luxury, tech, romantic, and experience gifts curated by LoveVerse editors.',
-    url: 'https://myloveverse.com/gifts/gifts-for-boyfriend',
-    images: [
-      {
-        url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Best Gifts For Boyfriend - LoveVerse',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-  },
+      openGraph: {
+      title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      description: "Complete guide to the best gifts for boyfriend. 100+ gift ideas organized by budget, occasion, and personality. Personalized, luxury, tech, romantic, and experience gifts curated by LoveVerse editors. Expert gift guides, FAQs, and recommendations for every relationship stage.",
+      url: "https://myloveverse.com/gifts/gifts-for-boyfriend",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+        },
+      ],
+    },
+  
+    twitter: {
+      card: "summary_large_image",
+      title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      description: "Complete guide to the best gifts for boyfriend. 100+ gift ideas organized by budget, occasion, and personality. Personalized, luxury, tech, romantic, and experience gifts curated by LoveVerse editors. Expert gift guides, FAQs, and recommendations for every relationship stage.",
+      images: ["/og/gifts.jpg"],
+    },
 };
 
 export default function GiftsForBoyfriendPage() {

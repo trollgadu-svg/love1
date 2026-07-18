@@ -15,7 +15,18 @@ export const metadata: Metadata = {
     title: 'Soulmate Gifts (2026): 101 Deep & Meaningful Gift Ideas For Your Forever Person | LoveVerse',
     description:
       'Discover soulmate gifts that celebrate connection, destiny, memories, and forever love through keepsakes, experiences, jewelry, and personalized ideas.',
-  },
+  
+   siteName: 'LoveVerse',
+    images: [
+      {
+        url: "/og/gifts.jpg",
+        width: 1200,
+        height: 630,
+        alt: 'LoveVerse Soulmate Gift Collection',
+      },
+    ],
+    type: 'website',
+    },
   twitter: {
     card: 'summary_large_image',
     title: 'Soulmate Gifts — LoveVerse',

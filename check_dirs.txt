@@ -1,0 +1,19 @@
+relationship-advice:
+  [category]/
+love-tools:
+  categories/
+  crush-compatibility-test/
+  first-kiss-calculator/
+  flirting-style-quiz/
+  green-flag-test/
+  love-bombing-test/
+  love-language-quiz/
+  love-percentage-calculator/
+  marriage-compatibility-test/
+  red-flag-test/
+  relationship-compatibility-test/
+  relationship-readiness-test/
+  soulmate-calculator/
+  soulmate-initial-predictor/
+  toxic-relationship-test/
+  zodiac-compatibility-calculator/

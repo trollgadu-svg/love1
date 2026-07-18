@@ -73,12 +73,12 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "25 Best Date Ideas In Hyderabad For Couples (2026)",
+    title: "25 Best Date Ideas In Hyderabad (2026) | LoveVerse",
     description:
       "Discover romantic date ideas in Hyderabad with luxury dining, heritage walks, Hussain Sagar sunsets and memorable couple experiences.",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1596900779742-29e4b76659c6?q=80&w=1800&auto=format&fit=crop",
+        url: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
         alt: "Date Ideas In Hyderabad",
       },
     ],
@@ -110,7 +110,7 @@ const hyderabadData: LocationData = {
     {
       title: "Charminar Night Walk",
       description: "Explore the historic Charminar area at night with your partner, soaking in the vibrant bazaar atmosphere and street food.",
-      image: "https://images.unsplash.com/photo-1599571234902-2a6e522c76fe?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -122,19 +122,19 @@ const hyderabadData: LocationData = {
     {
       title: "Golconda Sunset",
       description: "Watch the sunset from Golconda Fort, followed by the spectacular light and sound show with your partner.",
-      image: "https://images.unsplash.com/photo-1599571234902-2a6e522c76fe?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Boat Ride Date",
       description: "Take a romantic boat ride on Hussain Sagar or book a private dinner cruise on the lake for a magical evening.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Couple Spa Day",
       description: "Indulge in a luxury couple spa experience at one of Hyderabad's premium wellness retreats.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -173,13 +173,13 @@ const hyderabadData: LocationData = {
     {
       title: "Luxury Spa at The Park Hyderabad",
       description: "World-class couple spa treatments with personalized therapies in a serene luxury hotel setting.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
     {
       title: "Private Yacht Dinner",
       description: "Experience a private yacht dinner cruise on Hussain Sagar with gourmet catering and stunning city lights.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
   ],
@@ -194,13 +194,13 @@ const hyderabadData: LocationData = {
     {
       title: "Necklace Road Walk",
       description: "Enjoy a romantic walk along Necklace Road with Hussain Sagar Lake views and lush gardens.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
     {
       title: "Salar Jung Museum Visit",
       description: "Explore one of India's largest museums hand-in-hand, discovering art and artifacts from around the world.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
   ],
@@ -215,7 +215,7 @@ const hyderabadData: LocationData = {
     {
       title: "Afternoon Museum Walk",
       description: "Explore the Salar Jung Museum or Chowmahalla Palace in the cool afternoon hours.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "time",
     },
     {

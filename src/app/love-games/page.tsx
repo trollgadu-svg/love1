@@ -55,15 +55,32 @@ export const metadata: Metadata = {
     "interactive couple games",
     "free online games for couples",
   ],
-  openGraph: {
-    title: "Love Games for Couples | Free Romantic Quizzes & Tests",
-    description:
-      "Play the best free online love games for couples. Try Love Calculator, Couple Quiz, Would You Rather Couples, and more fun relationship games.",
-    images: [{ url: "https://myloveverse.com/love-games", width: 1200, height: 630 }],
-  },
+  
+    openGraph: {
+      title: "Love Games for Couples (2026) - Free Online Romantic Games & Quizzes | LoveVerse",
+      description: "Play the best free online love games for couples. Try Love Calculator, Couple Quiz, Would You Rather Couples, Soulmate Calculator, Love Percentage Calculator and First Kiss Calculator. Discover compatibility, strengthen your bond and have fun together.",
+      url: "/og/love-games.jpg",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/love-games.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Love Games for Couples (2026) - Free Online Romantic Games & Quizzes | LoveVerse",
+        },
+      ],
+    },
   alternates: {
     canonical: "https://myloveverse.com/love-games",
   },
+
+    twitter: {
+      card: "summary_large_image",
+      title: "Love Games for Couples (2026) - Free Online Romantic Games & Quizzes | LoveVerse",
+      description: "Play the best free online love games for couples. Try Love Calculator, Couple Quiz, Would You Rather Couples, Soulmate Calculator, Love Percentage Calculator and First Kiss Calculator. Discover compatibility, strengthen your bond and have fun together.",
+      images: ["/og/love-games.jpg"],
+    },
 };
 
 const stats = [

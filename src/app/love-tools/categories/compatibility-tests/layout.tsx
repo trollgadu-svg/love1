@@ -97,24 +97,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Compatibility Tests for Couples | LoveVerse",
+    title: "Free Compatibility Tests for Couples — Love, Relationship & Soulmate Quizzes | LoveVerse",
 
     description:
       "Take the best free relationship, love, soulmate, marriage, and compatibility quizzes with instant personalized results and expert relationship guidance.",
 
     images: ["/og/compatibility-tests.jpg"],
   },
-
-  other: {
-    "theme-color": "#7c3aed",
-  },
 };
 
 export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

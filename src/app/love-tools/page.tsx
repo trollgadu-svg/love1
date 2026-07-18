@@ -69,14 +69,32 @@ export const metadata: Metadata = {
     "soulmate calculator", "free relationship tools",
     "couple quizzes", "love calculator",
   ],
-  openGraph: {
-    title: "Love Tools 2026 - Free Relationship Tests, Quizzes & Calculators",
-    description: "Explore 15+ free relationship tests, compatibility calculators, love quizzes, and fun games for couples. Discover your love language, attachment style, and more.",
-    images: [{ url: "https://myloveverse.com/love-tools", width: 1200, height: 630 }],
-  },
+  
+    openGraph: {
+      title: "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
+      description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
+      url: "https://myloveverse.com/love-tools",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/love-tools.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
+        },
+      ],
+    },
   alternates: {
     canonical: "https://myloveverse.com/love-tools",
   },
+
+    twitter: {
+      card: "summary_large_image",
+      title: "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
+      description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
+      images: ["/og/love-tools.jpg"],
+    },
 };
 
 export default function LoveToolsPage() {

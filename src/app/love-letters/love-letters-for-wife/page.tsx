@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "75+ Love Letters for Wife – Deep Romantic Messages (2026) | LoveVerse",
+    title: "75+ Best Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
 
     description:
       "Discover heartfelt love letters for your wife, romantic messages, and emotional templates to express your love beautifully.",

@@ -3,13 +3,14 @@ import { getSEOTitle } from '@/lib/seo-utils';
 import ProposalIdeasPage from "@/components/proposal/ProposalIdeasPage";
 
 const optimizedTitle = getSEOTitle(__filename);
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
-  title: optimizedTitle || "200+ Romantic Proposal Ideas (2026) | Best Engagement Ideas | LoveVerse",
+  title: optimizedTitle || "150+ Romantic Proposal Ideas (2026) | LoveVerse",
 
   description:
-    "Discover 200+ romantic proposal ideas for every couple. Explore beach proposals, rooftop proposals, luxury engagement ideas, surprise proposals, proposal speeches, proposal planning tips, ring ideas, indoor and outdoor proposal setups, and unforgettable ways to propose in 2026.",
+    "Discover 150+ romantic proposal ideas for every couple. Explore beach proposals, rooftop proposals, luxury engagement ideas, surprise proposals, proposal speeches, proposal planning tips, ring ideas, indoor and outdoor proposal setups, and unforgettable ways to propose in 2026.",
 
   keywords: [
     "proposal ideas",
@@ -75,8 +76,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title:
-      "200+ Romantic Proposal Ideas (2026) | LoveVerse",
+    title: "150+ Romantic Proposal Ideas (2026) | LoveVerse",
 
     description:
       "Explore romantic proposal ideas, luxury engagement setups, beach proposals, rooftop proposals, surprise proposal plans, speeches, decorations, and creative ways to pop the question.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
         url: "/og/proposal-ideas.jpg",
         width: 1200,
         height: 630,
-        alt: "200+ Romantic Proposal Ideas | LoveVerse",
+        alt: "150+ Romantic Proposal Ideas | LoveVerse",
       },
     ],
   },
@@ -102,8 +102,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "200+ Romantic Proposal Ideas (2026) | LoveVerse",
+    title: "150+ Romantic Proposal Ideas (2026) | LoveVerse",
 
     description:
       "Discover unforgettable proposal ideas, luxury engagement setups, speeches, decorations, and creative ways to propose.",
@@ -134,8 +133,8 @@ export default function Page() {
           <Link href="/proposal-ideas/surprise-proposals" className="px-4 py-3 bg-gray-50 rounded-xl text-sm text-gray-700 hover:bg-gray-900 hover:text-white transition-all text-center font-medium">Surprise Proposals</Link>
         </div>
         <div className="flex justify-center gap-4 mt-6">
-          <Link href="/proposal-ideas/page/2" className="px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-600 hover:bg-gray-200 transition-all">Page 2</Link>
-          <Link href="/proposal-ideas/page/3" className="px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-600 hover:bg-gray-200 transition-all">Page 3</Link>
+          <Link href="/proposal-ideas/2" className="px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-600 hover:bg-gray-200 transition-all">Page 2</Link>
+          <Link href="/proposal-ideas/3" className="px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-600 hover:bg-gray-200 transition-all">Page 3</Link>
         </div>
         <div className="flex justify-center mt-4">
           <Link href="/my-proposals" className="px-4 py-2 rounded-lg bg-gray-100 text-sm text-gray-600 hover:bg-gray-200 transition-all">My Proposals</Link>

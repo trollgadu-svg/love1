@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = quotesForHusband.slice(start, start + 3).join(" • ");
   const basePath = "/quotes/quotes-for-husband";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? `Quotes For Husband - Page ${currentPage} | LoveVerse`;
   const description = pageDescriptions[currentPage] ?? `Discover beautiful quotes for husband, romantic messages, and heartfelt wishes. Page ${currentPage} of our collection. Featuring quotes like: ${quotesPreview}`;
 
@@ -37,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     keywords: ["quotes for husband","love quotes for husband","husband quotes","romantic quotes for husband","wife to husband quotes","appreciation quotes husband","heartfelt husband quotes","emotional husband messages","anniversary quotes for husband","love messages for husband","soulmate husband quotes","marriage quotes for husband"],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
-    openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1560252809-5f28c6b2b5c7?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Quotes For Husband by LoveVerse" }], locale: "en_US", type: "article" },
-    twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1560252809-5f28c6b2b5c7?w=1200&h=630&fit=crop"] },
+    openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Quotes For Husband by LoveVerse" }], locale: "en_US", type: "article" },
+    twitter: { card: "summary_large_image", title, description, images: ["https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?w=1200&h=630&fit=crop"] },
   };
 }
 
@@ -52,7 +53,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
   const quotes = quotesForHusband.slice(start, end);
   const totalPages = Math.ceil(quotesForHusband.length / QUOTES_PER_PAGE);
   const basePath = "/quotes/quotes-for-husband";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
 
   if (quotes.length === 0) notFound();
 
@@ -93,7 +94,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           totalPages={totalPages}
           routeBase="/quotes/quotes-for-husband"
           isFirstPage={currentPage === 1}
-          heroImage="https://images.unsplash.com/photo-1560252809-5f28c6b2b5c7?w=1200&h=500&fit=crop"
+          heroImage="https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?w=1200&h=500&fit=crop"
           seoSections={seoSections}
           faqItems={faqItems}
           pageKeywords={["quotes for husband","love quotes for husband","husband quotes","romantic quotes for husband","wife to husband quotes","appreciation quotes husband","heartfelt husband quotes","emotional husband messages","anniversary quotes for husband","love messages for husband","soulmate husband quotes","marriage quotes for husband"]}

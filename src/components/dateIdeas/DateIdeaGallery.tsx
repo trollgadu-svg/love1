@@ -7,7 +7,7 @@ const defaultGalleryImages = [
   "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200",
   "https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1200",
   "https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=1200",
-  "https://images.unsplash.com/photo-1506111583091-2b7d7a202109?q=80&w=1200",
+  "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1200",
   "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?q=80&w=1200",
 ];
 

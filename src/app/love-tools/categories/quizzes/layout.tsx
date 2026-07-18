@@ -102,24 +102,19 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Love Quizzes | LoveVerse",
+    title: "Free Love Quizzes | Romantic, Relationship & Personality Tests | LoveVerse",
 
     description:
       "Explore free relationship, love language, attachment style, flirting, and compatibility quizzes with instant personalized results.",
 
     images: ["/og/love-quizzes.jpg"],
   },
-
-  other: {
-    "theme-color": "#ec4899",
-  },
 };
 
 export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

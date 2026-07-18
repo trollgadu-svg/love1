@@ -14,7 +14,18 @@ export const metadata: Metadata = {
     title: 'Best Wedding Gifts (2026): 101 Thoughtful, Luxury & Meaningful Ideas For Newlyweds | LoveVerse',
     description:
       'Discover the best wedding gifts for newlyweds, couples, friends, and family. Explore personalized keepsakes, luxury wedding gifts, registry favorites, experience gifts, and meaningful ideas that celebrate a lifetime of love.',
-  },
+  
+   siteName: 'LoveVerse',
+    images: [
+      {
+        url: "/og/gifts.jpg",
+        width: 1200,
+        height: 630,
+        alt: 'LoveVerse Wedding Gift Collection',
+      },
+    ],
+    type: 'website',
+    },
   twitter: {
     card: 'summary_large_image',
     title: 'Best Wedding Gifts — LoveVerse',

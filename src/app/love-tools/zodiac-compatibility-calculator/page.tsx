@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from 'next/dynamic';
 import { useState, useRef, useEffect, useMemo, useCallback, type ReactNode } from "react";
 import {
   Heart,

@@ -8,15 +8,32 @@ export const metadata: Metadata = {
 
   description:
     "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Share your journey with the world.",
-  openGraph: {
-    url: "https://myloveverse.com/share-your-story",
-    title: "Share Your Love Story | LoveVerse",
-    description: "Create beautiful, cinematic love pages and share your romantic journey with LoveVerse.",
-    type: "website",
-  },
+  
+    openGraph: {
+      title: "Share Your Love Story on LoveVerse | Couple Stories & Memories",
+      description: "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Share your journey with the world.",
+      url: "https://myloveverse.com/share-your-story",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/share-your-story.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Share Your Love Story on LoveVerse | Couple Stories & Memories",
+        },
+      ],
+    },
   alternates: {
     canonical: "https://myloveverse.com/share-your-story",
   },
+
+    twitter: {
+      card: "summary_large_image",
+      title: "Share Your Love Story on LoveVerse | Couple Stories & Memories",
+      description: "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Share your journey with the world.",
+      images: ["/og/share-your-story.jpg"],
+    },
 };
 
 export default function Page() {

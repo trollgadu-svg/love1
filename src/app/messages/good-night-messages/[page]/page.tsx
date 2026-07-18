@@ -1,5 +1,6 @@
 // src/app/messages/good-night-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { good_night_messages } from "../good-night-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/good-night-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Good Night Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more good night messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"night","context":"Good Night messages related to night"},{"entity":"dreams","context":"Good Night messages related to dreams"},{"entity":"love","context":"Good Night messages related to love"},{"entity":"relationship","context":"Good Night messages related to relationship"},{"entity":"romance","context":"Good Night messages related to romance"},{"entity":"peace","context":"Good Night messages related to peace"},{"entity":"connection","context":"Good Night messages related to connection"},{"entity":"affection","context":"Good Night messages related to affection"},{"entity":"routine","context":"Good Night messages related to routine"},{"entity":"caring","context":"Good Night messages related to caring"},{"entity":"thoughtfulness","context":"Good Night messages related to thoughtfulness"}];
   const keywordCluster = ["good night messages","good night texts","romantic good night wishes","sweet good night messages","good night love","night SMS","bedtime messages","good night quotes","sleep well messages","good night texts for him","good night texts for her","good night messages for boyfriend","good night messages for girlfriend","good night wishes for husband","good night wishes for wife","cute good night texts","romantic evening texts","night wishes for lover","good night love messages","stars messages","beautiful night texts","sweet dreams texts","good night paragraphs","night love quotes","good night captions","night Instagram captions","night WhatsApp status","good night SMS for partner","night romance texts","LoveVerse good night messages","sleep well love notes","flirty good night texts","sweet good night wishes","romantic bedtime messages","good night sweetheart","dream of me messages","good night kiss messages","good night poems","good night prayers","good night wishes for lover"];
   const basePath = "/messages/good-night-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

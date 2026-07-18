@@ -94,8 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "100+ Good Morning Love Letters – Sweet Morning Messages (2026) | LoveVerse",
+    title: "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
 
     description:
       "Discover romantic good morning love letters, sweet morning messages, and heartfelt templates to brighten your loved one's day.",

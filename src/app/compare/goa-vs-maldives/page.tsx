@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Goa vs Maldives: Best Honeymoon Destination Comparison",
+    title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
     description: "Compare Goa and Maldives for your dream honeymoon — expert analysis on cost, romance, weather, hotels and food.",
     images: ["https://myloveverse.com/images/goa-vs-maldives-compare.jpg"],
   },

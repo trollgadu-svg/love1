@@ -1,5 +1,6 @@
 // src/app/messages/paragraphs-for-husband/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { paragraphs_for_husband } from "../paragraphs-for-husbandMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/paragraphs-for-husband";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Paragraphs for Husband Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more paragraphs for husband messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"marriage","context":"Paragraphs for Husband messages related to marriage"},{"entity":"love","context":"Paragraphs for Husband messages related to love"},{"entity":"husband","context":"Paragraphs for Husband messages related to husband"},{"entity":"emotion","context":"Paragraphs for Husband messages related to emotion"},{"entity":"paragraphs","context":"Paragraphs for Husband messages related to paragraphs"},{"entity":"relationship","context":"Paragraphs for Husband messages related to relationship"},{"entity":"commitment","context":"Paragraphs for Husband messages related to commitment"},{"entity":"devotion","context":"Paragraphs for Husband messages related to devotion"},{"entity":"gratitude","context":"Paragraphs for Husband messages related to gratitude"},{"entity":"partnership","context":"Paragraphs for Husband messages related to partnership"},{"entity":"intimacy","context":"Paragraphs for Husband messages related to intimacy"}];
   const keywordCluster = ["paragraphs for husband","long love messages for husband","emotional paragraphs for husband","love letters for husband","deep paragraphs for husband","sweet paragraphs for husband","heartfelt paragraphs for husband","marriage paragraphs for husband","relationship paragraphs for husband","LoveVerse paragraphs husband"];
   const basePath = "/messages/paragraphs-for-husband";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Paragraphs for Husband", description: "Discover 500+ paragraphs for husband, long love letters and emotional messages for your life partner.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

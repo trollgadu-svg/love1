@@ -1,0 +1,846 @@
+{
+  "generatedAt": "2026-07-18T10:39:08.686Z",
+  "totalSnapshots": 20,
+  "note": "These snapshots prove the crawler reads rendered HTML, not source code.",
+  "snapshots": [
+    {
+      "index": 1,
+      "url": "https://myloveverse.com/proposal-ideas/surprise-proposals",
+      "path": "/proposal-ideas/surprise-proposals",
+      "htmlFile": "01__proposal-ideas_surprise-proposals.html",
+      "screenshotFile": "01__proposal-ideas_surprise-proposals.png",
+      "extractedMetadata": {
+        "title": "Best Surprise Proposal Ideas (2026) | Creative & Unexpected Engagement Ideas | LoveVerse | LoveVerse",
+        "metaDescription": "Explore creative surprise proposal ideas that will leave them speechless. From flash mobs to hidden ring reveals, find unique ways to pop the question at LoveVerse.",
+        "canonical": "https://myloveverse.com/proposal-ideas/surprise-proposals",
+        "robots": "index, follow",
+        "ogTitle": "Best Surprise Proposal Ideas (2026) | Creative & Unexpected Engagement Ideas | LoveVerse",
+        "ogDescription": "Explore creative surprise proposal ideas that will leave them speechless. From flash mobs to hidden ring reveals, find unique ways to pop the question at LoveVerse.",
+        "ogImage": "https://myloveverse.com/og/proposal-ideas.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Best Surprise Proposal Ideas (2026) | Creative & Unexpected Engagement Ideas | LoveVerse",
+        "h1s": [
+          "Surprise Proposal Ideas"
+        ],
+        "h2s": [
+          "Introduction to Surprise Proposals",
+          "Quick Facts",
+          "Surprise Proposal Ideas",
+          "Planning Tips",
+          "Best Locations"
+        ],
+        "jsonldCount": 5,
+        "imageCount": 15,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 2,
+      "url": "https://myloveverse.com/gifts/luxury-romantic-gifts",
+      "path": "/gifts/luxury-romantic-gifts",
+      "htmlFile": "02__gifts_luxury-romantic-gifts.html",
+      "screenshotFile": "02__gifts_luxury-romantic-gifts.png",
+      "extractedMetadata": {
+        "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse | LoveVerse",
+        "metaDescription": "Discover luxury romantic gifts for girlfriends, boyfriends, wives, husbands, anniversaries, proposals, and special occasions. Explore premium jewelry, luxury travel experiences, designer gifts, and unforgettable romantic surprises.",
+        "canonical": "https://myloveverse.com/gifts/luxury-romantic-gifts",
+        "robots": "index, follow",
+        "ogTitle": "Luxury Romantic Gifts (2026): 101 Premium Gift Ideas | LoveVerse",
+        "ogDescription": "Discover premium jewelry, luxury travel experiences, and unforgettable romantic gifts that tell a story.",
+        "ogImage": "https://myloveverse.com/gifts/luxury-romantic-gifts",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Luxury Romantic Gifts — LoveVerse",
+        "h1s": [
+          "Luxury Romantic Gifts"
+        ],
+        "h2s": [
+          "Luxury In Every Frame",
+          "Curated For You",
+          "Paris: The Ultimate Luxury Gift",
+          "Extraordinary Destinations",
+          "Jewelry That Becomes A Legacy"
+        ],
+        "jsonldCount": 5,
+        "imageCount": 28,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 3,
+      "url": "https://myloveverse.com/love-tools/love-language-quiz",
+      "path": "/love-tools/love-language-quiz",
+      "htmlFile": "03__love-tools_love-language-quiz.html",
+      "screenshotFile": "03__love-tools_love-language-quiz.png",
+      "extractedMetadata": {
+        "title": "Love Language Quiz (Free) - Discover Your 5 Love Languages | LoveVerse | LoveVerse",
+        "metaDescription": "Take the free LoveVerse Love Language Quiz to discover your primary and secondary love languages. Get instant results in 3–5 minutes with personalized relationship insights based on the 5 Love Languages.",
+        "canonical": "https://myloveverse.com/love-tools/love-language-quiz",
+        "robots": "index, follow",
+        "ogTitle": "Love Language Quiz (Free) | Discover Your 5 Love Languages",
+        "ogDescription": "Discover whether your love language is Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, or Physical Touch. Free quiz with instant personalized results.",
+        "ogImage": "https://myloveverse.com/og/love-language-quiz.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Love Language Quiz (Free) | LoveVerse",
+        "h1s": [
+          "Discover YourLove Language"
+        ],
+        "h2s": [
+          "Discover Your Love Language",
+          "Match Your Love Languages",
+          "What Is A Love Language?",
+          "Why Love Languages Matter",
+          "How To Discover Your Partner's Love Language"
+        ],
+        "jsonldCount": 5,
+        "imageCount": 3,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 4,
+      "url": "https://myloveverse.com/love-letter-generator",
+      "path": "/love-letter-generator",
+      "htmlFile": "04__love-letter-generator.html",
+      "screenshotFile": "04__love-letter-generator.png",
+      "extractedMetadata": {
+        "title": "AI Love Letter Generator – Free Romantic Letter Writer (2026) | LoveVerse | LoveVerse",
+        "metaDescription": "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
+        "canonical": "https://myloveverse.com/love-letter-generator",
+        "robots": "index, follow",
+        "ogTitle": "AI Love Letter Generator – Free Romantic Letter for Girlfriend, Boyfriend & More | LoveVerse",
+        "ogDescription": "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
+        "ogImage": "https://myloveverse.com/og/love-letter-generator.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "AI Love Letter Generator – Free Romantic Letter for Every Relationship | LoveVerse",
+        "h1s": [
+          "AI Love Letter GeneratorCreate a Letter That Sounds Like You"
+        ],
+        "h2s": [
+          "Popular Love Resources",
+          "Step 1 of 6",
+          "Who is this for?",
+          "Love Letter Generator — Create Beautiful Romantic Letters Instantly",
+          "How To Write A Love Letter"
+        ],
+        "jsonldCount": 3,
+        "imageCount": 3,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 5,
+      "url": "https://myloveverse.com/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
+      "path": "/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
+      "htmlFile": "05__relationship-advice_dating-tips_what-to-talk-about-on-a-fir.html",
+      "screenshotFile": "05__relationship-advice_dating-tips_what-to-talk-about-on-a-fir.png",
+      "extractedMetadata": {
+        "title": "What to Talk About on a First Date: 15 Topics, Expert Tips | LoveVerse",
+        "metaDescription": "The definitive guide on what to talk about on a first date. 15 conversation topics with starters and examples, 10 meaningful questions, topics to avoid, body language tips, real-life scenarios, expert advice, and a complete checklist. Written by a relationship coach.",
+        "canonical": "https://myloveverse.com/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
+        "robots": "index, follow",
+        "ogTitle": "What to Talk About on a First Date: 15 Topics, Expert Tips",
+        "ogDescription": "The definitive guide on what to talk about on a first date. 15 conversation topics with starters and examples, 10 meaningful questions, topics to avoid, body language tips, real-life scenarios, expert advice, and a complete checklist. Written by a relationship coach.",
+        "ogImage": "https://myloveverse.com/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date/opengraph-image",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "What to Talk About on a First Date: 15 Topics, Expert Tips",
+        "h1s": [
+          "What to Talk About on a First Date: 15 Topics, Expert Tips & Conversation Guide (2026)"
+        ],
+        "h2s": [
+          "What to remember",
+          "What should you talk about on a first date?",
+          "Key Takeaways",
+          "14 Great First Date Conversation Topics",
+          "10 Questions That Create Meaningful Conversation"
+        ],
+        "jsonldCount": 3,
+        "imageCount": 8,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 6,
+      "url": "https://myloveverse.com/love-stories/the-coffee-shop-promise",
+      "path": "/love-stories/the-coffee-shop-promise",
+      "htmlFile": "06__love-stories_the-coffee-shop-promise.html",
+      "screenshotFile": "06__love-stories_the-coffee-shop-promise.png",
+      "extractedMetadata": {
+        "title": "Emotional Real Love Story About A Coffee Shop Promise | LoveVerse | LoveVerse",
+        "metaDescription": "A touching real love story about fate, second chances, unexpected friendship, and a promise made inside a small coffee shop that lasted forever.",
+        "canonical": "https://myloveverse.com/love-stories/the-coffee-shop-promise",
+        "robots": "index, follow",
+        "ogTitle": "Emotional Real Love Story About A Coffee Shop Promise | LoveVerse",
+        "ogDescription": "A touching real love story about fate, second chances, unexpected friendship, and a promise made inside a small coffee shop that lasted forever.",
+        "ogImage": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1600&auto=format&fit=crop",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Emotional Real Love Story About A Coffee Shop Promise | LoveVerse",
+        "h1s": [
+          "The Promise We Made In A Small Coffee Shop"
+        ],
+        "h2s": [
+          "The Morning Everything Felt Heavy",
+          "The Table By The Window",
+          "The Stranger With A Notebook",
+          "The Question Nobody Asked",
+          "The Conversation That Lasted Six Hours"
+        ],
+        "jsonldCount": 11,
+        "imageCount": 23,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 7,
+      "url": "https://myloveverse.com/gifts/romantic-surprise-box-ideas",
+      "path": "/gifts/romantic-surprise-box-ideas",
+      "htmlFile": "07__gifts_romantic-surprise-box-ideas.html",
+      "screenshotFile": "07__gifts_romantic-surprise-box-ideas.png",
+      "extractedMetadata": {
+        "title": "101 Romantic Surprise Boxes (2026) | DIY Ideas | LoveVerse | LoveVerse",
+        "metaDescription": "Discover romantic surprise box ideas for girlfriends, boyfriends, wives, husbands, and long-distance relationships. Explore DIY gift boxes, luxury surprise boxes, memory boxes, anniversary packages, and personalized romantic gifts.",
+        "canonical": "https://myloveverse.com/gifts/romantic-surprise-box-ideas",
+        "robots": "index, follow",
+        "ogTitle": "LoveVerse |Love Surprises, Relationship Advice & Proposal Ideas",
+        "ogDescription": "Create unforgettable romantic proposals, surprise pages, love letters, and discover curated date ideas, gifts, quotes, and travel destinations for couples.",
+        "ogImage": "https://myloveverse.com/og/loveverse-og.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "LoveVerse - Romantic Love Experiences & Proposal Ideas",
+        "h1s": [
+          "101 Romantic Surprise Box Ideas"
+        ],
+        "h2s": [
+          "LoveVerse Selection",
+          "The story of your gift, step by step",
+          "A thoughtful box is the first chapter of a lasting story.",
+          "What Is A Romantic Surprise Box?",
+          "Why Surprise Boxes Feel More Personal"
+        ],
+        "jsonldCount": 3,
+        "imageCount": 3,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 8,
+      "url": "https://myloveverse.com/messages/valentine-messages",
+      "path": "/messages/valentine-messages",
+      "htmlFile": "08__messages_valentine-messages.html",
+      "screenshotFile": "08__messages_valentine-messages.png",
+      "extractedMetadata": {
+        "title": "Valentine Messages | LoveVerse | LoveVerse",
+        "metaDescription": "Discover 500+ Valentine messages, romantic love texts and heartfelt wishes for your special someone on Valentine's Day.",
+        "canonical": "https://myloveverse.com/messages/valentine-messages",
+        "robots": "index, follow",
+        "ogTitle": "Valentine Messages | LoveVerse",
+        "ogDescription": "Discover 500+ Valentine messages, romantic love texts and heartfelt wishes for your special someone on Valentine's Day.",
+        "ogImage": "https://myloveverse.com/og/valentine-messages-og.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Valentine Messages | LoveVerse",
+        "h1s": [
+          "Valentine Messages"
+        ],
+        "h2s": [
+          "AI Summary",
+          "Related Categories",
+          "People Also Search For",
+          "Related Topics",
+          "Romantic Valentine Messages for Your Love"
+        ],
+        "jsonldCount": 18,
+        "imageCount": 3,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 9,
+      "url": "https://myloveverse.com/love-tools/toxic-relationship-test",
+      "path": "/love-tools/toxic-relationship-test",
+      "htmlFile": "09__love-tools_toxic-relationship-test.html",
+      "screenshotFile": "09__love-tools_toxic-relationship-test.png",
+      "extractedMetadata": {
+        "title": "Free Toxic Relationship Test | Is Your Relationship Healthy? | LoveVerse | LoveVerse",
+        "metaDescription": "Take LoveVerse's free Toxic Relationship Test to identify unhealthy relationship patterns, emotional manipulation, controlling behaviors, communication issues, and relationship red flags with instant personalized results.",
+        "canonical": "https://myloveverse.com/love-tools/toxic-relationship-test",
+        "robots": "index, follow",
+        "ogTitle": "Free Toxic Relationship Test | LoveVerse",
+        "ogDescription": "Take our free Toxic Relationship Test to discover unhealthy relationship patterns, emotional manipulation, communication issues, and personalized relationship insights.",
+        "ogImage": "https://myloveverse.com/og/toxic-relationship-test.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Free Toxic Relationship Test | LoveVerse",
+        "h1s": [
+          "Is Your RelationshipHealthy Or Toxic?"
+        ],
+        "h2s": [
+          "Toxic Relationship Test",
+          "What Is A Toxic Relationship?",
+          "Signs Of A Toxic Relationship",
+          "Healthy vs Toxic Relationships",
+          "Why People Stay In Toxic Relationships"
+        ],
+        "jsonldCount": 5,
+        "imageCount": 3,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 10,
+      "url": "https://myloveverse.com/proposal-ideas/museum-proposal",
+      "path": "/proposal-ideas/museum-proposal",
+      "htmlFile": "10__proposal-ideas_museum-proposal.html",
+      "screenshotFile": "10__proposal-ideas_museum-proposal.png",
+      "extractedMetadata": {
+        "title": "Museum Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse | LoveVerse",
+        "metaDescription": "Elegant museum-inspired proposal experience. Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.",
+        "canonical": "https://myloveverse.com/proposal-ideas/museum-proposal",
+        "robots": "index, follow",
+        "ogTitle": "Museum Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse",
+        "ogDescription": "Elegant museum-inspired proposal experience. Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.",
+        "ogImage": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1600&auto=format&fit=crop",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Museum Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse",
+        "h1s": [
+          "Museum Proposal Proposal Ideas"
+        ],
+        "h2s": [
+          "The story behind Museum Proposal",
+          "Everything you need to know",
+          "Who will love this proposal",
+          "What to consider before choosing this",
+          "How to plan a Museum Proposal"
+        ],
+        "jsonldCount": 13,
+        "imageCount": 27,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 11,
+      "url": "https://myloveverse.com/relationship-advice/emotional-intimacy",
+      "path": "/relationship-advice/emotional-intimacy",
+      "htmlFile": "11__relationship-advice_emotional-intimacy.html",
+      "screenshotFile": "11__relationship-advice_emotional-intimacy.png",
+      "extractedMetadata": {
+        "title": "Building Emotional Intimacy in Relationships (2026) | | LoveVerse",
+        "metaDescription": "Learn how to build emotional intimacy — vulnerability, emotional safety, and deep connection — with expert guidance.",
+        "canonical": "https://myloveverse.com/relationship-advice/emotional-intimacy",
+        "robots": "index, follow",
+        "ogTitle": "Building Emotional Intimacy in Relationships (2026) |",
+        "ogDescription": "Learn how to build emotional intimacy — vulnerability, emotional safety, and deep connection — with expert guidance.",
+        "ogImage": "https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?q=80&w=1800&auto=format&fit=crop",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Building Emotional Intimacy in Relationships (2026) |",
+        "h1s": [
+          "Feel deeply connected"
+        ],
+        "h2s": [
+          "What Is Emotional Intimacy?",
+          "Key Concepts",
+          "Guides",
+          "Quick Checklist",
+          "Do's & Don'ts"
+        ],
+        "jsonldCount": 3,
+        "imageCount": 7,
+        "missingAltImages": 1,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 12,
+      "url": "https://myloveverse.com/compare/paris-vs-santorini",
+      "path": "/compare/paris-vs-santorini",
+      "htmlFile": "12__compare_paris-vs-santorini.html",
+      "screenshotFile": "12__compare_paris-vs-santorini.png",
+      "extractedMetadata": {
+        "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse | LoveVerse",
+        "metaDescription": "Detailed Paris vs Santorini comparison for honeymoon 2026 — compare cost, romance, weather, luxury hotels, food scene, and choose the perfect romantic escape for your love story.",
+        "canonical": "https://myloveverse.com/compare/paris-vs-santorini",
+        "robots": "index, follow",
+        "ogTitle": "Paris vs Santorini: Best Honeymoon Destination Comparison 2026",
+        "ogDescription": "Compare Paris and Santorini honeymoons — cost, romance, weather, luxury hotels, food scene and choose the perfect romantic escape.",
+        "ogImage": "https://myloveverse.com/images/paris-vs-santorini-compare.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Paris vs Santorini: Best Honeymoon Destination Comparison",
+        "h1s": [
+          "Paris vs SantoriniCity Romance or Sunset Island Luxury?"
+        ],
+        "h2s": [
+          "Winner Cards",
+          "Meet The Destinations",
+          "Premium Comparison Scoreboard",
+          "Paris vs Santorini Comparison Table: Cost, Romance, Luxury & More",
+          "Honeymoon Budget Comparison"
+        ],
+        "jsonldCount": 7,
+        "imageCount": 9,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 13,
+      "url": "https://myloveverse.com/messages/appreciation-messages",
+      "path": "/messages/appreciation-messages",
+      "htmlFile": "13__messages_appreciation-messages.html",
+      "screenshotFile": "13__messages_appreciation-messages.png",
+      "extractedMetadata": {
+        "title": "Appreciation Messages | LoveVerse | LoveVerse",
+        "metaDescription": "Discover 500+ appreciation messages, gratitude love texts and heartfelt thank you notes for your partner.",
+        "canonical": "https://myloveverse.com/messages/appreciation-messages",
+        "robots": "index, follow",
+        "ogTitle": "Appreciation Messages | LoveVerse",
+        "ogDescription": "Discover 500+ appreciation messages, gratitude love texts and heartfelt thank you notes for your partner.",
+        "ogImage": "https://myloveverse.com/og/appreciation-messages-og.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Appreciation Messages | LoveVerse",
+        "h1s": [
+          "Appreciation Messages"
+        ],
+        "h2s": [
+          "AI Summary",
+          "Related Categories",
+          "People Also Search For",
+          "Related Topics",
+          "Heartfelt Appreciation Messages for Your Partner"
+        ],
+        "jsonldCount": 18,
+        "imageCount": 3,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 14,
+      "url": "https://myloveverse.com/proposal-ideas/hot-air-balloon-proposal",
+      "path": "/proposal-ideas/hot-air-balloon-proposal",
+      "htmlFile": "14__proposal-ideas_hot-air-balloon-proposal.html",
+      "screenshotFile": "14__proposal-ideas_hot-air-balloon-proposal.png",
+      "extractedMetadata": {
+        "title": "Hot Air Balloon Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse | LoveVerse",
+        "metaDescription": "Luxury sky-high proposal experience. Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.",
+        "canonical": "https://myloveverse.com/proposal-ideas/hot-air-balloon-proposal",
+        "robots": "index, follow",
+        "ogTitle": "Hot Air Balloon Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse",
+        "ogDescription": "Luxury sky-high proposal experience. Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.",
+        "ogImage": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600&auto=format&fit=crop",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Hot Air Balloon Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse",
+        "h1s": [
+          "Hot Air Balloon Proposal Proposal Ideas"
+        ],
+        "h2s": [
+          "The story behind Hot Air Balloon Proposal",
+          "Everything you need to know",
+          "Who will love this proposal",
+          "What to consider before choosing this",
+          "How to plan a Hot Air Balloon Proposal"
+        ],
+        "jsonldCount": 13,
+        "imageCount": 24,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 15,
+      "url": "https://myloveverse.com/love-tools/categories/compatibility-calculators",
+      "path": "/love-tools/categories/compatibility-calculators",
+      "htmlFile": "15__love-tools_categories_compatibility-calculators.html",
+      "screenshotFile": "15__love-tools_categories_compatibility-calculators.png",
+      "extractedMetadata": {
+        "title": "Free Compatibility Calculators | Relationship Tests | LoveVerse | LoveVerse",
+        "metaDescription": "Use free compatibility calculators including First Kiss Calculator, Zodiac Compatibility Calculator and Soulmate Calculator. Track romantic milestones, discover cosmic connections and love scores.",
+        "canonical": "https://myloveverse.com/love-tools/categories/compatibility-calculators",
+        "robots": "index, follow",
+        "ogTitle": "Compatibility Calculators - Free Love Calculator, Zodiac & First Kiss Calculator | LoveVerse",
+        "ogDescription": "Use free compatibility calculators including First Kiss Calculator, Zodiac Compatibility Calculator and Soulmate Calculator. Track romantic milestones and discover cosmic connections.",
+        "ogImage": "https://myloveverse.com/og/love-tools.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Compatibility Calculators - Free Love Calculator, Zodiac & Soulmate",
+        "h1s": [
+          "CompatibilityCalculators"
+        ],
+        "h2s": [
+          "Available Calculators",
+          "Zodiac Compatibility Calculator",
+          "Soulmate Calculator",
+          "Love Percentage Calculator",
+          "Love Calculator"
+        ],
+        "jsonldCount": 2,
+        "imageCount": 4,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 16,
+      "url": "https://myloveverse.com/attachment-style/avoidant",
+      "path": "/attachment-style/avoidant",
+      "htmlFile": "16__attachment-style_avoidant.html",
+      "screenshotFile": "16__attachment-style_avoidant.png",
+      "extractedMetadata": {
+        "title": "LoveVerse |Love Surprises, Relationship Advice & Proposal Ideas",
+        "metaDescription": "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",
+        "canonical": "https://myloveverse.com/attachment-style/avoidant",
+        "robots": "index, follow",
+        "ogTitle": "LoveVerse |Love Surprises, Relationship Advice & Proposal Ideas",
+        "ogDescription": "Create unforgettable romantic proposals, surprise pages, love letters, and discover curated date ideas, gifts, quotes, and travel destinations for couples.",
+        "ogImage": "https://myloveverse.com/og/loveverse-og.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "LoveVerse - Romantic Love Experiences & Proposal Ideas",
+        "h1s": [
+          "AvoidantAttachment Style"
+        ],
+        "h2s": [
+          "Common Signs",
+          "Common Triggers",
+          "Healing Strategies",
+          "Your Journey to Secure Attachment Starts Here"
+        ],
+        "jsonldCount": 2,
+        "imageCount": 3,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 17,
+      "url": "https://myloveverse.com/messages/marriage-wishes",
+      "path": "/messages/marriage-wishes",
+      "htmlFile": "17__messages_marriage-wishes.html",
+      "screenshotFile": "17__messages_marriage-wishes.png",
+      "extractedMetadata": {
+        "title": "Marriage Wishes | LoveVerse | LoveVerse",
+        "metaDescription": "Discover 500+ marriage wishes, couple blessings and romantic messages for newlyweds and married couples.",
+        "canonical": "https://myloveverse.com/messages/marriage-wishes",
+        "robots": "index, follow",
+        "ogTitle": "Marriage Wishes | LoveVerse",
+        "ogDescription": "Discover 500+ marriage wishes, couple blessings and romantic messages for newlyweds and married couples.",
+        "ogImage": "https://myloveverse.com/og/marriage-wishes-og.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Marriage Wishes | LoveVerse",
+        "h1s": [
+          "Marriage Wishes"
+        ],
+        "h2s": [
+          "AI Summary",
+          "Related Categories",
+          "People Also Search For",
+          "Related Topics",
+          "Beautiful Marriage Wishes for Happy Couples"
+        ],
+        "jsonldCount": 18,
+        "imageCount": 3,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 18,
+      "url": "https://myloveverse.com/travel/best-honeymoon-destinations",
+      "path": "/travel/best-honeymoon-destinations",
+      "htmlFile": "18__travel_best-honeymoon-destinations.html",
+      "screenshotFile": "18__travel_best-honeymoon-destinations.png",
+      "extractedMetadata": {
+        "title": "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse | LoveVerse",
+        "metaDescription": "Discover the world's most romantic honeymoon destinations for couples. Expert guide to Maldives, Paris, Bali, Santorini, Switzerland and more — with budget tips, season guides and comparison tools.",
+        "canonical": "https://myloveverse.com/travel/best-honeymoon-destinations",
+        "robots": "index, follow",
+        "ogTitle": "Best Honeymoon Destinations In The World 2026",
+        "ogDescription": "Discover the world's most romantic honeymoon destinations for couples — from Maldives to Paris, expert travel guides and comparison tools.",
+        "ogImage": "https://myloveverse.com/images/honeymoon-cover.jpg",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Best Honeymoon Destinations In The World 2026",
+        "h1s": [
+          "Best HoneymoonDestinations In The World"
+        ],
+        "h2s": [
+          "Premium Honeymoon Destinations",
+          "Top 12 Honeymoon Destinations",
+          "Featured Destinations",
+          "Honeymoon Destinations At A Glance",
+          "Quick Destination Strengths & Trade-Offs"
+        ],
+        "jsonldCount": 10,
+        "imageCount": 17,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 19,
+      "url": "https://myloveverse.com/proposal-ideas/library-proposal",
+      "path": "/proposal-ideas/library-proposal",
+      "htmlFile": "19__proposal-ideas_library-proposal.html",
+      "screenshotFile": "19__proposal-ideas_library-proposal.png",
+      "extractedMetadata": {
+        "title": "Library Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse | LoveVerse",
+        "metaDescription": "Elegant romantic proposal inside library. Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.",
+        "canonical": "https://myloveverse.com/proposal-ideas/library-proposal",
+        "robots": "index, follow",
+        "ogTitle": "Library Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse",
+        "ogDescription": "Elegant romantic proposal inside library. Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.",
+        "ogImage": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1600&auto=format&fit=crop",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Library Proposal Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse",
+        "h1s": [
+          "Library Proposal Proposal Ideas"
+        ],
+        "h2s": [
+          "The story behind Library Proposal",
+          "Everything you need to know",
+          "Who will love this proposal",
+          "What to consider before choosing this",
+          "How to plan a Library Proposal"
+        ],
+        "jsonldCount": 13,
+        "imageCount": 23,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    },
+    {
+      "index": 20,
+      "url": "https://myloveverse.com/proposal-ideas/proposal-during-concert",
+      "path": "/proposal-ideas/proposal-during-concert",
+      "htmlFile": "20__proposal-ideas_proposal-during-concert.html",
+      "screenshotFile": "20__proposal-ideas_proposal-during-concert.png",
+      "extractedMetadata": {
+        "title": "Proposal During Concert Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse | LoveVerse",
+        "metaDescription": "Surprise proposal during live concert. Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.",
+        "canonical": "https://myloveverse.com/proposal-ideas/proposal-during-concert",
+        "robots": "index, follow",
+        "ogTitle": "Proposal During Concert Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse",
+        "ogDescription": "Surprise proposal during live concert. Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.",
+        "ogImage": "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022179/resized_danny-howe-bn-D2bCvpik-unsplash_oxsnys.webp",
+        "twitterCard": "summary_large_image",
+        "twitterTitle": "Proposal During Concert Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse",
+        "h1s": [
+          "Proposal During Concert Proposal Ideas"
+        ],
+        "h2s": [
+          "The story behind Proposal During Concert",
+          "Everything you need to know",
+          "Who will love this proposal",
+          "What to consider before choosing this",
+          "How to plan a Proposal During Concert"
+        ],
+        "jsonldCount": 13,
+        "imageCount": 20,
+        "missingAltImages": 0,
+        "language": "en"
+      },
+      "issues": {
+        "missingTitle": false,
+        "missingDescription": false,
+        "missingCanonical": false,
+        "missingH1": false,
+        "multipleH1": false,
+        "missingOG": false,
+        "missingTwitter": false,
+        "missingJsonld": false
+      }
+    }
+  ]
+}

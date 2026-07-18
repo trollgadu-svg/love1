@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     tags: ["Mumbai", "Date Ideas", "Romantic Places Mumbai", "Couple Activities Mumbai"],
     images: [
       {
-        url: "https://images.unsplash.com/photo-1590650516494-0c7e4a4dd67e?q=80&w=1800&auto=format&fit=crop",
+        url: "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1800&auto=format&fit=crop",
         width: 1200,
         height: 630,
         alt: "Date Ideas In Mumbai",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "25 Best Date Ideas In Mumbai For Couples (2026)",
+    title: "25 Best Date Ideas In Mumbai (2026) | LoveVerse",
     description:
       "Explore romantic date ideas in Mumbai with beachside dining, Marine Drive walks, rooftop bars and luxury couple experiences.",
     images: [
@@ -95,7 +95,7 @@ const mumbaiData: LocationData = {
   heroText:
     "From Marine Drive sunsets and luxury rooftop dinners to hidden cafés and romantic staycations, discover the most unforgettable date ideas in Mumbai for couples.",
   heroImage:
-    "https://images.unsplash.com/photo-1590650516494-0c7e4a4dd67e?q=80&w=2000&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2000&auto=format&fit=crop",
   heroImageAlt: "Romantic Date Ideas In Mumbai",
   editorIntro:
     "Mumbai, the city of dreams, is also one of India's most romantic destinations. From the iconic Marine Drive sunset walk and candlelit dinners overlooking the Arabian Sea to cozy Bandra cafés and luxurious staycations, Mumbai offers couples an incredible variety of date experiences. Whether you're looking for glamorous nights out in BKC or peaceful morning walks at the Gateway of India, our curated guide features 25 unforgettable date ideas in Mumbai that will help you create beautiful memories with your special someone in Maximum City.",
@@ -104,13 +104,13 @@ const mumbaiData: LocationData = {
     {
       title: "Marine Drive Sunset Walk",
       description: "Stroll along the Queen's Necklace as the sun sets over the Arabian Sea. One of Mumbai's most iconic romantic experiences.",
-      image: "https://images.unsplash.com/photo-1563903530908-af12d6415a2b?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Bandra Seaface Date",
       description: "Enjoy a peaceful evening at Bandra Bandstand with the sea breeze and stunning skyline views. Perfect for quiet conversations.",
-      image: "https://images.unsplash.com/photo-1590650516494-0c7e4a4dd67e?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -122,13 +122,13 @@ const mumbaiData: LocationData = {
     {
       title: "Gateway Of India Evening",
       description: "Visit the iconic Gateway with your partner, enjoy horse carriage rides and ferry trips to Elephanta Caves.",
-      image: "https://images.unsplash.com/photo-1567157577861-959c1520e7c1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Yacht Dinner Experience",
       description: "Book a private yacht dinner cruise along Mumbai's coastline for a truly luxurious and romantic evening on the water.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -140,13 +140,13 @@ const mumbaiData: LocationData = {
     {
       title: "Art Gallery Date",
       description: "Explore contemporary art at Jehangir Art Gallery or Kala Ghoda, followed by coffee at a nearby café.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Couple Spa Day",
       description: "Indulge in a luxury couple spa treatment at one of Mumbai's finest wellness retreats for ultimate relaxation.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -173,7 +173,7 @@ const mumbaiData: LocationData = {
     {
       title: "Luxury Spa Day at The Oberoi",
       description: "Experience world-class couple spa treatments with ocean views, private steam rooms, and personalized wellness therapies.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
     {
@@ -194,13 +194,13 @@ const mumbaiData: LocationData = {
     {
       title: "Crawford Market Browsing",
       description: "Explore the vibrant Crawford Market hand-in-hand, discovering fresh flowers, fruits, and unique finds.",
-      image: "https://images.unsplash.com/photo-1517451330947-7809deb78f7e?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
     {
       title: "Kamala Nehru Park Picnic",
       description: "Pack a simple picnic and enjoy a relaxing afternoon at Kamala Nehru Park with views of the Hanging Gardens.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
   ],
@@ -209,7 +209,7 @@ const mumbaiData: LocationData = {
     {
       title: "Sunrise Walk At Marine Drive",
       description: "Start your day with a peaceful sunrise walk along the Queen's Necklace.",
-      image: "https://images.unsplash.com/photo-1563903530908-af12d6415a2b?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=1800&auto=format&fit=crop",
       category: "time",
     },
     {

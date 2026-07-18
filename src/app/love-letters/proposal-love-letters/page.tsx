@@ -99,8 +99,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "75+ Proposal Love Letters & Romantic Proposal Messages",
+    title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
 
     description:
       "Find romantic proposal love letters, proposal messages, and heartfelt examples to create the perfect proposal.",

@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "25 Romantic Date Ideas In Santorini For Couples (2026)",
+    title: "25 Romantic Date Ideas In Santorini (2026) | LoveVerse",
     description:
       "Whitewashed villages, cliffside sunsets and luxury suites create the perfect romantic escape in Santorini.",
     images: [
@@ -109,7 +109,7 @@ const santoriniData: LocationData = {
     {
       title: "Private Catamaran Cruise",
       description: "Sail around the Santorini caldera on a private catamaran, visiting hot springs and volcanic islands.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -145,7 +145,7 @@ const santoriniData: LocationData = {
     {
       title: "Volcano Tour",
       description: "Take a boat tour to Nea Kameni volcano and hike to the crater together for a unique adventure.",
-      image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -166,7 +166,7 @@ const santoriniData: LocationData = {
     {
       title: "Private Catamaran at Sunset",
       description: "Luxury catamaran charter with private chef, open bar, and front-row seats to the famous caldera sunset.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
     {

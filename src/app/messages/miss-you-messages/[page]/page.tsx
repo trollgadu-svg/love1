@@ -1,5 +1,6 @@
 // src/app/messages/miss-you-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { miss_you_messages } from "../miss-you-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/miss-you-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Miss You Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more miss you messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"distance","context":"Miss You messages related to distance"},{"entity":"longing","context":"Miss You messages related to longing"},{"entity":"love","context":"Miss You messages related to love"},{"entity":"relationship","context":"Miss You messages related to relationship"},{"entity":"separation","context":"Miss You messages related to separation"},{"entity":"connection","context":"Miss You messages related to connection"},{"entity":"reunion","context":"Miss You messages related to reunion"},{"entity":"commitment","context":"Miss You messages related to commitment"},{"entity":"trust","context":"Miss You messages related to trust"},{"entity":"patience","context":"Miss You messages related to patience"},{"entity":"communication","context":"Miss You messages related to communication"}];
   const keywordCluster = ["miss you messages","i miss you texts","missing you quotes","long distance messages","missing you texts for him","missing you texts for her","i miss you notes","distance love messages","long distance relationship texts","miss you paragraphs","missing you love messages","can't wait to see you messages","distance makes the heart grow fonder","miss you captions","missing you status","i miss you more messages","longing texts","distance love quotes","missing someone special","miss you messages for boyfriend","miss you messages for girlfriend","miss you messages for husband","miss you messages for wife","emotional miss you texts","heartfelt missing you messages","love across distance","thinking of you miss you","separation messages","far apart but close at heart","LoveVerse miss you messages","counting days messages","reunion messages","wish you were here texts"];
   const basePath = "/messages/miss-you-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

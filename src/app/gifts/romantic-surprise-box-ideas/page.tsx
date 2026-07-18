@@ -12,7 +12,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts/romantic-surprise-box-ideas",
   },
-};
+
+    openGraph: {
+      title: "Memory Box",
+      description: "Discover romantic surprise box ideas for girlfriends, boyfriends, wives, husbands, and long-distance relationships. Explore DIY gift boxes, luxury surprise boxes, memory boxes, anniversary packages, and personalized romantic gifts.",
+      url: "https://myloveverse.com/gifts/romantic-surprise-box-ideas",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Memory Box",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "101 Romantic Surprise Boxes (2026) | DIY Ideas | LoveVerse",
+      description: "Discover romantic surprise box ideas for girlfriends, boyfriends, wives, husbands, and long-distance relationships. Explore DIY gift boxes, luxury surprise boxes, memory boxes, anniversary packages, and personalized romantic gifts.",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 const recipients = ['Girlfriend', 'Boyfriend', 'Wife', 'Husband', 'Partner', 'Long Distance Partner'];
 const themes = ['Memories', 'Luxury', 'Travel', 'Food', 'Self Care', 'Adventure'];

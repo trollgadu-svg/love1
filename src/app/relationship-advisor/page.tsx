@@ -9,14 +9,31 @@ export const metadata: Metadata = {
   title: optimizedTitle || "LoveVerse Relationship Advisor | Personalized Couples Guidance | Personalized Couples Guidance | Expert Personalized Guidance | LoveVerse",
   description:
     "Get personalized relationship advice powered by LoveVerse's expert relationship library. Describe your situation and receive guidance based on real articles from relationship experts.",
-  openGraph: {
-    title: 'LoveVerse Relationship Advisor',
-    description:
-      'Personalized relationship guidance based on LoveVerse expert articles. Free, private, and available 24/7.',
-    type: 'website',
-  },
+  
+    openGraph: {
+      title: "LoveVerse Relationship Advisor | Personalized Couples Guidance | Personalized Couples Guidance | Expert Personalized Guidance | LoveVerse",
+      description: "Get personalized relationship advice powered by LoveVerse",
+      url: "https://myloveverse.com/relationship-advisor",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/loveverse-og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "LoveVerse Relationship Advisor | Personalized Couples Guidance | Personalized Couples Guidance | Expert Personalized Guidance | LoveVerse",
+        },
+      ],
+    },
   alternates: { canonical: pageUrl,
   },
+
+    twitter: {
+      card: "summary_large_image",
+      title: "LoveVerse Relationship Advisor | Personalized Couples Guidance | Personalized Couples Guidance | Expert Personalized Guidance | LoveVerse",
+      description: "Get personalized relationship advice powered by LoveVerse",
+      images: ["/og/loveverse-og.jpg"],
+    },
 };
 
 const jsonLd = {

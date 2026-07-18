@@ -87,7 +87,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Love Language Quiz (Free) | LoveVerse",
+    title: "Love Language Quiz (Free) - Discover Your 5 Love Languages | LoveVerse",
 
     description:
       "Discover your primary love language in just 3–5 minutes with our free Love Language Quiz.",
@@ -96,27 +96,12 @@ export const metadata: Metadata = {
 
     creator: "@LoveVerse",
   },
-
-  icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
-  },
-
-  verification: {
-    google: process.env.GOOGLE_SITE_VERIFICATION,
-  },
-
-  other: {
-    "theme-color": "#ec4899",
-    "color-scheme": "dark light",
-  },
 };
 
-export default function LoveLanguageQuizLayout({
+export default function Layout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-  return children;
+}) {
+  return <>{children}</>;
 }

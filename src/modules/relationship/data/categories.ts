@@ -131,7 +131,7 @@ export const categories: Category[] = [
     parentCategory: "Relationship Advice",
     featured: true,
     heroImage:
-      "https://images.unsplash.com/photo-1502035618526-6dba94e7a168?q=80&w=1800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Long Distance Relationship Advice (2026)",
     metaDescription:
       "Make long distance work with expert strategies for communication, trust, intimacy and staying connected across the miles.",
@@ -200,7 +200,7 @@ export const categories: Category[] = [
     articleCount: 0,
     parentCategory: "Relationship Advice",
     heroImage:
-      "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "First Relationship Advice for Beginners (2026)",
     metaDescription:
       "Navigating your first relationship — expert, judgement-free advice on communication, boundaries, milestones and more.",
@@ -218,7 +218,7 @@ export const categories: Category[] = [
     parentCategory: "Relationship Advice",
     featured: true,
     heroImage:
-      "https://images.unsplash.com/photo-1490480340262-2d7a3a9fc9ab?q=80&w=1800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Attachment Styles in Relationships Explained (2026)",
     metaDescription:
       "Understand attachment styles — secure, anxious, avoidant and fearful — and learn how to build a more secure way of loving.",
@@ -235,7 +235,7 @@ export const categories: Category[] = [
     articleCount: 0,
     parentCategory: "Relationship Advice",
     heroImage:
-      "https://images.unsplash.com/photo-1454894144555-b2e6c0c5d3a6?q=80&w=1800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Setting Healthy Boundaries in Relationships (2026)",
     metaDescription:
       "Learn how to set healthy boundaries in relationships — what to say, how to hold them, and why they deepen love.",

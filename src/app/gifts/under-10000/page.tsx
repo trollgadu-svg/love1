@@ -13,7 +13,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/gifts/under-10000",
   },
-};
+
+    openGraph: {
+      title: "Luxury Swiss Watch",
+      description: "Discover ultimate luxury romantic gifts under ₹10,000 ($120) featuring fine jewelry, exclusive watches, bespoke experiences, and heirloom-quality pieces for couples.",
+      url: "https://myloveverse.com/gifts/under-10000",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/gifts.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Luxury Swiss Watch",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+      description: "Discover ultimate luxury romantic gifts under ₹10,000 ($120) featuring fine jewelry, exclusive watches, bespoke experiences, and heirloom-quality pieces for couples.",
+      images: ["/og/gifts.jpg"],
+    },
+  };
 
 const topFeaturedGifts = [
   { title: 'Luxury Swiss Watch', budget: 9800, emotion: '10/10', personalization: 'High', description: 'Investment-grade timepiece from prestigious Swiss brands. Heirloom quality.' },

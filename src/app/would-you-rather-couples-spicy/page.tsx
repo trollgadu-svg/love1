@@ -35,7 +35,7 @@ export const metadata: Metadata = createSEOMetadata({
     "exciting couple games",
   ],
   ogImage: "/og/would-you-rather-spicy.jpg",
-});
+  });
 
 export default function SpicyPage() {
   return (

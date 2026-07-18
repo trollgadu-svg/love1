@@ -1,5 +1,6 @@
 // src/app/messages/emotional-love-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { emotional_love_messages } from "../emotional-love-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/emotional-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Emotional Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more emotional messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"emotion","context":"Emotional messages related to emotion"},{"entity":"heart","context":"Emotional messages related to heart"},{"entity":"soul","context":"Emotional messages related to soul"},{"entity":"love","context":"Emotional messages related to love"},{"entity":"vulnerability","context":"Emotional messages related to vulnerability"},{"entity":"tears","context":"Emotional messages related to tears"},{"entity":"connection","context":"Emotional messages related to connection"},{"entity":"intimacy","context":"Emotional messages related to intimacy"},{"entity":"trust","context":"Emotional messages related to trust"},{"entity":"feelings","context":"Emotional messages related to feelings"},{"entity":"relationship","context":"Emotional messages related to relationship"}];
   const keywordCluster = ["emotional love messages","heartfelt love texts","soul stirring messages","emotional romantic texts","deep feelings messages","touching love messages","heart touching texts","emotional love notes","crying love messages","LoveVerse emotional love"];
   const basePath = "/messages/emotional-love-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

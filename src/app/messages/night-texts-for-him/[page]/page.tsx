@@ -1,5 +1,6 @@
 // src/app/messages/night-texts-for-him/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { night_texts_for_him } from "../night-texts-for-himMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/night-texts-for-him";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Night Texts for Him Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more night texts for him messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"night","context":"Night Texts for Him messages related to night"},{"entity":"dreams","context":"Night Texts for Him messages related to dreams"},{"entity":"love","context":"Night Texts for Him messages related to love"},{"entity":"romance","context":"Night Texts for Him messages related to romance"},{"entity":"peace","context":"Night Texts for Him messages related to peace"},{"entity":"caring","context":"Night Texts for Him messages related to caring"},{"entity":"relationship","context":"Night Texts for Him messages related to relationship"},{"entity":"affection","context":"Night Texts for Him messages related to affection"},{"entity":"appreciation","context":"Night Texts for Him messages related to appreciation"},{"entity":"devotion","context":"Night Texts for Him messages related to devotion"},{"entity":"happiness","context":"Night Texts for Him messages related to happiness"}];
   const keywordCluster = ["night texts for him","good night messages for him","romantic night texts for boyfriend","bedtime texts for him","night wishes for him","sweet good night for him","night love notes for him","good night boyfriend texts","night SMS for him","LoveVerse night for him","sweet dreams texts for him","night paragraphs for him"];
   const basePath = "/messages/night-texts-for-him";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Night Texts for Him", description: "Discover 500+ night texts for him, sweet good night messages and romantic bedtime wishes for the man you love.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

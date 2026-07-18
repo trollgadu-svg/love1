@@ -1,5 +1,6 @@
 // src/app/messages/flirty-text-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { flirty_text_messages } from "../flirty-text-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/flirty-text-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Flirty Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more flirty messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"flirt","context":"Flirty messages related to flirt"},{"entity":"playful","context":"Flirty messages related to playful"},{"entity":"chemistry","context":"Flirty messages related to chemistry"},{"entity":"romance","context":"Flirty messages related to romance"},{"entity":"teasing","context":"Flirty messages related to teasing"},{"entity":"desire","context":"Flirty messages related to desire"},{"entity":"attraction","context":"Flirty messages related to attraction"},{"entity":"fun","context":"Flirty messages related to fun"},{"entity":"passion","context":"Flirty messages related to passion"},{"entity":"excitement","context":"Flirty messages related to excitement"},{"entity":"love","context":"Flirty messages related to love"}];
   const keywordCluster = ["flirty text messages","flirty texts","playful texts","teasing messages","sexy texts","flirty messages for him","flirty messages for her","cute flirty texts","romantic flirty messages","spicy texts","flirty SMS","flirty quotes","flirty pick up lines","flirty texts to boyfriend","flirty texts to girlfriend","flirty good morning texts","flirty good night texts","sexy flirty texts","playful love messages","teasing love texts","LoveVerse flirty texts","flirty captions","flirty WhatsApp messages","sweet flirty texts","bold flirty messages"];
   const basePath = "/messages/flirty-text-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Flirty Text Messages", description: "Discover 500+ flirty text messages, playful teasing texts and romantic flirtatious notes to spark chemistry and keep things exciting.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

@@ -26,7 +26,7 @@ export const metadata: Metadata = createSEOMetadata({
   path: "would-you-rather-couples-funny",
   keywords: ["funny would you rather questions for couples", "hilarious couple questions", "funny couples game", "silly questions for couples", "laugh together couples game", "funny date night questions", "couples humor questions", "would you rather funny edition"],
   ogImage: "/og/would-you-rather-funny.jpg",
-});
+  });
 
 export default function WouldYouRatherFunnyPage() {
   return (

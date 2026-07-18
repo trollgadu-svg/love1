@@ -106,7 +106,7 @@ const destinations = [
     score: "9.4/10",
     budget: "₹1,20,000 - ₹12,00,000+",
     image:
-      "https://images.unsplash.com/photo-1526481280698-7f0f4b2a9b3b?q=80&w=1200",
+      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200",
     alt: "Udaipur proposal destination for couples",
     href: "/travel/proposal-destinations/udaipur-proposal-guide",
   },
@@ -124,7 +124,7 @@ const destinations = [
     score: "9.7/10",
     budget: "$3,000 - $14,000+",
     image:
-      "https://images.unsplash.com/photo-1505765051522-145ef5465d9f?q=80&w=1200",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200",
     alt: "Venice proposal destination for couples",
     href: "/travel/proposal-destinations/venice-proposal-guide",
   },

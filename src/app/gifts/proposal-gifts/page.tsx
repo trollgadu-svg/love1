@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: "https://myloveverse.com/gifts/proposal-gifts",
+        url: "/og/gifts.jpg",
         width: 1200,
         height: 630,
         alt: 'LoveVerse Proposal Gift Collection',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Will You Marry Me? — The Ultimate Proposal Gift Collection | LoveVerse',
+    title: "Will You Marry Me? | Ultimate Proposal Gift Collection | LoveVerse",
     description:
       'Curated for extraordinary love stories. Discover luxury proposal gifts and unforgettable engagement moments.',
     images: ['https://myloveverse.com/images/proposal-gifts-cover.jpg'],

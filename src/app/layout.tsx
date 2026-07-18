@@ -12,6 +12,11 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/landing/Footer";
 
 /* PREMIUM FONTS */
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#8B1538",
+};
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -40,12 +45,17 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
   title: {
-    default: "LoveVerse |Love Surprises, Relationship Advice & Proposal Ideas",
+    default: "LoveVerse | Love Surprises, Relationship Advice & Proposal Ideas",
     template: "%s | LoveVerse",
   },
   description:
     "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",
   applicationName: "LoveVerse",
+   robots: {
+    index: true,
+    follow: true,
+  },
+  category: "Relationships",
   creator: "LoveVerse",
   publisher: "LoveVerse",
   authors: [
@@ -99,7 +109,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "LoveVerse",
-    title: "LoveVerse |Love Surprises, Relationship Advice & Proposal Ideas",
+    title: "LoveVerse | Love Surprises, Relationship Advice & Proposal Ideas",
     description:
       "Create unforgettable romantic proposals, surprise pages, love letters, and discover curated date ideas, gifts, quotes, and travel destinations for couples.",
     images: [
@@ -114,160 +124,26 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "LoveVerse - Romantic Love Experiences & Proposal Ideas",
+    title: "LoveVerse",
     description:
       "Create unforgettable romantic proposals, surprise pages, love letters, and discover curated date ideas, gifts, quotes, and travel destinations for couples.",
     images: ["/og/loveverse-og.jpg"],
   },
-
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-
-verification: {
-  google: "G-EHG2B1TK40",
-},
-
-  manifest: "/site.webmanifest",
-
-  // alternates.canonical removed - each page must self-canonicalize
-  // Pages that don't specify alternates.canonical will use metadataBase
-};
-
-export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ff4d8d" },
-    { media: "(prefers-color-scheme: dark)", color: "#ff4d8d" },
-  ],
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
-
+}) {
   return (
-
-    <html
-      lang="en"
-      suppressHydrationWarning
-      data-scroll-behavior="smooth"
-    >
-
-      <head>
-        {/* SCHEMA.ORG STRUCTURED DATA */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "LoveVerse",
-              url: "https://myloveverse.com",
-              logo: "https://myloveverse.com/LoveVerse.png",
-              description: "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",
-              foundingDate: "2026",
-              brand: {
-                "@type": "Brand",
-                name: "LoveVerse",
-                sameAs: [
-                  "https://instagram.com/myloveverseofficial",
-                ],
-              },
-              email: "loveverse.support@gmail.com",
-              contactPoint: {
-                "@type": "ContactPoint",
-                contactType: "customer service",
-                availableLanguage: ["English","Telugu","Hindi"],
-              },
-              sameAs: [
-                "https://instagram.com/myloveverseofficial",
-              ],
-            }),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebSite",
-              name: "LoveVerse",
-              url: "https://myloveverse.com",
-              potentialAction: {
-                "@type": "SearchAction",
-                target: "https://myloveverse.com/search?q={search_term_string}",
-                "query-input": "required name=search_term_string",
-              },
-            }),
-          }}
-        />
-
-        {/* GOOGLE TAG (gtag.js) */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-EHG2B1TK40"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-EHG2B1TK40');
-            `,
-          }}
-        />
-      </head>
-
-      {/* HERE */}
-      <body
-        className={`
-          ${poppins.variable}
-          ${playfair.variable}
-        `}
-      >
-        <Navbar/>
-        {/* PREMIUM LOVE BACKGROUND */}
-        <div className="love-bg" />
-
-        {/* TOASTER */}
-        <Toaster
-          position="top-right"
-          toastOptions={{
-            style: {
-              borderRadius: "18px",
-              background:
-                "rgba(255,255,255,0.88)",
-
-              backdropFilter:
-                "blur(18px)",
-
-              color: "#111827",
-
-              border:
-                "1px solid rgba(255,105,180,0.12)",
-
-              boxShadow:
-                "0 10px 40px rgba(255,105,180,0.12)",
-            },
-          }}
-        />
-
-        {children}
-
-<Footer/>
+    <html lang="en" className={`${poppins.variable} ${playfair.variable}`}>
+      <body className="font-sans antialiased">
+        <Navbar />
+        <main>{children}</main>
+        <Footer />
+        <Toaster position="top-center" />
       </body>
-
     </html>
   );
 }

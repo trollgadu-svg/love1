@@ -1,0 +1,292 @@
+[
+  {
+    "file": "authors/loveverse-editorial-team/page.tsx",
+    "route": "/authors/loveverse-editorial-team",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "dashboard/page.tsx",
+    "route": "/dashboard",
+    "issues": [
+      "NO_METADATA_EXPORT",
+      "MISSING_OPENGRAPH",
+      "MISSING_TWITTER"
+    ]
+  },
+  {
+    "file": "date-ideas/bali/page.tsx",
+    "route": "/date-ideas/bali",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "date-ideas/bangalore/page.tsx",
+    "route": "/date-ideas/bangalore",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "date-ideas/delhi/page.tsx",
+    "route": "/date-ideas/delhi",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "date-ideas/goa/page.tsx",
+    "route": "/date-ideas/goa",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "date-ideas/hyderabad/page.tsx",
+    "route": "/date-ideas/hyderabad",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "date-ideas/mumbai/page.tsx",
+    "route": "/date-ideas/mumbai",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "date-ideas/paris/page.tsx",
+    "route": "/date-ideas/paris",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "date-ideas/santorini/page.tsx",
+    "route": "/date-ideas/santorini",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "gifts/anniversary-gifts/page.tsx",
+    "route": "/gifts/anniversary-gifts",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "gifts/experience-gifts-for-couples/page.tsx",
+    "route": "/gifts/experience-gifts-for-couples",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "gifts/personalized-romantic-gifts/page.tsx",
+    "route": "/gifts/personalized-romantic-gifts",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "gifts/proposal-gifts/page.tsx",
+    "route": "/gifts/proposal-gifts",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "gifts/valentines-day-gifts/page.tsx",
+    "route": "/gifts/valentines-day-gifts",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "login/page.tsx",
+    "route": "/login",
+    "issues": [
+      "NO_METADATA_EXPORT",
+      "MISSING_OPENGRAPH",
+      "MISSING_TWITTER"
+    ]
+  },
+  {
+    "file": "love-stories/college-love-stories/page.tsx",
+    "route": "/love-stories/college-love-stories",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "love-stories/emotional-love-stories/page.tsx",
+    "route": "/love-stories/emotional-love-stories",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "love-stories/heartbreak-stories/page.tsx",
+    "route": "/love-stories/heartbreak-stories",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "love-stories/layout.tsx",
+    "route": "/love-stories",
+    "issues": [
+      "NO_METADATA_EXPORT",
+      "MISSING_OPENGRAPH",
+      "MISSING_TWITTER"
+    ]
+  },
+  {
+    "file": "love-stories/long-distance-love-stories/page.tsx",
+    "route": "/love-stories/long-distance-love-stories",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "love-stories/page.tsx",
+    "route": "/love-stories",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "love-stories/proposal-stories/page.tsx",
+    "route": "/love-stories/proposal-stories",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "love-stories/real-love-stories/page.tsx",
+    "route": "/love-stories/real-love-stories",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "love-stories/romantic-love-stories/page.tsx",
+    "route": "/love-stories/romantic-love-stories",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "love-stories/soulmate-stories/page.tsx",
+    "route": "/love-stories/soulmate-stories",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "my-proposals/page.tsx",
+    "route": "/my-proposals",
+    "issues": [
+      "NO_METADATA_EXPORT",
+      "MISSING_OPENGRAPH",
+      "MISSING_TWITTER"
+    ]
+  },
+  {
+    "file": "page.tsx",
+    "route": "/page.tsx",
+    "issues": [
+      "NO_METADATA_EXPORT",
+      "MISSING_OPENGRAPH",
+      "MISSING_TWITTER"
+    ]
+  },
+  {
+    "file": "proposal-ideas/adventure-proposals/page.tsx",
+    "route": "/proposal-ideas/adventure-proposals",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "MISSING_OG_IMAGE_ALT",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "proposal-ideas/beach-proposals/page.tsx",
+    "route": "/proposal-ideas/beach-proposals",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "MISSING_OG_IMAGE_ALT",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "proposal-ideas/destination-proposals/page.tsx",
+    "route": "/proposal-ideas/destination-proposals",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "MISSING_OG_IMAGE_ALT",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "proposal-ideas/romantic-proposals/page.tsx",
+    "route": "/proposal-ideas/romantic-proposals",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "MISSING_OG_IMAGE_ALT",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "proposal-ideas/surprise-proposals/page.tsx",
+    "route": "/proposal-ideas/surprise-proposals",
+    "issues": [
+      "MISSING_OG_IMAGE_URL",
+      "MISSING_OG_IMAGE_ALT",
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "register/page.tsx",
+    "route": "/register",
+    "issues": [
+      "NO_METADATA_EXPORT",
+      "MISSING_OPENGRAPH",
+      "MISSING_TWITTER"
+    ]
+  },
+  {
+    "file": "travel/honeymoon-destinations/page.tsx",
+    "route": "/travel/honeymoon-destinations",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "travel/proposal-destinations/page.tsx",
+    "route": "/travel/proposal-destinations",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  },
+  {
+    "file": "travel/romantic-destinations/page.tsx",
+    "route": "/travel/romantic-destinations",
+    "issues": [
+      "TWITTER_IMAGES_MISMATCH_OG"
+    ]
+  }
+]

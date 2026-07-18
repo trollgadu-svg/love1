@@ -12,7 +12,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/contact",
   },
-};
+
+    openGraph: {
+      title: "100% Privacy Guaranteed",
+      description: "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
+      url: "https://myloveverse.com/contact",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/contact-og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "100% Privacy Guaranteed",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Contact LoveVerse | Customer Support & Romantic Surprise Assistance",
+      description: "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
+      images: ["/og/contact-og.jpg"],
+    },
+  };
 
 const contactInfo = [
   {

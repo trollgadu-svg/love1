@@ -1,5 +1,6 @@
 // src/app/messages/long-distance-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { long_distance_messages } from "../long-distance-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/long-distance-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Long Distance Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more long distance messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -49,7 +50,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"distance","context":"Long Distance messages related to distance"},{"entity":"LDR","context":"Long Distance messages related to LDR"},{"entity":"love","context":"Long Distance messages related to love"},{"entity":"separation","context":"Long Distance messages related to separation"},{"entity":"connection","context":"Long Distance messages related to connection"},{"entity":"commitment","context":"Long Distance messages related to commitment"},{"entity":"trust","context":"Long Distance messages related to trust"},{"entity":"patience","context":"Long Distance messages related to patience"},{"entity":"reunion","context":"Long Distance messages related to reunion"},{"entity":"communication","context":"Long Distance messages related to communication"},{"entity":"hope","context":"Long Distance messages related to hope"}];
   const keywordCluster = ["long distance messages","distance love texts","long distance relationship texts","LDR messages","long distance love notes","distance makes the heart grow fonder","long distance quotes","long distance texts for him","long distance texts for her","long distance relationship quotes","LDR love texts","distance relationship messages","long distance captions","long distance SMS","LoveVerse long distance","miles apart texts","distance love quotes","long distance paragraphs","long distance wishes","long distance prayers","long distance encouragement","long distance strength texts","long distance hope texts","long distance patience texts","long distance trust texts","long distance commitment texts","long distance future texts","long distance reunion texts","long distance countdown texts","long distance missing you texts","long distance good morning texts","long distance good night texts","long distance video call texts","long distance surprise texts","long distance love letters"];
   const basePath = "/messages/long-distance-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Long Distance Messages", description: "Discover 500+ long distance messages, distance love texts and heartfelt notes for couples separated by miles.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

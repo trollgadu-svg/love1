@@ -1,5 +1,6 @@
 // src/app/messages/wedding-anniversary-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { wedding_anniversary_messages } from "../wedding-anniversary-messagesMessages";
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/wedding-anniversary-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Wedding Anniversary Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more wedding anniversary messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -45,7 +46,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"marriage","context":"Wedding Anniversary messages related to marriage"},{"entity":"anniversary","context":"Wedding Anniversary messages related to anniversary"},{"entity":"celebration","context":"Wedding Anniversary messages related to celebration"},{"entity":"love","context":"Wedding Anniversary messages related to love"},{"entity":"commitment","context":"Wedding Anniversary messages related to commitment"},{"entity":"couple","context":"Wedding Anniversary messages related to couple"},{"entity":"wedding","context":"Wedding Anniversary messages related to wedding"},{"entity":"memories","context":"Wedding Anniversary messages related to memories"},{"entity":"milestones","context":"Wedding Anniversary messages related to milestones"},{"entity":"togetherness","context":"Wedding Anniversary messages related to togetherness"},{"entity":"joy","context":"Wedding Anniversary messages related to joy"}];
   const keywordCluster = ["wedding anniversary messages","marriage anniversary wishes","anniversary texts for couples","wedding anniversary quotes","marriage celebration texts","anniversary wishes for husband","anniversary wishes for wife","wedding anniversary captions","marriage anniversary SMS","LoveVerse wedding anniversary"];
   const basePath = "/messages/wedding-anniversary-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Wedding Anniversary Messages", description: "Discover 500+ wedding anniversary messages, marriage celebration texts and heartfelt wishes for married couples.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />

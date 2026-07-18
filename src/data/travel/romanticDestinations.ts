@@ -360,7 +360,7 @@ few destinations can rival the magic of Paris.
     "https://images.unsplash.com/photo-1469796466635-455ede028aca?q=80&w=1600",
     "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600",
     "https://images.unsplash.com/photo-1527631746610-bca00a040d60?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600",
+    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600",
     "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600"
   ],
 
@@ -995,10 +995,10 @@ Venice continues to be one of the finest destinations on Earth.
     "Explore Kyoto's intimate temple gardens, traditional ryokans and cherry blossom romance for couples traveling to Japan.",
 
   gallery: [
-    "https://images.unsplash.com/photo-1526481280698-7f0f4b2a9b3b?q=80&w=1600",
+    "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600",
     "https://images.unsplash.com/photo-1515734674582-29010bb37906?q=80&w=1600",
     "https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765064962-51778b7bb36f?q=80&w=1600",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
     "https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?q=80&w=1600"
   ],
 
@@ -1233,8 +1233,8 @@ Kyoto offers a romance that lingers long after the journey ends.
 
   gallery: [
     "https://images.unsplash.com/photo-1508780709619-79562169bc64?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600",
-    "https://images.unsplash.com/photo-1464934282818-1298d62b77a5?q=80&w=1600",
+    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600",
+    "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1600",
     "https://images.unsplash.com/photo-1499346030926-9a72daac6c63?q=80&w=1600"
   ],
 
@@ -1432,7 +1432,7 @@ and memories that last long after the journey ends.
   country: "Mauritius",
 
   image:
-    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg",
+    "https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?q=80&w=1200&auto=format&fit=crop",
 
   excerpt:
     "Discover turquoise lagoons, white-sand beaches and luxury resorts for an unforgettable romantic island escape.",
@@ -1455,7 +1455,7 @@ and memories that last long after the journey ends.
 
   gallery: [
     "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
-    "https://images.unsplash.com/photo-1506773090268-1c7ff8965c25?q=80&w=1600",
+    "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=1600",
     "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1600",
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600"
   ],
@@ -1682,7 +1682,7 @@ Mauritius is a destination that feels deeply romantic.
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
     "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
     "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600"
+    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600"
   ],
 
   highlights: [
@@ -2015,8 +2015,8 @@ few places can rival the timeless magic of Udaipur.
     "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600",
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
     "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600"
+    "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600",
+    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600"
   ],
 
   highlights: [
@@ -3909,8 +3909,8 @@ The Maldives feels like paradise itself.
     "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600",
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600",
     "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600",
-    "https://images.unsplash.com/photo-1505765050516-f72dcac9c60f?q=80&w=1600"
+    "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600",
+    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1600"
   ],
 
   highlights: [
@@ -5022,7 +5022,7 @@ It is one of India's greatest love stories.
     "https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=1600",
     "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600",
     "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600",
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600"
+    "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600"
   ],
 
   highlights: [

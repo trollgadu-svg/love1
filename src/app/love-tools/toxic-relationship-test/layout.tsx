@@ -100,8 +100,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title:
-      "Free Toxic Relationship Test | LoveVerse",
+    title: "Free Toxic Relationship Test | Is Your Relationship Healthy? | LoveVerse",
 
     description:
       "Take our free Toxic Relationship Test and receive instant personalized insights into your relationship health and warning signs.",
@@ -110,7 +109,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ToxicRelationshipTestLayout({
+export default function Layout({
   children,
 }: {
   children: React.ReactNode;

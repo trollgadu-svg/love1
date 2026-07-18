@@ -10,4 +10,26 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/company",
   },
-};
+
+    openGraph: {
+      title: "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+      description: "Learn about LoveVerse - the premium platform for romantic experiences, proposal ideas, and love-related content.",
+      url: "https://myloveverse.com/company",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/loveverse-og.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+      description: "Learn about LoveVerse - the premium platform for romantic experiences, proposal ideas, and love-related content.",
+      images: ["/og/loveverse-og.jpg"],
+    },
+  };

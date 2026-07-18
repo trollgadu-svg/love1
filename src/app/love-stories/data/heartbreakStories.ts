@@ -459,7 +459,7 @@ It collapsed because life became stronger than our ability to hold everything to
   title: "The Goodbye We Never Wanted",
 
   image:
-    "https://images.unsplash.com/photo-1516589091380-5d6017b3c1f8?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop",
 
   content: `
  
@@ -928,7 +928,7 @@ And slowly, the version of us we once loved began disappearing.
   title: "The Day Everything Ended",
 
   image:
-    "https://images.unsplash.com/photo-1516589091380-5d6017b3c1f8?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop",
 
   content: `
  
@@ -1834,7 +1834,7 @@ And once doubt enters a relationship, it rarely leaves quietly.
   title: "The Night Everything Changed",
 
   image:
-    "https://images.unsplash.com/photo-1516589091380-5d6017b3c1f8?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop",
 
   content: `
  

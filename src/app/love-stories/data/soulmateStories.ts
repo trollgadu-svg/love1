@@ -1167,7 +1167,7 @@ They're the people who stay when life becomes hard.
       title: "The Bench We Never Forgot",
 
       image:
-        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop",
 
       content: `
 Years passed.
@@ -1517,7 +1517,7 @@ But impossible to ignore.
       title: "The First Adventure",
 
       image:
-        "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop",
 
       content: `
 A month later we planned a day trip.
@@ -1564,7 +1564,7 @@ And often meaningful.
       title: "The Map Changed",
 
       image:
-        "https://images.unsplash.com/photo-1526778548025-fa2f459cd5ce?q=80&w=1600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1520333789090-1afc82db536a?q=80&w=1600&auto=format&fit=crop",
 
       content: `
 Over the following years we explored dozens of places together.

@@ -1,5 +1,6 @@
 // src/app/messages/apology-messages/[page]/page.tsx
 import { Metadata } from "next";
+import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";
 import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { apology_messages } from "../apology-messagesMessages";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const { page } = await params;
   const currentPage = Number(page);
   const basePath = "/messages/apology-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   const title = pageTitles[currentPage] ?? "Apology Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more apology messages. Page " + currentPage + " of LoveVerse collection.";
   return {
@@ -56,7 +57,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const geoEntities = [{"entity":"relationship","context":"Apology messages related to relationship"},{"entity":"trust","context":"Apology messages related to trust"},{"entity":"healing","context":"Apology messages related to healing"},{"entity":"forgiveness","context":"Apology messages related to forgiveness"},{"entity":"communication","context":"Apology messages related to communication"},{"entity":"remorse","context":"Apology messages related to remorse"},{"entity":"reconciliation","context":"Apology messages related to reconciliation"},{"entity":"commitment","context":"Apology messages related to commitment"},{"entity":"honesty","context":"Apology messages related to honesty"},{"entity":"growth","context":"Apology messages related to growth"},{"entity":"love","context":"Apology messages related to love"}];
   const keywordCluster = ["apology messages","sorry messages","forgive me texts","relationship apology messages","trust rebuilding messages","i am sorry texts","apology text for partner","heartfelt apology","sincere sorry note","forgiveness messages","regret messages","making amends texts","healing relationship messages","apology quotes","sorry for hurting you","apology letter","apology status","relationship repair texts","trust rebuilding texts","apology for boyfriend","apology for girlfriend","apology for husband","apology for wife","love apology messages","emotional apology texts","sincere apology words","forgive me messages","making things right texts","second chance messages","regret quotes","I messed up messages","healing heart texts","apology Instagram caption","sorry SMS","LoveVerse apology messages","relationship healing texts","rebuilding trust messages","sorry love notes","apology paragraph","meaningful apology texts"];
   const basePath = "/messages/apology-messages";
-  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;
+  const pageUrl = buildPaginationCanonicalUrl(basePath, currentPage);
   return (
     <>
       {/* WebPage Schema */}

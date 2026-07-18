@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "25 Most Romantic Date Ideas In Paris For Couples (2026)",
+    title: "25 Best Romantic Date Ideas In Paris (2026) | LoveVerse",
     description:
       "The city of love offers unforgettable date experiences, from Seine cruises to Eiffel Tower sunsets and candlelit dinners.",
     images: [
@@ -103,13 +103,13 @@ const parisData: LocationData = {
     {
       title: "Seine River Cruise",
       description: "Glide along the Seine at sunset with the love of your life, passing under illuminated bridges past Notre-Dame and the Eiffel Tower.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
       title: "Eiffel Tower Picnic",
       description: "Pack a classic French picnic with baguette, cheese, and wine and enjoy it on the Champ de Mars with the Eiffel Tower as your backdrop.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -127,7 +127,7 @@ const parisData: LocationData = {
     {
       title: "Louvre Date",
       description: "Spend a romantic day exploring the world's greatest museum hand-in-hand, from the Mona Lisa to the Venus de Milo.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -151,7 +151,7 @@ const parisData: LocationData = {
     {
       title: "Private Garden Walk",
       description: "Explore the hidden gems of Paris's secret gardens, from the romantic rose garden in Parc de Bagatelle to the serene Jardin du Luxembourg.",
-      image: "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1800&auto=format&fit=crop",
       category: "top",
     },
     {
@@ -172,7 +172,7 @@ const parisData: LocationData = {
     {
       title: "Couple Spa at Spa Valmont",
       description: "World-class couple spa treatments at The Ritz Paris with gold-leaf facials and personalized wellness journeys.",
-      image: "https://images.unsplash.com/photo-1540555700478-4be289fbec6d?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
       category: "luxury",
     },
     {
@@ -193,7 +193,7 @@ const parisData: LocationData = {
     {
       title: "Musée d'Orsay Visit",
       description: "Explore Impressionist masterpieces at the stunning Musée d'Orsay housed in a former railway station.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "budget",
     },
     {
@@ -214,7 +214,7 @@ const parisData: LocationData = {
     {
       title: "Afternoon Museum Date",
       description: "Explore world-class art at Musée d'Orsay or Centre Pompidou in the relaxed afternoon hours.",
-      image: "https://images.unsplash.com/photo-1492691527719-f9d1a23fb0e1?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1800&auto=format&fit=crop",
       category: "time",
     },
     {
@@ -226,7 +226,7 @@ const parisData: LocationData = {
     {
       title: "Late Night Seine Stroll",
       description: "Take a moonlit walk along the Seine, past the illuminated Notre-Dame and Pont Neuf.",
-      image: "https://images.unsplash.com/photo-1485735662985-b5c1133042f8?q=80&w=1800&auto=format&fit=crop",
+      image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1800&auto=format&fit=crop",
       category: "time",
     },
   ],

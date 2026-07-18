@@ -11,7 +11,29 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://myloveverse.com/disclaimer",
   },
-};
+
+    openGraph: {
+      title: "General Information",
+      description: "Read the LoveVerse disclaimer regarding proposal ideas, quotes, stories, romantic experiences, and website content.",
+      url: "https://myloveverse.com/disclaimer",
+      type: "website",
+      siteName: "LoveVerse",
+      images: [
+        {
+          url: "/og/disclaimer.jpg",
+          width: 1200,
+          height: 630,
+          alt: "General Information",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Disclaimer | LoveVerse – Legal Information | LoveVerse",
+      description: "Read the LoveVerse disclaimer regarding proposal ideas, quotes, stories, romantic experiences, and website content.",
+      images: ["/og/disclaimer.jpg"],
+    },
+  };
 
 const sections = [
   {
