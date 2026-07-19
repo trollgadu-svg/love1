@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import { Heart, Diamond, Sparkles, Star, Play, Crown, BadgeCheck, Eye, Globe, Clock, Quote, CalendarDays } from "lucide-react";
 import type { FeaturedCelebration } from "@/data/featuredMoments";
 import { useCountdown } from "@/hooks/useCountdown";
@@ -101,7 +101,7 @@ export default function FeaturedCelebrationCard({ celebration, onView }: Feature
         <div className="relative w-full h-[320px] sm:h-[380px] lg:h-[450px] overflow-hidden rounded-t-[32px] m-0 bg-[#f8f6f4] flex items-center justify-center">
           <div className={`absolute inset-0 bg-gradient-to-br ${config.gradient} opacity-50 z-10`} />
 
-          <Image
+          <SmartImage
             src={celebration.coverImage}
             alt={celebration.title}
             fill

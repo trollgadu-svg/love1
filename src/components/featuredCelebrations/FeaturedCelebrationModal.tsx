@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useCallback, useState, useRef } from "react";
-import Image from "next/image";
+import { SmartImage } from "@/components/ui/SmartImage";
 import {
   X, Heart, Diamond, Sparkles, Star, Crown, BadgeCheck,
   Globe, Share2, ChevronLeft, ChevronRight, Play, Pause,
@@ -178,7 +178,7 @@ export default function FeaturedCelebrationModal({ celebration, onClose }: Featu
         <div className="relative w-full min-h-[450px] sm:min-h-[550px] lg:min-h-[700px] overflow-hidden bg-[#f8f6f4] flex items-center justify-center mx-5 sm:mx-8 lg:mx-10 rounded-2xl sm:rounded-3xl">
           <div className={`absolute inset-0 bg-gradient-to-br ${config.bg} opacity-10 z-10`} />
 
-          <Image
+          <SmartImage
             src={celebration.coverImage}
             alt={celebration.title}
             fill
@@ -308,7 +308,7 @@ export default function FeaturedCelebrationModal({ celebration, onClose }: Featu
                     className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#f8f6f4] group cursor-pointer"
                   >
                   <div className="relative w-full h-full bg-[#f8f6f4] flex items-center justify-center">
-                    <Image
+                    <SmartImage
                       src={img}
                       alt={`${celebration.title} - Photo ${i + 1}`}
                       fill

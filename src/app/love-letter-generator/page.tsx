@@ -2410,8 +2410,6 @@ export default function LoveLetterGenerator() {
               { href: "/love-letters/love-letters-for-boyfriend", label: "Love Letter For Boyfriend" },
               { href: "/love-letters/love-letters-for-wife", label: "Love Letter For Wife" },
               { href: "/love-letters/love-letters-for-husband", label: "Love Letter For Husband" },
-              { href: "/love-letters/love-letters-for-crush", label: "Love Letter For Crush" },
-              { href: "/love-letters/love-letters-for-soulmate", label: "Love Letter For Soulmate" },
               { href: "/love-letters/long-distance-love-letters", label: "Love Letter For Long Distance Relationship" },
               { href: "/love-letters/romantic-love-letters", label: "Romantic Love Letters" },
             ].map(link => (

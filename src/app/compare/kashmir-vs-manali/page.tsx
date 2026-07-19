@@ -133,8 +133,6 @@ const footerHubLinks = [
     { title: "Romantic Destinations", href: "/travel/romantic-destinations" },
     { title: "Honeymoon Destinations", href: "/travel/honeymoon-destinations" },
     { title: "Proposal Destinations", href: "/travel/proposal-destinations" },
-    { title: "Kashmir Guide", href: "/travel/kashmir-romantic-guide" },
-    { title: "Manali Guide", href: "/travel/manali-romantic-guide" },
   ]},
   { category: "Comparisons", links: [
     { title: "Paris vs Santorini", href: "/compare/paris-vs-santorini" },

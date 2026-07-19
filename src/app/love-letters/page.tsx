@@ -419,7 +419,6 @@ const contentFreshness = [
 const relationshipGraphLinks = [
   { label: "Relationship Tests Guide", href: "/love-tools/categories/compatibility-tests", icon: BookmarkCheck },
   { label: "Love Letter Generator", href: "/love-letter-generator", icon: Wand2 },
-  { label: "Romantic Quotes", href: "/romantic-quotes", icon: Quote },
   { label: "Date Ideas Guide", href: "/date-ideas", icon: Heart },
   { label: "Proposal Ideas", href: "/proposal-ideas", icon: Gem },
   { label: "Love Stories", href: "/love-stories", icon: BookOpen },

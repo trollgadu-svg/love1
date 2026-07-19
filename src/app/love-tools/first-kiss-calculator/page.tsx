@@ -1174,7 +1174,6 @@ export default function FirstKissCalculatorPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
                 {[
                   { href: "/love-tools/love-percentage-calculator", emoji: "💖", title: "Love Percentage Calculator", desc: "Calculate your love compatibility score", gradient: "from-rose-500 to-pink-500" },
-                  { href: "/love-tools/anniversary-events-calculator", emoji: "🎂", title: "Anniversary Calculator", desc: "Track all your relationship milestones", gradient: "from-amber-500 to-orange-500" },
                   { href: "/love-tools/soulmate-calculator", emoji: "💕", title: "Soulmate Calculator", desc: "Discover your soulmate connection", gradient: "from-pink-500 to-rose-500" },
                   { href: "/love-tools/zodiac-compatibility-calculator", emoji: "✨", title: "Zodiac Compatibility Calculator", desc: "Explore astrological love matches", gradient: "from-indigo-500 to-purple-500" },
                   { href: "/love-tools/relationship-compatibility-test", emoji: "💑", title: "Relationship Compatibility Test", desc: "Deep relationship analysis", gradient: "from-violet-500 to-purple-500" },

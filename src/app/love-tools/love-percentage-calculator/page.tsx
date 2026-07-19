@@ -222,7 +222,6 @@ const RELATED_TOOLS = [
   { name: "Relationship Compatibility Quiz", href: "/love-tools/relationship-compatibility-test", icon: "💑", color: "from-rose-500 to-pink-500" },
   { name: "Soulmate Quiz", href: "/love-tools/soulmate-calculator", icon: "💖", color: "from-fuchsia-500 to-purple-500" },
   { name: "Love Language Quiz", href: "/love-tools/love-language-quiz", icon: "💬", color: "from-blue-500 to-cyan-500" },
-  { name: "Anniversary Calculator", href: "/love-tools/anniversary-events-calculator", icon: "🎂", color: "from-amber-500 to-orange-500" },
   { name: "Red Flag Test", href: "/love-tools/red-flag-test", icon: "🚩", color: "from-red-500 to-rose-500" },
   { name: "Green Flag Test", href: "/love-tools/green-flag-test", icon: "✅", color: "from-emerald-500 to-green-500" },
   { name: "Attachment Style Test", href: "/attachment-style-test", icon: "🔗", color: "from-violet-500 to-indigo-500" },

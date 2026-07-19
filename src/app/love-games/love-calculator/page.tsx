@@ -131,7 +131,7 @@ const SCORE_CATEGORIES = [
 
 const RELATIVE_TOOLS = [
   { href: "/love-games/couple-quiz", label: "Couple Quiz", desc: "Test how well you know each other", icon: <Users className="w-5 h-5 sm:w-7 sm:h-7" /> },
-  { href: "/love-tools/kiss-calculator", label: "Kiss Calculator", desc: "Discover your kiss compatibility", icon: <Heart className="w-5 h-5 sm:w-7 sm:h-7" /> },
+  { href: "/love-tools/first-kiss-calculator", label: "Kiss Calculator", desc: "Discover your kiss compatibility", icon: <Heart className="w-5 h-5 sm:w-7 sm:h-7" /> },
   { href: "/love-tools/crush-compatibility-test", label: "Crush Compatibility", desc: "Check your crush connection", icon: <Sparkles className="w-5 h-5 sm:w-7 sm:h-7" /> },
   { href: "/love-tools/green-flag-test", label: "Green Flag Test", desc: "Spot healthy relationship traits", icon: <CheckCircle2 className="w-5 h-5 sm:w-7 sm:h-7" /> },
   { href: "/love-tools/relationship-readiness-test", label: "Relationship Readiness", desc: "Are you ready for love?", icon: <Award className="w-5 h-5 sm:w-7 sm:h-7" /> },
