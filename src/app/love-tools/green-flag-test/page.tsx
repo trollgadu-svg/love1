@@ -1470,12 +1470,19 @@ export default function GreenFlagTestPage() {
                     <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                     Couple Quiz
                   </a>
-                  <a
+                   <a
                     href="/quotes/relationship-quotes"
                     className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
                   >
                     <BookHeart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                     Quotes
+                  </a>
+                   <a
+                    href="/love-tools/couple-bucket-list-generator"
+                    className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"
+                  >
+                    <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    Bucket List
                   </a>
                 </div>
               </div>

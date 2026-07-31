@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 import { Toaster } from "react-hot-toast";
+import { SkipLink } from "./skip-link";
 
 import {
   Poppins,
@@ -131,16 +132,68 @@ export const metadata: Metadata = {
   },
 };
 
+function JsonLdScript({ data }: { data: Record<string, unknown> }) {
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
+}
+
+function GlobalSchemas() {
+  const schemas = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: "LoveVerse",
+      url: "https://myloveverse.com",
+      logo: "https://myloveverse.com/LoveVerse.png",
+      description:
+        "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+      sameAs: [
+        "https://instagram.com/myloveverseofficial",
+        "https://pinterest.com/myloveverseofficial",
+        "https://facebook.com/myloveverse",
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "LoveVerse",
+      url: "https://myloveverse.com",
+      potentialAction: {
+        "@type": "SearchAction",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: "https://myloveverse.com/search?q={search_term_string}",
+        },
+        "query-input": "required name=search_term_string",
+      },
+    },
+  ];
+
+  return (
+    <>
+      {schemas.map((schema, i) => (
+        <JsonLdScript key={`global-schema-${i}`} data={schema} />
+      ))}
+    </>
+  );
+}
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${poppins.variable} ${playfair.variable}`}>
+    <html lang="en" className={`${poppins.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased">
+        <SkipLink />
+        <GlobalSchemas />
         <Navbar />
-        <main>{children}</main>
+        <main id="main-content">{children}</main>
         <Footer />
         <Toaster position="top-center" />
       </body>

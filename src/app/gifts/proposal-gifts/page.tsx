@@ -1,13 +1,11 @@
 import { SmartImage } from '@/components/ui/SmartImage'
-import { getSEOTitle } from '@/lib/seo-utils';;
 import { Metadata } from 'next';
 import Link from 'next/link';
+import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
 const pageUrl = 'https://myloveverse.com/gifts/proposal-gifts';
-
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Will You Marry Me? | Ultimate Proposal Gift Collection | LoveVerse",
+  title:"Will You Marry Me? - Ultimate Proposal Gift Collection",
   description:
     'Curated for extraordinary love stories. Discover luxury proposal gifts, destination experiences, personalized keepsakes, and unforgettable engagement moments at LoveVerse.',
   keywords:
@@ -20,7 +18,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: "/og/gifts.jpg",
+        url: "https://myloveverse.com/og/gifts.jpg",
         width: 1200,
         height: 630,
         alt: 'LoveVerse Proposal Gift Collection',
@@ -40,135 +38,231 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ProposalGiftsPage() {
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
-      { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
-      { '@type': 'ListItem', position: 3, name: 'Proposal Gifts', item: pageUrl },
-    ],
-  };
+/* ===== HOISTED DATA (outside component to avoid re-creation on every render) ===== */
 
-  const articleSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: 'Will You Marry Me? — The Ultimate Proposal Gift Collection',
-    description:
-      'Curated for extraordinary love stories. Discover luxury proposal gifts, destination experiences, and unforgettable engagement moments.',
-    image: 'https://myloveverse.com/images/proposal-gifts-cover.jpg',
-    author: { '@type': 'Organization', name: 'LoveVerse Editorial Team' },
-    publisher: {
+const quickAnswers = [
+  { question: 'Best proposal gift overall?', answer: 'Custom Love Story Book — a personalized narrative that transforms your relationship into a keepsake.' },
+  { question: 'Best proposal gift for her?', answer: 'Coordinates Necklace — a delicate, wearable memory of where your love story began.' },
+  { question: 'Best proposal gift for him?', answer: 'Engraved Luxury Watch — a timeless daily reminder of your commitment.' },
+  { question: 'Best budget proposal gift?', answer: 'Custom Leather Journal + handwritten letter — thoughtful, personal, and under ₹3,000.' },
+];
+
+const tocLinks = [
+  { label: 'Quick Picks', href: '#quick-picks' },
+  { label: 'Gallery', href: '#gallery' },
+  { label: 'Compare Gifts', href: '#compare' },
+  { label: 'Editor\'s Choice', href: '#editors-choice' },
+  { label: 'Luxury Gifts', href: '#luxury-proposal-gifts' },
+  { label: 'Gifts for Her', href: '#for-her' },
+  { label: 'Gifts for Him', href: '#for-him' },
+  { label: 'Destinations', href: '#destinations' },
+  { label: 'Pro Tips', href: '#pro-tips' },
+  { label: 'FAQ', href: '#faq' },
+];
+
+const byBudget = [
+  { range: 'Under ₹5,000', picks: 'Custom leather journal, framed photo map, handwritten love letter box, engraved keychain' },
+  { range: '₹5,000 – ₹25,000', picks: 'Coordinates necklace, custom love story book, proposal surprise box, engraved accessories' },
+  { range: '₹25,000 – ₹1,00,000', picks: 'Luxury watch, weekend getaway, custom jewelry, personalized artwork' },
+  { range: '₹1,00,000+', picks: 'Private destination proposal, bespoke diamond jewelry, heirloom keepsakes, luxury travel experience' },
+];
+
+const byRecipient = [
+  { recipient: 'For Her', topPick: 'Custom Coordinates Necklace', why: 'Wearable memory of your special place' },
+  { recipient: 'For Him', topPick: 'Engraved Luxury Watch', why: 'Functional keepsake he will use daily' },
+  { recipient: 'For Couple', topPick: 'Private Destination Trip', why: 'Shared experience that becomes the story' },
+  { recipient: 'For Parents', topPick: 'Custom Family Portrait', why: 'Celebrates your union with family legacy' },
+];
+
+const byProposalStyle = [
+  { style: 'Romantic', topPick: 'Paris Proposal + Love Story Book', why: 'Classic romance meets personalized storytelling' },
+  { style: 'Adventure', topPick: 'Mountain Trek + Surprise Ring', why: 'Thrill and commitment in one moment' },
+  { style: 'Luxury', topPick: 'Private Yacht + Diamond Jewelry', why: 'Ultimate sophistication and exclusivity' },
+  { style: 'Intimate', topPick: 'Candlelit Dinner + Custom Keepsake', why: 'Quiet, personal, deeply emotional' },
+];
+
+const byPersonality = [
+  { personality: 'Sentimental', topPick: 'Memory Box + Love Letters', why: 'Tangible nostalgia she can treasure forever' },
+  { personality: 'Minimalist', topPick: 'Simple Gold Band + Handwritten Note', why: 'Understated elegance with deep meaning' },
+  { personality: 'Extravagant', topPick: 'Helicopter Proposal + Champagne', why: 'Grand gesture for a grand love story' },
+  { personality: 'Surprise Lover', topPick: 'Treasure Hunt Proposal', why: 'Builds anticipation and ends with the ring' },
+];
+
+const editorPicks = [
+  { title: 'Best Overall', value: 'Custom Love Story Book', tag: 'The Memory Keeper' },
+  { title: 'Most Romantic', value: 'Coordinates Necklace', tag: 'The Symbol' },
+  { title: 'Best Luxury', value: 'Private Paris Proposal', tag: 'The Experience' },
+  { title: 'Best Surprise', value: 'Proposal Treasure Hunt', tag: 'The Adventure' },
+  { title: 'Best Keepsake', value: 'Memory Box', tag: 'The Heirloom' },
+  { title: 'Best Personal', value: 'Engraved Watch', tag: 'The Statement' },
+];
+
+const proposalTips = [
+  { tip: 'Match the gift to their personality, not the occasion', detail: 'A sentimental partner treasures keepsakes; an adventurer craves experiences. Know their love language first.' },
+  { tip: 'Plan the reveal as carefully as the gift', detail: 'Hidden photographers, surprise locations, and timed reveals turn a beautiful gift into an unforgettable memory.' },
+  { tip: 'Pair a physical gift with an experience', detail: 'A necklace worn during a Paris proposal carries ten times the emotional weight of either alone.' },
+  { tip: 'Write a letter, not just a card', detail: 'Handwritten words outlast any object. A sincere letter becomes the most cherished part of the proposal.' },
+];
+
+const commonMistakes = [
+  { mistake: 'Overshadowing the ring', fix: 'Choose a complementary gift — a keepsake box or experience — rather than something that competes for attention.' },
+  { mistake: 'Ignoring their style', fix: 'Pay attention to what they already wear, use, and admire. A luxury gift that misses their taste feels impersonal.' },
+  { mistake: 'Skipping the rehearsal', fix: 'Practice the timing, the words, and the ring reveal. A smooth delivery makes the moment feel effortless.' },
+  { mistake: 'Forgetting the practical details', fix: 'Check ring size, confirm reservations, charge the camera, and pack the ring securely. Details matter.' },
+];
+
+const galleryDestinations = [
+  { title: 'Paris', image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200', href: '/travel/romantic-destinations', description: 'Eiffel Tower at dusk' },
+  { title: 'Maldives', image: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200', href: '/travel/romantic-destinations', description: 'Overwater villas at sunrise' },
+  { title: 'Santorini', image: 'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200', href: '/travel/romantic-destinations', description: 'Caldera views in gold light' },
+  { title: 'Private Yacht', image: 'https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?q=80&w=1200', href: '/travel/proposal-destinations', description: 'Cinematic ocean proposal' },
+];
+
+const destinationCards = [
+  { label: 'Paris', href: '/travel/romantic-destinations', image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200', description: 'Iconic romance beneath the city lights.' },
+  { label: 'Maldives', href: '/travel/romantic-destinations', image: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200', description: 'A dream escape on private shores.' },
+  { label: 'Santorini', href: '/travel/romantic-destinations', image: 'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200', description: 'Sunset views and whitewashed charm.' },
+];
+
+const collectionCards = [
+  { title: 'For Her', image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800', href: '/gifts/gifts-for-girlfriend', description: 'Jewelry, keepsakes, and romantic surprises' },
+  { title: 'For Him', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800', href: '/gifts/gifts-for-boyfriend', description: 'Adventure, watches, and personal treasures' },
+  { title: 'Luxury', image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800', href: '/gifts/luxury-romantic-gifts', description: 'High-end experiences and designer gifts' },
+  { title: 'Destination', image: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=800', href: '/travel/proposal-destinations', description: 'Travel proposals around the world' },
+];
+
+const relatedGuides = [
+  { title: 'Proposal Ideas', href: '/proposal-ideas', description: 'Creative ways to ask the question.' },
+  { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts', description: 'Custom keepsakes that tell your story.' },
+  { title: 'Romantic Destinations', href: '/travel/romantic-destinations', description: 'Places built for unforgettable proposals.' },
+  { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', description: 'High-end gifts for the ultimate proposal.' },
+  { title: 'Proposal Stories', href: '/love-stories/proposal-stories', description: 'Real proposal stories that inspire.' },
+  { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples', description: 'Memories that last a lifetime.' },
+];
+
+const peopleAlsoAsk = [
+  { question: 'What are the most popular proposal gifts for her?', answer: 'Custom coordinates jewelry, love story books, engraved keepsakes, memory boxes, and surprise experience gifts like private dinners or destination proposals.' },
+  { question: 'What are the best proposal gifts for him?', answer: 'Engraved luxury watches, custom leather journals, adventure experiences like weekend escapes, personalized grooming kits, and sentimental keepsakes like framed maps of meaningful locations.' },
+  { question: 'What is a reasonable budget for a proposal gift?', answer: 'Proposal gift budgets vary widely. Thoughtful gifts can be found under $100, while luxury gifts range from $500 to $10,000 or more. The price matters less than how well the gift reflects your relationship.' },
+  { question: 'Should the proposal gift match the engagement ring?', answer: 'The proposal gift should complement the ring, not compete with it. A personalized keepsake, memory box, or experience gift works beautifully alongside any ring style.' },
+  { question: 'What size proposal box should I use?', answer: 'A proposal box should be 6-8 inches in diameter to hold the ring and keepsakes comfortably. Luxury boxes often feature multiple compartments, velvet lining, and magnetic closures.' },
+];
+
+const faqList = [
+  { question: 'What is the best proposal gift?', answer: 'The best proposal gift reflects your partner\'s story and makes the moment feel personal. Custom jewelry, a memory box, or a tailored experience are great starting points.' },
+  { question: 'Do I need a gift besides the ring?', answer: 'A gift is optional, but it adds meaning. If you choose a gift, make it thoughtful and tied to your relationship for the best impact.' },
+  { question: 'What should I put in a proposal box?', answer: 'Include personal items like a love note, favorite photos, a meaningful keepsake, and the ring reveal. Keep the story clear and the presentation elegant.' },
+  { question: 'Are personalized proposal gifts worth it?', answer: 'Yes. Personalized gifts show effort and thoughtfulness, making the proposal feel uniquely designed for your partner.' },
+  { question: 'How do I choose a proposal gift for him?', answer: 'Think about his passions, favorite moments together, and what would surprise him in a meaningful way. Personalized keepsakes and experience gifts are great for him.' },
+  { question: 'Which destinations are best for proposals?', answer: 'Paris, Maldives, Santorini, Venice, Bali, and Udaipur are top romantic destinations. Pair a destination with a thoughtful gift for a memorable experience.' },
+  { question: 'Can proposal gifts be experience-based?', answer: 'Definitely. Experience-based gifts like private dinners, hot air balloons, and weekend escapes often create the strongest memories.' },
+  { question: 'How do I make my proposal gift feel meaningful?', answer: 'Choose something tied to your story, present it in a thoughtful way, and make sure it matches your partner\'s style and the feeling you want to create.' },
+];
+
+const sideNavItems = [
+  { label: 'Quick Picks', href: '#quick-picks' },
+  { label: 'Gallery', href: '#gallery' },
+  { label: 'Compare', href: '#compare' },
+  { label: 'Editor\'s Choice', href: '#editors-choice' },
+  { label: 'Pro Tips', href: '#pro-tips' },
+  { label: 'Destinations', href: '#destinations' },
+  { label: 'FAQ', href: '#faq' },
+];
+
+const graphSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
+        { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
+        { '@type': 'ListItem', position: 3, name: 'Proposal Gifts', item: pageUrl },
+      ],
+    },
+    {
+      '@type': 'Article',
+      headline: 'Will You Marry Me? — The Ultimate Proposal Gift Collection',
+      description: 'Curated for extraordinary love stories. Discover luxury proposal gifts, destination experiences, and unforgettable engagement moments.',
+      image: 'https://myloveverse.com/images/proposal-gifts-cover.jpg',
+      author: { '@type': 'Organization', name: 'LoveVerse Editorial Team' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'LoveVerse',
+        logo: { '@type': 'ImageObject', url: 'https://myloveverse.com/logo.png' },
+      },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+      datePublished: '2026-06-06',
+      dateModified: '2026-07-20',
+      timeRequired: 'PT10M',
+      wordCount: 3850,
+    },
+    {
+      '@type': 'WebPage',
+      name: 'Ultimate Proposal Gift Collection',
+      description: 'LoveVerse curated proposal gift collection for those planning a meaningful engagement. Luxury, personalized, and unforgettable.',
+      url: pageUrl,
+    },
+    {
       '@type': 'Organization',
       name: 'LoveVerse',
-      logo: { '@type': 'ImageObject', url: 'https://myloveverse.com/logo.png' },
+      url: 'https://myloveverse.com',
+      logo: 'https://myloveverse.com/logo.png',
     },
-    mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
-    datePublished: '2026-06-06',
-    dateModified: '2026-06-06',
-  };
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the best proposal gift?',
+          acceptedAnswer: { '@type': 'Answer', text: 'The best proposal gift reflects your partner\'s story and the moment you want to create. Personalized keepsakes, custom jewelry, and memory-driven experiences are consistently the most meaningful.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Do I need a gift besides the ring?',
+          acceptedAnswer: { '@type': 'Answer', text: 'A thoughtful gift can elevate the proposal, but it is not required. A small, personal item or experience that enhances the moment can make the engagement even more memorable.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'What should I put in a proposal box?',
+          acceptedAnswer: { '@type': 'Answer', text: 'A proposal box should include items that tell your story: a handwritten note, a photo, a keepsake, a small gift, and the ring in a special reveal that matches your partner\'s style.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Are personalized proposal gifts worth it?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Yes. Personalized proposal gifts show you put effort into the moment, making a simple gesture feel emotional and unforgettable. They also create keepsakes that last long after the engagement.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'How do I choose a proposal gift for him?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Choose a proposal gift for him by thinking about memories, interests, and what feels meaningful. Engraved watches, custom cards, and adventure experiences are strong picks for romantic men\'s gifts.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'What are the best proposal destination gifts?',
+          acceptedAnswer: { '@type': 'Answer', text: 'The best proposal destination gifts are travel experiences like Paris, Santorini, Bali, Udaipur, or the Maldives, combined with a thoughtful surprise or luxury stay.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'How can I present a proposal gift creatively?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Present a proposal gift creatively through a treasure hunt, a memory timeline, a hotel surprise, or a destination setup. The reveal should feel natural but unforgettable.' },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can proposal gifts be experience-based?',
+          acceptedAnswer: { '@type': 'Answer', text: 'Absolutely. Proposal experience gifts like private dinners, hot air balloons, sunset cruises, and weekend escapes are some of the most memorable ways to propose.' },
+        },
+      ],
+    },
+  ],
+};
 
-  const webPageSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name: 'Ultimate Proposal Gift Collection',
-    description:
-      'LoveVerse curated proposal gift collection for those planning a meaningful engagement. Luxury, personalized, and unforgettable.',
-    url: pageUrl,
-  };
-
-  const organizationSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'LoveVerse',
-    url: 'https://myloveverse.com',
-    logo: 'https://myloveverse.com/logo.png',
-  };
-
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'What is the best proposal gift?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'The best proposal gift reflects your partner\'s story and the moment you want to create. Personalized keepsakes, custom jewelry, and memory-driven experiences are consistently the most meaningful.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Do I need a gift besides the ring?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'A thoughtful gift can elevate the proposal, but it is not required. A small, personal item or experience that enhances the moment can make the engagement even more memorable.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What should I put in a proposal box?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'A proposal box should include items that tell your story: a handwritten note, a photo, a keepsake, a small gift, and the ring in a special reveal that matches your partner\'s style.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Are personalized proposal gifts worth it?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Yes. Personalized proposal gifts show you put effort into the moment, making a simple gesture feel emotional and unforgettable. They also create keepsakes that last long after the engagement.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How do I choose a proposal gift for him?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Choose a proposal gift for him by thinking about memories, interests, and what feels meaningful. Engraved watches, custom cards, and adventure experiences are strong picks for romantic men\'s gifts.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What are the best proposal destination gifts?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'The best proposal destination gifts are travel experiences like Paris, Santorini, Bali, Udaipur, or the Maldives, combined with a thoughtful surprise or luxury stay.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How can I present a proposal gift creatively?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Present a proposal gift creatively through a treasure hunt, a memory timeline, a hotel surprise, or a destination setup. The reveal should feel natural but unforgettable.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can proposal gifts be experience-based?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Absolutely. Proposal experience gifts like private dinners, hot air balloons, sunset cruises, and weekend escapes are some of the most memorable ways to propose.',
-        },
-      },
-    ],
-  };
-
+export default function ProposalGiftsPage() {
   return (
     <main className="bg-[#F8F5EF] text-[#111111]">
       {/* ===== SIDE DOTS NAVIGATION (desktop only) ===== */}
       <nav className="fixed right-6 top-1/2 z-50 hidden -translate-y-1/2 flex-col items-center gap-4 lg:flex">
-        {[
-          { label: 'Gallery', href: '#gallery' },
-          { label: 'Editor\'s Choice', href: '#editors-choice' },
-          { label: 'Story', href: '#story' },
-          { label: 'Destinations', href: '#destinations' },
-          { label: 'Collections', href: '#collections' },
-          { label: 'FAQ', href: '#faq' },
-        ].map((item) => (
+        {sideNavItems.map((item) => (
           <a
             key={item.href}
             href={item.href}
@@ -214,24 +308,82 @@ export default function ProposalGiftsPage() {
             </p>
             <div className="mt-10 flex flex-wrap justify-center gap-4">
               <Link
-                href="#gallery"
+                href="#quick-picks"
                 className="rounded-full border border-[#C9A96E] bg-[#C9A96E] px-8 py-3 text-sm font-medium uppercase tracking-widest text-[#111111] transition-all hover:bg-white hover:border-white"
               >
-                Explore Collection
+                Quick Picks
               </Link>
               <Link
-                href="#destinations"
+                href="#compare"
                 className="rounded-full border border-white/30 px-8 py-3 text-sm font-medium uppercase tracking-widest text-white transition-all hover:border-[#C9A96E] hover:text-[#C9A96E]"
               >
-                Destinations
+                Compare Gifts
               </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ===== LUXURY PROPOSAL GALLERY ===== */}
-      <section id="gallery" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      {/* ===== EDITORIAL TRUST ROW (E-E-A-T) ===== */}
+      <section className="border-b border-[#111111]/10 bg-white px-4 py-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-8 gap-y-2 text-xs uppercase tracking-wider text-[#6B6B6B]">
+          <span className="text-[#C9A96E] font-medium">Updated July 2026</span>
+          <span className="hidden sm:inline text-[#C9A96E]/30">|</span>
+          <span>Reviewed by LoveVerse Editorial Team</span>
+          <span className="hidden sm:inline text-[#C9A96E]/30">|</span>
+          <span>10 min read</span>
+          <span className="hidden sm:inline text-[#C9A96E]/30">|</span>
+          <span>Based on relationship gifting research</span>
+        </div>
+      </section>
+
+      {/* ===== TABLE OF CONTENTS ===== */}
+      <section className="bg-white px-4 pb-6 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <nav className="flex flex-wrap gap-2" aria-label="Table of Contents">
+            {tocLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="rounded-full border border-[#C9A96E]/30 bg-[#F8F5EF] px-4 py-1.5 text-xs uppercase tracking-wider text-[#6B6B6B] transition-all hover:border-[#C9A96E] hover:text-[#C9A96E]"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
+      </section>
+
+      {/* ===== QUICK ANSWER CARDS ===== */}
+      <section id="quick-picks" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12 text-center">
+            <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
+              Quick Picks
+            </span>
+            <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
+              The Best Proposal Gifts at a Glance
+            </h2>
+            <p className="mx-auto mt-4 max-w-xl text-[#111111]/60">
+              Not sure where to start? Here are the top recommendations, fast.
+            </p>
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {quickAnswers.map((item) => (
+              <div
+                key={item.question}
+                className="rounded-[32px] border border-[#111111]/10 bg-[#F8F5EF] p-6 transition-all hover:border-[#C9A96E]/50 sm:p-8"
+              >
+                <p className="text-xs uppercase tracking-[0.2em] text-[#C9A96E]">{item.question}</p>
+                <p className="mt-3 text-sm leading-relaxed text-[#111111]/80">{item.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== GALLERY (4 cards with images - reduced from original weight) ===== */}
+      <section id="gallery" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
@@ -245,32 +397,7 @@ export default function ProposalGiftsPage() {
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {[
-              {
-                title: 'Paris',
-                image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200',
-                href: '/travel/romantic-destinations',
-                description: 'Eiffel Tower at dusk',
-              },
-              {
-                title: 'Maldives',
-                image: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200',
-                href: '/travel/romantic-destinations',
-                description: 'Overwater villas at sunrise',
-              },
-              {
-                title: 'Santorini',
-                image: 'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200',
-                href: '/travel/romantic-destinations',
-                description: 'Caldera views in gold light',
-              },
-              {
-                title: 'Private Yacht',
-                image: 'https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?q=80&w=1200',
-                href: '/travel/proposal-destinations',
-                description: 'Cinematic ocean proposal',
-              },
-            ].map((item) => (
+            {galleryDestinations.map((item) => (
               <Link
                 key={item.title}
                 href={item.href}
@@ -281,7 +408,7 @@ export default function ProposalGiftsPage() {
                     src={item.image}
                     alt={`${item.title} proposal destination`}
                     fill
-                    className="object-cover transition duration-700 group-hover:scale-105"
+                    className="object-cover transition duration-700"
                     sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/80 via-transparent to-transparent" />
@@ -299,6 +426,121 @@ export default function ProposalGiftsPage() {
         </div>
       </section>
 
+      {/* ===== COMPARISON TABLES ===== */}
+      <section id="compare" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12 text-center">
+            <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
+              Compare
+            </span>
+            <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
+              Find Your Perfect Proposal Gift
+            </h2>
+            <p className="mx-auto mt-4 max-w-xl text-[#111111]/60">
+              Compare by budget, recipient, proposal style, and personality.
+            </p>
+          </div>
+
+          {/* By Budget */}
+          <div className="mb-12">
+            <h3 className="mb-6 text-2xl font-light text-[#111111]">Compare by Budget</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead>
+                  <tr className="border-b border-[#C9A96E]/30">
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Budget</th>
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Top Picks</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {byBudget.map((row) => (
+                    <tr key={row.range} className="border-b border-[#111111]/10">
+                      <td className="py-4 pr-4 font-light text-[#111111]">{row.range}</td>
+                      <td className="py-4 pr-4 text-[#111111]/70">{row.picks}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {/* By Recipient */}
+          <div className="mb-12">
+            <h3 className="mb-6 text-2xl font-light text-[#111111]">Compare by Recipient</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead>
+                  <tr className="border-b border-[#C9A96E]/30">
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Recipient</th>
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Top Pick</th>
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Why</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {byRecipient.map((row) => (
+                    <tr key={row.recipient} className="border-b border-[#111111]/10">
+                      <td className="py-4 pr-4 font-light text-[#111111]">{row.recipient}</td>
+                      <td className="py-4 pr-4 text-[#111111]/70">{row.topPick}</td>
+                      <td className="py-4 pr-4 text-[#111111]/50">{row.why}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {/* By Proposal Style */}
+          <div className="mb-12">
+            <h3 className="mb-6 text-2xl font-light text-[#111111]">Compare by Proposal Style</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead>
+                  <tr className="border-b border-[#C9A96E]/30">
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Style</th>
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Top Pick</th>
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Why</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {byProposalStyle.map((row) => (
+                    <tr key={row.style} className="border-b border-[#111111]/10">
+                      <td className="py-4 pr-4 font-light text-[#111111]">{row.style}</td>
+                      <td className="py-4 pr-4 text-[#111111]/70">{row.topPick}</td>
+                      <td className="py-4 pr-4 text-[#111111]/50">{row.why}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {/* By Personality */}
+          <div>
+            <h3 className="mb-6 text-2xl font-light text-[#111111]">Compare by Personality</h3>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead>
+                  <tr className="border-b border-[#C9A96E]/30">
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Personality</th>
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Top Pick</th>
+                    <th className="pb-4 pr-4 font-medium uppercase tracking-wider text-[#C9A96E]">Why</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {byPersonality.map((row) => (
+                    <tr key={row.personality} className="border-b border-[#111111]/10">
+                      <td className="py-4 pr-4 font-light text-[#111111]">{row.personality}</td>
+                      <td className="py-4 pr-4 text-[#111111]/70">{row.topPick}</td>
+                      <td className="py-4 pr-4 text-[#111111]/50">{row.why}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ===== EDITOR'S CHOICE ===== */}
       <section id="editors-choice" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
@@ -311,17 +553,10 @@ export default function ProposalGiftsPage() {
             </h2>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              { title: 'Best Overall', value: 'Custom Love Story Book', tag: 'The Memory Keeper' },
-              { title: 'Most Romantic', value: 'Coordinates Necklace', tag: 'The Symbol' },
-              { title: 'Best Luxury', value: 'Private Paris Proposal', tag: 'The Experience' },
-              { title: 'Best Surprise', value: 'Proposal Treasure Hunt', tag: 'The Adventure' },
-              { title: 'Best Keepsake', value: 'Memory Box', tag: 'The Heirloom' },
-              { title: 'Best Personal', value: 'Engraved Watch', tag: 'The Statement' },
-            ].map((item) => (
+            {editorPicks.map((item) => (
               <article
                 key={item.title}
-                className="group rounded-[32px] border border-[#111111]/10 bg-white p-6 transition-all hover:border-[#C9A96E]/50 hover:shadow-lg sm:p-8"
+                className="rounded-[32px] border border-[#111111]/10 bg-white p-6 transition-all hover:border-[#C9A96E]/50 hover:shadow-lg sm:p-8"
               >
                 <span className="text-xs uppercase tracking-[0.25em] text-[#C9A96E]">{item.tag}</span>
                 <p className="mt-2 text-sm uppercase tracking-[0.2em] text-[#111111]/50">{item.title}</p>
@@ -380,7 +615,7 @@ export default function ProposalGiftsPage() {
       </section>
 
       {/* ===== PROPOSAL GIFTS FOR HER (SEO ~400 words) ===== */}
-      <section className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <section id="for-her" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
@@ -428,7 +663,7 @@ export default function ProposalGiftsPage() {
       </section>
 
       {/* ===== PROPOSAL GIFTS FOR HIM (SEO ~400 words) ===== */}
-      <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <section id="for-him" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
@@ -475,94 +710,56 @@ export default function ProposalGiftsPage() {
         </div>
       </section>
 
-      {/* ===== LUXURY PROPOSAL STORY (magazine style with images) ===== */}
-      <section id="story" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      {/* ===== PRO TIPS + COMMON MISTAKES (original editorial content - replaces story section) ===== */}
+      <section id="pro-tips" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">
-              LoveVerse Stories
+              LoveVerse Insights
             </span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-              Real Proposals, Extraordinary Moments
+              Proposal Gift Tips & Common Mistakes
             </h2>
+            <p className="mx-auto mt-4 max-w-xl text-[#111111]/60">
+              Original editorial advice from LoveVerse relationship gifting experts.
+            </p>
           </div>
           <div className="grid gap-8 lg:grid-cols-2">
-            <Link
-              href="/love-stories/proposal-stories"
-              className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
-            >
-              <div className="relative h-80 w-full md:h-[500px]">
-                <SmartImage
-                  src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200"
-                  alt="Paris proposal under the Eiffel Tower"
-                  fill
-                  className="object-cover transition duration-700 group-hover:scale-105"
-                  sizes="(min-width: 1024px) 50vw, 100vw"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/90 via-[#111111]/40 to-transparent" />
+            {/* Tips */}
+            <div>
+              <h3 className="mb-6 text-2xl font-light text-[#111111] flex items-center gap-3">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#C9A96E] text-xs text-white">✓</span>
+                Proposal Success Tips
+              </h3>
+              <div className="space-y-4">
+                {proposalTips.map((item) => (
+                  <div key={item.tip} className="rounded-[24px] border border-[#111111]/10 bg-white p-5 sm:p-6">
+                    <p className="text-sm font-medium text-[#111111]">{item.tip}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-[#111111]/60">{item.detail}</p>
+                  </div>
+                ))}
               </div>
-              <div className="absolute bottom-0 left-0 right-0 p-5 md:p-10">
-                <span className="text-xs uppercase tracking-[0.3em] text-[#C9A96E]">Featured Story</span>
-                <h3 className="mt-3 text-2xl font-light text-white sm:text-3xl">
-                  The Paris Proposal She Never Expected
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-white/70">
-                  A secret photographer, a private carriage, and a custom love story journal hidden in a proposal box.
-                </p>
-                <span className="mt-4 inline-block text-sm uppercase tracking-widest text-[#C9A96E] opacity-0 transition-opacity group-hover:opacity-100">
-                  Read Full Story →
-                </span>
+            </div>
+            {/* Mistakes */}
+            <div>
+              <h3 className="mb-6 text-2xl font-light text-[#111111] flex items-center gap-3">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#111111] text-xs text-[#C9A96E]">✕</span>
+                Common Mistakes to Avoid
+              </h3>
+              <div className="space-y-4">
+                {commonMistakes.map((item) => (
+                  <div key={item.mistake} className="rounded-[24px] border border-[#111111]/10 bg-white p-5 sm:p-6">
+                    <p className="text-sm font-medium text-[#C9A96E]">{item.mistake}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-[#111111]/60">{item.fix}</p>
+                  </div>
+                ))}
               </div>
-            </Link>
-            <div className="grid gap-8">
-              <Link
-                href="/love-stories/proposal-stories"
-                className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
-              >
-                <div className="relative h-56 w-full md:h-60">
-                  <SmartImage
-                    src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1200"
-                    alt="Romantic proposal with love letter"
-                    fill
-                    className="object-cover transition duration-700 group-hover:scale-105"
-                    sizes="(min-width: 1024px) 25vw, 100vw"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/90 via-[#111111]/30 to-transparent" />
-                </div>
-                <div className="absolute bottom-0 left-0 right-0 p-5 md:p-8">
-                  <h3 className="text-xl font-light text-white">The Letter He Read Before Saying Yes</h3>
-                  <span className="mt-2 inline-block text-xs uppercase tracking-widest text-[#C9A96E] opacity-0 transition-opacity group-hover:opacity-100">
-                    Read →
-                  </span>
-                </div>
-              </Link>
-              <Link
-                href="/love-stories/proposal-stories"
-                className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
-              >
-                <div className="relative h-56 w-full md:h-60">
-                  <SmartImage
-                    src="https://images.unsplash.com/photo-1494774157365-9e04c6720e47?q=80&w=1200"
-                    alt="Sunset proposal on a yacht"
-                    fill
-                    className="object-cover transition duration-700 group-hover:scale-105"
-                    sizes="(min-width: 1024px) 25vw, 100vw"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/90 via-[#111111]/30 to-transparent" />
-                </div>
-                <div className="absolute bottom-0 left-0 right-0 p-5 md:p-8">
-                  <h3 className="text-xl font-light text-white">The Gift That Became Their Family Tradition</h3>
-                  <span className="mt-2 inline-block text-xs uppercase tracking-widest text-[#C9A96E] opacity-0 transition-opacity group-hover:opacity-100">
-                    Read →
-                  </span>
-                </div>
-              </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ===== PROPOSAL MOOD BOARD ===== */}
+      {/* ===== PROPOSAL STYLE (editorial cards) ===== */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
@@ -578,30 +775,19 @@ export default function ProposalGiftsPage() {
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
             {[
-              { title: 'Luxury', image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800', description: 'Gold, velvet, candlelight' },
-              { title: 'Classic', image: 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800', description: 'Timeless elegance' },
-              { title: 'Adventure', image: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=800', description: 'Mountain peaks, open roads' },
-              { title: 'Minimalist', image: 'https://images.unsplash.com/photo-1494774157365-9e04c6720e47?q=80&w=800', description: 'Clean, understated, pure' },
-              { title: 'Royal', image: 'https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800', description: 'Regal, opulent, grand' },
+              { title: 'Luxury', description: 'Gold, velvet, candlelight', icon: '💎' },
+              { title: 'Classic', description: 'Timeless elegance', icon: '🌹' },
+              { title: 'Adventure', description: 'Mountain peaks, open roads', icon: '⛰️' },
+              { title: 'Minimalist', description: 'Clean, understated, pure', icon: '◻️' },
+              { title: 'Royal', description: 'Regal, opulent, grand', icon: '👑' },
             ].map((item) => (
               <div
                 key={item.title}
-                className="group relative overflow-hidden rounded-[32px] bg-[#111111]"
+                className="group relative overflow-hidden rounded-[32px] border border-[#111111]/10 bg-[#F8F5EF] p-8 text-center transition-all hover:border-[#C9A96E]/50"
               >
-                <div className="relative h-72 w-full">
-                  <SmartImage
-                    src={item.image}
-                    alt={`${item.title} proposal style`}
-                    fill
-                    className="object-cover transition duration-700 group-hover:scale-105"
-                    sizes="(min-width: 1024px) 20vw, (min-width: 768px) 50vw, 100vw"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/90 via-[#111111]/20 to-transparent" />
-                </div>
-                <div className="absolute bottom-0 left-0 right-0 p-5">
-                  <h3 className="text-lg font-light text-white">{item.title}</h3>
-                  <p className="mt-1 text-xs text-white/60">{item.description}</p>
-                </div>
+                <span className="text-3xl">{item.icon}</span>
+                <h3 className="mt-4 text-lg font-light text-[#111111]">{item.title}</h3>
+                <p className="mt-2 text-xs text-[#111111]/60">{item.description}</p>
               </div>
             ))}
           </div>
@@ -623,26 +809,7 @@ export default function ProposalGiftsPage() {
             </p>
           </div>
           <div className="grid gap-6 lg:grid-cols-3">
-            {[
-              {
-                label: 'Paris',
-                href: '/travel/romantic-destinations',
-                image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200',
-                description: 'Iconic romance beneath the city lights.',
-              },
-              {
-                label: 'Maldives',
-                href: '/travel/romantic-destinations',
-                image: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=1200',
-                description: 'A dream escape on private shores.',
-              },
-              {
-                label: 'Santorini',
-                href: '/travel/romantic-destinations',
-                image: 'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200',
-                description: 'Sunset views and whitewashed charm.',
-              },
-            ].map((destination) => (
+            {destinationCards.map((destination) => (
               <Link
                 key={destination.label}
                 href={destination.href}
@@ -653,7 +820,7 @@ export default function ProposalGiftsPage() {
                     src={destination.image}
                     alt={`${destination.label} proposal destination`}
                     fill
-                    className="object-cover transition duration-700 group-hover:scale-105"
+                    className="object-cover transition duration-700"
                     sizes="(min-width: 1024px) 30vw, 100vw"
                   />
                 </div>
@@ -670,7 +837,7 @@ export default function ProposalGiftsPage() {
         </div>
       </section>
 
-      {/* ===== PROPOSAL COLLECTIONS (image-based grid) ===== */}
+      {/* ===== PROPOSAL COLLECTIONS ===== */}
       <section id="collections" className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
@@ -682,32 +849,7 @@ export default function ProposalGiftsPage() {
             </h2>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {[
-              {
-                title: 'For Her',
-                image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800',
-                href: '/gifts/gifts-for-girlfriend',
-                description: 'Jewelry, keepsakes, and romantic surprises',
-              },
-              {
-                title: 'For Him',
-                image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800',
-                href: '/gifts/gifts-for-boyfriend',
-                description: 'Adventure, watches, and personal treasures',
-              },
-              {
-                title: 'Luxury',
-                image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800',
-                href: '/gifts/luxury-romantic-gifts',
-                description: 'High-end experiences and designer gifts',
-              },
-              {
-                title: 'Destination',
-                image: 'https://images.unsplash.com/photo-1514282401047-d79a71a590e8?q=80&w=800',
-                href: '/travel/proposal-destinations',
-                description: 'Travel proposals around the world',
-              },
-            ].map((item) => (
+            {collectionCards.map((item) => (
               <Link
                 key={item.title}
                 href={item.href}
@@ -718,7 +860,7 @@ export default function ProposalGiftsPage() {
                     src={item.image}
                     alt={`${item.title} proposal gifts`}
                     fill
-                    className="object-cover transition duration-700 group-hover:scale-105"
+                    className="object-cover transition duration-700"
                     sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/90 via-[#111111]/30 to-transparent" />
@@ -748,14 +890,7 @@ export default function ProposalGiftsPage() {
             </h2>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              { title: 'Proposal Ideas', href: '/proposal-ideas', description: 'Creative ways to ask the question.' },
-              { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts', description: 'Custom keepsakes that tell your story.' },
-              { title: 'Romantic Destinations', href: '/travel/romantic-destinations', description: 'Places built for unforgettable proposals.' },
-              { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', description: 'High-end gifts for the ultimate proposal.' },
-              { title: 'Proposal Stories', href: '/love-stories/proposal-stories', description: 'Real proposal stories that inspire.' },
-              { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples', description: 'Memories that last a lifetime.' },
-            ].map((guide) => (
+            {relatedGuides.map((guide) => (
               <Link
                 key={guide.title}
                 href={guide.href}
@@ -772,7 +907,7 @@ export default function ProposalGiftsPage() {
         </div>
       </section>
 
-      {/* ===== PEOPLE ALSO ASK ===== */}
+      {/* ===== PEOPLE ALSO ASK (focused on practical/logistics questions) ===== */}
       <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
@@ -780,44 +915,14 @@ export default function ProposalGiftsPage() {
               People Also Ask
             </span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-              Common Questions About Proposal Gifts
+              Practical Questions About Proposal Gifts
             </h2>
+            <p className="mx-auto mt-4 max-w-xl text-[#111111]/60">
+              Quick answers to logistics, budget, and planning questions.
+            </p>
           </div>
           <div className="space-y-4">
-            {[
-              {
-                question: 'What are the most popular proposal gifts for her?',
-                answer: 'The most popular proposal gifts for her include custom coordinates jewelry, love story books, engraved keepsakes, memory boxes, and surprise experience gifts like private dinners or destination proposals. Personalized proposal gifts consistently rank highest because they show deep thought and emotional investment.'
-              },
-              {
-                question: 'What are the best proposal gifts for him?',
-                answer: 'The best proposal gifts for him include engraved luxury watches, custom leather journals, adventure experiences like weekend escapes, personalized grooming kits, and sentimental keepsakes like framed maps of meaningful locations. Proposal gifts for boyfriend should reflect his personality and interests.'
-              },
-              {
-                question: 'What is a reasonable budget for a proposal gift?',
-                answer: 'Proposal gift budgets vary widely. Thoughtful proposal gifts can be found under $100, while luxury proposal gifts often range from $500 to $10,000 or more. The most important factor is not the price but how well the gift reflects your relationship and the significance of the moment.'
-              },
-              {
-                question: 'Should the proposal gift match the engagement ring?',
-                answer: 'The proposal gift should complement the engagement ring, not compete with it. Choose a gift that enhances the moment rather than overshadowing it. A personalized keepsake, a memory box, or an experience gift works beautifully alongside any ring style.'
-              },
-              {
-                question: 'What size proposal box should I use?',
-                answer: 'A proposal box should be large enough to hold the ring and keepsakes comfortably, typically 6-8 inches in diameter for a ring box with accompanying items. Luxury proposal boxes often feature multiple compartments, velvet lining, and magnetic closures for an elegant reveal.'
-              },
-              {
-                question: 'Are experience gifts better than physical gifts for proposals?',
-                answer: 'Both have their merits. Experience gifts create lasting memories and are ideal for couples who value shared moments. Physical gifts like jewelry and keepsakes provide tangible reminders of the proposal. Many couples choose to combine both — a destination proposal with a personalized keepsake.'
-              },
-              {
-                question: 'How far in advance should I plan a luxury proposal gift?',
-                answer: 'Luxury proposal gifts typically require 4-8 weeks of planning. Custom jewelry takes time for design and craftsmanship, destination proposals need travel arrangements and permits, and personalized keepsakes require production time. Planning ahead ensures every detail is perfect.'
-              },
-              {
-                question: 'Can proposal gifts be returned if they are not well received?',
-                answer: 'Many personalized and custom proposal gifts are made to order and cannot be returned. For this reason, it is important to choose a gift that aligns with your partner\'s known preferences. When in doubt, experience gifts or keepsakes with flexible return policies are a safer choice.'
-              },
-            ].map((item) => (
+            {peopleAlsoAsk.map((item) => (
               <details
                 key={item.question}
                 className="group rounded-[32px] border border-[#111111]/10 bg-[#F8F5EF] transition-all open:border-[#C9A96E]/50"
@@ -835,7 +940,7 @@ export default function ProposalGiftsPage() {
         </div>
       </section>
 
-      {/* ===== FAQ ===== */}
+      {/* ===== FAQ (focused on meaning/style/emotion - complementary to People Also Ask) ===== */}
       <section id="faq" className="bg-[#F8F5EF] px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 text-center">
@@ -845,49 +950,12 @@ export default function ProposalGiftsPage() {
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
               Frequently Asked Questions
             </h2>
+            <p className="mx-auto mt-4 max-w-xl text-[#111111]/60">
+              Deeper guidance on choosing the perfect proposal gift.
+            </p>
           </div>
           <div className="space-y-4">
-            {[
-              {
-                question: 'What is the best proposal gift?',
-                answer:
-                  'The best proposal gift reflects your partner\'s story and makes the moment feel personal. Custom jewelry, a memory box, or a tailored experience are great starting points.',
-              },
-              {
-                question: 'Do I need a gift besides the ring?',
-                answer: 'A gift is optional, but it adds meaning. If you choose a gift, make it thoughtful and tied to your relationship for the best impact.',
-              },
-              {
-                question: 'What should I put in a proposal box?',
-                answer:
-                  'Include personal items like a love note, favorite photos, a meaningful keepsake, and the ring reveal. Keep the story clear and the presentation elegant.',
-              },
-              {
-                question: 'Are personalized proposal gifts worth it?',
-                answer:
-                  'Yes. Personalized gifts show effort and thoughtfulness, making the proposal feel uniquely designed for your partner.',
-              },
-              {
-                question: 'How do I choose a proposal gift for him?',
-                answer:
-                  'Think about his passions, favorite moments together, and what would surprise him in a meaningful way. Personalized keepsakes and experience gifts are great for him.',
-              },
-              {
-                question: 'Which destinations are best for proposals?',
-                answer:
-                  'Paris, Maldives, Santorini, Venice, Bali, and Udaipur are top romantic destinations. Pair a destination with a thoughtful gift for a memorable experience.',
-              },
-              {
-                question: 'Can proposal gifts be experience-based?',
-                answer:
-                  'Definitely. Experience-based gifts like private dinners, hot air balloons, and weekend escapes often create the strongest memories.',
-              },
-              {
-                question: 'How do I make my proposal gift feel meaningful?',
-                answer:
-                  'Choose something tied to your story, present it in a thoughtful way, and make sure it matches your partner\'s style and the feeling you want to create.',
-              },
-            ].map((faq) => (
+            {faqList.map((faq) => (
               <details
                 key={faq.question}
                 className="group rounded-[32px] border border-[#111111]/10 bg-white transition-all open:border-[#C9A96E]/50"
@@ -950,11 +1018,10 @@ export default function ProposalGiftsPage() {
       </section>
 
       {/* ===== JSON-LD SCHEMA ===== */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema) }} />
+    
+      {/* ═══ GIFT FINDER ═══ */}
+      <GiftFinderBanner heading="Still Planning?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect proposal gift based on your relationship stage, personality, and budget." />
     </main>
   );
 }

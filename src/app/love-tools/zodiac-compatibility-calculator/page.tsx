@@ -741,7 +741,6 @@ export default function ZodiacCompatibilityPage() {
             description: "Calculate zodiac love compatibility, sun sign, moon sign, rising sign, romance, trust, communication match, and marriage potential.",
             url: "https://myloveverse.com/love-tools/zodiac-compatibility-calculator",
             browserRequirements: "Requires JavaScript",
-            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
             author: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
           }),
         }}
@@ -751,13 +750,12 @@ export default function ZodiacCompatibilityPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
+            "@type": "WebApplication",
             name: "Zodiac Compatibility Calculator",
             applicationCategory: "EntertainmentApplication",
             operatingSystem: "Web",
             description: "Free zodiac compatibility calculator by birth date for love match, soulmate, and relationship insights.",
             url: "https://myloveverse.com/love-tools/zodiac-compatibility-calculator",
-            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
             author: { "@type": "Organization", name: "LoveVerse" },
           }),
         }}

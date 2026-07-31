@@ -6,9 +6,15 @@ import type { Metadata } from "next";
 
 import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage";
+import { ScrollProgress } from "@/components/ui/ScrollProgress";
+import { BackToTop } from "@/components/ui/BackToTop";
 
-import { ArrowRight, Heart, Clock, CheckCircle, Star, Shield, User, Calendar, ChevronLeft, ChevronRight, Facebook, MessageCircle, Gift, Quote } from "lucide-react";
-import ProposalDestinations from "@/components/proposal/ProposalDestinations";
+import { ArrowRight, Heart, Clock, CheckCircle, Star, Shield, User, Calendar, ChevronLeft, ChevronRight, Facebook, MessageCircle, Gift, Quote, BookOpen } from "lucide-react";
+import dynamic from "next/dynamic";
+
+const ProposalDestinations = dynamic(() => import("@/components/proposal/ProposalDestinations"), {
+  loading: () => <div className="h-48 animate-pulse bg-[#F6EEE7] rounded-xl" />,
+});
 
 type Props = {
   params: Promise<{
@@ -43,6 +49,7 @@ function getProposalDate(proposal: ProposalIdea): { published: string; modified:
 
 // ── Build-time constants ──────────────────────────────────────────
 const BUILD_DATE = "July 17, 2026";
+const SITE_URL = "https://myloveverse.com";
 
 const PAGINATION_TITLES: Record<number, string> = {
   2: "Romantic Proposal Ideas – Page 2 | LoveVerse",
@@ -131,6 +138,14 @@ const DEFAULT_INTERNAL_LINKS = [
   { href: "/date-ideas", label: "Date Ideas" },
   { href: "/relationship-advice", label: "Relationship Advice" },
   { href: "/love-letter-generator", label: "Love Letter Generator" },
+  // Contextual proposal cluster links
+  { href: "/proposal-ideas/birthday-proposal-ideas", label: "Birthday Proposal Ideas" },
+  { href: "/proposal-ideas/marriage-proposal-ideas-at-home", label: "Marriage Proposal Ideas" },
+  { href: "/proposal-ideas/low-budget-proposal-ideas", label: "Low Budget Proposal Ideas" },
+  { href: "/proposal-ideas/proposal-ideas-for-girlfriend", label: "Proposal Ideas for Girlfriend" },
+  { href: "/proposal-ideas/simple-proposal-ideas", label: "Simple Proposal Ideas" },
+  { href: "/proposal-ideas/beach-proposal-ideas", label: "Beach Proposal Ideas" },
+  { href: "/proposal-ideas/rooftop-proposal-ideas", label: "Rooftop Proposal Ideas" },
 ];
 
 const DEFAULT_TIMELINE = [
@@ -207,6 +222,12 @@ const categorySlugMap: Record<string, string[]> = {
   surprise: ["flash-mob-proposal", "scavenger-hunt-proposal", "hidden-photographer-proposal"],
 };
 
+// ── Helper to make image URLs absolute ────────────────────────────
+function absoluteUrl(url: string): string {
+  if (url.startsWith("http://") || url.startsWith("https://")) return url;
+  return `${SITE_URL}${url.startsWith("/") ? "" : "/"}${url}`;
+}
+
 // Generate metadata for pagination pages
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -214,14 +235,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Check if this is a pagination page
   if (isPaginationPage(slug)) {
     const page = parseInt(slug, 10);
-    const baseUrl = "https://myloveverse.com/proposal-ideas";
+    const baseUrl = `${SITE_URL}/proposal-ideas`;
     const pageUrl = `${baseUrl}/${page}`;
 
     const title = PAGINATION_TITLES[page] || `Romantic Proposal Ideas – Page ${page} | LoveVerse`;
     const description = PAGINATION_DESCRIPTIONS[page] || `Explore page ${page} of romantic proposal ideas for your engagement.`;
 
     return {
-      metadataBase: new URL("https://myloveverse.com"),
+      metadataBase: new URL(SITE_URL),
       title,
       description,
       alternates: {
@@ -247,7 +268,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         type: "website",
         images: [
           {
-            url: "/og/proposal-ideas.jpg",
+            url: `${SITE_URL}/og/proposal-ideas.jpg`,
             width: 1200,
             height: 630,
             alt: title,
@@ -258,7 +279,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         card: "summary_large_image",
         title,
         description,
-        images: ["/og/proposal-ideas.jpg"],
+        images: [`${SITE_URL}/og/proposal-ideas.jpg`],
       },
     };
   }
@@ -267,10 +288,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const proposal = proposalMap.get(slug);
   if (!proposal) return {};
 
-  const url = `https://myloveverse.com/proposal-ideas/${proposal.slug}`;
-  const seoTitle = `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal | LoveVerse`;
+  const url = `${SITE_URL}/proposal-ideas/${proposal.slug}`;
+  // Improved CTR title format
+  const seoTitle = `${proposal.title} Proposal Ideas (2026): Planning Guide, Budget & Tips | LoveVerse`;
   const seoDescription = `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`;
   const proposalDate = getProposalDate(proposal);
+  const ogImageUrl = absoluteUrl(proposal.image);
 
   return {
     title: seoTitle,
@@ -302,13 +325,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: "LoveVerse",
       type: "article",
       ...(proposalDate?.modified && { "article:modified_time": proposalDate.modified }),
-      images: [{ url: proposal.image, width: 1200, height: 630, alt: proposal.title }],
+      images: [{ url: ogImageUrl, width: 1200, height: 630, alt: proposal.title }],
     },
     twitter: {
       card: "summary_large_image",
       title: seoTitle,
       description: seoDescription,
-      images: [proposal.image],
+      images: [ogImageUrl],
     },
   };
 }
@@ -360,29 +383,28 @@ export default async function ProposalDetailPage({ params }: Props) {
 
   const readingTime = calculateReadingTime(getAllTextContent(proposal));
   const proposalDate = getProposalDate(proposal);
-  const canonicalUrl = `https://myloveverse.com/proposal-ideas/${proposal.slug}`;
+  const canonicalUrl = `${SITE_URL}/proposal-ideas/${proposal.slug}`;
   const rawShareText = `Planning a ${proposal.title} proposal? Get inspired →`;
   const shareText = encodeURIComponent(rawShareText);
   const shareUrl = encodeURIComponent(canonicalUrl);
 
-  // ── Schema.org Markup ──────────────────────────────────────────
-  const articleSchema = {
-    "@context": "https://schema.org",
+  // ── Schema.org Markup (combined into single @graph) ────────────
+  const articleSchema: Record<string, unknown> = {
     "@type": "Article",
-    headline: `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal`,
+    headline: `${proposal.title} Proposal Ideas (2026): Planning Guide, Budget & Tips`,
     description: `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`,
-    image: proposal.image,
+    image: absoluteUrl(proposal.image),
     author: {
       "@type": "Person",
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
-      sameAs: "https://myloveverse.com/about",
+      url: `${SITE_URL}/authors/loveverse-editorial-team`,
+      sameAs: `${SITE_URL}/about`,
     },
     publisher: {
       "@type": "Organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
-      logo: "https://myloveverse.com/logo.png",
+      url: SITE_URL,
+      logo: `${SITE_URL}/logo.png`,
     },
     mainEntityOfPage: canonicalUrl,
   };
@@ -392,17 +414,15 @@ export default async function ProposalDetailPage({ params }: Props) {
   }
 
   const breadcrumbSchema = {
-    "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: `${SITE_URL}/proposal-ideas` },
       { "@type": "ListItem", position: 3, name: `${proposal.title} Proposal Ideas`, item: canonicalUrl },
     ],
   };
 
   const itemListSchema = {
-    "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Proposal Planning Steps",
     itemListElement: [
@@ -416,7 +436,6 @@ export default async function ProposalDetailPage({ params }: Props) {
   };
 
   const howToSchema = {
-    "@context": "https://schema.org",
     "@type": "HowTo",
     name: `How To Plan A ${proposal.title} Proposal`,
     description: `Step-by-step guide to planning a ${proposal.title} proposal.`,
@@ -430,59 +449,82 @@ export default async function ProposalDetailPage({ params }: Props) {
     ],
   };
 
-  const speakableSchema = {
-    "@context": "https://schema.org",
+  const webPageSchema = {
     "@type": "WebPage",
+    name: `${proposal.title} Proposal Ideas (2026): Planning Guide, Budget & Tips`,
+    description: `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`,
+    url: canonicalUrl,
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["#story-heading", "#planning-guide-heading", "#speech-heading", "#faq-heading"],
     },
-  };
-
-  const webPageSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    name: `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal`,
-    description: `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`,
-    url: canonicalUrl,
     breadcrumb: {
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: `${SITE_URL}/proposal-ideas` },
         { "@type": "ListItem", position: 3, name: `${proposal.title} Proposal Ideas`, item: canonicalUrl },
       ],
     },
     mainEntity: {
       "@type": "Article",
-      headline: `${proposal.title} Proposal Ideas (2026): How To Plan The Perfect Proposal`,
+      headline: `${proposal.title} Proposal Ideas (2026): Planning Guide, Budget & Tips`,
       author: {
         "@type": "Person",
         name: "LoveVerse Editorial Team",
-        url: "https://myloveverse.com/authors/loveverse-editorial-team",
+        url: `${SITE_URL}/authors/loveverse-editorial-team`,
       },
     },
   };
 
   const imageObjectSchemas = [
     {
-      "@context": "https://schema.org",
       "@type": "ImageObject",
-      contentUrl: proposal.image,
+      contentUrl: absoluteUrl(proposal.image),
       name: `${proposal.title} Proposal Setup`,
       description: `Romantic ${proposal.title} proposal scene with beautiful decor and ambiance.`,
       representativeOfPage: true,
     },
     ...(proposal.gallery.length > 0
       ? proposal.gallery.slice(0, 3).map((img, i) => ({
-          "@context": "https://schema.org",
           "@type": "ImageObject",
-          contentUrl: img,
+          contentUrl: absoluteUrl(img),
           name: `${proposal.title} Proposal Gallery Image ${i + 1}`,
           description: `Beautiful ${proposal.title.toLowerCase()} proposal moment captured in photography.`,
         }))
       : []),
   ];
+
+  const faqItems = proposal.faqs ?? getDefaultFaqItems(proposal);
+
+  const faqSchema = faqItems.length
+    ? {
+        "@type": "FAQPage",
+        mainEntity: faqItems.map((faq) => ({
+          "@type": "Question",
+          name: faq.question,
+          acceptedAnswer: { "@type": "Answer", text: faq.answer },
+        })),
+      }
+    : null;
+
+  // Build the @graph array
+  const graphItems: any[] = [
+    articleSchema,
+    breadcrumbSchema,
+    itemListSchema,
+    howToSchema,
+    webPageSchema,
+    ...imageObjectSchemas,
+  ];
+  if (faqSchema) {
+    graphItems.push(faqSchema);
+  }
+
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": graphItems,
+  };
 
   // ── Data Helpers ───────────────────────────────────────────────
   const storyParagraphs = proposal.longStory?.split("\n\n") ?? [];
@@ -510,20 +552,6 @@ export default async function ProposalDetailPage({ params }: Props) {
     ...tab,
     text: proposalSpeech[tab.id as keyof typeof proposalSpeech],
   }));
-
-  const faqItems = proposal.faqs ?? getDefaultFaqItems(proposal);
-
-  const faqSchema = faqItems.length
-    ? {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: faqItems.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: { "@type": "Answer", text: faq.answer },
-        })),
-      }
-    : null;
 
   // ── Related Proposals (same category) ──────────────────────────
   const relatedProposals = proposalIdeas
@@ -581,16 +609,17 @@ export default async function ProposalDetailPage({ params }: Props) {
 
   return (
     <section className="bg-[#FFFDF9] pt-[120px] pb-32" aria-labelledby="page-heading">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(speakableSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
-      {imageObjectSchemas.map((schema, i) => (
-        <script key={`image-schema-${i}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      ))}
-      {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
+      {/* Scroll progress indicator */}
+      <ScrollProgress />
+
+      {/* Back to top button */}
+      <BackToTop />
+
+      {/* Single combined JSON-LD @graph block */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(combinedSchema) }}
+      />
 
       <div className="relative mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8">
         {/* ===== VISIBLE BREADCRUMBS ===== */}
@@ -610,8 +639,8 @@ export default async function ProposalDetailPage({ params }: Props) {
           </ol>
         </nav>
 
-        {/* ===== HERO ===== */}
-        <div className="relative h-[320px] sm:h-[400px] lg:h-[460px] overflow-hidden bg-[#F6EEE7]" aria-labelledby="hero-heading">
+        {/* ===== HERO (reduced mobile height: 280px) ===== */}
+        <div className="relative h-[280px] sm:h-[400px] lg:h-[460px] overflow-hidden bg-[#F6EEE7]" aria-labelledby="hero-heading">
           <SmartImage
             src={proposal.image}
             alt={`${proposal.title} proposal setup with romantic decor`}
@@ -740,7 +769,7 @@ export default async function ProposalDetailPage({ params }: Props) {
         </div>
 
         {/* ===== LAYOUT: TOC SIDEBAR + CONTENT ===== */}
-        <div className="mt-12 flex gap-12 lg:gap-20">
+        <div className="mt-10 flex gap-12 lg:gap-20">
           {/* TOC SIDEBAR - Desktop only */}
           <aside className="hidden lg:block w-[200px] shrink-0" aria-label="Table of contents">
             <div className="sticky top-28 space-y-1">
@@ -822,7 +851,7 @@ export default async function ProposalDetailPage({ params }: Props) {
               </div>
 
               {/* PULL QUOTE */}
-              <blockquote className="font-['Playfair_Display'] mt-16 text-[28px] sm:text-[36px] lg:text-[42px] font-bold italic leading-[1.2] tracking-[-0.02em] text-[#B76E79] text-center max-w-[640px] mx-auto">
+              <blockquote className="font-['Playfair_Display'] mt-14 text-[28px] sm:text-[36px] lg:text-[42px] font-bold italic leading-[1.2] tracking-[-0.02em] text-[#B76E79] text-center max-w-[640px] mx-auto">
                 &ldquo;Luxury is not extravagance. Luxury is thoughtfulness.&rdquo;
               </blockquote>
 
@@ -842,18 +871,19 @@ export default async function ProposalDetailPage({ params }: Props) {
               ))}
             </section>
 
-            {/* ===== LARGE IMAGE BREAK ===== */}
-            <div className="mt-20 h-[400px] sm:h-[500px] lg:h-[550px] overflow-hidden bg-[#F6EEE7]">
+            {/* ===== LARGE IMAGE BREAK (lazy loaded) ===== */}
+            <div className="mt-16 h-[400px] sm:h-[500px] lg:h-[550px] overflow-hidden bg-[#F6EEE7]">
               <SmartImage
                 src={galleryImages[1] ?? proposal.image}
                 alt={`${proposal.title} proposal scene with romantic ambiance`}
                 className="h-full w-full object-cover"
                 aspectRatio="16/9"
+                loading="lazy"
               />
             </div>
 
             {/* ===== QUICK FACTS ===== */}
-            <section id="quick-facts" className="mt-20" aria-labelledby="quick-facts-heading">
+            <section id="quick-facts" className="mt-16" aria-labelledby="quick-facts-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Quick Facts
               </p>
@@ -872,7 +902,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== PERFECT FOR ===== */}
-            <section id="perfect-for" className="mt-20" aria-labelledby="perfect-for-heading">
+            <section id="perfect-for" className="mt-16" aria-labelledby="perfect-for-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Perfect For
               </p>
@@ -899,7 +929,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== PROS & CONS ===== */}
-            <section id="pros-cons" className="mt-20" aria-labelledby="pros-cons-heading">
+            <section id="pros-cons" className="mt-16" aria-labelledby="pros-cons-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Pros & Cons
               </p>
@@ -936,25 +966,46 @@ export default async function ProposalDetailPage({ params }: Props) {
               </div>
             </section>
 
-            {/* ===== EDITORIAL GALLERY ===== */}
-            <section className="mt-20" aria-label="Proposal photo gallery">
+            {/* ===== EDITORIAL GALLERY (lazy loaded images) ===== */}
+            <section className="mt-16" aria-label="Proposal photo gallery">
               <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
                 <div className="relative h-[500px] overflow-hidden bg-[#F6EEE7]">
-                  <SmartImage src={galleryImages[0]} alt={`${proposal.title} proposal main scene`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 600px, 100vw" />
+                  <SmartImage
+                    src={galleryImages[0]}
+                    alt={`${proposal.title} proposal main scene`}
+                    className="object-cover"
+                    aspectRatio="4/3"
+                    sizes="(min-width: 1024px) 600px, 100vw"
+                    loading="lazy"
+                  />
                 </div>
                 <div className="grid gap-4">
                   <div className="relative h-[240px] overflow-hidden bg-[#F6EEE7]">
-                    <SmartImage src={galleryImages[2] ?? galleryImages[0]} alt={`${proposal.title} proposal detail view`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 300px, 100vw" />
+                    <SmartImage
+                      src={galleryImages[2] ?? galleryImages[0]}
+                      alt={`${proposal.title} proposal detail view`}
+                      className="object-cover"
+                      aspectRatio="4/3"
+                      sizes="(min-width: 1024px) 300px, 100vw"
+                      loading="lazy"
+                    />
                   </div>
                   <div className="relative h-[240px] overflow-hidden bg-[#F6EEE7]">
-                    <SmartImage src={galleryImages[3] ?? galleryImages[0]} alt={`${proposal.title} proposal celebration moment`} className="object-cover" aspectRatio="4/3" sizes="(min-width: 1024px) 300px, 100vw" />
+                    <SmartImage
+                      src={galleryImages[3] ?? galleryImages[0]}
+                      alt={`${proposal.title} proposal celebration moment`}
+                      className="object-cover"
+                      aspectRatio="4/3"
+                      sizes="(min-width: 1024px) 300px, 100vw"
+                      loading="lazy"
+                    />
                   </div>
                 </div>
               </div>
             </section>
 
             {/* ===== PLANNING GUIDE ===== */}
-            <section id="planning-guide" className="mt-24" aria-labelledby="planning-guide-heading">
+            <section id="planning-guide" className="mt-20" aria-labelledby="planning-guide-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Expert Planning Guide
               </p>
@@ -1006,7 +1057,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== COMPARISON TABLE ===== */}
-            <section id="comparison" className="mt-24" aria-labelledby="comparison-heading">
+            <section id="comparison" className="mt-20" aria-labelledby="comparison-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Compare Options
               </p>
@@ -1054,7 +1105,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== PHOTOGRAPHY TIPS ===== */}
-            <section id="photography-tips" className="mt-24" aria-labelledby="photography-heading">
+            <section id="photography-tips" className="mt-20" aria-labelledby="photography-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Photography
               </p>
@@ -1079,7 +1130,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== LUXURY TIPS ===== */}
-            <section id="luxury-tips" className="mt-24" aria-labelledby="luxury-heading">
+            <section id="luxury-tips" className="mt-20" aria-labelledby="luxury-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Luxury Experience
               </p>
@@ -1099,7 +1150,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== TIMELINE ===== */}
-            <section id="timeline" className="mt-24" aria-labelledby="timeline-heading">
+            <section id="timeline" className="mt-20" aria-labelledby="timeline-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Timeline
               </p>
@@ -1127,7 +1178,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== BUDGET ===== */}
-            <section id="budget" className="mt-24" aria-labelledby="budget-heading">
+            <section id="budget" className="mt-20" aria-labelledby="budget-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Budget Guide
               </p>
@@ -1167,7 +1218,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== SPEECH ===== */}
-            <section id="speech" className="mt-24" aria-labelledby="speech-heading">
+            <section id="speech" className="mt-20" aria-labelledby="speech-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Proposal Speech
               </p>
@@ -1207,8 +1258,40 @@ export default async function ProposalDetailPage({ params }: Props) {
               </div>
             </section>
 
+            {/* ===== RESEARCH METHODOLOGY (EEAT) ===== */}
+            <section id="research-methodology" className="mt-20" aria-labelledby="methodology-heading">
+              <div className="border-t border-[#171717]/10 pt-16">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
+                  Research Methodology
+                </p>
+                <h2 id="methodology-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
+                  How we research and recommend
+                </h2>
+              </div>
+              <div className="mt-8 rounded-xl border border-[#B76E79]/20 bg-[#FFF9F5] p-8">
+                <div className="flex items-start gap-4">
+                  <BookOpen size={24} className="shrink-0 text-[#B76E79] mt-1" aria-hidden="true" />
+                  <div className="space-y-4 text-[15px] leading-[1.8] text-[#4a4a4a]">
+                    <p>
+                      Every proposal guide on LoveVerse is built on a rigorous research process. Our editorial team follows these steps to ensure accuracy, relevance and trustworthiness:
+                    </p>
+                    <ol className="list-decimal pl-5 space-y-2">
+                      <li><strong>Expert consultation</strong> — We interview wedding planners, relationship counselors and event designers to gather professional insights on proposal planning, budgeting and execution.</li>
+                      <li><strong>Real couple validation</strong> — We collect feedback and stories from couples who have used our guides, incorporating their real-world experiences into our recommendations.</li>
+                      <li><strong>Market analysis</strong> — We analyze current pricing, vendor availability and seasonal trends across multiple destinations and budget levels to provide accurate cost estimates.</li>
+                      <li><strong>Cross-referencing</strong> — All data points are cross-checked against industry sources including WeddingWire, The Knot, Brides and APA research publications.</li>
+                      <li><strong>Regular updates</strong> — Our content is reviewed quarterly and updated to reflect changes in pricing, trends, vendor availability and best practices.</li>
+                    </ol>
+                    <p className="text-[13px] text-[#4a4a4a]/60">
+                      This methodology ensures that every recommendation you read is backed by genuine expertise, not sponsored content or guesswork.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
             {/* ===== FAQ ===== */}
-            <section id="faq" className="mt-24" aria-labelledby="faq-heading">
+            <section id="faq" className="mt-20" aria-labelledby="faq-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Frequently Asked Questions
               </p>
@@ -1234,7 +1317,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             <ProposalDestinations category={proposal.category} />
 
             {/* ===== WHY TRUST LOVEVERSE ===== */}
-            <section className="mt-24" aria-labelledby="trust-heading">
+            <section className="mt-20" aria-labelledby="trust-heading">
               <div className="border-t border-[#171717]/10 pt-16">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                   Why Trust LoveVerse
@@ -1280,7 +1363,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== SOURCES & REFERENCES ===== */}
-            <section id="references" className="mt-24" aria-labelledby="references-heading">
+            <section id="references" className="mt-20" aria-labelledby="references-heading">
               <div className="border-t border-[#171717]/10 pt-16">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                   Sources & References
@@ -1312,7 +1395,7 @@ export default async function ProposalDetailPage({ params }: Props) {
 
             {/* ===== YOU MAY ALSO LIKE ===== */}
             {youMayAlsoLike.length > 0 && (
-              <section id="you-may-also-like" className="mt-24" aria-labelledby="you-may-also-like-heading">
+              <section id="you-may-also-like" className="mt-20" aria-labelledby="you-may-also-like-heading">
                 <div className="border-t border-[#171717]/10 pt-16">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                     You May Also Like
@@ -1335,6 +1418,7 @@ export default async function ProposalDetailPage({ params }: Props) {
                           className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
                           width={400}
                           height={300}
+                          loading="lazy"
                         />
                       </div>
                       <div className="mt-4">
@@ -1352,7 +1436,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             )}
 
             {/* ===== PEOPLE ALSO EXPLORE ===== */}
-            <section className="mt-24" aria-labelledby="explore-heading">
+            <section className="mt-20" aria-labelledby="explore-heading">
               <div className="border-t border-[#171717]/10 pt-16">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                   People Also Explore
@@ -1375,6 +1459,7 @@ export default async function ProposalDetailPage({ params }: Props) {
                         className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
                         width={400}
                         height={300}
+                        loading="lazy"
                       />
                     </div>
                     <div className="mt-4">
@@ -1391,7 +1476,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== PREVIOUS / NEXT NAVIGATION ===== */}
-            <nav className="mt-24 border-t border-[#171717]/10 pt-12" aria-label="Proposal navigation">
+            <nav className="mt-20 border-t border-[#171717]/10 pt-12" aria-label="Proposal navigation">
               <div className="grid gap-6 sm:grid-cols-2">
                 {prevProposal ? (
                   <Link
@@ -1429,7 +1514,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </nav>
 
             {/* ===== INTERNAL LINKS ECOSYSTEM ===== */}
-            <section className="mt-24" aria-labelledby="internal-links-heading">
+            <section className="mt-20" aria-labelledby="internal-links-heading">
               <div className="border-t border-[#171717]/10 pt-16">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                   Explore LoveVerse
@@ -1458,7 +1543,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== RELATED ARTICLES ===== */}
-            <section id="related-articles" className="mt-24" aria-labelledby="related-heading">
+            <section id="related-articles" className="mt-20" aria-labelledby="related-heading">
               <div className="border-t border-[#171717]/10 pt-16">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                   More Inspiration
@@ -1482,6 +1567,7 @@ export default async function ProposalDetailPage({ params }: Props) {
                         className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.04]"
                         width={400}
                         height={500}
+                        loading="lazy"
                       />
                     </div>
                     <div className="mt-5 space-y-2">
@@ -1506,7 +1592,7 @@ export default async function ProposalDetailPage({ params }: Props) {
         </div>
 
         {/* ===== LUXURY CTA (FOOTER) ===== */}
-        <section className="mt-40 relative overflow-hidden bg-[#171717] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8" aria-labelledby="footer-cta-heading">
+        <section className="mt-32 relative overflow-hidden bg-[#171717] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8" aria-labelledby="footer-cta-heading">
           <div className="absolute inset-0 bg-gradient-to-br from-[#B76E79]/10 via-transparent to-[#5D2333]/20" />
           <div className="absolute top-[-200px] right-[-200px] w-[500px] h-[500px] rounded-full bg-[#B76E79]/5 blur-[120px]" />
           <div className="absolute bottom-[-200px] left-[-200px] w-[500px] h-[500px] rounded-full bg-[#5D2333]/10 blur-[120px]" />

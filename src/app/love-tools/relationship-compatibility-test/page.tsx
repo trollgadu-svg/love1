@@ -29,62 +29,125 @@ import {
   RefreshCw as RefreshIcon,
   BookOpen,
   Lightbulb,
+  BarChart3,
+  GraduationCap,
+  Search,
+  Link2,
 } from "lucide-react";
 import SectionDivider from "@/components/common/SectionDivider";
 
-/* ---------- QUIZ STEPS ---------- */
-const STEPS = [
-  { id: 1, label: "Your Names" },
-  { id: 2, label: "Communication" },
-  { id: 3, label: "Trust" },
-  { id: 4, label: "Conflict Resolution" },
-  { id: 5, label: "Future Goals" },
-  { id: 6, label: "Romantic Connection" },
+/* ====================================================================
+   QUESTION BANK – 23 questions across 10 categories
+   ==================================================================== */
+interface Question {
+  id: number;
+  category: string;
+  text: string;
+  options: { value: number; label: string; desc: string }[];
+}
+
+const AGREE_OPTIONS = [
+  { value: 4, label: "Strongly Agree", desc: "This describes us perfectly" },
+  { value: 3, label: "Agree", desc: "This is mostly true for us" },
+  { value: 2, label: "Disagree", desc: "This is somewhat true" },
+  { value: 1, label: "Strongly Disagree", desc: "This doesn't describe us" },
 ];
 
-const COMMUNICATION_OPTIONS = [
-  { value: 4, label: "Always", desc: "We share everything openly" },
-  { value: 3, label: "Often", desc: "Most things are discussed freely" },
-  { value: 2, label: "Sometimes", desc: "Some topics are hard to discuss" },
-  { value: 1, label: "Rarely", desc: "We struggle to communicate" },
+const FREQUENCY_OPTIONS = [
+  { value: 4, label: "Always", desc: "This happens all the time" },
+  { value: 3, label: "Often", desc: "This happens regularly" },
+  { value: 2, label: "Sometimes", desc: "This happens occasionally" },
+  { value: 1, label: "Rarely", desc: "This rarely or never happens" },
 ];
 
-const TRUST_OPTIONS = [
-  { value: 4, label: "Completely", desc: "Unshakable trust in each other" },
-  { value: 3, label: "Mostly", desc: "Trust with minor doubts" },
-  { value: 2, label: "Occasionally", desc: "Trust is sometimes questioned" },
-  { value: 1, label: "Not Much", desc: "Trust is a challenge" },
+const QUALITY_OPTIONS = [
+  { value: 4, label: "Excellent", desc: "This is a major strength for us" },
+  { value: 3, label: "Good", desc: "This is solid between us" },
+  { value: 2, label: "Fair", desc: "There's room for improvement" },
+  { value: 1, label: "Needs Work", desc: "This is challenging for us" },
 ];
 
-const CONFLICT_OPTIONS = [
-  { value: 4, label: "Discuss Calmly", desc: "We resolve disagreements peacefully" },
-  { value: 3, label: "Need Time", desc: "We take space then talk" },
-  { value: 2, label: "Frequent Arguments", desc: "Disagreements escalate often" },
-  { value: 1, label: "Avoid Discussion", desc: "We avoid conflict entirely" },
+const COMFORT_OPTIONS = [
+  { value: 4, label: "Very Comfortable", desc: "We handle this naturally" },
+  { value: 3, label: "Comfortable", desc: "We manage this well" },
+  { value: 2, label: "Somewhat Uncomfortable", desc: "This can be awkward" },
+  { value: 1, label: "Uncomfortable", desc: "We struggle with this" },
 ];
 
-const FUTURE_OPTIONS = [
-  { value: 4, label: "Strongly", desc: "Completely aligned life visions" },
-  { value: 3, label: "Mostly", desc: "Similar goals with minor differences" },
-  { value: 2, label: "Somewhat", desc: "Some goals differ significantly" },
-  { value: 1, label: "No", desc: "Very different life paths" },
+const SATISFACTION_OPTIONS = [
+  { value: 4, label: "Very Satisfied", desc: "This area feels great to us" },
+  { value: 3, label: "Satisfied", desc: "This area is generally good" },
+  { value: 2, label: "Neutral", desc: "This could be better" },
+  { value: 1, label: "Dissatisfied", desc: "This area needs attention" },
 ];
 
-const ROMANCE_OPTIONS = [
-  { value: 4, label: "Extremely Strong", desc: "Intense romantic chemistry" },
-  { value: 3, label: "Strong", desc: "Solid romantic connection" },
-  { value: 2, label: "Moderate", desc: "Room for more passion" },
-  { value: 1, label: "Weak", desc: "Romance needs rekindling" },
+const QUESTION_BANK: Question[] = [
+  // Communication (Q1–Q3)
+  { id: 1, category: "Communication", text: "How openly do you and your partner share your true feelings with each other?", options: FREQUENCY_OPTIONS },
+  { id: 2, category: "Communication", text: "How well does your partner listen and understand your perspective?", options: QUALITY_OPTIONS },
+  { id: 3, category: "Communication", text: "How comfortable are you discussing difficult or sensitive topics together?", options: COMFORT_OPTIONS },
+
+  // Trust (Q4–Q6)
+  { id: 4, category: "Trust", text: "How much do you trust your partner to be faithful and honest?", options: AGREE_OPTIONS },
+  { id: 5, category: "Trust", text: "How secure do you feel in your relationship?", options: AGREE_OPTIONS },
+  { id: 6, category: "Trust", text: "How confident are you that your partner has your best interests at heart?", options: AGREE_OPTIONS },
+
+  // Conflict Resolution (Q7–Q9)
+  { id: 7, category: "Conflict Resolution", text: "How constructively do you handle disagreements?", options: QUALITY_OPTIONS },
+  { id: 8, category: "Conflict Resolution", text: "After a conflict, how quickly do you reconnect and move forward?", options: FREQUENCY_OPTIONS },
+  { id: 9, category: "Conflict Resolution", text: "How fair and respectful are your arguments?", options: QUALITY_OPTIONS },
+
+  // Emotional Intimacy (Q10–Q11)
+  { id: 10, category: "Emotional Intimacy", text: "How emotionally connected do you feel to your partner?", options: QUALITY_OPTIONS },
+  { id: 11, category: "Emotional Intimacy", text: "How comfortable are you being vulnerable and sharing your deepest thoughts?", options: COMFORT_OPTIONS },
+
+  // Shared Values (Q12–Q13)
+  { id: 12, category: "Shared Values", text: "How aligned are your core values and beliefs about life?", options: AGREE_OPTIONS },
+  { id: 13, category: "Shared Values", text: "How similar are your priorities when it comes to what matters most?", options: AGREE_OPTIONS },
+
+  // Finances (Q14–Q15)
+  { id: 14, category: "Finances", text: "How aligned are your financial habits and spending styles?", options: AGREE_OPTIONS },
+  { id: 15, category: "Finances", text: "How comfortable are you discussing money and financial decisions together?", options: COMFORT_OPTIONS },
+
+  // Family Goals (Q16–Q17)
+  { id: 16, category: "Family Goals", text: "How aligned are your views on having children and raising a family (if applicable)?", options: AGREE_OPTIONS },
+  { id: 17, category: "Family Goals", text: "How well do you integrate with each other's extended family and traditions?", options: QUALITY_OPTIONS },
+
+  // Physical Affection (Q18–Q19)
+  { id: 18, category: "Physical Affection", text: "How satisfied are you with the level of physical intimacy in your relationship?", options: SATISFACTION_OPTIONS },
+  { id: 19, category: "Physical Affection", text: "How often do you express affection through touch, hugs, or small gestures?", options: FREQUENCY_OPTIONS },
+
+  // Personal Growth (Q20–Q21)
+  { id: 20, category: "Personal Growth", text: "How much does your partner support your personal growth and ambitions?", options: AGREE_OPTIONS },
+  { id: 21, category: "Personal Growth", text: "How much do you feel you grow and evolve together as a couple?", options: AGREE_OPTIONS },
+
+  // Respect (Q22–Q23)
+  { id: 22, category: "Respect", text: "How respected and valued do you feel by your partner?", options: AGREE_OPTIONS },
+  { id: 23, category: "Respect", text: "How well do you respect each other's differences and boundaries?", options: AGREE_OPTIONS },
 ];
 
-/* ---------- RELATIONSHIP TYPES ---------- */
+/* ---------- QUIZ STEPS (group questions by category) ---------- */
+const QUIZ_STEPS: { id: number; label: string; questions: number[] }[] = [
+  { id: 1, label: "Your Names", questions: [] },
+  { id: 2, label: "Communication", questions: [1, 2, 3] },
+  { id: 3, label: "Trust & Respect", questions: [4, 5, 6, 22, 23] },
+  { id: 4, label: "Conflict Resolution", questions: [7, 8, 9] },
+  { id: 5, label: "Emotional Intimacy", questions: [10, 11] },
+  { id: 6, label: "Physical Affection", questions: [18, 19] },
+  { id: 7, label: "Values & Finances", questions: [12, 13, 14, 15] },
+  { id: 8, label: "Family & Growth", questions: [16, 17, 20, 21] },
+];
+
+const TOTAL_STEPS = QUIZ_STEPS.length;
+
+/* ---------- RELATIONSHIP TYPES – practical, descriptive labels ---------- */
 const RELATIONSHIP_TYPES = [
-  { min: 96, label: "Soulmate Match", sub: "An extraordinary cosmic connection" },
-  { min: 90, label: "Twin Flame Energy", sub: "Mirror souls on a spiritual journey" },
-  { min: 82, label: "Power Couple", sub: "Together you can conquer anything" },
-  { min: 74, label: "Romantic Dream Team", sub: "A beautiful partnership built to last" },
-  { min: 64, label: "Lifelong Partners", sub: "Strong foundation for lasting love" },
-  { min: 0, label: "Best Friend Lovers", sub: "A sweet bond with room to grow" },
+  { min: 96, label: "Exceptional Compatibility", sub: "An extraordinary connection across all dimensions" },
+  { min: 90, label: "Strong Long-Term Match", sub: "Excellent foundation for a lasting relationship" },
+  { min: 82, label: "Healthy Relationship", sub: "Solid partnership with room to grow further" },
+  { min: 74, label: "Growing Connection", sub: "Good bond that deepens with intention" },
+  { min: 64, label: "Promising Partnership", sub: "Potential to strengthen with communication and effort" },
+  { min: 0, label: "Needs Improvement", sub: "Opportunity to build stronger foundations together" },
 ];
 
 const getMatchLevel = (pct: number) => {
@@ -105,32 +168,52 @@ function hashNames(name1: string, name2: string) {
   return ((seed % 51) + 50) / 100;
 }
 
+/* ---------- COMPUTE CATEGORY SCORE FROM ANSWERS ---------- */
+function computeCategoryScore(
+  answers: Record<number, number>,
+  questionIds: number[]
+): number {
+  const answered = questionIds.filter((id) => answers[id] !== undefined);
+  if (answered.length === 0) return 2.5; // neutral default
+  const sum = answered.reduce((acc, id) => acc + answers[id], 0);
+  return sum / answered.length;
+}
+
 /* ---------- CALCULATION ---------- */
 function calculateCompatibility(
   name1: string,
   name2: string,
-  scores: {
-    communication: number;
-    trust: number;
-    conflict: number;
-    future: number;
-    romance: number;
-  }
+  answers: Record<number, number>
 ) {
   const nameScore = hashNames(name1, name2);
 
-  const quizTotal = scores.communication + scores.trust + scores.conflict + scores.future + scores.romance;
+  // Map question categories to score dimensions
+  const communicationScore = computeCategoryScore(answers, [1, 2, 3]);
+  const trustScore = computeCategoryScore(answers, [4, 5, 6, 22, 23]);
+  const conflictScore = computeCategoryScore(answers, [7, 8, 9]);
+  const emotionalScore = computeCategoryScore(answers, [10, 11]);
+  const physicalScore = computeCategoryScore(answers, [18, 19]);
+  const valuesScore = computeCategoryScore(answers, [12, 13]);
+  const financeScore = computeCategoryScore(answers, [14, 15]);
+  const familyScore = computeCategoryScore(answers, [16, 17]);
+  const growthScore = computeCategoryScore(answers, [20, 21]);
+
+  // Aggregate into 5 key dimensions (matching original interface)
+  const romanceScore = (emotionalScore + physicalScore) / 2;
+  const futureScore = (valuesScore + financeScore + familyScore + growthScore) / 4;
+
+  const quizTotal = communicationScore + trustScore + conflictScore + futureScore + romanceScore;
   const quizMax = 20;
   const quizScore = quizTotal / quizMax;
 
   const overall = Math.round((nameScore * 0.3 + quizScore * 0.7) * 100);
   const finalScore = Math.min(100, Math.max(30, overall));
 
-  const emotional = Math.min(99, Math.round(finalScore * 0.4 + scores.communication * 15));
-  const trust = Math.min(99, Math.round(finalScore * 0.3 + scores.trust * 17));
-  const communication = Math.min(99, Math.round(finalScore * 0.3 + scores.communication * 18));
-  const romance = Math.min(99, Math.round(finalScore * 0.3 + scores.romance * 18));
-  const futureAlign = Math.min(99, Math.round(finalScore * 0.3 + scores.future * 18));
+  const emotional = Math.min(99, Math.round(finalScore * 0.4 + communicationScore * 15));
+  const trust = Math.min(99, Math.round(finalScore * 0.3 + trustScore * 17));
+  const communication = Math.min(99, Math.round(finalScore * 0.3 + communicationScore * 18));
+  const romance = Math.min(99, Math.round(finalScore * 0.3 + romanceScore * 18));
+  const futureAlign = Math.min(99, Math.round(finalScore * 0.3 + futureScore * 18));
 
   return {
     percentage: finalScore,
@@ -237,7 +320,7 @@ const getInsight = (pct: number) => {
 
 /* ---------- FLOATING ELEMENT ---------- */
 const FloatingElement = ({ icon, className }: { icon: ReactNode; className: string }) => (
-  <div 
+  <div
     className={`absolute pointer-events-none select-none animate-float ${className}`}
     aria-hidden="true"
   >
@@ -281,8 +364,8 @@ function CircularMeter({ percentage, size = 160, strokeWidth = 14, 'aria-label':
   }, [percentage]);
 
   return (
-    <div 
-      className="relative inline-flex items-center justify-center" 
+    <div
+      className="relative inline-flex items-center justify-center"
       style={{ width: size, height: size }}
       role="progressbar"
       aria-valuenow={percentage}
@@ -420,7 +503,7 @@ function BreakdownCard({
   }, [value]);
 
   return (
-    <div 
+    <div
       className="rounded-2xl bg-gradient-to-b from-white/[0.05] to-white/[0.01] border border-white/[0.06] p-5 sm:p-6 text-center hover:border-white/[0.12] hover:shadow-[0_20px_40px_rgba(0,0,0,0.3)] transition-all duration-300 hover:-translate-y-1"
       role="article"
       aria-label={`${label}: ${value}%`}
@@ -478,13 +561,7 @@ export default function RelationshipCompatibilityTestPage() {
   const [step, setStep] = useState(1);
   const [yourName, setYourName] = useState("");
   const [partnerName, setPartnerName] = useState("");
-  const [scores, setScores] = useState({
-    communication: 3,
-    trust: 3,
-    conflict: 3,
-    future: 3,
-    romance: 3,
-  });
+  const [answers, setAnswers] = useState<Record<number, number>>({});
   const [result, setResult] = useState<{
     percentage: number;
     name1: string;
@@ -502,13 +579,15 @@ export default function RelationshipCompatibilityTestPage() {
 
   const resultRef = useRef<HTMLDivElement>(null);
 
+  // Determine if current step's questions are all answered
+  const currentStepQuestions = QUIZ_STEPS[step - 1]?.questions || [];
   const canProceed = useMemo(() => {
     if (step === 1) return yourName.trim().length > 0 && partnerName.trim().length > 0;
-    return true;
-  }, [step, yourName, partnerName]);
+    return currentStepQuestions.every((qId) => answers[qId] !== undefined);
+  }, [step, yourName, partnerName, answers, currentStepQuestions]);
 
   const handleNext = useCallback(() => {
-    if (step < 6 && canProceed) setStep(step + 1);
+    if (step < TOTAL_STEPS && canProceed) setStep(step + 1);
   }, [step, canProceed]);
 
   const handleBack = useCallback(() => {
@@ -520,8 +599,14 @@ export default function RelationshipCompatibilityTestPage() {
       setFormError("Please enter both names to continue");
       return;
     }
+    // Ensure all questions are answered
+    const unanswered = QUESTION_BANK.filter((q) => answers[q.id] === undefined);
+    if (unanswered.length > 0) {
+      setFormError("Please answer all questions before viewing your results");
+      return;
+    }
     setFormError("");
-    const compatibility = calculateCompatibility(yourName, partnerName, scores);
+    const compatibility = calculateCompatibility(yourName, partnerName, answers);
     const seed = Math.abs((yourName.trim() + partnerName.trim()).split("").reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 0));
     setResult({
       percentage: compatibility.percentage,
@@ -538,13 +623,13 @@ export default function RelationshipCompatibilityTestPage() {
     setTimeout(() => {
       resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     }, 100);
-  }, [yourName, partnerName, scores]);
+  }, [yourName, partnerName, answers]);
 
   const resetQuiz = useCallback(() => {
     setStep(1);
     setYourName("");
     setPartnerName("");
-    setScores({ communication: 3, trust: 3, conflict: 3, future: 3, romance: 3 });
+    setAnswers({});
     setResult(null);
     setFormError("");
   }, []);
@@ -563,169 +648,80 @@ export default function RelationshipCompatibilityTestPage() {
     }
   }, [result]);
 
+  /* ---------- RENDER QUESTIONS FOR A GIVEN STEP ---------- */
+  const renderQuestions = (questionIds: number[]) => {
+    return questionIds.map((qId) => {
+      const q = QUESTION_BANK.find((qb) => qb.id === qId);
+      if (!q) return null;
+      return (
+        <div key={q.id} className="space-y-3 mb-6">
+          <p className="text-white/50 text-sm font-medium mb-3">{q.text}</p>
+          <div className="space-y-2">
+            {q.options.map((opt) => (
+              <button
+                key={opt.value}
+                onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: opt.value }))}
+                className={`w-full text-left p-3 sm:p-4 rounded-2xl border transition-all duration-300 ${
+                  answers[q.id] === opt.value
+                    ? "bg-fuchsia-500/15 border-fuchsia-400/40 shadow-[0_0_20px_rgba(217,70,239,0.1)]"
+                    : "bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.06]"
+                }`}
+                aria-pressed={answers[q.id] === opt.value}
+              >
+                <span className="block text-sm sm:text-base font-bold text-white">{opt.label}</span>
+                <span className="block text-xs sm:text-sm text-white/40 mt-0.5">{opt.desc}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      );
+    });
+  };
+
   const renderStep = () => {
-    switch (step) {
-      case 1:
-        return (
-          <div className="space-y-6">
-            <div>
-              <label htmlFor="yourName" className="block mb-3 text-sm font-bold text-white/70 uppercase tracking-wider">
-                Your Name
-              </label>
-              <input
-                id="yourName"
-                type="text"
-                placeholder="Enter your name"
-                value={yourName}
-                onChange={(e) => setYourName(e.target.value)}
-                className="w-full h-14 sm:h-[68px] rounded-2xl bg-white/[0.04] border border-white/[0.08] px-5 sm:px-7 text-base sm:text-lg text-white placeholder:text-white/25 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_25px_rgba(217,70,239,0.12)] transition-all duration-300 font-medium"
-                aria-required="true"
-                autoComplete="name"
-              />
-            </div>
-            <div>
-              <label htmlFor="partnerName" className="block mb-3 text-sm font-bold text-white/70 uppercase tracking-wider">
-                Partner Name
-              </label>
-              <input
-                id="partnerName"
-                type="text"
-                placeholder="Enter partner's name"
-                value={partnerName}
-                onChange={(e) => setPartnerName(e.target.value)}
-                className="w-full h-14 sm:h-[68px] rounded-2xl bg-white/[0.04] border border-white/[0.08] px-5 sm:px-7 text-base sm:text-lg text-white placeholder:text-white/25 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_25px_rgba(217,70,239,0.12)] transition-all duration-300 font-medium"
-                aria-required="true"
-                autoComplete="off"
-              />
-            </div>
-            {formError && (
-              <p className="text-red-400 text-sm font-medium text-center" role="alert" aria-live="polite">
-                {formError}
-              </p>
-            )}
+    if (step === 1) {
+      return (
+        <div className="space-y-6">
+          <div>
+            <label htmlFor="yourName" className="block mb-3 text-sm font-bold text-white/70 uppercase tracking-wider">
+              Your Name
+            </label>
+            <input
+              id="yourName"
+              type="text"
+              placeholder="Enter your name"
+              value={yourName}
+              onChange={(e) => setYourName(e.target.value)}
+              className="w-full h-14 sm:h-[68px] rounded-2xl bg-white/[0.04] border border-white/[0.08] px-5 sm:px-7 text-base sm:text-lg text-white placeholder:text-white/25 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_25px_rgba(217,70,239,0.12)] transition-all duration-300 font-medium"
+              aria-required="true"
+              autoComplete="name"
+            />
           </div>
-        );
-
-      case 2:
-        return (
-          <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
-              How often do you and your partner communicate openly about your feelings, thoughts, and daily experiences?
+          <div>
+            <label htmlFor="partnerName" className="block mb-3 text-sm font-bold text-white/70 uppercase tracking-wider">
+              Partner Name
+            </label>
+            <input
+              id="partnerName"
+              type="text"
+              placeholder="Enter partner's name"
+              value={partnerName}
+              onChange={(e) => setPartnerName(e.target.value)}
+              className="w-full h-14 sm:h-[68px] rounded-2xl bg-white/[0.04] border border-white/[0.08] px-5 sm:px-7 text-base sm:text-lg text-white placeholder:text-white/25 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_25px_rgba(217,70,239,0.12)] transition-all duration-300 font-medium"
+              aria-required="true"
+              autoComplete="off"
+            />
+          </div>
+          {formError && (
+            <p className="text-red-400 text-sm font-medium text-center" role="alert" aria-live="polite">
+              {formError}
             </p>
-            {COMMUNICATION_OPTIONS.map((opt) => (
-              <button
-                key={opt.value}
-                onClick={() => setScores({ ...scores, communication: opt.value })}
-                className={`w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 ${
-                  scores.communication === opt.value
-                    ? "bg-fuchsia-500/15 border-fuchsia-400/40 shadow-[0_0_20px_rgba(217,70,239,0.1)]"
-                    : "bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.06]"
-                }`}
-                aria-pressed={scores.communication === opt.value}
-              >
-                <span className="block text-base sm:text-lg font-bold text-white">{opt.label}</span>
-                <span className="block text-xs sm:text-sm text-white/40 mt-0.5">{opt.desc}</span>
-              </button>
-            ))}
-          </div>
-        );
-
-      case 3:
-        return (
-          <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
-              How much do you trust each other in your relationship?
-            </p>
-            {TRUST_OPTIONS.map((opt) => (
-              <button
-                key={opt.value}
-                onClick={() => setScores({ ...scores, trust: opt.value })}
-                className={`w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 ${
-                  scores.trust === opt.value
-                    ? "bg-fuchsia-500/15 border-fuchsia-400/40 shadow-[0_0_20px_rgba(217,70,239,0.1)]"
-                    : "bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.06]"
-                }`}
-                aria-pressed={scores.trust === opt.value}
-              >
-                <span className="block text-base sm:text-lg font-bold text-white">{opt.label}</span>
-                <span className="block text-xs sm:text-sm text-white/40 mt-0.5">{opt.desc}</span>
-              </button>
-            ))}
-          </div>
-        );
-
-      case 4:
-        return (
-          <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
-              How do you typically handle disagreements or conflicts in your relationship?
-            </p>
-            {CONFLICT_OPTIONS.map((opt) => (
-              <button
-                key={opt.value}
-                onClick={() => setScores({ ...scores, conflict: opt.value })}
-                className={`w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 ${
-                  scores.conflict === opt.value
-                    ? "bg-fuchsia-500/15 border-fuchsia-400/40 shadow-[0_0_20px_rgba(217,70,239,0.1)]"
-                    : "bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.06]"
-                }`}
-                aria-pressed={scores.conflict === opt.value}
-              >
-                <span className="block text-base sm:text-lg font-bold text-white">{opt.label}</span>
-                <span className="block text-xs sm:text-sm text-white/40 mt-0.5">{opt.desc}</span>
-              </button>
-            ))}
-          </div>
-        );
-
-      case 5:
-        return (
-          <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
-              How aligned are your future goals—career, family, lifestyle, and personal aspirations?
-            </p>
-            {FUTURE_OPTIONS.map((opt) => (
-              <button
-                key={opt.value}
-                onClick={() => setScores({ ...scores, future: opt.value })}
-                className={`w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 ${
-                  scores.future === opt.value
-                    ? "bg-fuchsia-500/15 border-fuchsia-400/40 shadow-[0_0_20px_rgba(217,70,239,0.1)]"
-                    : "bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.06]"
-                }`}
-                aria-pressed={scores.future === opt.value}
-              >
-                <span className="block text-base sm:text-lg font-bold text-white">{opt.label}</span>
-                <span className="block text-xs sm:text-sm text-white/40 mt-0.5">{opt.desc}</span>
-              </button>
-            ))}
-          </div>
-        );
-
-      case 6:
-        return (
-          <div className="space-y-3">
-            <p className="text-white/50 text-sm font-medium mb-4 text-center max-w-7xl mx-auto">
-              How strong is the romantic chemistry and physical connection in your relationship?
-            </p>
-            {ROMANCE_OPTIONS.map((opt) => (
-              <button
-                key={opt.value}
-                onClick={() => setScores({ ...scores, romance: opt.value })}
-                className={`w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-300 ${
-                  scores.romance === opt.value
-                    ? "bg-fuchsia-500/15 border-fuchsia-400/40 shadow-[0_0_20px_rgba(217,70,239,0.1)]"
-                    : "bg-white/[0.03] border-white/[0.06] hover:bg-white/[0.06]"
-                }`}
-                aria-pressed={scores.romance === opt.value}
-              >
-                <span className="block text-base sm:text-lg font-bold text-white">{opt.label}</span>
-                <span className="block text-xs sm:text-sm text-white/40 mt-0.5">{opt.desc}</span>
-              </button>
-            ))}
-          </div>
-        );
+          )}
+        </div>
+      );
     }
+
+    return renderQuestions(currentStepQuestions);
   };
 
   return (
@@ -738,11 +734,101 @@ export default function RelationshipCompatibilityTestPage() {
             "@context": "https://schema.org",
             "@type": "WebApplication",
             name: "Relationship Compatibility Test",
-            applicationCategory: "EntertainmentApplication",
+            applicationCategory: "LifestyleApplication",
             operatingSystem: "Web",
             description:
-              "Take a comprehensive relationship compatibility test to discover emotional connection, communication strength, trust levels, romance compatibility, and long-term potential.",
+              "Take a comprehensive relationship compatibility test with 23 questions across 10 dimensions: communication, trust, conflict resolution, emotional intimacy, shared values, finances, family goals, physical affection, personal growth, and respect.",
             url: "https://myloveverse.com/love-tools/relationship-compatibility-test",
+            offers: {
+              "@type": "Offer",
+              price: "0",
+              priceCurrency: "USD",
+            },
+            featureList: [
+              "23 expert-crafted questions",
+              "10 relationship dimensions",
+              "Personalized compatibility score",
+              "Detailed breakdown analysis",
+              "Relationship strength insights",
+              "Actionable improvement advice",
+            ],
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            name: "Free Relationship Compatibility Test - LoveVerse",
+            description:
+              "Take our free relationship compatibility test with 23 questions across 10 dimensions. Discover your communication, trust, emotional intimacy, and shared values alignment.",
+            url: "https://myloveverse.com/love-tools/relationship-compatibility-test",
+            about: {
+              "@type": "Thing",
+              name: "Relationship Compatibility",
+            },
+            audience: {
+              "@type": "Audience",
+              audienceType: "Couples",
+            },
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            name: "LoveVerse",
+            url: "https://myloveverse.com",
+            description:
+              "LoveVerse helps couples explore their relationships through free compatibility tests, love calculators, quizzes, and relationship tools.",
+          }),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            name: "How to Take the Free Relationship Compatibility Test",
+            description:
+              "Take our comprehensive relationship compatibility test in just a few minutes. Answer 23 questions across 10 key dimensions to discover your relationship strength.",
+            totalTime: "PT5M",
+            tool: {
+              "@type": "HowToTool",
+              name: "Web browser",
+            },
+            step: [
+              {
+                "@type": "HowToStep",
+                position: 1,
+                name: "Enter Your Names",
+                text: "Enter your name and your partner's name to personalize your results.",
+              },
+              {
+                "@type": "HowToStep",
+                position: 2,
+                name: "Answer 23 Questions",
+                text: "Rate your relationship across 8 steps covering communication, trust, conflict resolution, emotional intimacy, physical affection, values, finances, family goals, and personal growth.",
+              },
+              {
+                "@type": "HowToStep",
+                position: 3,
+                name: "Get Your Score",
+                text: "Receive your personalized compatibility score with a detailed breakdown across 5 key dimensions.",
+              },
+              {
+                "@type": "HowToStep",
+                position: 4,
+                name: "Review Insights",
+                text: "Explore your relationship strengths, areas for improvement, and actionable advice tailored to your results.",
+              },
+            ],
           }),
         }}
       />
@@ -825,7 +911,7 @@ export default function RelationshipCompatibilityTestPage() {
               {
                 "@type": "Question",
                 name: "How do I take the love compatibility test?",
-                acceptedAnswer: { "@type": "Answer", text: "Taking the LoveVerse love compatibility test is simple. Enter you and your partner's names, then answer five questions about your communication, trust, conflict resolution, future goals, and romantic chemistry. Your answers generate a personalized compatibility score with detailed breakdowns, relationship insights, and tailored advice." },
+                acceptedAnswer: { "@type": "Answer", text: "Taking the LoveVerse love compatibility test is simple. Enter you and your partner's names, then answer 23 questions across 10 relationship dimensions about your communication, trust, conflict resolution, emotional intimacy, shared values, finances, family goals, physical affection, personal growth, and respect. Your answers generate a personalized compatibility score with detailed breakdowns, relationship insights, and tailored advice." },
               },
               {
                 "@type": "Question",
@@ -840,12 +926,12 @@ export default function RelationshipCompatibilityTestPage() {
               {
                 "@type": "Question",
                 name: "How does the relationship quiz work?",
-                acceptedAnswer: { "@type": "Answer", text: "The LoveVerse couple relationship quiz evaluates your relationship across five key dimensions. Each dimension has four response options reflecting different levels of strength. Your combined answers, along with name-based energy analysis, generate a comprehensive compatibility score, relationship type label, and personalized insights." },
+                acceptedAnswer: { "@type": "Answer", text: "The LoveVerse couple relationship quiz evaluates your relationship across 10 key dimensions with 23 targeted questions. Each question has four response options reflecting different levels of strength. Your combined answers, along with name-based energy analysis, generate a comprehensive compatibility score, relationship type label, and personalized insights." },
               },
               {
                 "@type": "Question",
                 name: "What are the key dimensions of relationship compatibility?",
-                acceptedAnswer: { "@type": "Answer", text: "The key dimensions of relationship compatibility include communication quality, trust levels, conflict resolution patterns, future goal alignment, romantic chemistry, emotional connection, shared values, lifestyle preferences, and mutual respect. Each dimension contributes uniquely to the overall health and potential of a relationship." },
+                acceptedAnswer: { "@type": "Answer", text: "The key dimensions of relationship compatibility include communication quality, trust levels, conflict resolution patterns, emotional intimacy, shared values, financial alignment, family goals, physical affection, personal growth support, and mutual respect. Each dimension contributes uniquely to the overall health and potential of a relationship." },
               },
               {
                 "@type": "Question",
@@ -871,7 +957,7 @@ export default function RelationshipCompatibilityTestPage() {
           }),
         }}
       />
-      
+
       <main className="relative overflow-hidden min-h-screen text-white bg-[radial-gradient(circle_at_top,#1e1b4b_0%,#111827_35%,#020617_100%)]">
         {/* ---------- FLOATING STARS BG ---------- */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
@@ -901,8 +987,8 @@ export default function RelationshipCompatibilityTestPage() {
             {/* BADGE */}
             <div className="mb-4 sm:mb-8">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
-                <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-amber-300/50" aria-hidden="true" />
-                Premium Relationship Assessment
+                <Star className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-amber-300/50" aria-hidden="true" />
+                23-Question Relationship Compatibility Test
               </div>
             </div>
 
@@ -915,13 +1001,11 @@ export default function RelationshipCompatibilityTestPage() {
                 </span>
               </h1>
               <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
-                Discover emotional connection, communication strength,
-                trust levels, romantic chemistry, and long-term
-                relationship potential with LoveVerse.
+                Answer 23 questions across 10 relationship dimensions to discover your compatibility score, communication strengths, trust level, emotional connection, and personalized relationship insights in just 5 minutes.
               </p>
             </div>
 
-            {/* PREMIUM HERO CARD */}
+            {/* HERO CARD */}
             <div className="max-w-[1400px] xs:max-w-[1400px] sm:max-w-sm mx-auto mb-6 sm:mb-12">
               <GlassCard className="p-4 sm:p-8 text-center" glowColor="from-fuchsia-500/15 via-pink-500/10 to-amber-500/5">
                 <div className="relative z-[2] space-y-4">
@@ -932,10 +1016,10 @@ export default function RelationshipCompatibilityTestPage() {
                     Try the test
                   </p>
                   <div className="flex flex-wrap items-center justify-center gap-3 text-white/60">
-                    <span className="px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-bold">See your score</span>
-                    <span className="px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-bold">Free</span>
+                    <span className="px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-bold">23 Questions</span>
+                    <span className="px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-bold">5-Minute Quiz</span>
                     <span className="px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-bold">Private</span>
-                    <span className="px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-bold">No signup</span>
+                    <span className="px-4 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs font-bold">Instant Results</span>
                   </div>
                   <div className="flex items-center gap-3 mb-6">
                     <div className="h-px flex-1 bg-gradient-to-r from-transparent via-white/10 to-transparent" />
@@ -952,7 +1036,7 @@ export default function RelationshipCompatibilityTestPage() {
             {/* STEP INDICATOR */}
             {!result && (
               <nav className="flex items-center justify-center gap-2 mb-8" aria-label="Quiz progress">
-                {STEPS.map((s, i) => (
+                {QUIZ_STEPS.map((s, i) => (
                   <div key={s.id} className="flex items-center gap-2">
                     <div
                       className={`w-8 h-8 sm:w-10 sm:h-10 rounded-full flex items-center justify-center text-xs font-black transition-all duration-500 ${
@@ -966,7 +1050,7 @@ export default function RelationshipCompatibilityTestPage() {
                     >
                       {step > s.id ? "✓" : s.id}
                     </div>
-                    {i < STEPS.length - 1 && (
+                    {i < QUIZ_STEPS.length - 1 && (
                       <div
                         className={`w-8 sm:w-12 h-px transition-all duration-500 ${
                           step > s.id ? "bg-emerald-500/50" : "bg-white/[0.06]"
@@ -1120,6 +1204,14 @@ export default function RelationshipCompatibilityTestPage() {
                     </div>
                   </GlassCard>
 
+                  {/* DISCLAIMER */}
+                  <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-4 sm:p-6 text-center">
+                    <p className="text-white/40 text-xs sm:text-sm leading-relaxed">
+                      <AlertCircle className="inline-block w-3.5 h-3.5 text-amber-400 mr-1 -mt-0.5" aria-hidden="true" />
+                      This compatibility test is designed for <strong className="text-white/60">entertainment and self-reflection</strong>. It is not a scientific or psychological assessment. Use it as a starting point for meaningful conversations with your partner.
+                    </p>
+                  </div>
+
                   {/* ACTION BUTTONS */}
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                     <button
@@ -1196,12 +1288,23 @@ export default function RelationshipCompatibilityTestPage() {
                   {/* STEP TITLE */}
                   <div className="text-center mb-6 sm:mb-8">
                     <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] font-black uppercase tracking-[0.18em] mb-4">
-                      Step {step} of 6
+                      Step {step} of {TOTAL_STEPS}
                     </div>
-                    <h3 className="text-[20px] sm:text-[28px] font-black">{STEPS[step - 1].label}</h3>
+                    <h3 className="text-[20px] sm:text-[28px] font-black">{QUIZ_STEPS[step - 1].label}</h3>
+                    {step > 1 && (
+                      <p className="text-white/40 text-xs sm:text-sm mt-2 font-medium">
+                        {currentStepQuestions.length} question{currentStepQuestions.length !== 1 ? "s" : ""}
+                      </p>
+                    )}
                   </div>
 
                   {renderStep()}
+
+                  {formError && (
+                    <p className="text-red-400 text-sm font-medium text-center mt-4" role="alert" aria-live="polite">
+                      {formError}
+                    </p>
+                  )}
 
                   {/* NAVIGATION */}
                   <div className="flex items-center justify-between mt-8 sm:mt-10">
@@ -1212,7 +1315,7 @@ export default function RelationshipCompatibilityTestPage() {
                     >
                       Back
                     </button>
-                    {step < 6 ? (
+                    {step < TOTAL_STEPS ? (
                       <button
                         onClick={handleNext}
                         disabled={!canProceed}
@@ -1245,10 +1348,10 @@ export default function RelationshipCompatibilityTestPage() {
                 What Is Relationship Compatibility?
               </h2>
               <p className="text-white/60 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-                Relationship compatibility measures harmonic alignment across values, communication styles, emotional needs, and life aspirations—not sameness, but how well unique personalities create fulfilling partnership together.
+                Relationship compatibility measures harmonic alignment across values, communication styles, emotional needs, and life aspirations—not sameness, but how well unique personalities create fulfilling partnership together. For a quick gauge of your connection, you can also try our <a href="/love-games/love-calculator" className="text-amber-300 underline hover:text-amber-200 transition-colors">Love Calculator</a> or explore your <a href="/love-tools/love-language-quiz" className="text-amber-300 underline hover:text-amber-200 transition-colors">Love Language</a> preferences.
               </p>
             </div>
-            
+
             {/* Feature Grid */}
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
               <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-5 hover:border-white/[0.12] hover:bg-white/[0.05] transition-all duration-300">
@@ -1310,7 +1413,7 @@ export default function RelationshipCompatibilityTestPage() {
                 Why Compatibility Matters
               </h2>
               <p className="text-white/60 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-                While love brings couples together, compatibility determines whether partnerships thrive under pressure or erode over time. Understanding alignment across key dimensions transforms relationships from fragile to resilient.
+                While love brings couples together, compatibility determines whether partnerships thrive under pressure or erode over time. Understanding alignment across key dimensions transforms relationships from fragile to resilient. Our <a href="/love-tools/green-flag-test" className="text-amber-300 underline hover:text-amber-200 transition-colors">Green Flag Test</a> and <a href="/love-tools/red-flag-test" className="text-amber-300 underline hover:text-amber-200 transition-colors">Red Flag Test</a> can help you identify healthy and unhealthy patterns.
               </p>
             </div>
 
@@ -1444,14 +1547,14 @@ export default function RelationshipCompatibilityTestPage() {
             <h2 id="emotional-compat" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-6 text-center">
               Emotional Compatibility
             </h2>
-            
+
             <div className="grid lg:grid-cols-2 gap-6 mb-8">
               <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-6">
                 <p className="text-white/60 text-sm sm:text-base leading-relaxed">
-                  Emotional compatibility determines how well partners understand, respect, and respond to each other's feelings. It's the ability to tune into emotions, provide comfort during distress, and celebrate joy together. This dimension defines how safe, understood, and valued both partners feel.
+                  Emotional compatibility determines how well partners understand, respect, and respond to each other's feelings. It's the ability to tune into emotions, provide comfort during distress, and celebrate joy together. This dimension defines how safe, understood, and valued both partners feel. For a deeper dive, take our <a href="/love-tools/relationship-readiness-test" className="text-amber-300 underline hover:text-amber-200 transition-colors">Relationship Readiness Test</a>.
                 </p>
               </div>
-              
+
               <div className="rounded-2xl bg-gradient-to-br from-fuchsia-500/10 to-pink-500/5 border border-fuchsia-500/20 p-6">
                 <h3 className="text-base font-black text-white mb-4 flex items-center gap-2">
                   <Lightbulb className="w-5 h-5 text-amber-300" aria-hidden="true" />
@@ -1488,6 +1591,114 @@ export default function RelationshipCompatibilityTestPage() {
           </div>
         </section>
 
+        {/* ---------- HOW WE CREATED THIS TEST (EEAT) ---------- */}
+        <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20 bg-gradient-to-b from-white/[0.01] to-transparent" aria-labelledby="how-we-created">
+          <div className="max-w-7xl mx-auto">
+            <div className="text-center mb-8 sm:mb-12">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] font-black uppercase tracking-[0.18em] mb-4">
+                <GraduationCap className="w-4 h-4" aria-hidden="true" />
+                EEAT
+              </div>
+              <h2 id="how-we-created" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3">
+                How We Created This Compatibility Test
+              </h2>
+              <p className="text-white/60 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
+                The LoveVerse Relationship Compatibility Test was designed to help couples reflect on the key dimensions that research identifies as important for healthy relationships.
+              </p>
+            </div>
+
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+              <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-5 hover:border-fuchsia-500/30 transition-all duration-300">
+                <BookOpen className="w-8 h-8 text-fuchsia-400 mb-3" aria-hidden="true" />
+                <h3 className="text-sm font-black text-white mb-2">Research-Informed Framework</h3>
+                <p className="text-white/60 text-sm leading-relaxed">Our questions are based on established relationship psychology research, drawing from Gottman Method, attachment theory, and decades of clinical studies on what makes relationships thrive.</p>
+              </div>
+              <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-5 hover:border-pink-500/30 transition-all duration-300">
+                <BarChart3 className="w-8 h-8 text-pink-400 mb-3" aria-hidden="true" />
+                <h3 className="text-sm font-black text-white mb-2">Multi-Dimensional Assessment</h3>
+                <p className="text-white/60 text-sm leading-relaxed">The test evaluates <strong>communication</strong>, <strong>trust</strong>, <strong>conflict resolution</strong>, <strong>emotional intimacy</strong>, <strong>shared values</strong>, <strong>financial alignment</strong>, <strong>family goals</strong>, <strong>physical affection</strong>, <strong>personal growth</strong>, and <strong>respect</strong>—giving you a complete picture of your relationship dynamics.</p>
+              </div>
+              <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-5 hover:border-amber-500/30 transition-all duration-300">
+                <Heart className="w-8 h-8 text-amber-400 mb-3" aria-hidden="true" />
+                <h3 className="text-sm font-black text-white mb-2">For Entertainment & Self-Reflection</h3>
+                <p className="text-white/60 text-sm leading-relaxed">This test is designed for <strong>entertainment and self-reflection purposes</strong>. It is not a scientific diagnostic tool and should not replace professional relationship counseling or therapy. Use it as a starting point for meaningful conversations with your partner.</p>
+              </div>
+            </div>
+
+            <div className="rounded-2xl bg-gradient-to-br from-fuchsia-500/8 via-pink-500/5 to-amber-500/5 border border-fuchsia-500/20 p-6 sm:p-8 text-center">
+              <p className="text-white/70 text-sm sm:text-base leading-relaxed max-w-4xl mx-auto">
+                <strong className="text-white">Our Commitment:</strong> Every question, insight, and recommendation on LoveVerse is crafted with care and reviewed for quality. We regularly update our content to reflect current relationship research. If you have concerns about your relationship, we encourage you to seek support from a licensed therapist or counselor.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* ---------- RESEARCH BEHIND HEALTHY RELATIONSHIPS ---------- */}
+        <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="research-section">
+          <div className="max-w-7xl mx-auto">
+            <div className="text-center mb-8 sm:mb-12">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] font-black uppercase tracking-[0.18em] mb-4">
+                <Search className="w-4 h-4" aria-hidden="true" />
+                Research
+              </div>
+              <h2 id="research-section" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3">
+                Research Behind Healthy Relationships
+              </h2>
+              <p className="text-white/60 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
+                Decades of relationship science have identified key factors that distinguish thriving partnerships from those that struggle. Here's what the research says.
+              </p>
+            </div>
+
+            <div className="grid sm:grid-cols-2 gap-4 mb-8">
+              <div className="rounded-2xl bg-gradient-to-br from-blue-500/10 to-transparent border border-blue-500/20 p-5 hover:border-blue-500/30 transition-all duration-300">
+                <MessageCircle className="w-8 h-8 text-blue-400 mb-3" aria-hidden="true" />
+                <h3 className="text-sm font-black text-white mb-2">Communication</h3>
+                <p className="text-white/60 text-sm leading-relaxed">Dr. John Gottman's research shows that the way couples communicate during conflict predicts relationship stability with over 90% accuracy. The <strong>5:1 ratio</strong> of positive to negative interactions is a key indicator of healthy communication. Couples who use "soft start-ups" and avoid criticism and contempt build stronger bonds.</p>
+              </div>
+              <div className="rounded-2xl bg-gradient-to-br from-emerald-500/10 to-transparent border border-emerald-500/20 p-5 hover:border-emerald-500/30 transition-all duration-300">
+                <ShieldCheck className="w-8 h-8 text-emerald-400 mb-3" aria-hidden="true" />
+                <h3 className="text-sm font-black text-white mb-2">Trust</h3>
+                <p className="text-white/60 text-sm leading-relaxed">Trust is built through consistent small actions over time, not grand gestures. Research on attachment theory shows that secure attachment—feeling safe that your partner will be there for you—is fundamental to relationship satisfaction. Trust forms the bedrock of emotional safety, vulnerability, and intimacy.</p>
+              </div>
+              <div className="rounded-2xl bg-gradient-to-br from-fuchsia-500/10 to-transparent border border-fuchsia-500/20 p-5 hover:border-fuchsia-500/30 transition-all duration-300">
+                <Heart className="w-8 h-8 text-fuchsia-400 mb-3" aria-hidden="true" />
+                <h3 className="text-sm font-black text-white mb-2">Emotional Intimacy</h3>
+                <p className="text-white/60 text-sm leading-relaxed">Dr. Sue Johnson's Emotionally Focused Therapy (EFT) research demonstrates that emotional responsiveness—being attuned and accessible to your partner—is the strongest predictor of relationship satisfaction. Couples who can share vulnerable emotions and respond with empathy create deep, lasting bonds.</p>
+              </div>
+              <div className="rounded-2xl bg-gradient-to-br from-amber-500/10 to-transparent border border-amber-500/20 p-5 hover:border-amber-500/30 transition-all duration-300">
+                <Target className="w-8 h-8 text-amber-400 mb-3" aria-hidden="true" />
+                <h3 className="text-sm font-black text-white mb-2">Conflict Management</h3>
+                <p className="text-white/60 text-sm leading-relaxed">Research shows that 69% of relationship conflicts are unsolvable—they stem from personality differences or values. Happy couples don't resolve all conflicts; they learn to manage them with mutual respect and humor. The key is to repair effectively after disagreements, which strengthens trust over time.</p>
+              </div>
+            </div>
+
+            <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-6 sm:p-8">
+              <h3 className="text-base font-black text-white mb-4 flex items-center gap-2">
+                <BookHeart className="w-5 h-5 text-amber-400" aria-hidden="true" />
+                Summary of Key Findings
+              </h3>
+              <ul className="space-y-3 text-white/70 text-sm">
+                <li className="flex items-start gap-3">
+                  <span className="w-5 h-5 rounded-full bg-gradient-to-br from-fuchsia-500 to-amber-400 flex items-center justify-center text-[10px] text-white font-black shrink-0 mt-0.5">1</span>
+                  <span><strong className="text-white">Communication quality</strong> is the single best predictor of relationship satisfaction and longevity. How you talk matters more than what you talk about.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="w-5 h-5 rounded-full bg-gradient-to-br from-fuchsia-500 to-amber-400 flex items-center justify-center text-[10px] text-white font-black shrink-0 mt-0.5">2</span>
+                  <span><strong className="text-white">Trust</strong> is built through reliability and emotional attunement—showing up consistently and responding to your partner's bids for connection.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="w-5 h-5 rounded-full bg-gradient-to-br from-fuchsia-500 to-amber-400 flex items-center justify-center text-[10px] text-white font-black shrink-0 mt-0.5">3</span>
+                  <span><strong className="text-white">Emotional intimacy</strong> requires vulnerability and safe emotional expression. Partners who can share fears without judgment build the deepest connections.</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="w-5 h-5 rounded-full bg-gradient-to-br from-fuchsia-500 to-amber-400 flex items-center justify-center text-[10px] text-white font-black shrink-0 mt-0.5">4</span>
+                  <span><strong className="text-white">Conflict management</strong>—not conflict avoidance—characterizes healthy relationships. Learning to repair after disagreements is more important than never fighting.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
         {/* ---------- HOW TO IMPROVE COMPATIBILITY ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="improve-compat">
           <div className="max-w-7xl mx-auto">
@@ -1514,7 +1725,7 @@ export default function RelationshipCompatibilityTestPage() {
                   <li>• Strategic breaks during heated moments</li>
                 </ul>
               </div>
-              
+
               <div className="rounded-2xl bg-gradient-to-r from-emerald-500/10 to-transparent border border-emerald-500/20 p-5 sm:p-6 hover:border-emerald-500/30 transition-all duration-300">
                 <h3 className="text-base font-black text-emerald-300 mb-3 flex items-center gap-2">
                   <ShieldCheck className="w-5 h-5" aria-hidden="true" />
@@ -1527,7 +1738,7 @@ export default function RelationshipCompatibilityTestPage() {
                   <li>• Rebuild slowly with consistent honesty</li>
                 </ul>
               </div>
-              
+
               <div className="rounded-2xl bg-gradient-to-r from-amber-500/10 to-transparent border border-amber-500/20 p-5 sm:p-6 hover:border-amber-500/30 transition-all duration-300">
                 <h3 className="text-base font-black text-amber-300 mb-3 flex items-center gap-2">
                   <Target className="w-5 h-5" aria-hidden="true" />
@@ -1540,7 +1751,7 @@ export default function RelationshipCompatibilityTestPage() {
                   <li>• Revisit and update goals periodically</li>
                 </ul>
               </div>
-              
+
               <div className="rounded-2xl bg-gradient-to-r from-pink-500/10 to-transparent border border-pink-500/20 p-5 sm:p-6 hover:border-pink-500/30 transition-all duration-300">
                 <h3 className="text-base font-black text-pink-300 mb-3 flex items-center gap-2">
                   <Heart className="w-5 h-5" aria-hidden="true" />
@@ -1627,31 +1838,31 @@ export default function RelationshipCompatibilityTestPage() {
                 <h3 className="text-base font-black text-white mb-2">Editorial Review</h3>
                 <p className="text-white/60 text-sm leading-relaxed">Every insight is crafted by our relationship experts and reviewed for accuracy, quality, and meaningful impact.</p>
               </div>
-              
+
               <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-6 hover:border-emerald-500/30 hover:bg-white/[0.05] transition-all duration-300">
                 <BookOpen className="w-10 h-10 text-emerald-400 mb-3" aria-hidden="true" />
                 <h3 className="text-base font-black text-white mb-2">Research Inspired</h3>
                 <p className="text-white/60 text-sm leading-relaxed">Content informed by relationship psychology research, attachment theory, and clinical expertise.</p>
               </div>
-              
+
               <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-6 hover:border-fuchsia-500/30 hover:bg-white/[0.05] transition-all duration-300">
                 <RefreshIcon className="w-10 h-10 text-fuchsia-400 mb-3" aria-hidden="true" />
                 <h3 className="text-base font-black text-white mb-2">Regular Updates</h3>
                 <p className="text-white/60 text-sm leading-relaxed">Content refreshed quarterly with latest research findings and relationship insights.</p>
               </div>
-              
+
               <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-6 hover:border-amber-500/30 hover:bg-white/[0.05] transition-all duration-300">
                 <ShieldCheck className="w-10 h-10 text-amber-400 mb-3" aria-hidden="true" />
                 <h3 className="text-base font-black text-white mb-2">Privacy First</h3>
                 <p className="text-white/60 text-sm leading-relaxed">All calculations happen locally. We never store, save, or share your personal data or results.</p>
               </div>
-              
+
               <div className="rounded-2xl bg-gradient-to-br from-fuchsia-500/10 to-pink-500/5 border border-fuchsia-500/20 p-6 hover:border-fuchsia-500/30 transition-all duration-300">
                 <Heart className="w-10 h-10 text-rose-400 mb-3" aria-hidden="true" />
                 <h3 className="text-base font-black text-white mb-2">Educational Purpose</h3>
                 <p className="text-white/60 text-sm leading-relaxed">Designed for entertainment and relationship awareness, not clinical diagnosis or therapy replacement.</p>
               </div>
-              
+
               <div className="rounded-2xl bg-gradient-to-br from-amber-500/10 to-pink-500/5 border border-amber-500/20 p-6 hover:border-amber-500/30 transition-all duration-300">
                 <Gem className="w-10 h-10 text-amber-300 mb-3" aria-hidden="true" />
                 <h3 className="text-base font-black text-white mb-2">Premium Quality</h3>
@@ -1681,7 +1892,8 @@ export default function RelationshipCompatibilityTestPage() {
                 { q: "Can opposites attract?", a: "Yes. Differences in personality can complement, but fundamental gaps in values, goals, or communication styles require conscious effort to navigate long-term." },
                 { q: "How important is communication?", a: "Most critical factor. It enables need expression, conflict resolution, emotional sharing, and intimacy. Involves active listening, honesty, empathy, and blame-free discussions." },
                 { q: "Can compatibility improve?", a: "Absolutely. It grows as couples communicate better, understand needs, and build shared experiences. Intentional investment deepens compatibility over time significantly." },
-                { q: "How do I take the test?", a: "Enter both names, answer 5 questions about communication, trust, conflict resolution, future goals, and romance. Get a personalized score with breakdowns and advice instantly." },
+                { q: "How many questions are in the test?", a: "The LoveVerse test includes 23 questions across 10 relationship dimensions: communication, trust, conflict resolution, emotional intimacy, shared values, finances, family goals, physical affection, personal growth, and respect." },
+                { q: "How do I take the test?", a: "Enter both names, then answer 23 questions across 8 steps about your relationship. Get a personalized score with detailed breakdowns and advice instantly." },
                 { q: "What does 100% mean?", a: "Optimal alignment across all dimensions. Indicates exceptionally strong relationship potential for long-term success and fulfillment." },
                 { q: "Is compatibility same as love?", a: "No. Love is emotional attachment; compatibility is how well personalities and values align. Strongest relationships have both, but you can have one without the other." },
                 { q: "Can low scores succeed?", a: "Yes. Scores reflect current dynamics, not future potential. Many couples build extraordinary relationships through effort, communication, and mutual commitment regardless of initial scores." },
@@ -1706,7 +1918,7 @@ export default function RelationshipCompatibilityTestPage() {
                       aria-hidden="true"
                     />
                   </button>
-                  <div 
+                  <div
                     id={`faq-answer-${i}`}
                     className={`px-4 sm:px-5 overflow-hidden transition-all duration-300 ${openFaq === i ? 'pb-4 sm:pb-5' : 'max-h-0'}`}
                   >
@@ -1736,7 +1948,7 @@ export default function RelationshipCompatibilityTestPage() {
                   </span>
                 </h2>
                 <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">
-                  Start your free test in seconds. No signup. 3 minutes. Instant results.
+                  Start your free test in seconds. 23 questions. 5 minutes. Instant results. No signup.
                 </p>
                 <button
                   onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}

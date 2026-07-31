@@ -4,10 +4,9 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://myloveverse.com"),
 
   title:
-    "Free Relationship Compatibility Test | Couple Match Quiz | LoveVerse",
+    "Relationship Compatibility Test & Couple Compatibility Quiz (Free)",
 
-  description:
-    "Take our free Relationship Compatibility Test and discover how compatible you and your partner are in just 3–5 minutes. Get instant insights into communication, trust, emotional connection, shared values, conflict resolution, and long-term relationship potential.",
+  description:"Take our free Relationship Compatibility Test to discover your compatibility score, trust, communication, emotional connection, and long-term relationship potential.",
 
   keywords: [
     "relationship compatibility test",
@@ -24,9 +23,11 @@ export const metadata: Metadata = {
     "relationship quiz",
     "love compatibility test",
     "love compatibility quiz",
-    "relationship score",
-    "relationship evaluation",
-    "relationship analysis",
+    "compatibility test online",
+"relationship compatibility checker",
+"couple relationship compatibility",
+"compatibility assessment",
+"relationship compatibility questionnaire",
     "relationship health assessment",
     "healthy relationship quiz",
     "relationship communication test",

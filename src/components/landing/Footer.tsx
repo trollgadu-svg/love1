@@ -1,19 +1,12 @@
-"use client";
-
-import { useState } from "react";
 import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import {
   Instagram,
   Mail,
-  ArrowRight,
 } from "lucide-react";
+import FooterNewsletter from "./FooterNewsletter";
 
 export default function Footer() {
-  const [email, setEmail] = useState("");
-  const mailtoHref = email
-    ? `mailto:loveverse.support@gmail.com?subject=LoveVerse%20Inquiry&body=My%20email:%20${encodeURIComponent(email)}`
-    : `mailto:loveverse.support@gmail.com?subject=LoveVerse%20Inquiry`;
   return (
     <footer className="relative overflow-hidden bg-gradient-to-b from-[#050816] to-[#03050f]">
 
@@ -118,7 +111,7 @@ export default function Footer() {
                   >
                     Love Tools
                   </Link>
-                     
+                      
                       <Link
                     href="/love-letters"
                     className="text-sm text-white/60 hover:text-pink-400 transition"
@@ -222,25 +215,7 @@ export default function Footer() {
 
               </p>
 
-              <div className="mt-4 flex items-center gap-2 overflow-hidden rounded-full border border-white/10 bg-white/5 backdrop-blur-xl max-w-[320px] w-full mx-auto lg:mx-0 p-1.5">
-
-                <input
-                  type="email"
-                  placeholder="Your Email"
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  className="flex-1 bg-transparent px-3 py-2.5 text-sm text-white outline-none placeholder:text-white/40"
-                />
-
-                <a
-                  href={mailtoHref}
-                  aria-label="Email LoveVerse"
-                  className="h-10 w-10 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white flex items-center justify-center"
-                >
-                  <ArrowRight className="w-4 h-4" />
-                </a>
-
-              </div>
+              <FooterNewsletter />
 
             </div>
 

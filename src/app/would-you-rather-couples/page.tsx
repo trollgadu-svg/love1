@@ -140,21 +140,7 @@ export default function WouldYouRatherPage() {
   return (
     <>
       {/* Schema.org Structured Data */}
-      <JsonLd data={organizationSchema()} />
-      <JsonLd data={websiteSchema()} />
       <JsonLd data={faqPageSchema([...content.faq, ...featuredSnippetAnswers.map(f => ({ question: f.q, answer: f.a }))])} />
-      <JsonLd data={webApplicationSchema({
-        name: "Would You Rather Couples Edition",
-        description: `Play the ultimate Would You Rather Couples Game with ${count}+ romantic, funny, deep and relationship-building questions.`,
-        url: "https://myloveverse.com/would-you-rather-couples",
-        applicationCategory: "GameApplication",
-      })} />
-      <JsonLd data={gameSchema({
-        name: "Would You Rather Couples Edition",
-        description: `A ${count}+ question game for couples with 12 personality types, across ${totalCategories} categories.`,
-        url: "/would-you-rather-couples",
-        genre: "Party Game",
-      })} />
       <JsonLd data={articleSchema({
         title: optimizedTitle || "50+ Deep Would You Rather Questions for Couples | LoveVerse",
         description: `The ultimate collection of ${count}+ would you rather questions for couples across ${totalCategories} categories — romantic, funny, deep, spicy, long distance, married & new couples.`,

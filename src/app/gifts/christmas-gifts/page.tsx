@@ -1,12 +1,11 @@
-import { Metadata } from 'next'
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { Metadata } from 'next';
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
 import { ArrowRight, Gift, Heart, Sparkles } from 'lucide-react';
+import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse",
+  title:"unique Christmas Gifts (2026) - HandPicked",
   description: 'Discover romantic Christmas gifts for couples, girlfriend, boyfriend, wife, and husband. From cozy experiences to luxury holiday keepsakes curated by LoveVerse.',
   keywords: [
     "christmas gifts",
@@ -23,7 +22,6 @@ export const metadata: Metadata = {
     "christmas gift ideas",
     "unique christmas gifts",
     "christmas presents",
-    "best christmas gifts 2026",
     "christmas gifts under 500",
     "christmas gifts under 1000",
     "christmas gifts under 2000",
@@ -39,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Best Christmas Gifts (2026) | Romantic Holiday Ideas | LoveVerse",
+    title: "Best Christmas Gifts | Romantic Holiday Ideas | LoveVerse",
     description: 'Romantic Christmas gifts for couples — holiday keepsakes, experiences, and surprises curated by LoveVerse.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg'],
   },
@@ -436,6 +434,9 @@ export default function ChristmasGiftsPage() {
       </section>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+    
+      {/* ═══ GIFT FINDER ═══ */}
+      <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect Christmas gift based on budget, personality, and relationship stage." />
     </main>
   );
 }

@@ -608,7 +608,7 @@ export default function LoveLetterGenerator() {
               { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myloveverse.com/" },
               { "@type": "ListItem", "position": 2, "name": "Love Letter Generator", "item": "https://myloveverse.com/love-letter-generator" }
             ]},
-            { "@type": "SoftwareApplication", "name": "LoveVerse Love Letter Generator", "operatingSystem": "Web", "applicationCategory": "LifestyleApplication", "description": "Generate beautiful love letters for your girlfriend, boyfriend, wife, husband, soulmate, crush or long-distance partner.", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } },
+            { "@type": "WebApplication", "name": "LoveVerse Love Letter Generator", "operatingSystem": "Web", "applicationCategory": "LifestyleApplication", "description": "Generate beautiful love letters for your girlfriend, boyfriend, wife, husband, soulmate, crush or long-distance partner." },
             { "@type": "HowTo", "name": "How to Write a Love Letter with AI", "description": "Create a personalized love letter in minutes using our AI generator.", "step": [
               { "@type": "HowToStep", "position": 1, "name": "Choose Recipient", "text": "Select who the letter is for — girlfriend, boyfriend, wife, husband, crush, soulmate, or long-distance partner." },
               { "@type": "HowToStep", "position": 2, "name": "Pick Occasion", "text": "Choose the occasion such as anniversary, birthday, Valentine's Day, apology, missing you, or just because." },

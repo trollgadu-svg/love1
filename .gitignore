@@ -37,6 +37,13 @@ yarn-error.log*
 src/app/couple-adventures/
 src/modules/couple-adventures/
 
+# Exclude romantic-village
+src/app/romantic-village/
+src/components/romantic-village/
+src/lib/romantic-village/
+src/types/romanticVillage.ts
+src/config/romanticVillage.ts
+
 # vercel
 .vercel
 

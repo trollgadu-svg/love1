@@ -6,8 +6,7 @@ export const metadata: Metadata = {
   title:
     "Free Compatibility Tests for Couples — Love, Relationship & Soulmate Quizzes | LoveVerse",
 
-  description:
-    "Take the best free compatibility tests for couples. Discover relationship, crush, soulmate, marriage, zodiac, and love compatibility quizzes with instant personalized insights, expert guidance, and actionable relationship advice from LoveVerse.",
+  description:"Take our free Relationship Compatibility Tests to discover your compatibility score, trust, communication, emotional connection, and long-term relationship potential.",
 
   keywords: [
     "compatibility tests for couples",

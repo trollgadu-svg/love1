@@ -105,7 +105,7 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "All Relationship Advice", href: "/relationship-advice", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
     ],
   },
- {
+  {
     label: "LoveVerse AI",
     href: "/relationship-advisor",
     icon: <Sparkles className="w-[18px] h-[18px]" />,
@@ -114,6 +114,12 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "AI Love Letter Generator", href: "/love-letter-generator", icon: <Sparkles className="w-[15px] h-[15px]" /> },
       { label: "Relationship Advisor AI", href: "/relationship-advisor", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
     ],
+  },
+  {
+    label: "Romantic Village",
+    href: "/romantic-village",
+    icon: <Trees className="w-[18px] h-[18px]" />,
+    subs: [],
   },
    {
     label: "Love Tools",
@@ -277,6 +283,7 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "Long Distance Gifts", href: "/gifts/long-distance-gifts", icon: <MapPin className="w-[15px] h-[15px]" /> },
       { label: "Apology Gifts", href: "/gifts/apology-gifts", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
       { label: "Experience Gifts", href: "/gifts/experience-gifts-for-couples", icon: <Music className="w-[15px] h-[15px]" /> },
+      { label: "Gift Finder", href: "/gift-finder", icon: <Sparkles className="w-[15px] h-[15px]" /> },
       // By Budget
       { label: "— By Budget —", href: "#", icon: <Gem className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Under ₹500", href: "/gifts/under-500", icon: <Gem className="w-[15px] h-[15px]" /> },

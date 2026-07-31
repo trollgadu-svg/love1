@@ -59,11 +59,6 @@ export function webApplicationSchema(params: {
     url: params.url,
     applicationCategory: params.applicationCategory || "LifestyleApplication",
     operatingSystem: params.operatingSystem || "Web",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
   };
 }
 
@@ -158,11 +153,6 @@ export function gameSchema(params: {
     url: `${SITE_URL}${params.url}`,
     numberOfPlayers: params.numberOfPlayers || "2",
     genre: params.genre || "Party Game",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
   };
 }
 

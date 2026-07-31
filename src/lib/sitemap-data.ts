@@ -81,9 +81,38 @@ const proposalCategoryPages = [
   "/proposal-ideas/surprise-proposals",
 ];
 
+const proposalCityPages = [
+  "/proposal-ideas/bangalore-proposal-ideas",
+  "/proposal-ideas/chennai-proposal-ideas",
+  "/proposal-ideas/delhi-proposal-ideas",
+  "/proposal-ideas/goa-proposal-ideas",
+  "/proposal-ideas/hyderabad-proposal-ideas",
+  "/proposal-ideas/india",
+  "/proposal-ideas/jaipur-proposal-ideas",
+  "/proposal-ideas/kochi-proposal-ideas",
+  "/proposal-ideas/kolkata-proposal-ideas",
+  "/proposal-ideas/manali-proposal-ideas",
+  "/proposal-ideas/mumbai-proposal-ideas",
+  "/proposal-ideas/ooty-proposal-ideas",
+  "/proposal-ideas/pune-proposal-ideas",
+  "/proposal-ideas/shimla-proposal-ideas",
+  "/proposal-ideas/udaipur-proposal-ideas",
+  "/proposal-ideas/visakhapatnam-proposal-ideas",
+];
+
+const proposalThemePages = [
+  "/proposal-ideas/birthday-proposal-ideas",
+  "/proposal-ideas/low-budget-proposal-ideas",
+  "/proposal-ideas/marriage-proposal-ideas-at-home",
+  "/proposal-ideas/proposal-ideas-for-girlfriend",
+  "/proposal-ideas/simple-proposal-ideas",
+];
+
 export const proposalPages = [
   "/proposal-ideas",
   ...proposalCategoryPages,
+  ...proposalCityPages,
+  ...proposalThemePages,
   ...proposalSlugs,
 ];
 
@@ -126,10 +155,31 @@ export const dateIdeaPages = [
   "/date-ideas/bangalore",
   "/date-ideas/hyderabad",
   "/date-ideas/delhi",
+  "/date-ideas/goa",
+  "/date-ideas/kerala",
+  "/date-ideas/visakhapatnam",
+  "/date-ideas/chennai",
+  "/date-ideas/pune",
+  "/date-ideas/kolkata",
+  "/date-ideas/ooty",
+  "/date-ideas/manali",
+  "/date-ideas/shimla",
+  "/date-ideas/jaipur",
+  "/date-ideas/udaipur",
+  "/date-ideas/pondicherry",
+  "/date-ideas/dubai",
+  "/date-ideas/maldives",
+  "/date-ideas/venice",
+  "/date-ideas/rome",
+  "/date-ideas/kyoto",
+  "/date-ideas/tokyo",
+  "/date-ideas/prague",
+  "/date-ideas/vienna",
+  "/date-ideas/cappadocia",
+  "/date-ideas/swiss-alps",
   "/date-ideas/paris",
   "/date-ideas/bali",
   "/date-ideas/santorini",
-  "/date-ideas/goa",
 ];
 
 // ---------- GIFT PAGES ----------
@@ -217,6 +267,7 @@ export const loveToolPages = [
   "/love-tools/first-kiss-calculator",
   "/love-tools/flirting-style-quiz",
   "/love-tools/soulmate-initial-predictor",
+  "/love-tools/couple-bucket-list-generator",
 ];
 
 // ---------- RELATIONSHIP ADVICE PAGES ----------
@@ -347,6 +398,7 @@ export const staticPagePaths = [
   "/share-your-story",
   "/contact-us-surprise",
   "/relationship-advisor",
+  "/gift-finder",
 
   "/",
   "/love-stories/submit",

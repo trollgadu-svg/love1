@@ -929,6 +929,7 @@ export default function RedFlagTestPage() {
                     { href: "/proposal-ideas", label: "Proposal Ideas", icon: <Diamond className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
                     { href: "/love-letters", label: "Love Letters", icon: <BookHeart className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
                     { href: "/date-ideas", label: "Date Ideas", icon: <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
+                    { href: "/love-tools/couple-bucket-list-generator", label: "Bucket List", icon: <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
                   ].map((link, i) => (
                     <a key={i} href={link.href} className={`inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full ${link.color || "border border-white/[0.15] text-white/70 hover:bg-white/[0.06] hover:text-white"} ${link.color ? "text-white font-black shadow-[0_20px_60px_rgba(52,211,153,0.25)]" : ""} font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:scale-[1.03] transition-all duration-300`}>
                       {link.icon}{link.label}

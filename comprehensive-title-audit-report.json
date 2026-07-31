@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-07-16T18:14:25.518Z",
-  "totalPagesScanned": 292,
+  "generatedAt": "2026-07-20T09:10:15.730Z",
+  "totalPagesScanned": 289,
   "missingTitle": [
     {
       "file": "src\\app\\admin\\dashboard\\page.tsx",
@@ -31,83 +31,6 @@
       "fileType": "page.tsx"
     },
     {
-      "file": "src\\app\\attachment-style\\anxious\\layout.tsx",
-      "route": "/attachment-style/anxious",
-      "title": null,
-      "pattern": null,
-      "fileType": "layout.tsx"
-    },
-    {
-      "file": "src\\app\\attachment-style\\avoidant\\layout.tsx",
-      "route": "/attachment-style/avoidant",
-      "title": null,
-      "pattern": null,
-      "fileType": "layout.tsx"
-    },
-    {
-      "file": "src\\app\\attachment-style\\fearful-avoidant\\layout.tsx",
-      "route": "/attachment-style/fearful-avoidant",
-      "title": null,
-      "pattern": null,
-      "fileType": "layout.tsx"
-    },
-    {
-      "file": "src\\app\\attachment-style\\secure\\layout.tsx",
-      "route": "/attachment-style/secure",
-      "title": null,
-      "pattern": null,
-      "fileType": "layout.tsx"
-    },
-    {
-      "file": "src\\app\\company\\page.tsx",
-      "route": "/company",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\couple-adventures\\couple-dice\\page.tsx",
-      "route": "/couple-adventures/couple-dice",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\couple-adventures\\future-together\\page.tsx",
-      "route": "/couple-adventures/future-together",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\couple-adventures\\lucky-wheel\\page.tsx",
-      "route": "/couple-adventures/lucky-wheel",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\couple-adventures\\memory-quest\\page.tsx",
-      "route": "/couple-adventures/memory-quest",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\couple-adventures\\midnight-questions\\page.tsx",
-      "route": "/couple-adventures/midnight-questions",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\couple-adventures\\secret-mission\\page.tsx",
-      "route": "/couple-adventures/secret-mission",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
-    },
-    {
       "file": "src\\app\\dashboard\\page.tsx",
       "route": "/dashboard",
       "title": null,
@@ -117,13 +40,6 @@
     {
       "file": "src\\app\\date-ideas\\[slug]\\page.tsx",
       "route": "/date-ideas/[slug]",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\faq\\page.tsx",
-      "route": "/faq",
       "title": null,
       "pattern": null,
       "fileType": "page.tsx"
@@ -141,13 +57,6 @@
       "title": null,
       "pattern": null,
       "fileType": "layout.tsx"
-    },
-    {
-      "file": "src\\app\\love-stories\\submit\\page.tsx",
-      "route": "/love-stories/submit",
-      "title": null,
-      "pattern": null,
-      "fileType": "page.tsx"
     },
     {
       "file": "src\\app\\love-stories\\[slug]\\page.tsx",
@@ -1203,6 +1112,22 @@
     }
   ],
   "duplicateTitles": {
+    "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse": [
+      {
+        "file": "src\\app\\gifts\\gifts-for-boyfriend\\page.tsx",
+        "route": "/gifts/gifts-for-boyfriend",
+        "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+        "pattern": "generic",
+        "fileType": "page.tsx"
+      },
+      {
+        "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+        "route": "/gifts/luxury-romantic-gifts",
+        "title": "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+        "pattern": "generic",
+        "fileType": "page.tsx"
+      }
+    ],
     "Cute Love Quotes": [
       {
         "file": "src\\app\\quotes\\anniversary-quotes\\[page]\\page.tsx",
@@ -1221,6 +1146,14 @@
     ]
   },
   "tooLong": [
+    {
+      "file": "src\\app\\relationship-advisor\\page.tsx",
+      "route": "/relationship-advisor",
+      "title": "LoveVerse Relationship Advisor | Personalized Couples Guidance | Expert Personalized Guidance | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx",
+      "length": 105
+    },
     {
       "file": "src\\app\\love-stories\\romantic-love-stories\\page.tsx",
       "route": "/love-stories/romantic-love-stories",
@@ -1250,14 +1183,6 @@
       "route": "/love-letters/missing-you-love-letters",
       "title": "100+ Missing You Love Letters – Emotional Messages for Someone You Miss (2026) | LoveVerse",
       "pattern": "generic",
-      "fileType": "page.tsx",
-      "length": 90
-    },
-    {
-      "file": "src\\app\\love-letters\\page.tsx",
-      "route": "/love-letters",
-      "title": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
-      "pattern": "metadata-object",
       "fileType": "page.tsx",
       "length": 90
     },
@@ -1374,14 +1299,6 @@
       "length": 82
     },
     {
-      "file": "src\\app\\gifts\\gifts-for-boyfriend\\page.tsx",
-      "route": "/gifts/gifts-for-boyfriend",
-      "title": "Best Gifts For Boyfriend (2026): 100+ Unique, Romantic & Luxury Ideas | LoveVerse",
-      "pattern": "generic",
-      "fileType": "page.tsx",
-      "length": 81
-    },
-    {
       "file": "src\\app\\love-letters\\long-love-letters\\page.tsx",
       "route": "/love-letters/long-love-letters",
       "title": "50+ Long Love Letters – Deep Romantic Letters for Your Partner (2026) | LoveVerse",
@@ -1404,6 +1321,14 @@
       "pattern": "generic-template",
       "fileType": "page.tsx",
       "length": 81
+    },
+    {
+      "file": "src\\app\\love-games\\page.tsx",
+      "route": "/love-games",
+      "title": "Love Games for Couples (2026) - Free Online Romantic Games & Quizzes | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx",
+      "length": 80
     },
     {
       "file": "src\\app\\love-letters\\anniversary-love-letters\\page.tsx",
@@ -1470,9 +1395,25 @@
       "length": 79
     },
     {
+      "file": "src\\app\\love-letters\\page.tsx",
+      "route": "/love-letters",
+      "title": "Love Letters Guide (2026) - Examples, Templates & Romantic Messages | LoveVerse",
+      "pattern": "metadata-object",
+      "fileType": "page.tsx",
+      "length": 79
+    },
+    {
       "file": "src\\app\\love-letters\\romantic-love-letters\\page.tsx",
       "route": "/love-letters/romantic-love-letters",
       "title": "100+ Romantic Love Letters – Heartfelt Messages & Templates (2026) | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx",
+      "length": 78
+    },
+    {
+      "file": "src\\app\\love-tools\\page.tsx",
+      "route": "/love-tools",
+      "title": "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
       "pattern": "generic",
       "fileType": "page.tsx",
       "length": 78
@@ -1566,6 +1507,14 @@
       "length": 73
     },
     {
+      "file": "src\\app\\love-letter-generator\\layout.tsx",
+      "route": "/love-letter-generator",
+      "title": "AI Love Letter Generator – Free Romantic Letter Writer (2026) | LoveVerse",
+      "pattern": "generic",
+      "fileType": "layout.tsx",
+      "length": 73
+    },
+    {
       "file": "src\\app\\love-tools\\flirting-style-quiz\\layout.tsx",
       "route": "/love-tools/flirting-style-quiz",
       "title": "Free Flirting Style Quiz | Discover Your Flirting Personality | LoveVerse",
@@ -1588,6 +1537,14 @@
       "pattern": "generic",
       "fileType": "layout.tsx",
       "length": 72
+    },
+    {
+      "file": "src\\app\\about\\page.tsx",
+      "route": "/about",
+      "title": "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
+      "pattern": "generic",
+      "fileType": "page.tsx",
+      "length": 71
     },
     {
       "file": "src\\app\\gifts\\proposal-gifts\\page.tsx",
@@ -1654,12 +1611,36 @@
       "length": 69
     },
     {
+      "file": "src\\app\\travel\\proposal-destinations\\page.tsx",
+      "route": "/travel/proposal-destinations",
+      "title": "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
+      "pattern": "metadata-object",
+      "fileType": "page.tsx",
+      "length": 69
+    },
+    {
       "file": "src\\app\\love-tools\\relationship-compatibility-test\\layout.tsx",
       "route": "/love-tools/relationship-compatibility-test",
       "title": "Free Relationship Compatibility Test | Couple Match Quiz | LoveVerse",
       "pattern": "generic",
       "fileType": "layout.tsx",
       "length": 68
+    },
+    {
+      "file": "src\\app\\faq\\page.tsx",
+      "route": "/faq",
+      "title": "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx",
+      "length": 67
+    },
+    {
+      "file": "src\\app\\love-stories\\submit\\page.tsx",
+      "route": "/love-stories/submit",
+      "title": "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx",
+      "length": 67
     },
     {
       "file": "src\\app\\love-tools\\red-flag-test\\layout.tsx",
@@ -1686,10 +1667,10 @@
       "length": 67
     },
     {
-      "file": "src\\app\\proposal-ideas\\page\\2\\page.tsx",
-      "route": "/proposal-ideas/page/2",
-      "title": "Proposal Ideas Page 2 | Romantic Engagement Inspiration | LoveVerse",
-      "pattern": "generic",
+      "file": "src\\app\\travel\\romantic-destinations\\page.tsx",
+      "route": "/travel/romantic-destinations",
+      "title": "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
+      "pattern": "metadata-object",
       "fileType": "page.tsx",
       "length": 67
     },
@@ -1720,14 +1701,6 @@
   ],
   "tooShort": [
     {
-      "file": "src\\app\\about\\page.tsx",
-      "route": "/about",
-      "title": "Premium Proposal Ideas",
-      "pattern": "generic",
-      "fileType": "page.tsx",
-      "length": 22
-    },
-    {
       "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
       "route": "/authors/loveverse-editorial-team",
       "title": "Relationship Advice",
@@ -1742,14 +1715,6 @@
       "pattern": "generic",
       "fileType": "page.tsx",
       "length": 23
-    },
-    {
-      "file": "src\\app\\date-ideas\\page.tsx",
-      "route": "/date-ideas",
-      "title": "Luxury Dates",
-      "pattern": "metadata-object",
-      "fileType": "page.tsx",
-      "length": 12
     },
     {
       "file": "src\\app\\disclaimer\\page.tsx",
@@ -1888,14 +1853,6 @@
       "length": 15
     },
     {
-      "file": "src\\app\\sitemap\\page.tsx",
-      "route": "/sitemap",
-      "title": "Sitemap | LoveVerse",
-      "pattern": "generic",
-      "fileType": "page.tsx",
-      "length": 19
-    },
-    {
       "file": "src\\app\\terms-and-conditions\\page.tsx",
       "route": "/terms-and-conditions",
       "title": "Acceptance of Terms",
@@ -1905,13 +1862,6 @@
     }
   ],
   "missingBrand": [
-    {
-      "file": "src\\app\\about\\page.tsx",
-      "route": "/about",
-      "title": "Premium Proposal Ideas",
-      "pattern": "generic",
-      "fileType": "page.tsx"
-    },
     {
       "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
       "route": "/authors/loveverse-editorial-team",
@@ -1994,13 +1944,6 @@
       "route": "/date-ideas/mumbai",
       "title": "25 Best Date Ideas In Mumbai For Couples (2026)",
       "pattern": "generic",
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\date-ideas\\page.tsx",
-      "route": "/date-ideas",
-      "title": "Luxury Dates",
-      "pattern": "metadata-object",
       "fileType": "page.tsx"
     },
     {
@@ -2095,27 +2038,6 @@
       "fileType": "page.tsx"
     },
     {
-      "file": "src\\app\\love-games\\page.tsx",
-      "route": "/love-games",
-      "title": "Love Games for Couples | Free Romantic Quizzes & Tests",
-      "pattern": "generic",
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\love-letter-generator\\layout.tsx",
-      "route": "/love-letter-generator",
-      "title": "Love Letter Generator | Free Romantic Letters & Messages",
-      "pattern": "generic",
-      "fileType": "layout.tsx"
-    },
-    {
-      "file": "src\\app\\love-letters\\page.tsx",
-      "route": "/love-letters",
-      "title": "The Ultimate Guide To Love Letters (2026) | Romantic Letter Examples, Templates & Messages",
-      "pattern": "metadata-object",
-      "fileType": "page.tsx"
-    },
-    {
       "file": "src\\app\\love-letters\\proposal-love-letters\\page.tsx",
       "route": "/love-letters/proposal-love-letters",
       "title": "75+ Proposal Love Letters & Romantic Proposal Messages",
@@ -2126,13 +2048,6 @@
       "file": "src\\app\\love-letters\\valentines-love-letters\\page.tsx",
       "route": "/love-letters/valentines-love-letters",
       "title": "100+ Valentine",
-      "pattern": "generic",
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\love-tools\\page.tsx",
-      "route": "/love-tools",
-      "title": "Love Tools 2026 - Free Relationship Tests, Quizzes & Calculators",
       "pattern": "generic",
       "fileType": "page.tsx"
     },
@@ -2263,7 +2178,36 @@
       "fileType": "page.tsx"
     }
   ],
-  "doubleBrand": [],
+  "doubleBrand": [
+    {
+      "file": "src\\app\\contact-us-surprise\\page.tsx",
+      "route": "/contact-us-surprise",
+      "title": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx"
+    },
+    {
+      "file": "src\\app\\faq\\page.tsx",
+      "route": "/faq",
+      "title": "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx"
+    },
+    {
+      "file": "src\\app\\love-stories\\submit\\page.tsx",
+      "route": "/love-stories/submit",
+      "title": "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx"
+    },
+    {
+      "file": "src\\app\\relationship-advisor\\page.tsx",
+      "route": "/relationship-advisor",
+      "title": "LoveVerse Relationship Advisor | Personalized Couples Guidance | Expert Personalized Guidance | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx"
+    }
+  ],
   "noPowerWords": [
     {
       "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
@@ -2275,7 +2219,7 @@
     {
       "file": "src\\app\\contact-us-surprise\\page.tsx",
       "route": "/contact-us-surprise",
-      "title": "Surprise Someone Beautifully | LoveVerse",
+      "title": "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
       "pattern": "generic",
       "fileType": "page.tsx"
     },
@@ -2289,14 +2233,35 @@
     {
       "file": "src\\app\\couple-adventures\\date-roulette\\page.tsx",
       "route": "/couple-adventures/date-roulette",
-      "title": "Date Roulette | LoveVerse",
+      "title": "Date Roulette | Couples Game & Adventure | LoveVerse",
       "pattern": "generic",
       "fileType": "page.tsx"
     },
     {
-      "file": "src\\app\\couple-adventures\\page.tsx",
-      "route": "/couple-adventures",
-      "title": "Couple Adventures | LoveVerse",
+      "file": "src\\app\\couple-adventures\\future-together\\page.tsx",
+      "route": "/couple-adventures/future-together",
+      "title": "Future Together | Couple Planning Adventure | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\lucky-wheel\\page.tsx",
+      "route": "/couple-adventures/lucky-wheel",
+      "title": "Lucky Wheel | Couple Game & Adventure | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\memory-quest\\page.tsx",
+      "route": "/couple-adventures/memory-quest",
+      "title": "Memory Quest | Couple Game & Adventure | LoveVerse",
+      "pattern": "generic",
+      "fileType": "page.tsx"
+    },
+    {
+      "file": "src\\app\\couple-adventures\\secret-mission\\page.tsx",
+      "route": "/couple-adventures/secret-mission",
+      "title": "Secret Mission | Couple Game & Adventure | LoveVerse",
       "pattern": "generic",
       "fileType": "page.tsx"
     },
@@ -2476,72 +2441,30 @@
       "fileType": "page.tsx"
     },
     {
-      "file": "src\\app\\relationship-advisor\\page.tsx",
-      "route": "/relationship-advisor",
-      "title": "LoveVerse Relationship Advisor",
-      "pattern": "generic",
-      "fileType": "page.tsx"
-    },
-    {
       "file": "src\\app\\share-your-story\\page.tsx",
       "route": "/share-your-story",
-      "title": "Share Your Love Story | LoveVerse",
+      "title": "Share Your Love Story on LoveVerse | Couple Stories & Memories",
       "pattern": "generic",
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\travel\\honeymoon-destinations\\page.tsx",
-      "route": "/travel/honeymoon-destinations",
-      "title": "Dream Honeymoon Destinations | LoveVerse",
-      "pattern": "metadata-object",
       "fileType": "page.tsx"
     }
   ],
   "genericPattern": [
-    {
-      "file": "src\\app\\couple-adventures\\date-roulette\\page.tsx",
-      "route": "/couple-adventures/date-roulette",
-      "title": "Date Roulette | LoveVerse",
-      "pattern": "generic",
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\couple-adventures\\page.tsx",
-      "route": "/couple-adventures",
-      "title": "Couple Adventures | LoveVerse",
-      "pattern": "generic",
-      "fileType": "page.tsx"
-    },
     {
       "file": "src\\app\\love-tools\\green-flag-test\\layout.tsx",
       "route": "/love-tools/green-flag-test",
       "title": "Green Flag Test | LoveVerse",
       "pattern": "generic",
       "fileType": "layout.tsx"
-    },
-    {
-      "file": "src\\app\\share-your-story\\page.tsx",
-      "route": "/share-your-story",
-      "title": "Share Your Love Story | LoveVerse",
-      "pattern": "generic",
-      "fileType": "page.tsx"
-    },
-    {
-      "file": "src\\app\\sitemap\\page.tsx",
-      "route": "/sitemap",
-      "title": "Sitemap | LoveVerse",
-      "pattern": "generic",
-      "fileType": "page.tsx"
     }
   ],
   "wrongDomain": [],
   "suspicious": [],
   "lengthDistribution": {
-    "0-20": 16,
-    "21-40": 19,
-    "41-60": 23,
-    "61-70": 25,
-    "71-80": 23,
-    "81+": 23
+    "0-20": 14,
+    "21-40": 11,
+    "41-60": 38,
+    "61-70": 26,
+    "71-80": 28,
+    "81+": 22
   }
 }

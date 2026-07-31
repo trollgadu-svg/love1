@@ -1,10 +1,29 @@
 import { Metadata } from 'next'
-import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from 'next/link';
 
-const optimizedTitle = getSEOTitle(__filename);
+import { ExpandedGiftCards } from '@/components/gifts/wedding-gifts/ExpandedGiftCards';
+import { BuyingGuideSection } from '@/components/gifts/wedding-gifts/BuyingGuideSection';
+import { ComparisonTableSection } from '@/components/gifts/wedding-gifts/ComparisonTableSection';
+import { DecisionTreeSection } from '@/components/gifts/wedding-gifts/DecisionTreeSection';
+import { EEATSection } from '@/components/gifts/wedding-gifts/EEATSection';
+import { LongTailBudgetSection } from '@/components/gifts/wedding-gifts/LongTailBudgetSection';
+import { LongTailSearchSection } from '@/components/gifts/wedding-gifts/LongTailSearchSection';
+import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
+import {
+  bestWeddingGifts,
+  buyingGuideSections,
+  comparisonGifts,
+  decisionTree,
+  longTailBudgetSections,
+  longTailSearchSections,
+  evolvedNewlywedSections,
+  editorialOpinions,
+  editorialExtraContent,
+  explanatoryContextSections,
+} from '@/data/wedding-gifts/data';
+
 export const metadata: Metadata = {
-  title: optimizedTitle || "Best Wedding Gifts (2026) | 101 Luxury Ideas | LoveVerse",
+  title:"Best Wedding Gifts (2026) | 101 Luxury Ideas | LoveVerse",
   description:
     'Discover the best wedding gifts for newlyweds, couples, friends, and family. Explore personalized keepsakes, luxury wedding gifts, registry favorites, experience gifts, and meaningful ideas that celebrate a lifetime of love.',
   keywords:
@@ -107,52 +126,12 @@ const editorPicks = [
   },
 ];
 
-const bestWeddingGifts = [
-  'Custom Wedding Album',
-  'Memory Box',
-  'Luxury Dinner Experience',
-  'Custom Artwork',
-  'Personalized Map',
-  'Wedding Time Capsule',
-  'Couples Journal',
-  'Photo Book',
-  'Travel Voucher',
-  'Anniversary Letter Set',
-];
-
-const newlywedSections = [
-  {
-    title: 'First Home',
-    icon: '🏡',
-    description:
-      'Elegant dinnerware, cozy throws, and curated home fragrances that turn a house into a sanctuary.',
-  },
-  {
-    title: 'New Routines',
-    icon: '☕',
-    description:
-      'Couples journals, personalized recipe books, and date-night planners that make daily life intentional.',
-  },
-  {
-    title: 'Traditions',
-    icon: '✨',
-    description:
-      'Wedding time capsules, anniversary letter sets, and ritual gift boxes they return to every year.',
-  },
-  {
-    title: 'Memories',
-    icon: '📖',
-    description:
-      'Photo books, custom artwork, and experience gifts that become the stories they tell forever.',
-  },
-];
-
 const luxuryEditorial = [
   'Luxury wedding gifting is not defined by price tags. It is defined by the intention behind the choice, the quality of the craftsmanship, the story it carries, and the permanence it promises.',
   'At LoveVerse, luxury begins with a story. It begins with a gift that feels like a response to the life the couple is creating together — not a generic present, but a carefully chosen object or experience that honors the people they are and the future they want.',
 ];
 
-const personalizedGifts = [
+const personalGiftsList = [
   'Custom Name Art',
   'Wedding Coordinates',
   'Photo Books',
@@ -161,7 +140,7 @@ const personalizedGifts = [
   'Custom Song Plaque',
 ];
 
-const experienceGifts = [
+const experienceGiftsList = [
   'Weekend Escape',
   'Spa Retreat',
   'Wine Tasting',
@@ -206,17 +185,6 @@ const professionSections = [
   { title: 'For Engineers', items: ['Custom Artwork', 'Travel Experience', 'Smart Home Gift', 'Unique Keepsake'] },
   { title: 'For Teachers', items: ['Personalized Journal', 'Classroom Memory Book', 'Relaxation Set', 'Experience Voucher'] },
   { title: 'For Entrepreneurs', items: ['Luxury Accessory', 'Retreat Experience', 'Custom Planner', 'Networking Dinner'] },
-];
-
-const trendingGifts = [
-  'Smart Home Registry Bundle',
-  'Sustainable Luxury Gift Set',
-  'Personalized Wedding NFT Art',
-  'Curated Date Night Subscription',
-  'Luxury Honeymoon Fund Contribution',
-  'Custom Wedding Documentary',
-  'AI-Generated Couple Portrait',
-  'Experience Box Subscription',
 ];
 
 const weddingStories = [
@@ -319,6 +287,17 @@ const faqItems = [
   },
 ];
 
+const trendingGiftIdeas2026 = [
+  'Smart Home Registry Bundle',
+  'Sustainable Luxury Gift Set',
+  'Personalized Wedding NFT Art',
+  'Curated Date Night Subscription',
+  'Luxury Honeymoon Fund Contribution',
+  'Custom Wedding Documentary',
+  'AI-Generated Couple Portrait',
+  'Experience Box Subscription',
+];
+
 const schemaData = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -363,7 +342,7 @@ const schemaData = {
       'itemListElement': bestWeddingGifts.map((gift, index) => ({
         '@type': 'ListItem',
         'position': index + 1,
-        'name': gift,
+        'name': gift.name,
       })),
     },
     {
@@ -573,36 +552,22 @@ export default function WeddingGiftsPage() {
         </div>
       </section>
 
-      {/* ===== BEST WEDDING GIFTS (ItemList) ===== */}
-      <section id="best-wedding-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="mb-12">
-            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Best Wedding Gifts</p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
-              The strongest wedding gifts for every couple
-            </h2>
-            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
-              These gifts are chosen for their balance of romance, practicality, and long-term significance.
-            </p>
-          </div>
+      {/* ===== EXPANDED BEST WEDDING GIFTS (with decision-support) ===== */}
+      <ExpandedGiftCards
+        id="best-wedding-gifts"
+        gifts={bestWeddingGifts}
+        badge="Best Wedding Gifts"
+        title="The strongest wedding gifts for every couple"
+        subtitle="These gifts are chosen for their balance of romance, practicality, and long-term significance. Each includes guidance on who it is best for, what budget fits, and how to choose."
+      />
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {bestWeddingGifts.map((gift) => (
-              <div
-                key={gift}
-                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/50 hover:shadow-lg hover:shadow-amber-200/10"
-              >
-                <div className="flex items-start justify-between">
-                  <h3 className="text-xl font-semibold text-slate-950">{gift}</h3>
-                  <span className="text-amber-400 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* ===== COMPARISON TABLE ===== */}
+      <ComparisonTableSection gifts={comparisonGifts} />
 
-      {/* ===== WEDDING GIFTS FOR NEWLYWEDS ===== */}
+      {/* ===== DECISION TREE / GIFT CHOOSER ===== */}
+      <DecisionTreeSection tree={decisionTree} />
+
+      {/* ===== WEDDING GIFTS FOR NEWLYWEDS (with expanded guidance) ===== */}
       <section id="wedding-gifts-for-newlyweds" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
@@ -617,7 +582,7 @@ export default function WeddingGiftsPage() {
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2">
-            {newlywedSections.map((section) => (
+            {evolvedNewlywedSections.map((section) => (
               <div
                 key={section.title}
                 className="group rounded-[32px] border border-stone-200 bg-white p-8 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
@@ -625,11 +590,321 @@ export default function WeddingGiftsPage() {
                 <span className="inline-block text-3xl mb-4">{section.icon}</span>
                 <h3 className="text-2xl font-bold text-slate-950">{section.title}</h3>
                 <p className="mt-3 text-stone-600 leading-relaxed">{section.description}</p>
+                <p className="mt-3 text-sm text-amber-700 italic">{section.guidance}</p>
                 <div className="mt-6 flex items-center gap-2 text-amber-600 text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
                   <span>Explore gifts for {section.title.toLowerCase()}</span>
                   <span>→</span>
                 </div>
               </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== BUYING GUIDE (mistakes, etiquette, budget, etc.) ===== */}
+      <BuyingGuideSection
+        id="wedding-gift-buying-guide"
+        sections={buyingGuideSections}
+        title="Wedding Gift Buying Guide"
+        subtitle="Expert advice on gift etiquette, common mistakes, how much to spend, and when to choose cash over a physical gift."
+      />
+
+      {/* ===== EDITORIAL OPINIONS ===== */}
+      <section className="bg-stone-950 border-t border-white/5 py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="inline-flex items-center gap-3 mb-8">
+            <span className="h-px w-8 bg-amber-400/60" />
+            <span className="text-xs uppercase tracking-[0.35em] text-amber-400/80 font-medium">
+              Our Honest Take
+            </span>
+          </div>
+
+          <div className="grid gap-8 lg:grid-cols-2">
+            {editorialOpinions.map((opinion) => (
+              <div
+                key={opinion.category}
+                className="rounded-[32px] bg-white/5 border border-white/10 p-8 backdrop-blur-sm"
+              >
+                <div className="flex items-start justify-between mb-3">
+                  <h3 className="text-xl font-bold text-white">{opinion.category}</h3>
+                  <span className="text-amber-400 text-sm">{opinion.rating}</span>
+                </div>
+                <p className="text-stone-400 leading-relaxed text-sm italic">
+                  &ldquo;{opinion.verdict}&rdquo;
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* Overall editorial verdict */}
+          <div className="mt-10 rounded-[32px] bg-amber-400/5 border border-amber-400/20 p-10 text-center">
+            <span className="inline-block text-5xl text-amber-400/30 font-serif mb-4">"</span>
+            <p className="text-2xl font-light leading-relaxed text-white max-w-4xl mx-auto -mt-4">
+              {editorialExtraContent.overallVerdict}
+            </p>
+            <div className="mt-6 flex items-center justify-center gap-3">
+              <span className="h-px w-8 bg-amber-400/40" />
+              <span className="text-xs uppercase tracking-[0.35em] text-amber-400/60">LoveVerse Editorial Team</span>
+              <span className="h-px w-8 bg-amber-400/40" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== EXPLANATORY CONTEXT SECTIONS (before list-heavy sections) ===== */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">How To Choose</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
+              Choosing the Right Wedding Gift
+            </h2>
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+              Considerations that go beyond the price tag — personality, relationship length, shared values, and lifestyle all matter.
+            </p>
+          </div>
+
+          <div className="grid gap-8 lg:grid-cols-2">
+            {explanatoryContextSections.map((section) => (
+              <article
+                key={section.title}
+                className="rounded-[32px] border border-stone-200 bg-white p-8 shadow-sm"
+              >
+                <h3 className="text-xl font-bold text-slate-950 mb-4">{section.title}</h3>
+                <p className="text-stone-600 leading-relaxed text-sm">{section.content}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== PERSONALIZED GIFTS ===== */}
+      <section id="personalized-wedding-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-stone-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-7xl mb-12">
+            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Personalized</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Personalized Wedding Gifts</h2>
+            <p className="mt-4 text-stone-600 text-lg leading-relaxed">
+              Personalized gifts show that you chose something with the couple in mind. They become a favorite because
+              they are unique to the people receiving them.
+            </p>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {personalGiftsList.map((item) => (
+              <div
+                key={item}
+                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="text-base font-semibold text-slate-900">{item}</span>
+                  <span className="text-amber-400 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10">
+            <Link
+              href="/gifts/personalized-romantic-gifts"
+              className="inline-flex items-center gap-2 text-amber-600 font-medium transition-all hover:gap-4"
+            >
+              Explore personalized romantic gifts <span>→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== EXPERIENCE GIFTS ===== */}
+      <section id="wedding-experience-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-7xl mb-12">
+            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Experiences</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Experience Gifts</h2>
+            <p className="mt-4 text-stone-600 text-lg leading-relaxed">
+              Experience gifts become memories instead of simply things. Perfect for couples who value connection more
+              than clutter.
+            </p>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {experienceGiftsList.map((item) => (
+              <div
+                key={item}
+                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="text-base font-semibold text-slate-900">{item}</span>
+                  <span className="text-amber-400 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== NEW: LONG-TAIL BUDGET SECTIONS ===== */}
+      <LongTailBudgetSection sections={longTailBudgetSections} />
+
+      {/* ===== NEW: LONG-TAIL SEARCH SECTIONS ===== */}
+      <LongTailSearchSection sections={longTailSearchSections} />
+
+      {/* ===== BY PERSONALITY ===== */}
+      <section id="wedding-gifts-by-personality" className="py-20 px-4 sm:px-6 lg:px-8 bg-stone-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Personality</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Personality</h2>
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+              Match the gift to the couple's personality for a more meaningful and memorable choice. A romantic couple
+              values different things than an adventure-seeking pair.
+            </p>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-3">
+            {personalitySections.map((section) => (
+              <article
+                key={section.title}
+                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
+              >
+                <h3 className="text-xl font-semibold text-slate-950">{section.title}</h3>
+                <ul className="mt-4 space-y-2">
+                  {section.items.map((item) => (
+                    <li key={item} className="flex items-center gap-2 text-stone-600 text-sm">
+                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== BY RELATIONSHIP ===== */}
+      <section id="wedding-gifts-by-relationship" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Relationship</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Relationship</h2>
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+              Tailored ideas for every wedding role — from sister to son, best friend to family member.
+            </p>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            {relationshipSections.map((section) => (
+              <article
+                key={section.title}
+                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
+              >
+                <h3 className="text-2xl font-semibold text-slate-950">{section.title}</h3>
+                <ul className="mt-4 space-y-2">
+                  {section.items.map((item) => (
+                    <li key={item} className="flex items-center gap-2 text-stone-600">
+                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== BY RELATIONSHIP LENGTH ===== */}
+      <section className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Length</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Relationship Length</h2>
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+              Find the perfect gift for couples celebrating milestones at every stage of their relationship.
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {relationshipLengthSections.map((section) => (
+              <article
+                key={section.title}
+                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
+              >
+                <h3 className="text-xl font-semibold text-slate-950">{section.title}</h3>
+                <ul className="mt-4 space-y-2">
+                  {section.items.map((item) => (
+                    <li key={item} className="flex items-center gap-2 text-stone-600 text-sm">
+                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== BY ZODIAC SIGN ===== */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Zodiac</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Zodiac Sign</h2>
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+              Find gifts that align with the couple's zodiac signs for a uniquely personal touch.
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {zodiacSections.map((section) => (
+              <article
+                key={section.title}
+                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
+              >
+                <h3 className="text-xl font-semibold text-slate-950">{section.title}</h3>
+                <ul className="mt-4 space-y-2">
+                  {section.items.map((item) => (
+                    <li key={item} className="flex items-center gap-2 text-stone-600 text-sm">
+                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ===== BY PROFESSION ===== */}
+      <section className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Profession</p>
+            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Profession</h2>
+            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+              Gifts tailored to the couple's professional lives — thoughtful picks for doctors, engineers, teachers, and entrepreneurs.
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {professionSections.map((section) => (
+              <article
+                key={section.title}
+                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
+              >
+                <h3 className="text-xl font-semibold text-slate-950">{section.title}</h3>
+                <ul className="mt-4 space-y-2">
+                  {section.items.map((item) => (
+                    <li key={item} className="flex items-center gap-2 text-stone-600 text-sm">
+                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </article>
             ))}
           </div>
         </div>
@@ -649,7 +924,7 @@ export default function WeddingGiftsPage() {
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {trendingGifts.map((gift) => (
+            {trendingGiftIdeas2026.map((gift) => (
               <div
                 key={gift}
                 className="group rounded-2xl border border-stone-200 bg-white px-6 py-5 transition-all hover:-translate-y-1 hover:border-amber-300/50 hover:shadow-lg"
@@ -664,7 +939,7 @@ export default function WeddingGiftsPage() {
         </div>
       </section>
 
-      {/* ===== LUXURY WEDDING GIFTS ===== */}
+      {/* ===== (Existing) LUXURY WEDDING GIFTS ===== */}
       <section id="luxury-wedding-gifts" className="bg-stone-950 py-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <div className="grid gap-12 lg:grid-cols-2 items-center">
@@ -740,231 +1015,6 @@ export default function WeddingGiftsPage() {
             <span className="h-px w-8 bg-amber-400/40" />
             <span className="text-xs uppercase tracking-[0.35em] text-amber-400/60">LoveVerse</span>
             <span className="h-px w-8 bg-amber-400/40" />
-          </div>
-        </div>
-      </section>
-
-      {/* ===== PERSONALIZED GIFTS ===== */}
-      <section id="personalized-wedding-gifts" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-12">
-            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Personalized</p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Personalized Wedding Gifts</h2>
-            <p className="mt-4 text-stone-600 text-lg leading-relaxed">
-              Personalized gifts show that you chose something with the couple in mind. They become a favorite because
-              they are unique to the people receiving them.
-            </p>
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {personalizedGifts.map((item) => (
-              <div
-                key={item}
-                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-base font-semibold text-slate-900">{item}</span>
-                  <span className="text-amber-400 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-10">
-            <Link
-              href="/gifts/personalized-romantic-gifts"
-              className="inline-flex items-center gap-2 text-amber-600 font-medium transition-all hover:gap-4"
-            >
-              Explore personalized romantic gifts <span>→</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* ===== EXPERIENCE GIFTS ===== */}
-      <section id="wedding-experience-gifts" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-12">
-            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Experiences</p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Experience Gifts</h2>
-            <p className="mt-4 text-stone-600 text-lg leading-relaxed">
-              Experience gifts become memories instead of simply things. Perfect for couples who value connection more
-              than clutter.
-            </p>
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {experienceGifts.map((item) => (
-              <div
-                key={item}
-                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-base font-semibold text-slate-900">{item}</span>
-                  <span className="text-amber-400 opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== BY PERSONALITY ===== */}
-      <section id="wedding-gifts-by-personality" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="mb-12">
-            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Personality</p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Personality</h2>
-            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
-              Match the gift to the couple's personality for a more meaningful and memorable choice.
-            </p>
-          </div>
-
-          <div className="grid gap-6 lg:grid-cols-3">
-            {personalitySections.map((section) => (
-              <article
-                key={section.title}
-                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
-              >
-                <h3 className="text-xl font-semibold text-slate-950">{section.title}</h3>
-                <ul className="mt-4 space-y-2">
-                  {section.items.map((item) => (
-                    <li key={item} className="flex items-center gap-2 text-stone-600 text-sm">
-                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== BY RELATIONSHIP ===== */}
-      <section id="wedding-gifts-by-relationship" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="mb-12">
-            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">By Relationship</p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Relationship</h2>
-            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
-              Tailored ideas for every wedding role — from sister to son, best friend to family member.
-            </p>
-          </div>
-
-          <div className="grid gap-6 lg:grid-cols-2">
-            {relationshipSections.map((section) => (
-              <article
-                key={section.title}
-                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
-              >
-                <h3 className="text-2xl font-semibold text-slate-950">{section.title}</h3>
-                <ul className="mt-4 space-y-2">
-                  {section.items.map((item) => (
-                    <li key={item} className="flex items-center gap-2 text-stone-600">
-                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== BY RELATIONSHIP LENGTH (SEO) ===== */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="mb-12">
-            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">SEO</p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Relationship Length</h2>
-            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
-              Find the perfect gift for couples celebrating milestones at every stage of their relationship.
-            </p>
-          </div>
-
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {relationshipLengthSections.map((section) => (
-              <article
-                key={section.title}
-                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
-              >
-                <h3 className="text-xl font-semibold text-slate-950">{section.title}</h3>
-                <ul className="mt-4 space-y-2">
-                  {section.items.map((item) => (
-                    <li key={item} className="flex items-center gap-2 text-stone-600 text-sm">
-                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== BY ZODIAC SIGN (SEO) ===== */}
-      <section className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="mb-12">
-            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">SEO</p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Zodiac Sign</h2>
-            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
-              Find gifts that align with the couple's zodiac signs for a uniquely personal touch.
-            </p>
-          </div>
-
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {zodiacSections.map((section) => (
-              <article
-                key={section.title}
-                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
-              >
-                <h3 className="text-xl font-semibold text-slate-950">{section.title}</h3>
-                <ul className="mt-4 space-y-2">
-                  {section.items.map((item) => (
-                    <li key={item} className="flex items-center gap-2 text-stone-600 text-sm">
-                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ===== BY PROFESSION (SEO) ===== */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="mb-12">
-            <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">SEO</p>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">Wedding Gifts By Profession</h2>
-            <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
-              Gifts tailored to the couple's professional lives — thoughtful picks for doctors, engineers, teachers, and entrepreneurs.
-            </p>
-          </div>
-
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {professionSections.map((section) => (
-              <article
-                key={section.title}
-                className="group rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-amber-300/40 hover:shadow-lg"
-              >
-                <h3 className="text-xl font-semibold text-slate-950">{section.title}</h3>
-                <ul className="mt-4 space-y-2">
-                  {section.items.map((item) => (
-                    <li key={item} className="flex items-center gap-2 text-stone-600 text-sm">
-                      <span className="h-1 w-1 rounded-full bg-amber-400/60" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
           </div>
         </div>
       </section>
@@ -1076,6 +1126,9 @@ export default function WeddingGiftsPage() {
         </div>
       </section>
 
+      {/* ===== EEAT SECTION ===== */}
+      <EEATSection />
+
       {/* ===== RELATED GUIDES ===== */}
       <section id="related-guides" className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
@@ -1138,6 +1191,9 @@ export default function WeddingGiftsPage() {
       </section>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }} />
+    
+      {/* ═══ GIFT FINDER ═══ */}
+      <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect wedding gift based on budget, relationship stage, and the couple's personality." />
     </main>
   );
 }

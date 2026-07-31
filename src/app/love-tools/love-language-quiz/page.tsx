@@ -1393,6 +1393,7 @@ export default function LoveLanguageQuizPage() {
                     { href: "/love-tools/zodiac-compatibility-calculator", label: "Zodiac", icon: <Gem className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
                     { href: "/love-games/couple-quiz", label: "Couple Quiz", icon: <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
                     { href: "/quotes/soulmate-quotes", label: "Soulmate Quotes", icon: <BookHeart className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
+                    { href: "/love-tools/couple-bucket-list-generator", label: "Bucket List", icon: <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4" /> },
                   ].map((link, i) => (
                     <a
                       key={i}

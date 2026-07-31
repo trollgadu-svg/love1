@@ -186,16 +186,11 @@ const structuredData = {
     {
       "@type": "WebApplication",
       name: "LoveVerse AI Love Letter Generator",
-      url: "https://loveverse.com/love-letter-generator",
+      url: "https://myloveverse.com/love-letter-generator",
       applicationCategory: "LifestyleApplication",
       operatingSystem: "Web",
       description:
         "AI-powered love letter generator that creates personalized, heartfelt letters for any relationship or occasion.",
-      offers: {
-        "@type": "Offer",
-        price: "0",
-        priceCurrency: "USD",
-      },
     },
     {
       "@type": "FAQPage",
@@ -221,35 +216,8 @@ const structuredData = {
     {
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://loveverse.com" },
-        {
-          "@type": "ListItem",
-          position: 2,
-          name: "AI Love Letter Generator",
-          item: "https://loveverse.com/love-letter-generator",
-        },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
       ],
-    },
-    {
-      "@type": "Organization",
-      name: "LoveVerse",
-      url: "https://loveverse.com",
-      logo: "https://loveverse.com/logo.png",
-      description:
-        "LoveVerse helps couples express their feelings with AI-powered love letters, messages, and relationship tools.",
-    },
-    {
-      "@type": "WebSite",
-      name: "LoveVerse",
-      url: "https://loveverse.com",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: {
-          "@type": "EntryPoint",
-          urlTemplate: "https://loveverse.com/search?q={search_term_string}",
-        },
-        "query-input": "required name=search_term_string",
-      },
     },
   ],
 };

@@ -85,14 +85,6 @@ export function buildArticleSchema(story: LoveStory) {
       name: "LoveVerse Editorial Team",
       url: `${BASE_URL}/authors/loveverse-editorial-team`,
     },
-    editor: {
-      "@type": "Person",
-      name: "LoveVerse Editorial Team",
-    },
-    reviewer: {
-      "@type": "Organization",
-      name: "LoveVerse Editorial Team",
-    },
     publisher: {
       "@type": "Organization",
       name: ORGANIZATION_NAME,
@@ -289,14 +281,6 @@ export function buildDateIdeaArticleSchema(idea: DateIdea) {
       "@type": "Organization",
       name: "LoveVerse Editorial Team",
       url: `${BASE_URL}/authors/loveverse-editorial-team`,
-    },
-    editor: {
-      "@type": "Person",
-      name: "LoveVerse Editorial Team",
-    },
-    reviewer: {
-      "@type": "Organization",
-      name: "LoveVerse Editorial Team",
     },
     publisher: {
       "@type": "Organization",

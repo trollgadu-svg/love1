@@ -26,6 +26,22 @@ const securityHeaders = [
     key: "Permissions-Policy",
     value: "camera=(), microphone=(), geolocation=()",
   },
+  {
+    key: "Content-Security-Policy",
+    value: [
+      "default-src 'self'",
+      "img-src 'self' https: data: blob:",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com",
+      "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+      "font-src 'self' https://fonts.gstatic.com",
+      "connect-src 'self' https://res.cloudinary.com",
+      "frame-src 'self'",
+      "media-src 'self' https:",
+      "object-src 'none'",
+      "base-uri 'self'",
+      "form-action 'self'",
+    ].join("; "),
+  },
 ];
 
 const quoteCollectionSlugs = [
@@ -119,8 +135,13 @@ const nextConfig: NextConfig = {
 
   compress: true,
 
+  // Enable experimental stale-while-revalidate for static pages
+  // This improves caching behavior for static exports
+  generateEtags: true,
+
   images: {
     formats: ['image/avif', 'image/webp'],
+    minimumCacheTTL: 31536000, // 1 year cache for optimized images
     qualities: [70, 75],
     remotePatterns: [
       {
@@ -142,11 +163,53 @@ const nextConfig: NextConfig = {
     ],
   },
 
+  // Optimize bundle by excluding larger libraries from the server bundle
+  // where they aren't needed
+  serverExternalPackages: [],
+
   async headers() {
     return [
       {
         source: "/(.*)",
         headers: securityHeaders,
+      },
+      // Cache static assets aggressively
+      {
+        source: "/:path*\\.(svg|png|jpg|jpeg|gif|webp|avif|ico)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        source: "/:path*\\.(js|css)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        source: "/:path*\\.(woff|woff2|ttf|otf|eot)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      // HTML pages: short cache but allow stale while revalidating
+      {
+        source: "/:path*\\.html",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+          },
+        ],
       },
     ];
   },
