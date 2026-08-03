@@ -1,5 +1,5 @@
 import { Metadata } from "next"
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { getSEOTitle } from '@/lib/seo-utils';
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -25,7 +25,7 @@ export const metadata: Metadata = createSEOMetadata({
   description: `Discover ${count}+ romantic would you rather questions for couples. Sweet, love-filled questions perfect for date night, anniversary celebrations, and deepening your romantic connection.`,
   path: "would-you-rather-couples-romantic",
   keywords: ["romantic would you rather questions for couples", "romantic couple questions", "love questions for couples", "romantic date night questions", "sweet questions for couples"],
-  ogImage: "/og/would-you-rather-romantic.jpg",
+  ogImage: "/og/love-games.jpg",
   });
 
 export default function RomanticPage() {
@@ -34,7 +34,7 @@ export default function RomanticPage() {
       <JsonLd data={faqPageSchema(content.faq)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Would You Rather", url: "/would-you-rather-couples" }, { name: "Romantic Would You Rather", url: "/would-you-rather-couples-romantic" }])} />
       <JsonLd data={gameSchema({ name: "Romantic Would You Rather for Couples", description: `${count}+ romantic questions to deepen your love.`, url: "/would-you-rather-couples-romantic", genre: "Romance Game" })} />
-      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Romantic Would You Rather Fun Questions for Couples | LoveVerse", description: `${count}+ romantic questions designed to bring couples closer.`, url: "/would-you-rather-couples-romantic", image: "/og/would-you-rather-romantic.jpg" })} />
+      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Romantic Would You Rather Fun Questions for Couples | LoveVerse", description: `${count}+ romantic questions designed to bring couples closer.`, url: "/would-you-rather-couples-romantic", image: "/og/love-games.jpg" })} />
       <JsonLd data={itemListSchema({ name: "Romantic Would You Rather Questions", description: `${count} romantic questions`, url: "/would-you-rather-couples-romantic", numberOfItems: count })} />
       <FloatingCategoryPills />
       <CategoryHero emoji={content.emoji} title={content.title} subtitle={content.subtitle} questionCount={count} features={content.features} />

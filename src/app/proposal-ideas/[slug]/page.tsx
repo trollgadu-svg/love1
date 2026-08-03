@@ -644,6 +644,7 @@ export default async function ProposalDetailPage({ params }: Props) {
           <SmartImage
             src={proposal.image}
             alt={`${proposal.title} proposal setup with romantic decor`}
+            fill
             className="object-cover"
             priority
             variant="hero"

@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     "proposal ideas",
     "romantic proposal ideas",
     "marriage proposal ideas",
+    "proposal ideas in india",
     "engagement proposal ideas",
     "proposal ideas for girlfriend",
     "proposal ideas for boyfriend",
@@ -115,5 +116,9 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <ProposalIdeasPage currentPage={1} />;
+  return (
+    <>
+      <ProposalIdeasPage currentPage={1} />
+    </>
+  );
 }

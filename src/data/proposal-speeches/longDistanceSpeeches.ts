@@ -1,0 +1,68 @@
+import type { ProposalSpeech } from "./romanticProposalSpeeches";
+
+export const longDistanceSpeeches: ProposalSpeech[] = [
+  {
+    id: 51,
+    title: "The Miles Between Us",
+    category: "long-distance",
+    time: "1.5 Minutes",
+    wordCount: 128,
+    text: "People ask me how we do it. How we survive the distance, the time zones, the missed birthdays and the lonely nights. The answer is simple. I love you more than I hate the miles. Every video call, every good morning text, every countdown to the next visit. It is all worth it because it is all leading to this. I did not travel all this way to visit you today. I traveled all this way to ask you to never let me go again. I want to close the distance forever. Will you marry me?",
+  },
+  {
+    id: 52,
+    title: "The Last Goodbye",
+    category: "long-distance",
+    time: "1.5 Minutes",
+    wordCount: 126,
+    text: "I am tired of saying goodbye. I am tired of watching you walk away at the airport. I am tired of counting the days until I see you again. I want to stop counting and start living. I want to wake up next to you every morning and fall asleep beside you every night. I want to be there for the small moments, not just the big ones. I want to be your person, in person, every single day. I am done with goodbyes. I want a lifetime of hellos. Will you marry me?",
+  },
+  {
+    id: 53,
+    title: "The Phone Calls That Saved Me",
+    category: "long-distance",
+    time: "1.5 Minutes",
+    wordCount: 124,
+    text: "There were nights when the distance felt unbearable. When I missed you so much it hurt. And every single time, your voice on the other end of the phone made it better. You have been my anchor across thousands of miles. You have been my reason to keep going when the distance felt too heavy. I do not want to need a phone to hear your voice anymore. I want to hear it in the next room. I want to reach out and touch you without a screen between us. Will you marry me?",
+  },
+  {
+    id: 54,
+    title: "The Time Zones of My Heart",
+    category: "long-distance",
+    time: "1.5 Minutes",
+    wordCount: 127,
+    text: "We have lived in different time zones, but my heart has always been in yours. I have stayed up late to hear your voice and woken up early to catch your smile. I have rearranged my whole life around the hours we could share. And I would do it all again, a thousand times, because you are worth every sleepless night. But I am ready for a new time zone. I am ready for our time. I am ready to live in the same moment, the same place, the same life. Will you marry me?",
+  },
+  {
+    id: 55,
+    title: "The Distance Made Us Stronger",
+    category: "long-distance",
+    time: "1.5 Minutes",
+    wordCount: 125,
+    text: "They say distance makes the heart grow fonder. But I think distance did something even better. It proved how strong we are. We have faced what breaks most couples, and we are still here. We have trusted each other across thousands of miles, and that trust is unbreakable. If we can survive the distance, we can survive anything. I am not afraid of what life throws at us, because I know we can handle it. I want to face it all with you, side by side, forever. Will you marry me?",
+  },
+  {
+    id: 56,
+    title: "The Ticket to Forever",
+    category: "long-distance",
+    time: "1.5 Minutes",
+    wordCount: 123,
+    text: "I have bought a lot of tickets to see you. Plane tickets, train tickets, bus tickets. Every one of them was worth it. But today I want to buy the last ticket I will ever need. I want to buy a ticket to forever with you. I want to stop traveling to see you and start living with you. I want our address to be the same. I want our lives to be the same. I want to turn every goodbye into a goodnight and every visit into a home. Will you marry me?",
+  },
+  {
+    id: 57,
+    title: "The Screens Between Us",
+    category: "long-distance",
+    time: "1.5 Minutes",
+    wordCount: 126,
+    text: "I am so tired of loving you through a screen. I want to hold your hand without a lag. I want to kiss you without a camera between us. I want to laugh with you without worrying about the connection dropping. I want the real thing. I want you, in person, for the rest of my life. The distance has taught me one thing above all else. I do not want a long distance relationship. I want a long life relationship. I want to close the gap between us forever. Will you marry me?",
+  },
+  {
+    id: 58,
+    title: "The Home I Am Coming To",
+    category: "long-distance",
+    time: "1.5 Minutes",
+    wordCount: 124,
+    text: "Every time I travel to see you, I feel like I am coming home. Not to a place, but to a person. You are my home. You are the reason I can endure the miles and the months. You are the light at the end of every journey. I am done traveling to find home. I have found it. It is you. I want to stay. I want to build our life together in the home we create with our love. I want to never have to leave again. Will you marry me?",
+  },
+];

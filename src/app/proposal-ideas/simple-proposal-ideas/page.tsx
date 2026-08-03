@@ -1170,6 +1170,7 @@ export default function SimpleProposalIdeasPage() {
           <SmartImage
             src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984904/resized_point3d-commercial-imaging-ltd-oxeCZrodz78-unsplash_h1oobz.webp"
             alt="Simple proposal ideas with romantic candlelit setting and fairy lights"
+            fill
             className="object-cover"
             priority
             variant="hero"

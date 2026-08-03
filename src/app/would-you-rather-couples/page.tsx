@@ -1,5 +1,5 @@
 import { Metadata } from "next"
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { getSEOTitle } from '@/lib/seo-utils';
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -55,7 +55,7 @@ export const metadata: Metadata = createSEOMetadata({
     "funny questions for couples",
     "spicy questions for couples",
   ],
-  ogImage: "/og/would-you-rather-og.jpg",
+  ogImage: "/og/love-games.jpg",
   });
 
 const moreLinks = [

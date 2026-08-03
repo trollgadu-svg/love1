@@ -115,12 +115,6 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "Relationship Advisor AI", href: "/relationship-advisor", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
     ],
   },
-  {
-    label: "Romantic Village",
-    href: "/romantic-village",
-    icon: <Trees className="w-[18px] h-[18px]" />,
-    subs: [],
-  },
    {
     label: "Love Tools",
     href: "/love-tools",
@@ -325,6 +319,17 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "— By Location —", href: "#", icon: <MapPin className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "Beach Proposals", href: "/proposal-ideas/beach-proposals", icon: <Umbrella className="w-[15px] h-[15px]" /> },
       { label: "Destination Proposals", href: "/proposal-ideas/destination-proposals", icon: <Plane className="w-[15px] h-[15px]" /> },
+      // Proposal Speeches
+      { label: "— Proposal Speeches —", href: "#", icon: <MessageSquare className="w-[15px] h-[15px]" />, isGroupHeader: true },
+      { label: "All Proposal Speeches", href: "/proposal-speeches", icon: <MessageSquare className="w-[15px] h-[15px]" /> },
+      { label: "Romantic Speeches", href: "/proposal-speeches/romantic-proposal-speeches", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Emotional Speeches", href: "/proposal-speeches/emotional-proposal-speeches", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Sweet Speeches", href: "/proposal-speeches/sweet-proposal-speeches", icon: <Sparkle className="w-[15px] h-[15px]" /> },
+      { label: "Luxury Speeches", href: "/proposal-speeches/luxury-proposal-speeches", icon: <Crown className="w-[15px] h-[15px]" /> },
+      { label: "Short Speeches", href: "/proposal-speeches/short-proposal-speeches", icon: <Sparkles className="w-[15px] h-[15px]" /> },
+      { label: "Funny Speeches", href: "/proposal-speeches/funny-proposal-speeches", icon: <Smile className="w-[15px] h-[15px]" /> },
+      { label: "Speech for Girlfriend", href: "/proposal-speeches/proposal-speech-for-girlfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
+      { label: "Speech for Boyfriend", href: "/proposal-speeches/proposal-speech-for-boyfriend", icon: <Heart className="w-[15px] h-[15px]" /> },
     ],
   },
  

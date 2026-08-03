@@ -1,5 +1,5 @@
 import { Metadata } from "next"
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { getSEOTitle } from '@/lib/seo-utils';
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -34,7 +34,7 @@ export const metadata: Metadata = createSEOMetadata({
     "thought-provoking couple games",
     "deep date night questions",
   ],
-  ogImage: "/og/would-you-rather-deep.jpg",
+  ogImage: "/og/love-games.jpg",
   });
 
 export default function DeepPage() {
@@ -43,7 +43,7 @@ export default function DeepPage() {
       <JsonLd data={faqPageSchema(content.faq)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Would You Rather", url: "/would-you-rather-couples" }, { name: "Deep Would You Rather", url: "/would-you-rather-couples-deep" }])} />
       <JsonLd data={gameSchema({ name: "Deep Would You Rather for Couples", description: `${count}+ deep thought-provoking questions for couples.`, url: "/would-you-rather-couples-deep", genre: "Conversation Game" })} />
-      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Deep Would You Rather Questions for Couples | LoveVerse", description: `${count}+ deep questions designed to bring couples closer through meaningful conversation.`, url: "/would-you-rather-couples-deep", image: "/og/would-you-rather-deep.jpg" })} />
+      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Deep Would You Rather Questions for Couples | LoveVerse", description: `${count}+ deep questions designed to bring couples closer through meaningful conversation.`, url: "/would-you-rather-couples-deep", image: "/og/love-games.jpg" })} />
       <JsonLd data={itemListSchema({ name: "Deep Would You Rather Questions", description: `${count} deep thought-provoking questions for couples`, url: "/would-you-rather-couples-deep", numberOfItems: count })} />
       <FloatingCategoryPills />
       <CategoryHero emoji={content.emoji} title={content.title} subtitle={content.subtitle} questionCount={count} features={content.features} />

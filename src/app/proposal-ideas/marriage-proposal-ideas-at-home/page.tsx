@@ -114,7 +114,7 @@ const proposalIdeasList: ProposalIdeaEntry[] = [
     slug: "candlelit-living-room-proposal",
     image:
       "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg",
-    category: "Living Room",
+      category: "Living Room",
     description:
       "Transform your living room into an intimate candlelit sanctuary with dozens of candles, soft throws and a cosy ambience that sets the stage for a heartfelt proposal.",
     budget: "$100 - $300",
@@ -2226,6 +2226,7 @@ export default function MarriageProposalIdeasAtHomePage() {
           <SmartImage
             src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984904/resized_point3d-commercial-imaging-ltd-oxeCZrodz78-unsplash_h1oobz.webp"
             alt="Romantic home proposal setup with candles and fairy lights"
+            fill
             className="object-cover"
             priority
             variant="hero"

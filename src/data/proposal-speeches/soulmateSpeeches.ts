@@ -1,0 +1,68 @@
+import type { ProposalSpeech } from "./romanticProposalSpeeches";
+
+export const soulmateSpeeches: ProposalSpeech[] = [
+  {
+    id: 59,
+    title: "The Soul That Knows",
+    category: "soulmate",
+    time: "1.5 Minutes",
+    wordCount: 124,
+    text: "I do not believe in coincidence. I believe that some meetings are written in the stars. The day I met you, something in my soul recognized you. It was not just attraction. It was recognition. Like I had been waiting my whole life for you without knowing it. You are not just someone I love. You are someone my soul knows. Someone I was always meant to find. I want to spend the rest of my life honoring that connection. I want to walk beside you, soul to soul, forever. Will you marry me?",
+  },
+  {
+    id: 60,
+    title: "The Mirror of My Heart",
+    category: "soulmate",
+    time: "1.5 Minutes",
+    wordCount: 122,
+    text: "You see me in a way no one else does. You understand my silences and my words. You know my fears and my dreams. When I am with you, I do not have to explain myself. You just get me. That is what a soulmate is. Someone who reflects your heart back to you. Someone who makes you feel seen, heard, and understood. I have found that in you. I want to spend my life being that for you too. I want to be the one who always understands. Will you marry me?",
+  },
+  {
+    id: 61,
+    title: "The Two Halves",
+    category: "soulmate",
+    time: "1.5 Minutes",
+    wordCount: 121,
+    text: "They say soulmates are two halves of one whole. I used to think that was just a romantic idea. But then I met you, and I understood. Without you, I feel incomplete. Not in a way that makes me weak, but in a way that makes me realize I was always meant to be part of something bigger. You complete me. Not because I need you to fix me, but because together we are more than we are apart. I want to be whole with you, forever. Will you marry me?",
+  },
+  {
+    id: 62,
+    title: "The Familiar Stranger",
+    category: "soulmate",
+    time: "1.5 Minutes",
+    wordCount: 123,
+    text: "The strangest thing about meeting you was how familiar you felt. Like I had known you in another life. Like we were picking up a conversation we started long ago. There was no awkwardness, no getting-to-know-you phase. We just fit. That is how I know you are my soulmate. Our connection was never something we built. It was something we found. Something that was always there, waiting for us. I want to spend my life exploring the depth of that connection. Will you marry me?",
+  },
+  {
+    id: 63,
+    title: "The Peace I Feel",
+    category: "soulmate",
+    time: "1.5 Minutes",
+    wordCount: 120,
+    text: "My soul is restless by nature. I am always thinking, always planning, always moving. But when I am with you, everything goes quiet. You bring me peace. You calm the storm in my mind. You make me feel like everything is going to be okay, no matter what. That is the mark of a soulmate. Someone who quiets your chaos and makes you feel at home in your own skin. I want to spend my life in that peace with you. Will you marry me?",
+  },
+  {
+    id: 64,
+    title: "The One My Heart Chose",
+    category: "soulmate",
+    time: "1.5 Minutes",
+    wordCount: 122,
+    text: "I have met a lot of people in my life. Some were interesting. Some were kind. Some were beautiful. But only one person made my heart stop and start again. Only one person made me believe in something bigger than myself. That person is you. My heart did not choose you because you were convenient or because it made sense. It chose you because you are my soulmate. Because we are meant to be. I want to honor that choice for the rest of my life. Will you marry me?",
+  },
+  {
+    id: 65,
+    title: "The Language Without Words",
+    category: "soulmate",
+    time: "1.5 Minutes",
+    wordCount: 121,
+    text: "We have our own language. It is not made of words. It is made of looks and touches and the way we know what the other is thinking before they say it. We finish each other's sentences. We laugh at the same things. We feel the same feelings. That is not something you build. That is something you are born with. That is the language of soulmates. I want to speak that language with you for the rest of my life. I want to understand you and be understood by you, always. Will you marry me?",
+  },
+  {
+    id: 66,
+    title: "The Forever I Believe In",
+    category: "soulmate",
+    time: "1.5 Minutes",
+    wordCount: 123,
+    text: "I used to think forever was just a word. A nice idea that sounded good in songs and poems. But then I met you, and I understood what forever really means. It means choosing you every day, in every moment, no matter what. It means believing that our love is strong enough to last beyond this life. It means knowing that my soul found its match in yours. I believe in forever now. I believe in us. I want to spend forever proving it. Will you marry me?",
+  },
+];

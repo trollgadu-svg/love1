@@ -7,8 +7,8 @@ import { dateIdeas } from "@/data/dateIdeas";
 
 const CATEGORIES = ["All", "Romantic", "Luxury", "Anniversary", "Beach", "Travel", "Indoor", "Outdoor", "Cheap", "Cute", "Valentine's Day", "Proposal", "Honeymoon", "Summer", "Winter"] as const;
 
-const INITIAL_VISIBLE = 19; // 1 featured + 18 grid items
-const LOAD_MORE_COUNT = 12;
+const INITIAL_VISIBLE = 25; // 1 featured + 24 grid items
+const LOAD_MORE_COUNT = 24;
 
 function getRomanceStars(score: number) {
   const full = Math.floor(score / 2);

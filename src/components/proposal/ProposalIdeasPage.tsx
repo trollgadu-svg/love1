@@ -5,23 +5,37 @@ import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import {
   ArrowRight,
+  BookOpen,
+  Building2,
+  Cake,
+  CheckCircle,
   ChevronLeft,
   ChevronRight,
-  Sparkles,
-  Users,
+  ClipboardList,
   Clock,
-  Heart,
-  MapPin,
+  Crown,
   DollarSign,
-  Shield,
-  Search,
-  Star,
-  BookOpen,
+  Flower2,
+  Gem,
   Gift,
-  Quote,
-  Camera,
-  CheckCircle,
+  Heart,
+  HeartHandshake,
+  Home,
+  MapPin,
   Menu,
+  MessageCircle,
+  Mountain,
+  PartyPopper,
+  Plane,
+  Quote,
+  Search,
+  Shield,
+  Sparkles,
+  Star,
+  TreePine,
+  Umbrella,
+  Users,
+  Wallet,
 } from "lucide-react";
 import { useMemo, useState } from "react";
 
@@ -42,70 +56,70 @@ const CATEGORY_CARDS = [
     slug: "birthday-proposal-ideas",
     title: "Birthday Proposal Ideas",
     description: "Surprise them on their special day with a memorable birthday proposal.",
-    icon: "🎂",
+    icon: Cake,
     guideCount: "12 guides",
   },
   {
     slug: "low-budget-proposal-ideas",
     title: "Low Budget Proposal Ideas",
     description: "Romantic and thoughtful proposals on any budget.",
-    icon: "💰",
+    icon: Wallet,
     guideCount: "15 guides",
   },
   {
-    slug: "marriage-proposal-ideas",
+    slug: "marriage-proposal-ideas-at-home",
     title: "Marriage Proposal Ideas",
     description: "Classic and creative ways to ask the big question.",
-    icon: "💍",
+    icon: Gem,
     guideCount: "18 guides",
   },
   {
     slug: "proposal-ideas-for-girlfriend",
     title: "Proposal Ideas for Girlfriend",
     description: "Sweep her off her feet with these romantic proposals.",
-    icon: "🌹",
+    icon: Flower2,
     guideCount: "20 guides",
   },
   {
     slug: "simple-proposal-ideas",
     title: "Simple Proposal Ideas",
     description: "Sometimes the most meaningful proposals are the simplest.",
-    icon: "✨",
+    icon: Sparkles,
     guideCount: "10 guides",
   },
   {
     slug: "beach-proposals",
     title: "Beach Proposals",
     description: "Sun, sand and a lifetime of love — perfect beachside moments.",
-    icon: "🏖️",
+    icon: Umbrella,
     guideCount: "14 guides",
   },
   {
     slug: "rooftop-proposals",
     title: "Rooftop Proposals",
     description: "Skyline views and candlelit romance above the city.",
-    icon: "🌆",
+    icon: Building2,
     guideCount: "8 guides",
   },
   {
     slug: "destination-proposals",
     title: "Destination Proposals",
     description: "Propose in paradise with breathtaking travel backdrops.",
-    icon: "✈️",
+    icon: Plane,
     guideCount: "16 guides",
   },
   {
-    slug: "luxury-proposals",
+    slug: "romantic-proposals",
     title: "Luxury Proposals",
     description: "Ultra-premium experiences for an unforgettable engagement.",
-    icon: "👑",
+    icon: Crown,
     guideCount: "11 guides",
   },
   {
     slug: "surprise-proposals",
     title: "Surprise Proposals",
     description: "Unexpected, creative and heart-stopping proposal moments.",
-    icon: "🎉",
+    icon: PartyPopper,
     guideCount: "13 guides",
   },
 ];
@@ -115,25 +129,25 @@ const BUDGET_SECTIONS = [
     title: "Under $500",
     description: "Intimate and thoughtful proposals on a budget",
     slug: "low-budget-proposal-ideas",
-    icon: "💰",
+    icon: Wallet,
   },
   {
     title: "$500 – $2,000",
     description: "Mid-range romantic setups with style",
     slug: "simple-proposal-ideas",
-    icon: "💎",
+    icon: Gem,
   },
   {
     title: "$2,000 – $10,000",
     description: "Premium luxury proposal experiences",
-    slug: "luxury-proposals",
-    icon: "👑",
+    slug: "romantic-proposals",
+    icon: Crown,
   },
   {
     title: "$10,000+",
     description: "Ultra-luxury destination engagements",
     slug: "destination-proposals",
-    icon: "✈️",
+    icon: Plane,
   },
 ];
 
@@ -142,25 +156,25 @@ const RELATIONSHIP_SECTIONS = [
     title: "For Girlfriend",
     description: "Romantic ideas tailored for her",
     slug: "proposal-ideas-for-girlfriend",
-    icon: "🌹",
+    icon: Flower2,
   },
   {
     title: "For Boyfriend",
     description: "Creative ways to ask him",
     slug: "simple-proposal-ideas",
-    icon: "💙",
+    icon: Heart,
   },
   {
     title: "For Wife",
     description: "Meaningful proposals for your life partner",
     slug: "marriage-proposal-ideas",
-    icon: "💕",
+    icon: Heart,
   },
   {
     title: "For Husband",
     description: "Surprise him with a heartfelt proposal",
     slug: "surprise-proposals",
-    icon: "💝",
+    icon: HeartHandshake,
   },
 ];
 
@@ -169,25 +183,25 @@ const OCCASION_SECTIONS = [
     title: "Birthday Proposals",
     description: "Combine celebrations with the big question",
     slug: "birthday-proposal-ideas",
-    icon: "🎂",
+    icon: Cake,
   },
   {
     title: "Anniversary Proposals",
     description: "Pop the question on your anniversary",
-    slug: "marriage-proposal-ideas",
-    icon: "💍",
+    slug: "marriage-proposal-ideas-at-home",
+    icon: Gem,
   },
   {
     title: "Holiday Proposals",
     description: "Christmas, New Year's, festive season proposals",
     slug: "surprise-proposals",
-    icon: "🎄",
+    icon: TreePine,
   },
   {
     title: "Valentine's Day",
     description: "The most romantic day for a proposal",
-    slug: "luxury-proposals",
-    icon: "❤️",
+    slug: "romantic-proposals",
+    icon: Heart,
   },
 ];
 
@@ -196,37 +210,37 @@ const LOCATION_SECTIONS = [
     title: "Beach Proposals",
     description: "Sunset shores and ocean breeze",
     slug: "beach-proposals",
-    icon: "🏖️",
+    icon: Umbrella,
   },
   {
     title: "Rooftop Proposals",
     description: "City skyline and starlit skies",
     slug: "rooftop-proposals",
-    icon: "🌆",
+    icon: Building2,
   },
   {
     title: "Mountain Proposals",
     description: "Peak views and alpine romance",
     slug: "destination-proposals",
-    icon: "⛰️",
+    icon: Mountain,
   },
   {
     title: "Garden Proposals",
     description: "Bloom-filled natural elegance",
     slug: "simple-proposal-ideas",
-    icon: "🌺",
+    icon: Flower2,
   },
   {
     title: "Home Proposals",
     description: "Intimate at-home moments",
     slug: "simple-proposal-ideas",
-    icon: "🏠",
+    icon: Home,
   },
   {
     title: "Destination Proposals",
     description: "Dream travel location proposals",
     slug: "destination-proposals",
-    icon: "✈️",
+    icon: Plane,
   },
 ];
 
@@ -234,53 +248,77 @@ const PLANNING_GUIDES = [
   {
     title: "Ultimate Proposal Planning Guide",
     description: "Everything you need to plan the perfect proposal from start to finish.",
-    icon: "📋",
+    icon: ClipboardList,
     slug: "beach-sunset-proposal",
   },
   {
     title: "How to Choose the Perfect Engagement Ring",
     description: "A complete guide to finding the ring of their dreams.",
-    icon: "💍",
+    icon: Gem,
     slug: "rooftop-candlelight-proposal",
   },
   {
     title: "Proposal Budget Planning",
     description: "Break down costs and plan your proposal budget effectively.",
-    icon: "💰",
+    icon: Wallet,
     slug: "home-decoration-proposal",
   },
   {
     title: "Destination Proposal Travel Guide",
     description: "Plan a seamless destination proposal with travel tips.",
-    icon: "✈️",
+    icon: Plane,
     slug: "beach-sunset-proposal",
   },
 ];
 
 const PROPOSAL_SPEECHES = [
   {
-    title: "Romantic Proposal Speech",
+    title: "Romantic Proposal Speeches",
     description: "Heartfelt words for a romantic proposal moment",
-    icon: "💕",
-    slug: "rooftop-candlelight-proposal",
+    icon: Heart,
+    href: "/proposal-speeches/romantic-proposal-speeches",
   },
   {
-    title: "Short & Sweet Speech",
-    description: "Simple, powerful words that say everything",
-    icon: "✨",
-    slug: "home-decoration-proposal",
-  },
-  {
-    title: "Luxury Proposal Speech",
-    description: "Elegant words for a premium proposal experience",
-    icon: "👑",
-    slug: "luxury-proposals",
-  },
-  {
-    title: "Emotional Proposal Speech",
+    title: "Emotional Proposal Speeches",
     description: "Deeply personal words from the heart",
-    icon: "💗",
-    slug: "beach-sunset-proposal",
+    icon: Heart,
+    href: "/proposal-speeches/emotional-proposal-speeches",
+  },
+  {
+    title: "Sweet Proposal Speeches",
+    description: "Cute and charming words that make them smile",
+    icon: Sparkles,
+    href: "/proposal-speeches/sweet-proposal-speeches",
+  },
+  {
+    title: "Luxury Proposal Speeches",
+    description: "Elegant words for a premium proposal experience",
+    icon: Crown,
+    href: "/proposal-speeches/luxury-proposal-speeches",
+  },
+  {
+    title: "Short Proposal Speeches",
+    description: "Simple, powerful words that say everything",
+    icon: Sparkles,
+    href: "/proposal-speeches/short-proposal-speeches",
+  },
+  {
+    title: "Funny Proposal Speeches",
+    description: "Lighthearted words that blend laughter with love",
+    icon: Heart,
+    href: "/proposal-speeches/funny-proposal-speeches",
+  },
+  {
+    title: "Proposal Speech for Girlfriend",
+    description: "Warm words to ask the woman you love",
+    icon: Heart,
+    href: "/proposal-speeches/proposal-speech-for-girlfriend",
+  },
+  {
+    title: "Proposal Speech for Boyfriend",
+    description: "Loving words to ask the man you love",
+    icon: Heart,
+    href: "/proposal-speeches/proposal-speech-for-boyfriend",
   },
 ];
 
@@ -574,7 +612,7 @@ export default function ProposalIdeasPage({
           </h1>
 
           {/* Description */}
-          <p className="mt-6 text-[16px] sm:text-[18px] leading-[1.8] text-[#4a4a4a] max-w-[680px] mx-auto text-center">
+          <p className="mt-6 text-[16px] sm:text-[18px] leading-[1.8] text-[#4a4a4a] max-w-[1100px] mx-auto text-center">
             Discover 200+ handpicked romantic proposal ideas — from luxury beach engagements
             and rooftop surprises to intimate at-home moments and destination adventures. Every
             love story deserves an unforgettable beginning.
@@ -596,7 +634,7 @@ export default function ProposalIdeasPage({
 
           {/* Featured Categories Chips */}
           <div className="mt-8 flex flex-wrap justify-center gap-2">
-            {["Beach", "Rooftop", "Luxury", "Destination", "Surprise", "Home", "Adventure", "Budget-Friendly"].map(
+            {["Beach", "Rooftop", "Romantic", "Destination", "Surprise", "Home", "Adventure", "Budget-Friendly"].map(
               (cat) => (
                 <Link
                   key={cat}
@@ -721,7 +759,7 @@ export default function ProposalIdeasPage({
               href={`/proposal-ideas/${cat.slug}`}
               className="group relative p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#B76E79]/30 transition-all duration-300"
             >
-              <span className="text-3xl">{cat.icon}</span>
+              <cat.icon className="w-6 h-6 text-[#B76E79]" />
               <h3 className="font-['Playfair_Display'] mt-4 text-[17px] font-bold text-[#171717] group-hover:text-[#B76E79] transition-colors">
                 {cat.title}
               </h3>
@@ -803,7 +841,7 @@ export default function ProposalIdeasPage({
               href={`/proposal-ideas/${budget.slug}`}
               className="group p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#B76E79]/30 transition-all duration-300"
             >
-              <span className="text-3xl">{budget.icon}</span>
+              <budget.icon className="w-6 h-6 text-[#B76E79]" />
               <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717] group-hover:text-[#B76E79] transition-colors">
                 {budget.title}
               </h3>
@@ -837,7 +875,7 @@ export default function ProposalIdeasPage({
               href={`/proposal-ideas/${rel.slug}`}
               className="group p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#B76E79]/30 transition-all duration-300"
             >
-              <span className="text-3xl">{rel.icon}</span>
+              <rel.icon className="w-6 h-6 text-[#B76E79]" />
               <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717] group-hover:text-[#B76E79] transition-colors">
                 {rel.title}
               </h3>
@@ -871,7 +909,7 @@ export default function ProposalIdeasPage({
               href={`/proposal-ideas/${occ.slug}`}
               className="group p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#B76E79]/30 transition-all duration-300"
             >
-              <span className="text-3xl">{occ.icon}</span>
+              <occ.icon className="w-6 h-6 text-[#B76E79]" />
               <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717] group-hover:text-[#B76E79] transition-colors">
                 {occ.title}
               </h3>
@@ -905,7 +943,7 @@ export default function ProposalIdeasPage({
               href={`/proposal-ideas/${loc.slug}`}
               className="group flex items-center gap-4 p-5 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#B76E79]/30 transition-all duration-300"
             >
-              <span className="text-3xl flex-shrink-0">{loc.icon}</span>
+              <loc.icon className="w-6 h-6 text-[#B76E79] flex-shrink-0" />
               <div className="flex-1 min-w-0">
                 <h3 className="font-['Playfair_Display'] text-[16px] font-bold text-[#171717] group-hover:text-[#B76E79] transition-colors">
                   {loc.title}
@@ -939,7 +977,7 @@ export default function ProposalIdeasPage({
               href={`/proposal-ideas/${guide.slug}`}
               className="group p-6 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#B76E79]/30 transition-all duration-300"
             >
-              <span className="text-3xl">{guide.icon}</span>
+              <guide.icon className="w-6 h-6 text-[#B76E79]" />
               <h3 className="font-['Playfair_Display'] mt-4 text-[16px] font-bold text-[#171717] group-hover:text-[#B76E79] transition-colors">
                 {guide.title}
               </h3>
@@ -972,10 +1010,10 @@ export default function ProposalIdeasPage({
           {PROPOSAL_SPEECHES.map((speech) => (
             <Link
               key={speech.title}
-              href={`/proposal-ideas/${speech.slug}`}
+              href={speech.href}
               className="group p-6 bg-gradient-to-br from-white to-[#FFF8F5] rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#B76E79]/30 transition-all duration-300"
             >
-              <span className="text-3xl">{speech.icon}</span>
+              <speech.icon className="w-6 h-6 text-[#B76E79]" />
               <h3 className="font-['Playfair_Display'] mt-4 text-[16px] font-bold text-[#171717] group-hover:text-[#B76E79] transition-colors">
                 {speech.title}
               </h3>
@@ -988,21 +1026,21 @@ export default function ProposalIdeasPage({
         </div>
 
         {/* Quick internal links to speech-related content */}
-        <div className="mt-8 flex flex-wrap justify-center gap-3 text-[13px]">
-          <Link href="/quotes/love-proposal-quotes" className="text-[#B76E79] hover:underline font-medium">
-            💬 Proposal Quotes
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-3 text-[13px]">
+          <Link href="/quotes/love-proposal-quotes" className="inline-flex items-center gap-1.5 text-[#B76E79] hover:underline font-medium">
+            <MessageCircle size={14} /> Proposal Quotes
           </Link>
           <span className="text-gray-300">·</span>
-          <Link href="/quotes/romantic-love-quotes" className="text-[#B76E79] hover:underline font-medium">
-            ❤️ Romantic Love Quotes
+          <Link href="/quotes/romantic-love-quotes" className="inline-flex items-center gap-1.5 text-[#B76E79] hover:underline font-medium">
+            <Heart size={14} /> Romantic Love Quotes
           </Link>
           <span className="text-gray-300">·</span>
-          <Link href="/quotes/soulmate-quotes" className="text-[#B76E79] hover:underline font-medium">
-            💑 Soulmate Quotes
+          <Link href="/quotes/soulmate-quotes" className="inline-flex items-center gap-1.5 text-[#B76E79] hover:underline font-medium">
+            <HeartHandshake size={14} /> Soulmate Quotes
           </Link>
           <span className="text-gray-300">·</span>
-          <Link href="/quotes" className="text-[#B76E79] hover:underline font-medium">
-            📖 All Quotes
+          <Link href="/quotes" className="inline-flex items-center gap-1.5 text-[#B76E79] hover:underline font-medium">
+            <BookOpen size={14} /> All Quotes
           </Link>
         </div>
       </section>
@@ -1079,6 +1117,35 @@ export default function ProposalIdeasPage({
             </Link>
           ))}
         </div>
+
+        {/* India Pillar Guide Spotlight Card */}
+        <Link
+          href="/proposal-ideas/india"
+          className="mt-10 group block relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#6b1d3a] via-[#8c2548] to-[#b4536f] p-6 sm:p-8"
+          aria-label="Explore Proposal Ideas in India — the ultimate guide to 15 best cities"
+        >
+          <div className="absolute top-[-60px] right-[-60px] w-[200px] h-[200px] rounded-full bg-white/5 blur-[40px]" />
+          <div className="relative z-10 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
+            <div className="flex items-center gap-4 flex-1">
+              <div className="w-12 h-12 rounded-2xl bg-white/15 flex items-center justify-center flex-shrink-0">
+                <MapPin size={22} className="text-white" />
+              </div>
+              <div className="min-w-0">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-white/60">Pillar Guide</p>
+                <h3 className="font-['Playfair_Display'] mt-1 text-[20px] sm:text-[24px] font-bold text-white leading-tight">
+                  Proposal Ideas in India
+                </h3>
+                <p className="mt-1 text-[13px] text-white/70 leading-relaxed">
+                  Discover the 15 best cities for a proposal in India — Goa beaches, Udaipur palaces, Manali mountains,
+                  Kerala backwaters & more. Complete guide with budgets, seasons, and planning tips.
+                </p>
+              </div>
+            </div>
+            <div className="inline-flex items-center gap-2 shrink-0 text-white bg-white/15 group-hover:bg-white/25 px-5 py-3 rounded-xl text-[13px] font-semibold transition-colors">
+              Explore India Guide <ArrowRight size={14} />
+            </div>
+          </div>
+        </Link>
 
         {/* Contextual city-specific links */}
         <div className="mt-10">

@@ -1,5 +1,5 @@
 import { Metadata } from "next"
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { getSEOTitle } from '@/lib/seo-utils';
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
 import CategoryHero from "@/components/would-you-rather/CategoryHero";
@@ -34,7 +34,7 @@ export const metadata: Metadata = createSEOMetadata({
     "fun questions for new relationships",
     "couple bonding questions early dating",
   ],
-  ogImage: "/og/would-you-rather-new-couples.jpg",
+  ogImage: "/og/love-games.jpg",
   });
 
 export default function NewCouplesPage() {
@@ -43,7 +43,7 @@ export default function NewCouplesPage() {
       <JsonLd data={faqPageSchema(content.faq)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Would You Rather", url: "/would-you-rather-couples" }, { name: "New Couples Would You Rather", url: "/would-you-rather-new-couples" }])} />
       <JsonLd data={gameSchema({ name: "New Couples Would You Rather", description: `${count}+ questions for new couples to get to know each other.`, url: "/would-you-rather-new-couples", genre: "Getting to Know You" })} />
-      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Would You Rather Fun Questions for New Couples | LoveVerse", description: `${count}+ fun and meaningful questions designed for new couples building their connection.`, url: "/would-you-rather-new-couples", image: "/og/would-you-rather-new-couples.jpg" })} />
+      <JsonLd data={articleSchema({ title: optimizedTitle || "50+ Would You Rather Fun Questions for New Couples | LoveVerse", description: `${count}+ fun and meaningful questions designed for new couples building their connection.`, url: "/would-you-rather-new-couples", image: "/og/love-games.jpg" })} />
       <JsonLd data={itemListSchema({ name: "New Couples Would You Rather Questions", description: `${count} questions for new couples`, url: "/would-you-rather-new-couples", numberOfItems: count })} />
       <FloatingCategoryPills />
       <CategoryHero emoji={content.emoji} title={content.title} subtitle={content.subtitle} questionCount={count} features={content.features} />

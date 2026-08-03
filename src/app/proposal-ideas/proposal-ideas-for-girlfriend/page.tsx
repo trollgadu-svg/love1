@@ -1649,6 +1649,7 @@ export default function ProposalIdeasForGirlfriendPage() {
           <SmartImage
             src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984914/resized_valeriia-bugaiova-_pPHgeHz1uk-unsplash_ujbo55.webp"
             alt="Romantic proposal ideas for girlfriend with rose petals and candles"
+            fill
             className="object-cover"
             priority
             variant="hero"

@@ -108,11 +108,23 @@ const proposalThemePages = [
   "/proposal-ideas/simple-proposal-ideas",
 ];
 
+const proposalSpeechPages = [
+  "/proposal-speeches/romantic-proposal-speeches",
+  "/proposal-speeches/emotional-proposal-speeches",
+  "/proposal-speeches/sweet-proposal-speeches",
+  "/proposal-speeches/luxury-proposal-speeches",
+  "/proposal-speeches/short-proposal-speeches",
+  "/proposal-speeches/funny-proposal-speeches",
+  "/proposal-speeches/proposal-speech-for-girlfriend",
+  "/proposal-speeches/proposal-speech-for-boyfriend",
+];
+
 export const proposalPages = [
   "/proposal-ideas",
   ...proposalCategoryPages,
   ...proposalCityPages,
   ...proposalThemePages,
+  ...proposalSpeechPages,
   ...proposalSlugs,
 ];
 
@@ -150,6 +162,8 @@ const dateIdeaSlugs = dateIdeas.map((d) => `/date-ideas/${d.slug}`);
 
 export const dateIdeaPages = [
   "/date-ideas",
+  "/date-ideas/india",
+  "/date-ideas/world",
   ...dateIdeaSlugs,
   "/date-ideas/mumbai",
   "/date-ideas/bangalore",
