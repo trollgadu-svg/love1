@@ -431,7 +431,7 @@ const article: Article = {
     title: "How to Tell If Someone Is Your Soulmate: 25 Signs of True Connection (2026)",
     description:
       "Learn how to tell if someone is your soulmate with 25 authentic signs. Expert guide covering soulmate myths, psychology, healthy beliefs, and real-life examples.",
-    canonical: "https://myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-someone-is-your-soulmate",
+    canonical: "https://www.myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-someone-is-your-soulmate",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to tell if someone is your soulmate — 25 signs guide",
     keywords: [

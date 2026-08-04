@@ -6,13 +6,13 @@ export const metadata: Metadata = {
     "Discover everything about avoidant attachment style: characteristics, root causes, relationship patterns, and proven strategies to develop secure attachment and emotional intimacy.",
 
   alternates: {
-    canonical: "https://myloveverse.com/attachment-style/avoidant",
+    canonical: "https://www.myloveverse.com/attachment-style/avoidant",
   },
 
   openGraph: {
     title: "Avoidant Attachment Style Guide | LoveVerse",
     description: "Comprehensive guide to avoidant attachment style — understand emotional distance, fear of intimacy, and how to build lasting, secure connections.",
-    url: "https://myloveverse.com/attachment-style/avoidant",
+    url: "https://www.myloveverse.com/attachment-style/avoidant",
     type: "website",
     siteName: "LoveVerse",
     images: [

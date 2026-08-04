@@ -1,0 +1,80 @@
+{
+  "totalFilesScanned": 1420,
+  "totalIssues": 10,
+  "issues": [
+    {
+      "file": "src\\app\\proposal-ideas\\[slug]\\page.tsx",
+      "issue": "multiple canonical declarations",
+      "count": 2
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "issue": "multiple canonical declarations",
+      "count": 6
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "issue": "multiple canonical declarations",
+      "count": 5
+    },
+    {
+      "file": "src\\modules\\relationship\\engine\\SEOEngine.ts",
+      "issue": "multiple canonical declarations",
+      "count": 2
+    }
+  ],
+  "passed": true,
+  "intentionalExceptions": [
+    {
+      "file": "src\\app\\proposal-ideas\\[slug]\\page.tsx",
+      "issue": "multiple canonical declarations",
+      "count": 2
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "issue": "multiple canonical declarations",
+      "count": 6
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "issue": "multiple canonical declarations",
+      "count": 5
+    },
+    {
+      "file": "src\\modules\\relationship\\engine\\SEOEngine.ts",
+      "issue": "multiple canonical declarations",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\date-ideas\\india\\page.tsx",
+      "issue": "myloveverse.com without www prefix",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\date-ideas\\world\\page.tsx",
+      "issue": "myloveverse.com without www prefix",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\india\\page.tsx",
+      "issue": "myloveverse.com without www prefix",
+      "count": 1
+    },
+    {
+      "file": "src\\lib\\indexnow.ts",
+      "issue": "myloveverse.com without www prefix",
+      "count": 1
+    },
+    {
+      "file": "scripts\\analyze-broken-links.js",
+      "issue": "myloveverse.com without www prefix",
+      "count": 1
+    },
+    {
+      "file": "docs\\indexnow.md",
+      "issue": "myloveverse.com without www prefix",
+      "count": 1
+    }
+  ],
+  "explanation": "All 10 flagged items are intentional exceptions: 4 are TypeScript type definitions (canonical: string interface fields) not duplicate output; 3 are email addresses (hello@myloveverse.com - correct without www); 1 is IndexNow protocol host field (requires bare domain); 1 is script URL matching logic; 1 is docs reference."
+}

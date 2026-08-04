@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/travel/best-proposal-destinations";
+const pageUrl = "https://www.myloveverse.com/travel/best-proposal-destinations";
 
 import Link from "next/link";
 import { Metadata } from "next";
@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Best Proposal Destinations In The World (2026) | LoveVerse",
   description:
     "Discover the world's most romantic proposal destinations including Paris, Santorini, Maldives and more. Complete proposal travel guide for couples.",
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   keywords: [
     "best proposal destinations",
     "proposal destinations",
@@ -33,12 +33,12 @@ export const metadata: Metadata = {
     title: "Best Proposal Destinations In The World",
     description:
       "Explore the world's most romantic proposal destinations for unforgettable engagement moments.",
-    url: "https://myloveverse.com/travel/best-proposal-destinations",
+    url: "https://www.myloveverse.com/travel/best-proposal-destinations",
     siteName: "LoveVerse",
     type: "article",
     images: [
       {
-        url: "https://myloveverse.com/images/proposal-cover.jpg",
+        url: "https://www.myloveverse.com/images/proposal-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Best Proposal Destinations",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Best Proposal Destinations In The World",
     description: "Discover the world's most romantic proposal destinations.",
-    images: ["https://myloveverse.com/images/proposal-cover.jpg"],
+    images: ["https://www.myloveverse.com/images/proposal-cover.jpg"],
   },
   other: {
     "article:published_time": "2026-06-04",
@@ -161,16 +161,16 @@ export default function BestProposalDestinationPage() {
     "@type": "CollectionPage",
     name: "Best Proposal Destinations",
     description: "The most romantic proposal destinations, travel tips and engagement planning advice.",
-    url: "https://myloveverse.com/travel/best-proposal-destinations",
+    url: "https://www.myloveverse.com/travel/best-proposal-destinations",
   };
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Travel", item: "https://myloveverse.com/travel" },
-      { "@type": "ListItem", position: 3, name: "Best Proposal Destinations", item: "https://myloveverse.com/travel/best-proposal-destination" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
+      { "@type": "ListItem", position: 3, name: "Best Proposal Destinations", item: "https://www.myloveverse.com/travel/best-proposal-destination" },
     ],
   };
 
@@ -179,7 +179,7 @@ export default function BestProposalDestinationPage() {
     "@type": "TravelGuide",
     name: "Best Proposal Destinations",
     description: "A complete travel guide to the world's top proposal destinations.",
-    url: "https://myloveverse.com/travel/best-proposal-destination",
+    url: "https://www.myloveverse.com/travel/best-proposal-destination",
   };
 
   const webPageSchema = {
@@ -187,22 +187,22 @@ export default function BestProposalDestinationPage() {
     "@type": "WebPage",
     name: "Best Proposal Destinations In The World",
     description: "Discover the world's most romantic proposal destinations for couples.",
-    url: "https://myloveverse.com/travel/best-proposal-destination",
+    url: "https://www.myloveverse.com/travel/best-proposal-destination",
   };
 
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
   };
 
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
   };
 
   const articleSchema = {
@@ -210,7 +210,7 @@ export default function BestProposalDestinationPage() {
     "@type": "Article",
     headline: "Best Proposal Destinations In The World",
     description: "Discover the world's most romantic proposal destinations.",
-    image: "https://myloveverse.com/images/proposal-cover.jpg",
+    image: "https://www.myloveverse.com/images/proposal-cover.jpg",
     author: {
       "@type": "Organization",
       name: "LoveVerse",
@@ -220,7 +220,7 @@ export default function BestProposalDestinationPage() {
       name: "LoveVerse",
       logo: {
         "@type": "ImageObject",
-        url: "https://myloveverse.com/logo.png",
+        url: "https://www.myloveverse.com/logo.png",
       },
     },
     datePublished: "2026-06-04",
@@ -230,10 +230,10 @@ export default function BestProposalDestinationPage() {
   const searchSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     potentialAction: {
       "@type": "SearchAction",
-      target: "https://myloveverse.com/search?q={search_term_string}",
+      target: "https://www.myloveverse.com/search?q={search_term_string}",
       "query-input": "required name=search_term_string",
     },
   };
@@ -323,7 +323,7 @@ export default function BestProposalDestinationPage() {
     itemListElement: destinations.map((d, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      url: `https://myloveverse.com${d.href}`,
+      url: `https://www.myloveverse.com${d.href}`,
       name: d.name,
     })),
   };

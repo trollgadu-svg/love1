@@ -171,7 +171,7 @@ export function QuoteCollectionPage({
     "@context": "https://schema.org",
     "@type": "Person",
     name: "LoveVerse Editorial Team",
-    url: "https://myloveverse.com/about",
+    url: "https://www.myloveverse.com/about",
     description: "Expert relationship writers curating the finest romantic quotes, love stories, and relationship inspiration for couples worldwide.",
   };
 

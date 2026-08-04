@@ -17,7 +17,7 @@ function walk(dir) {
 
       const slug = match[1];
       const basePath = `/messages/${slug}`;
-      const snippet = `  const basePath = "${basePath}";\n  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;\n`;
+      const snippet = `  const basePath = "${basePath}";\n  const pageUrl = currentPage === 1 ? "https://www.myloveverse.com" + basePath : "https://www.myloveverse.com" + basePath + "/page/" + currentPage;\n`;
 
       const keywordIndex = text.indexOf('const keywordCluster =');
       const returnIndex = text.indexOf('  return (', keywordIndex);

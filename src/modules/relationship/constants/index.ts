@@ -7,7 +7,7 @@
  * so the routing layer stays consistent and refactor-safe.
  */
 
-export const SITE_URL = "https://myloveverse.com" as const;
+export const SITE_URL = "https://www.myloveverse.com" as const;
 export const SITE_NAME = "LoveVerse" as const;
 
 /** Base path for the entire Relationship Advice Hub. */

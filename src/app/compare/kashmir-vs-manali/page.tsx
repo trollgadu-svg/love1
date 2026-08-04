@@ -3,7 +3,7 @@ import { SmartImage } from "@/components/ui/SmartImage"
 import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
-const pageUrl = "https://myloveverse.com/compare/kashmir-vs-manali";
+const pageUrl = "https://www.myloveverse.com/compare/kashmir-vs-manali";
 
 import {
   Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
@@ -35,16 +35,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Kashmir vs Manali: Best Honeymoon Destination Comparison 2026",
     description: "Compare Kashmir and Manali honeymoons — cost, romance, weather, luxury hotels, food scene and choose the perfect mountain escape.",
-    url: "https://myloveverse.com/compare/kashmir-vs-manali",
+    url: "https://www.myloveverse.com/compare/kashmir-vs-manali",
     siteName: "LoveVerse",
     type: "website",
-    images: [{ url: "https://myloveverse.com/images/kashmir-vs-manali-compare.jpg", width: 1200, height: 630, alt: "Kashmir vs Manali honeymoon comparison" }],
+    images: [{ url: "https://www.myloveverse.com/images/kashmir-vs-manali-compare.jpg", width: 1200, height: 630, alt: "Kashmir vs Manali honeymoon comparison" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
     description: "Compare Kashmir and Manali for your dream honeymoon — expert analysis on cost, romance, weather, hotels and food.",
-    images: ["https://myloveverse.com/images/kashmir-vs-manali-compare.jpg"],
+    images: ["https://www.myloveverse.com/images/kashmir-vs-manali-compare.jpg"],
   },
   robots: { index: true, follow: true },
   authors: [{ name: "LoveVerse Travel Team" }],
@@ -171,9 +171,9 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Compare", item: "https://myloveverse.com/compare" },
-      { "@type": "ListItem", position: 3, name: "Kashmir vs Manali", item: "https://myloveverse.com/compare/kashmir-vs-manali" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Compare", item: "https://www.myloveverse.com/compare" },
+      { "@type": "ListItem", position: 3, name: "Kashmir vs Manali", item: "https://www.myloveverse.com/compare/kashmir-vs-manali" },
     ],
   };
 
@@ -192,8 +192,8 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
   };
 
   const collectionSchema = {
@@ -201,7 +201,7 @@ export default function Page() {
     "@type": "CollectionPage",
     name: "Kashmir vs Manali Honeymoon Comparison",
     description: "Detailed comparison of Kashmir and Manali for honeymoon, covering cost, romance, weather, hotels, food and activities.",
-    url: "https://myloveverse.com/compare/kashmir-vs-manali",
+    url: "https://www.myloveverse.com/compare/kashmir-vs-manali",
   };
 
   return (

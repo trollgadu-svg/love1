@@ -256,7 +256,7 @@ const article: Article = {
     description:
       "A therapist-backed, step-by-step guide to rebuilding trust after betrayal - accountability, transparency and consistency that actually works. Includes infidelity recovery, emotional affairs, and when to let go.",
     canonical:
-      "https://myloveverse.com/relationship-advice/trust/rebuilding-trust-after-betrayal",
+      "https://www.myloveverse.com/relationship-advice/trust/rebuilding-trust-after-betrayal",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Rebuilding trust after betrayal step-by-step guide",
     keywords: [

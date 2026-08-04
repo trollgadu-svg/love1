@@ -636,12 +636,12 @@ export default function RelationshipCompatibilityTestPage() {
 
   const shareResult = useCallback(async () => {
     if (!result) return;
-    const text = `💎 LOVEVERSE 💎\n\nRelationship Compatibility\n${result.name1} ❤️ ${result.name2}\n${result.percentage}%\n${result.matchLevel.label}\n\nmyloveverse.com`;
+    const text = `💎 LOVEVERSE 💎\n\nRelationship Compatibility\n${result.name1} ❤️ ${result.name2}\n${result.percentage}%\n${result.matchLevel.label}\n\nwww.myloveverse.com`;
     try {
       await navigator.share({
         title: "LoveVerse Relationship Compatibility Test",
         text,
-        url: "https://myloveverse.com",
+        url: "https://www.myloveverse.com",
       });
     } catch {
       await navigator.clipboard.writeText(text);
@@ -738,7 +738,7 @@ export default function RelationshipCompatibilityTestPage() {
             operatingSystem: "Web",
             description:
               "Take a comprehensive relationship compatibility test with 23 questions across 10 dimensions: communication, trust, conflict resolution, emotional intimacy, shared values, finances, family goals, physical affection, personal growth, and respect.",
-            url: "https://myloveverse.com/love-tools/relationship-compatibility-test",
+            url: "https://www.myloveverse.com/love-tools/relationship-compatibility-test",
             offers: {
               "@type": "Offer",
               price: "0",
@@ -764,7 +764,7 @@ export default function RelationshipCompatibilityTestPage() {
             name: "Free Relationship Compatibility Test - LoveVerse",
             description:
               "Take our free relationship compatibility test with 23 questions across 10 dimensions. Discover your communication, trust, emotional intimacy, and shared values alignment.",
-            url: "https://myloveverse.com/love-tools/relationship-compatibility-test",
+            url: "https://www.myloveverse.com/love-tools/relationship-compatibility-test",
             about: {
               "@type": "Thing",
               name: "Relationship Compatibility",
@@ -783,7 +783,7 @@ export default function RelationshipCompatibilityTestPage() {
             "@context": "https://schema.org",
             "@type": "Organization",
             name: "LoveVerse",
-            url: "https://myloveverse.com",
+            url: "https://www.myloveverse.com",
             description:
               "LoveVerse helps couples explore their relationships through free compatibility tests, love calculators, quizzes, and relationship tools.",
           }),
@@ -839,9 +839,9 @@ export default function RelationshipCompatibilityTestPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "Relationship Compatibility Test", item: "https://myloveverse.com/love-tools/relationship-compatibility-test" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "Relationship Compatibility Test", item: "https://www.myloveverse.com/love-tools/relationship-compatibility-test" },
             ],
           }),
         }}
@@ -1278,7 +1278,7 @@ export default function RelationshipCompatibilityTestPage() {
                       {result.matchLevel.sub}
                     </p>
                     <p className="text-white/25 text-xs font-mono tracking-[0.2em] uppercase">
-                      myloveverse.com
+                      www.myloveverse.com
                     </p>
                   </GlassCard>
                 </div>

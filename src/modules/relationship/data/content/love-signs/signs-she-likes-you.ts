@@ -416,7 +416,7 @@ const article: Article = {
       "30 Signs She Likes You: How to Tell If a Girl Is Interested (2026)",
     description:
       "Learn the 30 clearest signs she likes you — from body language and texting habits to how she includes you in her life. Expert dating advice from LoveVerse relationship coaches.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/signs-she-likes-you",
+    canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/signs-she-likes-you",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Signs she likes you guide with 30 signals",
     keywords: [

@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Read the Terms & Conditions governing the use of LoveVerse, including premium proposal ideas, quotes, stories, games, and romantic experiences.",
   alternates: {
-    canonical: "https://myloveverse.com/terms-and-conditions",
+    canonical: "https://www.myloveverse.com/terms-and-conditions",
   },
 
     openGraph: {
       title: "Acceptance of Terms",
       description: "Read the Terms & Conditions governing the use of LoveVerse, including premium proposal ideas, quotes, stories, games, and romantic experiences.",
-      url: "https://myloveverse.com/terms-and-conditions",
+      url: "https://www.myloveverse.com/terms-and-conditions",
       type: "website",
       siteName: "LoveVerse",
       images: [

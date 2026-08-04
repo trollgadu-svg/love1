@@ -61,10 +61,10 @@ export async function notifyContentChanged(
     }
     // If the path already includes the base path, use it as-is
     if (basePath && path.startsWith(basePath)) {
-      return `https://myloveverse.com${path}`;
+      return `https://www.myloveverse.com${path}`;
     }
     // Otherwise prepend the base path
-    return `https://myloveverse.com${basePath}${path.startsWith("/") ? path : `/${path}`}`;
+    return `https://www.myloveverse.com${basePath}${path.startsWith("/") ? path : `/${path}`}`;
   });
 
   return submitIndexNow(urls);

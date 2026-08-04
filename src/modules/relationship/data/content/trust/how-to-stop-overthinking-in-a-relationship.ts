@@ -331,7 +331,7 @@ const article: Article = {
   seo: {
     title: "How to Stop Overthinking in a Relationship: 30 Proven Strategies (2026 Guide)",
     description: "Learn how to stop overthinking in a relationship with 30 proven strategies backed by psychology. Break the cycle of overanalysis, understand your attachment style, use CBT techniques, build self-trust, and find peace in your relationship. Expert guide for anxious thoughts.",
-    canonical: "https://myloveverse.com/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship",
+    canonical: "https://www.myloveverse.com/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to stop overthinking in a relationship — 30 proven strategies and expert advice",
     keywords: [

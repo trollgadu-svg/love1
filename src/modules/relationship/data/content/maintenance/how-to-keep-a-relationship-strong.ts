@@ -716,7 +716,7 @@ const article: Article = {
     title: "How to Keep a Relationship Strong: The Definitive Guide to Building Lasting Love (2026)",
     description:
       "The most comprehensive guide to building a stronger relationship. Research-backed daily habits, emotional intimacy frameworks, communication workbooks, trust-building exercises, and relationship practices for every life stage. Includes a 365-day calendar, 50 daily acts of love, a 30-day challenge, a 90-day growth plan, and 50 expert-answered FAQs.",
-    canonical: "https://myloveverse.com/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
+    canonical: "https://www.myloveverse.com/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to keep a relationship strong comprehensive guide with daily habits",
     keywords: [

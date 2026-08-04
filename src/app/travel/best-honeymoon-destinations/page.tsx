@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/travel/best-honeymoon-destinations";
+const pageUrl = "https://www.myloveverse.com/travel/best-honeymoon-destinations";
 
 import Link from "next/link";
 import Script from "next/script";
@@ -36,16 +36,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Best Honeymoon Destinations In The World 2026",
     description: "Discover the world's most romantic honeymoon destinations for couples — from Maldives to Paris, expert travel guides and comparison tools.",
-    url: "https://myloveverse.com/travel/best-honeymoon-destinations",
+    url: "https://www.myloveverse.com/travel/best-honeymoon-destinations",
     siteName: "LoveVerse",
     type: "website",
-    images: [{ url: "https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg", width: 1200, height: 630, alt: "Best Honeymoon Destinations" }],
+    images: [{ url: "https://www.myloveverse.com/images/travel/honeymoon-destinations-cover.jpg", width: 1200, height: 630, alt: "Best Honeymoon Destinations" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
     description: "Expert guide to the world's most romantic honeymoon destinations for couples.",
-    images: ["https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg"],
+    images: ["https://www.myloveverse.com/images/travel/honeymoon-destinations-cover.jpg"],
   },
   robots: { index: true, follow: true },
   authors: [{ name: "LoveVerse Travel Team" }],
@@ -265,18 +265,18 @@ const footerHubLinks = [
 
 export default function BestHoneymoonDestinationsPage() {
   const schemas = [
-    { "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png" },
-    { "@context": "https://schema.org", "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" },
-    { "@context": "https://schema.org", "@type": "CollectionPage", name: "Best Honeymoon Destinations", description: "The world's most romantic honeymoon destinations.", url: "https://myloveverse.com/travel/best-honeymoon-destinations" },
+    { "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png" },
+    { "@context": "https://schema.org", "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" },
+    { "@context": "https://schema.org", "@type": "CollectionPage", name: "Best Honeymoon Destinations", description: "The world's most romantic honeymoon destinations.", url: "https://www.myloveverse.com/travel/best-honeymoon-destinations" },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Travel", item: "https://myloveverse.com/travel" },
-      { "@type": "ListItem", position: 3, name: "Best Honeymoon Destinations", item: "https://myloveverse.com/travel/best-honeymoon-destinations" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
+      { "@type": "ListItem", position: 3, name: "Best Honeymoon Destinations", item: "https://www.myloveverse.com/travel/best-honeymoon-destinations" },
     ]},
     { "@context": "https://schema.org", "@type": "Article", headline: "Best Honeymoon Destinations In The World 2026", description: "Discover the world's most romantic honeymoon destinations.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" }, datePublished: "2026-06-04", dateModified: "2026-06-24" },
-    { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Honeymoon Destinations", description: "A comprehensive travel guide to the world's most romantic honeymoon destinations.", url: "https://myloveverse.com/travel/best-honeymoon-destinations" },
+    { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Honeymoon Destinations", description: "A comprehensive travel guide to the world's most romantic honeymoon destinations.", url: "https://www.myloveverse.com/travel/best-honeymoon-destinations" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqEntries.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
-    { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://myloveverse.com${d.href}`, name: d.name })) },
+    { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://www.myloveverse.com${d.href}`, name: d.name })) },
   ];
 
   return (

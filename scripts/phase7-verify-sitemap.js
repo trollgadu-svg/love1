@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const SITEMAP_FILE = path.join(process.cwd(), 'src', 'lib', 'sitemap-data.ts');
 const NEXT_CONFIG = path.join(process.cwd(), 'next.config.ts');
-const SITE_URL = 'https://myloveverse.com';
+const SITE_URL = 'https://www.myloveverse.com';
 
 function readFileSafe(p) {
   try { return fs.readFileSync(p, 'utf8'); } catch { return ''; }

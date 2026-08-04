@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "75+ Best Apology Love Letters – Forgiveness (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/apology-love-letters",
+      "https://www.myloveverse.com/love-letters/apology-love-letters",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read heartfelt apology love letters, sincere sorry messages, forgiveness letter examples, and meaningful words to rebuild trust and reconnect with your loved one.",
 
     url:
-      "https://myloveverse.com/love-letters/apology-love-letters",
+      "https://www.myloveverse.com/love-letters/apology-love-letters",
 
     siteName: "LoveVerse",
 

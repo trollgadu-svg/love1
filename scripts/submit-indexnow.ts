@@ -22,7 +22,7 @@ import { submitIndexNow, INDEXNOW_CONFIG } from "../src/lib/indexnow";
 // Configuration
 // ---------------------------------------------------------------------------
 
-const SITEMAP_URL = "https://myloveverse.com/sitemap.xml";
+const SITEMAP_URL = "https://www.myloveverse.com/sitemap.xml";
 const MAX_RETRIES = 3;
 
 // ---------------------------------------------------------------------------

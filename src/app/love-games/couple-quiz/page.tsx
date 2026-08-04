@@ -319,9 +319,9 @@ export default function CoupleQuizPage() {
   const shareResult = async () => {
     if (!result) return;
     const tier = getScoreTier(result.totalScore);
-    const text = `💜 LOVEVERSE QUIZ 💜\n\n${result.player1Name} ❤️ ${result.player2Name}\n${result.totalScore}% - ${tier.label}\nCorrect: ${result.correctCount}/${result.totalQuestions}\n\nmyloveverse.com`;
+    const text = `💜 LOVEVERSE QUIZ 💜\n\n${result.player1Name} ❤️ ${result.player2Name}\n${result.totalScore}% - ${tier.label}\nCorrect: ${result.correctCount}/${result.totalQuestions}\n\nwww.myloveverse.com`;
     try {
-      await navigator.share({ title: "LoveVerse Couple Quiz", text, url: "https://myloveverse.com" });
+      await navigator.share({ title: "LoveVerse Couple Quiz", text, url: "https://www.myloveverse.com" });
     } catch {
       await navigator.clipboard.writeText(text);
     }
@@ -346,7 +346,7 @@ export default function CoupleQuizPage() {
             applicationCategory: "EntertainmentApplication",
             operatingSystem: "Web",
             description: "Take the ultimate Couple Quiz Challenge and discover how well you know your partner. Test communication, romance, memories, future goals, and relationship compatibility.",
-            url: "https://myloveverse.com/love-games/couple-quiz",
+            url: "https://www.myloveverse.com/love-games/couple-quiz",
           }),
         }}
       />
@@ -388,9 +388,9 @@ export default function CoupleQuizPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Games", item: "https://myloveverse.com/love-games" },
-              { "@type": "ListItem", position: 3, name: "Couple Quiz Challenge", item: "https://myloveverse.com/love-games/couple-quiz" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Games", item: "https://www.myloveverse.com/love-games" },
+              { "@type": "ListItem", position: 3, name: "Couple Quiz Challenge", item: "https://www.myloveverse.com/love-games/couple-quiz" },
             ],
           }),
         }}
@@ -780,7 +780,7 @@ export default function CoupleQuizPage() {
                       </p>
                     )}
                     <p className="text-white/25 text-xs font-mono tracking-[0.2em] uppercase">
-                      myloveverse.com
+                      www.myloveverse.com
                     </p>
                   </div>
                 </GlassCard>

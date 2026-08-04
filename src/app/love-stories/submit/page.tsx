@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   title: optimizedTitle || "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
   description: "Share your love story with LoveVerse and inspire others with your romantic journey.",
   alternates: {
-    canonical: "https://myloveverse.com/love-stories/submit",
+    canonical: "https://www.myloveverse.com/love-stories/submit",
   },
 
     openGraph: {
       title: "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
       description: "Share your love story with LoveVerse and inspire others with your romantic journey.",
-      url: "https://myloveverse.com/love-stories/submit",
+      url: "https://www.myloveverse.com/love-stories/submit",
       type: "website",
       siteName: "LoveVerse",
       images: [

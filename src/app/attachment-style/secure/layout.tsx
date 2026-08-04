@@ -6,13 +6,13 @@ export const metadata: Metadata = {
     "Understand secure attachment style: key characteristics, how it develops, its benefits in relationships, and practical tips to cultivate secure attachment patterns in your life.",
 
   alternates: {
-    canonical: "https://myloveverse.com/attachment-style/secure",
+    canonical: "https://www.myloveverse.com/attachment-style/secure",
   },
 
   openGraph: {
     title: "Secure Attachment Style Guide | LoveVerse",
     description: "Learn about secure attachment style — the foundation of healthy relationships. Discover its characteristics, benefits, and how to develop secure attachment patterns.",
-    url: "https://myloveverse.com/attachment-style/secure",
+    url: "https://www.myloveverse.com/attachment-style/secure",
     type: "website",
     siteName: "LoveVerse",
     images: [

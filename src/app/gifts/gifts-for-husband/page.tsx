@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   keywords:
     'gifts for husband, best gifts for husband, birthday gifts for husband, christmas gifts for husband, first anniversary gifts for husband, valentines gifts for husband, husband gift ideas, luxury husband gifts, husband who has everything, gifts for husband under 1000, gifts for husband under 5000, last minute gifts for husband, handmade gifts for husband, long distance husband gifts, husbands first father day gifts',
   alternates: {
-    canonical: "https://myloveverse.com/gifts/gifts-for-husband",
+    canonical: "https://www.myloveverse.com/gifts/gifts-for-husband",
   },
 
     openGraph: {
       title: "Best Gifts For Husband (2026) | LoveVerse",
       description: "Discover the best gifts for your husband in 2026, including birthday, anniversary, Christmas, luxury, budget-friendly, last-minute, and personalized ideas for every husband.",
-      url: "https://myloveverse.com/gifts/gifts-for-husband",
+      url: "https://www.myloveverse.com/gifts/gifts-for-husband",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -597,14 +597,14 @@ Months later, they would return to that story as proof that love can be refreshe
     '@graph': [
       {
         '@type': 'WebPage',
-        '@id': 'https://myloveverse.com/gifts/gifts-for-husband',
-        url: 'https://myloveverse.com/gifts/gifts-for-husband',
+        '@id': 'https://www.myloveverse.com/gifts/gifts-for-husband',
+        url: 'https://www.myloveverse.com/gifts/gifts-for-husband',
         name: 'Best Gifts For Husband (2026) | LoveVerse',
         description: 'Discover the best gifts for your husband in 2026 with luxury, birthday, Christmas, anniversary, and personality-based ideas.',
         breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' },
-          { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
-          { '@type': 'ListItem', position: 3, name: 'Gifts For Husband', item: 'https://myloveverse.com/gifts/gifts-for-husband' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
+          { '@type': 'ListItem', position: 3, name: 'Gifts For Husband', item: 'https://www.myloveverse.com/gifts/gifts-for-husband' },
         ]},
         mainEntity: { '@type': 'Article', headline: 'Best Gifts For Husband (2026): Unique & Thoughtful Ideas | LoveVerse',
           datePublished: '2026-06-01',
@@ -615,18 +615,18 @@ Months later, they would return to that story as proof that love can be refreshe
       },
       {
         '@type': 'Organization',
-        '@id': 'https://myloveverse.com/#organization',
+        '@id': 'https://www.myloveverse.com/#organization',
         name: 'LoveVerse',
-        url: 'https://myloveverse.com',
-        logo: 'https://myloveverse.com/logo.png',
+        url: 'https://www.myloveverse.com',
+        logo: 'https://www.myloveverse.com/logo.png',
       },
       {
         '@type': 'WebSite',
-        '@id': 'https://myloveverse.com/#website',
-        url: 'https://myloveverse.com',
+        '@id': 'https://www.myloveverse.com/#website',
+        url: 'https://www.myloveverse.com',
         name: 'LoveVerse',
         description: 'Romantic gifts, love tools, and relationship inspiration.',
-        publisher: { '@id': 'https://myloveverse.com/#organization' },
+        publisher: { '@id': 'https://www.myloveverse.com/#organization' },
       },
       {
         '@type': 'ItemList',

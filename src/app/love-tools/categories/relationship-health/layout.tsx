@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Relationship Health Tests & Quizzes | Free Healthy Relationship Assessments | LoveVerse",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/categories/relationship-health",
+      "https://www.myloveverse.com/love-tools/categories/relationship-health",
   },
 
   robots: {
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
       "Assess your relationship with free quizzes covering trust, communication, emotional safety, green flags, red flags, toxic relationships, and love bombing.",
 
     url:
-      "https://myloveverse.com/love-tools/categories/relationship-health",
+      "https://www.myloveverse.com/love-tools/categories/relationship-health",
 
     siteName: "LoveVerse",
 

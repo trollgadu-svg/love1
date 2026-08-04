@@ -369,15 +369,15 @@ export default function RelationshipReadinessTestPage() {
   const shareResult = async () => {
     if (!results) return;
     const levelInfo = READINESS_LABELS[results.readinessLevel];
-    const text = `💜 LOVEVERSE 💜\n\nRelationship Readiness Test\nScore: ${results.percentage}%\nStatus: ${levelInfo.label}\n\nDiscover your readiness at myloveverse.com`;
-    try { await navigator.share({ title: "LoveVerse Relationship Readiness Test", text, url: "https://myloveverse.com" }); }
+    const text = `💜 LOVEVERSE 💜\n\nRelationship Readiness Test\nScore: ${results.percentage}%\nStatus: ${levelInfo.label}\n\nDiscover your readiness at www.myloveverse.com`;
+    try { await navigator.share({ title: "LoveVerse Relationship Readiness Test", text, url: "https://www.myloveverse.com" }); }
     catch { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 2000); }
   };
 
   const shareOnPlatform = (platform: string) => {
     if (!results) return;
     const text = `I scored ${results.percentage}% on the Relationship Readiness Test. Check your readiness on LoveVerse!`;
-    const url = "https://myloveverse.com/love-tools/relationship-readiness-test";
+    const url = "https://www.myloveverse.com/love-tools/relationship-readiness-test";
     const encodedText = encodeURIComponent(text);
     const encodedUrl = encodeURIComponent(url);
     let shareUrl = "";
@@ -405,7 +405,7 @@ export default function RelationshipReadinessTestPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Relationship Readiness Test", description: "Take the LoveVerse Relationship Readiness Test to discover if you're emotionally, mentally and practically prepared for a healthy relationship.", url: "https://myloveverse.com/love-tools/relationship-readiness-test", applicationCategory: "SelfAssessment", operatingSystem: "All" }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Relationship Readiness Test", description: "Take the LoveVerse Relationship Readiness Test to discover if you're emotionally, mentally and practically prepared for a healthy relationship.", url: "https://www.myloveverse.com/love-tools/relationship-readiness-test", applicationCategory: "SelfAssessment", operatingSystem: "All" }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ_DATA.map(faq => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Quiz", name: "Relationship Readiness Test", description: "Assess your emotional availability, communication habits, self-awareness, boundaries, trust and relationship goals.", educationalAlignment: { "@type": "AlignmentObject", alignmentType: "educationalSubject", targetName: "Relationship Psychology" } }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "HowTo", name: "How to Take the Relationship Readiness Test", step: [{ "@type": "HowToStep", position: 1, text: "Answer 24 questions across 6 dimensions of relationship readiness." }, { "@type": "HowToStep", position: 2, text: "Get your personalized readiness score and category breakdown." }, { "@type": "HowToStep", position: 3, text: "Review your strengths, growth areas, and expert guidance." }] }) }} />
@@ -649,7 +649,7 @@ export default function RelationshipReadinessTestPage() {
                     <p className="text-white/40 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-2 sm:mb-3">Relationship Readiness Test</p>
                     <p className="text-[32px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-purple-200 via-pink-300 to-purple-200 bg-clip-text text-transparent mb-2 sm:mb-4">{results.percentage}%</p>
                     <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-400 font-bold text-[11px] sm:text-sm mb-2 sm:mb-4">{levelInfo?.label}</div>
-                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">myloveverse.com</p>
+                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">www.myloveverse.com</p>
                   </GlassCard>
                 </div>
               ) : showIntro ? (

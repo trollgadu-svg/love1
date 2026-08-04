@@ -3,7 +3,7 @@ import { SmartImage } from "@/components/ui/SmartImage"
 import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
-const pageUrl = "https://myloveverse.com/compare/goa-vs-maldives";
+const pageUrl = "https://www.myloveverse.com/compare/goa-vs-maldives";
 
 import {
   Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
@@ -35,16 +35,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Goa vs Maldives: Best Honeymoon Destination Comparison 2026",
     description: "Compare Goa and Maldives honeymoons — cost, romance, weather, luxury hotels, food scene and choose the perfect beach escape.",
-    url: "https://myloveverse.com/compare/goa-vs-maldives",
+    url: "https://www.myloveverse.com/compare/goa-vs-maldives",
     siteName: "LoveVerse",
     type: "website",
-    images: [{ url: "https://myloveverse.com/images/goa-vs-maldives-compare.jpg", width: 1200, height: 630, alt: "Goa vs Maldives honeymoon comparison" }],
+    images: [{ url: "https://www.myloveverse.com/images/goa-vs-maldives-compare.jpg", width: 1200, height: 630, alt: "Goa vs Maldives honeymoon comparison" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
     description: "Compare Goa and Maldives for your dream honeymoon — expert analysis on cost, romance, weather, hotels and food.",
-    images: ["https://myloveverse.com/images/goa-vs-maldives-compare.jpg"],
+    images: ["https://www.myloveverse.com/images/goa-vs-maldives-compare.jpg"],
   },
   robots: { index: true, follow: true },
   authors: [{ name: "LoveVerse Travel Team" }],
@@ -174,9 +174,9 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Compare", item: "https://myloveverse.com/compare" },
-      { "@type": "ListItem", position: 3, name: "Goa vs Maldives", item: "https://myloveverse.com/compare/goa-vs-maldives" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Compare", item: "https://www.myloveverse.com/compare" },
+      { "@type": "ListItem", position: 3, name: "Goa vs Maldives", item: "https://www.myloveverse.com/compare/goa-vs-maldives" },
     ],
   };
 
@@ -195,8 +195,8 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
   };
 
   const collectionSchema = {
@@ -204,7 +204,7 @@ export default function Page() {
     "@type": "CollectionPage",
     name: "Goa vs Maldives Honeymoon Comparison",
     description: "Detailed comparison of Goa and Maldives for honeymoon, covering cost, romance, weather, hotels, food and activities.",
-    url: "https://myloveverse.com/compare/goa-vs-maldives",
+    url: "https://www.myloveverse.com/compare/goa-vs-maldives",
   };
 
   return (

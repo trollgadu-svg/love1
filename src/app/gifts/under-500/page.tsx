@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   title: "35 Best Romantic Gifts Under ₹500 (2026) | Affordable Ideas for Girlfriend & Boyfriend",
   description: 'Discover 35+ romantic gifts under ₹500 ($6) for girlfriends and boyfriends. Affordable personalized, DIY, anniversary, birthday, Valentine\'s and thoughtful gift ideas with buying tips for India and USA.',
   alternates: {
-    canonical: "https://myloveverse.com/gifts/under-500",
+    canonical: "https://www.myloveverse.com/gifts/under-500",
   },
 
     openGraph: {
       title: "35 Best Romantic Gifts Under ₹500 ($6) | Affordable Ideas for Girlfriend & Boyfriend",
       description: "Discover 35+ best romantic gifts under ₹500 ($6) for girlfriend & boyfriend. Thoughtful, affordable gift ideas from Amazon India, Flipkart, and Etsy. Perfect for birthdays, anniversaries, and Valentine's Day.",
-      url: "https://myloveverse.com/gifts/under-500",
+      url: "https://www.myloveverse.com/gifts/under-500",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -213,9 +213,9 @@ export default function Under500Page() {
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'BreadcrumbList',
           itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
-            { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
-            { '@type': 'ListItem', position: 3, name: 'Gifts Under ₹500', item: 'https://myloveverse.com/gifts/under-500' },
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' },
+            { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
+            { '@type': 'ListItem', position: 3, name: 'Gifts Under ₹500', item: 'https://www.myloveverse.com/gifts/under-500' },
           ]
         })
       }} />
@@ -244,7 +244,7 @@ export default function Under500Page() {
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'Organization',
           name: 'LoveVerse',
-          url: 'https://myloveverse.com',
+          url: 'https://www.myloveverse.com',
           description: 'Where Love Stories Begin - Romantic gift guides, relationship tools, and love resources.',
         })
       }} />
@@ -253,7 +253,7 @@ export default function Under500Page() {
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'WebSite',
           name: 'LoveVerse',
-          url: 'https://myloveverse.com',
+          url: 'https://www.myloveverse.com',
         })
       }} />
       {/* JSON-LD - WebPage */}
@@ -262,7 +262,7 @@ export default function Under500Page() {
           '@context': 'https://schema.org', '@type': 'CollectionPage',
           name: '35 Best Romantic Gifts Under ₹500 (2026)',
           description: 'Discover 35+ best romantic gifts under ₹500 ($6) for girlfriend & boyfriend. Thoughtful, affordable gift ideas.',
-          url: 'https://myloveverse.com/gifts/under-500',
+          url: 'https://www.myloveverse.com/gifts/under-500',
         })
       }} />
       {/* JSON-LD - SpeakableSpecification */}
@@ -274,15 +274,15 @@ export default function Under500Page() {
             '@type': 'SpeakableSpecification',
             cssSelector: ['h1', 'h2', '.faq-question']
           },
-          url: 'https://myloveverse.com/gifts/under-500',
+          url: 'https://www.myloveverse.com/gifts/under-500',
         })
       }} />
       {/* JSON-LD - ImageObject */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'ImageObject',
-          contentUrl: 'https://myloveverse.com/og/gifts-under-500.jpg',
-          url: 'https://myloveverse.com/og/gifts-under-500.jpg',
+          contentUrl: 'https://www.myloveverse.com/og/gifts-under-500.jpg',
+          url: 'https://www.myloveverse.com/og/gifts-under-500.jpg',
           description: 'Collection of romantic gifts under ₹500 - affordable love presents for girlfriend and boyfriend',
           representativeOfPage: true,
         })
@@ -293,7 +293,7 @@ export default function Under500Page() {
           '@context': 'https://schema.org', '@type': 'OfferCatalog',
           name: 'Romantic Gifts Under ₹500',
           description: '35+ romantic gift ideas under ₹500 ($6) for girlfriend and boyfriend',
-          url: 'https://myloveverse.com/gifts/under-500',
+          url: 'https://www.myloveverse.com/gifts/under-500',
           numberOfItems: 35,
           itemListElement: [...topFeaturedGifts, ...remainingGifts].map((gift, i) => ({
             '@type': 'ListItem',

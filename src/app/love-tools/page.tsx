@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     openGraph: {
       title: "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
       description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
-      url: "https://myloveverse.com/love-tools",
+      url: "https://www.myloveverse.com/love-tools",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -86,7 +86,7 @@ export const metadata: Metadata = {
       ],
     },
   alternates: {
-    canonical: "https://myloveverse.com/love-tools",
+    canonical: "https://www.myloveverse.com/love-tools",
   },
 
     twitter: {

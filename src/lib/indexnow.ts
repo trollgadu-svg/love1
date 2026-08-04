@@ -20,7 +20,7 @@ export const INDEXNOW_CONFIG = {
   /** The IndexNow API key */
   key: "bbf84da7beb54de680e8d990a64a5fd9",
   /** Public URL where the key file is hosted */
-  keyLocation: "https://myloveverse.com/bbf84da7beb54de680e8d990a64a5fd9.txt",
+  keyLocation: "https://www.myloveverse.com/bbf84da7beb54de680e8d990a64a5fd9.txt",
   /** Maximum URLs per request (IndexNow hard limit) */
   maxBatchSize: 1000,
   /** Default request timeout in milliseconds */

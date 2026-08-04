@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Free Attachment Style Test | Discover Your Relationship Style | LoveVerse",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/attachment-style-test",
+      "https://www.myloveverse.com/attachment-style-test",
   },
 
   robots: {
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
       "Discover your attachment style with our free Attachment Style Test. Learn whether you're Secure, Anxious, Avoidant, or Fearful-Avoidant with instant personalized insights.",
 
     url:
-      "https://myloveverse.com/attachment-style-test",
+      "https://www.myloveverse.com/attachment-style-test",
 
     siteName: "LoveVerse",
 

@@ -265,7 +265,7 @@ const article: Article = {
     title: "Signs of an Unhealthy Relationship: 30 Warning Signs Not to Ignore (2026)",
     description:
       "Learn to recognise the 30 warning signs of an unhealthy relationship. Covers emotional abuse, gaslighting, love-bombing, control tactics, and when to seek help or leave safely.",
-    canonical: "https://myloveverse.com/relationship-advice/relationship-health/signs-of-unhealthy-relationship",
+    canonical: "https://www.myloveverse.com/relationship-advice/relationship-health/signs-of-unhealthy-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Signs of an unhealthy relationship guide",
     keywords: [

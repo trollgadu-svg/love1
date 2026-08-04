@@ -50,12 +50,12 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Compatibility Calculators - Free Love Calculator, Zodiac & First Kiss Calculator | LoveVerse",
     description: "Use free compatibility calculators including First Kiss Calculator, Zodiac Compatibility Calculator and Soulmate Calculator. Track romantic milestones and discover cosmic connections.",
-    url: "https://myloveverse.com/love-tools/categories/compatibility-calculators",
+    url: "https://www.myloveverse.com/love-tools/categories/compatibility-calculators",
     siteName: "LoveVerse",
     type: "website",
     images: [
       {
-        url: "https://myloveverse.com/og/love-tools.jpg",
+        url: "https://www.myloveverse.com/og/love-tools.jpg",
         width: 1200,
         height: 630,
         alt: "LoveVerse Compatibility Calculators",
@@ -66,10 +66,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Free Compatibility Calculators | Relationship Tests | LoveVerse",
     description: "Discover cosmic connections with free compatibility calculators including Zodiac and Soulmate Calculator.",
-    images: ["https://myloveverse.com/og/love-tools.jpg"],
+    images: ["https://www.myloveverse.com/og/love-tools.jpg"],
   },
   alternates: {
-    canonical: "https://myloveverse.com/love-tools/categories/compatibility-calculators",
+    canonical: "https://www.myloveverse.com/love-tools/categories/compatibility-calculators",
   },
 };
 

@@ -18,10 +18,10 @@ import {
 // ── Constants ───────────────────────────────────────────────────────────────
 
 const SLUG = "birthday-proposal-ideas";
-const CANONICAL_URL = `https://myloveverse.com/proposal-ideas/${SLUG}`;
-const BASE_URL = "https://myloveverse.com";
+const CANONICAL_URL = `https://www.myloveverse.com/proposal-ideas/${SLUG}`;
+const BASE_URL = "https://www.myloveverse.com";
 const SITE_NAME = "LoveVerse";
-const LOGO_URL = "https://myloveverse.com/logo.png";
+const LOGO_URL = "https://www.myloveverse.com/logo.png";
 const HERO_IMAGE =
   "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984904/resized_point3d-commercial-imaging-ltd-oxeCZrodz78-unsplash_h1oobz.webp";
 const PUBLISHED_DATE = "2026-07-01";
@@ -30,7 +30,7 @@ const MODIFIED_DATE = "2026-07-23";
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "100+ Birthday Proposal Ideas (2026) | LoveVerse",
 
 description:
@@ -3223,7 +3223,7 @@ export default function BirthdayProposalIdeasPage() {
     author: {
       "@type": "Person",
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
     publisher: {
       "@type": "Organization",
@@ -3252,8 +3252,8 @@ export default function BirthdayProposalIdeasPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
       { "@type": "ListItem", position: 3, name: "Birthday Proposal Ideas", item: CANONICAL_URL },
     ],
   };
@@ -3328,7 +3328,7 @@ export default function BirthdayProposalIdeasPage() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     logo: LOGO_URL,
     description: "Premium proposal ideas and relationship inspiration.",
     sameAs: [
@@ -3342,10 +3342,10 @@ export default function BirthdayProposalIdeasPage() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     potentialAction: {
       "@type": "SearchAction",
-      target: { "@type": "EntryPoint", urlTemplate: "https://myloveverse.com/search?q={search_term_string}" },
+      target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" },
       "query-input": "required name=search_term_string",
     },
   };

@@ -45,7 +45,7 @@ import {
 // ── Constants ───────────────────────────────────────────────────────────────
 
 const SLUG = "india";
-const CANONICAL_URL = "https://myloveverse.com/proposal-ideas/india";
+const CANONICAL_URL = "https://www.myloveverse.com/proposal-ideas/india";
 const HERO_IMAGE =
   "https://res.cloudinary.com/dsxxjksi2/image/upload/v1785005696/resized_pexels-artosuraj-28762052_hqmxvn.webp";
 const PUBLISHED_DATE = "2026-07-24";
@@ -56,7 +56,7 @@ const READING_TIME = 30;
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Proposal Ideas in India: 15 Best Cities & Ultimate Guide (2026)",
   description:
     "Discover the best proposal ideas in India across 15 cities. Compare Goa beaches, Udaipur palaces, Kerala backwaters, Manali mountains, and more. Complete guide with budgets, seasons, planning timeline, and expert tips.",
@@ -1019,8 +1019,8 @@ const jsonLd = {
     {
       "@type": "Organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
-      logo: "https://myloveverse.com/logo.png",
+      url: "https://www.myloveverse.com",
+      logo: "https://www.myloveverse.com/logo.png",
       sameAs: ["https://instagram.com/myloveverseofficial", "https://pinterest.com/myloveverseofficial", "https://facebook.com/myloveverse"],
       description: "LoveVerse is a comprehensive relationship and proposal planning platform.",
       foundingDate: "2024",
@@ -1029,10 +1029,10 @@ const jsonLd = {
     {
       "@type": "WebSite",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
       potentialAction: {
         "@type": "SearchAction",
-        target: { "@type": "EntryPoint", urlTemplate: "https://myloveverse.com/search?q={search_term_string}" },
+        target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" },
         "query-input": "required name=search_term_string",
       },
     },
@@ -1058,7 +1058,7 @@ const jsonLd = {
       name: "Proposal Ideas in India: 15 Best Cities & Ultimate Guide (2026)",
       description:
         "Discover the best proposal ideas in India across 15 cities. Compare Goa beaches, Udaipur palaces, Kerala backwaters, Manali mountains, and more. Complete guide with budgets, seasons, and planning tips.",
-      isPartOf: { "@id": "https://myloveverse.com/#website" },
+      isPartOf: { "@id": "https://www.myloveverse.com/#website" },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
       breadcrumb: { "@id": `${CANONICAL_URL}#breadcrumb` },
@@ -1071,8 +1071,8 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       "@id": `${CANONICAL_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
         { "@type": "ListItem", position: 3, name: "Proposal Ideas in India", item: CANONICAL_URL },
       ],
     },
@@ -1082,8 +1082,8 @@ const jsonLd = {
       description:
         "Discover the best proposal ideas in India across 15 cities. Compare Goa beaches, Udaipur palaces, Kerala backwaters, Manali mountains, and more. Complete guide with budgets, seasons, and planning tips.",
       image: { "@type": "ImageObject", "@id": `${CANONICAL_URL}#primaryimage` },
-      author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" },
-      publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://myloveverse.com/logo.png" } },
+      author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" },
+      publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/logo.png" } },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
       mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL_URL },
@@ -1108,7 +1108,7 @@ const jsonLd = {
         position: index + 1,
         name: `${city.name} Proposal Ideas`,
         description: city.tagline,
-        url: `https://myloveverse.com/proposal-ideas/${city.slug}`,
+        url: `https://www.myloveverse.com/proposal-ideas/${city.slug}`,
       })),
     },
     {
@@ -1119,7 +1119,7 @@ const jsonLd = {
       hasPart: cities.map((city) => ({
         "@type": "WebPage",
         name: `${city.name} Proposal Ideas`,
-        url: `https://myloveverse.com/proposal-ideas/${city.slug}`,
+        url: `https://www.myloveverse.com/proposal-ideas/${city.slug}`,
       })),
     },
     {

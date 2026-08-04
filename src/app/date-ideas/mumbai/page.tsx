@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Mumbai for Couples (2026) ",
   description:
     "Discover 25 romantic date ideas in Mumbai for couples including Marine Drive sunset walks, luxury rooftop dinners in BKC, hidden Bandra cafés, beach dates at Juhu, yacht cruises, budget dates, first date ideas, anniversary experiences and rainy-day activities. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/mumbai",
+    canonical: "https://www.myloveverse.com/date-ideas/mumbai",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Mumbai for Couples (2026)",
     description:
       "Discover 25 romantic date ideas in Mumbai for couples including Marine Drive sunset walks, luxury rooftop dinners in BKC, hidden Bandra cafés, beach dates at Juhu, yacht cruises, budget dates, first date ideas, anniversary experiences and rainy-day activities.",
-    url: "https://myloveverse.com/date-ideas/mumbai",
+    url: "https://www.myloveverse.com/date-ideas/mumbai",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

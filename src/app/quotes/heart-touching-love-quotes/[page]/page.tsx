@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     keywords: ["heart touching love quotes","deep emotional love quotes","romantic emotional sayings","soul touching relationship quotes","deep love captions","emotional romantic messages","heartfelt love quotes","true love sayings","relationship feelings quotes","unforgettable love words","soulful romantic captions","deep love messages","touching relationship words"],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
-    openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/heart-touching-og.jpg", width: 1200, height: 630, alt: "Heart Touching Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
-    twitter: { card: "summary_large_image", title, description, images: ["https://myloveverse.com/images/heart-touching-og.jpg"] },
+    openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://www.myloveverse.com/images/heart-touching-og.jpg", width: 1200, height: 630, alt: "Heart Touching Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
+    twitter: { card: "summary_large_image", title, description, images: ["https://www.myloveverse.com/images/heart-touching-og.jpg"] },
   };
 }
 
@@ -69,7 +69,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           name: "500+ Heart Touching Love Quotes",
           description: "Discover emotional heart touching love quotes, deep romantic feelings, unforgettable relationship words, soulful messages, and beautiful captions for couples deeply in love.",
           url: pageUrl,
-          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
+          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -77,8 +77,8 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://myloveverse.com/quotes" },
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" },
             { "@type": "ListItem", position: 3, name: "Heart Touching Love Quotes", item: pageUrl },
           ],
         }),

@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/good-morning-love-letters",
+      "https://www.myloveverse.com/love-letters/good-morning-love-letters",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read romantic good morning love letters, sweet morning messages, and heartfelt letter templates to make your partner smile every morning.",
 
     url:
-      "https://myloveverse.com/love-letters/good-morning-love-letters",
+      "https://www.myloveverse.com/love-letters/good-morning-love-letters",
 
     siteName: "LoveVerse",
 

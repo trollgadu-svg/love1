@@ -1,11 +1,11 @@
 import type { LoveStory, FAQItem } from "@/types/loveStories";
 import type { DateIdea } from "@/types/dateIdea";
 
-const BASE_URL = "https://myloveverse.com";
+const BASE_URL = "https://www.myloveverse.com";
 const SITE_NAME = "LoveVerse";
 const ORGANIZATION_NAME = "LoveVerse";
-const ORGANIZATION_URL = "https://myloveverse.com";
-const LOGO_URL = "https://myloveverse.com/logo.png";
+const ORGANIZATION_URL = "https://www.myloveverse.com";
+const LOGO_URL = "https://www.myloveverse.com/logo.png";
 const SAME_AS = [
   "https://instagram.com/myloveverseofficial",
   "https://pinterest.com/myloveverseofficial",

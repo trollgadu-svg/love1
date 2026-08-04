@@ -522,7 +522,7 @@ const article: Article = {
     title: "How to Know If Someone Loves You: 30 Signs You're Truly Loved (2026)",
     description:
       "Discover the 30 clearest signs someone truly loves you — from consistent actions and vulnerability to how they include you in their future. Expert relationship advice from LoveVerse.",
-    canonical: "https://myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-someone-loves-you",
+    canonical: "https://www.myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-someone-loves-you",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to know if someone loves you guide",
     keywords: [

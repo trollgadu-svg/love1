@@ -89,7 +89,7 @@ export default function FeaturedCelebrationModal({ celebration, onClose }: Featu
   const handleShare = async (platform?: string) => {
     const celebrationUrl = typeof window !== "undefined" 
       ? `${window.location.origin}/featured/${celebration.celebrationId}` 
-      : `https://myloveverse.com/featured/${celebration.celebrationId}`;
+      : `https://www.myloveverse.com/featured/${celebration.celebrationId}`;
     
     const shareTitle = `LoveVerse Celebration: ${celebration.title}`;
     const shareText = `Check out this ${celebration.type.toLowerCase()} featured on LoveVerse! ${celebration.title}`;

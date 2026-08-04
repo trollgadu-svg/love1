@@ -11,13 +11,13 @@ export const metadata: Metadata = {
   description: '35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.',
   keywords: 'romantic gifts under 2000, gifts under 2000 for girlfriend, gifts under 2000 for boyfriend, luxury gifts under 2000, premium romantic gifts, romantic gifts under $25, gifts under $25, anniversary gifts under 2000, luxury gifts under $25',
   alternates: {
-    canonical: "https://myloveverse.com/gifts/under-2000",
+    canonical: "https://www.myloveverse.com/gifts/under-2000",
   },
 
     openGraph: {
       title: "35 Romantic Gifts Under ₹2,000 (2026) | LoveVerse",
       description: "35 romantic gifts under ₹2,000 ($24), including luxury gifts for girlfriends, boyfriends, anniversaries, couples, and special occasions. Premium curated collection.",
-      url: "https://myloveverse.com/gifts/under-2000",
+      url: "https://www.myloveverse.com/gifts/under-2000",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -182,9 +182,9 @@ export default function Under2000Page() {
       {/* JSON-LD Schema - BreadcrumbList */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
-          { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
-          { '@type': 'ListItem', position: 3, name: 'Under ₹2,000', item: 'https://myloveverse.com/gifts/under-2000' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' },
+          { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
+          { '@type': 'ListItem', position: 3, name: 'Under ₹2,000', item: 'https://www.myloveverse.com/gifts/under-2000' },
         ]})
       }} />
       {/* JSON-LD Schema - Article */}

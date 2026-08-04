@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Free Soulmate Calculator | Discover Your Soulmate Match | LoveVerse",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/soulmate-calculator",
+      "https://www.myloveverse.com/love-tools/soulmate-calculator",
   },
 
   robots: {
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
       "Discover your soulmate compatibility with our free Soulmate Calculator. Get instant insights into emotional connection, romantic chemistry, and long-term relationship potential.",
 
     url:
-      "https://myloveverse.com/love-tools/soulmate-calculator",
+      "https://www.myloveverse.com/love-tools/soulmate-calculator",
 
     siteName: "LoveVerse",
 

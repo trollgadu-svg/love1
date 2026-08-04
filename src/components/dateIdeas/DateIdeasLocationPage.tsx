@@ -154,22 +154,22 @@ function BudgetMiniCard({ item, index }: { item: DateIdeaItem; index: number }) 
 
 export default function DateIdeasLocationPage({ data }: { data: LocationData }) {
   const breadcrumbSchema = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com/" },
-    { "@type": "ListItem", position: 2, name: "Date Ideas", item: "https://myloveverse.com/date-ideas" },
-    { "@type": "ListItem", position: 3, name: `Date Ideas In ${data.city}`, item: `https://myloveverse.com/date-ideas/${data.slug}` },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com/" },
+    { "@type": "ListItem", position: 2, name: "Date Ideas", item: "https://www.myloveverse.com/date-ideas" },
+    { "@type": "ListItem", position: 3, name: `Date Ideas In ${data.city}`, item: `https://www.myloveverse.com/date-ideas/${data.slug}` },
   ]};
 
   const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: data.faqData.map((faq) => ({
     "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer },
   }))};
 
-  const collectionPageSchema = { "@context": "https://schema.org", "@type": "CollectionPage", name: data.seoTitle, description: data.seoDescription, url: `https://myloveverse.com/date-ideas/${data.slug}` };
+  const collectionPageSchema = { "@context": "https://schema.org", "@type": "CollectionPage", name: data.seoTitle, description: data.seoDescription, url: `https://www.myloveverse.com/date-ideas/${data.slug}` };
 
   const articleSchema = { "@context": "https://schema.org", "@type": "Article", headline: data.seoTitle, description: data.seoDescription,
-    author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" },
-    publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://myloveverse.com/favicon.png" } },
+    author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" },
+    publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/favicon.png" } },
     datePublished: "2026-06-01", dateModified: new Date().toISOString().split("T")[0], image: data.heroImage,
-    mainEntityOfPage: { "@type": "WebPage", "@id": `https://myloveverse.com/date-ideas/${data.slug}` },
+    mainEntityOfPage: { "@type": "WebPage", "@id": `https://www.myloveverse.com/date-ideas/${data.slug}` },
   };
 
   const itemListSchema = { "@context": "https://schema.org", "@type": "ItemList", name: `Best Date Ideas In ${data.city}`,
@@ -178,7 +178,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
   };
 
   const placeSchema = data.neighborhoods ? { "@context": "https://schema.org", "@type": "TouristDestination",
-    name: `${data.city} Date Ideas`, description: data.seoDescription, url: `https://myloveverse.com/date-ideas/${data.slug}`,
+    name: `${data.city} Date Ideas`, description: data.seoDescription, url: `https://www.myloveverse.com/date-ideas/${data.slug}`,
     touristType: "Romantic Couples",
     containsPlace: data.neighborhoods.map((n) => ({ "@type": "Place", name: n, address: { "@type": "PostalAddress", addressLocality: n, addressRegion: "Karnataka", addressCountry: "IN" } })),
   } : null;

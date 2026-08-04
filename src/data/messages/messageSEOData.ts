@@ -51,18 +51,18 @@ export type MessageSEOConfig = {
 };
 
 export function buildMetadata(config: MessageSEOConfig, page: string, currentPage: number): Metadata {
-  const pageUrl = `https://myloveverse.com${config.routeBase}/${page}`;
+  const pageUrl = `https://www.myloveverse.com${config.routeBase}/${page}`;
   const title = currentPage === 1 ? config.title : `${config.categoryName} Messages - Page ${currentPage} | LoveVerse`;
   const desc = currentPage === 1 ? config.description : `Browse more ${config.categoryName.toLowerCase()} messages. Page ${currentPage} of LoveVerse collection.`;
   return {
     title, description: desc, keywords: config.keywords,
     alternates: { canonical: pageUrl },
     robots: { index: currentPage === 1, follow: true, googleBot: { index: currentPage === 1, follow: true, "max-video-preview": -1, "max-image-preview": "large", "max-snippet": -1 } },
-    openGraph: { title, description: desc, url: pageUrl, siteName: "LoveVerse", images: [{ url: `https://myloveverse.com/og/${config.ogImageSlug}-og.jpg`, width: 1200, height: 630, alt: `${config.categoryName} Messages` }], locale: "en_US", type: "article" },
-    twitter: { card: "summary_large_image", title, description: desc, images: [`https://myloveverse.com/og/${config.ogImageSlug}-og.jpg`] },
-    metadataBase: new URL("https://myloveverse.com"), applicationName: "LoveVerse", category: config.categoryName.toLowerCase(),
+    openGraph: { title, description: desc, url: pageUrl, siteName: "LoveVerse", images: [{ url: `https://www.myloveverse.com/og/${config.ogImageSlug}-og.jpg`, width: 1200, height: 630, alt: `${config.categoryName} Messages` }], locale: "en_US", type: "article" },
+    twitter: { card: "summary_large_image", title, description: desc, images: [`https://www.myloveverse.com/og/${config.ogImageSlug}-og.jpg`] },
+    metadataBase: new URL("https://www.myloveverse.com"), applicationName: "LoveVerse", category: config.categoryName.toLowerCase(),
     referrer: "origin-when-cross-origin", formatDetection: { telephone: false, date: true, address: false, email: false },
-    publisher: "LoveVerse Editorial Team", creator: "LoveVerse", authors: [{ name: "LoveVerse Editorial Team", url: "https://myloveverse.com/about" }],
+    publisher: "LoveVerse Editorial Team", creator: "LoveVerse", authors: [{ name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/about" }],
     bookmarks: [pageUrl],
   };
 }

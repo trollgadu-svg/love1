@@ -28,7 +28,7 @@ export const metadata = {
     openGraph: {
       title: "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
       description: "Discover the world",
-      url: "https://myloveverse.com/travel/proposal-destinations",
+      url: "https://www.myloveverse.com/travel/proposal-destinations",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -56,7 +56,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/travel/proposal-destinations",
+      "https://www.myloveverse.com/travel/proposal-destinations",
   },
 };
 

@@ -21,7 +21,7 @@ import LuxurySurpriseSection from "@/components/home/LuxurySurpriseSection";
 
 export const metadata = {
   alternates: {
-    canonical: "https://myloveverse.com",
+    canonical: "https://www.myloveverse.com",
   },
 };
 

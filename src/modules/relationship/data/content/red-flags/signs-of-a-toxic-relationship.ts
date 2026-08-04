@@ -466,7 +466,7 @@ const article: Article = {
     title: "Signs of a Toxic Relationship: 30 Warning Signs & How to Get Help (2026)",
     description:
       "Recognise the 30 clearest signs of a toxic relationship, including emotional abuse, manipulation, gaslighting, control, and isolation. Expert-backed guide on when to leave and how to get help.",
-    canonical: "https://myloveverse.com/relationship-advice/red-flags/signs-of-a-toxic-relationship",
+    canonical: "https://www.myloveverse.com/relationship-advice/red-flags/signs-of-a-toxic-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Signs of a toxic relationship — 30 warning signs guide",
     keywords: [

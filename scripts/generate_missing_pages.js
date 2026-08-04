@@ -28,7 +28,7 @@ const configs = [
       8: "Most romantic love quotes for your special someone featuring the finest expressions of love, devotion, and heartfelt emotion ever written.",
     },
     heroImage: "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=1200&h=500&fit=crop",
-    ogImage: "https://myloveverse.com/images/romantic-og.jpg",
+    ogImage: "https://www.myloveverse.com/images/romantic-og.jpg",
     keywords: ["romantic love quotes", "romantic quotes", "love quotes", "romantic captions", "couple quotes", "soulmate quotes", "deep love quotes", "relationship quotes", "romantic messages", "love sayings"]
   },
   {
@@ -53,7 +53,7 @@ const configs = [
       6: "Powerful deep love quotes about lifelong bonds celebrating the strength of true love and the unbreakable connection between devoted partners.",
     },
     heroImage: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=1200&h=500&fit=crop",
-    ogImage: "https://myloveverse.com/images/deep-og.jpg",
+    ogImage: "https://www.myloveverse.com/images/deep-og.jpg",
     keywords: ["deep love quotes", "deep quotes", "love quotes", "soulmate quotes", "deep love messages", "relationship quotes", "profound love quotes", "emotional love quotes"]
   },
   {
@@ -80,7 +80,7 @@ const configs = [
       7: "Touching I love you messages from the heart that express genuine feelings of love, appreciation, and the joy of having someone special.",
     },
     heroImage: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=1200&h=500&fit=crop",
-    ogImage: "https://myloveverse.com/images/i-love-you-og.jpg",
+    ogImage: "https://www.myloveverse.com/images/i-love-you-og.jpg",
     keywords: ["I love you quotes", "I love you messages", "love quotes", "romantic quotes", "I love you captions", "love sayings", "romantic messages", "sweet love quotes"]
   },
   {
@@ -103,7 +103,7 @@ const configs = [
       5: "Romantic soulmate quotes for true partners that celebrate the joy of finding your other half and the blessing of sharing life with your perfect match.",
     },
     heroImage: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=500&fit=crop",
-    ogImage: "https://myloveverse.com/images/soulmate-og.jpg",
+    ogImage: "https://www.myloveverse.com/images/soulmate-og.jpg",
     keywords: ["soulmate quotes", "soulmate messages", "twin flame quotes", "love quotes", "soulmate sayings", "true love quotes", "eternal love quotes", "destined love quotes"]
   },
   {
@@ -126,7 +126,7 @@ const configs = [
       5: "Inspiring relationship quotes for strong bonds that motivate couples to nurture their connection and cherish every moment of their shared journey.",
     },
     heroImage: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=500&fit=crop",
-    ogImage: "https://myloveverse.com/images/relationship-og.jpg",
+    ogImage: "https://www.myloveverse.com/images/relationship-og.jpg",
     keywords: ["relationship quotes", "love quotes", "relationship messages", "couple quotes", "commitment quotes", "trust quotes", "relationship captions", "love and relationship quotes"]
   },
   {
@@ -157,7 +157,7 @@ const configs = [
       9: "Simple short love words for your special one that are easy to remember but impossible to forget.",
     },
     heroImage: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=1200&h=500&fit=crop",
-    ogImage: "https://myloveverse.com/images/short-love-og.jpg",
+    ogImage: "https://www.myloveverse.com/images/short-love-og.jpg",
     keywords: ["short love quotes", "short quotes", "love quotes", "cute love quotes", "sweet love quotes", "short love captions", "love sayings", "small love quotes"]
   },
   {
@@ -178,7 +178,7 @@ const configs = [
       4: "Touching missing you sayings for true love that turn the pain of separation into a powerful expression of enduring love and commitment.",
     },
     heroImage: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=1200&h=500&fit=crop",
-    ogImage: "https://myloveverse.com/images/missing-you-og.jpg",
+    ogImage: "https://www.myloveverse.com/images/missing-you-og.jpg",
     keywords: ["missing you quotes", "I miss you quotes", "long distance love quotes", "missing someone quotes", "miss you messages", "love quotes", "separation quotes", "distance love quotes"]
   }
 ];
@@ -253,7 +253,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const currentPage = Number(page);
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = ${cfg.exportName}.slice(start, start + 3).join(" • ");
-  const pageUrl = \`https://myloveverse.com/quotes/${cfg.dir}/\${page}\`;
+  const pageUrl = \`https://www.myloveverse.com/quotes/${cfg.dir}/\${page}\`;
   const title = pageTitles[currentPage] ?? \`${cfg.title} - Page \${currentPage} | LoveVerse\`;
   const description = pageDescriptions[currentPage] ?? \`Discover beautiful ${cfg.title.toLowerCase()}, romantic messages, and heartfelt wishes for couples. Page \${currentPage} of our collection. Featuring quotes like: \${quotesPreview}\`;
 
@@ -290,7 +290,7 @@ export default async function ${cfg.exportName.replace(/^\w/, c => c.toUpperCase
   const end = start + QUOTES_PER_PAGE;
   const quotes = ${cfg.exportName}.slice(start, end);
   const totalPages = Math.ceil(${cfg.exportName}.length / QUOTES_PER_PAGE);
-  const pageUrl = \`https://myloveverse.com/quotes/${cfg.dir}/\${page}\`;
+  const pageUrl = \`https://www.myloveverse.com/quotes/${cfg.dir}/\${page}\`;
 
   if (quotes.length === 0) notFound();
 
@@ -303,7 +303,7 @@ export default async function ${cfg.exportName.replace(/^\w/, c => c.toUpperCase
           name: "${cfg.title}",
           description: "${cfg.pageDescriptions[1]}",
           url: pageUrl,
-          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
+          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -311,8 +311,8 @@ export default async function ${cfg.exportName.replace(/^\w/, c => c.toUpperCase
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://myloveverse.com/quotes" },
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" },
             { "@type": "ListItem", position: 3, name: "${cfg.title}", item: pageUrl },
           ],
         }),

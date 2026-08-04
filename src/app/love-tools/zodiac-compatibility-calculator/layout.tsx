@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/zodiac-compatibility-calculator",
+      "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator",
   },
 
   robots: {
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     description:
       "Use our free zodiac compatibility calculator by birth date to discover your astrology love match. Get soulmate insights, moon sign, rising sign, and relationship compatibility scores instantly.",
     url:
-      "https://myloveverse.com/love-tools/zodiac-compatibility-calculator",
+      "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator",
     siteName: "LoveVerse",
     type: "website",
     images: [

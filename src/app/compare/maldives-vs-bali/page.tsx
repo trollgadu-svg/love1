@@ -3,7 +3,7 @@ import { SmartImage } from "@/components/ui/SmartImage"
 import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
-const pageUrl = "https://myloveverse.com/compare/maldives-vs-bali";
+const pageUrl = "https://www.myloveverse.com/compare/maldives-vs-bali";
 
 import {
   Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
@@ -34,16 +34,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Maldives vs Bali: Best Honeymoon Destination Comparison 2026",
     description: "Compare Maldives and Bali honeymoons — cost, romance, weather, luxury resorts, food scene and choose the perfect tropical escape.",
-    url: "https://myloveverse.com/compare/maldives-vs-bali",
+    url: "https://www.myloveverse.com/compare/maldives-vs-bali",
     siteName: "LoveVerse",
     type: "website",
-    images: [{ url: "https://myloveverse.com/images/maldives-vs-bali-compare.jpg", width: 1200, height: 630, alt: "Maldives vs Bali honeymoon comparison" }],
+    images: [{ url: "https://www.myloveverse.com/images/maldives-vs-bali-compare.jpg", width: 1200, height: 630, alt: "Maldives vs Bali honeymoon comparison" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
     description: "Compare Maldives and Bali for your dream honeymoon — expert analysis on cost, romance, weather, resorts and food.",
-    images: ["https://myloveverse.com/images/maldives-vs-bali-compare.jpg"],
+    images: ["https://www.myloveverse.com/images/maldives-vs-bali-compare.jpg"],
   },
   robots: { index: true, follow: true },
   authors: [{ name: "LoveVerse Travel Team" }],
@@ -172,9 +172,9 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Compare", item: "https://myloveverse.com/compare" },
-      { "@type": "ListItem", position: 3, name: "Maldives vs Bali", item: "https://myloveverse.com/compare/maldives-vs-bali" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Compare", item: "https://www.myloveverse.com/compare" },
+      { "@type": "ListItem", position: 3, name: "Maldives vs Bali", item: "https://www.myloveverse.com/compare/maldives-vs-bali" },
     ],
   };
 
@@ -193,8 +193,8 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
   };
 
   const collectionSchema = {
@@ -202,7 +202,7 @@ export default function Page() {
     "@type": "CollectionPage",
     name: "Maldives vs Bali Honeymoon Comparison",
     description: "Detailed comparison of Maldives and Bali for honeymoon, covering cost, romance, weather, resorts, food and activities.",
-    url: "https://myloveverse.com/compare/maldives-vs-bali",
+    url: "https://www.myloveverse.com/compare/maldives-vs-bali",
   };
 
   return (

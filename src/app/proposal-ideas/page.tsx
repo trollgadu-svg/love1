@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ProposalIdeasPage from "@/components/proposal/ProposalIdeasPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: "150+ Romantic Proposal Ideas (2026) | LoveVerse",
 
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   category: "Relationship Advice",
 
   alternates: {
-    canonical: "https://myloveverse.com/proposal-ideas",
+    canonical: "https://www.myloveverse.com/proposal-ideas",
   },
 
   robots: {
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
     description:
       "Explore romantic proposal ideas, luxury engagement setups, beach proposals, rooftop proposals, surprise proposal plans, speeches, decorations, and creative ways to pop the question.",
 
-    url: "https://myloveverse.com/proposal-ideas",
+    url: "https://www.myloveverse.com/proposal-ideas",
 
     siteName: "LoveVerse",
 

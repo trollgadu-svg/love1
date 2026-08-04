@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/deep-love-letters",
+      "https://www.myloveverse.com/love-letters/deep-love-letters",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read deep love letters, emotional love letter examples, heart touching messages, and meaningful templates to express your deepest emotions.",
 
     url:
-      "https://myloveverse.com/love-letters/deep-love-letters",
+      "https://www.myloveverse.com/love-letters/deep-love-letters",
 
     siteName: "LoveVerse",
 

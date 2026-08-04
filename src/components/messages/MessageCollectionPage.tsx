@@ -82,7 +82,7 @@ export function MessageCollectionPage({
   const remainingMessages = messages.slice(10);
 
   const getShareUrl = () =>
-    typeof window !== "undefined" ? window.location.href : "https://myloveverse.com";
+    typeof window !== "undefined" ? window.location.href : "https://www.myloveverse.com";
 
   const makeMessageText = (msg: string) =>
     `${msg}\n\nShare this beautiful LoveVerse message with someone special!\n${getShareUrl()}`;
@@ -185,7 +185,7 @@ export function MessageCollectionPage({
     "@context": "https://schema.org",
     "@type": "Person",
     name: "LoveVerse Editorial Team",
-    url: "https://myloveverse.com/about",
+    url: "https://www.myloveverse.com/about",
     description: "Expert relationship writers curating the finest love messages, texts, and relationship inspiration for couples worldwide.",
   };
 
@@ -204,7 +204,7 @@ export function MessageCollectionPage({
   const imageObjectSchema = {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    url: `https://myloveverse.com/og/${routeBase.replace(/\/messages\//, "")}-og.jpg`,
+    url: `https://www.myloveverse.com/og/${routeBase.replace(/\/messages\//, "")}-og.jpg`,
     width: 1200,
     height: 630,
     caption: `${title} - LoveVerse`,
@@ -214,12 +214,12 @@ export function MessageCollectionPage({
   const searchActionSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     potentialAction: {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://myloveverse.com/search?q={search_term_string}",
+        urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
       },
       "query-input": "required name=search_term_string",
     },

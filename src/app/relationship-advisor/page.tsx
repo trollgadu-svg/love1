@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/relationship-advisor";
+const pageUrl = "https://www.myloveverse.com/relationship-advisor";
 
 import type { Metadata } from 'next';
 import { RelationshipAdvisor } from '@/modules/relationship/components/RelationshipAdvisor/RelationshipAdvisor'
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     openGraph: {
       title: "LoveVerse Relationship Advisor | Personalized Couples Guidance | Expert Personalized Guidance | LoveVerse",
       description: "Get personalized relationship advice powered by LoveVerse",
-      url: "https://myloveverse.com/relationship-advisor",
+      url: "https://www.myloveverse.com/relationship-advisor",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -41,29 +41,29 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'WebPage',
-      '@id': 'https://myloveverse.com/relationship-advisor',
-      url: "https://myloveverse.com/relationship-advisor",
+      '@id': 'https://www.myloveverse.com/relationship-advisor',
+      url: "https://www.myloveverse.com/relationship-advisor",
       name: 'LoveVerse Relationship Advisor — Personalized Guidance from Expert Guides',
       description:
         "Get personalized relationship advice powered by LoveVerse's expert relationship library. Describe your situation and receive guidance based on real articles from relationship experts.",
       isPartOf: {
-        '@id': 'https://myloveverse.com/#website',
+        '@id': 'https://www.myloveverse.com/#website',
       },
       breadcrumb: {
-        '@id': 'https://myloveverse.com/relationship-advisor/#breadcrumb',
+        '@id': 'https://www.myloveverse.com/relationship-advisor/#breadcrumb',
       },
     },
     {
       '@type': 'BreadcrumbList',
-      '@id': 'https://myloveverse.com/relationship-advisor/#breadcrumb',
+      '@id': 'https://www.myloveverse.com/relationship-advisor/#breadcrumb',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Relationship Advisor', item: 'https://myloveverse.com/relationship-advisor' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Relationship Advisor', item: 'https://www.myloveverse.com/relationship-advisor' },
       ],
     },
     {
       '@type': 'FAQPage',
-      '@id': 'https://myloveverse.com/relationship-advisor/#faq',
+      '@id': 'https://www.myloveverse.com/relationship-advisor/#faq',
       mainEntity: [
         {
           '@type': 'Question',
@@ -109,7 +109,7 @@ const jsonLd = {
     },
     {
       '@type': 'HowTo',
-      '@id': 'https://myloveverse.com/relationship-advisor/#howto',
+      '@id': 'https://www.myloveverse.com/relationship-advisor/#howto',
       name: 'How to Use LoveVerse Relationship Advisor',
       description: 'Get personalized relationship advice in four simple steps.',
       step: [
@@ -123,13 +123,13 @@ const jsonLd = {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: 'https://myloveverse.com/relationship-advisor?q={search_term_string}',
+        urlTemplate: 'https://www.myloveverse.com/relationship-advisor?q={search_term_string}',
       },
       'query-input': 'required name=search_term_string',
     },
     {
       '@type': 'WebApplication',
-      '@id': 'https://myloveverse.com/relationship-advisor/#software',
+      '@id': 'https://www.myloveverse.com/relationship-advisor/#software',
       name: 'LoveVerse Relationship Advisor',
       applicationCategory: 'WebApplication',
       operatingSystem: 'All',
@@ -137,9 +137,9 @@ const jsonLd = {
     },
     {
       '@type': 'Organization',
-      '@id': 'https://myloveverse.com/#organization',
+      '@id': 'https://www.myloveverse.com/#organization',
       name: 'LoveVerse',
-      url: 'https://myloveverse.com',
+      url: 'https://www.myloveverse.com',
     },
   ],
 };

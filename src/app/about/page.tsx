@@ -24,13 +24,13 @@ export const metadata: Metadata = {
   description:
     "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
   alternates: {
-    canonical: "https://myloveverse.com/about",
+    canonical: "https://www.myloveverse.com/about",
   },
   
     openGraph: {
       title: "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
       description: "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
-      url: "https://myloveverse.com/about",
+      url: "https://www.myloveverse.com/about",
       type: "website",
       siteName: "LoveVerse",
       images: [

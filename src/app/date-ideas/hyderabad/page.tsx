@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"Unique Romantic Date Ideas in Hyderabad for Couples (2026)",
   description:
     "Discover 25 romantic date ideas in Hyderabad for couples including lakeside evenings at Hussain Sagar, heritage walks around Charminar, luxury dining in Banjara Hills, sunset at Golconda Fort, budget dates, first date ideas, anniversary experiences and rainy-day activities. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/hyderabad",
+    canonical: "https://www.myloveverse.com/date-ideas/hyderabad",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "Unique Romantic Date Ideas in Hyderabad for Couples (2026)",
     description:
       "Discover 25 romantic date ideas in Hyderabad for couples including lakeside evenings at Hussain Sagar, heritage walks around Charminar, luxury dining in Banjara Hills, sunset at Golconda Fort, budget dates, first date ideas, anniversary experiences and rainy-day activities.",
-    url: "https://myloveverse.com/date-ideas/hyderabad",
+    url: "https://www.myloveverse.com/date-ideas/hyderabad",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

@@ -17,7 +17,7 @@ import {
 // ── Constants ───────────────────────────────────────────────────────────────
 
 const SLUG = "visakhapatnam-proposal-ideas";
-const CANONICAL_URL = `https://myloveverse.com/proposal-ideas/${SLUG}`;
+const CANONICAL_URL = `https://www.myloveverse.com/proposal-ideas/${SLUG}`;
 const HERO_IMAGE =
   "https://res.cloudinary.com/dsxxjksi2/image/upload/v1785004414/resized_pexels-pradeep-rvs-880793-12338329_qk3vwi.webp";
 const PUBLISHED_DATE = "2026-07-24";
@@ -28,7 +28,7 @@ const READING_TIME = 14;
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Best Visakhapatnam Proposal Ideas: 25 Romantic Places (2026)",
   description:
     "Looking for the perfect place to propose in Visakhapatnam? Discover 25 romantic beaches, hilltops, luxury resorts, hidden gems, budgets, sunset tips and local planning advice.",
@@ -800,18 +800,18 @@ const jsonLd = {
     {
       "@type": "Organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
-      logo: "https://myloveverse.com/logo.png",
+      url: "https://www.myloveverse.com",
+      logo: "https://www.myloveverse.com/logo.png",
       sameAs: ["https://instagram.com/myloveverseofficial", "https://pinterest.com/myloveverseofficial", "https://facebook.com/myloveverse"],
     },
     {
       "@type": "WebSite",
-      "@id": "https://myloveverse.com/#website",
+      "@id": "https://www.myloveverse.com/#website",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
       potentialAction: {
         "@type": "SearchAction",
-        target: { "@type": "EntryPoint", urlTemplate: "https://myloveverse.com/search?q={search_term_string}" },
+        target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" },
         "query-input": "required name=search_term_string",
       },
     },
@@ -836,7 +836,7 @@ const jsonLd = {
       name: "25 Best Visakhapatnam Proposal Ideas (2026) — Beaches, Hills & Hidden Gems",
       description:
         "Planning to propose in Visakhapatnam? Discover 25 romantic proposal places including Rushikonda Beach, Kailasagiri, luxury resorts, hidden gems, budgets, sunset tips and planning advice.",
-      isPartOf: { "@id": "https://myloveverse.com/#website" },
+      isPartOf: { "@id": "https://www.myloveverse.com/#website" },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
       lastReviewed: REVIEWED_DATE,
@@ -847,8 +847,8 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       "@id": `${CANONICAL_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
         { "@type": "ListItem", position: 3, name: "Visakhapatnam Proposal Ideas", item: CANONICAL_URL },
       ],
     },
@@ -858,8 +858,8 @@ const jsonLd = {
       description:
         "Planning to propose in Visakhapatnam? Discover 25 romantic proposal places including Rushikonda Beach, Kailasagiri, luxury resorts, hidden gems, budgets, sunset tips and planning advice.",
       image: { "@type": "ImageObject", "@id": `${CANONICAL_URL}#primaryimage` },
-      author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" },
-      publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://myloveverse.com/logo.png" } },
+      author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" },
+      publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/logo.png" } },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
       wordCount: "4350",

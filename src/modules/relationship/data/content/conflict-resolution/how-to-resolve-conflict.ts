@@ -985,7 +985,7 @@ const article: Article = {
     title: "How to Resolve Conflict in a Relationship: Fight Fair, Not Dirty (2026)",
     description:
       "Learn how to resolve relationship conflict without destroying connection. Practical de-escalation techniques, repair strategies, and how to turn fights into deeper intimacy.",
-    canonical: "https://myloveverse.com/relationship-advice/conflict-resolution/how-to-resolve-conflict",
+    canonical: "https://www.myloveverse.com/relationship-advice/conflict-resolution/how-to-resolve-conflict",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to resolve conflict in a relationship guide",
     keywords: [

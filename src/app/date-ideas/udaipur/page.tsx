@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Udaipur for Couples (2026) | City of Lakes",
   description:
     "Discover 25 romantic date ideas in Udaipur for couples including Lake Pichola boat rides, City Palace walks, sunset at Sajjangarh Monsoon Palace, rooftop dinners, heritage haveli stays, Fateh Sagar Lake cycling, Shilpgram cultural evenings, and budget-friendly Udaipur experiences. Curated by LoveVerse.",
@@ -41,12 +41,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/udaipur",
+    canonical: "https://www.myloveverse.com/date-ideas/udaipur",
   },
 
   robots: {
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Udaipur for Couples (2026) | City of Lakes",
     description:
       "Discover 25 romantic date ideas in Udaipur for couples including Lake Pichola boat rides, City Palace walks, sunset at Sajjangarh Monsoon Palace, rooftop dinners, heritage haveli stays, Fateh Sagar Lake cycling, Shilpgram cultural evenings, and budget-friendly Udaipur experiences.",
-    url: "https://myloveverse.com/date-ideas/udaipur",
+    url: "https://www.myloveverse.com/date-ideas/udaipur",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

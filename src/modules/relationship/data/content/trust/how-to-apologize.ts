@@ -316,7 +316,7 @@ const article: Article = {
     title: "How to Apologize in a Relationship: 7 Steps to a Genuine Apology (2026)",
     description:
       "Learn how to apologize in a relationship with our 7-step framework. Discover the difference between good and bad apologies, examples for every situation, and how to rebuild trust after hurting your partner.",
-    canonical: "https://myloveverse.com/relationship-advice/trust/how-to-apologize",
+    canonical: "https://www.myloveverse.com/relationship-advice/trust/how-to-apologize",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to apologize in a relationship - 7 step guide",
     keywords: [

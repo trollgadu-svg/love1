@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/travel/best-proposal-destinations";
+const pageUrl = "https://www.myloveverse.com/travel/best-proposal-destinations";
 
 ﻿import Link from "next/link";
 import Script from "next/script";
@@ -41,16 +41,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Best Proposal Destinations In The World & India (2026) | LoveVerse",
     description: "Explore the world's most romantic proposal destinations for couples. From Maldives to Kashmir — luxury escapes for every couple.",
-    url: "https://myloveverse.com/travel/best-proposal-destinations",
+    url: "https://www.myloveverse.com/travel/best-proposal-destinations",
     siteName: "LoveVerse",
     type: "website",
-    images: [{ url: "https://myloveverse.com/images/Proposal-cover.jpg", width: 1200, height: 630, alt: "Best Proposal Destinations" }],
+    images: [{ url: "https://www.myloveverse.com/images/Proposal-cover.jpg", width: 1200, height: 630, alt: "Best Proposal Destinations" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Destination Proposal Ideas (2026) | Exotic Locations | LoveVerse",
     description: "Discover the world's most romantic proposal destinations — from Maldives to Kashmir.",
-    images: ["https://myloveverse.com/images/Proposal-cover.jpg"],
+    images: ["https://www.myloveverse.com/images/Proposal-cover.jpg"],
   },
   robots: { index: true, follow: true },
   authors: [{ name: "LoveVerse Travel Team" }],
@@ -275,18 +275,18 @@ const footerHubLinks = [
 
 export default function BestProposalDestinationsPage() {
   const schemas = [
-    { "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png" },
-    { "@context": "https://schema.org", "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" },
-    { "@context": "https://schema.org", "@type": "CollectionPage", name: "Best Proposal Destinations", description: "The world's most romantic proposal destinations.", url: "https://myloveverse.com/travel/best-proposal-destinations" },
+    { "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png" },
+    { "@context": "https://schema.org", "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" },
+    { "@context": "https://schema.org", "@type": "CollectionPage", name: "Best Proposal Destinations", description: "The world's most romantic proposal destinations.", url: "https://www.myloveverse.com/travel/best-proposal-destinations" },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Travel", item: "https://myloveverse.com/travel" },
-      { "@type": "ListItem", position: 3, name: "Best Proposal Destinations", item: "https://myloveverse.com/travel/best-proposal-destinations" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
+      { "@type": "ListItem", position: 3, name: "Best Proposal Destinations", item: "https://www.myloveverse.com/travel/best-proposal-destinations" },
     ]},
     { "@context": "https://schema.org", "@type": "Article", headline: "Best Proposal Destinations In The World & India (2026)", description: "Discover the world's most romantic proposal destinations.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" }, datePublished: "2026-06-04", dateModified: "2026-06-24" },
-    { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Proposal Destinations", description: "A comprehensive travel guide to the world's most romantic proposal destinations.", url: "https://myloveverse.com/travel/best-proposal-destinations" },
+    { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Proposal Destinations", description: "A comprehensive travel guide to the world's most romantic proposal destinations.", url: "https://www.myloveverse.com/travel/best-proposal-destinations" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqEntries.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
-    { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://myloveverse.com${d.href}`, name: d.name })) },
+    { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://www.myloveverse.com${d.href}`, name: d.name })) },
   ];
 
   return (

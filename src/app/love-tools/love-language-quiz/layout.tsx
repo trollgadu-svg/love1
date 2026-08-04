@@ -3,7 +3,7 @@ const pageUrl = "/love-tools/love-language-quiz";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: "Love Language Quiz (Free) - Discover Your 5 Love Languages | LoveVerse",
 
@@ -59,14 +59,14 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
     },
   ],
 
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://myloveverse.com/love-tools/love-language-quiz",
+    url: "https://www.myloveverse.com/love-tools/love-language-quiz",
     siteName: "LoveVerse",
 
     title: "Love Language Quiz (Free) | Discover Your 5 Love Languages",

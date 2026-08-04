@@ -6,10 +6,10 @@ import { ArrowRight, Heart, CheckCircle, Star, Shield, User, Calendar, Clock } f
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 const SLUG = "simple-proposal-ideas";
-const CANONICAL_URL = `https://myloveverse.com/proposal-ideas/${SLUG}`;
+const CANONICAL_URL = `https://www.myloveverse.com/proposal-ideas/${SLUG}`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Simple Proposal Ideas That Actually Work (2026)",
   description:
     "Discover 40+ simple proposal ideas that are easy to pull off, low-stress, and deeply romantic. Real ideas that work — no complicated setups required.",
@@ -998,13 +998,13 @@ export default function SimpleProposalIdeasPage() {
     author: {
       "@type": "Organization",
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
     publisher: {
       "@type": "Organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
-      logo: "https://myloveverse.com/logo.png",
+      url: "https://www.myloveverse.com",
+      logo: "https://www.myloveverse.com/logo.png",
     },
     datePublished: "2026-07-23",
     dateModified: "2026-07-23",
@@ -1019,8 +1019,8 @@ export default function SimpleProposalIdeasPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
       { "@type": "ListItem", position: 3, name: "Simple Proposal Ideas", item: CANONICAL_URL },
     ],
   };
@@ -1061,7 +1061,7 @@ export default function SimpleProposalIdeasPage() {
     isPartOf: {
       "@type": "WebSite",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
     },
     breadcrumb: {
       "@type": "BreadcrumbList",
@@ -1085,7 +1085,7 @@ export default function SimpleProposalIdeasPage() {
     isPartOf: {
       "@type": "WebSite",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
     },
     mainEntity: {
       "@type": "ItemList",
@@ -1098,8 +1098,8 @@ export default function SimpleProposalIdeasPage() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
     description:
       "Discover romantic proposal ideas, love stories, gifts, and relationship tools to celebrate your love.",
     sameAs: [
@@ -1113,12 +1113,12 @@ export default function SimpleProposalIdeasPage() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     potentialAction: {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://myloveverse.com/search?q={search_term_string}",
+        urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
       },
       "query-input": "required name=search_term_string",
     },

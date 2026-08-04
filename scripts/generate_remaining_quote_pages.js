@@ -52,11 +52,11 @@ export const metadata: Metadata = {
   title: "500+ ${cat.title} | LoveVerse",
   description: "${cat.seoDesc}",
   keywords: ${JSON.stringify(cat.keywords)},
-  alternates: { canonical: "https://myloveverse.com/quotes/${cat.slug}" },
+  alternates: { canonical: "https://www.myloveverse.com/quotes/${cat.slug}" },
   openGraph: {
     title: "500+ ${cat.title} | LoveVerse",
     description: "${cat.seoDesc}",
-    url: "https://myloveverse.com/quotes/${cat.slug}",
+    url: "https://www.myloveverse.com/quotes/${cat.slug}",
     siteName: "LoveVerse",
     images: [{ url: "${cat.unsplashImage}", width: 1200, height: 630, alt: "${cat.title} by LoveVerse" }],
     locale: "en_US",
@@ -219,7 +219,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const currentPage = Number(page);
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = ${dataFile}.slice(start, start + 3).join(" • ");
-  const pageUrl = \`https://myloveverse.com/quotes/${cat.slug}/\${page}\`;
+  const pageUrl = \`https://www.myloveverse.com/quotes/${cat.slug}/\${page}\`;
   const title = pageTitles[currentPage] ?? \`${cat.title} - Page \${currentPage} | LoveVerse\`;
   const description = pageDescriptions[currentPage] ?? \`Discover beautiful ${cat.slug.replace(/-/g, ' ')}, romantic messages, and heartfelt wishes. Page \${currentPage} of our collection. Featuring quotes like: \${quotesPreview}\`;
 
@@ -243,7 +243,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
   const end = start + QUOTES_PER_PAGE;
   const quotes = ${dataFile}.slice(start, end);
   const totalPages = Math.ceil(${dataFile}.length / QUOTES_PER_PAGE);
-  const pageUrl = \`https://myloveverse.com/quotes/${cat.slug}/\${page}\`;
+  const pageUrl = \`https://www.myloveverse.com/quotes/${cat.slug}/\${page}\`;
 
   if (quotes.length === 0) notFound();
 
@@ -256,7 +256,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           name: "500+ ${cat.title}",
           description: "${cat.seoDesc}",
           url: pageUrl,
-          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
+          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -264,8 +264,8 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://myloveverse.com/quotes" },
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" },
             { "@type": "ListItem", position: 3, name: "${cat.title}", item: pageUrl },
           ],
         }),

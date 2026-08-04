@@ -3,7 +3,7 @@
  * Provides factory functions for JSON-LD structured data
  */
 
-export const SITE_URL = "https://myloveverse.com";
+export const SITE_URL = "https://www.myloveverse.com";
 export const SITE_NAME = "LoveVerse";
 
 /**

@@ -60,7 +60,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
     );
   }
 
-  const canonicalUrl = `https://myloveverse.com/love-letters/${slug}`;
+  const canonicalUrl = `https://www.myloveverse.com/love-letters/${slug}`;
   const catTitle = category.title;
   const categoryName = catTitle.replace("Love Letters ", "").replace("Love Letters", "").trim();
 
@@ -108,7 +108,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Love Letters", item: "https://myloveverse.com/love-letters" },
+            { "@type": "ListItem", position: 1, name: "Love Letters", item: "https://www.myloveverse.com/love-letters" },
             { "@type": "ListItem", position: 2, name: category.title, item: canonicalUrl },
           ],
         }),

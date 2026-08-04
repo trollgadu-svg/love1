@@ -12,7 +12,7 @@ import { submitIndexNow, type IndexNowResult } from "./indexnow";
 // Constants
 // ---------------------------------------------------------------------------
 
-const BASE_URL = "https://myloveverse.com";
+const BASE_URL = "https://www.myloveverse.com";
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -20,7 +20,7 @@ const BASE_URL = "https://myloveverse.com";
 
 /**
  * Builds a full absolute URL from a path.
- * Accepts both "/path" and "https://myloveverse.com/path" formats.
+ * Accepts both "/path" and "https://www.myloveverse.com/path" formats.
  */
 function toAbsoluteUrl(pathOrUrl: string): string {
   if (pathOrUrl.startsWith("http://") || pathOrUrl.startsWith("https://")) {

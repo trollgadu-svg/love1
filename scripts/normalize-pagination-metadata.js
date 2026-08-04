@@ -35,10 +35,10 @@ for (const file of files) {
 
   content = content.replace(/const pageUrl = .*?;/g, (pageUrlLine) => {
     if (pageUrlLine.includes('currentPage === 1') || pageUrlLine.includes('basePath')) {
-      return 'const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;';
+      return 'const pageUrl = currentPage === 1 ? "https://www.myloveverse.com" + basePath : "https://www.myloveverse.com" + basePath + "/page/" + currentPage;';
     }
 
-    return `const basePath = "${basePath}";\n  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/page/" + currentPage;`;
+    return `const basePath = "${basePath}";\n  const pageUrl = currentPage === 1 ? "https://www.myloveverse.com" + basePath : "https://www.myloveverse.com" + basePath + "/page/" + currentPage;`;
   });
 
   content = content.replace(/index:\s*currentPage\s*!==\s*1/g, 'index: true');

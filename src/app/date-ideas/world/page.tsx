@@ -33,7 +33,7 @@ import {
 
 // ── Constants ───────────────────────────────────────────────────────────────
 
-const CANONICAL_URL = "https://myloveverse.com/date-ideas/world";
+const CANONICAL_URL = "https://www.myloveverse.com/date-ideas/world";
 const HERO_IMAGE =
   "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783579941/resized_leonard-cotte-R5scocnOOdM-unsplash_fe6eoc.webp";
 const PUBLISHED_DATE = "2026-08-02";
@@ -48,7 +48,7 @@ const SEO_DESCRIPTION =
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: SEO_TITLE,
   description: SEO_DESCRIPTION,
   authors: [{ name: "LoveVerse Editorial Team" }],
@@ -751,10 +751,10 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://myloveverse.com/#organization",
+      "@id": "https://www.myloveverse.com/#organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
-      logo: "https://myloveverse.com/LoveVerse.png",
+      url: "https://www.myloveverse.com",
+      logo: "https://www.myloveverse.com/LoveVerse.png",
       description:
         "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
       foundingDate: "2024",
@@ -766,10 +766,10 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://myloveverse.com/#website",
-      url: "https://myloveverse.com",
+      "@id": "https://www.myloveverse.com/#website",
+      url: "https://www.myloveverse.com",
       name: "LoveVerse",
-      publisher: { "@id": "https://myloveverse.com/#organization" },
+      publisher: { "@id": "https://www.myloveverse.com/#organization" },
     },
     {
       "@type": "ImageObject",
@@ -785,7 +785,7 @@ const jsonLd = {
       url: CANONICAL_URL,
       name: SEO_TITLE,
       description: SEO_DESCRIPTION,
-      isPartOf: { "@id": "https://myloveverse.com/#website" },
+      isPartOf: { "@id": "https://www.myloveverse.com/#website" },
       breadcrumb: { "@id": `${CANONICAL_URL}#breadcrumb` },
       primaryImageOfPage: { "@id": `${CANONICAL_URL}#primaryimage` },
       inLanguage: "en-US",
@@ -802,8 +802,8 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       "@id": `${CANONICAL_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-        { "@type": "ListItem", position: 2, name: "Date Ideas", item: "https://myloveverse.com/date-ideas" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+        { "@type": "ListItem", position: 2, name: "Date Ideas", item: "https://www.myloveverse.com/date-ideas" },
         { "@type": "ListItem", position: 3, name: "Date Ideas Around the World", item: CANONICAL_URL },
       ],
     },
@@ -815,12 +815,12 @@ const jsonLd = {
       author: {
         "@type": "Organization",
         name: "LoveVerse Editorial Team",
-        url: "https://myloveverse.com/authors/loveverse-editorial-team",
+        url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
       },
       publisher: {
         "@type": "Organization",
         name: "LoveVerse",
-        logo: { "@type": "ImageObject", url: "https://myloveverse.com/LoveVerse.png" },
+        logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/LoveVerse.png" },
       },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
@@ -847,7 +847,7 @@ const jsonLd = {
         "@type": "ListItem",
         position: index + 1,
         name: `${d.name} Date Ideas`,
-        url: `https://myloveverse.com/date-ideas/${d.slug}`,
+        url: `https://www.myloveverse.com/date-ideas/${d.slug}`,
       })),
     },
     {
@@ -859,7 +859,7 @@ const jsonLd = {
       hasPart: destinations.map((d) => ({
         "@type": "WebPage",
         name: `${d.name} Date Ideas`,
-        url: `https://myloveverse.com/date-ideas/${d.slug}`,
+        url: `https://www.myloveverse.com/date-ideas/${d.slug}`,
       })),
     },
     {

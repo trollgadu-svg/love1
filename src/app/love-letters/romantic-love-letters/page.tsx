@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/romantic-love-letters",
+      "https://www.myloveverse.com/love-letters/romantic-love-letters",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read romantic love letters, heartfelt letter examples, emotional messages, and meaningful templates to express your deepest feelings beautifully.",
 
     url:
-      "https://myloveverse.com/love-letters/romantic-love-letters",
+      "https://www.myloveverse.com/love-letters/romantic-love-letters",
 
     siteName: "LoveVerse",
 

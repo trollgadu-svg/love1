@@ -603,7 +603,7 @@ What to do: Pivot without making it awkward. 'Switching gears — what's somethi
     title: "First Date Questions & Conversation Guide: Psychology, Flow & Tips (2026)",
     description:
       "The definitive guide to first-date conversations. Learn the psychology of connection, a four-step conversation framework, minute-by-minute timeline, 80+ curated questions, how to flirt naturally, and what to do after the date.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/first-date-questions",
+    canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/first-date-questions",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Ultimate guide to first-date conversations with psychology, questions, and flow framework",
     keywords: [

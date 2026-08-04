@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Venice for Couples (2026) | Gondola Rides & Canal Romance",
   description:
     "Discover 25 romantic date ideas in Venice for couples including gondola rides on the Grand Canal, St. Mark's Square sunsets, Bridge of Sighs walks, Venetian rooftop dinners, Murano glass-making workshops, Burano colourful island dates, Rialto Market food tours, and budget-friendly Venice experiences. Curated by LoveVerse.",
@@ -41,12 +41,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/venice",
+    canonical: "https://www.myloveverse.com/date-ideas/venice",
   },
 
   robots: {
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Venice for Couples (2026) | Gondola Rides & Canal Romance",
     description:
       "Discover 25 romantic date ideas in Venice for couples including gondola rides on the Grand Canal, St. Mark's Square sunsets, Bridge of Sighs walks, Venetian rooftop dinners, Murano glass-making workshops, Burano colourful island dates, Rialto Market food tours, and budget-friendly Venice experiences.",
-    url: "https://myloveverse.com/date-ideas/venice",
+    url: "https://www.myloveverse.com/date-ideas/venice",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

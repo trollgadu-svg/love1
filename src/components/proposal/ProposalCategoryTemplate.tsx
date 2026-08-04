@@ -46,7 +46,7 @@ function CollectionPageJsonLd({ category }: { category: ProposalCategoryConfig }
             itemListElement: filtered.map((item, index) => ({
               "@type": "ListItem",
               position: index + 1,
-              url: `https://myloveverse.com/proposal-ideas/${item.slug}`,
+              url: `https://www.myloveverse.com/proposal-ideas/${item.slug}`,
             })),
           },
         }),
@@ -318,8 +318,8 @@ export default function ProposalCategoryTemplate({ category }: ProposalCategoryT
       {/* JSON-LD Structured Data */}
       <BreadcrumbJsonLd
         items={[
-          { name: "Home", href: "https://myloveverse.com" },
-          { name: "Proposal Ideas", href: "https://myloveverse.com/proposal-ideas" },
+          { name: "Home", href: "https://www.myloveverse.com" },
+          { name: "Proposal Ideas", href: "https://www.myloveverse.com/proposal-ideas" },
           { name: category.heading, href: category.metadata.canonical },
         ]}
       />

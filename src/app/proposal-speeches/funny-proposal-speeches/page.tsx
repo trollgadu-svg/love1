@@ -5,7 +5,7 @@ import {
   totalFunnySpeeches,
 } from "@/data/proposal-speeches/funnyProposalSpeeches";
 
-const SITE_URL = "https://myloveverse.com";
+const SITE_URL = "https://www.myloveverse.com";
 const PAGE_URL = `${SITE_URL}/proposal-speeches/funny-proposal-speeches`;
 
 const faqItems = [

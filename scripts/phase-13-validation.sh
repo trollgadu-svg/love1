@@ -27,7 +27,7 @@ echo ""
 
 # Check honeymoon route canonical URLs
 echo "2. Checking honeymoon route canonical URLs..."
-if grep -q "https://myloveverse.com/travel/honeymoon-destinations/" src/app/travel/honeymoon-destinations/\[slug\]/page.tsx; then
+if grep -q "https://www.myloveverse.com/travel/honeymoon-destinations/" src/app/travel/honeymoon-destinations/\[slug\]/page.tsx; then
   echo "   ✓ Honeymoon canonical URLs - Using /travel/honeymoon-destinations/"
 else
   echo "   ✗ Honeymoon canonical URLs - May still use /honeymoon/"

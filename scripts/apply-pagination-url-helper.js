@@ -3,7 +3,7 @@ const path = require('path');
 
 const root = process.cwd();
 const folders = [path.join(root, 'src/app/messages'), path.join(root, 'src/app/quotes')];
-const oldLine = 'const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + currentPage;';
+const oldLine = 'const pageUrl = currentPage === 1 ? "https://www.myloveverse.com" + basePath : "https://www.myloveverse.com" + basePath + "/" + currentPage;';
 const importLine = 'import { buildPaginationCanonicalUrl } from "@/lib/seo-utils";';
 
 function walk(dir, files = []) {

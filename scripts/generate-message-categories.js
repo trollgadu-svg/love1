@@ -414,7 +414,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const currentPage = Number(page);
   const start = (currentPage - 1) * PAGE_SIZE;
   const preview = ${varName}.slice(start, start + 3).join(" • ");
-  const pageUrl = "https://myloveverse.com/messages/${slug}/" + page;
+  const pageUrl = "https://www.myloveverse.com/messages/${slug}/" + page;
   const title = pageTitles[currentPage] ?? "${cat.title} - Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Discover ${cat.title.toLowerCase()}. Page " + currentPage + " of our collection.";
   return {
@@ -422,8 +422,8 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     keywords: [${cat.keywords.split(', ').map(k => '"' + k + '"').join(', ')}],
     alternates: { canonical: pageUrl },
     robots: { index: currentPage === 1, follow: true },
-    openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/${slug}-og.jpg", width: 1200, height: 630, alt: "${cat.title}" }], locale: "en_US", type: "article" },
-    twitter: { card: "summary_large_image", title, description, images: ["https://myloveverse.com/images/${slug}-og.jpg"] },
+    openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://www.myloveverse.com/images/${slug}-og.jpg", width: 1200, height: 630, alt: "${cat.title}" }], locale: "en_US", type: "article" },
+    twitter: { card: "summary_large_image", title, description, images: ["https://www.myloveverse.com/images/${slug}-og.jpg"] },
   };
 }
 
@@ -440,8 +440,8 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const faqItems = ${JSON.stringify(faqItems)};
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "${cat.title}", description: "${cat.metaDesc}", url: "https://myloveverse.com/messages/${slug}/" + page, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "${cat.title}", item: "https://myloveverse.com/messages/${slug}/" + page } ] }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "${cat.title}", description: "${cat.metaDesc}", url: "https://www.myloveverse.com/messages/${slug}/" + page, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://www.myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "${cat.title}", item: "https://www.myloveverse.com/messages/${slug}/" + page } ] }) }} />
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <MessageCollectionPage title="${cat.title}" description="${cat.metaDesc}" tag="${cat.tag}" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="${routeBase}" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} />
       </div>
@@ -467,7 +467,7 @@ for (const cat of CATEGORIES) {
   const unique = [...new Set(messages)].slice(0, 500);
 
   fs.writeFileSync(path.join(dir, slug + 'Messages.ts'), 'export const ' + slug.replace(/-/g, '_') + ' = ' + JSON.stringify(unique, null, 2) + ';\n');
-  fs.writeFileSync(path.join(dir, 'page.tsx'), 'import { Metadata } from "next";\nimport { redirect } from "next/navigation";\nexport const metadata: Metadata = { title: "' + cat.metaTitle + '", description: "' + cat.metaDesc + '", keywords: [' + cat.keywords.split(', ').map(k => '"' + k + '"').join(', ') + '], alternates: { canonical: "https://myloveverse.com/messages/' + slug + '" }, openGraph: { title: "' + cat.metaTitle + '", description: "' + cat.metaDesc + '", url: "https://myloveverse.com/messages/' + slug + '", siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/' + slug + '-og.jpg", width: 1200, height: 630, alt: "' + cat.metaTitle + '" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "' + cat.metaTitle + '", description: "' + cat.metaDesc + '", images: ["https://myloveverse.com/images/' + slug + '-og.jpg"] } };\nexport default function Page() { redirect("/messages/' + slug + '/1"); }\n');
+  fs.writeFileSync(path.join(dir, 'page.tsx'), 'import { Metadata } from "next";\nimport { redirect } from "next/navigation";\nexport const metadata: Metadata = { title: "' + cat.metaTitle + '", description: "' + cat.metaDesc + '", keywords: [' + cat.keywords.split(', ').map(k => '"' + k + '"').join(', ') + '], alternates: { canonical: "https://www.myloveverse.com/messages/' + slug + '" }, openGraph: { title: "' + cat.metaTitle + '", description: "' + cat.metaDesc + '", url: "https://www.myloveverse.com/messages/' + slug + '", siteName: "LoveVerse", images: [{ url: "https://www.myloveverse.com/images/' + slug + '-og.jpg", width: 1200, height: 630, alt: "' + cat.metaTitle + '" }], locale: "en_US", type: "website" }, twitter: { card: "summary_large_image", title: "' + cat.metaTitle + '", description: "' + cat.metaDesc + '", images: ["https://www.myloveverse.com/images/' + slug + '-og.jpg"] } };\nexport default function Page() { redirect("/messages/' + slug + '/1"); }\n');
   fs.writeFileSync(path.join(pageDir, 'page.tsx'), generatePageFile(slug, cat, unique));
 
   count++;

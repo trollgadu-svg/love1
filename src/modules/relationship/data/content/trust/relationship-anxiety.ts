@@ -287,7 +287,7 @@ const article: Article = {
   seo: {
     title: "Relationship Anxiety: 35 Signs, Root Causes & How to Overcome It (2026 Complete Guide)",
     description: "Complete guide to understanding and overcoming relationship anxiety. Learn 35 signs, root causes including attachment styles, the anxiety cycle, and evidence-based strategies like CBT, mindfulness, and therapy. Expert-backed solutions for lasting relief.",
-    canonical: "https://myloveverse.com/relationship-advice/trust/relationship-anxiety",
+    canonical: "https://www.myloveverse.com/relationship-advice/trust/relationship-anxiety",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Relationship anxiety comprehensive guide — 35 signs, causes, and evidence-based solutions",
     keywords: [

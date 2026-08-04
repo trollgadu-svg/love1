@@ -401,8 +401,8 @@ export default function RedFlagTestPage() {
   const shareResult = useCallback(async () => {
     if (!results) return;
     const riskInfo = RISK_LABELS[results.riskLevel];
-    const text = `❤️ LOVEVERSE ❤️\n\nToxic Relationship Test\nScore: ${results.percentage}%\nStatus: ${riskInfo.label}\n\nAssess your relationship at myloveverse.com/love-tools/red-flag-test`;
-    try { await navigator.share({ title: "LoveVerse Toxic Relationship Test", text, url: "https://myloveverse.com/love-tools/red-flag-test" }); }
+    const text = `❤️ LOVEVERSE ❤️\n\nToxic Relationship Test\nScore: ${results.percentage}%\nStatus: ${riskInfo.label}\n\nAssess your relationship at www.myloveverse.com/love-tools/red-flag-test`;
+    try { await navigator.share({ title: "LoveVerse Toxic Relationship Test", text, url: "https://www.myloveverse.com/love-tools/red-flag-test" }); }
     catch { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 2000); }
   }, [results]);
 
@@ -423,9 +423,9 @@ export default function RedFlagTestPage() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Toxic Relationship Test", description: "Take the LoveVerse Toxic Relationship Test to identify unhealthy relationship patterns, control issues, trust concerns, emotional abuse, gaslighting, and potential warning signs across 7 key categories.", url: "https://myloveverse.com/love-tools/red-flag-test", applicationCategory: "HealthApplication", operatingSystem: "All", browserRequirements: "Requires JavaScript" }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Toxic Relationship Test", description: "Take the LoveVerse Toxic Relationship Test to identify unhealthy relationship patterns, control issues, trust concerns, emotional abuse, gaslighting, and potential warning signs across 7 key categories.", url: "https://www.myloveverse.com/love-tools/red-flag-test", applicationCategory: "HealthApplication", operatingSystem: "All", browserRequirements: "Requires JavaScript" }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ_DATA.map(faq => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Toxic Relationship Test – Am I in a Toxic Relationship?", description: "Take this clinically-informed toxic relationship test to identify warning signs, emotional abuse patterns, gaslighting, and control issues across 7 key relationship categories.", url: "https://myloveverse.com/love-tools/red-flag-test", about: { "@type": "Thing", name: "Toxic Relationship Assessment" }, audience: { "@type": "Audience", audienceType: "Individuals in relationships" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Toxic Relationship Test – Am I in a Toxic Relationship?", description: "Take this clinically-informed toxic relationship test to identify warning signs, emotional abuse patterns, gaslighting, and control issues across 7 key relationship categories.", url: "https://www.myloveverse.com/love-tools/red-flag-test", about: { "@type": "Thing", name: "Toxic Relationship Assessment" }, audience: { "@type": "Audience", audienceType: "Individuals in relationships" } }) }} />
       <main className="relative overflow-hidden min-h-screen text-white bg-[radial-gradient(circle_at_top,#0a1628_0%,#111827_35%,#020617_100%)]">
         <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
           <FloatingElement icon={<Star className="w-3 h-3 sm:w-4 sm:h-4 text-white/10 fill-white/10" />} className="top-[5%] left-[3%] animate-float-slow" />
@@ -619,7 +619,7 @@ export default function RedFlagTestPage() {
                     <p className="text-white/40 text-[10px] sm:text-xs font-medium tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-2 sm:mb-3">Toxic Relationship Test</p>
                     <p className="text-[32px] sm:text-[64px] leading-none font-black bg-gradient-to-r from-rose-200 via-pink-300 to-amber-200 bg-clip-text text-transparent mb-2 sm:mb-4">{results.percentage}%</p>
                     <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-400 font-bold text-[11px] sm:text-sm mb-2 sm:mb-4">{riskInfo?.label}</div>
-                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">myloveverse.com</p>
+                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">www.myloveverse.com</p>
                   </GlassCard>
                 </div>
               ) : showIntro ? (

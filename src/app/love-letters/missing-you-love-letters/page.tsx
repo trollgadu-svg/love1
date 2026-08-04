@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/missing-you-love-letters",
+      "https://www.myloveverse.com/love-letters/missing-you-love-letters",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read heartfelt missing you love letters, emotional miss you messages, and meaningful letter templates to express your feelings for someone special.",
 
     url:
-      "https://myloveverse.com/love-letters/missing-you-love-letters",
+      "https://www.myloveverse.com/love-letters/missing-you-love-letters",
 
     siteName: "LoveVerse",
 

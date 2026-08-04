@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Free Soulmate Initial Predictor | Future Partner Initial Quiz | LoveVerse",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/soulmate-initial-predictor",
+      "https://www.myloveverse.com/love-tools/soulmate-initial-predictor",
   },
 
   robots: {
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
       "Discover your future partner's predicted first initial with our fun Soulmate Initial Predictor. Get instant personality insights, romantic archetypes, and compatibility guidance.",
 
     url:
-      "https://myloveverse.com/love-tools/soulmate-initial-predictor",
+      "https://www.myloveverse.com/love-tools/soulmate-initial-predictor",
 
     siteName: "LoveVerse",
 

@@ -816,7 +816,7 @@ const article: Article = {
   seo: {
     title: "How to Talk to Your Crush: The Complete Guide to Confident Conversation",
     description: "Complete guide to talking to your crush. Learn conversation starters, texting strategies, how to build attraction, read signs they like you, and ask them out confidently.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/how-to-talk-to-your-crush",
+    canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/how-to-talk-to-your-crush",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to talk to your crush guide",
     keywords: ["how to talk to your crush", "conversation tips with crush", "what to say to your crush", "how to text your crush", "how to flirt with your crush", "how to make your crush like you", "asking your crush out", "crush conversation starters", "how to start a conversation with your crush", "signs your crush likes you", "dating confidence", "conversation anxiety"],

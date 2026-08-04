@@ -97,7 +97,7 @@ export async function generateMetadata({
       siteName: "LoveVerse",
       images: [
         {
-          url: "https://myloveverse.com/images/short-love-og.jpg",
+          url: "https://www.myloveverse.com/images/short-love-og.jpg",
           width: 1200,
           height: 630,
           alt: "Short Love Quotes by LoveVerse",
@@ -112,7 +112,7 @@ export async function generateMetadata({
       title,
       description,
       images: [
-        "https://myloveverse.com/images/short-love-og.jpg"],
+        "https://www.myloveverse.com/images/short-love-og.jpg"],
     },
   };
 }
@@ -170,7 +170,7 @@ export default async function ShortLoveQuotesPage({
             publisher: {
               "@type": "Organization",
               name: "LoveVerse",
-              url: "https://myloveverse.com",
+              url: "https://www.myloveverse.com",
             },
           }),
         }}
@@ -187,13 +187,13 @@ export default async function ShortLoveQuotesPage({
                 "@type": "ListItem",
                 position: 1,
                 name: "Home",
-                item: "https://myloveverse.com",
+                item: "https://www.myloveverse.com",
               },
               {
                 "@type": "ListItem",
                 position: 2,
                 name: "Quotes",
-                item: "https://myloveverse.com/quotes",
+                item: "https://www.myloveverse.com/quotes",
               },
               {
                 "@type": "ListItem",

@@ -5,7 +5,7 @@ import ProposalCategoryTemplate from "@/components/proposal/ProposalCategoryTemp
 const category = proposalCategories.destination;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: category.metadata.title,
   description: category.metadata.description,
   keywords: category.metadata.keywords,

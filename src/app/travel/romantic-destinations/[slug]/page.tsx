@@ -42,7 +42,7 @@ export async function generateMetadata({
     return {};
   }
 
-  const url = `https://myloveverse.com/travel/romantic-destinations/${destination.slug}`;
+  const url = `https://www.myloveverse.com/travel/romantic-destinations/${destination.slug}`;
 
 return {
   title: destination.seoTitle,
@@ -130,7 +130,7 @@ export default async function Page({
   name: destination.title,
   description: destination.seoDescription,
   image: destination.image,
-  url: `https://myloveverse.com/travel/romantic-destinations/${destination.slug}`,
+  url: `https://www.myloveverse.com/travel/romantic-destinations/${destination.slug}`,
   author: {
     "@type": "Organization",
     name: "LoveVerse",
@@ -158,19 +158,19 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://myloveverse.com",
+      item: "https://www.myloveverse.com",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Romantic Destinations",
-      item: "https://myloveverse.com/travel/romantic-destinations",
+      item: "https://www.myloveverse.com/travel/romantic-destinations",
     },
     {
       "@type": "ListItem",
       position: 3,
       name: destination.title,
-      item: `https://myloveverse.com/travel/romantic-destinations/${destination.slug}`,
+      item: `https://www.myloveverse.com/travel/romantic-destinations/${destination.slug}`,
     },
   ],
 };

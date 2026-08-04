@@ -896,7 +896,7 @@ const article: Article = {
     title: "Dating Tips for Introverts: 30 Strategies That Actually Work (2026)",
     description:
       "Research-backed dating tips for introverts who want to date authentically. Learn venue selection, conversation strategies, energy management, and how to find compatible partners.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/dating-tips-for-introverts",
+    canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/dating-tips-for-introverts",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Dating tips for introverts comprehensive guide",
     keywords: [

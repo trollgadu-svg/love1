@@ -330,7 +330,7 @@ const article: Article = {
     title: "How to Build Trust in a Relationship: 20 Essential Habits (2026)",
     description:
       "Learn how to build trust in a relationship with 20 proven habits. Discover why trust matters, how it is built, and how to rebuild after it is broken. Expert-backed guide with practical exercises.",
-    canonical: "https://myloveverse.com/relationship-advice/trust/how-to-build-trust",
+    canonical: "https://www.myloveverse.com/relationship-advice/trust/how-to-build-trust",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to build trust in a relationship - 20 essential habits",
     keywords: [

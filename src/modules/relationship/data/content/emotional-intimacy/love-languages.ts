@@ -369,7 +369,7 @@ const article: Article = {
     title: "Love Languages Explained: Complete Guide to the 5 Love Languages (2026)",
     description:
       "Discover the definitive guide to the 5 love languages — Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, and Physical Touch. Learn how to discover your love language, spot mismatches, navigate conflict, and build a stronger relationship.",
-    canonical: "https://myloveverse.com/relationship-advice/emotional-intimacy/love-languages",
+    canonical: "https://www.myloveverse.com/relationship-advice/emotional-intimacy/love-languages",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Love languages explained — complete guide to the 5 love languages",
     keywords: [

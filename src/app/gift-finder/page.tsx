@@ -66,10 +66,10 @@ export const metadata: Metadata = {
     title: 'Gift Finder: Find the Perfect Romantic Gift | LoveVerse',
     description:
       'Find personalized romantic gift ideas by budget, relationship, personality, and occasion. Discover the perfect gifts for girlfriends, boyfriends, wives, husbands, and couples in India and the USA.',
-    url: 'https://myloveverse.com/gift-finder',
+    url: 'https://www.myloveverse.com/gift-finder',
     siteName: 'LoveVerse',
     type: 'website',
-    images: [{ url: 'https://myloveverse.com/og-gift-finder.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.myloveverse.com/og-gift-finder.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
       'Find personalized romantic gift ideas by budget, relationship, personality, and occasion.',
   },
   alternates: {
-    canonical: 'https://myloveverse.com/gift-finder',
+    canonical: 'https://www.myloveverse.com/gift-finder',
   },
 };
 
@@ -91,16 +91,16 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'WebPage',
-      '@id': 'https://myloveverse.com/gift-finder',
-      url: 'https://myloveverse.com/gift-finder',
+      '@id': 'https://www.myloveverse.com/gift-finder',
+      url: 'https://www.myloveverse.com/gift-finder',
       name: 'Gift Finder: Find the Perfect Romantic Gift for Every Occasion | LoveVerse',
       description:
         'Find personalized romantic gift ideas by budget, relationship, personality, and occasion. Discover the perfect gifts for girlfriends, boyfriends, wives, husbands, and couples in India and the USA.',
-      isPartOf: { '@type': 'WebSite', name: 'LoveVerse', url: 'https://myloveverse.com' },
+      isPartOf: { '@type': 'WebSite', name: 'LoveVerse', url: 'https://www.myloveverse.com' },
       breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
-        { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
-        { '@type': 'ListItem', position: 3, name: 'Gift Finder', item: 'https://myloveverse.com/gift-finder' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' },
+        { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
+        { '@type': 'ListItem', position: 3, name: 'Gift Finder', item: 'https://www.myloveverse.com/gift-finder' },
       ]},
     },
     {
@@ -120,7 +120,7 @@ const jsonLd = {
         '@type': 'ListItem',
         position: i + 1,
         name: gift.name,
-        url: `https://myloveverse.com${gift.href}`,
+        url: `https://www.myloveverse.com${gift.href}`,
       })),
     },
     {
@@ -138,17 +138,17 @@ const jsonLd = {
     {
       '@type': 'Organization',
       name: 'LoveVerse',
-      url: 'https://myloveverse.com',
-      logo: 'https://myloveverse.com/logo.png',
+      url: 'https://www.myloveverse.com',
+      logo: 'https://www.myloveverse.com/logo.png',
       description: 'Expert-curated romantic gift recommendations',
     },
     {
       '@type': 'WebSite',
       name: 'LoveVerse',
-      url: 'https://myloveverse.com',
+      url: 'https://www.myloveverse.com',
       potentialAction: {
         '@type': 'SearchAction',
-        target: 'https://myloveverse.com/search?q={search_term_string}',
+        target: 'https://www.myloveverse.com/search?q={search_term_string}',
         'query-input': 'required name=search_term_string',
       },
     },

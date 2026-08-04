@@ -290,7 +290,7 @@ const article: Article = {
     title: "How to Build Trust in a Relationship: Complete Guide (2026)",
     description:
       "Learn to build, maintain, and rebuild trust in your relationship. Expert guidance on consistency, honesty, emotional safety, and healing after betrayal. Complete guide from LoveVerse relationship coaches.",
-    canonical: "https://myloveverse.com/relationship-advice/trust/how-to-build-trust-in-a-relationship",
+    canonical: "https://www.myloveverse.com/relationship-advice/trust/how-to-build-trust-in-a-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to build trust in a relationship complete guide",
     keywords: [

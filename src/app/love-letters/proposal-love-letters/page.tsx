@@ -4,7 +4,7 @@ import { getSEOTitle } from '@/lib/seo-utils';
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
 
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/proposal-love-letters",
+      "https://www.myloveverse.com/love-letters/proposal-love-letters",
   },
 
   robots: {
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
       "Discover romantic proposal love letters, proposal messages, heartfelt examples, and emotional templates to help you express your feelings beautifully.",
 
     url:
-      "https://myloveverse.com/love-letters/proposal-love-letters",
+      "https://www.myloveverse.com/love-letters/proposal-love-letters",
 
     siteName: "LoveVerse",
 

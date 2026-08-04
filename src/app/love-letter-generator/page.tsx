@@ -605,8 +605,8 @@ export default function LoveLetterGenerator() {
           "@context": "https://schema.org",
           "@graph": [
             { "@type": "BreadcrumbList", "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://myloveverse.com/" },
-              { "@type": "ListItem", "position": 2, "name": "Love Letter Generator", "item": "https://myloveverse.com/love-letter-generator" }
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.myloveverse.com/" },
+              { "@type": "ListItem", "position": 2, "name": "Love Letter Generator", "item": "https://www.myloveverse.com/love-letter-generator" }
             ]},
             { "@type": "WebApplication", "name": "LoveVerse Love Letter Generator", "operatingSystem": "Web", "applicationCategory": "LifestyleApplication", "description": "Generate beautiful love letters for your girlfriend, boyfriend, wife, husband, soulmate, crush or long-distance partner." },
             { "@type": "HowTo", "name": "How to Write a Love Letter with AI", "description": "Create a personalized love letter in minutes using our AI generator.", "step": [

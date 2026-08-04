@@ -6,13 +6,13 @@ export const metadata: Metadata = {
     "Learn about anxious attachment style: causes, signs, triggers, and how to build secure relationships. Complete guide with coping strategies and communication tips for anxious partners.",
 
   alternates: {
-    canonical: "https://myloveverse.com/attachment-style/anxious",
+    canonical: "https://www.myloveverse.com/attachment-style/anxious",
   },
 
   openGraph: {
     title: "Anxious Attachment Style Guide | LoveVerse",
     description: "Complete guide to anxious attachment style — understand the causes, recognize the signs, and learn how to build healthier, more secure relationships.",
-    url: "https://myloveverse.com/attachment-style/anxious",
+    url: "https://www.myloveverse.com/attachment-style/anxious",
     type: "website",
     siteName: "LoveVerse",
     images: [

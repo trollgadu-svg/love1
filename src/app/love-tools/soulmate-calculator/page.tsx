@@ -374,12 +374,12 @@ export default function SoulmateCalculatorPage() {
 
   const shareResult = async () => {
     if (!result) return;
-    const text = `💎 LOVEVERSE 💎\n\nSoulmate Match\n${result.name1} ❤️ ${result.name2}\n${result.percentage}%\n${result.matchLevel.label}\n\nmyloveverse.com`;
+    const text = `💎 LOVEVERSE 💎\n\nSoulmate Match\n${result.name1} ❤️ ${result.name2}\n${result.percentage}%\n${result.matchLevel.label}\n\nwww.myloveverse.com`;
     try {
       await navigator.share({
         title: "LoveVerse Soulmate Calculator",
         text,
-        url: "https://myloveverse.com",
+        url: "https://www.myloveverse.com",
       });
     } catch {
       await navigator.clipboard.writeText(text);
@@ -400,7 +400,7 @@ export default function SoulmateCalculatorPage() {
             operatingSystem: "Web",
             description:
               "Calculate soulmate compatibility, emotional connection, and relationship potential online.",
-            url: "https://myloveverse.com/love-tools/soulmate-calculator",
+            url: "https://www.myloveverse.com/love-tools/soulmate-calculator",
           }),
         }}
       />
@@ -411,9 +411,9 @@ export default function SoulmateCalculatorPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "Soulmate Calculator", item: "https://myloveverse.com/love-tools/soulmate-calculator" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "Soulmate Calculator", item: "https://www.myloveverse.com/love-tools/soulmate-calculator" },
             ],
           }),
         }}
@@ -931,7 +931,7 @@ export default function SoulmateCalculatorPage() {
                     </p>
 
                     <p className="text-white/25 text-xs font-mono tracking-[0.2em] uppercase">
-                      myloveverse.com
+                      www.myloveverse.com
                     </p>
                   </div>
                 </GlassCard>

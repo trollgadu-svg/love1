@@ -199,7 +199,7 @@ export default async function InstagramCaptionsPage({
             publisher: {
               "@type": "Organization",
               name: "LoveVerse",
-              url: "https://myloveverse.com",
+              url: "https://www.myloveverse.com",
             },
           }),
         }}
@@ -216,13 +216,13 @@ export default async function InstagramCaptionsPage({
                 "@type": "ListItem",
                 position: 1,
                 name: "Home",
-                item: "https://myloveverse.com",
+                item: "https://www.myloveverse.com",
               },
               {
                 "@type": "ListItem",
                 position: 2,
                 name: "Quotes",
-                item: "https://myloveverse.com/quotes",
+                item: "https://www.myloveverse.com/quotes",
               },
               {
                 "@type": "ListItem",

@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Maldives for Couples (2026) | Overwater Bungalows & Paradise",
   description:
     "Discover 25 romantic date ideas in Maldives for couples including overwater bungalow stays, private island dinners, sunset dolphin cruises, snorkeling in crystal-clear lagoons, underwater restaurants, spa treatments over the ocean, sandbank picnics, and budget-friendly Maldives experiences. Curated by LoveVerse.",
@@ -41,12 +41,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/maldives",
+    canonical: "https://www.myloveverse.com/date-ideas/maldives",
   },
 
   robots: {
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Maldives for Couples (2026) | Overwater Bungalows & Paradise",
     description:
       "Discover 25 romantic date ideas in Maldives for couples including overwater bungalow stays, private island dinners, sunset dolphin cruises, snorkeling in crystal-clear lagoons, underwater restaurants, spa treatments over the ocean, sandbank picnics, and budget-friendly Maldives experiences.",
-    url: "https://myloveverse.com/date-ideas/maldives",
+    url: "https://www.myloveverse.com/date-ideas/maldives",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

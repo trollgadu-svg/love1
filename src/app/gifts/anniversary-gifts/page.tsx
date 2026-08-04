@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Anniversary Gifts That Tell Your Story | LoveVerse',
     description: 'For the milestones that matter — curated gifts that honour your journey together. Discover luxury, personalized, and experience gifts for every anniversary.',
-    url: 'https://myloveverse.com/gifts/anniversary-gifts',
+    url: 'https://www.myloveverse.com/gifts/anniversary-gifts',
     siteName: 'LoveVerse',
     images: [
       {
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1781977768/vitaly-gariev-RF92O0I3yUg-unsplash_lgkxpw.jpg'],
   },
   alternates: {
-    canonical: 'https://myloveverse.com/gifts/anniversary-gifts',
+    canonical: 'https://www.myloveverse.com/gifts/anniversary-gifts',
   },
 };
 
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 const BUILD_DATE = "July 20, 2026";
 const PUBLISHED_DATE = "2026-01-15";
 const MODIFIED_DATE = "2026-07-20";
-const BASE_URL = 'https://myloveverse.com';
+const BASE_URL = 'https://www.myloveverse.com';
 
 // ── Combined structured data (single @graph block) ────────────────
 function getStructuredData() {
@@ -103,7 +103,7 @@ function getStructuredData() {
         publisher: {
           '@type': 'Organization',
           name: 'LoveVerse',
-          logo: { '@type': 'ImageObject', url: 'https://myloveverse.com/logo.png' },
+          logo: { '@type': 'ImageObject', url: 'https://www.myloveverse.com/logo.png' },
         },
         datePublished: PUBLISHED_DATE,
         dateModified: MODIFIED_DATE,
@@ -145,7 +145,7 @@ function getStructuredData() {
         '@id': `${BASE_URL}/#organization`,
         name: 'LoveVerse',
         url: BASE_URL,
-        logo: 'https://myloveverse.com/logo.png',
+        logo: 'https://www.myloveverse.com/logo.png',
         description: 'Where Love Stories Begin — Romantic gifts, date ideas, love tools, and relationship inspiration.',
         sameAs: [
           'https://instagram.com/myloveverseofficial',

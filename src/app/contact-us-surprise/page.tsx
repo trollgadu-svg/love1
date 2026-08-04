@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     openGraph: {
       title: "Contact Us | LoveVerse – Get In Touch & Support | LoveVerse",
       description: "Send your romantic wishes, birthday messages, anniversary stories, or proposal ideas to LoveVerse and we",
-      url: "https://myloveverse.com/contact-us-surprise",
+      url: "https://www.myloveverse.com/contact-us-surprise",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
       ],
     },
   alternates: {
-    canonical: "https://myloveverse.com/contact-us-surprise",
+    canonical: "https://www.myloveverse.com/contact-us-surprise",
   },
 
     twitter: {

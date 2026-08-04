@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Love Calculator | Free Love Percentage Calculator by Name | LoveVerse",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   category: "Relationship Tools",
 
   alternates: {
-    canonical: "https://myloveverse.com/love-games/love-calculator",
+    canonical: "https://www.myloveverse.com/love-games/love-calculator",
   },
 
   robots: {
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     title: "Love Calculator by Name | Free Love Percentage & Compatibility Test | LoveVerse",
     description:
       "Calculate love percentage for any two names. Discover your compatibility score, romantic chemistry, soulmate match, and love meter reading — all free, no signup, privacy first.",
-    url: "https://myloveverse.com/love-games/love-calculator",
+    url: "https://www.myloveverse.com/love-games/love-calculator",
     siteName: "LoveVerse",
     locale: "en_US",
     type: "website",

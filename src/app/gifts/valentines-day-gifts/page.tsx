@@ -718,17 +718,17 @@ const schema = {
   '@graph': [
     {
       '@type': 'WebPage',
-      '@id': 'https://myloveverse.com/gifts/valentines-day-gifts',
-      url: 'https://myloveverse.com/gifts/valentines-day-gifts',
+      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts',
+      url: 'https://www.myloveverse.com/gifts/valentines-day-gifts',
       name: "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas | LoveVerse",
       description:
         'Discover 101 curated Valentine\'s Day gifts for every relationship. Expert-recommended romantic, luxury, personalized & experience-based ideas.',
-      isPartOf: { '@id': 'https://myloveverse.com/#website' },
-      about: { '@id': 'https://myloveverse.com/#organization' },
+      isPartOf: { '@id': 'https://www.myloveverse.com/#website' },
+      about: { '@id': 'https://www.myloveverse.com/#organization' },
       datePublished: '2026-01-01',
       dateModified: '2026-07-21',
-      breadcrumb: { '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#breadcrumb' },
-      primaryImageOfPage: { '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#hero-image' },
+      breadcrumb: { '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#breadcrumb' },
+      primaryImageOfPage: { '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#hero-image' },
       inLanguage: 'en-US',
       speakable: {
         '@type': 'SpeakableSpecification',
@@ -737,18 +737,18 @@ const schema = {
     },
     {
       '@type': 'ImageObject',
-      '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#hero-image',
-      url: 'https://myloveverse.com/og/gifts.jpg',
+      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#hero-image',
+      url: 'https://www.myloveverse.com/og/gifts.jpg',
       width: 1200,
       height: 630,
       caption: "Valentine's Day Gifts - LoveVerse",
     },
     {
       '@type': 'Organization',
-      '@id': 'https://myloveverse.com/#organization',
+      '@id': 'https://www.myloveverse.com/#organization',
       name: 'LoveVerse',
-      url: 'https://myloveverse.com',
-      logo: 'https://myloveverse.com/LoveVerse.png',
+      url: 'https://www.myloveverse.com',
+      logo: 'https://www.myloveverse.com/LoveVerse.png',
       description: 'Premium romantic gift ideas, love stories, and relationship inspiration.',
       sameAs: [
         'https://facebook.com/loveverse',
@@ -758,31 +758,31 @@ const schema = {
     },
     {
       '@type': 'BreadcrumbList',
-      '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#breadcrumb',
+      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#breadcrumb',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
-        { '@type': 'ListItem', position: 3, name: "Valentine's Day Gifts", item: 'https://myloveverse.com/gifts/valentines-day-gifts' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
+        { '@type': 'ListItem', position: 3, name: "Valentine's Day Gifts", item: 'https://www.myloveverse.com/gifts/valentines-day-gifts' },
       ],
     },
     {
       '@type': 'Article',
-      '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#article',
+      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#article',
       headline: "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas | LoveVerse",
       description:
         'Discover 101 curated Valentine\'s Day gifts for every relationship. Expert-recommended romantic, luxury, personalized & experience-based ideas.',
       name: "101 Best Valentine's Day Gifts (2026)",
       author: [{ '@type': 'Organization', name: 'LoveVerse Editorial Team' }],
       publisher: { '@type': 'Organization', name: 'LoveVerse' },
-      url: 'https://myloveverse.com/gifts/valentines-day-gifts',
-      mainEntityOfPage: 'https://myloveverse.com/gifts/valentines-day-gifts',
-      image: { '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#hero-image' },
+      url: 'https://www.myloveverse.com/gifts/valentines-day-gifts',
+      mainEntityOfPage: 'https://www.myloveverse.com/gifts/valentines-day-gifts',
+      image: { '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#hero-image' },
       datePublished: '2026-01-01',
       dateModified: '2026-07-21',
     },
     {
       '@type': 'FAQPage',
-      '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#faq',
+      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#faq',
       mainEntity: faqItems.map((item) => ({
         '@type': 'Question',
         name: item.question,
@@ -791,7 +791,7 @@ const schema = {
     },
     {
       '@type': 'HowTo',
-      '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#howto',
+      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#howto',
       name: 'How to Choose the Perfect Valentine\'s Day Gift',
       description: 'A step-by-step guide to selecting a Valentine\'s Day gift that feels personal and meaningful.',
       step: [
@@ -804,19 +804,19 @@ const schema = {
     },
     {
       '@type': 'ItemList',
-      '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#gift-list',
+      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#gift-list',
       itemListElement: bestGifts.map((item, index) => ({
         '@type': 'ListItem',
         position: index + 1,
         name: item.name,
         description: item.description,
-        url: `https://myloveverse.com/gifts/valentines-day-gifts#best-gifts`,
+        url: `https://www.myloveverse.com/gifts/valentines-day-gifts#best-gifts`,
       })),
       numberOfItems: bestGifts.length,
     },
     {
       '@type': 'Review',
-      '@id': 'https://myloveverse.com/gifts/valentines-day-gifts/#review',
+      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#review',
       itemReviewed: {
         '@type': 'CreativeWork',
         name: "LoveVerse Valentine's Day Gift Guide 2026",

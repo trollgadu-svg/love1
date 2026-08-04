@@ -380,7 +380,7 @@ const article: Article = {
     title: "How to Know If You're in Love: 25 Real Signs It's Love (2026)",
     description:
       "Wondering 'Am I in love?' Discover 25 signs you are truly in love, plus how to distinguish love from attraction, infatuation, and lust. Expert-backed guide with self-assessment checklist.",
-    canonical: "https://myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-you-are-in-love",
+    canonical: "https://www.myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-you-are-in-love",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to know if you are in love - 25 real signs",
     keywords: [

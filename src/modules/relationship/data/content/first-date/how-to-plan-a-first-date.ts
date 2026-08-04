@@ -343,7 +343,7 @@ const article: Article = {
     title: "How to Plan a First Date: Complete Guide to a Great First Impression (2026)",
     description:
       "Plan a first date that builds real connection. Expert advice on venue selection, conversation, safety tips, budget, timing, and a decision tree for the second date.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/how-to-plan-a-first-date",
+    canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/how-to-plan-a-first-date",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to plan a first date complete guide",
     keywords: [

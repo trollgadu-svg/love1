@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
       description,
       url: pageUrl,
       siteName: "LoveVerse",
-      images: [{ url: "https://myloveverse.com/images/missing-you-og.jpg", width: 1200, height: 630, alt: "Missing You Quotes by LoveVerse" }],
+      images: [{ url: "https://www.myloveverse.com/images/missing-you-og.jpg", width: 1200, height: 630, alt: "Missing You Quotes by LoveVerse" }],
       locale: "en_US",
       type: "article",
     },
@@ -56,7 +56,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
       card: "summary_large_image",
       title,
       description,
-      images: ["https://myloveverse.com/images/missing-you-og.jpg"],
+      images: ["https://www.myloveverse.com/images/missing-you-og.jpg"],
     },
   };
 }
@@ -84,7 +84,7 @@ export default async function MissingYouQuotesPage({ params }: { params: Promise
           name: "Missing You Quotes",
           description: "Discover heartfelt missing you quotes, emotional long-distance love messages, I miss you captions for soulmates, and touching sayings that express the pain of separation from your loved one.",
           url: pageUrl,
-          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
+          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -92,8 +92,8 @@ export default async function MissingYouQuotesPage({ params }: { params: Promise
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://myloveverse.com/quotes" },
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" },
             { "@type": "ListItem", position: 3, name: "Missing You Quotes", item: pageUrl },
           ],
         }),

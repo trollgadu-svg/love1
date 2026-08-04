@@ -319,7 +319,7 @@ const article: Article = {
   seo: {
     title: "Signs Someone Is Losing Interest: 40 Warning Signs & What To Do (2026 Guide)",
     description: "Research-backed guide to recognizing signs someone is losing interest. Learn 40 warning signs including digital patterns, attachment style influences, emotional withdrawal signs, and exactly what to do — including when to fight for the relationship and when to walk away.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/signs-someone-is-losing-interest",
+    canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/signs-someone-is-losing-interest",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Signs someone is losing interest comprehensive guide — 40 warning signs and expert advice",
     keywords: [

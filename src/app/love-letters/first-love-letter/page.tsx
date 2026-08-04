@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "25+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/first-love-letter",
+      "https://www.myloveverse.com/love-letters/first-love-letter",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read heartfelt first love letter examples, romantic confession letters, and ready-to-copy templates to express your feelings with confidence.",
 
     url:
-      "https://myloveverse.com/love-letters/first-love-letter",
+      "https://www.myloveverse.com/love-letters/first-love-letter",
 
     siteName: "LoveVerse",
 

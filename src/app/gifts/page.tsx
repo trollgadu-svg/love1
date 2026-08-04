@@ -19,13 +19,13 @@ export const metadata: Metadata = {
   description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, birthday, Valentine\'s Day, Christmas, apology, long distance, luxury and personalized gifts. Explore premium gift guides and budget-friendly ideas under ₹500, ₹1,000, ₹2,000, ₹5,000, and ₹10,000.',
   keywords: 'romantic gifts, gifts for girlfriend, gifts for boyfriend, luxury romantic gifts, personalized romantic gifts, anniversary gifts, birthday gifts, christmas gifts, apology gifts, long distance gifts, valentines day gifts, wedding gifts, proposal gifts, under 500 gifts, under 1000 gifts, under 2000 gifts, under 5000 gifts, under 10000 gifts, soulmate gifts, experience gifts',
   alternates: {
-    canonical: "https://myloveverse.com/gifts",
+    canonical: "https://www.myloveverse.com/gifts",
   },
 
     openGraph: {
       title: "Gifts For Girlfriend",
       description: "Discover romantic gifts for girlfriend, boyfriend, anniversary, birthday, Valentine\\",
-      url: "https://myloveverse.com/gifts",
+      url: "https://www.myloveverse.com/gifts",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -78,9 +78,9 @@ const faqs = [
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'WebPage', '@id': 'https://myloveverse.com/gifts', url: 'https://myloveverse.com/gifts', name: 'Luxury Romantic Gifts & Gift Ideas | LoveVerse', description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, Valentine\'s Day, luxury and personalized gifts.', inLanguage: 'en-US' },
-    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' }] },
-    { '@type': 'Organization', name: 'LoveVerse', url: 'https://myloveverse.com' },
+    { '@type': 'WebPage', '@id': 'https://www.myloveverse.com/gifts', url: 'https://www.myloveverse.com/gifts', name: 'Luxury Romantic Gifts & Gift Ideas | LoveVerse', description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, Valentine\'s Day, luxury and personalized gifts.', inLanguage: 'en-US' },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' }] },
+    { '@type': 'Organization', name: 'LoveVerse', url: 'https://www.myloveverse.com' },
     { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
   ],
 };

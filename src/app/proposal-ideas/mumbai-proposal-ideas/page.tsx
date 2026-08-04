@@ -20,10 +20,10 @@ import {
 // ── Constants ───────────────────────────────────────────────────────────────
 
 const SLUG = "mumbai-proposal-ideas";
-const CANONICAL_URL = `https://myloveverse.com/proposal-ideas/${SLUG}`;
-const BASE_URL = "https://myloveverse.com";
+const CANONICAL_URL = `https://www.myloveverse.com/proposal-ideas/${SLUG}`;
+const BASE_URL = "https://www.myloveverse.com";
 const SITE_NAME = "LoveVerse";
-const LOGO_URL = "https://myloveverse.com/logo.png";
+const LOGO_URL = "https://www.myloveverse.com/logo.png";
 const HERO_IMAGE =
   "https://res.cloudinary.com/dsxxjksi2/image/upload/v1785004413/resized_pexels-roman-saienko-1867764487-28867944_wu9rib.webp";
 const PUBLISHED_DATE = "2026-07-23";
@@ -33,7 +33,7 @@ const READING_TIME = 22;
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Best Romantic Mumbai Proposal Ideas| Hidden Places",
   description:
     "Discover 25 romantic Mumbai proposal ideas with real locations, planning tips, budgets, and photo-worthy spots for an unforgettable proposal in Mumbai.",
@@ -885,17 +885,17 @@ const jsonLd = {
     {
       "@type": "Organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
-      logo: "https://myloveverse.com/logo.png",
+      url: "https://www.myloveverse.com",
+      logo: "https://www.myloveverse.com/logo.png",
       sameAs: ["https://instagram.com/myloveverseofficial", "https://pinterest.com/myloveverseofficial", "https://facebook.com/myloveverse"],
     },
     {
       "@type": "WebSite",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
       potentialAction: {
         "@type": "SearchAction",
-        target: { "@type": "EntryPoint", urlTemplate: "https://myloveverse.com/search?q={search_term_string}" },
+        target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" },
         "query-input": "required name=search_term_string",
       },
     },
@@ -919,7 +919,7 @@ const jsonLd = {
       name: "25 Best Mumbai Proposal Ideas (2026)",
       description:
         "Discover 25 romantic Mumbai proposal ideas with real locations, planning tips, budgets, and photo-worthy spots.",
-      isPartOf: { "@id": "https://myloveverse.com/#website" },
+      isPartOf: { "@id": "https://www.myloveverse.com/#website" },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
       breadcrumb: { "@id": `${CANONICAL_URL}#breadcrumb` },
@@ -929,8 +929,8 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       "@id": `${CANONICAL_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
         { "@type": "ListItem", position: 3, name: "Mumbai Proposal Ideas", item: CANONICAL_URL },
       ],
     },
@@ -940,8 +940,8 @@ const jsonLd = {
       description:
         "Discover 25 romantic Mumbai proposal ideas with real locations, planning tips, budgets, and photo-worthy spots.",
       image: { "@type": "ImageObject", "@id": `${CANONICAL_URL}#primaryimage` },
-      author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" },
-      publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://myloveverse.com/logo.png" } },
+      author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" },
+      publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/logo.png" } },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
       mainEntityOfPage: { "@type": "WebPage", "@id": CANONICAL_URL },

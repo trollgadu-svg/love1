@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-const SITE_URL = "https://myloveverse.com";
+const SITE_URL = "https://www.myloveverse.com";
 const PAGE_URL = `${SITE_URL}/proposal-speeches`;
 
 const collections = [

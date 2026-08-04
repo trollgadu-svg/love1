@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Romantic Christmas Gifts That Warm The Heart | LoveVerse',
     description: 'Curated romantic Christmas gifts for couples — from cozy experiences and personalized keepsakes to luxury holiday surprises that celebrate your love.',
-    url: 'https://myloveverse.com/gifts/christmas-gifts',
+    url: 'https://www.myloveverse.com/gifts/christmas-gifts',
     siteName: 'LoveVerse',
     images: [{ url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg', width: 1200, height: 630, alt: 'Best Christmas Gifts 2026 - LoveVerse' }],
     locale: 'en_US',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     description: 'Romantic Christmas gifts for couples — holiday keepsakes, experiences, and surprises curated by LoveVerse.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg'],
   },
-  alternates: { canonical: 'https://myloveverse.com/gifts/christmas-gifts' },
+  alternates: { canonical: 'https://www.myloveverse.com/gifts/christmas-gifts' },
 };
 
 const images = {
@@ -82,8 +82,8 @@ export default function ChristmasGiftsPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'WebPage', '@id': 'https://myloveverse.com/gifts/christmas-gifts', url: 'https://myloveverse.com/gifts/christmas-gifts', name: 'Best Christmas Gifts (2026) | LoveVerse', description: 'Romantic Christmas gifts for couples, girlfriend, boyfriend, wife, and husband curated by LoveVerse.', inLanguage: 'en-US' },
-      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' }, { '@type': 'ListItem', position: 3, name: 'Christmas Gifts', item: 'https://myloveverse.com/gifts/christmas-gifts' }] },
+      { '@type': 'WebPage', '@id': 'https://www.myloveverse.com/gifts/christmas-gifts', url: 'https://www.myloveverse.com/gifts/christmas-gifts', name: 'Best Christmas Gifts (2026) | LoveVerse', description: 'Romantic Christmas gifts for couples, girlfriend, boyfriend, wife, and husband curated by LoveVerse.', inLanguage: 'en-US' },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' }, { '@type': 'ListItem', position: 3, name: 'Christmas Gifts', item: 'https://www.myloveverse.com/gifts/christmas-gifts' }] },
       { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
       {
         '@type': 'ItemList',

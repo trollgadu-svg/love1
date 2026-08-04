@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Love Percentage Calculator | Free Love Calculator | LoveVerse",
   description:
     "Calculate your love percentage instantly with LoveVerse's free Love Calculator. Discover your compatibility score, love match, romantic compatibility, and relationship insights in seconds.",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     title: "Love Percentage Calculator | Free Love Calculator",
     description:
       "Calculate your love percentage instantly with LoveVerse's free Love Calculator. Discover your compatibility score, love match, romantic compatibility, and relationship insights in seconds.",
-    url: "https://myloveverse.com/love-tools/love-percentage-calculator",
+    url: "https://www.myloveverse.com/love-tools/love-percentage-calculator",
     type: "website",
     siteName: "LoveVerse",
     locale: "en_US",

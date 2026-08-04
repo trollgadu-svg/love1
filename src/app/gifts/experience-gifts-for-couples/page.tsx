@@ -37,7 +37,7 @@ const DestinationGallery = dynamic(() => import('@/components/gifts/experience-g
 const Stories = dynamic(() => import('@/components/gifts/experience-gifts/Stories').then(m => ({ default: m.Stories })));
 const FAQ = dynamic(() => import('@/components/gifts/experience-gifts/FAQ').then(m => ({ default: m.FAQ })));
 
-const pageUrl = 'https://myloveverse.com/gifts/experience-gifts-for-couples';
+const pageUrl = 'https://www.myloveverse.com/gifts/experience-gifts-for-couples';
 
 export const metadata: Metadata = {
   title:"Experience Gifts for Couples | Luxury Romantic Escapes | LoveVerse",

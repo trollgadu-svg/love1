@@ -457,7 +457,7 @@ const article: Article = {
     title: "How to Stop Fighting in a Relationship: Complete Guide to Peace (2026)",
     description:
       "Learn how to stop fighting in your relationship with expert strategies for healthy conflict, repair techniques, and communication exercises. Break the cycle of constant arguments today.",
-    canonical: "https://myloveverse.com/relationship-advice/communication/how-to-stop-fighting",
+    canonical: "https://www.myloveverse.com/relationship-advice/communication/how-to-stop-fighting",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to stop fighting in a relationship - complete guide",
     keywords: [

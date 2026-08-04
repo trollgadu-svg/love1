@@ -8,7 +8,7 @@
 import type { Metadata } from "next";
 
 // Base URL
-export const SITE_URL = "https://myloveverse.com";
+export const SITE_URL = "https://www.myloveverse.com";
 
 // Branding
 export const SITE_NAME = "LoveVerse";

@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/long-distance-love-letters",
+      "https://www.myloveverse.com/love-letters/long-distance-love-letters",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read heartfelt long distance love letters, emotional LDR messages, and meaningful letter templates to keep your relationship strong across the miles.",
 
     url:
-      "https://myloveverse.com/love-letters/long-distance-love-letters",
+      "https://www.myloveverse.com/love-letters/long-distance-love-letters",
 
     siteName: "LoveVerse",
 

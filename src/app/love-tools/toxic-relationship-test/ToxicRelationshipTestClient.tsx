@@ -355,9 +355,9 @@ export default function ToxicRelationshipTestClient() {
   const shareResult = async () => {
     if (!results) return;
     const riskInfo = RISK_LABELS[results.riskLevel];
-    const text = `💎 LOVEVERSE 💎\n\nToxic Relationship Test\nScore: ${results.percentage}%\nStatus: ${riskInfo.label}\nRisk: ${riskInfo.subtitle}\n\nCheck your relationship health at myloveverse.com`;
+    const text = `💎 LOVEVERSE 💎\n\nToxic Relationship Test\nScore: ${results.percentage}%\nStatus: ${riskInfo.label}\nRisk: ${riskInfo.subtitle}\n\nCheck your relationship health at www.myloveverse.com`;
     try {
-      await navigator.share({ title: "LoveVerse Toxic Relationship Test", text, url: "https://myloveverse.com" });
+      await navigator.share({ title: "LoveVerse Toxic Relationship Test", text, url: "https://www.myloveverse.com" });
     } catch {
       await navigator.clipboard.writeText(text);
       setCopied(true);
@@ -370,8 +370,8 @@ export default function ToxicRelationshipTestClient() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Toxic Relationship Test", applicationCategory: "EntertainmentApplication", operatingSystem: "Web", description: "Take the LoveVerse Toxic Relationship Test to identify unhealthy relationship patterns, emotional manipulation, control issues, communication problems, and warning signs of a toxic relationship.", url: "https://myloveverse.com/love-tools/toxic-relationship-test", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" }, { "@type": "ListItem", position: 3, name: "Toxic Relationship Test", item: "https://myloveverse.com/love-tools/toxic-relationship-test" }] }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Toxic Relationship Test", applicationCategory: "EntertainmentApplication", operatingSystem: "Web", description: "Take the LoveVerse Toxic Relationship Test to identify unhealthy relationship patterns, emotional manipulation, control issues, communication problems, and warning signs of a toxic relationship.", url: "https://www.myloveverse.com/love-tools/toxic-relationship-test", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" }, { "@type": "ListItem", position: 3, name: "Toxic Relationship Test", item: "https://www.myloveverse.com/love-tools/toxic-relationship-test" }] }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ_DATA.map((faq) => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }) }} />
 
       <main className="relative overflow-hidden min-h-screen text-white bg-[radial-gradient(circle_at_top,#0a1628_0%,#111827_35%,#020617_100%)]">

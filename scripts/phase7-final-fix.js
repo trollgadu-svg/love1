@@ -13,7 +13,7 @@ const path = require('path');
 
 const ROOT = process.cwd();
 const APP_DIR = path.join(ROOT, 'src', 'app');
-const SITE_URL = 'https://myloveverse.com';
+const SITE_URL = 'https://www.myloveverse.com';
 
 function readFileSafe(p) { try { return fs.readFileSync(p, 'utf8'); } catch { return ''; } }
 

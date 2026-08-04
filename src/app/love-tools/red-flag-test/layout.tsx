@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "boundary violations",
     "healthy vs toxic relationship",
   ],
-  authors: [{ name: "LoveVerse Editorial Team", url: "https://myloveverse.com/about" }],
+  authors: [{ name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/about" }],
   creator: "LoveVerse",
   publisher: "LoveVerse",
   category: "relationship health",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Toxic Relationship Test – Identify Warning Signs & Red Flags",
     description:
       "Take this clinically-informed toxic relationship test to identify warning signs, emotional abuse patterns, gaslighting, and control issues across 7 key relationship categories.",
-    url: "https://myloveverse.com/love-tools/red-flag-test",
+    url: "https://www.myloveverse.com/love-tools/red-flag-test",
     type: "website",
     siteName: "LoveVerse",
     locale: "en_US",

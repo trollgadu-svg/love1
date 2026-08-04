@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { RomanticProposalSpeechesPage } from "@/components/proposal-speeches/RomanticProposalSpeechesPage";
 import { allProposalSpeeches, totalSpeeches } from "@/data/proposal-speeches";
 
-const SITE_URL = "https://myloveverse.com";
+const SITE_URL = "https://www.myloveverse.com";
 const PAGE_URL = `${SITE_URL}/proposal-speeches/romantic-proposal-speeches`;
 
 const faqItems = [

@@ -300,7 +300,7 @@ const article: Article = {
     title: "How to Make Someone Feel Loved: 25 Science-Backed Ways (2026 Guide)",
     description:
       "Learn how to make someone feel truly loved with 25 science-backed ways. Covers love languages, attachment theory, Gottman's bids, daily love routines, and what to do when your partner still doesn't feel loved.",
-    canonical: "https://myloveverse.com/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved",
+    canonical: "https://www.myloveverse.com/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to make someone feel loved - 25 science-backed ways",
     keywords: [

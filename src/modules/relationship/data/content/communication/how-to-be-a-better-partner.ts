@@ -633,7 +633,7 @@ const article: Article = {
     title: "How to Be a Better Partner: Complete Science-Backed Guide (2026)",
     description:
       "Learn how to be a better partner with 20 essential habits, psychology of healthy relationships, emotional intelligence, attachment styles, accountability, and a 30-day challenge. Includes self-assessment quiz, 90-day growth plan, and 30+ FAQs.",
-    canonical: "https://myloveverse.com/relationship-advice/communication/how-to-be-a-better-partner",
+    canonical: "https://www.myloveverse.com/relationship-advice/communication/how-to-be-a-better-partner",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to be a better partner - complete science-backed guide",
     keywords: [

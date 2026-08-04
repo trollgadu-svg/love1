@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Birthday Gifts That Celebrate Your Love Story | LoveVerse',
     description: 'Make their birthday unforgettable with luxury romantic gifts curated for the one you love. Discover personalized, experience, and surprise birthday ideas with LoveVerse Gift Score™ ratings.',
-    url: 'https://myloveverse.com/gifts/birthday-gifts',
+    url: 'https://www.myloveverse.com/gifts/birthday-gifts',
     siteName: 'LoveVerse',
     images: [{ url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg', width: 1200, height: 630, alt: 'Best Birthday Gifts 2026 - LoveVerse' }],
     locale: 'en_US',
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     description: 'Luxury, personalized, and surprise birthday gifts for the one you love. LoveVerse Gift Score™ rated.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg'],
   },
-  alternates: { canonical: 'https://myloveverse.com/gifts/birthday-gifts' },
+  alternates: { canonical: 'https://www.myloveverse.com/gifts/birthday-gifts' },
 }
 
 export default function BirthdayGiftsPage() {

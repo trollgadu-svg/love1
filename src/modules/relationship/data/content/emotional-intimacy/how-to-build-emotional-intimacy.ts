@@ -484,7 +484,7 @@ const article: Article = {
   seo: {
     title: "How to Build Emotional Intimacy: The Complete Science-Backed Guide (2026)",
     description: "Complete guide to building emotional intimacy in relationships. Learn what emotional intimacy is, why it matters, the psychology and neuroscience behind it, and practical strategies including the 7-Step Emotional Intimacy Framework, conversation scripts, self-assessments, and real-life scenarios.",
-    canonical: "https://myloveverse.com/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy",
+    canonical: "https://www.myloveverse.com/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to build emotional intimacy complete guide",
     keywords: [

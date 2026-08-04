@@ -56,7 +56,7 @@ function updateDynamicPage(filePath) {
   const basePath = route;
 
   const pageUrlRegex = /const\s+pageUrl\s*=\s*.+?;/;
-  const pageUrlReplacement = `const basePath = "${basePath}";\n  const pageUrl = currentPage === 1 ? "https://myloveverse.com" + basePath : "https://myloveverse.com" + basePath + "/" + page;`;
+  const pageUrlReplacement = `const basePath = "${basePath}";\n  const pageUrl = currentPage === 1 ? "https://www.myloveverse.com" + basePath : "https://www.myloveverse.com" + basePath + "/" + page;`;
 
   if (pageUrlRegex.test(text)) {
     text = text.replace(pageUrlRegex, pageUrlReplacement);
@@ -76,8 +76,8 @@ function updateDynamicPage(filePath) {
 function updateProposalPageOne(filePath) {
   let text = fs.readFileSync(filePath, 'utf8');
   const original = text;
-  text = text.replace(/canonical:\s*"https:\/\/myloveverse\.com\/proposal-ideas\/page\/1"/g, 'canonical: "https://myloveverse.com/proposal-ideas"');
-  text = text.replace(/url:\s*"https:\/\/myloveverse\.com\/proposal-ideas\/page\/1"/g, 'url: "https://myloveverse.com/proposal-ideas"');
+  text = text.replace(/canonical:\s*"https:\/\/myloveverse\.com\/proposal-ideas\/page\/1"/g, 'canonical: "https://www.myloveverse.com/proposal-ideas"');
+  text = text.replace(/url:\s*"https:\/\/myloveverse\.com\/proposal-ideas\/page\/1"/g, 'url: "https://www.myloveverse.com/proposal-ideas"');
   const changed = text !== original;
   if (changed) {
     fs.writeFileSync(filePath, text, 'utf8');

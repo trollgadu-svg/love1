@@ -54,7 +54,7 @@ import {
 
 export const dynamicParams = false;
 
-const BASE_URL = "https://myloveverse.com";
+const BASE_URL = "https://www.myloveverse.com";
 
 /* ------------------------------------------------------------------ */
 /*  ALL STORIES                                                        */

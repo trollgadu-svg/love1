@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/travel/best-honeymoon-destinations";
+const pageUrl = "https://www.myloveverse.com/travel/best-honeymoon-destinations";
 
 import Link from "next/link";
 import { Metadata } from "next";
@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Best Honeymoon Destinations In The World | LoveVerse",
   description:
     "Discover the world's most romantic honeymoon destinations including Maldives, Paris, Bali, Santorini and more. Complete honeymoon travel guide for couples.",
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   keywords: [
     "best honeymoon destinations",
     "honeymoon destinations",
@@ -37,12 +37,12 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Best Honeymoon Destinations In The World",
     description: "Explore the world's most romantic honeymoon destinations for couples.",
-    url: "https://myloveverse.com/travel/best-honeymoon-destinations",
+    url: "https://www.myloveverse.com/travel/best-honeymoon-destinations",
     siteName: "LoveVerse",
     type: "article",
     images: [
       {
-        url: "https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg",
+        url: "https://www.myloveverse.com/images/travel/honeymoon-destinations-cover.jpg",
         width: 1200,
         height: 630,
         alt: "Best Honeymoon Destinations",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Best Honeymoon Destinations In The World",
     description: "Discover the world's most romantic honeymoon destinations.",
-    images: ["https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg"],
+    images: ["https://www.myloveverse.com/images/travel/honeymoon-destinations-cover.jpg"],
   },
   other: {
     "article:published_time": "2026-06-04",
@@ -183,7 +183,7 @@ export default function BestHoneymoonDestinationsPage() {
     "@type": "CollectionPage",
     name: "Best Honeymoon Destinations",
     description: "The world's most romantic honeymoon destinations.",
-    url: "https://myloveverse.com/travel/best-honeymoon-destinations",
+    url: "https://www.myloveverse.com/travel/best-honeymoon-destinations",
   };
 
   const faqSchema = {
@@ -219,7 +219,7 @@ export default function BestHoneymoonDestinationsPage() {
     itemListElement: destinations.map((d, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      url: `https://myloveverse.com${d.href}`,
+      url: `https://www.myloveverse.com${d.href}`,
       name: d.name,
     })),
   };
@@ -228,9 +228,9 @@ export default function BestHoneymoonDestinationsPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Travel", item: "https://myloveverse.com/travel" },
-      { "@type": "ListItem", position: 3, name: "Best Honeymoon Destinations", item: "https://myloveverse.com/travel/best-honeymoon-destinations" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
+      { "@type": "ListItem", position: 3, name: "Best Honeymoon Destinations", item: "https://www.myloveverse.com/travel/best-honeymoon-destinations" },
     ],
   };
 
@@ -239,7 +239,7 @@ export default function BestHoneymoonDestinationsPage() {
     "@type": "TravelGuide",
     name: "Best Honeymoon Destinations",
     description: "A comprehensive travel guide to the world's most romantic honeymoon destinations.",
-    url: "https://myloveverse.com/travel/best-honeymoon-destinations",
+    url: "https://www.myloveverse.com/travel/best-honeymoon-destinations",
   };
 
   const webPageSchema = {
@@ -247,22 +247,22 @@ export default function BestHoneymoonDestinationsPage() {
     "@type": "WebPage",
     name: "Best Honeymoon Destinations In The World",
     description: "Discover the world's most romantic honeymoon destinations for couples.",
-    url: "https://myloveverse.com/travel/best-honeymoon-destinations",
+    url: "https://www.myloveverse.com/travel/best-honeymoon-destinations",
   };
 
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
   };
 
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
   };
 
   const articleSchema = {
@@ -270,7 +270,7 @@ export default function BestHoneymoonDestinationsPage() {
     "@type": "Article",
     headline: "Best Honeymoon Destinations In The World",
     description: "Discover the world's most romantic honeymoon destinations.",
-    image: "https://myloveverse.com/images/travel/honeymoon-destinations-cover.jpg",
+    image: "https://www.myloveverse.com/images/travel/honeymoon-destinations-cover.jpg",
     author: {
       "@type": "Organization",
       name: "LoveVerse",
@@ -280,7 +280,7 @@ export default function BestHoneymoonDestinationsPage() {
       name: "LoveVerse",
       logo: {
         "@type": "ImageObject",
-        url: "https://myloveverse.com/logo.png",
+        url: "https://www.myloveverse.com/logo.png",
       },
     },
     datePublished: "2026-06-04",
@@ -290,10 +290,10 @@ export default function BestHoneymoonDestinationsPage() {
   const searchSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     potentialAction: {
       "@type": "SearchAction",
-      target: "https://myloveverse.com/search?q={search_term_string}",
+      target: "https://www.myloveverse.com/search?q={search_term_string}",
       "query-input": "required name=search_term_string",
     },
   };

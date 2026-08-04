@@ -1253,8 +1253,8 @@ export default function ProposalIdeasPage({
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
             ],
           }),
         }}
@@ -1269,11 +1269,11 @@ export default function ProposalIdeasPage({
             "@type": "CollectionPage",
             name: "Proposal Ideas | LoveVerse",
             description: "Discover 200+ romantic proposal ideas for every couple.",
-            url: "https://myloveverse.com/proposal-ideas",
+            url: "https://www.myloveverse.com/proposal-ideas",
             isPartOf: {
               "@type": "WebSite",
               name: "LoveVerse",
-              url: "https://myloveverse.com",
+              url: "https://www.myloveverse.com",
             },
             about: {
               "@type": "Thing",
@@ -1321,15 +1321,15 @@ export default function ProposalIdeasPage({
               name: "LoveVerse",
               logo: {
                 "@type": "ImageObject",
-                url: "https://myloveverse.com/logo.png",
+                url: "https://www.myloveverse.com/logo.png",
               },
             },
             datePublished: "2026-01-01",
             dateModified: "2026-07-26",
-            image: "https://myloveverse.com/og/proposal-ideas.jpg",
+            image: "https://www.myloveverse.com/og/proposal-ideas.jpg",
             mainEntityOfPage: {
               "@type": "WebPage",
-              "@id": "https://myloveverse.com/proposal-ideas",
+              "@id": "https://www.myloveverse.com/proposal-ideas",
             },
           }),
         }}
@@ -1348,7 +1348,7 @@ export default function ProposalIdeasPage({
               "@type": "ListItem",
               position: index + 1,
               name: idea.title,
-              url: `https://myloveverse.com/proposal-ideas/${idea.slug}`,
+              url: `https://www.myloveverse.com/proposal-ideas/${idea.slug}`,
             })),
           }),
         }}

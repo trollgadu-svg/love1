@@ -69,7 +69,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           name: "500+ Love Proposal Quotes",
           description: "Discover beautiful love proposal quotes, romantic marriage proposal messages, emotional confessional sayings, engagement captions, and heartfelt words for the perfect proposal.",
           url: pageUrl,
-          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
+          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -77,8 +77,8 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://myloveverse.com/quotes" },
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" },
             { "@type": "ListItem", position: 3, name: "Love Proposal Quotes", item: pageUrl },
           ],
         }),

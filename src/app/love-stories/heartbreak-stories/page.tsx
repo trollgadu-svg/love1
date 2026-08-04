@@ -3,7 +3,7 @@ import { heartbreakStories } from "../data/heartbreakStories"
 import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
-const BASE_URL = "https://myloveverse.com";
+const BASE_URL = "https://www.myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889969/pexels-israyosoy-30938085_xgowap.jpg";
 
 const optimizedTitle = getSEOTitle(__filename);

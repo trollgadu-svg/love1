@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Tokyo for Couples (2026) | Neon Lights & Japanese Romance",
   description:
     "Discover 25 romantic date ideas in Tokyo for couples including Shibuya Crossing views, Shinjuku Gyoen picnics, Senso-ji temple visits, Tsukiji Market food tours, Tokyo Tower sunset views, robot restaurant shows, Akihabara arcade dates, and budget-friendly Tokyo experiences. Curated by LoveVerse.",
@@ -37,14 +37,14 @@ export const metadata: Metadata = {
   creator: "LoveVerse Editorial Team",
   publisher: "LoveVerse",
   category: "Date Ideas",
-  authors: [{ name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" }],
-  alternates: { canonical: "https://myloveverse.com/date-ideas/tokyo" },
+  authors: [{ name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" }],
+  alternates: { canonical: "https://www.myloveverse.com/date-ideas/tokyo" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-video-preview": -1, "max-image-preview": "large", "max-snippet": -1 } },
   icons: { icon: "/favicon.png", apple: "/apple-touch-icon.png" },
   openGraph: {
     title: "25 Romantic Date Ideas in Tokyo for Couples (2026) | Neon Lights & Japanese Romance",
     description: "Discover 25 romantic date ideas in Tokyo for couples including Shibuya Crossing views, Shinjuku Gyoen picnics, Senso-ji temple visits, Tsukiji Market food tours, Tokyo Tower sunset views, and budget-friendly Tokyo experiences.",
-    url: "https://myloveverse.com/date-ideas/tokyo", siteName: "LoveVerse", type: "article", locale: "en_US",
+    url: "https://www.myloveverse.com/date-ideas/tokyo", siteName: "LoveVerse", type: "article", locale: "en_US",
     publishedTime: "2026-07-28", modifiedTime: new Date().toISOString().split("T")[0], section: "Date Ideas",
     tags: ["Tokyo", "Date Ideas", "Romantic Places Tokyo", "Shibuya", "Shinjuku", "Tokyo Couple Activities", "Japanese Romance"],
     images: [{ url: "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?q=80&w=1800&auto=format&fit=crop", width: 1200, height: 630, alt: "Romantic Shibuya Crossing view in Tokyo for couples" }],

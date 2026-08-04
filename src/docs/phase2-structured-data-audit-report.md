@@ -1,7 +1,7 @@
 # Phase 2 — Structured Data Audit Report
 
 **Date:** July 20, 2026
-**Project:** LoveVerse (myloveverse.com)
+**Project:** LoveVerse (www.myloveverse.com)
 **Engine:** Google Search / Schema.org / Next.js 16 App Router
 **Scope:** Remaining Semrush "Invalid structured data" issues
 
@@ -20,7 +20,7 @@
 - ✅ Clean homepage schema: WebSite + Organization only.
 
 ### `/love-letter-generator` (via LoveLetterGeneratorSection.tsx on homepage)
-- **WebApplication** — `LoveVerse AI Love Letter Generator` ✅ Fixed URL (was `loveverse.com`, now `myloveverse.com`). ✅ Removed bogus `offers` (free product with no real offer).
+- **WebApplication** — `LoveVerse AI Love Letter Generator` ✅ Fixed URL (was `loveverse.com`, now `www.myloveverse.com`). ✅ Removed bogus `offers` (free product with no real offer).
 - **FAQPage** — 2 questions about the love letter generator.
 - **BreadcrumbList** — 2 items (Home → AI Love Letter Generator).
 - ❌ **REMOVED:** Duplicate `Organization` (was embedded in the graph; now uses root layout's).
@@ -88,7 +88,7 @@
 
 | Fix | File | Previous | Current |
 |---|---|---|---|
-| URL correction | `LoveLetterGeneratorSection.tsx` | `loveverse.com` | `myloveverse.com` |
+| URL correction | `LoveLetterGeneratorSection.tsx` | `loveverse.com` | `www.myloveverse.com` |
 | Remove `offers` | `LoveLetterGeneratorSection.tsx` | `offers: { price: "0" }` | Removed (no real offer) |
 | Remove Organization from graph | `LoveLetterGeneratorSection.tsx` | Duplicate in graph | Uses root layout |
 | Remove WebSite from graph | `LoveLetterGeneratorSection.tsx` | Duplicate in graph | Uses root layout |
@@ -119,7 +119,7 @@ No fake `aggregateRating`, `review`, `rating`, `reviewCount`, or `ratingValue` f
 
 ## 6. Homepage Schema Audit
 
-- **Domain:** myloveverse.com
+- **Domain:** www.myloveverse.com
 - **Schemas used:** Organization, WebSite (both from root layout)
 - **No SoftwareApplication on homepage** ✅
 - **No incorrect SoftwareApplication** ✅
@@ -167,7 +167,7 @@ All ItemList schemas were audited:
 | Incorrect SoftwareApplication on homepage | **Eliminated** |
 | Game on non-game pages | **Eliminated** |
 | Fabricated offers | **Eliminated** |
-| Wrong URLs (loveverse.com vs myloveverse.com) | **Fixed** |
+| Wrong URLs (loveverse.com vs www.myloveverse.com) | **Fixed** |
 
 Pages that previously had 5-10+ schema objects should now have 2-4, all valid:
 
@@ -208,7 +208,7 @@ CollectionPage
 - [x] Valid JSON-LD — ✅ All JSON.stringify produces valid JSON
 - [x] No fabricated reviews/ratings — ✅ Confirmed
 - [x] No fabricated offers — ✅ Removed from LoveLetterGeneratorSection
-- [x] All URLs use `myloveverse.com` — ✅ Fixed from `loveverse.com`
+- [x] All URLs use `www.myloveverse.com` — ✅ Fixed from `loveverse.com`
 
 ---
 

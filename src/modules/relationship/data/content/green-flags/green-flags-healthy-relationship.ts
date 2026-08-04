@@ -479,7 +479,7 @@ const article: Article = {
     description:
       "Learn the 25 biggest relationship green flags — signs of a healthy, secure and emotionally safe relationship — and how to cultivate them. Expert guide from LoveVerse relationship coaches.",
     canonical:
-      "https://myloveverse.com/relationship-advice/green-flags/green-flags-healthy-relationship",
+      "https://www.myloveverse.com/relationship-advice/green-flags/green-flags-healthy-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Relationship green flags healthy signs guide",
     keywords: [

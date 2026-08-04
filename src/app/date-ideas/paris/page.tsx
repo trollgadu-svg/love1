@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Paris for Couples (2026) | Eiffel Tower & Seine Sunsets",
   description:
     "Discover 25 romantic date ideas in Paris for couples including Seine river cruises, Eiffel Tower picnics, Montmartre walks, Louvre dates, French wine tasting, luxury rooftop dinners, and budget-friendly Parisian experiences. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/paris",
+    canonical: "https://www.myloveverse.com/date-ideas/paris",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Paris for Couples (2026) | Eiffel Tower & Seine Sunsets",
     description:
       "Discover 25 romantic date ideas in Paris for couples including Seine river cruises, Eiffel Tower picnics, Montmartre walks, Louvre dates, French wine tasting, luxury rooftop dinners, and budget-friendly Parisian experiences.",
-    url: "https://myloveverse.com/date-ideas/paris",
+    url: "https://www.myloveverse.com/date-ideas/paris",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

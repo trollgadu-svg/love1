@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Bangalore for Couples (2026) | Hidden Gems",
   description:
     "Discover 25 romantic date ideas in Bangalore for couples including rooftop restaurants, hidden cafés, lakes, parks, luxury experiences, budget dates, first dates, anniversary ideas, weekend date ideas and rainy-day activities. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/bangalore",
+    canonical: "https://www.myloveverse.com/date-ideas/bangalore",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Bangalore for Couples (2026) | Hidden Gems",
     description:
       "Discover 25 romantic date ideas in Bangalore for couples including rooftop restaurants, hidden cafés, lakes, parks, luxury experiences, budget dates, first dates, anniversary ideas, weekend date ideas and rainy-day activities.",
-    url: "https://myloveverse.com/date-ideas/bangalore",
+    url: "https://www.myloveverse.com/date-ideas/bangalore",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

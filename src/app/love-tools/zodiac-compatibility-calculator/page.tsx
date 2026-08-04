@@ -643,9 +643,9 @@ export default function ZodiacCompatibilityPage() {
 
   const shareResult = async () => {
     if (!result) return;
-    const text = `✨ LOVEVERSE ZODIAC COMPATIBILITY ✨\n\n${result.your.name} ${ZODIAC_SIGNS[result.your.sun].symbol} ♡ ${ZODIAC_SIGNS[result.partner.sun].symbol} ${result.partner.name}\n${result.compat.overall}% - ${result.category}\n\nmyloveverse.com`;
+    const text = `✨ LOVEVERSE ZODIAC COMPATIBILITY ✨\n\n${result.your.name} ${ZODIAC_SIGNS[result.your.sun].symbol} ♡ ${ZODIAC_SIGNS[result.partner.sun].symbol} ${result.partner.name}\n${result.compat.overall}% - ${result.category}\n\nwww.myloveverse.com`;
     try {
-      await navigator.share({ title: "LoveVerse Zodiac Compatibility", text, url: "https://myloveverse.com" });
+      await navigator.share({ title: "LoveVerse Zodiac Compatibility", text, url: "https://www.myloveverse.com" });
     } catch {
       await navigator.clipboard.writeText(text);
     }
@@ -739,9 +739,9 @@ export default function ZodiacCompatibilityPage() {
             applicationCategory: "EntertainmentApplication",
             operatingSystem: "Web",
             description: "Calculate zodiac love compatibility, sun sign, moon sign, rising sign, romance, trust, communication match, and marriage potential.",
-            url: "https://myloveverse.com/love-tools/zodiac-compatibility-calculator",
+            url: "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator",
             browserRequirements: "Requires JavaScript",
-            author: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
+            author: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
           }),
         }}
       />
@@ -755,7 +755,7 @@ export default function ZodiacCompatibilityPage() {
             applicationCategory: "EntertainmentApplication",
             operatingSystem: "Web",
             description: "Free zodiac compatibility calculator by birth date for love match, soulmate, and relationship insights.",
-            url: "https://myloveverse.com/love-tools/zodiac-compatibility-calculator",
+            url: "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator",
             author: { "@type": "Organization", name: "LoveVerse" },
           }),
         }}
@@ -767,9 +767,9 @@ export default function ZodiacCompatibilityPage() {
             "@context": "https://schema.org",
             "@type": "Organization",
             name: "LoveVerse",
-            url: "https://myloveverse.com",
+            url: "https://www.myloveverse.com",
             description: "Premium love and relationship tools, zodiac compatibility calculator, love letters, and relationship advice.",
-            logo: "https://myloveverse.com/logo.png",
+            logo: "https://www.myloveverse.com/logo.png",
             sameAs: [],
           }),
         }}
@@ -781,9 +781,9 @@ export default function ZodiacCompatibilityPage() {
             "@context": "https://schema.org",
             "@type": "WebSite",
             name: "LoveVerse",
-            url: "https://myloveverse.com",
+            url: "https://www.myloveverse.com",
             description: "Premium love and relationship platform offering zodiac compatibility, love calculators, and relationship advice.",
-            potentialAction: { "@type": "SearchAction", target: "https://myloveverse.com/search?q={search_term_string}", "query-input": "required name=search_term_string" },
+            potentialAction: { "@type": "SearchAction", target: "https://www.myloveverse.com/search?q={search_term_string}", "query-input": "required name=search_term_string" },
           }),
         }}
       />
@@ -794,9 +794,9 @@ export default function ZodiacCompatibilityPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "LoveVerse", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "Zodiac Compatibility Calculator", item: "https://myloveverse.com/love-tools/zodiac-compatibility-calculator" },
+              { "@type": "ListItem", position: 1, name: "LoveVerse", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "Zodiac Compatibility Calculator", item: "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator" },
             ],
           }),
         }}
@@ -1399,7 +1399,7 @@ export default function ZodiacCompatibilityPage() {
               {result.category}
             </p>
             <p className="text-white/25 text-xs font-mono tracking-[0.2em] uppercase">
-              myloveverse.com
+              www.myloveverse.com
             </p>
           </GlassCard>
         </div>

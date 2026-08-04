@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Free Flirting Style Quiz | Discover Your Flirting Personality | LoveVerse",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/flirting-style-quiz",
+      "https://www.myloveverse.com/love-tools/flirting-style-quiz",
   },
 
   robots: {
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
       "Discover your flirting personality in just 3–5 minutes. Take our free quiz and receive instant personalized relationship insights.",
 
     url:
-      "https://myloveverse.com/love-tools/flirting-style-quiz",
+      "https://www.myloveverse.com/love-tools/flirting-style-quiz",
 
     siteName: "LoveVerse",
 

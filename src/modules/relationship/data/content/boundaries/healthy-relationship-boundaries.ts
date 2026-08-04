@@ -558,7 +558,7 @@ Setting boundaries is uncomfortable. It triggers guilt, fear, and sometimes conf
   seo: {
     title: "Healthy Relationship Boundaries: The Definitive Guide to Respect, Love & Emotional Safety (2026)",
     description: "The definitive guide to healthy relationship boundaries. Covers the psychology, 20 signs, 20 green flags and red flags, 15 myths, a 7-step framework, conversation scripts, a self-assessment quiz, and daily exercises. Evidence-based.",
-    canonical: "https://myloveverse.com/relationship-advice/boundaries/healthy-relationship-boundaries",
+    canonical: "https://www.myloveverse.com/relationship-advice/boundaries/healthy-relationship-boundaries",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Healthy relationship boundaries definitive guide — LoveVerse",
     keywords: [

@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
   alternates: {
-    canonical: "https://myloveverse.com/contact",
+    canonical: "https://www.myloveverse.com/contact",
   },
 
     openGraph: {
       title: "100% Privacy Guaranteed",
       description: "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
-      url: "https://myloveverse.com/contact",
+      url: "https://www.myloveverse.com/contact",
       type: "website",
       siteName: "LoveVerse",
       images: [

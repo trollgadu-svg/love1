@@ -32,7 +32,7 @@ const allCategories = [
   { name: "Emotional Stories", slug: "/love-stories/emotional-love-stories" },
 ];
 
-const BASE_URL = "https://myloveverse.com";
+const BASE_URL = "https://www.myloveverse.com";
 
 export default function EditorialCategoryPage({
   title,

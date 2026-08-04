@@ -18,10 +18,10 @@ import {
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 const SLUG = "marriage-proposal-ideas-at-home";
-const CANONICAL_URL = `https://myloveverse.com/proposal-ideas/${SLUG}`;
+const CANONICAL_URL = `https://www.myloveverse.com/proposal-ideas/${SLUG}`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Marriage Proposal Ideas at Home: 50+ Ways to Pop the Question",
   description:
     "Discover 50+ creative marriage proposal ideas at home. From romantic bedroom setups to surprise living room proposals — find the perfect way to say 'Will you marry me?'",
@@ -2127,8 +2127,8 @@ export default function MarriageProposalIdeasAtHomePage() {
       "Discover 50+ creative marriage proposal ideas at home. From romantic bedroom setups to surprise living room proposals — find the perfect way to say 'Will you marry me?'",
     image:
       "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984904/resized_point3d-commercial-imaging-ltd-oxeCZrodz78-unsplash_h1oobz.webp",
-    author: { "@type": "Person", name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" },
-    publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png" },
+    author: { "@type": "Person", name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" },
+    publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png" },
     datePublished: "2026-01-15",
     dateModified: "2026-07-23",
     mainEntityOfPage: CANONICAL_URL,
@@ -2138,8 +2138,8 @@ export default function MarriageProposalIdeasAtHomePage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
       { "@type": "ListItem", position: 3, name: "Marriage Proposal Ideas at Home", item: CANONICAL_URL },
     ],
   };
@@ -2179,7 +2179,7 @@ export default function MarriageProposalIdeasAtHomePage() {
       position: index + 1,
       name: idea.title,
       description: idea.description.substring(0, 150),
-      url: `https://myloveverse.com/proposal-ideas/${SLUG}#${idea.slug}`,
+      url: `https://www.myloveverse.com/proposal-ideas/${SLUG}#${idea.slug}`,
     })),
   };
 

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "Browse all major LoveVerse pages including relationship advice, proposal ideas, love quotes, romantic stories, games, and legal pages.",
   alternates: {
-    canonical: "https://myloveverse.com/sitemap",
+    canonical: "https://www.myloveverse.com/sitemap",
   },
   openGraph: {
     title: "LoveVerse Sitemap | All Pages & Resources",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "LoveVerse",
-    url: "https://myloveverse.com/sitemap",
+    url: "https://www.myloveverse.com/sitemap",
     images: [{ url: "/og/loveverse-og.jpg", width: 1200, height: 630, alt: "LoveVerse" }],
   },
   twitter: {

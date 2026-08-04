@@ -18,7 +18,7 @@ import {
 } from "@/lib/sitemap-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://myloveverse.com";
+  const baseUrl = "https://www.myloveverse.com";
 
   const staticPageOverrides: Record<string, number> = {
     "": 1,

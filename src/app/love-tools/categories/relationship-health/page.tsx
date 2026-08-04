@@ -60,12 +60,12 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Relationship Health Tests | Free Healthy Relationship Quizzes | LoveVerse",
     description: "Take free relationship health tests including Red Flag Test, Green Flag Test, Toxic Relationship Test, and Love Bombing Test. Assess communication, trust, emotional safety, and overall relationship wellbeing.",
-    url: "https://myloveverse.com/love-tools/categories/relationship-health",
+    url: "https://www.myloveverse.com/love-tools/categories/relationship-health",
     siteName: "LoveVerse",
     type: "website",
     images: [
       {
-        url: "https://myloveverse.com/og/love-tools.jpg",
+        url: "https://www.myloveverse.com/og/love-tools.jpg",
         width: 1200,
         height: 630,
         alt: "LoveVerse Relationship Health Tests — Free healthy relationship quizzes and assessments",
@@ -76,10 +76,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
     description: "Take free relationship health tests. Assess communication, trust, emotional safety, and overall relationship wellbeing.",
-    images: ["https://myloveverse.com/og/love-tools.jpg"],
+    images: ["https://www.myloveverse.com/og/love-tools.jpg"],
   },
   alternates: {
-    canonical: "https://myloveverse.com/love-tools/categories/relationship-health",
+    canonical: "https://www.myloveverse.com/love-tools/categories/relationship-health",
   },
 };
 
@@ -120,7 +120,7 @@ const relatedArticles = [
 
 export default function RelationshipHealthPage() {
   const catTools = loveTools.filter((t) => t.category === "relationship-health");
-  const SITE_URL = "https://myloveverse.com";
+  const SITE_URL = "https://www.myloveverse.com";
 
   const relationshipToolItems = [
     { name: "Green Flag Test", url: "/love-tools/green-flag-test", description: "Celebrates healthy relationship patterns — trust, respect, emotional support, and growth mindset." },

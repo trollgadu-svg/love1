@@ -280,7 +280,7 @@ export const defaultSurprise = {
     description:
       "Someone special has prepared a beautiful surprise for you. Open it to discover a celebration of love, memories, and cherished moments.",
     image: "/images/surprise/og-image.jpg",
-    canonical: "https://myloveverse.com",
+    canonical: "https://www.myloveverse.com",
   },
 
   /* ------------------------------------------------------------------ */

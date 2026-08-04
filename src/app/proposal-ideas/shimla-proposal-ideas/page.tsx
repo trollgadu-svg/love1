@@ -22,7 +22,7 @@ import {
 // ── Constants ───────────────────────────────────────────────────────────────
 
 const SLUG = "shimla-proposal-ideas";
-const CANONICAL_URL = `https://myloveverse.com/proposal-ideas/${SLUG}`;
+const CANONICAL_URL = `https://www.myloveverse.com/proposal-ideas/${SLUG}`;
 const HERO_IMAGE =
   "https://res.cloudinary.com/dsxxjksi2/image/upload/v1785004414/resized_pexels-maahidphotos-3881092_www5ho.webp";
 const PUBLISHED_DATE = "2026-07-24";
@@ -41,7 +41,7 @@ export const viewport: Viewport = {
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Best Shimla Proposal Ideas (2026): 25 Romantic Places & Planning Guide",
   description:
     "Discover 25 unforgettable Shimla proposal ideas with colonial heritage settings, snow-covered Mall Road, heritage luxury hotels, scenic viewpoints, budgets, best seasons, photographer tips, and complete planning advice for the perfect proposal.",
@@ -997,17 +997,17 @@ const jsonLd = {
     {
       "@type": "Organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
-      logo: "https://myloveverse.com/logo.png",
+      url: "https://www.myloveverse.com",
+      logo: "https://www.myloveverse.com/logo.png",
       sameAs: ["https://instagram.com/myloveverseofficial", "https://pinterest.com/myloveverseofficial", "https://facebook.com/myloveverse"],
     },
     {
       "@type": "WebSite",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
       potentialAction: {
         "@type": "SearchAction",
-        target: { "@type": "EntryPoint", urlTemplate: "https://myloveverse.com/search?q={search_term_string}" },
+        target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" },
         "query-input": "required name=search_term_string",
       },
     },
@@ -1032,7 +1032,7 @@ const jsonLd = {
       name: "Best Shimla Proposal Ideas (2026): 25 Romantic Places & Planning Guide",
       description:
         "Discover 25 unforgettable Shimla proposal ideas with colonial heritage settings, snow-covered Mall Road, heritage luxury hotels, scenic viewpoints, budgets, best seasons, photographer tips, and complete planning advice for the perfect proposal.",
-      isPartOf: { "@id": "https://myloveverse.com/#website" },
+      isPartOf: { "@id": "https://www.myloveverse.com/#website" },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
       breadcrumb: { "@id": `${CANONICAL_URL}#breadcrumb` },
@@ -1042,8 +1042,8 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       "@id": `${CANONICAL_URL}#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+        { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
         { "@type": "ListItem", position: 3, name: "Shimla Proposal Ideas", item: CANONICAL_URL },
       ],
     },
@@ -1053,8 +1053,8 @@ const jsonLd = {
       description:
         "Discover 25 unforgettable Shimla proposal ideas with colonial heritage settings, snow-covered Mall Road, heritage luxury hotels, scenic viewpoints, budgets, best seasons, photographer tips, and complete planning advice for the perfect proposal.",
       image: { "@type": "ImageObject", "@id": `${CANONICAL_URL}#primaryimage` },
-      author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" },
-      publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://myloveverse.com/logo.png" } },
+      author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" },
+      publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/logo.png" } },
       datePublished: PUBLISHED_DATE,
       dateModified: MODIFIED_DATE,
       lastReviewed: REVIEWED_DATE,

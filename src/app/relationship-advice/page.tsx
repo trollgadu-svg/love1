@@ -82,7 +82,7 @@ const TRUST_PILLARS = [
     openGraph: {
       title: "Research-Backed",
       description: "Every guide is grounded in established therapeutic frameworks including Gottman Method and attachment theory.",
-      url: "https://myloveverse.com/relationship-advice",
+      url: "https://www.myloveverse.com/relationship-advice",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -331,7 +331,7 @@ export default function RelationshipAdviceHomePage() {
               sameAs: [
                 "https://twitter.com/myloveverse",
                 "https://instagram.com/myloveverseofficial",
-                "https://myloveverse.com",
+                "https://www.myloveverse.com",
               ],
             }
           ),

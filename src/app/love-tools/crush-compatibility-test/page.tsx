@@ -843,19 +843,19 @@ export default function CrushCompatibilityTestPage() {
   const shareResult = useCallback(async (platform?: string) => {
     if (score === null) return;
     const category = getResultCategory(score);
-    const shareText = `💘 CRUSH COMPATIBILITY TEST 💘\n\nMy compatibility score: ${score}%\nResult: ${category.label} ${category.emoji}\n\nFind out if you and your crush are meant to be at myloveverse.com`;
+    const shareText = `💘 CRUSH COMPATIBILITY TEST 💘\n\nMy compatibility score: ${score}%\nResult: ${category.label} ${category.emoji}\n\nFind out if you and your crush are meant to be at www.myloveverse.com`;
 
     if (platform === "whatsapp") {
       window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank", "noopener");
     } else if (platform === "facebook") {
-      window.open(`https://www.facebook.com/sharer/sharer.php?quote=${encodeURIComponent(shareText)}&u=https://myloveverse.com/love-tools/crush-compatibility-test`, "_blank", "noopener");
+      window.open(`https://www.facebook.com/sharer/sharer.php?quote=${encodeURIComponent(shareText)}&u=https://www.myloveverse.com/love-tools/crush-compatibility-test`, "_blank", "noopener");
     } else if (platform === "twitter" || platform === "x") {
       window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}`, "_blank", "noopener");
     } else if (platform === "telegram") {
-      window.open(`https://t.me/share/url?url=https://myloveverse.com/love-tools/crush-compatibility-test&text=${encodeURIComponent(shareText)}`, "_blank", "noopener");
+      window.open(`https://t.me/share/url?url=https://www.myloveverse.com/love-tools/crush-compatibility-test&text=${encodeURIComponent(shareText)}`, "_blank", "noopener");
     } else {
       try {
-        await navigator.clipboard.writeText(shareText + "\n\nhttps://myloveverse.com/love-tools/crush-compatibility-test");
+        await navigator.clipboard.writeText(shareText + "\n\nhttps://www.myloveverse.com/love-tools/crush-compatibility-test");
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
       } catch {
@@ -899,7 +899,7 @@ export default function CrushCompatibilityTestPage() {
             operatingSystem: "Web",
             description:
               "Take the free Crush Compatibility Test and discover your compatibility score, emotional connection, communication potential, romantic chemistry and relationship match insights.",
-            url: "https://myloveverse.com/love-tools/crush-compatibility-test",
+            url: "https://www.myloveverse.com/love-tools/crush-compatibility-test",
             offers: {
               "@type": "Offer",
               price: "0",
@@ -919,9 +919,9 @@ export default function CrushCompatibilityTestPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "Crush Compatibility Test", item: "https://myloveverse.com/love-tools/crush-compatibility-test" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "Crush Compatibility Test", item: "https://www.myloveverse.com/love-tools/crush-compatibility-test" },
             ],
           }),
         }}
@@ -937,7 +937,7 @@ export default function CrushCompatibilityTestPage() {
             educationalAlignment: "Entertainment",
             typicalAgeRange: "13+",
             numberOfQuestions: "15",
-            url: "https://myloveverse.com/love-tools/crush-compatibility-test",
+            url: "https://www.myloveverse.com/love-tools/crush-compatibility-test",
           }),
         }}
       />

@@ -12,7 +12,7 @@ const ROOT = process.cwd();
 const APP_DIR = path.join(ROOT, 'src', 'app');
 const SITEMAP_FILE = path.join(ROOT, 'src', 'lib', 'sitemap-data.ts');
 const NEXT_CONFIG = path.join(ROOT, 'next.config.ts');
-const SITE_URL = 'https://myloveverse.com';
+const SITE_URL = 'https://www.myloveverse.com';
 
 // ---------- HELPERS ----------
 

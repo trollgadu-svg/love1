@@ -90,5 +90,5 @@ export function getUniqueCategories(stories: LoveStory[]): string[] {
  * Build a canonical URL for a love stories page.
  */
 export function buildCanonicalUrl(path: string = "/love-stories"): string {
-  return `https://myloveverse.com${path}`;
+  return `https://www.myloveverse.com${path}`;
 }

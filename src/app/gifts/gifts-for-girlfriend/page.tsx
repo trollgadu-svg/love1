@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/gifts/gifts-for-girlfriend";
+const pageUrl = "https://www.myloveverse.com/gifts/gifts-for-girlfriend";
 
 import { Metadata } from 'next';
 import Link from 'next/link';
@@ -123,11 +123,11 @@ const TOC_ITEMS = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebPage", "@id": pageUrl, name: "101 Best Gifts For Girlfriend (2026): Expert Guide", description: "The ultimate gifts-for-girlfriend guide. Compare 101 ideas by budget, personality type, and occasion.", url: pageUrl, breadcrumb: { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com/" }, { "@type": "ListItem", position: 2, name: "Gifts", item: "https://myloveverse.com/gifts" }, { "@type": "ListItem", position: 3, name: "Gifts For Girlfriend", item: pageUrl }] } },
-    { "@type": "Article", headline: "101 Best Gifts For Girlfriend (2026): Expert Guide", description: "The ultimate gifts-for-girlfriend guide.", datePublished: "2026-06-01", dateModified: "2026-06-12", author: { "@type": "Organization", name: "LoveVerse Editorial Team" }, publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://myloveverse.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl } },
+    { "@type": "WebPage", "@id": pageUrl, name: "101 Best Gifts For Girlfriend (2026): Expert Guide", description: "The ultimate gifts-for-girlfriend guide. Compare 101 ideas by budget, personality type, and occasion.", url: pageUrl, breadcrumb: { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com/" }, { "@type": "ListItem", position: 2, name: "Gifts", item: "https://www.myloveverse.com/gifts" }, { "@type": "ListItem", position: 3, name: "Gifts For Girlfriend", item: pageUrl }] } },
+    { "@type": "Article", headline: "101 Best Gifts For Girlfriend (2026): Expert Guide", description: "The ultimate gifts-for-girlfriend guide.", datePublished: "2026-06-01", dateModified: "2026-06-12", author: { "@type": "Organization", name: "LoveVerse Editorial Team" }, publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/logo.png" } }, mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl } },
     { "@type": "FAQPage", mainEntity: FAQS.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     { "@type": "ItemList", name: "Top Gifts For Girlfriend", numberOfItems: TOP_GIFTS.length, itemListElement: TOP_GIFTS.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: g.title, description: g.desc })) },
-    { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png" },
+    { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png" },
   ],
 };
 

@@ -37,7 +37,7 @@ function buildMappings() {
     const { source, destination } = redirect;
     if (!source || !destination) continue;
     mapping[source] = destination;
-    mapping[`https://myloveverse.com${source}`] = destination;
+    mapping[`https://www.myloveverse.com${source}`] = destination;
     mapping[`https://www.myloveverse.com${source}`] = destination;
   }
 
@@ -112,7 +112,7 @@ function findRemainingSources(mapping) {
 
     const content = fs.readFileSync(filePath, 'utf8');
     for (const source of Object.keys(mapping)) {
-      if (content.includes(source) || content.includes(`https://myloveverse.com${source}`)) {
+      if (content.includes(source) || content.includes(`https://www.myloveverse.com${source}`)) {
         if (!remaining[source]) remaining[source] = [];
         remaining[source].push(relativePath);
       }

@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Shimla for Couples (2026) | Colonial Charm & Hills",
   description:
     "Discover 25 romantic date ideas in Shimla for couples including Mall Road walks, heritage toy train rides, Kufri snow dates, Jakhoo Temple treks, colonial-era café hops, ridge sunset views, and budget-friendly mountain experiences. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/shimla",
+    canonical: "https://www.myloveverse.com/date-ideas/shimla",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Shimla for Couples (2026) | Colonial Charm & Hills",
     description:
       "Discover 25 romantic date ideas in Shimla for couples including Mall Road walks, heritage toy train rides, Kufri snow dates, Jakhoo Temple treks, colonial-era café hops, ridge sunset views, and budget-friendly mountain experiences.",
-    url: "https://myloveverse.com/date-ideas/shimla",
+    url: "https://www.myloveverse.com/date-ideas/shimla",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

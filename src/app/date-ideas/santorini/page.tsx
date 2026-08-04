@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Santorini for Couples (2026) | Caldera Sunsets & Luxury",
   description:
     "Discover 25 romantic date ideas in Santorini for couples including Oia sunset views, private catamaran cruises, cliffside dining, wine tasting at volcanic vineyards, luxury cave suites, Red Beach dates, volcano tours, and budget-friendly Greek island experiences. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/santorini",
+    canonical: "https://www.myloveverse.com/date-ideas/santorini",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Santorini for Couples (2026) | Caldera Sunsets & Luxury",
     description:
       "Discover 25 romantic date ideas in Santorini for couples including Oia sunset views, private catamaran cruises, cliffside dining, wine tasting at volcanic vineyards, luxury cave suites, Red Beach dates, volcano tours, and budget-friendly Greek island experiences.",
-    url: "https://myloveverse.com/date-ideas/santorini",
+    url: "https://www.myloveverse.com/date-ideas/santorini",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

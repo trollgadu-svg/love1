@@ -484,9 +484,9 @@ export default function FirstKissCalculatorPage() {
   const shareResult = async (platform?: string) => {
     if (!dateDiff) return;
     const nameStr = partnerName || yourName ? `\n${yourName || "Me"} 💋 ${partnerName || "My Love"}\n` : "\n";
-    const shareText = `💋 LOVEVERSE 💋\n\nFirst Kiss Calculator${nameStr}${dateDiff.totalDays.toLocaleString()} Days Since Our First Kiss ❤️\n\nCalculate your journey at myloveverse.com`;
+    const shareText = `💋 LOVEVERSE 💋\n\nFirst Kiss Calculator${nameStr}${dateDiff.totalDays.toLocaleString()} Days Since Our First Kiss ❤️\n\nCalculate your journey at www.myloveverse.com`;
 
-    const url = "https://myloveverse.com/love-tools/first-kiss-calculator";
+    const url = "https://www.myloveverse.com/love-tools/first-kiss-calculator";
 
     if (platform === "whatsapp") {
       window.open(`https://wa.me/?text=${encodeURIComponent(shareText + "\n\n" + url)}`, "_blank");
@@ -532,7 +532,7 @@ export default function FirstKissCalculatorPage() {
             operatingSystem: "Web",
             description:
               "Calculate how many days, weeks, months and years have passed since your first kiss. Celebrate romantic milestones and discover meaningful relationship memories.",
-            url: "https://myloveverse.com/love-tools/first-kiss-calculator",
+            url: "https://www.myloveverse.com/love-tools/first-kiss-calculator",
             offers: {
               "@type": "Offer",
               price: "0",
@@ -548,9 +548,9 @@ export default function FirstKissCalculatorPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "First Kiss Calculator", item: "https://myloveverse.com/love-tools/first-kiss-calculator" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "First Kiss Calculator", item: "https://www.myloveverse.com/love-tools/first-kiss-calculator" },
             ],
           }),
         }}

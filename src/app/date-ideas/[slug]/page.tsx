@@ -33,7 +33,7 @@ import {
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Link from "next/link";
 
-const BASE_URL = "https://myloveverse.com";
+const BASE_URL = "https://www.myloveverse.com";
 
 /* ------------------------------------------------------------------ */
 /*  STATIC PARAMS                                                      */

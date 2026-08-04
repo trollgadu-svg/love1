@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Prague for Couples (2026) | Castle Views & Bohemian Romance",
   description:
     "Discover 25 romantic date ideas in Prague for couples including Charles Bridge sunsets, Prague Castle walks, Old Town Square dates, Vltava River cruises, Czech beer spa experiences, Petrin Hill picnics, Lennon Wall visits, and budget-friendly Prague experiences. Curated by LoveVerse.",
@@ -17,14 +17,14 @@ export const metadata: Metadata = {
     "sunset date Prague", "evening date Prague", "honeymoon Prague", "prague castle walk",
   ],
   applicationName: "LoveVerse", creator: "LoveVerse Editorial Team", publisher: "LoveVerse", category: "Date Ideas",
-  authors: [{ name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" }],
-  alternates: { canonical: "https://myloveverse.com/date-ideas/prague" },
+  authors: [{ name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" }],
+  alternates: { canonical: "https://www.myloveverse.com/date-ideas/prague" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-video-preview": -1, "max-image-preview": "large", "max-snippet": -1 } },
   icons: { icon: "/favicon.png", apple: "/apple-touch-icon.png" },
   openGraph: {
     title: "25 Romantic Date Ideas in Prague for Couples (2026) | Castle Views & Bohemian Romance",
     description: "Discover 25 romantic date ideas in Prague for couples including Charles Bridge sunsets, Prague Castle walks, Old Town Square dates, Vltava River cruises, Czech beer spa experiences, and budget-friendly Prague experiences.",
-    url: "https://myloveverse.com/date-ideas/prague", siteName: "LoveVerse", type: "article", locale: "en_US",
+    url: "https://www.myloveverse.com/date-ideas/prague", siteName: "LoveVerse", type: "article", locale: "en_US",
     publishedTime: "2026-07-28", modifiedTime: new Date().toISOString().split("T")[0], section: "Date Ideas",
     tags: ["Prague", "Date Ideas", "Romantic Places Prague", "Charles Bridge", "Prague Castle", "Old Town Square", "Prague Couple Activities", "Czech Romance"],
     images: [{ url: "https://images.unsplash.com/photo-1519677100203-a0e668c92439?q=80&w=1800&auto=format&fit=crop", width: 1200, height: 630, alt: "Romantic Charles Bridge sunset in Prague for couples" }],

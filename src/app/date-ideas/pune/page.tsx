@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Pune for Couples (2026) | Hills & Culture",
   description:
     "Discover 25 romantic date ideas in Pune for couples including hill station getaways, heritage walks, café hops, rooftop dinners, lakeside dates, vineyard visits, budget-friendly dates, and luxury experiences. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/pune",
+    canonical: "https://www.myloveverse.com/date-ideas/pune",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Pune for Couples (2026) | Hills & Culture",
     description:
       "Discover 25 romantic date ideas in Pune for couples including hill station getaways, heritage walks, café hops, rooftop dinners, lakeside dates, vineyard visits, budget-friendly dates, and luxury experiences.",
-    url: "https://myloveverse.com/date-ideas/pune",
+    url: "https://www.myloveverse.com/date-ideas/pune",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

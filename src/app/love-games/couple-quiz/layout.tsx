@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "date night games",
   ],
   alternates: {
-    canonical: "https://myloveverse.com/love-games/couple-quiz",
+    canonical: "https://www.myloveverse.com/love-games/couple-quiz",
   },
   robots: {
     index: true,
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Couple Quiz Challenge - How Well Do You Know Your Partner?",
     description:
       "Take the ultimate relationship challenge, compare answers, and discover your couple compatibility score.",
-    url: "https://myloveverse.com/love-games/couple-quiz",
+    url: "https://www.myloveverse.com/love-games/couple-quiz",
     siteName: "LoveVerse",
     type: "website",
     images: [

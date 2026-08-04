@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/good-night-love-letters",
+      "https://www.myloveverse.com/love-letters/good-night-love-letters",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read romantic good night love letters, heartfelt bedtime messages, emotional letter examples, and meaningful templates to end the day with love.",
 
     url:
-      "https://myloveverse.com/love-letters/good-night-love-letters",
+      "https://www.myloveverse.com/love-letters/good-night-love-letters",
 
     siteName: "LoveVerse",
 

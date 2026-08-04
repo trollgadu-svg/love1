@@ -24,7 +24,7 @@ export const authors: Record<string, Author> = {
     yearsExperience: 15,
     socialLinks: {
       linkedin: "https://www.linkedin.com/company/myloveverse",
-      website: "https://myloveverse.com/about",
+      website: "https://www.myloveverse.com/about",
     },
   },
   "marcus-bennett": {
@@ -44,7 +44,7 @@ export const authors: Record<string, Author> = {
     yearsExperience: 12,
     socialLinks: {
       instagram: "https://instagram.com/myloveverseofficial",
-      website: "https://myloveverse.com/about",
+      website: "https://www.myloveverse.com/about",
     },
   },
   "sophia-laurent": {
@@ -64,7 +64,7 @@ export const authors: Record<string, Author> = {
     yearsExperience: 9,
     socialLinks: {
       twitter: "https://twitter.com/myloveverse",
-      website: "https://myloveverse.com/about",
+      website: "https://www.myloveverse.com/about",
     },
   },
 };

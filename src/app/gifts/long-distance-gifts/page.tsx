@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/gifts/long-distance-gifts";
+const pageUrl = "https://www.myloveverse.com/gifts/long-distance-gifts";
 const siteName = "LoveVerse";
 
 import { Metadata } from 'next'
@@ -144,11 +144,11 @@ const TOC_ITEMS = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebPage", "@id": pageUrl, name: "Long Distance Relationship Gifts (2026) | LoveVerse", description: "The ultimate LDR gift guide. Compare ideas by budget, personality, occasion.", url: pageUrl, breadcrumb: { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com/" }, { "@type": "ListItem", position: 2, name: "Gifts", item: "https://myloveverse.com/gifts" }, { "@type": "ListItem", position: 3, name: "Long Distance Gifts", item: pageUrl }] } },
-    { "@type": "Article", headline: "Long Distance Relationship Gifts That Bridge The Miles", description: "The ultimate LDR gift guide.", datePublished: "2026-06-01", dateModified: "2026-06-15", author: { "@type": "Organization", name: "LoveVerse Editorial Team" }, publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://myloveverse.com/logo.png" } } },
+    { "@type": "WebPage", "@id": pageUrl, name: "Long Distance Relationship Gifts (2026) | LoveVerse", description: "The ultimate LDR gift guide. Compare ideas by budget, personality, occasion.", url: pageUrl, breadcrumb: { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com/" }, { "@type": "ListItem", position: 2, name: "Gifts", item: "https://www.myloveverse.com/gifts" }, { "@type": "ListItem", position: 3, name: "Long Distance Gifts", item: pageUrl }] } },
+    { "@type": "Article", headline: "Long Distance Relationship Gifts That Bridge The Miles", description: "The ultimate LDR gift guide.", datePublished: "2026-06-01", dateModified: "2026-06-15", author: { "@type": "Organization", name: "LoveVerse Editorial Team" }, publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/logo.png" } } },
     { "@type": "FAQPage", mainEntity: FAQS.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     { "@type": "ItemList", name: "Best Long Distance Gifts Ranked", numberOfItems: GIFT_IDEAS.length, itemListElement: GIFT_IDEAS.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: g.name })) },
-    { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png" },
+    { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png" },
   ],
 };
 

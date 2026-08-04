@@ -44,7 +44,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: {
     default: "LoveVerse | Love Surprises, Relationship Advice & Proposal Ideas",
     template: "%s | LoveVerse",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/about",
+      url: "https://www.myloveverse.com/about",
     },
   ],
   referrer: "origin-when-cross-origin",
@@ -106,7 +106,7 @@ export const metadata: Metadata = {
   ],
 
   openGraph: {
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     type: "website",
     locale: "en_US",
     siteName: "LoveVerse",
@@ -147,8 +147,8 @@ function GlobalSchemas() {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
-      logo: "https://myloveverse.com/LoveVerse.png",
+      url: "https://www.myloveverse.com",
+      logo: "https://www.myloveverse.com/LoveVerse.png",
       description:
         "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
       sameAs: [
@@ -161,12 +161,12 @@ function GlobalSchemas() {
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
       potentialAction: {
         "@type": "SearchAction",
         target: {
           "@type": "EntryPoint",
-          urlTemplate: "https://myloveverse.com/search?q={search_term_string}",
+          urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
         },
         "query-input": "required name=search_term_string",
       },

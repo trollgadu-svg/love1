@@ -300,7 +300,7 @@ const article: Article = {
     title: "How to Fix a Relationship: Step-by-Step Guide to Healing Together (2026)",
     description:
       "Learn how to fix a relationship with practical steps for both partners. Covers honest diagnosis, taking responsibility, rebuilding trust, and creating new patterns. Expert relationship advice from LoveVerse.",
-    canonical: "https://myloveverse.com/relationship-advice/problem-solving/how-to-fix-a-relationship",
+    canonical: "https://www.myloveverse.com/relationship-advice/problem-solving/how-to-fix-a-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to fix a relationship step-by-step guide",
     keywords: [

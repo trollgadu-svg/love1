@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Free First Kiss Calculator | Predict Your First Kiss | LoveVerse",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/first-kiss-calculator",
+      "https://www.myloveverse.com/love-tools/first-kiss-calculator",
   },
 
   robots: {
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
       "Predict when your first kiss could happen with our free First Kiss Calculator. Get instant romance insights and personalized compatibility results.",
 
     url:
-      "https://myloveverse.com/love-tools/first-kiss-calculator",
+      "https://www.myloveverse.com/love-tools/first-kiss-calculator",
 
     siteName: "LoveVerse",
 

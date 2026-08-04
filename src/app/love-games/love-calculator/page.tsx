@@ -324,14 +324,14 @@ export default function LoveCalculatorPage() {
 
   const shareResult = useCallback(async () => {
     if (!result) return;
-    const text = `❤️ LOVEVERSE LOVE CALCULATOR ❤️\n\n${result.yourName} ❤️ ${result.partnerName}\n${result.percentage}%\n${result.category}\n\nCalculate yours: myloveverse.com/love-games/love-calculator`;
-    try { await navigator.share({ title: "LoveVerse Love Calculator Result", text, url: "https://myloveverse.com/love-games/love-calculator" }); }
+    const text = `❤️ LOVEVERSE LOVE CALCULATOR ❤️\n\n${result.yourName} ❤️ ${result.partnerName}\n${result.percentage}%\n${result.category}\n\nCalculate yours: www.myloveverse.com/love-games/love-calculator`;
+    try { await navigator.share({ title: "LoveVerse Love Calculator Result", text, url: "https://www.myloveverse.com/love-games/love-calculator" }); }
     catch { await navigator.clipboard.writeText(text); }
   }, [result]);
 
   const copyResult = useCallback(async () => {
     if (!result) return;
-    const text = `❤️ LOVEVERSE LOVE CALCULATOR ❤️\n\n${result.yourName} ❤️ ${result.partnerName}\n${result.percentage}%\n${result.category}\n\nCalculate yours: myloveverse.com/love-games/love-calculator`;
+    const text = `❤️ LOVEVERSE LOVE CALCULATOR ❤️\n\n${result.yourName} ❤️ ${result.partnerName}\n${result.percentage}%\n${result.category}\n\nCalculate yours: www.myloveverse.com/love-games/love-calculator`;
     await navigator.clipboard.writeText(text);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
@@ -365,7 +365,7 @@ export default function LoveCalculatorPage() {
     ctx.fillText(result.category, canvas.width / 2, 460);
     ctx.fillStyle = "rgba(255,255,255,0.3)";
     ctx.font = "18px Arial";
-    ctx.fillText("myloveverse.com", canvas.width / 2, 560);
+    ctx.fillText("www.myloveverse.com", canvas.width / 2, 560);
     const link = document.createElement("a");
     link.download = `loveverse-${result.yourName}-${result.partnerName}.png`;
     link.href = canvas.toDataURL("image/png");
@@ -384,7 +384,7 @@ export default function LoveCalculatorPage() {
 
   /* Schema */
   const schemas = useMemo(() => {
-    const baseUrl = "https://myloveverse.com";
+    const baseUrl = "https://www.myloveverse.com";
     const pageUrl = `${baseUrl}/love-games/love-calculator`;
     return {
       "@context": "https://schema.org",
@@ -655,7 +655,7 @@ export default function LoveCalculatorPage() {
                     </h3>
                     <p className="text-[40px] sm:text-[64px] lg:text-[80px] leading-none font-black bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent mb-3 sm:mb-4">{result.percentage}%</p>
                     <p className="text-white/60 text-xs sm:text-lg font-bold tracking-wider mb-5 sm:mb-8">{result.category}</p>
-                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] uppercase">myloveverse.com</p>
+                    <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] uppercase">www.myloveverse.com</p>
                   </div>
                   <div className="mt-4 sm:mt-6 flex justify-center gap-3">
                     <button onClick={downloadResult} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/[0.06] border border-white/[0.1] text-white/60 hover:text-fuchsia-300 text-xs font-bold transition-all duration-300">

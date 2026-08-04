@@ -143,7 +143,7 @@ for(const r of Array.from(sitemapSet)){
   for(const c of candidates) if(fs.existsSync(c)){ file=c; break; }
   if(!file) continue;
   const content = fs.readFileSync(file,'utf8');
-  const expectedCanonical = `https://myloveverse.com${r}`;
+  const expectedCanonical = `https://www.myloveverse.com${r}`;
   // look for alternates.canonical
   const altMatch = content.match(/alternates\s*:\s*\{[\s\S]*?canonical\s*:\s*['\"]([^'\"]+)['\"]/);
   if(altMatch){ if(altMatch[1] !== expectedCanonical) issues.push({route:r,file: path.relative(ROOT,file),field:'alternates.canonical',value:altMatch[1],expected:expectedCanonical}); }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Free Relationship Readiness Test | Am I Ready for Love? | LoveVerse",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/relationship-readiness-test",
+      "https://www.myloveverse.com/love-tools/relationship-readiness-test",
   },
 
   robots: {
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
       "Discover if you're ready for a committed relationship with our free Relationship Readiness Test. Get instant insights into emotional readiness, communication, commitment, and long-term relationship success.",
 
     url:
-      "https://myloveverse.com/love-tools/relationship-readiness-test",
+      "https://www.myloveverse.com/love-tools/relationship-readiness-test",
 
     siteName: "LoveVerse",
 

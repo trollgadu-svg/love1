@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Kerala for Couples (2026) | Backwaters & Hill Stations",
   description:
     "Discover 25 romantic date ideas in Kerala for couples including houseboat cruises, tea plantation walks, beach sunsets, hill station getaways, Ayurvedic spa dates, wildlife safaris, and monsoon experiences. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/kerala",
+    canonical: "https://www.myloveverse.com/date-ideas/kerala",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Kerala for Couples (2026) | Backwaters & Hill Stations",
     description:
       "Discover 25 romantic date ideas in Kerala for couples including houseboat cruises, tea plantation walks, beach sunsets, hill station getaways, Ayurvedic spa dates, wildlife safaris, and monsoon experiences.",
-    url: "https://myloveverse.com/date-ideas/kerala",
+    url: "https://www.myloveverse.com/date-ideas/kerala",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

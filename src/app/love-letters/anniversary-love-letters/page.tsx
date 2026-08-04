@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Anniversary Love Letters (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/anniversary-love-letters",
+      "https://www.myloveverse.com/love-letters/anniversary-love-letters",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Discover romantic anniversary love letters, heartfelt anniversary messages, emotional letter examples, and meaningful words to celebrate your love journey together.",
 
     url:
-      "https://myloveverse.com/love-letters/anniversary-love-letters",
+      "https://www.myloveverse.com/love-letters/anniversary-love-letters",
 
     siteName: "LoveVerse",
 

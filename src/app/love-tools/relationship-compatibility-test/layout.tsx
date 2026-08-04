@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     "Relationship Compatibility Test & Couple Compatibility Quiz (Free)",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/relationship-compatibility-test",
+      "https://www.myloveverse.com/love-tools/relationship-compatibility-test",
   },
 
   robots: {
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
       "Discover how compatible you and your partner are with our free Relationship Compatibility Test. Get instant insights into trust, communication, emotional connection, and long-term relationship potential.",
 
     url:
-      "https://myloveverse.com/love-tools/relationship-compatibility-test",
+      "https://www.myloveverse.com/love-tools/relationship-compatibility-test",
 
     siteName: "LoveVerse",
 

@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "100+ Best Love Letters for Girlfriend – Examples (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/love-letters-for-girlfriend",
+      "https://www.myloveverse.com/love-letters/love-letters-for-girlfriend",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read romantic love letters for your girlfriend, heartfelt messages, emotional letter examples, and meaningful templates to express your deepest feelings.",
 
     url:
-      "https://myloveverse.com/love-letters/love-letters-for-girlfriend",
+      "https://www.myloveverse.com/love-letters/love-letters-for-girlfriend",
 
     siteName: "LoveVerse",
 

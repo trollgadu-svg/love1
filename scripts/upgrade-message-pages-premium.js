@@ -1350,7 +1350,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
   const { page } = await params;
   const currentPage = Number(page);
-  const pageUrl = "https://myloveverse.com/messages/${slug}/" + page;
+  const pageUrl = "https://www.myloveverse.com/messages/${slug}/" + page;
   const title = pageTitles[currentPage] ?? "${titleFallback} Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "${descFallback} " + currentPage + " of LoveVerse collection.";
   return {
@@ -1359,8 +1359,8 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
     keywords: [${catKeywords.map(k => '"' + k + '"').join(', ')}],
     alternates: { canonical: pageUrl },
     robots: { index: currentPage === 1, follow: true },
-    openGraph: { title, description: desc, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://myloveverse.com/images/${slug}-og.jpg", width: 1200, height: 630, alt: "${catName}" }], locale: "en_US", type: "article" },
-    twitter: { card: "summary_large_image", title, description: desc, images: ["https://myloveverse.com/images/${slug}-og.jpg"] },
+    openGraph: { title, description: desc, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://www.myloveverse.com/images/${slug}-og.jpg", width: 1200, height: 630, alt: "${catName}" }], locale: "en_US", type: "article" },
+    twitter: { card: "summary_large_image", title, description: desc, images: ["https://www.myloveverse.com/images/${slug}-og.jpg"] },
   };
 }
 
@@ -1378,19 +1378,19 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   return (
     <>
       {/* WebPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "${catName}", description: "${catDesc}", url: "https://myloveverse.com/messages/${slug}/" + page, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "${catName}", description: "${catDesc}", url: "https://www.myloveverse.com/messages/${slug}/" + page, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
       {/* Organization Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png", description: "Premium relationship messages, love quotes and romantic content for couples.", sameAs: [] }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png", description: "Premium relationship messages, love quotes and romantic content for couples.", sameAs: [] }) }} />
       {/* Speakable Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "${catName}", speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", ".speakable"] }, url: "https://myloveverse.com/messages/${slug}/" + page }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "${catName}", speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", ".speakable"] }, url: "https://www.myloveverse.com/messages/${slug}/" + page }) }} />
       {/* CollectionPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "${catName}", description: "${catDesc}", url: "https://myloveverse.com/messages/${slug}/" + page, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" }, about: { "@type": "Thing", name: "${catName}", description: "${catDesc}" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "${catName}", description: "${catDesc}", url: "https://www.myloveverse.com/messages/${slug}/" + page, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "${catName}", description: "${catDesc}" } }) }} />
       {/* Breadcrumb Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "${catName}", item: "https://myloveverse.com/messages/${slug}/" + page } ] }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://www.myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "${catName}", item: "https://www.myloveverse.com/messages/${slug}/" + page } ] }) }} />
       {/* FAQ Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: ${JSON.stringify(faqItems.map(f => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })))} }) }} />
       {/* ItemList Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", url: "https://myloveverse.com/messages/${slug}/" + page, itemListElement: messages.map((msg, index) => ({ "@type": "ListItem", position: index + 1, name: msg })) }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", url: "https://www.myloveverse.com/messages/${slug}/" + page, itemListElement: messages.map((msg, index) => ({ "@type": "ListItem", position: index + 1, name: msg })) }) }} />
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <MessageCollectionPage title="${catName}" description="${catDesc}" tag="${cat.tag}" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="${routeBase}" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} />
       </div>

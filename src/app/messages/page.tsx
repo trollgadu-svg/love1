@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/messages";
+const pageUrl = "https://www.myloveverse.com/messages";
 
 // src/app/messages/page.tsx
 
@@ -469,11 +469,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse",
     description: "Discover romantic love messages, good morning texts, good night wishes, anniversary messages, birthday texts, apology notes, flirty messages, emotional paragraphs and heartfelt love notes.",
-    url: "https://myloveverse.com/messages",
+    url: "https://www.myloveverse.com/messages",
     siteName: "LoveVerse",
     images: [
       {
-        url: "https://myloveverse.com/og/messages-og.jpg",
+        url: "https://www.myloveverse.com/og/messages-og.jpg",
         width: 1200,
         height: 630,
         alt: "Romantic Love Messages by LoveVerse",
@@ -486,7 +486,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Love Messages for Him & Her | 5000+ Romantic Texts",
     description: "Explore emotional love messages, romantic texts, heartfelt notes and unforgettable relationship messages.",
-    images: ["https://myloveverse.com/og/messages-og.jpg"],
+    images: ["https://www.myloveverse.com/og/messages-og.jpg"],
   },
   robots: {
     index: true,
@@ -510,13 +510,13 @@ export default function MessagesPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://myloveverse.com",
+        item: "https://www.myloveverse.com",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Messages",
-        item: "https://myloveverse.com/messages",
+        item: "https://www.myloveverse.com/messages",
       },
     ],
   };
@@ -528,7 +528,7 @@ export default function MessagesPage() {
       "@type": "ListItem",
       position: index + 1,
       name: item.title,
-      url: `https://myloveverse.com${item.href}`,
+      url: `https://www.myloveverse.com${item.href}`,
     })),
   };
 
@@ -574,11 +574,11 @@ export default function MessagesPage() {
             "@type": "CollectionPage",
             name: "Romantic Love Messages Collection",
             description: "Explore romantic love messages, good morning texts, good night wishes, anniversary messages, birthday texts, apology notes, flirty messages, emotional paragraphs and heartfelt love notes.",
-            url: "https://myloveverse.com/messages",
+            url: "https://www.myloveverse.com/messages",
             publisher: {
               "@type": "Organization",
               name: "LoveVerse",
-              url: "https://myloveverse.com",
+              url: "https://www.myloveverse.com",
             },
           }),
         }}

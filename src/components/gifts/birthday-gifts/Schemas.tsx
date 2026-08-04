@@ -5,7 +5,7 @@
 
 import { FAQS } from '@/data/birthday-gifts/data';
 
-const BASE_URL = 'https://myloveverse.com';
+const BASE_URL = 'https://www.myloveverse.com';
 
 export function BirthdayGiftsSchemas() {
   const jsonLd = {
@@ -109,7 +109,7 @@ export function BirthdayGiftsSchemas() {
         publisher: {
           '@type': 'Organization',
           name: 'LoveVerse',
-          logo: { '@type': 'ImageObject', url: 'https://myloveverse.com/logo.png' },
+          logo: { '@type': 'ImageObject', url: 'https://www.myloveverse.com/logo.png' },
         },
         datePublished: '2026-01-15',
         dateModified: '2026-07-20',
@@ -121,7 +121,7 @@ export function BirthdayGiftsSchemas() {
         '@id': `${BASE_URL}/#organization`,
         name: 'LoveVerse',
         url: BASE_URL,
-        logo: 'https://myloveverse.com/logo.png',
+        logo: 'https://www.myloveverse.com/logo.png',
         description: 'Where Love Stories Begin — Romantic gifts, date ideas, love tools, and relationship inspiration.',
         sameAs: [
           'https://instagram.com/myloveverseofficial',

@@ -21,12 +21,12 @@ export const metadata: Metadata = {
   description: metaDescription,
   keywords: 'romantic gifts under 5000, luxury gifts under 5000, premium gift ideas, gifts under 5000 for girlfriend, gifts under 5000 for boyfriend',
   alternates: {
-    canonical: "https://myloveverse.com/gifts/under-5000",
+    canonical: "https://www.myloveverse.com/gifts/under-5000",
   },
   openGraph: {
     title: ogTitle,
     description: metaDescription,
-    url: "https://myloveverse.com/gifts/under-5000",
+    url: "https://www.myloveverse.com/gifts/under-5000",
     type: "website",
     siteName: "LoveVerse",
     images: [
@@ -55,7 +55,7 @@ const PriceTag = ({ inr }: { inr: number }) => (
 
 export default function Under5000Page() {
   const allGifts = [...topFeaturedGifts, ...remainingGifts];
-  const currentUrl = "https://myloveverse.com/gifts/under-5000";
+  const currentUrl = "https://www.myloveverse.com/gifts/under-5000";
 
   return (
     <main className="min-h-screen bg-white">
@@ -68,9 +68,9 @@ export default function Under5000Page() {
           url: currentUrl,
           name: ogTitle,
           description: metaDescription,
-          isPartOf: { '@id': 'https://myloveverse.com/#website' },
+          isPartOf: { '@id': 'https://www.myloveverse.com/#website' },
           about: { '@type': 'Thing', name: 'Premium Romantic Gifts Under ₹5,000' },
-          author: { '@type': 'Organization', name: 'LoveVerse', url: 'https://myloveverse.com/about' },
+          author: { '@type': 'Organization', name: 'LoveVerse', url: 'https://www.myloveverse.com/about' },
           datePublished: '2026-01-01',
           dateModified: '2026-06-01',
           breadcrumb: { '@id': `${currentUrl}#breadcrumb` },
@@ -93,9 +93,9 @@ export default function Under5000Page() {
         __html: JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'Organization',
-          '@id': 'https://myloveverse.com/#organization',
+          '@id': 'https://www.myloveverse.com/#organization',
           name: 'LoveVerse',
-          url: 'https://myloveverse.com',
+          url: 'https://www.myloveverse.com',
           description: 'LoveVerse helps couples express love through curated gifts, relationship advice, and romantic ideas.',
           foundingDate: '2024',
         })
@@ -105,8 +105,8 @@ export default function Under5000Page() {
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': `${currentUrl}#breadcrumb`, itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
-          { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' },
+          { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
           { '@type': 'ListItem', position: 3, name: 'Under ₹5,000', item: currentUrl },
         ]})
       }} />

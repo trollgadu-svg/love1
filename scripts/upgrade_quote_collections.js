@@ -195,7 +195,7 @@ const collections = [
     title: 'Cute Love Quotes',
     tag: 'Cute Romantic Collection',
     heroImage: 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=500&fit=crop',
-    ogImage: 'https://myloveverse.com/images/cute-love-og.jpg',
+    ogImage: 'https://www.myloveverse.com/images/cute-love-og.jpg',
     description: 'Explore adorable cute love quotes, sweet couple messages, romantic relationship captions, and beautiful words written for couples deeply in love.',
     pageTitles: {
       1: "500+ Cute Love Quotes for Couples | LoveVerse",
@@ -238,7 +238,7 @@ const collections = [
     title: 'Beautiful Friendship Quotes',
     tag: 'Friendship Collection',
     heroImage: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&h=500&fit=crop',
-    ogImage: 'https://myloveverse.com/images/friendship-og.jpg',
+    ogImage: 'https://www.myloveverse.com/images/friendship-og.jpg',
     description: 'Explore beautiful friendship quotes, heart touching best friend messages, emotional friendship captions, deep true friend sayings, and meaningful words for your bestie.',
     pageTitles: {
       1: "500+ Beautiful Friendship Quotes for Friends | LoveVerse",
@@ -281,7 +281,7 @@ const collections = [
     title: 'Heart Touching Love Quotes',
     tag: 'Emotional Romantic Collection',
     heroImage: 'https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=1200&h=500&fit=crop',
-    ogImage: 'https://myloveverse.com/images/heart-touching-og.jpg',
+    ogImage: 'https://www.myloveverse.com/images/heart-touching-og.jpg',
     description: 'Discover emotional heart touching love quotes, deep romantic feelings, unforgettable relationship words, soulful messages, and beautiful captions for couples deeply in love.',
     pageTitles: {
       1: "500+ Heart Touching Love Quotes for Couples | LoveVerse",
@@ -324,7 +324,7 @@ const collections = [
     title: 'Good Morning Love Quotes',
     tag: 'Morning Romantic Collection',
     heroImage: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&h=500&fit=crop',
-    ogImage: 'https://myloveverse.com/images/good-morning-og.jpg',
+    ogImage: 'https://www.myloveverse.com/images/good-morning-og.jpg',
     description: 'Discover sweet good morning love quotes, romantic wake-up messages, beautiful sunrise captions, emotional morning wishes, and heartfelt words to start your partner\'s day with love.',
     pageTitles: {
       1: "500+ Good Morning Love Quotes for Couples | LoveVerse",
@@ -657,7 +657,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const currentPage = Number(page);
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const quotesPreview = ${importName}.slice(start, start + 3).join(" • ");
-  const pageUrl = \`https://myloveverse.com/quotes/${slug}/\${page}\`;
+  const pageUrl = \`https://www.myloveverse.com/quotes/${slug}/\${page}\`;
   const title = pageTitles[currentPage] ?? \`${title} - Page \${currentPage} | LoveVerse\`;
   const description = pageDescriptions[currentPage] ?? \`Discover beautiful ${title.toLowerCase()}, romantic messages, and heartfelt wishes. Page \${currentPage} of our collection. Featuring quotes like: \${quotesPreview}\`;
 
@@ -681,7 +681,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
   const end = start + QUOTES_PER_PAGE;
   const quotes = ${importName}.slice(start, end);
   const totalPages = Math.ceil(${importName}.length / QUOTES_PER_PAGE);
-  const pageUrl = \`https://myloveverse.com/quotes/${slug}/\${page}\`;
+  const pageUrl = \`https://www.myloveverse.com/quotes/${slug}/\${page}\`;
 
   if (quotes.length === 0) notFound();
 
@@ -697,7 +697,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           name: "500+ ${title}",
           description: "${descriptionText}",
           url: pageUrl,
-          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
+          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -705,8 +705,8 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://myloveverse.com/quotes" },
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" },
             { "@type": "ListItem", position: 3, name: "${title}", item: pageUrl },
           ],
         }),

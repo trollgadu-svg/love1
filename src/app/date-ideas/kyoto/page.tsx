@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Kyoto for Couples (2026) | Temples & Cherry Blossom Romance",
   description:
     "Discover 25 romantic date ideas in Kyoto for couples including bamboo grove walks, geisha district evenings, Fushimi Inari shrine visits, traditional tea ceremonies, Arashiyama river dates, Kinkaku-ji golden temple visits, Pontocho riverside dining, and budget-friendly Kyoto experiences. Curated by LoveVerse.",
@@ -42,12 +42,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/kyoto",
+    canonical: "https://www.myloveverse.com/date-ideas/kyoto",
   },
 
   robots: {
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Kyoto for Couples (2026) | Temples & Cherry Blossom Romance",
     description:
       "Discover 25 romantic date ideas in Kyoto for couples including bamboo grove walks, geisha district evenings, Fushimi Inari shrine visits, traditional tea ceremonies, Arashiyama river dates, Kinkaku-ji golden temple visits, Pontocho riverside dining, and budget-friendly Kyoto experiences.",
-    url: "https://myloveverse.com/date-ideas/kyoto",
+    url: "https://www.myloveverse.com/date-ideas/kyoto",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

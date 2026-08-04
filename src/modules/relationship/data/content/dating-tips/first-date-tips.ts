@@ -997,7 +997,7 @@ const article: Article = {
     title: "First Date Tips: 25 Expert Strategies for a Successful First Date (2026)",
     description:
       "The definitive first date tips guide. 25 expert-backed strategies covering preparation, conversation, body language, what to avoid, best date ideas, after-date etiquette, and real-life examples. Research-informed and ready for your next date.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/first-date-tips",
+    canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/first-date-tips",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "First date tips comprehensive guide with 25 expert strategies",
     keywords: [

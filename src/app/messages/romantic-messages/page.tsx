@@ -3,7 +3,7 @@ import PageComponent, { generateMetadata as generateCollectionMetadata } from ".
 
 export async function generateMetadata(): Promise<Metadata> {
   const metadata = await generateCollectionMetadata({ params: Promise.resolve({ page: "1" }) });
-  const canonicalUrl = "https://myloveverse.com/messages/romantic-messages";
+  const canonicalUrl = "https://www.myloveverse.com/messages/romantic-messages";
 
   return {
     ...metadata,

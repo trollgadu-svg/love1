@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Best Romantic Date Ideas in Delhi for Couples (2026) - Most Loved",
   description:
     "Discover 25 romantic date ideas in Delhi for couples including rooftop restaurants, heritage walks, luxury dining, budget dates, first dates, anniversary ideas, winter dates, monsoon dates and hidden gems. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/delhi",
+    canonical: "https://www.myloveverse.com/date-ideas/delhi",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "Best Romantic Date Ideas in Delhi for Couples (2026) - Most Loved",
     description:
       "Discover 25 romantic date ideas in Delhi for couples including rooftop restaurants, heritage walks, luxury dining, budget dates, first dates, anniversary ideas, winter dates, monsoon dates and hidden gems.",
-    url: "https://myloveverse.com/date-ideas/delhi",
+    url: "https://www.myloveverse.com/date-ideas/delhi",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

@@ -3,7 +3,7 @@ import Script from "next/script";
 import { SmartImage } from "@/components/ui/SmartImage"
 import { getSEOTitle } from '@/lib/seo-utils';;
 import { Metadata } from "next";
-const pageUrl = "https://myloveverse.com/travel/best-romantic-destinations";
+const pageUrl = "https://www.myloveverse.com/travel/best-romantic-destinations";
 
 import {
   Heart, Sparkles, Gem, Plane, Ship, Wine, PartyPopper,
@@ -54,16 +54,16 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Best Romantic Destinations For Couples In 2026",
     description: "Explore the most romantic destinations worldwide for couple travel, anniversaries and intimate escapes.",
-    url: "https://myloveverse.com/travel/best-romantic-destinations",
+    url: "https://www.myloveverse.com/travel/best-romantic-destinations",
     siteName: "LoveVerse",
     type: "website",
-    images: [{ url: "https://myloveverse.com/images/romantic-destinations-cover.jpg", width: 1200, height: 630, alt: "Best Romantic Destinations for Couples" }],
+    images: [{ url: "https://www.myloveverse.com/images/romantic-destinations-cover.jpg", width: 1200, height: 630, alt: "Best Romantic Destinations for Couples" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
     description: "Plan your next romantic escape with the top destinations, planning advice and couple travel inspiration.",
-    images: ["https://myloveverse.com/images/romantic-destinations-cover.jpg"],
+    images: ["https://www.myloveverse.com/images/romantic-destinations-cover.jpg"],
   },
   robots: { index: true, follow: true },
   authors: [{ name: "LoveVerse Travel Team" }],
@@ -262,18 +262,18 @@ const footerHubLinks = [
 
 export default function BestRomanticDestinationsPage() {
   const schemas = [
-    { "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png" },
-    { "@context": "https://schema.org", "@type": "WebSite", name: "LoveVerse", url: "https://myloveverse.com" },
-    { "@context": "https://schema.org", "@type": "CollectionPage", name: "Best Romantic Destinations", description: "A curated collection of the world's most romantic destinations for couples.", url: "https://myloveverse.com/travel/best-romantic-destinations" },
+    { "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png" },
+    { "@context": "https://schema.org", "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" },
+    { "@context": "https://schema.org", "@type": "CollectionPage", name: "Best Romantic Destinations", description: "A curated collection of the world's most romantic destinations for couples.", url: "https://www.myloveverse.com/travel/best-romantic-destinations" },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Travel", item: "https://myloveverse.com/travel" },
-      { "@type": "ListItem", position: 3, name: "Best Romantic Destinations", item: "https://myloveverse.com/travel/best-romantic-destinations" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
+      { "@type": "ListItem", position: 3, name: "Best Romantic Destinations", item: "https://www.myloveverse.com/travel/best-romantic-destinations" },
     ]},
     { "@context": "https://schema.org", "@type": "Article", headline: "Best Romantic Destinations For Couples", description: "A complete guide to the world's top romantic destinations for couples.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" }, datePublished: "2026-06-05", dateModified: "2026-06-24" },
-    { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Romantic Destinations", description: "A comprehensive travel guide for the world's most romantic destinations.", url: "https://myloveverse.com/travel/best-romantic-destinations" },
+    { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Romantic Destinations", description: "A comprehensive travel guide for the world's most romantic destinations.", url: "https://www.myloveverse.com/travel/best-romantic-destinations" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqEntries.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
-    { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://myloveverse.com${d.href}`, name: d.name })) },
+    { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://www.myloveverse.com${d.href}`, name: d.name })) },
   ];
 
   return (

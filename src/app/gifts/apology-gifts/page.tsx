@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Apology Gifts That Speak From The Heart | LoveVerse',
     description: 'Meaningful apology gifts curated to help you express regret and rebuild connection. From personalized keepsakes to heartfelt experiences for her or him.',
-    url: 'https://myloveverse.com/gifts/apology-gifts',
+    url: 'https://www.myloveverse.com/gifts/apology-gifts',
     siteName: 'LoveVerse',
     images: [{ url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg', width: 1200, height: 630, alt: 'Meaningful Apology Gifts - LoveVerse' }],
     locale: 'en_US',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     description: 'Curated apology gifts to help you express regret and rebuild connection with a meaningful keepsake or experience.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg'],
   },
-  alternates: { canonical: 'https://myloveverse.com/gifts/apology-gifts' },
+  alternates: { canonical: 'https://www.myloveverse.com/gifts/apology-gifts' },
 };
 
 const images = {
@@ -59,7 +59,7 @@ const images = {
 const BUILD_DATE = "July 20, 2026";
 const PUBLISHED_DATE = "2026-01-15";
 const MODIFIED_DATE = "2026-07-20";
-const BASE_URL = 'https://myloveverse.com';
+const BASE_URL = 'https://www.myloveverse.com';
 
 // ── Shared data (module-level, avoids duplication) ────────────────
 const FAQS = [
@@ -156,7 +156,7 @@ function getStructuredData() {
         publisher: {
           '@type': 'Organization',
           name: 'LoveVerse',
-          logo: { '@type': 'ImageObject', url: 'https://myloveverse.com/logo.png' },
+          logo: { '@type': 'ImageObject', url: 'https://www.myloveverse.com/logo.png' },
         },
         datePublished: PUBLISHED_DATE,
         dateModified: MODIFIED_DATE,
@@ -181,7 +181,7 @@ function getStructuredData() {
         '@id': `${BASE_URL}/#organization`,
         name: 'LoveVerse',
         url: BASE_URL,
-        logo: 'https://myloveverse.com/logo.png',
+        logo: 'https://www.myloveverse.com/logo.png',
         description: 'Where Love Stories Begin — Romantic gifts, date ideas, love tools, and relationship inspiration.',
         sameAs: [
           'https://instagram.com/myloveverseofficial',

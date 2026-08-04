@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   keywords:
     'soulmate gifts, meaningful gifts for soulmate, gifts for my forever person, deep romantic gifts, soulmate jewelry, memory gifts for soulmate, luxury romantic gifts',
   openGraph: {
-    url: "https://myloveverse.com/gifts/soulmate-gifts",
+    url: "https://www.myloveverse.com/gifts/soulmate-gifts",
     title: 'Soulmate Gifts (2026): 101 Deep & Meaningful Gift Ideas For Your Forever Person | LoveVerse',
     description:
       'Discover soulmate gifts that celebrate connection, destiny, memories, and forever love through keepsakes, experiences, jewelry, and personalized ideas.',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
       'Explore meaningful soulmate gifts, personalized keepsakes, luxury experiences, and unforgettable romantic ideas for your forever person.',
   },
   alternates: {
-    canonical: "https://myloveverse.com/gifts/soulmate-gifts",
+    canonical: "https://www.myloveverse.com/gifts/soulmate-gifts",
   },
 };
 
@@ -1361,9 +1361,9 @@ export default function SoulmateGiftsPage() {
             {
               '@type': 'BreadcrumbList',
               itemListElement: [
-                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com/' },
-                { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
-                { '@type': 'ListItem', position: 3, name: 'Soulmate Gifts', item: 'https://myloveverse.com/gifts/soulmate-gifts' },
+                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com/' },
+                { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
+                { '@type': 'ListItem', position: 3, name: 'Soulmate Gifts', item: 'https://www.myloveverse.com/gifts/soulmate-gifts' },
               ],
             },
             {

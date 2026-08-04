@@ -232,5 +232,5 @@ export async function shareLetter(letter: string, title: string = "A Love Letter
 
 export function generateShareLink(letter: string): string {
   // Simple approach: encode and create a data URL
-  return `https://myloveverse.com/share?letter=${encodeURIComponent(letter.substring(0, 500))}`;
+  return `https://www.myloveverse.com/share?letter=${encodeURIComponent(letter.substring(0, 500))}`;
 }

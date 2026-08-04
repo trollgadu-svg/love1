@@ -29,7 +29,7 @@ for (const dir of TARGET_DIRS) {
 		let content = fs.readFileSync(f, 'utf8');
 		const orig = content;
 		for (const [s, d] of Object.entries(mapping)) {
-			const variants = [s, 'https://myloveverse.com' + s, 'https://www.myloveverse.com' + s];
+			const variants = [s, 'https://www.myloveverse.com' + s, 'https://www.myloveverse.com' + s];
 			for (const v of variants) {
 				const esc = v.replace(/[.*+?^${}()|[\\]\\]/g, '\\$&');
 				content = content.replace(new RegExp(esc, 'g'), d);

@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   keywords:
     'best wedding gifts, wedding gifts 2026, wedding gifts for newlyweds, luxury wedding gifts, personalized wedding gifts, wedding registry gifts, wedding keepsakes, wedding experience gifts',
   openGraph: {
-    url: "https://myloveverse.com/gifts/wedding-gifts",
+    url: "https://www.myloveverse.com/gifts/wedding-gifts",
     title: 'Best Wedding Gifts (2026): 101 Thoughtful, Luxury & Meaningful Ideas For Newlyweds | LoveVerse',
     description:
       'Discover the best wedding gifts for newlyweds, couples, friends, and family. Explore personalized keepsakes, luxury wedding gifts, registry favorites, experience gifts, and meaningful ideas that celebrate a lifetime of love.',
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
       'Explore the strongest wedding gift ideas for newlyweds and couples. From luxury experiences to personalized keepsakes, find the perfect gift for every relationship and budget.',
   },
   alternates: {
-    canonical: 'https://myloveverse.com/gifts/wedding-gifts',
+    canonical: 'https://www.myloveverse.com/gifts/wedding-gifts',
   },
 };
 
@@ -303,8 +303,8 @@ const schemaData = {
   '@graph': [
     {
       '@type': 'WebPage',
-      '@id': 'https://myloveverse.com/gifts/wedding-gifts',
-      'url': 'https://myloveverse.com/gifts/wedding-gifts',
+      '@id': 'https://www.myloveverse.com/gifts/wedding-gifts',
+      'url': 'https://www.myloveverse.com/gifts/wedding-gifts',
       'name': 'Best Wedding Gifts (2026): 101 Thoughtful, Luxury & Meaningful Ideas For Newlyweds',
       'description':
         'Discover the best wedding gifts for newlyweds, couples, friends, and family. Explore personalized keepsakes, luxury wedding gifts, registry favorites, experience gifts, and meaningful ideas that celebrate a lifetime of love.',
@@ -316,14 +316,14 @@ const schemaData = {
     {
       '@type': 'Organization',
       'name': 'LoveVerse',
-      'url': 'https://myloveverse.com',
+      'url': 'https://www.myloveverse.com',
     },
     {
       '@type': 'BreadcrumbList',
       'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://myloveverse.com/' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Gifts', 'item': 'https://myloveverse.com/gifts' },
-        { '@type': 'ListItem', 'position': 3, 'name': 'Wedding Gifts', 'item': 'https://myloveverse.com/gifts/wedding-gifts' },
+        { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://www.myloveverse.com/' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Gifts', 'item': 'https://www.myloveverse.com/gifts' },
+        { '@type': 'ListItem', 'position': 3, 'name': 'Wedding Gifts', 'item': 'https://www.myloveverse.com/gifts/wedding-gifts' },
       ],
     },
     {

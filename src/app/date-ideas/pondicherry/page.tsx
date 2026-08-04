@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Pondicherry for Couples (2026) | French Quarter & Beach Town",
   description:
     "Discover 25 romantic date ideas in Pondicherry for couples including French Quarter walks, Promenade Beach sunsets, Auroville visits, rooftop dinners, heritage hotel stays, Serenity Beach surfing, White Town café hopping, and budget-friendly Pondicherry experiences. Curated by LoveVerse.",
@@ -41,12 +41,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/pondicherry",
+    canonical: "https://www.myloveverse.com/date-ideas/pondicherry",
   },
 
   robots: {
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Pondicherry for Couples (2026) | French Quarter & Beach Town",
     description:
       "Discover 25 romantic date ideas in Pondicherry for couples including French Quarter walks, Promenade Beach sunsets, Auroville visits, rooftop dinners, heritage hotel stays, Serenity Beach surfing, White Town café hopping, and budget-friendly Pondicherry experiences.",
-    url: "https://myloveverse.com/date-ideas/pondicherry",
+    url: "https://www.myloveverse.com/date-ideas/pondicherry",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

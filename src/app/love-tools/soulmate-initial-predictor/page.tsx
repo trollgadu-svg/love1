@@ -291,7 +291,7 @@ export default function SoulmateInitialPredictorPage() {
 
   const handleShare = (platform?: string) => {
     const shareText = `✨ My predicted soulmate initial is ${predictedInitial} ✨\n\nDiscover yours on LoveVerse.`;
-    const url = "https://myloveverse.com/love-tools/soulmate-initial-predictor";
+    const url = "https://www.myloveverse.com/love-tools/soulmate-initial-predictor";
 
     if (platform === "whatsapp") {
       window.open(`https://wa.me/?text=${encodeURIComponent(shareText + "\n\n" + url)}`, "_blank");
@@ -331,7 +331,7 @@ export default function SoulmateInitialPredictorPage() {
             applicationCategory: "EntertainmentApplication",
             operatingSystem: "Web",
             description: "Reveal your soulmate's predicted initial and unlock a personalized love destiny reading. Discover romantic insights, personality matches and future relationship possibilities with LoveVerse.",
-            url: "https://myloveverse.com/love-tools/soulmate-initial-predictor",
+            url: "https://www.myloveverse.com/love-tools/soulmate-initial-predictor",
             offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
           }),
         }}
@@ -343,9 +343,9 @@ export default function SoulmateInitialPredictorPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "Soulmate Initial Predictor", item: "https://myloveverse.com/love-tools/soulmate-initial-predictor" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "Soulmate Initial Predictor", item: "https://www.myloveverse.com/love-tools/soulmate-initial-predictor" },
             ],
           }),
         }}

@@ -64,12 +64,12 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Compatibility Tests for Couples — Free Relationship & Love Compatibility Quizzes | LoveVerse",
     description: "Take free relationship compatibility tests. Deep-dive assessments to understand alignment in values, communication, lifestyle, emotional connection, and future goals.",
-    url: "https://myloveverse.com/love-tools/categories/compatibility-tests",
+    url: "https://www.myloveverse.com/love-tools/categories/compatibility-tests",
     siteName: "LoveVerse",
     type: "website",
     images: [
       {
-        url: "https://myloveverse.com/og/love-tools.jpg",
+        url: "https://www.myloveverse.com/og/love-tools.jpg",
         width: 1200,
         height: 630,
         alt: "LoveVerse Compatibility Tests for Couples — Free relationship and love compatibility quizzes",
@@ -80,10 +80,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Free Compatibility Calculators | Relationship Tests | LoveVerse",
     description: "Take free relationship compatibility tests. Understand alignment in values, communication, lifestyle, and future goals.",
-    images: ["https://myloveverse.com/og/love-tools.jpg"],
+    images: ["https://www.myloveverse.com/og/love-tools.jpg"],
   },
   alternates: {
-    canonical: "https://myloveverse.com/love-tools/categories/compatibility-tests",
+    canonical: "https://www.myloveverse.com/love-tools/categories/compatibility-tests",
   },
 };
 
@@ -167,7 +167,7 @@ const compatibilityTypes = [
 
 export default function CompatibilityTestsPage() {
   const catTools = loveTools.filter((t) => t.category === "compatibility-tests");
-  const SITE_URL = "https://myloveverse.com";
+  const SITE_URL = "https://www.myloveverse.com";
   const compatibilityToolItems = [
     { name: "Relationship Compatibility Test", url: "/love-tools/relationship-compatibility-test", description: "Deep relationship analysis across values, communication, lifestyle, emotional connection, and future goals." },
     { name: "Marriage Compatibility Test", url: "/love-tools/marriage-compatibility-test", description: "Evaluate communication, trust, finances, family values, and future goals for marriage readiness." },

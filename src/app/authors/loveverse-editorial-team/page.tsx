@@ -6,7 +6,7 @@ import { memo } from "react";
 
 // ─── Static Data ────────────────────────────────────────────────────────────
 
-const SITE_URL = "https://myloveverse.com";
+const SITE_URL = "https://www.myloveverse.com";
 const PAGE_URL = `${SITE_URL}/authors/loveverse-editorial-team`;
 const LOGO_URL = `${SITE_URL}/logo.png`;
 const SITE_NAME = "LoveVerse";

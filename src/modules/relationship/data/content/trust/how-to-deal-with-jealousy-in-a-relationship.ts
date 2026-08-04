@@ -429,7 +429,7 @@ const article: Article = {
     description:
       "Learn how to deal with jealousy in a relationship with 15 practical strategies. Discover what causes jealousy, how to communicate about it, and when to seek help. Expert-backed guide from LoveVerse.",
     canonical:
-      "https://myloveverse.com/relationship-advice/trust/how-to-deal-with-jealousy-in-a-relationship",
+      "https://www.myloveverse.com/relationship-advice/trust/how-to-deal-with-jealousy-in-a-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt:
       "How to deal with jealousy in a relationship - 15 practical strategies from LoveVerse",

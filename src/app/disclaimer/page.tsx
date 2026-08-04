@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     "Read the LoveVerse disclaimer regarding proposal ideas, quotes, stories, romantic experiences, and website content.",
   alternates: {
-    canonical: "https://myloveverse.com/disclaimer",
+    canonical: "https://www.myloveverse.com/disclaimer",
   },
 
     openGraph: {
       title: "General Information",
       description: "Read the LoveVerse disclaimer regarding proposal ideas, quotes, stories, romantic experiences, and website content.",
-      url: "https://myloveverse.com/disclaimer",
+      url: "https://www.myloveverse.com/disclaimer",
       type: "website",
       siteName: "LoveVerse",
       images: [

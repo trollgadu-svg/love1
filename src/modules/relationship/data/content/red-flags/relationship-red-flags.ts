@@ -542,7 +542,7 @@ const article: Article = {
     title: "Relationship Red Flags: 15 Warning Signs You Should Never Ignore (2026)",
     description:
       "Discover the 15 biggest relationship red flags — from gaslighting to financial control — plus why people ignore them, how to spot yellow flags, and therapist-backed advice on what to do next.",
-    canonical: "https://myloveverse.com/relationship-advice/red-flags/relationship-red-flags",
+    canonical: "https://www.myloveverse.com/relationship-advice/red-flags/relationship-red-flags",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Relationship red flags warning signs guide — 15 patterns to watch for",
     keywords: [

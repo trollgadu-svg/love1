@@ -517,7 +517,7 @@ const article: Article = {
     description:
       "Learn the 30 clearest signs he likes you — from texting habits and body language to nervous signals and the difference between attraction and readiness. Expert dating advice from LoveVerse relationship coaches.",
     canonical:
-      "https://myloveverse.com/relationship-advice/dating-tips/signs-he-likes-you",
+      "https://www.myloveverse.com/relationship-advice/dating-tips/signs-he-likes-you",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Signs he likes you guide with 30 signals",
     keywords: [

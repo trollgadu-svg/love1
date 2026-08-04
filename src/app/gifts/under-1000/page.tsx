@@ -10,12 +10,12 @@ export const metadata: Metadata = {
   title: "35 Romantic Gifts Under ₹1,000 (2026) | Gifts for Girlfriend & Boyfriend",
   description: 'Discover beautiful romantic gifts under ₹1,000 ($12) for girlfriends, boyfriends, and couples. Affordable luxury gift ideas with premium presentation.',
   alternates: {
-    canonical: "https://myloveverse.com/gifts/under-1000",
+    canonical: "https://www.myloveverse.com/gifts/under-1000",
   },
     openGraph: {
       title: "35 Romantic Gifts Under ₹1,000 (2026)",
       description: "Discover beautiful romantic gifts under ₹1,000 ($12) for girlfriends, boyfriends, and couples. Affordable luxury gift ideas with premium presentation.",
-      url: "https://myloveverse.com/gifts/under-1000",
+      url: "https://www.myloveverse.com/gifts/under-1000",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -130,17 +130,17 @@ export default function Under1000Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'Organization',
-          name: 'LoveVerse', url: 'https://myloveverse.com',
-          logo: 'https://myloveverse.com/logo.png',
+          name: 'LoveVerse', url: 'https://www.myloveverse.com',
+          logo: 'https://www.myloveverse.com/logo.png',
           description: 'Premium romantic gift guides and relationship inspiration.',
           foundingDate: '2024', founder: { '@type': 'Person', name: 'LoveVerse Team' },
-          sameAs: ['https://myloveverse.com']
+          sameAs: ['https://www.myloveverse.com']
         })
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'WebSite',
-          name: 'LoveVerse', url: 'https://myloveverse.com',
+          name: 'LoveVerse', url: 'https://www.myloveverse.com',
           description: 'Premium romantic gift guides, relationship advice, and love tools.',
           publisher: { '@type': 'Organization', name: 'LoveVerse' }
         })
@@ -149,8 +149,8 @@ export default function Under1000Page() {
         __html: JSON.stringify({
           '@context': 'https://schema.org', '@type': 'CollectionPage',
           name: '35 Romantic Gifts Under ₹1,000', description: 'A curated collection of premium romantic gifts under ₹1,000 ($12) that feel thoughtful and luxurious.',
-          url: 'https://myloveverse.com/gifts/under-1000',
-          isPartOf: { '@type': 'WebSite', name: 'LoveVerse', url: 'https://myloveverse.com' },
+          url: 'https://www.myloveverse.com/gifts/under-1000',
+          isPartOf: { '@type': 'WebSite', name: 'LoveVerse', url: 'https://www.myloveverse.com' },
           about: { '@type': 'Thing', name: 'Romantic Gifts Under ₹1,000' },
           numberOfItems: allGifts.length
         })
@@ -174,9 +174,9 @@ export default function Under1000Page() {
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
-          { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
-          { '@type': 'ListItem', position: 3, name: 'Under ₹1000', item: 'https://myloveverse.com/gifts/under-1000' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' },
+          { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
+          { '@type': 'ListItem', position: 3, name: 'Under ₹1000', item: 'https://www.myloveverse.com/gifts/under-1000' },
         ]})
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{

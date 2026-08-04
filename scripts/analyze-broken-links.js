@@ -29,7 +29,7 @@ examples.forEach(function(e) {
 
   if (isInternal) {
     internalBroken++;
-    const path = target.replace('https://myloveverse.com', '');
+    const path = target.replace('https://www.myloveverse.com', '');
     brokenCounts[path] = (brokenCounts[path] || 0) + 1;
   } else {
     externalBroken++;

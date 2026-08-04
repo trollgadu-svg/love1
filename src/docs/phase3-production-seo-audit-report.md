@@ -38,14 +38,14 @@
 **Block 1:** `Organization`
 - `@type`: Organization
 - `name`: LoveVerse
-- `url`: https://myloveverse.com
-- `logo`: https://myloveverse.com/LoveVerse.png
+- `url`: https://www.myloveverse.com
+- `logo`: https://www.myloveverse.com/LoveVerse.png
 - `sameAs`: Instagram, Pinterest, Facebook
 
 **Block 2:** `WebSite`
 - `@type`: WebSite
 - `name`: LoveVerse
-- `url`: https://myloveverse.com
+- `url`: https://www.myloveverse.com
 - `potentialAction`: SearchAction (target: /search?q={search_term_string})
 
 **Block 3:** `@graph` (3 items)
@@ -160,7 +160,7 @@
 | No cross-page canonicals | ✅ None |
 
 **Issue Found:**
-- **Love Games** (`/love-games`): `og:url` is `https://myloveverse.com/og/love-games.jpg` (points to image URL instead of page URL). Canonical is correct (`https://myloveverse.com/love-games`).
+- **Love Games** (`/love-games`): `og:url` is `https://www.myloveverse.com/og/love-games.jpg` (points to image URL instead of page URL). Canonical is correct (`https://www.myloveverse.com/love-games`).
 
 ---
 

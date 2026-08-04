@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
       description,
       url: pageUrl,
       siteName: "LoveVerse",
-      images: [{ url: "https://myloveverse.com/images/soulmate-og.jpg", width: 1200, height: 630, alt: "Soulmate Quotes by LoveVerse" }],
+      images: [{ url: "https://www.myloveverse.com/images/soulmate-og.jpg", width: 1200, height: 630, alt: "Soulmate Quotes by LoveVerse" }],
       locale: "en_US",
       type: "article",
     },
@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
       card: "summary_large_image",
       title,
       description,
-      images: ["https://myloveverse.com/images/soulmate-og.jpg"],
+      images: ["https://www.myloveverse.com/images/soulmate-og.jpg"],
     },
   };
 }
@@ -82,7 +82,7 @@ export default async function SoulmateQuotesPage({ params }: { params: Promise<{
           name: "Soulmate Quotes",
           description: "Discover heartfelt soulmate quotes, twin flame messages, destined love sayings, soul connection captions, and emotional words for soulmates deeply in love.",
           url: pageUrl,
-          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com" },
+          publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -90,8 +90,8 @@ export default async function SoulmateQuotesPage({ params }: { params: Promise<{
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://myloveverse.com/quotes" },
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+            { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" },
             { "@type": "ListItem", position: 3, name: "Soulmate Quotes", item: pageUrl },
           ],
         }),

@@ -698,12 +698,12 @@ export default function GreenFlagTestPage() {
   const shareResult = async () => {
     if (!results) return;
     const levelInfo = LEVEL_LABELS[results.level];
-    const text = `💚 LOVEVERSE 💚\n\nRelationship Green Flag Test\nScore: ${results.percentage}%\nStatus: ${levelInfo.label}\n\nDiscover your relationship strengths at myloveverse.com`;
+    const text = `💚 LOVEVERSE 💚\n\nRelationship Green Flag Test\nScore: ${results.percentage}%\nStatus: ${levelInfo.label}\n\nDiscover your relationship strengths at www.myloveverse.com`;
     try {
       await navigator.share({
         title: "LoveVerse Green Flag Test",
         text,
-        url: "https://myloveverse.com",
+        url: "https://www.myloveverse.com",
       });
     } catch {
       await navigator.clipboard.writeText(text);
@@ -760,7 +760,7 @@ export default function GreenFlagTestPage() {
             operatingSystem: "Web",
             description:
               "Take the LoveVerse Green Flag Test to discover healthy relationship signs, trust levels, emotional safety, communication strengths, and long-term compatibility indicators.",
-            url: "https://myloveverse.com/love-tools/green-flag-test",
+            url: "https://www.myloveverse.com/love-tools/green-flag-test",
             offers: {
               "@type": "Offer",
               price: "0",
@@ -776,9 +776,9 @@ export default function GreenFlagTestPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "Green Flag Test", item: "https://myloveverse.com/love-tools/green-flag-test" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "Green Flag Test", item: "https://www.myloveverse.com/love-tools/green-flag-test" },
             ],
           }),
         }}
@@ -1048,7 +1048,7 @@ export default function GreenFlagTestPage() {
                       {levelInfo?.label}
                     </div>
                     <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">
-                      myloveverse.com
+                      www.myloveverse.com
                     </p>
                   </GlassCard>
                 </div>

@@ -608,7 +608,7 @@ const article: Article = {
     description:
       "The definitive guide on what to talk about on a first date. 15 conversation topics with starters and examples, 10 meaningful questions, topics to avoid, body language tips, real-life scenarios, expert advice, and a complete checklist. Written by a relationship coach.",
     canonical:
-      "https://myloveverse.com/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
+      "https://www.myloveverse.com/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt:
       "What to talk about on a first date — comprehensive guide with conversation topics, questions and expert tips",

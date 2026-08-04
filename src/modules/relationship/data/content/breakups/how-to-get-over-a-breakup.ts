@@ -704,7 +704,7 @@ const article: Article = {
     title: "How to Get Over a Breakup: Complete Science-Backed Guide to Healing (2026)",
     description:
       "Learn how to get over a breakup with expert guidance on the science of heartbreak, 7 healing stages, a structured recovery roadmap, no contact rules, and when you are ready to date again. Backed by neuroscience, attachment theory, and grief research.",
-    canonical: "https://myloveverse.com/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide",
+    canonical: "https://www.myloveverse.com/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to get over a breakup - complete science-backed healing guide",
     keywords: [

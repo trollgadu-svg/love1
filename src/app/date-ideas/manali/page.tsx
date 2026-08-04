@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Manali for Couples (2026) | Snow & Adventures",
   description:
     "Discover 25 romantic date ideas in Manali for couples including snow dates in Solang Valley, Himalayan treks, hot springs, riverside camping, Old Manali café hops, Rohtang Pass adventures, and budget-friendly mountain experiences. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/manali",
+    canonical: "https://www.myloveverse.com/date-ideas/manali",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Manali for Couples (2026) | Snow & Adventures",
     description:
       "Discover 25 romantic date ideas in Manali for couples including snow dates in Solang Valley, Himalayan treks, hot springs, riverside camping, Old Manali café hops, Rohtang Pass adventures, and budget-friendly mountain experiences.",
-    url: "https://myloveverse.com/date-ideas/manali",
+    url: "https://www.myloveverse.com/date-ideas/manali",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

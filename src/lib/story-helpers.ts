@@ -254,7 +254,7 @@ export function generateStoryFAQs(story: LoveStory): FAQItem[] {
   faqs.push(
     {
       question: "How can I share my own love story on LoveVerse?",
-      answer: "You can share your love story by visiting our Share Your Story page at myloveverse.com/share-your-story. Our editorial team reviews every submission and works with contributors to publish stories that align with our mission of celebrating authentic love in all its forms.",
+      answer: "You can share your love story by visiting our Share Your Story page at www.myloveverse.com/share-your-story. Our editorial team reviews every submission and works with contributors to publish stories that align with our mission of celebrating authentic love in all its forms.",
     },
     {
       question: "How often does LoveVerse publish new love stories?",

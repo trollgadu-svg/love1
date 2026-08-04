@@ -17,7 +17,7 @@ export const metadata = {
     openGraph: {
       title: "Dream Honeymoon Destinations | Best Locations | LoveVerse",
       description: "Discover luxury honeymoon destinations, romantic escapes, beach resorts and unforgettable journeys for newlyweds.",
-      url: "https://myloveverse.com/travel/honeymoon-destinations",
+      url: "https://www.myloveverse.com/travel/honeymoon-destinations",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -43,7 +43,7 @@ export const metadata = {
     ],
   },
   alternates: {
-    canonical: "https://myloveverse.com/travel/honeymoon-destinations",
+    canonical: "https://www.myloveverse.com/travel/honeymoon-destinations",
   },
 };
 

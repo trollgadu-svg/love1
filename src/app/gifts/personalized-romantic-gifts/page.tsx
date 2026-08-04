@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
-const pageUrl = 'https://myloveverse.com/gifts/personalized-romantic-gifts';
+const pageUrl = 'https://www.myloveverse.com/gifts/personalized-romantic-gifts';
 export const metadata: Metadata = {
   title:"Luxury Romantic Gifts (2026) - 101 Premium Ideas",
   description:
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
     description:
       'Discover exquisitely personalized romantic gifts: custom jewelry, love story books, memory keepsakes, and luxury experiences crafted for one extraordinary love.',
-    images: ['https://myloveverse.com/images/personalized-gifts-cover.jpg'],
+    images: ['https://www.myloveverse.com/images/personalized-gifts-cover.jpg'],
   },
   alternates: {
     canonical: pageUrl,
@@ -77,8 +77,8 @@ export default function PersonalizedRomanticGiftsPage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
-      { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' },
+      { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
       { '@type': 'ListItem', position: 3, name: 'Personalized Romantic Gifts', item: pageUrl },
     ],
   };
@@ -89,12 +89,12 @@ export default function PersonalizedRomanticGiftsPage() {
     headline: 'Personalized Romantic Gifts — Custom Love Story Keepsakes & Luxury Gifts',
     description:
       'Discover exquisitely personalized romantic gifts: custom jewelry, love story books, memory keepsakes, and luxury experiences crafted for one extraordinary love.',
-    image: 'https://myloveverse.com/images/personalized-gifts-cover.jpg',
+    image: 'https://www.myloveverse.com/images/personalized-gifts-cover.jpg',
     author: { '@type': 'Organization', name: 'LoveVerse Editorial Team' },
     publisher: {
       '@type': 'Organization',
       name: 'LoveVerse',
-      logo: { '@type': 'ImageObject', url: 'https://myloveverse.com/logo.png' },
+      logo: { '@type': 'ImageObject', url: 'https://www.myloveverse.com/logo.png' },
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     datePublished: '2026-06-06',
@@ -114,8 +114,8 @@ export default function PersonalizedRomanticGiftsPage() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'LoveVerse',
-    url: 'https://myloveverse.com',
-    logo: 'https://myloveverse.com/logo.png',
+    url: 'https://www.myloveverse.com',
+    logo: 'https://www.myloveverse.com/logo.png',
   };
 
   const faqSchema = {

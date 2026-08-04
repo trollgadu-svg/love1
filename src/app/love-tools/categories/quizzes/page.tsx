@@ -57,12 +57,12 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Love Quizzes for Couples - Free Relationship Quizzes Online | LoveVerse",
     description: "Take free love quizzes including the Love Language Quiz. Discover how you express love and strengthen your emotional connection.",
-    url: "https://myloveverse.com/love-tools/categories/quizzes",
+    url: "https://www.myloveverse.com/love-tools/categories/quizzes",
     siteName: "LoveVerse",
     type: "website",
     images: [
       {
-        url: "https://myloveverse.com/og/love-tools.jpg",
+        url: "https://www.myloveverse.com/og/love-tools.jpg",
         width: 1200,
         height: 630,
         alt: "LoveVerse Love Quizzes for Couples",
@@ -73,10 +73,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Free Relationship Compatibility Test | Couple Quiz | LoveVerse",
     description: "Take free love quizzes including the Love Language Quiz. Discover how you express love.",
-    images: ["https://myloveverse.com/og/love-tools.jpg"],
+    images: ["https://www.myloveverse.com/og/love-tools.jpg"],
   },
   alternates: {
-    canonical: "https://myloveverse.com/love-tools/categories/quizzes",
+    canonical: "https://www.myloveverse.com/love-tools/categories/quizzes",
   },
 };
 

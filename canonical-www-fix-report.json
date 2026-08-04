@@ -1,0 +1,1841 @@
+{
+  "totalFilesScanned": 1425,
+  "filesChanged": 458,
+  "totalReplacements": 2251,
+  "changedFiles": [
+    {
+      "file": "src\\app\\about\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\attachment-style\\anxious\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\attachment-style\\avoidant\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\attachment-style\\fearful-avoidant\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\attachment-style\\secure\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\attachment-style-test\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\attachment-style-test\\page.tsx",
+      "count": 12
+    },
+    {
+      "file": "src\\app\\authors\\loveverse-editorial-team\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\birthday-surprise\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\company\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\compare\\goa-vs-maldives\\page.tsx",
+      "count": 10
+    },
+    {
+      "file": "src\\app\\compare\\kashmir-vs-manali\\page.tsx",
+      "count": 10
+    },
+    {
+      "file": "src\\app\\compare\\maldives-vs-bali\\page.tsx",
+      "count": 10
+    },
+    {
+      "file": "src\\app\\compare\\paris-vs-santorini\\page.tsx",
+      "count": 10
+    },
+    {
+      "file": "src\\app\\contact\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\contact-us-surprise\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\couple-dice\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\daily-challenge\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\date-roulette\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\future-together\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\lucky-wheel\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\memory-quest\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\midnight-questions\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\couple-adventures\\secret-mission\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\date-ideas\\bali\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\bangalore\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\cappadocia\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\chennai\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\delhi\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\dubai\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\goa\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\hyderabad\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\india\\page.tsx",
+      "count": 15
+    },
+    {
+      "file": "src\\app\\date-ideas\\jaipur\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\kerala\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\kolkata\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\kyoto\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\maldives\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\manali\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\mumbai\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\ooty\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\page.tsx",
+      "count": 8
+    },
+    {
+      "file": "src\\app\\date-ideas\\paris\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\pondicherry\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\prague\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\pune\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\rome\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\santorini\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\shimla\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\swiss-alps\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\tokyo\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\udaipur\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\venice\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\vienna\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\visakhapatnam\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\date-ideas\\world\\page.tsx",
+      "count": 15
+    },
+    {
+      "file": "src\\app\\date-ideas\\[slug]\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\disclaimer\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\faq\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\gift-finder\\page.tsx",
+      "count": 14
+    },
+    {
+      "file": "src\\app\\gifts\\anniversary-gifts\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\gifts\\apology-gifts\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\gifts\\birthday-gifts\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\gifts\\christmas-gifts\\page.tsx",
+      "count": 7
+    },
+    {
+      "file": "src\\app\\gifts\\experience-gifts-for-couples\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-boyfriend\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-boyfriend\\page.tsx",
+      "count": 7
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-girlfriend\\page.tsx",
+      "count": 6
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-husband\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\gifts\\gifts-for-wife\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\gifts\\long-distance-gifts\\page.tsx",
+      "count": 6
+    },
+    {
+      "file": "src\\app\\gifts\\luxury-romantic-gifts\\page.tsx",
+      "count": 17
+    },
+    {
+      "file": "src\\app\\gifts\\page.tsx",
+      "count": 7
+    },
+    {
+      "file": "src\\app\\gifts\\personalized-romantic-gifts\\page.tsx",
+      "count": 8
+    },
+    {
+      "file": "src\\app\\gifts\\proposal-gifts\\page.tsx",
+      "count": 9
+    },
+    {
+      "file": "src\\app\\gifts\\soulmate-gifts\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\gifts\\under-1000\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\gifts\\under-10000\\page.tsx",
+      "count": 9
+    },
+    {
+      "file": "src\\app\\gifts\\under-2000\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\gifts\\under-500\\page.tsx",
+      "count": 12
+    },
+    {
+      "file": "src\\app\\gifts\\under-5000\\page.tsx",
+      "count": 9
+    },
+    {
+      "file": "src\\app\\gifts\\valentines-day-gifts\\layout.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\gifts\\valentines-day-gifts\\page.tsx",
+      "count": 24
+    },
+    {
+      "file": "src\\app\\gifts\\wedding-gifts\\page.tsx",
+      "count": 8
+    },
+    {
+      "file": "src\\app\\layout.tsx",
+      "count": 7
+    },
+    {
+      "file": "src\\app\\love-games\\couple-quiz\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-games\\couple-quiz\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-games\\love-calculator\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-games\\love-calculator\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-games\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-letter-generator\\layout.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-letter-generator\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-letters\\anniversary-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\apology-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\birthday-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\deep-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\first-love-letter\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\good-morning-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\good-night-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\long-distance-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\long-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-boyfriend\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-girlfriend\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-husband\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\love-letters-for-wife\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\missing-you-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\page.tsx",
+      "count": 18
+    },
+    {
+      "file": "src\\app\\love-letters\\proposal-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\romantic-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\short-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-letters\\valentines-love-letters\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-stories\\college-love-stories\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-stories\\emotional-love-stories\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-stories\\heartbreak-stories\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-stories\\long-distance-love-stories\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-stories\\page.tsx",
+      "count": 12
+    },
+    {
+      "file": "src\\app\\love-stories\\proposal-stories\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-stories\\real-love-stories\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-stories\\romantic-love-stories\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-stories\\soulmate-stories\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-stories\\submit\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-stories\\[slug]\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-calculators\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-calculators\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\compatibility-tests\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\quizzes\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\quizzes\\page.tsx",
+      "count": 4
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\relationship-health\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\categories\\relationship-health\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-tools\\couple-bucket-list-generator\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\crush-compatibility-test\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\crush-compatibility-test\\page.tsx",
+      "count": 8
+    },
+    {
+      "file": "src\\app\\love-tools\\first-kiss-calculator\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\first-kiss-calculator\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-tools\\flirting-style-quiz\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\flirting-style-quiz\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-tools\\green-flag-test\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\green-flag-test\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-tools\\love-bombing-test\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-tools\\love-bombing-test\\page.tsx",
+      "count": 7
+    },
+    {
+      "file": "src\\app\\love-tools\\love-language-quiz\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\love-language-quiz\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-tools\\love-percentage-calculator\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-tools\\love-percentage-calculator\\page.tsx",
+      "count": 10
+    },
+    {
+      "file": "src\\app\\love-tools\\marriage-compatibility-test\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\marriage-compatibility-test\\page.tsx",
+      "count": 7
+    },
+    {
+      "file": "src\\app\\love-tools\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-tools\\red-flag-test\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-tools\\red-flag-test\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-compatibility-test\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-compatibility-test\\page.tsx",
+      "count": 7
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-readiness-test\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\relationship-readiness-test\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\soulmate-calculator\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\soulmate-calculator\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-tools\\soulmate-initial-predictor\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\soulmate-initial-predictor\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-tools\\toxic-relationship-test\\layout.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\love-tools\\toxic-relationship-test\\ToxicRelationshipTestClient.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\love-tools\\zodiac-compatibility-calculator\\layout.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\love-tools\\zodiac-compatibility-calculator\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\messages\\anniversary-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\anniversary-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\apology-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\apology-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\appreciation-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\appreciation-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-boyfriend\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-boyfriend\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-girlfriend\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-girlfriend\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-husband\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-husband\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-wife\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\birthday-messages-for-wife\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\breakup-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\breakup-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\christmas-love-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\christmas-love-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\congratulations-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\congratulations-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\cute-text-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\cute-text-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\deep-love-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\deep-love-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\emotional-love-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\emotional-love-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\engagement-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\engagement-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\flirty-text-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\flirty-text-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\get-well-soon-love-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\get-well-soon-love-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\good-luck-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\good-luck-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\good-morning-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\good-morning-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\good-night-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\good-night-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\i-love-you-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\i-love-you-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\long-distance-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\long-distance-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\love-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\love-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\marriage-wishes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\marriage-wishes\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\miss-you-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\miss-you-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\morning-texts-for-her\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\morning-texts-for-her\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\morning-texts-for-him\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\morning-texts-for-him\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\new-year-love-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\new-year-love-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\night-texts-for-her\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\night-texts-for-her\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\night-texts-for-him\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\night-texts-for-him\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\page.tsx",
+      "count": 9
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-boyfriend\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-boyfriend\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-girlfriend\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-girlfriend\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-husband\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-husband\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-wife\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\paragraphs-for-wife\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\proposal-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\proposal-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\relationship-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\relationship-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\romantic-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\romantic-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\sorry-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\sorry-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\soulmate-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\soulmate-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\thank-you-love-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\thank-you-love-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\thinking-of-you-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\thinking-of-you-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\valentine-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\valentine-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\wedding-anniversary-messages\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\wedding-anniversary-messages\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\messages\\wedding-wishes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\messages\\wedding-wishes\\[page]\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\privacy-policy\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\adventure-proposals\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\bangalore-proposal-ideas\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\beach-proposals\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\birthday-proposal-ideas\\page.tsx",
+      "count": 10
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\chennai-proposal-ideas\\page.tsx",
+      "count": 14
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\delhi-proposal-ideas\\page.tsx",
+      "count": 14
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\destination-proposals\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\goa-proposal-ideas\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\hyderabad-proposal-ideas\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\india\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\jaipur-proposal-ideas\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\kerala-proposal-ideas\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\kochi-proposal-ideas\\page.tsx",
+      "count": 12
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\kolkata-proposal-ideas\\page.tsx",
+      "count": 12
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\low-budget-proposal-ideas\\page.tsx",
+      "count": 10
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\manali-proposal-ideas\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\marriage-proposal-ideas-at-home\\page.tsx",
+      "count": 8
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\mumbai-proposal-ideas\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\ooty-proposal-ideas\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\proposal-ideas-for-girlfriend\\page.tsx",
+      "count": 10
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\pune-proposal-ideas\\page.tsx",
+      "count": 14
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\romantic-proposals\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\shimla-proposal-ideas\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\simple-proposal-ideas\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\surprise-proposals\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\udaipur-proposal-ideas\\page.tsx",
+      "count": 11
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\visakhapatnam-proposal-ideas\\page.tsx",
+      "count": 12
+    },
+    {
+      "file": "src\\app\\proposal-ideas\\[slug]\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\emotional-proposal-speeches\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\funny-proposal-speeches\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\luxury-proposal-speeches\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\proposal-speech-for-boyfriend\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\proposal-speech-for-girlfriend\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\romantic-proposal-speeches\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\short-proposal-speeches\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\proposal-speeches\\sweet-proposal-speeches\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\anniversary-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\anniversary-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\cute-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\cute-love-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\deep-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\deep-love-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\friendship-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\friendship-love-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\funny-anniversary-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\funny-anniversary-quotes\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\good-morning-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\good-morning-love-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\heart-touching-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\heart-touching-love-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\i-love-you-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\i-love-you-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\instagram-anniversary-captions\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\instagram-anniversary-captions\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\instagram-captions\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\instagram-captions\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\long-distance-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\long-distance-love-quotes\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\love-proposal-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\love-proposal-quotes\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\marriage-quotes\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\missing-you-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\missing-you-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\page.tsx",
+      "count": 9
+    },
+    {
+      "file": "src\\app\\quotes\\quotes-for-husband\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\quotes-for-husband\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\quotes-for-wife\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\quotes-for-wife\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\relationship-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\relationship-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\romantic-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\romantic-love-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\sad-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\sad-love-quotes\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\short-anniversary-captions\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\short-anniversary-captions\\[page]\\page.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\app\\quotes\\short-love-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\short-love-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\quotes\\soulmate-quotes\\page.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\quotes\\soulmate-quotes\\[page]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\relationship-advice\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\relationship-advisor\\page.tsx",
+      "count": 15
+    },
+    {
+      "file": "src\\app\\robots.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\romantic-village\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\share-your-story\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\sitemap\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\sitemap.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\app\\terms-and-conditions\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\travel\\best-honeymoon-destinations.tsx",
+      "count": 19
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destination.tsx",
+      "count": 19
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\travel\\best-proposal-destinations.tsx",
+      "count": 19
+    },
+    {
+      "file": "src\\app\\travel\\best-romantic-destinations\\page.tsx",
+      "count": 13
+    },
+    {
+      "file": "src\\app\\travel\\honeymoon-destinations\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\travel\\honeymoon-destinations\\[slug]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\travel\\page.tsx",
+      "count": 9
+    },
+    {
+      "file": "src\\app\\travel\\proposal-destinations\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\travel\\proposal-destinations\\[slug]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\app\\travel\\romantic-destinations\\page.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\app\\travel\\romantic-destinations\\[slug]\\page.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\components\\dateIdeas\\DateIdeasLocationPage.tsx",
+      "count": 8
+    },
+    {
+      "file": "src\\components\\editorial\\EditorialCategoryPage.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\components\\featuredCelebrations\\FeaturedCelebrationModal.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\components\\gifts\\birthday-gifts\\Schemas.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\components\\gifts\\romantic-surprise-box-ideas\\Schemas.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\components\\landing\\LoveLetterGeneratorSection.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\components\\loveLetters\\LoveLettersCategoryPage.tsx",
+      "count": 2
+    },
+    {
+      "file": "src\\components\\messages\\MessageCollectionPage.tsx",
+      "count": 5
+    },
+    {
+      "file": "src\\components\\proposal\\ProposalCategoryTemplate.tsx",
+      "count": 3
+    },
+    {
+      "file": "src\\components\\proposal\\ProposalIdeasPage.tsx",
+      "count": 8
+    },
+    {
+      "file": "src\\components\\quotes\\QuoteCollectionPage.tsx",
+      "count": 1
+    },
+    {
+      "file": "src\\data\\couple-bucket-list\\schemas.ts",
+      "count": 11
+    },
+    {
+      "file": "src\\data\\experience-gifts\\schema.ts",
+      "count": 7
+    },
+    {
+      "file": "src\\data\\loveLetterEngine\\exportUtils.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\data\\messages\\messageSEOData.ts",
+      "count": 5
+    },
+    {
+      "file": "src\\data\\proposalCategories.ts",
+      "count": 5
+    },
+    {
+      "file": "src\\data\\romantic-surprise-box-ideas\\data.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\data\\surprise\\defaultSurprise.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\data\\valentines-gifts\\schema.ts",
+      "count": 24
+    },
+    {
+      "file": "src\\docs\\phase3-production-seo-audit-report.md",
+      "count": 5
+    },
+    {
+      "file": "src\\docs\\phase4-technical-seo-audit-report.md",
+      "count": 3
+    },
+    {
+      "file": "src\\lib\\indexnow-notify.ts",
+      "count": 2
+    },
+    {
+      "file": "src\\lib\\indexnow-submit.ts",
+      "count": 2
+    },
+    {
+      "file": "src\\lib\\indexnow.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\lib\\schema-builders.ts",
+      "count": 3
+    },
+    {
+      "file": "src\\lib\\schema-utils.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\lib\\seo-utils.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\lib\\story-utils.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\constants\\index.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\authors.ts",
+      "count": 3
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\boundaries\\healthy-relationship-boundaries.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\breakups\\how-to-get-over-a-breakup.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\breakups\\no-contact-rule.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\communication\\how-to-be-a-better-partner.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\communication\\how-to-communicate-better-in-a-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\communication\\how-to-save-a-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\communication\\how-to-stop-fighting.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\communication\\how-to-strengthen-a-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\communication\\relationship-communication-tips.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\communication\\why-relationships-fail.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\conflict-resolution\\how-to-resolve-conflict.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\dating-tips\\dating-tips-for-introverts.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\dating-tips\\first-date-tips.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\dating-tips\\how-to-flirt.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\dating-tips\\how-to-talk-to-your-crush.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\dating-tips\\what-to-talk-about-on-a-first-date.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\emotional-intimacy\\how-to-build-emotional-intimacy.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\emotional-intimacy\\how-to-make-someone-feel-loved.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\emotional-intimacy\\love-languages.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\first-date\\first-date-questions.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\first-date\\how-to-plan-a-first-date.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\foundational.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\green-flags\\green-flags-healthy-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\healthy-relationships\\is-my-relationship-healthy.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\healthy-relationships\\relationship-goals.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\love-signs\\how-to-know-if-someone-is-your-soulmate.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\love-signs\\how-to-know-if-someone-loves-you.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\love-signs\\how-to-know-if-you-are-in-love.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\love-signs\\signs-he-likes-you.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\love-signs\\signs-she-likes-you.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\love-signs\\signs-someone-is-losing-interest.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\maintenance\\how-to-keep-a-relationship-strong.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\problem-solving\\how-to-fix-a-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\red-flags\\relationship-red-flags.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\red-flags\\signs-of-a-toxic-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\relationship-health\\healthy-relationship-checklist.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\relationship-health\\signs-of-unhealthy-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\trust\\how-to-apologize.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\trust\\how-to-build-trust-in-a-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\trust\\how-to-build-trust.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\trust\\how-to-deal-with-jealousy-in-a-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\trust\\how-to-stop-overthinking-in-a-relationship.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\trust\\rebuilding-trust-after-betrayal.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\content\\trust\\relationship-anxiety.ts",
+      "count": 1
+    },
+    {
+      "file": "src\\modules\\relationship\\data\\seo.ts",
+      "count": 1
+    },
+    {
+      "file": "scripts\\analyze-broken-links.js",
+      "count": 1
+    },
+    {
+      "file": "scripts\\apply-pagination-url-helper.js",
+      "count": 2
+    },
+    {
+      "file": "scripts\\fix_remaining_marriage_quotes.js",
+      "count": 1
+    },
+    {
+      "file": "scripts\\fix_specific_remaining.js",
+      "count": 1
+    },
+    {
+      "file": "scripts\\generate-message-categories.js",
+      "count": 12
+    },
+    {
+      "file": "scripts\\generate_missing_pages.js",
+      "count": 12
+    },
+    {
+      "file": "scripts\\generate_remaining_quote_pages.js",
+      "count": 7
+    },
+    {
+      "file": "scripts\\insert-pageurl-into-message-routes.js",
+      "count": 2
+    },
+    {
+      "file": "scripts\\normalize-pagination-canonical.js",
+      "count": 4
+    },
+    {
+      "file": "scripts\\normalize-pagination-metadata.js",
+      "count": 4
+    },
+    {
+      "file": "scripts\\phase-13-validation.sh",
+      "count": 1
+    },
+    {
+      "file": "scripts\\phase7-canonical-audit.js",
+      "count": 1
+    },
+    {
+      "file": "scripts\\phase7-final-fix.js",
+      "count": 1
+    },
+    {
+      "file": "scripts\\phase7-fix-remaining.js",
+      "count": 1
+    },
+    {
+      "file": "scripts\\phase7-verify-sitemap.js",
+      "count": 1
+    },
+    {
+      "file": "scripts\\populate-message-seo-data.js",
+      "count": 5
+    },
+    {
+      "file": "scripts\\replace_internal_redirects.js",
+      "count": 2
+    },
+    {
+      "file": "scripts\\sitemap_canonical_audit.js",
+      "count": 1
+    },
+    {
+      "file": "scripts\\submit-indexnow.ts",
+      "count": 1
+    },
+    {
+      "file": "scripts\\upgrade-message-pages-premium.js",
+      "count": 14
+    },
+    {
+      "file": "scripts\\upgrade-message-pages-seo-batch2.js",
+      "count": 19
+    },
+    {
+      "file": "scripts\\upgrade-message-pages-seo-batch3.js",
+      "count": 19
+    },
+    {
+      "file": "scripts\\upgrade-message-pages-seo-batch4.js",
+      "count": 19
+    },
+    {
+      "file": "scripts\\upgrade-message-pages-seo-batch5.js",
+      "count": 19
+    },
+    {
+      "file": "scripts\\upgrade-message-pages-seo.js",
+      "count": 19
+    },
+    {
+      "file": "scripts\\upgrade_quote_collections.js",
+      "count": 9
+    },
+    {
+      "file": "docs\\indexnow.md",
+      "count": 13
+    }
+  ],
+  "remainingNonWwwOccurrences": [],
+  "unchangedFilesCount": 967
+}

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     openGraph: {
       title: "Share Your Love Story on LoveVerse | Couple Stories & Memories",
       description: "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Share your journey with the world.",
-      url: "https://myloveverse.com/share-your-story",
+      url: "https://www.myloveverse.com/share-your-story",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
       ],
     },
   alternates: {
-    canonical: "https://myloveverse.com/share-your-story",
+    canonical: "https://www.myloveverse.com/share-your-story",
   },
 
     twitter: {

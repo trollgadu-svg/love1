@@ -72,7 +72,7 @@ export const metadata: Metadata = {
       ],
     },
   alternates: {
-    canonical: "https://myloveverse.com/love-games",
+    canonical: "https://www.myloveverse.com/love-games",
   },
 
     twitter: {

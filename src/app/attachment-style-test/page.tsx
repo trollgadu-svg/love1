@@ -393,7 +393,7 @@ function AllSchemaMarkup() {
     "@type": "Quiz",
     name: "Attachment Style Test",
     description: "Free attachment style test to discover if you are Secure, Anxious, Avoidant, or Fearful-Avoidant. Based on attachment theory.",
-    url: "https://myloveverse.com/attachment-style-test",
+    url: "https://www.myloveverse.com/attachment-style-test",
     keywords: "attachment style test, attachment theory quiz, relationship quiz, secure attachment, anxious attachment",
     educationalAlignment: {
       "@type": "AlignmentObject",
@@ -419,9 +419,9 @@ function AllSchemaMarkup() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-      { "@type": "ListItem", position: 3, name: "Attachment Style Test", item: "https://myloveverse.com/attachment-style-test" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+      { "@type": "ListItem", position: 3, name: "Attachment Style Test", item: "https://www.myloveverse.com/attachment-style-test" },
     ],
   };
 
@@ -429,8 +429,8 @@ function AllSchemaMarkup() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
     description: "Relationship tools, quizzes, and advice for couples.",
     sameAs: [
       "https://www.instagram.com/myloveverse",
@@ -442,13 +442,13 @@ function AllSchemaMarkup() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     description: "Free relationship quizzes, attachment style tests, and dating advice.",
     potentialAction: {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://myloveverse.com/search?q={search_term_string}",
+        urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
       },
       "query-input": "required name=search_term_string",
     },
@@ -459,9 +459,9 @@ function AllSchemaMarkup() {
     "@type": "WebPage",
     name: "Attachment Style Test | LoveVerse",
     description: "Take our free Attachment Style Test and discover your Secure, Anxious, Avoidant, or Fearful-Avoidant attachment style with instant results.",
-    url: "https://myloveverse.com/attachment-style-test",
-    breadcrumb: { "@id": "https://myloveverse.com/attachment-style-test#breadcrumb" },
-    primaryImageOfPage: "https://myloveverse.com/og/attachment-style-test.jpg",
+    url: "https://www.myloveverse.com/attachment-style-test",
+    breadcrumb: { "@id": "https://www.myloveverse.com/attachment-style-test#breadcrumb" },
+    primaryImageOfPage: "https://www.myloveverse.com/og/attachment-style-test.jpg",
     about: {
       "@type": "Thing",
       name: "Attachment Theory",
@@ -1393,7 +1393,7 @@ export default function AttachmentStyleTestPage() {
   /* Share */
   const shareResult = useCallback(async () => {
     if (!result || !scores) return;
-    const text = `My Attachment Style: ${ATTACHMENT_INFO[result].label} (${getScorePercent(scores[result])}%)\n\nDiscover your attachment style → https://myloveverse.com/attachment-style-test`;
+    const text = `My Attachment Style: ${ATTACHMENT_INFO[result].label} (${getScorePercent(scores[result])}%)\n\nDiscover your attachment style → https://www.myloveverse.com/attachment-style-test`;
     try {
       await navigator.share({ title: "My Attachment Style", text });
     } catch {
@@ -1952,7 +1952,7 @@ export default function AttachmentStyleTestPage() {
                             ctx.fillStyle = "#9CA3AF";
                             ctx.fillText(`${getScorePercent(scores[result])}% on ${ATTACHMENT_INFO[result].label}`, 300, 320);
                             ctx.fillStyle = "#C6A969"; ctx.font = "14px sans-serif";
-                            ctx.fillText("Take the test at myloveverse.com", 300, 500);
+                            ctx.fillText("Take the test at www.myloveverse.com", 300, 500);
                             canvas.toBlob((blob) => {
                               if (blob) {
                                 const url = URL.createObjectURL(blob);

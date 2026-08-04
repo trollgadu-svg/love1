@@ -609,8 +609,8 @@ export default function FlirtingStyleQuizPage() {
 
   const shareResult = async () => {
     if (!results) return;
-    const text = `I discovered my flirting personality on LoveVerse ✨\n\nI'm ${results.primaryArchetype.name} ${results.primaryArchetype.emoji}\nScore: ${results.percentages[results.primaryArchetype.id]}%\n\nFind yours at myloveverse.com`;
-    try { await navigator.share({ title: "LoveVerse Flirting Style Quiz", text, url: "https://myloveverse.com/love-tools/flirting-style-quiz" }); }
+    const text = `I discovered my flirting personality on LoveVerse ✨\n\nI'm ${results.primaryArchetype.name} ${results.primaryArchetype.emoji}\nScore: ${results.percentages[results.primaryArchetype.id]}%\n\nFind yours at www.myloveverse.com`;
+    try { await navigator.share({ title: "LoveVerse Flirting Style Quiz", text, url: "https://www.myloveverse.com/love-tools/flirting-style-quiz" }); }
     catch { await navigator.clipboard.writeText(text); setCopied(true); setTimeout(() => setCopied(false), 2000); }
   };
 
@@ -632,7 +632,7 @@ export default function FlirtingStyleQuizPage() {
         "@type": "WebApplication",
         name: "Flirting Style Quiz",
         description: "Take the Flirting Style Quiz to discover your unique flirting personality. Explore your communication style, attraction patterns and relationship behavior with detailed insights.",
-        url: "https://myloveverse.com/love-tools/flirting-style-quiz",
+        url: "https://www.myloveverse.com/love-tools/flirting-style-quiz",
         applicationCategory: "Quiz",
         operatingSystem: "All",
       }) }} />
@@ -986,7 +986,7 @@ export default function FlirtingStyleQuizPage() {
                     >
                       {results.primaryArchetype.name}
                     </div>
-                    <p className="text-white/50 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">myloveverse.com</p>
+                    <p className="text-white/50 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">www.myloveverse.com</p>
                   </GlassCard>
                 </div>
               ) : showIntro ? (

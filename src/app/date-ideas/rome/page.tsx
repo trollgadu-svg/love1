@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Rome for Couples (2026) | Colosseum & Italian Romance",
   description:
     "Discover 25 romantic date ideas in Rome for couples including Colosseum sunset tours, Trevi Fountain coin tosses, Spanish Steps walks, Trastevere dinner dates, Vatican Museum visits, Roman Forum explorations, Borghese Gardens picnics, and budget-friendly Rome experiences. Curated by LoveVerse.",
@@ -41,12 +41,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/rome",
+    canonical: "https://www.myloveverse.com/date-ideas/rome",
   },
 
   robots: {
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Rome for Couples (2026) | Colosseum & Italian Romance",
     description:
       "Discover 25 romantic date ideas in Rome for couples including Colosseum sunset tours, Trevi Fountain coin tosses, Spanish Steps walks, Trastevere dinner dates, Vatican Museum visits, Roman Forum explorations, Borghese Gardens picnics, and budget-friendly Rome experiences.",
-    url: "https://myloveverse.com/date-ideas/rome",
+    url: "https://www.myloveverse.com/date-ideas/rome",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

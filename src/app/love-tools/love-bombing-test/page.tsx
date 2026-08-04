@@ -498,12 +498,12 @@ export default function LoveBombingTestPage() {
   const shareResult = useCallback(async () => {
     if (!results) return;
     const riskInfo = RISK_LABELS[results.riskLevel];
-    const text = `💎 LOVEVERSE 💎\n\nLove Bombing Test\nScore: ${results.percentage}%\nStatus: ${riskInfo.label}\nRisk: ${riskInfo.subtitle}\n\nDiscover your relationship patterns at myloveverse.com`;
+    const text = `💎 LOVEVERSE 💎\n\nLove Bombing Test\nScore: ${results.percentage}%\nStatus: ${riskInfo.label}\nRisk: ${riskInfo.subtitle}\n\nDiscover your relationship patterns at www.myloveverse.com`;
     try {
       await navigator.share({
         title: "LoveVerse Love Bombing Test",
         text,
-        url: "https://myloveverse.com",
+        url: "https://www.myloveverse.com",
       });
     } catch {
       await navigator.clipboard.writeText(text);
@@ -518,11 +518,11 @@ export default function LoveBombingTestPage() {
   return (
     <>
       {/* ---------- STRUCTURED DATA ---------- */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Love Bombing Test", applicationCategory: "EntertainmentApplication", operatingSystem: "Web", description: "Take the free LoveVerse Love Bombing Test to identify if you're experiencing love bombing. Detect manipulation patterns, unhealthy intensity, and emotional red flags early.", url: "https://myloveverse.com/love-tools/love-bombing-test", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, author: { "@type": "Organization", name: "LoveVerse Editorial Team" } }) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" }, { "@type": "ListItem", position: 3, name: "Love Bombing Test", item: "https://myloveverse.com/love-tools/love-bombing-test" }] }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", name: "Love Bombing Test", applicationCategory: "EntertainmentApplication", operatingSystem: "Web", description: "Take the free LoveVerse Love Bombing Test to identify if you're experiencing love bombing. Detect manipulation patterns, unhealthy intensity, and emotional red flags early.", url: "https://www.myloveverse.com/love-tools/love-bombing-test", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, author: { "@type": "Organization", name: "LoveVerse Editorial Team" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" }, { "@type": "ListItem", position: 3, name: "Love Bombing Test", item: "https://www.myloveverse.com/love-tools/love-bombing-test" }] }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "HowTo", name: "How to Take the Love Bombing Test", description: "Follow these steps to assess your relationship patterns and identify potential love bombing behaviors.", step: [{ "@type": "HowToStep", position: 1, name: "Answer 25 Questions", text: "Answer 25 questions across 7 categories about your relationship experiences." }, { "@type": "HowToStep", position: 2, name: "Get Your Score", text: "Receive your love bombing risk score with category breakdowns." }, { "@type": "HowToStep", position: 3, name: "Review Results", text: "Review your positive signs, warning signs, and personalized next steps." }, { "@type": "HowToStep", position: 4, name: "Take Action", text: "Use the insights to protect your emotional well-being and build healthier relationships." }] }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ_DATA.map((faq) => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: faq.a } })) }) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png", description: "Premium relationship tools, assessments, and advice for building healthy, lasting love." }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png", description: "Premium relationship tools, assessments, and advice for building healthy, lasting love." }) }} />
 
       <main className="relative overflow-hidden min-h-screen text-white" style={{ background: "radial-gradient(circle at top,#0a1628 0%,#111827 35%,#020617 100%)" }}>
         {/* ---------- FLOATING STARS BG ---------- */}
@@ -737,7 +737,7 @@ export default function LoveBombingTestPage() {
                       {riskInfo?.subtitle || ""}
                     </div>
                     <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">Relationship Psychology Assessment</p>
-                    <p className="text-white/20 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase mt-0.5 sm:mt-1">myloveverse.com</p>
+                    <p className="text-white/20 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase mt-0.5 sm:mt-1">www.myloveverse.com</p>
                   </GlassCard>
                 </div>
               ) : showIntro ? (

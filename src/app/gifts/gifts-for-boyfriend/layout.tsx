@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Discover 101+ romantic, personalized, luxury and budget-friendly gifts for your boyfriend. Compare gift ideas by occasion, budget, personality and relationship stage.",
 
   alternates: {
-    canonical: "https://myloveverse.com/gifts/gifts-for-boyfriend",
+    canonical: "https://www.myloveverse.com/gifts/gifts-for-boyfriend",
   },
 
   openGraph: {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
       "Best Gifts For Boyfriend (2026): 101+ Romantic, Unique & Luxury Gift Ideas",
     description:
       "Find the perfect gift for your boyfriend with expert recommendations from LoveVerse.",
-    url: "https://myloveverse.com/gifts/gifts-for-boyfriend",
+    url: "https://www.myloveverse.com/gifts/gifts-for-boyfriend",
     type: "article",
   },
 

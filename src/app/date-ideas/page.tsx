@@ -21,12 +21,12 @@ export const metadata = {
   title: optimizedTitle || "150+ Romantic Date Ideas for Couples (2026) | LoveVerse",
   description: "Explore 150+ curated date ideas for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
   keywords: ["date ideas", "romantic date ideas", "date night ideas", "luxury date ideas", "valentine date ideas", "anniversary date ideas", "first date ideas", "proposal date ideas", "beach date ideas", "travel date ideas"],
-  alternates: { canonical: "https://myloveverse.com/date-ideas" },
+  alternates: { canonical: "https://www.myloveverse.com/date-ideas" },
   
     openGraph: {
       title: "150+ Romantic Date Ideas for Couples (2026) | LoveVerse",
       description: "Explore 150+ curated date ideas for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
-      url: "https://myloveverse.com/date-ideas",
+      url: "https://www.myloveverse.com/date-ideas",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -133,28 +133,28 @@ export default function DateIdeasPage() {
       "@context": "https://schema.org",
       "@type": "Organization",
       "name": "LoveVerse",
-      "url": "https://myloveverse.com/date-ideas"
+      "url": "https://www.myloveverse.com/date-ideas"
     },
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "LoveVerse",
-      "url": "https://myloveverse.com/date-ideas"
+      "url": "https://www.myloveverse.com/date-ideas"
     },
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
       itemListElement: dateIdeas.slice(0, 20).map((idea, i) => ({
         "@type": "ListItem", position: i + 1, name: idea.title,
-        url: `https://myloveverse.com/date-ideas/${idea.slug}`
+        url: `https://www.myloveverse.com/date-ideas/${idea.slug}`
       }))
     },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com/" },
-        { "@type": "ListItem", position: 2, name: "Date Ideas", item: "https://myloveverse.com/date-ideas" }
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com/" },
+        { "@type": "ListItem", position: 2, name: "Date Ideas", item: "https://www.myloveverse.com/date-ideas" }
       ]
     },
     {
@@ -162,7 +162,7 @@ export default function DateIdeasPage() {
       "@type": "CollectionPage",
       name: "150+ Romantic Date Ideas For Every Couple (2026)",
       description: "Explore 150+ romantic date ideas for couples including anniversary dates, first dates, luxury experiences, indoor activities, outdoor adventures, date night ideas, travel dates, beach dates and unforgettable experiences.",
-      url: "https://myloveverse.com/date-ideas"
+      url: "https://www.myloveverse.com/date-ideas"
     }
   ];
 

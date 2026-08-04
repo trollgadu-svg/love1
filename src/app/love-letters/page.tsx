@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/love-letters";
+const pageUrl = "https://www.myloveverse.com/love-letters";
 
 import dynamic from 'next/dynamic';
 import Link from "next/link";
@@ -91,17 +91,17 @@ export const metadata = {
     title: "Love Letters Guide (2026) - Examples, Templates & Romantic Messages | LoveVerse",
     description:
       "Discover the complete guide to love letters — from history and psychology to how-to guides, templates, examples, and expert tips. 400+ romantic letters for every occasion. Reviewed by relationship experts.",
-    url: "https://myloveverse.com/love-letters",
+    url: "https://www.myloveverse.com/love-letters",
     siteName: "LoveVerse",
     type: "website",
-    images: ["https://myloveverse.com/og/love-letters.jpg"],
+    images: ["https://www.myloveverse.com/og/love-letters.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
     description:
       "Complete guide to love letters — history, psychology, how-to guides, templates & 400+ examples. Expert-reviewed.",
-    images: ["https://myloveverse.com/og/love-letters.jpg"],
+    images: ["https://www.myloveverse.com/og/love-letters.jpg"],
   },
 };
 
@@ -431,7 +431,7 @@ export default function LoveLettersHub() {
     name: "Love Letters Collection",
     description:
       "Discover 400+ romantic love letters, deep emotional letters, anniversary messages, long distance love letters, apology letters, and heartfelt relationship messages. The ultimate guide to love letter writing.",
-    url: "https://myloveverse.com/love-letters",
+    url: "https://www.myloveverse.com/love-letters",
     dateModified: isoDate,
     about: {
       "@type": "Thing",
@@ -445,12 +445,12 @@ export default function LoveLettersHub() {
     "@type": "CreativeWorkSeries",
     name: "LoveVerse Love Letters Collection",
     description: "A growing collection of romantic letters, heartfelt messages, and relationship communication resources.",
-    url: "https://myloveverse.com/love-letters",
+    url: "https://www.myloveverse.com/love-letters",
     dateModified: isoDate,
     author: {
       "@type": "Organization",
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   };
 
@@ -459,7 +459,7 @@ export default function LoveLettersHub() {
     "@type": "DefinedTermSet",
     name: "Love Letter Types",
     description: "Categories and types of love letters available on LoveVerse.",
-    url: "https://myloveverse.com/love-letters",
+    url: "https://www.myloveverse.com/love-letters",
     hasDefinedTerm: [
       { "@type": "DefinedTerm", name: "Romantic Love Letters", description: "Passionate romantic letters expressing deep love and affection." },
       { "@type": "DefinedTerm", name: "Long Distance Love Letters", description: "Love letters for couples separated by distance." },
@@ -479,7 +479,7 @@ export default function LoveLettersHub() {
     author: {
       "@type": "Organization",
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
     dateModified: isoDate,
     publisher: {
@@ -507,18 +507,18 @@ export default function LoveLettersHub() {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", "h2"],
     },
-    url: "https://myloveverse.com/love-letters",
+    url: "https://www.myloveverse.com/love-letters",
   };
 
   const searchActionSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     potentialAction: {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://myloveverse.com/search?q={search_term_string}",
+        urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
       },
       "query-input": "required name=search_term_string",
     },
@@ -538,8 +538,8 @@ export default function LoveLettersHub() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Love Letters", item: "https://myloveverse.com/love-letters" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Love Letters", item: "https://www.myloveverse.com/love-letters" },
     ],
   };
 
@@ -548,7 +548,7 @@ export default function LoveLettersHub() {
     "@type": "ItemList",
     name: "Love Letters Collection",
     description: "All love letter categories on LoveVerse",
-    url: "https://myloveverse.com/love-letters",
+    url: "https://www.myloveverse.com/love-letters",
     numberOfItems: categories.length,
     itemListElement: categories.map((cat, i) => ({
       "@type": "ListItem",
@@ -556,7 +556,7 @@ export default function LoveLettersHub() {
       item: {
         "@type": "CollectionPage",
         name: cat.title,
-        url: `https://myloveverse.com/love-letters/${cat.slug}`,
+        url: `https://www.myloveverse.com/love-letters/${cat.slug}`,
       },
     })),
   };
@@ -564,13 +564,13 @@ export default function LoveLettersHub() {
   const imageObjectSchema = {
     "@context": "https://schema.org",
     "@type": "ImageObject",
-    contentUrl: "https://myloveverse.com/og/love-letters.jpg",
+    contentUrl: "https://www.myloveverse.com/og/love-letters.jpg",
     caption: "LoveVerse Love Letters Collection - Romantic, heartfelt, and emotional love letters for every occasion",
     creator: {
       "@type": "Organization",
       name: "LoveVerse",
     },
-    license: "https://myloveverse.com/terms",
+    license: "https://www.myloveverse.com/terms",
     copyrightNotice: "© LoveVerse",
   };
 

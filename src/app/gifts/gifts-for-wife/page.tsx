@@ -34,13 +34,13 @@ export const metadata: Metadata = {
   description: 'Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.',
   keywords: 'gifts for wife, best gifts for wife, romantic gifts for wife, anniversary gifts for wife, luxury wife gifts',
   alternates: {
-    canonical: 'https://myloveverse.com/gifts/gifts-for-wife',
+    canonical: 'https://www.myloveverse.com/gifts/gifts-for-wife',
   },
 
   openGraph: {
     title: 'Best Gifts for Wife (2026) | 100+ Romantic & Luxury Gift Ideas',
     description: 'Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.',
-    url: 'https://myloveverse.com/gifts/gifts-for-wife',
+    url: 'https://www.myloveverse.com/gifts/gifts-for-wife',
     type: 'website',
     siteName: 'LoveVerse',
     images: [

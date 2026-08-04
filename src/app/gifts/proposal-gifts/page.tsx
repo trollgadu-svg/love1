@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
-const pageUrl = 'https://myloveverse.com/gifts/proposal-gifts';
+const pageUrl = 'https://www.myloveverse.com/gifts/proposal-gifts';
 export const metadata: Metadata = {
   title:"Will You Marry Me? - Ultimate Proposal Gift Collection",
   description:
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: 'LoveVerse',
     images: [
       {
-        url: "https://myloveverse.com/og/gifts.jpg",
+        url: "https://www.myloveverse.com/og/gifts.jpg",
         width: 1200,
         height: 630,
         alt: 'LoveVerse Proposal Gift Collection',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     title: "Will You Marry Me? | Ultimate Proposal Gift Collection | LoveVerse",
     description:
       'Curated for extraordinary love stories. Discover luxury proposal gifts and unforgettable engagement moments.',
-    images: ['https://myloveverse.com/images/proposal-gifts-cover.jpg'],
+    images: ['https://www.myloveverse.com/images/proposal-gifts-cover.jpg'],
   },
   alternates: {
     canonical: pageUrl,
@@ -175,8 +175,8 @@ const graphSchema = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myloveverse.com' },
-        { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' },
+        { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' },
         { '@type': 'ListItem', position: 3, name: 'Proposal Gifts', item: pageUrl },
       ],
     },
@@ -184,12 +184,12 @@ const graphSchema = {
       '@type': 'Article',
       headline: 'Will You Marry Me? — The Ultimate Proposal Gift Collection',
       description: 'Curated for extraordinary love stories. Discover luxury proposal gifts, destination experiences, and unforgettable engagement moments.',
-      image: 'https://myloveverse.com/images/proposal-gifts-cover.jpg',
+      image: 'https://www.myloveverse.com/images/proposal-gifts-cover.jpg',
       author: { '@type': 'Organization', name: 'LoveVerse Editorial Team' },
       publisher: {
         '@type': 'Organization',
         name: 'LoveVerse',
-        logo: { '@type': 'ImageObject', url: 'https://myloveverse.com/logo.png' },
+        logo: { '@type': 'ImageObject', url: 'https://www.myloveverse.com/logo.png' },
       },
       mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
       datePublished: '2026-06-06',
@@ -206,8 +206,8 @@ const graphSchema = {
     {
       '@type': 'Organization',
       name: 'LoveVerse',
-      url: 'https://myloveverse.com',
-      logo: 'https://myloveverse.com/logo.png',
+      url: 'https://www.myloveverse.com',
+      logo: 'https://www.myloveverse.com/logo.png',
     },
     {
       '@type': 'FAQPage',

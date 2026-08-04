@@ -36,18 +36,18 @@ export const metadata: Metadata = {
   keywords:
     'luxury romantic gifts, premium gift ideas, luxury gifts for wife, luxury gifts for husband, luxury anniversary gifts, luxury proposal gifts, best luxury gifts, luxury jewelry guide, luxury watch guide, designer handbags, luxury travel gifts, gift wrapping ideas, how to choose luxury gifts, luxury vs personalized gifts, experience vs physical gifts',
   alternates: {
-    canonical: 'https://myloveverse.com/gifts/luxury-romantic-gifts',
+    canonical: 'https://www.myloveverse.com/gifts/luxury-romantic-gifts',
   },
   openGraph: {
     title: 'Luxury Romantic Gifts (2026) — 101 Premium Ideas & Complete Buying Guide | LoveVerse',
     description:
       'Discover luxury romantic gifts for every occasion. Compare jewelry vs experiences, explore designer brands, learn how to choose the perfect premium gift, and avoid common mistakes. Expert buying guide with curated advice.',
-    url: 'https://myloveverse.com/gifts/luxury-romantic-gifts',
+    url: 'https://www.myloveverse.com/gifts/luxury-romantic-gifts',
     type: 'website',
     siteName: 'LoveVerse',
     images: [
       {
-        url: 'https://myloveverse.com/og/gifts.jpg',
+        url: 'https://www.myloveverse.com/og/gifts.jpg',
         width: 1200,
         height: 630,
         alt: 'Luxury Romantic Gifts (2026) — 101 Premium Ideas | LoveVerse',
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     title: 'Luxury Romantic Gifts (2026) — 101 Premium Ideas | LoveVerse',
     description:
       'Premium gift ideas and curated luxury experiences for couples. Expert buying guide with comparisons, brand coverage, and pro tips.',
-    images: ['https://myloveverse.com/og/gifts.jpg'],
+    images: ['https://www.myloveverse.com/og/gifts.jpg'],
   },
 };
 
@@ -707,10 +707,10 @@ export default function LuxuryRomanticGiftsPage() {
       {
         '@type': 'Organization',
         name: 'LoveVerse',
-        url: 'https://myloveverse.com',
+        url: 'https://www.myloveverse.com',
         logo: {
           '@type': 'ImageObject',
-          url: 'https://myloveverse.com/LoveVerse.png',
+          url: 'https://www.myloveverse.com/LoveVerse.png',
         },
         description:
           'LoveVerse helps couples create beautiful romantic moments with curated gift guides, proposal ideas, love letters, and relationship tools.',
@@ -719,12 +719,12 @@ export default function LuxuryRomanticGiftsPage() {
       {
         '@type': 'WebSite',
         name: 'LoveVerse',
-        url: 'https://myloveverse.com',
+        url: 'https://www.myloveverse.com',
         potentialAction: {
           '@type': 'SearchAction',
           target: {
             '@type': 'EntryPoint',
-            urlTemplate: 'https://myloveverse.com/search?q={search_term_string}',
+            urlTemplate: 'https://www.myloveverse.com/search?q={search_term_string}',
           },
           'query-input': 'required name=search_term_string',
         },
@@ -734,11 +734,11 @@ export default function LuxuryRomanticGiftsPage() {
         name: 'Luxury Romantic Gifts (2026) — 101 Premium Ideas & Complete Buying Guide',
         description:
           'Discover luxury romantic gifts for every occasion. Compare jewelry vs experiences, explore designer brands, learn how to choose the perfect premium gift.',
-        url: 'https://myloveverse.com/gifts/luxury-romantic-gifts',
+        url: 'https://www.myloveverse.com/gifts/luxury-romantic-gifts',
         isPartOf: {
           '@type': 'WebSite',
           name: 'LoveVerse',
-          url: 'https://myloveverse.com',
+          url: 'https://www.myloveverse.com',
         },
         about: {
           '@type': 'Thing',
@@ -752,7 +752,7 @@ export default function LuxuryRomanticGiftsPage() {
         name: 'Luxury Romantic Gifts Collection',
         description:
           'A curated collection of premium romantic gift ideas organized by budget, recipient, occasion, and category.',
-        url: 'https://myloveverse.com/gifts/luxury-romantic-gifts',
+        url: 'https://www.myloveverse.com/gifts/luxury-romantic-gifts',
         mainEntity: {
           '@type': 'ItemList',
           name: 'Editor\'s Choice Luxury Gifts',
@@ -779,19 +779,19 @@ export default function LuxuryRomanticGiftsPage() {
             '@type': 'ListItem',
             position: 1,
             name: 'Home',
-            item: 'https://myloveverse.com/',
+            item: 'https://www.myloveverse.com/',
           },
           {
             '@type': 'ListItem',
             position: 2,
             name: 'Gifts',
-            item: 'https://myloveverse.com/gifts',
+            item: 'https://www.myloveverse.com/gifts',
           },
           {
             '@type': 'ListItem',
             position: 3,
             name: 'Luxury Romantic Gifts',
-            item: 'https://myloveverse.com/gifts/luxury-romantic-gifts',
+            item: 'https://www.myloveverse.com/gifts/luxury-romantic-gifts',
           },
         ],
       },
@@ -811,12 +811,12 @@ export default function LuxuryRomanticGiftsPage() {
           name: 'LoveVerse',
           logo: {
             '@type': 'ImageObject',
-            url: 'https://myloveverse.com/LoveVerse.png',
+            url: 'https://www.myloveverse.com/LoveVerse.png',
           },
         },
         image: {
           '@type': 'ImageObject',
-          url: 'https://myloveverse.com/og/gifts.jpg',
+          url: 'https://www.myloveverse.com/og/gifts.jpg',
           width: 1200,
           height: 630,
         },
@@ -848,7 +848,7 @@ export default function LuxuryRomanticGiftsPage() {
         name: 'Luxury Romantic Gift Categories',
         description:
           'Curated luxury gift categories organized by budget, recipient, occasion, and gift type.',
-        url: 'https://myloveverse.com/gifts/luxury-romantic-gifts',
+        url: 'https://www.myloveverse.com/gifts/luxury-romantic-gifts',
         itemListElement: [
           {
             '@type': 'Product',

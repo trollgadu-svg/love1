@@ -403,7 +403,7 @@ const article: Article = {
     title: "Is My Relationship Healthy? Complete Relationship Health Guide (2026)",
     description:
       "Wondering 'Is my relationship healthy?' Take our self-assessment, learn 25 signs of a healthy relationship, 15 warning signs, and use our 30-point checklist to evaluate your relationship health.",
-    canonical: "https://myloveverse.com/relationship-advice/healthy-relationships/is-my-relationship-healthy",
+    canonical: "https://www.myloveverse.com/relationship-advice/healthy-relationships/is-my-relationship-healthy",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Is my relationship healthy - complete guide",
     keywords: [

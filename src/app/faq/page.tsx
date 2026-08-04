@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
   alternates: {
-    canonical: "https://myloveverse.com/faq",
+    canonical: "https://www.myloveverse.com/faq",
   },
 
     openGraph: {
       title: "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
       description: "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
-      url: "https://myloveverse.com/faq",
+      url: "https://www.myloveverse.com/faq",
       type: "website",
       siteName: "LoveVerse",
       images: [

@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title:"25 Romantic Date Ideas in Kolkata for Couples (2026) | Hidden Gems & Heritage",
   description:
     "Discover 25 romantic date ideas in Kolkata for couples including heritage tram rides, Princep Ghat sunsets, Park Street dinners, Sundarbans adventures, North Kolkata food walks, river cruises, and budget-friendly experiences. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/kolkata",
+    canonical: "https://www.myloveverse.com/date-ideas/kolkata",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "25 Romantic Date Ideas in Kolkata for Couples (2026) | Hidden Gems & Heritage",
     description:
       "Discover 25 romantic date ideas in Kolkata for couples including heritage tram rides, Princep Ghat sunsets, Park Street dinners, Sundarbans adventures, North Kolkata food walks, river cruises, and budget-friendly experiences.",
-    url: "https://myloveverse.com/date-ideas/kolkata",
+    url: "https://www.myloveverse.com/date-ideas/kolkata",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

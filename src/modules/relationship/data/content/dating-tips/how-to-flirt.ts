@@ -569,7 +569,7 @@ const article: Article = {
     title: "How to Flirt Naturally: The Complete Guide to Authentic Attraction (2026)",
     description:
       "The definitive guide to natural flirting. Learn the psychology of attraction, conversation frameworks, body language science, boundary awareness, and practical techniques for every setting — from coffee shops to dating apps. Includes self-assessments, decision trees, conversation scripts, and a 30-day confidence challenge. Expert-backed and completely original.",
-    canonical: "https://myloveverse.com/relationship-advice/dating-tips/how-to-flirt",
+    canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/how-to-flirt",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to Flirt Naturally — The Complete Guide",
     keywords: [

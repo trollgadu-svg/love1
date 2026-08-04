@@ -325,7 +325,7 @@ const article: Article = {
     title: "Healthy Relationship Checklist: 40 Signs Your Love Is on Track (2026)",
     description:
       "Use this healthy relationship checklist to evaluate your partnership across 40 key signs. Covers communication, trust, respect, intimacy, boundaries, and growth. Expert-backed and therapist reviewed.",
-    canonical: "https://myloveverse.com/relationship-advice/relationship-health/healthy-relationship-checklist",
+    canonical: "https://www.myloveverse.com/relationship-advice/relationship-health/healthy-relationship-checklist",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Healthy relationship checklist — 40 signs of a strong partnership",
     keywords: [

@@ -4,7 +4,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: optimizedTitle || "75+ Best Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
 
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/love-letters-for-wife",
+      "https://www.myloveverse.com/love-letters/love-letters-for-wife",
   },
 
   robots: {
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
       "Read heartfelt love letters for your wife, romantic messages, emotional letter examples, and meaningful templates to express your love and appreciation.",
 
     url:
-      "https://myloveverse.com/love-letters/love-letters-for-wife",
+      "https://www.myloveverse.com/love-letters/love-letters-for-wife",
 
     siteName: "LoveVerse",
 

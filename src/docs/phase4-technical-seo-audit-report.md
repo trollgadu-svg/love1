@@ -300,7 +300,7 @@ import { Sparkles, Menu, X, Heart, BookHeart, Quote, CalendarHeart, Gift,
 
 **Severity: MEDIUM** 🟡
 
-**Finding:** `/love-games` page has `og:url="https://myloveverse.com/og/love-games.jpg"` instead of `https://myloveverse.com/love-games`. Identified in Phase 3.
+**Finding:** `/love-games` page has `og:url="https://www.myloveverse.com/og/love-games.jpg"` instead of `https://www.myloveverse.com/love-games`. Identified in Phase 3.
 
 ### MED-04: Love Letter Generator Uses Unsplash OG Image
 
@@ -628,7 +628,7 @@ If not all weights are used in the design, this adds unnecessary font file downl
 |---------|--------|---------------|
 | `generateStaticParams()` | ✅ | Should be in use for SSG |
 | `generateMetadata()` | ✅ | Dynamic metadata working |
-| `metadataBase` | ✅ | Set: `https://myloveverse.com` |
+| `metadataBase` | ✅ | Set: `https://www.myloveverse.com` |
 | `viewport` | ✅ | Configured |
 | Route Segment Config | ⚠️ | Verify `export const dynamic = 'force-static'` is used |
 | `revalidate` | N/A | Static site — no revalidation needed |

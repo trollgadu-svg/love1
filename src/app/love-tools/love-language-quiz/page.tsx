@@ -640,12 +640,12 @@ export default function LoveLanguageQuizPage() {
   const shareResult = async () => {
     if (!results) return;
     const primary = LOVE_LANGUAGES.find((l) => l.id === results.primary);
-    const text = `💎 LOVEVERSE 💎\n\nLove Language Quiz\nPrimary: ${primary?.label || ""}\nScore: ${results.percentages[results.primary]}%\n\nDiscover your love language at myloveverse.com`;
+    const text = `💎 LOVEVERSE 💎\n\nLove Language Quiz\nPrimary: ${primary?.label || ""}\nScore: ${results.percentages[results.primary]}%\n\nDiscover your love language at www.myloveverse.com`;
     try {
       await navigator.share({
         title: "LoveVerse Love Language Quiz",
         text,
-        url: "https://myloveverse.com",
+        url: "https://www.myloveverse.com",
       });
     } catch {
       await navigator.clipboard.writeText(text);
@@ -686,7 +686,7 @@ export default function LoveLanguageQuizPage() {
             operatingSystem: "Web",
             description:
               "Take the LoveVerse Love Language Quiz to discover whether your primary love language is Words of Affirmation, Acts of Service, Receiving Gifts, Quality Time, or Physical Touch.",
-            url: "https://myloveverse.com/love-tools/love-language-quiz",
+            url: "https://www.myloveverse.com/love-tools/love-language-quiz",
           }),
         }}
       />
@@ -697,9 +697,9 @@ export default function LoveLanguageQuizPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "Love Language Quiz", item: "https://myloveverse.com/love-tools/love-language-quiz" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "Love Language Quiz", item: "https://www.myloveverse.com/love-tools/love-language-quiz" },
             ],
           }),
         }}
@@ -995,7 +995,7 @@ export default function LoveLanguageQuizPage() {
                       {results.percentages[results.primary]}%
                     </p>
                     <p className="text-white/25 text-[10px] sm:text-xs font-mono tracking-[0.15em] sm:tracking-[0.2em] uppercase">
-                      myloveverse.com
+                      www.myloveverse.com
                     </p>
                   </GlassCard>
                 </div>

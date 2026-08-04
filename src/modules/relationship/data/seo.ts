@@ -32,7 +32,7 @@ export const ORGANIZATION = {
     url: `${SITE_URL}/logo.png`,
   },
   sameAs: [
-    "https://myloveverse.com",
+    "https://www.myloveverse.com",
   ],
 } as const;
 

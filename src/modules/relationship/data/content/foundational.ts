@@ -339,7 +339,7 @@ function article(input: {
     seo: {
       title: `${input.title} (2026)`,
       description: input.excerpt,
-      canonical: `https://myloveverse.com/relationship-advice/${cat.slug}/${input.slug}`,
+      canonical: `https://www.myloveverse.com/relationship-advice/${cat.slug}/${input.slug}`,
       ogImage: HUB_OG_IMAGE,
       ogImageAlt: input.title,
       keywords: input.keywords,

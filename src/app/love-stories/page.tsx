@@ -40,7 +40,7 @@ import {
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: optimizedTitle || "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
   description:
     "Discover 50+ emotional love stories that will touch your heart. Read heartbreaking real love stories, sad love stories, touching romantic stories and deep soulmate connections. Experience love, loss, and healing through authentic narratives.",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
   category: "Love Stories",
@@ -100,7 +100,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://myloveverse.com/love-stories",
+        url: "https://www.myloveverse.com/love-stories",
         width: 1200,
         height: 630,
         alt: "LoveVerse Love Stories Collection - Real Romantic Journeys",
@@ -190,7 +190,7 @@ const jsonLd = {
     isPartOf: {
       "@type": "WebSite",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
     },
   },
   webPage: {
@@ -203,7 +203,7 @@ const jsonLd = {
     publisher: {
       "@type": "Organization",
       name: "LoveVerse",
-      url: "https://myloveverse.com",
+      url: "https://www.myloveverse.com",
     },
     about: {
       "@type": "Thing",
@@ -214,16 +214,16 @@ const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Love Stories", item: "https://myloveverse.com/love-stories" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Love Stories", item: "https://www.myloveverse.com/love-stories" },
     ],
   },
   organization: {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
     description:
       "Discover real love stories, romantic stories, soulmate journeys and emotional memories.",
     sameAs: ["https://instagram.com/myloveverseofficial"],
@@ -239,17 +239,17 @@ const jsonLd = {
       "@type": "ListItem",
       position: index + 1,
       name: story.title,
-      url: `https://myloveverse.com/love-stories/${story.slug}`,
+      url: `https://www.myloveverse.com/love-stories/${story.slug}`,
     })),
   },
   webSite: {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
     potentialAction: {
       "@type": "SearchAction",
-      target: "https://myloveverse.com/search?q={search_term_string}",
+      target: "https://www.myloveverse.com/search?q={search_term_string}",
       "query-input": "required name=search_term_string",
     },
   },

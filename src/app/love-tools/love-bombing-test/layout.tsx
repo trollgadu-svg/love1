@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "love bombing warning signs",
     "love bombing vs real love",
   ],
-  authors: [{ name: "LoveVerse Editorial Team", url: "https://myloveverse.com/about" }],
+  authors: [{ name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/about" }],
   creator: "LoveVerse",
   publisher: "LoveVerse",
   category: "relationship assessment",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: "Love Bombing Test – Free Quiz: Are You Being Love Bombed?",
     description:
       "Take this free love bombing test to discover if you're experiencing emotional manipulation. Get instant results, warning signs, and personalized advice.",
-    url: "https://myloveverse.com/love-tools/love-bombing-test",
+    url: "https://www.myloveverse.com/love-tools/love-bombing-test",
     type: "website",
     siteName: "LoveVerse",
     locale: "en_US",

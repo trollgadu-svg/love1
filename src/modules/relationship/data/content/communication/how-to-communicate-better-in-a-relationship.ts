@@ -673,7 +673,7 @@ const article: Article = {
   seo: {
     title: "How to Communicate Better in a Relationship: Complete Science-Backed Guide (2026)",
     description: "Master healthy communication in your relationship with proven techniques from psychology and relationship science. Learn active listening, conflict resolution, emotional validation, and how to rebuild trust. Includes 25 FAQs, assessment tools, conversation scripts, and a 30-day challenge.",
-    canonical: "https://myloveverse.com/relationship-advice/communication/how-to-communicate-better-in-a-relationship",
+    canonical: "https://www.myloveverse.com/relationship-advice/communication/how-to-communicate-better-in-a-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to communicate better in a relationship - complete science-backed guide",
     keywords: [

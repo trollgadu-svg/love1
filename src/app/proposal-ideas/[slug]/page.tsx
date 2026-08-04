@@ -49,7 +49,7 @@ function getProposalDate(proposal: ProposalIdea): { published: string; modified:
 
 // ── Build-time constants ──────────────────────────────────────────
 const BUILD_DATE = "July 17, 2026";
-const SITE_URL = "https://myloveverse.com";
+const SITE_URL = "https://www.myloveverse.com";
 
 const PAGINATION_TITLES: Record<number, string> = {
   2: "Romantic Proposal Ideas – Page 2 | LoveVerse",

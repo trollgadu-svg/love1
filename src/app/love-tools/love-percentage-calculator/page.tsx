@@ -546,17 +546,17 @@ export default function LovePercentageCalculatorPage() {
   const shareResult = async (platform?: string) => {
     if (score === null) return;
     const level = getCompatibilityLevel(score);
-    const shareText = `💖 LOVEVERSE 💖\n\nLove Percentage Calculator\n${name1.trim()} ❤️ ${name2.trim()}\nScore: ${score}%\nStatus: ${level.label}\n\nCalculate your love score at myloveverse.com`;
+    const shareText = `💖 LOVEVERSE 💖\n\nLove Percentage Calculator\n${name1.trim()} ❤️ ${name2.trim()}\nScore: ${score}%\nStatus: ${level.label}\n\nCalculate your love score at www.myloveverse.com`;
 
     if (platform === "whatsapp") {
       window.open(`https://wa.me/?text=${encodeURIComponent(shareText)}`, "_blank");
     } else if (platform === "facebook") {
-      window.open(`https://www.facebook.com/sharer/sharer.php?quote=${encodeURIComponent(shareText)}&u=https://myloveverse.com/love-tools/love-percentage-calculator`, "_blank");
+      window.open(`https://www.facebook.com/sharer/sharer.php?quote=${encodeURIComponent(shareText)}&u=https://www.myloveverse.com/love-tools/love-percentage-calculator`, "_blank");
     } else if (platform === "twitter" || platform === "x") {
       window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}`, "_blank");
     } else {
       try {
-        await navigator.clipboard.writeText(shareText + "\n\nhttps://myloveverse.com/love-tools/love-percentage-calculator");
+        await navigator.clipboard.writeText(shareText + "\n\nhttps://www.myloveverse.com/love-tools/love-percentage-calculator");
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
       } catch {
@@ -592,7 +592,7 @@ export default function LovePercentageCalculatorPage() {
             operatingSystem: "Web",
             description:
               "Calculate your love compatibility score instantly with LoveVerse's free Love Percentage Calculator. Discover relationship insights, romantic match percentages and fun compatibility results.",
-            url: "https://myloveverse.com/love-tools/love-percentage-calculator",
+            url: "https://www.myloveverse.com/love-tools/love-percentage-calculator",
             offers: {
               "@type": "Offer",
               price: "0",
@@ -608,9 +608,9 @@ export default function LovePercentageCalculatorPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-              { "@type": "ListItem", position: 3, name: "Love Percentage Calculator", item: "https://myloveverse.com/love-tools/love-percentage-calculator" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+              { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+              { "@type": "ListItem", position: 3, name: "Love Percentage Calculator", item: "https://www.myloveverse.com/love-tools/love-percentage-calculator" },
             ],
           }),
         }}
@@ -654,8 +654,8 @@ export default function LovePercentageCalculatorPage() {
             "@context": "https://schema.org",
             "@type": "Organization",
             name: "LoveVerse",
-            url: "https://myloveverse.com",
-            logo: "https://myloveverse.com/logo.png",
+            url: "https://www.myloveverse.com",
+            logo: "https://www.myloveverse.com/logo.png",
             description: "LoveVerse offers free relationship tools, compatibility calculators, love quizzes, and relationship advice to help couples build stronger connections.",
             sameAs: [
               "https://facebook.com/myloveverse",
@@ -673,13 +673,13 @@ export default function LovePercentageCalculatorPage() {
             "@context": "https://schema.org",
             "@type": "WebSite",
             name: "LoveVerse",
-            url: "https://myloveverse.com",
+            url: "https://www.myloveverse.com",
             description: "LoveVerse helps couples strengthen their relationships with free compatibility tools, love calculators, quizzes, and relationship advice.",
             potentialAction: {
               "@type": "SearchAction",
               target: {
                 "@type": "EntryPoint",
-                urlTemplate: "https://myloveverse.com/search?q={search_term_string}"
+                urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}"
               },
               "query-input": "required name=search_term_string"
             }

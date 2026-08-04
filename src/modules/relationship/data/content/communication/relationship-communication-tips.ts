@@ -423,7 +423,7 @@ const article: Article = {
     title: "How to Make a Relationship Stronger: 20 Daily Habits for Lasting Love (2026)",
     description:
       "Learn how to make a relationship stronger with 20 research-backed daily habits. Covers trust, communication, respect, intimacy, date nights, shared goals, and avoiding common mistakes.",
-    canonical: "https://myloveverse.com/relationship-advice/communication/relationship-communication-tips",
+    canonical: "https://www.myloveverse.com/relationship-advice/communication/relationship-communication-tips",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to make a relationship stronger guide with daily habits",
     keywords: [

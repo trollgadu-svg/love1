@@ -6,13 +6,13 @@ export const metadata: Metadata = {
     "Explore fearful-avoidant (disorganized) attachment style: symptoms, causes, relationship challenges, and effective strategies for healing and developing secure attachments.",
 
   alternates: {
-    canonical: "https://myloveverse.com/attachment-style/fearful-avoidant",
+    canonical: "https://www.myloveverse.com/attachment-style/fearful-avoidant",
   },
 
   openGraph: {
     title: "Fearful-Avoidant Attachment Style Guide | LoveVerse",
     description: "In-depth guide to fearful-avoidant attachment — understand the push-pull dynamic, childhood origins, and how to heal disorganized attachment patterns.",
-    url: "https://myloveverse.com/attachment-style/fearful-avoidant",
+    url: "https://www.myloveverse.com/attachment-style/fearful-avoidant",
     type: "website",
     siteName: "LoveVerse",
     images: [

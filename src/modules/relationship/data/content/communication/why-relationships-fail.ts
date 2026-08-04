@@ -479,7 +479,7 @@ const article: Article = {
   seo: {
     title: "Why Relationships Fail: 25 Causes, Signs & How to Save Yours (2026)",
     description: "Research-backed guide to why relationships fail. 25 common causes, early warning signs, and evidence-based prevention strategies for lasting love.",
-    canonical: "https://myloveverse.com/relationship-advice/communication/why-relationships-fail",
+    canonical: "https://www.myloveverse.com/relationship-advice/communication/why-relationships-fail",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Why relationships fail comprehensive guide",
     keywords: ["why relationships fail", "causes of relationship failure", "reasons relationships end", "signs of failing relationship", "how to save a relationship", "relationship problems", "why relationships don't work", "relationship failure reasons"],

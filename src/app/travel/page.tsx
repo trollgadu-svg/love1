@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/travel";
+const pageUrl = "https://www.myloveverse.com/travel";
 
 import { romanticDestinations } from "@/data/travel/romanticDestinations"
 import { getSEOTitle } from '@/lib/seo-utils';
@@ -43,7 +43,7 @@ export const metadata = {
       "Best Romantic Destinations, Honeymoon Guides & Proposal Ideas",
     description:
       "Explore the world's most romantic destinations, luxury honeymoons and unforgettable proposal locations.",
-    url: "https://myloveverse.com/travel",
+    url: "https://www.myloveverse.com/travel",
     siteName: "LoveVerse",
     type: "website",
   },
@@ -166,22 +166,22 @@ export default function TravelPage() {
     name: "LoveVerse Travel - Romantic Destinations & Honeymoon Guides",
     description:
       "Romantic destinations, honeymoon guides, proposal destinations and couple travel experiences.",
-    url: "https://myloveverse.com/travel",
+    url: "https://www.myloveverse.com/travel",
   };
 
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    sameAs: ["https://myloveverse.com/travel"],
+    url: "https://www.myloveverse.com",
+    sameAs: ["https://www.myloveverse.com/travel"],
   };
 
   const webSiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
+    url: "https://www.myloveverse.com",
   };
 
   const faqSchema = {
@@ -197,8 +197,8 @@ export default function TravelPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com/" },
-      { "@type": "ListItem", position: 2, name: "Travel", item: "https://myloveverse.com/travel" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com/" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
     ]
   };
 
@@ -211,7 +211,7 @@ export default function TravelPage() {
       "@type": "ListItem",
       position: i + 1,
       name: dest.title,
-      url: `https://myloveverse.com/travel/${dest.slug}`,
+      url: `https://www.myloveverse.com/travel/${dest.slug}`,
     })),
   };
 

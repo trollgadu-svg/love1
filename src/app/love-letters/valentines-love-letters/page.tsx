@@ -5,7 +5,7 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 const optimizedTitle = getSEOTitle(__filename);
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
     optimizedTitle || "100+ Valentine's Love Letters for Couples (2026) | LoveVerse",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-letters/valentines-love-letters",
+      "https://www.myloveverse.com/love-letters/valentines-love-letters",
   },
 
   robots: {
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
       "Read romantic Valentine's love letters, heartfelt messages, emotional letter examples, and meaningful templates to celebrate Valentine's Day with someone you love.",
 
     url:
-      "https://myloveverse.com/love-letters/valentines-love-letters",
+      "https://www.myloveverse.com/love-letters/valentines-love-letters",
 
     siteName: "LoveVerse",
 

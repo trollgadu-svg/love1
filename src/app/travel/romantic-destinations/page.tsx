@@ -30,7 +30,7 @@ export const metadata = {
     openGraph: {
       title: "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
       description: "Discover the world",
-      url: "https://myloveverse.com/travel/romantic-destinations",
+      url: "https://www.myloveverse.com/travel/romantic-destinations",
       type: "website",
       siteName: "LoveVerse",
       images: [
@@ -58,7 +58,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/travel/romantic-destinations",
+      "https://www.myloveverse.com/travel/romantic-destinations",
   },
 };
 

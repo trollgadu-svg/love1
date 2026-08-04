@@ -1,4 +1,4 @@
-const pageUrl = "https://myloveverse.com/quotes";
+const pageUrl = "https://www.myloveverse.com/quotes";
 
 // src/app/quotes/page.tsx
 
@@ -302,14 +302,14 @@ export const metadata: Metadata = {
       "Discover proposal quotes, anniversary wishes, heartbreak feelings, cute relationship captions and unforgettable romantic emotions.",
 
     url:
-      "https://myloveverse.com/quotes",
+      "https://www.myloveverse.com/quotes",
 
     siteName: "LoveVerse",
 
     images: [
       {
         url:
-          "https://myloveverse.com/images/quotes-og.jpg",
+          "https://www.myloveverse.com/images/quotes-og.jpg",
 
         width: 1200,
         height: 630,
@@ -334,7 +334,7 @@ export const metadata: Metadata = {
       "Explore emotional love quotes, romantic captions, proposal sayings and unforgettable relationship messages.",
 
     images: [
-      "https://myloveverse.com/images/quotes-og.jpg",
+      "https://www.myloveverse.com/images/quotes-og.jpg",
     ],
   },
 
@@ -360,13 +360,13 @@ export default function QuotesPage() {
       "@type": "ListItem",
       position: 1,
       name: "Home",
-      item: "https://myloveverse.com",
+      item: "https://www.myloveverse.com",
     },
     {
       "@type": "ListItem",
       position: 2,
       name: "Quotes",
-      item: "https://myloveverse.com/quotes",
+      item: "https://www.myloveverse.com/quotes",
     },
   ],
 };
@@ -377,7 +377,7 @@ const itemListSchema = {
     "@type": "ListItem",
     position: index + 1,
     name: item.title,
-    url: `https://myloveverse.com${item.href}`,
+    url: `https://www.myloveverse.com${item.href}`,
   })),
 };
 
@@ -429,7 +429,7 @@ const faqSchema = {
         "Explore romantic love quotes, proposal quotes, anniversary wishes, heartbreak messages, emotional captions and relationship sayings.",
 
       url:
-        "https://myloveverse.com/quotes",
+        "https://www.myloveverse.com/quotes",
 
       publisher: {
         "@type":
@@ -439,7 +439,7 @@ const faqSchema = {
           "LoveVerse",
 
         url:
-          "https://myloveverse.com",
+          "https://www.myloveverse.com",
       },
     }),
   }}

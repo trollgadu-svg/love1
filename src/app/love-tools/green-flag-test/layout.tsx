@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
 
   title: "Green Flag Test | LoveVerse",
 
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical:
-      "https://myloveverse.com/love-tools/green-flag-test",
+      "https://www.myloveverse.com/love-tools/green-flag-test",
   },
 
   robots: {
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
       "Discover healthy relationship signs with our free Green Flag Test. Get instant insights into trust, communication, respect, and emotional safety.",
 
     url:
-      "https://myloveverse.com/love-tools/green-flag-test",
+      "https://www.myloveverse.com/love-tools/green-flag-test",
 
     siteName: "LoveVerse",
 

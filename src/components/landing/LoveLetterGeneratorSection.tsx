@@ -186,7 +186,7 @@ const structuredData = {
     {
       "@type": "WebApplication",
       name: "LoveVerse AI Love Letter Generator",
-      url: "https://myloveverse.com/love-letter-generator",
+      url: "https://www.myloveverse.com/love-letter-generator",
       applicationCategory: "LifestyleApplication",
       operatingSystem: "Web",
       description:
@@ -216,7 +216,7 @@ const structuredData = {
     {
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
       ],
     },
   ],

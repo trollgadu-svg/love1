@@ -2,7 +2,7 @@ import { Metadata } from "next"
 import DateIdeasLocationPage, { LocationData, DateIdeaItem } from "@/components/dateIdeas/DateIdeasLocationPage";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "Popular Romantic Date Ideas in Goa for Couples (2026) -  Unique Experiences",
   description:
     "Discover 25 romantic date ideas in Goa for couples including beach shacks, sunset cruises, Portuguese heritage walks, luxury resorts, budget dates, first dates, anniversary ideas, monsoon dates and hidden gems. Curated by LoveVerse.",
@@ -32,12 +32,12 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "LoveVerse Editorial Team",
-      url: "https://myloveverse.com/authors/loveverse-editorial-team",
+      url: "https://www.myloveverse.com/authors/loveverse-editorial-team",
     },
   ],
 
   alternates: {
-    canonical: "https://myloveverse.com/date-ideas/goa",
+    canonical: "https://www.myloveverse.com/date-ideas/goa",
   },
 
   robots: {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "Popular Romantic Date Ideas in Goa for Couples (2026) -  Unique Experiences",
     description:
       "Discover 25 romantic date ideas in Goa for couples including beach shacks, sunset cruises, Portuguese heritage walks, luxury resorts, budget dates, first dates, anniversary ideas, monsoon dates and hidden gems.",
-    url: "https://myloveverse.com/date-ideas/goa",
+    url: "https://www.myloveverse.com/date-ideas/goa",
     siteName: "LoveVerse",
     type: "article",
     locale: "en_US",

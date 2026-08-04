@@ -725,7 +725,7 @@ const article: Article = {
     title: "How to Save a Relationship: Complete Guide to Repairing Your Love (2026)",
     description:
       "Learn how to save a relationship with expert guidance on communication, trust building, conflict resolution, and daily connection habits. Includes a 30-day reset plan and real-life recovery stories.",
-    canonical: "https://myloveverse.com/relationship-advice/communication/how-to-save-a-relationship",
+    canonical: "https://www.myloveverse.com/relationship-advice/communication/how-to-save-a-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to save a relationship - complete guide",
     keywords: [

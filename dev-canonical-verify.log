@@ -1,0 +1,12 @@
+
+> loveverse-frontend@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.9:3000
+✓ Ready in 2.1s
+Creating turbopack project { dir: 'c:\\Users\\saiww\\loveverse-frontend', testMode: true }
+
+○ Compiling /quotes/anniversary-quotes ...
+ GET /quotes/anniversary-quotes 200 in 24.5s (next.js: 21.0s, application-code: 3.4s)

@@ -331,9 +331,9 @@ export default function MarriageCompatibilityTestPage() {
 
   const shareResult = async () => {
     if (!result) return;
-    const text = `💎 LOVEVERSE 💎\n\nMarriage Compatibility\n${result.percentage}%\n${getResultLabel(result.percentage).label}\n\nmyloveverse.com/love-tools/marriage-compatibility-test`;
+    const text = `💎 LOVEVERSE 💎\n\nMarriage Compatibility\n${result.percentage}%\n${getResultLabel(result.percentage).label}\n\nwww.myloveverse.com/love-tools/marriage-compatibility-test`;
     try {
-      await navigator.share({ title: "LoveVerse Marriage Compatibility Test", text, url: "https://myloveverse.com/love-tools/marriage-compatibility-test" });
+      await navigator.share({ title: "LoveVerse Marriage Compatibility Test", text, url: "https://www.myloveverse.com/love-tools/marriage-compatibility-test" });
     } catch {
       await navigator.clipboard.writeText(text);
     }
@@ -355,7 +355,7 @@ export default function MarriageCompatibilityTestPage() {
           applicationCategory: "EntertainmentApplication",
           operatingSystem: "Web",
           description: "Take the Marriage Compatibility Test to evaluate communication, trust, finances, family values, emotional connection and long-term relationship potential before marriage.",
-          url: "https://myloveverse.com/love-tools/marriage-compatibility-test",
+          url: "https://www.myloveverse.com/love-tools/marriage-compatibility-test",
         }),
       }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -363,9 +363,9 @@ export default function MarriageCompatibilityTestPage() {
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
           itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-            { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://myloveverse.com/love-tools" },
-            { "@type": "ListItem", position: 3, name: "Marriage Compatibility Test", item: "https://myloveverse.com/love-tools/marriage-compatibility-test" },
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+            { "@type": "ListItem", position: 2, name: "Love Tools", item: "https://www.myloveverse.com/love-tools" },
+            { "@type": "ListItem", position: 3, name: "Marriage Compatibility Test", item: "https://www.myloveverse.com/love-tools/marriage-compatibility-test" },
           ],
         }),
       }} />
@@ -838,13 +838,13 @@ export default function MarriageCompatibilityTestPage() {
                     {getResultLabel(result.percentage).sub}
                   </p>
                   <div className="flex items-center justify-center gap-3 mb-6">
-                    <button onClick={() => { try { navigator.clipboard.writeText(`https://myloveverse.com/love-tools/marriage-compatibility-test`); } catch {} }} className="w-10 h-10 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center hover:bg-white/[0.1] transition-all"><Link2 className="w-4 h-4 text-[#94A3B8]" /></button>
+                    <button onClick={() => { try { navigator.clipboard.writeText(`https://www.myloveverse.com/love-tools/marriage-compatibility-test`); } catch {} }} className="w-10 h-10 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center hover:bg-white/[0.1] transition-all"><Link2 className="w-4 h-4 text-[#94A3B8]" /></button>
                     <button onClick={() => { try { window.open(`https://wa.me/?text=${encodeURIComponent(`I scored ${result.percentage}% on the LoveVerse Marriage Compatibility Test!`)}`); } catch {} }} className="w-10 h-10 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center hover:bg-white/[0.1] transition-all"><Send className="w-4 h-4 text-[#94A3B8]" /></button>
-                    <button onClick={() => { try { window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent("https://myloveverse.com/love-tools/marriage-compatibility-test")}`); } catch {} }} className="w-10 h-10 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center hover:bg-white/[0.1] transition-all"><Facebook className="w-4 h-4 text-[#94A3B8]" /></button>
+                    <button onClick={() => { try { window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent("https://www.myloveverse.com/love-tools/marriage-compatibility-test")}`); } catch {} }} className="w-10 h-10 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center hover:bg-white/[0.1] transition-all"><Facebook className="w-4 h-4 text-[#94A3B8]" /></button>
                     <button onClick={() => { try { window.open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(`I scored ${result.percentage}% on the LoveVerse Marriage Compatibility Test!`)}`); } catch {} }} className="w-10 h-10 rounded-full bg-white/[0.06] border border-white/[0.1] flex items-center justify-center hover:bg-white/[0.1] transition-all"><Twitter className="w-4 h-4 text-[#94A3B8]" /></button>
                   </div>
                   <p className="text-white/25 text-xs font-mono tracking-[0.2em] uppercase">
-                    myloveverse.com/love-tools/marriage-compatibility-test
+                    www.myloveverse.com/love-tools/marriage-compatibility-test
                   </p>
                 </GlassCard>
               </div>

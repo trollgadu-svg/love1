@@ -10,13 +10,13 @@ export const metadata: Metadata = {
   description:
     "Learn how LoveVerse collects, uses, and protects your information while providing premium romantic experiences, proposal ideas, quotes, and love stories.",
   alternates: {
-    canonical: "https://myloveverse.com/privacy-policy",
+    canonical: "https://www.myloveverse.com/privacy-policy",
   },
 
     openGraph: {
       title: "Information We Collect",
       description: "Learn how LoveVerse collects, uses, and protects your information while providing premium romantic experiences, proposal ideas, quotes, and love stories.",
-      url: "https://myloveverse.com/privacy-policy",
+      url: "https://www.myloveverse.com/privacy-policy",
       type: "website",
       siteName: "LoveVerse",
       images: [

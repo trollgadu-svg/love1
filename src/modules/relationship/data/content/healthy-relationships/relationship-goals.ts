@@ -321,7 +321,7 @@ const article: Article = {
     title: "Relationship Goals: 40 Healthy Goals Every Couple Should Have (2026)",
     description:
       "Discover 40 healthy relationship goals across communication, finances, emotional intimacy, family, and personal growth. Includes a goal planner, life-stage guidance, and a checklist.",
-    canonical: "https://myloveverse.com/relationship-advice/healthy-relationships/relationship-goals",
+    canonical: "https://www.myloveverse.com/relationship-advice/healthy-relationships/relationship-goals",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Relationship goals - 40 healthy goals for couples",
     keywords: [

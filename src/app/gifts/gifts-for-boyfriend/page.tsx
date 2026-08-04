@@ -6,7 +6,7 @@ import { SmartImage } from '@/components/ui/SmartImage';
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 import { realLoveStories } from '../../love-stories/data/realLoveStories';
 
-const pageUrl = "https://myloveverse.com/gifts/gifts-for-boyfriend";
+const pageUrl = "https://www.myloveverse.com/gifts/gifts-for-boyfriend";
 
 // ===== Shared Tailwind Tokens (reduces repetition by ~200 lines) =====
 const tw = {
@@ -138,9 +138,9 @@ const faqs = [
 ];
 
 // ===== Schema (deduplicated: removed redundant WebPage+CollectionPage, consolidated breadcrumbs) =====
-const breadcrumb = { "@type": "ListItem", position: 1, name: 'Home', item: 'https://myloveverse.com/' };
-const giftBc = { "@type": "ListItem", position: 2, name: 'Gifts', item: 'https://myloveverse.com/gifts' };
-const pageBc = { "@type": "ListItem", position: 3, name: 'Gifts For Boyfriend', item: 'https://myloveverse.com/gifts/gifts-for-boyfriend' };
+const breadcrumb = { "@type": "ListItem", position: 1, name: 'Home', item: 'https://www.myloveverse.com/' };
+const giftBc = { "@type": "ListItem", position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' };
+const pageBc = { "@type": "ListItem", position: 3, name: 'Gifts For Boyfriend', item: 'https://www.myloveverse.com/gifts/gifts-for-boyfriend' };
 
 const webpageSchema = {
   "@context": "https://schema.org", "@type": "WebPage",
@@ -156,7 +156,7 @@ const articleSchema = {
   description: 'A complete editorial guide for boyfriend gifts backed by LoveVerse storytelling.',
   datePublished: '2026-06-01', dateModified: '2026-07-20',
   author: { "@type": "Organization", name: 'LoveVerse Editorial Team' },
-  publisher: { "@type": "Organization", name: 'LoveVerse', logo: { "@type": "ImageObject", url: 'https://myloveverse.com/logo.png' } },
+  publisher: { "@type": "Organization", name: 'LoveVerse', logo: { "@type": "ImageObject", url: 'https://www.myloveverse.com/logo.png' } },
   mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },
 };
 
@@ -166,7 +166,7 @@ const faqSchema = {
 };
 
 const schemas = [webpageSchema, articleSchema, faqSchema, {
-  "@context": "https://schema.org", "@type": "Organization", name: 'LoveVerse', url: 'https://myloveverse.com', logo: 'https://myloveverse.com/logo.png',
+  "@context": "https://schema.org", "@type": "Organization", name: 'LoveVerse', url: 'https://www.myloveverse.com', logo: 'https://www.myloveverse.com/logo.png',
   description: 'LoveVerse helps couples find thoughtful gifts, romantic experiences, and meaningful ways to express love.',
 }];
 

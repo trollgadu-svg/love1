@@ -188,7 +188,7 @@ const article: Article = {
     title: "The No Contact Rule: A Complete Guide to Healing After a Breakup (2026)",
     description:
       "The No Contact Rule is a period of intentional distance after a breakup that gives your brain and heart space to heal. Learn what it is, why it works, how long it should last, who it's for, and when it may not be appropriate. Includes 20 healthy things to do, common mistakes, expert tips, a 30-day checklist, and 20 original FAQs.",
-    canonical: "https://myloveverse.com/relationship-advice/breakups/no-contact-rule",
+    canonical: "https://www.myloveverse.com/relationship-advice/breakups/no-contact-rule",
     ogImage:
       "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782841111/resized_pexels-pixabay-236151_sdn4lc.webp",
     ogImageAlt: "The No Contact Rule - loveverse guide to breakup recovery",

@@ -16,10 +16,10 @@ import {
 // ── Metadata ────────────────────────────────────────────────────────────────
 
 const SLUG = "proposal-ideas-for-girlfriend";
-const CANONICAL_URL = `https://myloveverse.com/proposal-ideas/${SLUG}`;
+const CANONICAL_URL = `https://www.myloveverse.com/proposal-ideas/${SLUG}`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://myloveverse.com"),
+  metadataBase: new URL("https://www.myloveverse.com"),
   title: "60+ Best Proposal Ideas for Girlfriend – Romantic, Unique & Budget-Friendly",
   description:
     "Discover 60+ romantic proposal ideas for girlfriend. From surprise bedroom setups to candlelit dinners, beach proposals, birthday surprises, and budget-friendly plans — find the perfect way to ask 'Will you marry me?'",
@@ -1537,8 +1537,8 @@ export default function ProposalIdeasForGirlfriendPage() {
     headline: "60+ Best Proposal Ideas for Girlfriend – Romantic, Unique & Budget-Friendly",
     description: "Discover 60+ romantic proposal ideas for girlfriend. From surprise bedroom setups to candlelit dinners, beach proposals, birthday surprises, and budget-friendly plans.",
     image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984914/resized_valeriia-bugaiova-_pPHgeHz1uk-unsplash_ujbo55.webp",
-    author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://myloveverse.com/authors/loveverse-editorial-team" },
-    publisher: { "@type": "Organization", name: "LoveVerse", url: "https://myloveverse.com", logo: "https://myloveverse.com/logo.png" },
+    author: { "@type": "Organization", name: "LoveVerse Editorial Team", url: "https://www.myloveverse.com/authors/loveverse-editorial-team" },
+    publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png" },
     datePublished: "2026-03-10",
     dateModified: "2026-07-23",
     mainEntityOfPage: CANONICAL_URL,
@@ -1548,8 +1548,8 @@ export default function ProposalIdeasForGirlfriendPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://myloveverse.com/proposal-ideas" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
+      { "@type": "ListItem", position: 2, name: "Proposal Ideas", item: "https://www.myloveverse.com/proposal-ideas" },
       { "@type": "ListItem", position: 3, name: "Proposal Ideas for Girlfriend", item: CANONICAL_URL },
     ],
   };
@@ -1589,7 +1589,7 @@ export default function ProposalIdeasForGirlfriendPage() {
       position: index + 1,
       name: idea.title,
       description: idea.description.substring(0, 150),
-      url: `https://myloveverse.com/proposal-ideas/${SLUG}#${idea.slug}`,
+      url: `https://www.myloveverse.com/proposal-ideas/${SLUG}#${idea.slug}`,
     })),
   };
 
@@ -1606,8 +1606,8 @@ export default function ProposalIdeasForGirlfriendPage() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "LoveVerse",
-    url: "https://myloveverse.com",
-    logo: "https://myloveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
     sameAs: [
       "https://facebook.com/myloveverse",
       "https://instagram.com/myloveverse",
