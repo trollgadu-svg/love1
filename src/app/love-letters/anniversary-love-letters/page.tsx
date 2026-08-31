@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import { getSEOTitle } from '@/lib/seo-utils';
+
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "100+ Best Anniversary Love Letters (2026) | LoveVerse",
+  title:"100+ Best Anniversary Love Letters (2026) | LoveVerse",
 
   description:
     "Discover 100+ romantic anniversary love letters, heartfelt anniversary messages, emotional letter examples, and ready-to-copy templates for your wife, husband, boyfriend, or girlfriend.",

@@ -6,7 +6,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "100+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+  title:"100+ Best Missing You Love Letters – Express Feelings | LoveVerse",
 
   description:
     "Discover 100+ missing you love letters, heartfelt miss you messages, emotional letter examples, and ready-to-copy templates to express how much you miss your girlfriend, boyfriend, wife, husband, or someone special.",

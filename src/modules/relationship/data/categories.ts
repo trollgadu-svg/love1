@@ -17,6 +17,7 @@ export const categories: Category[] = [
     description:
       "Learn to spot early warning signs of unhealthy, manipulative or unsafe relationships — and what to do next.",
     tagline: "Spot the warning signs early",
+    h1: "Relationship Red Flags",
     icon: "AlertTriangle",
     color: "rose",
     articleCount: 0,
@@ -35,6 +36,7 @@ export const categories: Category[] = [
     description:
       "Recognise the signs of a healthy, secure relationship and learn how to cultivate them in your own.",
     tagline: "Signs of a healthy love",
+    h1: "Green Flags in a Relationship",
     icon: "ShieldCheck",
     color: "emerald",
     articleCount: 0,
@@ -53,6 +55,7 @@ export const categories: Category[] = [
     description:
       "Practical, therapist-backed frameworks to communicate clearly, listen deeply and feel truly understood.",
     tagline: "Be heard, truly understood",
+    h1: "Relationship Communication Skills",
     icon: "MessagesSquare",
     color: "sky",
     articleCount: 0,
@@ -71,6 +74,7 @@ export const categories: Category[] = [
     description:
       "How to build, protect and rebuild trust — the foundation every lasting relationship is built on.",
     tagline: "Build & rebuild trust",
+    h1: "Building Trust in a Relationship",
     icon: "Handshake",
     color: "purple",
     articleCount: 0,
@@ -89,6 +93,7 @@ export const categories: Category[] = [
     description:
       "Confidence, clarity and connection for modern dating — from first messages to defining the relationship.",
     tagline: "Date with confidence",
+    h1: "Dating Tips",
     icon: "Heart",
     color: "rose",
     articleCount: 0,
@@ -107,6 +112,7 @@ export const categories: Category[] = [
     description:
       "Compassionate, practical guidance for ending relationships and healing afterward with self-respect.",
     tagline: "Heal & move forward",
+    h1: "Relationship Breakups",
     icon: "HeartCrack",
     color: "purple",
     articleCount: 0,
@@ -125,6 +131,7 @@ export const categories: Category[] = [
     description:
       "Keep love close across any distance with rituals, communication tools and trust-building strategies.",
     tagline: "Close hearts, any distance",
+    h1: "Long-Distance Relationships",
     icon: "MapPin",
     color: "sky",
     articleCount: 0,
@@ -143,6 +150,7 @@ export const categories: Category[] = [
     description:
       "Nurture a thriving marriage through every season — from newlyweds to decades together.",
     tagline: "A marriage that thrives",
+    h1: "Marriage and Relationships",
     icon: "Gem",
     color: "gold",
     articleCount: 0,
@@ -161,6 +169,7 @@ export const categories: Category[] = [
     description:
       "Deepen closeness, vulnerability and emotional safety to feel genuinely connected.",
     tagline: "Feel deeply connected",
+    h1: "Emotional Intimacy",
     icon: "HeartHandshake",
     color: "rose",
     articleCount: 0,
@@ -178,6 +187,7 @@ export const categories: Category[] = [
     description:
       "Build the self-worth, boundaries and inner security that make healthy love possible.",
     tagline: "Love starts within",
+    h1: "Self-Love and Relationships",
     icon: "Sparkles",
     color: "gold",
     articleCount: 0,
@@ -195,6 +205,7 @@ export const categories: Category[] = [
     description:
       "A gentle, judgement-free roadmap for navigating your very first relationship with confidence.",
     tagline: "Your first love, navigated",
+    h1: "First Relationships",
     icon: "Flower2",
     color: "rose",
     articleCount: 0,
@@ -212,6 +223,7 @@ export const categories: Category[] = [
     description:
       "Understand secure, anxious, avoidant and fearful attachment — and how to move toward security.",
     tagline: "Understand how you love",
+    h1: "Attachment Styles in Relationships",
     icon: "Link2",
     color: "purple",
     articleCount: 0,
@@ -230,6 +242,7 @@ export const categories: Category[] = [
     description:
       "Set and hold healthy boundaries with clarity and compassion — without guilt.",
     tagline: "Protect your peace",
+    h1: "Setting Healthy Relationship Boundaries",
     icon: "Fence",
     color: "emerald",
     articleCount: 0,
@@ -247,6 +260,7 @@ export const categories: Category[] = [
     description:
       "Turn arguments into understanding with proven, fight-fair frameworks for couples.",
     tagline: "Fight fair, grow closer",
+    h1: "Conflict Resolution in Relationships",
     icon: "Scale",
     color: "amber",
     articleCount: 0,
@@ -264,6 +278,7 @@ export const categories: Category[] = [
     description:
       "Step-by-step guidance for diagnosing relationship problems, repairing patterns and rebuilding together.",
     tagline: "Fix what keeps repeating",
+    h1: "Relationship Problem-Solving",
     icon: "Wrench",
     color: "amber",
     articleCount: 0,
@@ -281,6 +296,7 @@ export const categories: Category[] = [
     description:
       "Assess the health of your relationship with clear signs, honest patterns and guidance on when to seek support.",
     tagline: "Know what healthy feels like",
+    h1: "Relationship Health",
     icon: "HeartPulse",
     color: "emerald",
     articleCount: 0,
@@ -298,6 +314,7 @@ export const categories: Category[] = [
     description:
       "Daily habits, rituals and repair practices that keep long-term love connected, resilient and alive.",
     tagline: "Keep love strong daily",
+    h1: "Maintaining a Healthy Relationship",
     icon: "RefreshCw",
     color: "gold",
     articleCount: 0,
@@ -315,6 +332,7 @@ export const categories: Category[] = [
     description:
       "Understand signs of love, attraction and genuine romantic interest so you can read connection with more clarity.",
     tagline: "Decode real connection",
+    h1: "Love and Attraction",
     icon: "Magnet",
     color: "rose",
     articleCount: 0,
@@ -332,6 +350,7 @@ export const categories: Category[] = [
     description:
       "Navigate in-laws, blended families and family dynamics while protecting your relationship.",
     tagline: "Harmony with family",
+    h1: "Family Relationships",
     icon: "Users",
     color: "sky",
     articleCount: 0,
@@ -349,6 +368,7 @@ export const categories: Category[] = [
     description:
       "Assess, build, and maintain a healthy relationship with clear signs, practical habits, and expert guidance.",
     tagline: "Build a love that lasts",
+    h1: "Signs of a Healthy Relationship",
     icon: "HeartPulse",
     color: "emerald",
     articleCount: 0,

@@ -6,7 +6,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "100+ Best Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+  title:"100+ Best Love Letters for Girlfriend - Romantic| LoveVerse",
 
   description:
     "Discover 100+ romantic love letters for your girlfriend, heartfelt letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, and deepest feelings.",

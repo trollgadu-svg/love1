@@ -64,7 +64,6 @@ import {
 // ─── FRAMER MOTION ───────────────────────────────────────────
 import { motion, useScroll, useSpring, AnimatePresence } from 'framer-motion';
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
 // ─── EASING ─────────────────────────────────────────────────
 const easeOut = [0.25, 0.1, 0.25, 1] as const;
@@ -675,25 +674,6 @@ function TableOfContents() {
   );
 }
 
-/* Skeleton Loader */
-function Skeleton({ className = '' }: { className?: string }) {
-  return (
-    <div className={`animate-pulse bg-[#e5ddd0]/50 rounded-sm ${className}`} aria-hidden="true" />
-  );
-}
-
-function GiftCardSkeleton() {
-  return (
-    <div className="border border-[#e5ddd0] bg-white p-6">
-      <div className="flex items-center gap-4">
-        <Skeleton className="h-10 w-10" />
-        <Skeleton className="h-5 w-32" />
-      </div>
-      <Skeleton className="h-12 w-full mt-4" />
-    </div>
-  );
-}
-
 /* Section Separator */
 function SectionSeparator() {
   return (
@@ -836,39 +816,12 @@ const schema = {
 
 // ─── PAGE ──────────────────────────────────────────────────────
 export default function ValentinesDayGiftsPage() {
-  const [mounted, setMounted] = useState(false);
   const [decisionState, setDecisionState] = useState<Record<string, string>>({});
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   const handleDecisionChange = useCallback((question: string, value: string) => {
     setDecisionState((prev) => ({ ...prev, [question]: value }));
   }, []);
-
-  if (!mounted) {
-    return (
-      <main className="bg-[#F7F3ED]">
-        <div className="min-h-[85vh] flex items-center justify-center px-4">
-          <div className="space-y-4 w-full max-w-4xl">
-            <Skeleton className="h-10 w-48 mx-auto" />
-            <Skeleton className="h-16 w-full mx-auto" />
-            <Skeleton className="h-8 w-72 mx-auto" />
-            <div className="grid gap-6 md:grid-cols-2 mt-8">
-              {[1, 2, 3, 4].map((i) => (
-                <GiftCardSkeleton key={i} />
-              ))}
-            </div>
-          </div>
-        </div>
-      
-      {/* ═══ GIFT FINDER ═══ */}
-      <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect Valentine's Day gift based on personality, budget, and relationship stage." />
-    </main>
-    );
-  }
 
   return (
     <>
@@ -897,10 +850,8 @@ export default function ValentinesDayGiftsPage() {
                 <motion.div variants={fadeUp} className="mt-6 space-y-2">
                   <h1 className="text-6xl font-light tracking-tight text-white sm:text-7xl lg:text-8xl">
                     VALENTINE'S
+                    <span className="mt-2 block">DAY GIFTS</span>
                   </h1>
-                  <p className="text-6xl font-light tracking-tight text-white sm:text-7xl lg:text-8xl">
-                    DAY GIFTS
-                  </p>
                 </motion.div>
                 <motion.p variants={fadeUp} className="mt-6 max-w-7xl text-2xl font-light leading-relaxed text-white/80">
                   101 Romantic, Luxury &<br />

@@ -6,7 +6,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "75+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+  title:"75+ Best Birthday Love Letters – Romantic Wishes| LoveVerse",
 
   description:
     "Discover 75+ romantic birthday love letters, heartfelt birthday messages, emotional letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, or husband to make their special day unforgettable.",

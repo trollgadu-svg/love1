@@ -1,0 +1,26 @@
+gifts/valentines-day-gifts	HTTP=200	H1=1	TEXT=[VALENTINE S DAY GIFTS]	TITLE=[101 Best Valentine&#x27;s Day Gifts (2026): Romantic, Luxury &amp; Personalized Ideas | LoveVerse]
+relationship-advice/trust	HTTP=200	H1=1	TEXT=[Building Trust in a Relationship]	TITLE=[Building Trust in a Relationship: Expert Guide (2026) | | LoveVerse]
+relationship-advice/communication	HTTP=200	H1=1	TEXT=[Relationship Communication Skills]	TITLE=[Relationship Communication Skills Guide (2026) | LoveVerse | LoveVerse]
+relationship-advice/problem-solving	HTTP=200	H1=1	TEXT=[Relationship Problem-Solving]	TITLE=[Relationship Problem Solving &amp; Repair Guide (2026) | | LoveVerse]
+relationship-advice/red-flags	HTTP=200	H1=1	TEXT=[Relationship Red Flags]	TITLE=[Relationship Red Flags: Warning Signs Guide (2026) | | LoveVerse]
+relationship-advice/healthy-relationships	HTTP=200	H1=1	TEXT=[Signs of a Healthy Relationship]	TITLE=[Healthy Relationship Signs &amp; Advice (2026) | LoveVerse | LoveVerse]
+relationship-advice/love-and-attraction	HTTP=200	H1=1	TEXT=[Love and Attraction]	TITLE=[Love &amp; Attraction Signs Explained (2026) | LoveVerse | LoveVerse]
+relationship-advice/boundaries	HTTP=200	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/breakups	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/first-relationships	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/conflict-resolution	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/green-flags	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/relationship-health	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/emotional-intimacy	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/attachment-styles	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/marriage	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/self-love	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/dating-tips	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/maintenance	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/family-relationships	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice/long-distance	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	TITLE=[Setting Healthy Boundaries in Relationships (2026) | | LoveVerse]
+relationship-advice	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	EXTRA=TRUE
+relationship-advice/trust/how-to-build-trust-in-a-relationship	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	EXTRA=TRUE
+relationship-advice/red-flags/relationship-red-flags	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	EXTRA=TRUE
+gifts	HTTP=000	H1=1	TEXT=[Setting Healthy Relationship Boundaries]	EXTRA=TRUE
+DONE

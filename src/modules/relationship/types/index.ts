@@ -17,6 +17,8 @@ export interface Category {
   heroImage?: string;
   /** Short, scannable promise shown on category cards. */
   tagline?: string;
+  /** Page-level H1 heading rendered in the category hero. */
+  h1?: string;
 }
 
 export interface Author {

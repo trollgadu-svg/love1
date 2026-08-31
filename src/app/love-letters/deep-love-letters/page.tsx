@@ -6,7 +6,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+  title:"100+ Best Deep Love Letters – Emotional| LoveVerse",
 
   description:
     "Discover 100+ deep love letters, emotional love letter examples, heart touching messages, and ready-to-copy templates to express your deepest feelings for your girlfriend, boyfriend, wife, or husband.",

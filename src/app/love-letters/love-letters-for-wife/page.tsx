@@ -6,7 +6,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "75+ Best Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+  title:"75+ Love Letters for Wife – Deep & Romantic | LoveVerse",
 
   description:
     "Discover 75+ heartfelt love letters for your wife, romantic letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, gratitude, and deepest feelings.",

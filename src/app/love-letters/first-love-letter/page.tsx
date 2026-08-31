@@ -6,7 +6,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "25+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
+  title:"25+ Best First Love Letters – Express Your Feelings | LoveVerse",
 
   description:
     "Discover 25+ first love letter examples, heartfelt templates, and romantic messages to express your feelings for the first time. Find ready-to-use letters for your girlfriend, boyfriend, crush, or someone special.",

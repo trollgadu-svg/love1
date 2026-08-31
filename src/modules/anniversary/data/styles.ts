@@ -1,0 +1,58 @@
+import type { AnniversaryStyle } from "../types";
+
+export const anniversaryStyles: AnniversaryStyle[] = [
+  {
+    id: "editorial-romance",
+    name: "Editorial Romance",
+    description: "Magazine-grade layouts in warm ivory and deep wine.",
+    gradient: "from-[#f7efe3] to-[#d9bf9f]",
+    accentClass: "text-[#8b3a5a]",
+    fontPair: "Playfair Display + Poppins",
+    vibe: "Timeless & refined",
+  },
+  {
+    id: "midnight-love",
+    name: "Midnight Love",
+    description: "Deep navy and gold, like a late-night conversation.",
+    gradient: "from-[#1c1b24] to-[#4b3a52]",
+    accentClass: "text-[#c9a84c]",
+    fontPair: "Cormorant Garamond + Poppins",
+    vibe: "Quiet & intimate",
+  },
+  {
+    id: "champagne-story",
+    name: "Champagne Story",
+    description: "Bubbles, gold light, and a table that's set for two.",
+    gradient: "from-[#e9d9b4] to-[#c9a84c]/40",
+    accentClass: "text-[#a5792f]",
+    fontPair: "Playfair Display + Cormorant",
+    vibe: "Bubbly & golden",
+  },
+  {
+    id: "minimal-memories",
+    name: "Minimal Memories",
+    description: "Whitespace, one photo, and all the room to feel.",
+    gradient: "from-[#faf7f2] to-[#e8e2d8]",
+    accentClass: "text-[#6d6455]",
+    fontPair: "Poppins + Playfair Display",
+    vibe: "Crisp & focused",
+  },
+  {
+    id: "vintage-love",
+    name: "Vintage Love",
+    description: "Sepia tones and a letter from another era.",
+    gradient: "from-[#e6d3bd] to-[#b98a5a]",
+    accentClass: "text-[#5d3a28]",
+    fontPair: "Cormorant Garamond + Poppins",
+    vibe: "Nostalgic & warm",
+  },
+  {
+    id: "modern-couple",
+    name: "Modern Couple",
+    description: "Clean type, bold contrast, a story made for two screens.",
+    gradient: "from-[#e3e8ee] to-[#7a86a0]",
+    accentClass: "text-[#2c3a55]",
+    fontPair: "Poppins + Playfair Display",
+    vibe: "Bold & contemporary",
+  },
+];

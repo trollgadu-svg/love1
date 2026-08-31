@@ -6,7 +6,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+  title:"100+ Best Good Morning Love Letters – Sweet Ideas | LoveVerse",
 
   description:
     "Discover 100+ good morning love letters, sweet morning messages, romantic good morning wishes, and heartfelt letter templates for your girlfriend, boyfriend, wife, or husband to brighten every morning.",

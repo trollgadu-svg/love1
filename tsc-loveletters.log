@@ -1,0 +1,15 @@
+src/components/birthday-surprise/demos/birthdayDemoData.ts(1,43): error TS2307: Cannot find module '@/modules/demo-engine/types' or its corresponding type declarations.
+src/components/birthday-surprise/demos/BirthdayGiftBoxDemo.tsx(12,55): error TS2307: Cannot find module '@/modules/demo-engine/types' or its corresponding type declarations.
+src/components/birthday-surprise/demos/BirthdayMemoryCinemaDemo.tsx(9,55): error TS2307: Cannot find module '@/modules/demo-engine/types' or its corresponding type declarations.
+src/modules/create-surprise/components/AnniversaryDemo.tsx(276,8): error TS2740: Type '{ steps: DemoStepDef[]; accent: string; label: string; onStepSelect: (nextIndex: number) => void; index: number; step: DemoStepDef; total: number; playing: boolean; ... 8 more ...; progress: number; }' is missing the following properties from type 'DemoShellProps': scene, sceneKey, onTogglePlaying, onNext, and 2 more.
+src/modules/create-surprise/components/BirthdayDemo.tsx(306,8): error TS2740: Type '{ steps: DemoStepDef[]; accent: string; label: string; onStepSelect: (nextIndex: number) => void; index: number; step: DemoStepDef; total: number; playing: boolean; ... 8 more ...; progress: number; }' is missing the following properties from type 'DemoShellProps': scene, sceneKey, onTogglePlaying, onNext, and 2 more.
+src/modules/create-surprise/components/CreateSurpriseHero.tsx(80,26): error TS2322: Type 'boolean | null' is not assignable to type 'boolean'.
+  Type 'null' is not assignable to type 'boolean'.
+src/modules/create-surprise/components/ExperienceCards.tsx(163,62): error TS2322: Type 'boolean | null' is not assignable to type 'boolean'.
+  Type 'null' is not assignable to type 'boolean'.
+src/modules/create-surprise/components/ProposalDemo.tsx(249,8): error TS2740: Type '{ steps: DemoStepDef[]; accent: string; label: string; onStepSelect: (nextIndex: number) => void; index: number; step: DemoStepDef; total: number; playing: boolean; ... 8 more ...; progress: number; }' is missing the following properties from type 'DemoShellProps': scene, sceneKey, onTogglePlaying, onNext, and 2 more.
+src/modules/demo-engine/DemoExperienceSelector.tsx(6,77): error TS2307: Cannot find module './types' or its corresponding type declarations.
+src/modules/demo-engine/DemoShell.tsx(16,50): error TS2307: Cannot find module './types' or its corresponding type declarations.
+src/modules/demo-engine/PersonalizationPanel.tsx(5,43): error TS2307: Cannot find module './types' or its corresponding type declarations.
+src/modules/demo-engine/PersonalizationPanel.tsx(24,15): error TS7006: Parameter 'current' implicitly has an 'any' type.
+src/modules/demo-engine/useDemoExperience.ts(4,50): error TS2307: Cannot find module './types' or its corresponding type declarations.

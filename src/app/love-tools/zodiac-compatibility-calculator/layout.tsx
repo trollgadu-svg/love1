@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Free Zodiac Compatibility Calculator | LoveVerse",
+  title: "Zodiac Compatibility Calculator by Birth Date | LoveVerse",
 
   description:
-    "Use our free zodiac compatibility calculator by birth date to discover your astrology love match. Get soulmate insights, moon sign, rising sign, and relationship compatibility scores instantly.",
+    "Use our free zodiac compatibility calculator by birth date to discover your zodiac love match. Compare romance, trust, communication, passion, and marriage compatibility instantly.",
 
   keywords: [
     "zodiac compatibility calculator",
+    "zodiac compatibility calculator by birth date",
     "zodiac love calculator",
     "astrology compatibility calculator",
     "zodiac compatibility",
@@ -19,27 +20,10 @@ export const metadata: Metadata = {
     "sun sign compatibility",
     "moon sign compatibility",
     "rising sign compatibility",
-    "astrology love calculator",
-    "marriage compatibility calculator",
     "zodiac match calculator",
-    "love horoscope calculator",
-    "best zodiac matches",
-    "zodiac signs compatibility",
-    "romantic zodiac compatibility",
-    "couple zodiac compatibility",
-    "birth chart compatibility",
-    "zodiac soulmate",
-    "partner compatibility",
-    "element compatibility zodiac",
-    "fire sign compatibility",
-    "earth sign compatibility",
-    "air sign compatibility",
-    "water sign compatibility",
     "zodiac love match",
-    "astrology love match",
     "zodiac relationship compatibility",
     "free zodiac compatibility",
-    "sun moon rising compatibility",
     "compatible zodiac signs",
     "astrological compatibility",
     "zodiac love compatibility",
@@ -74,9 +58,9 @@ export const metadata: Metadata = {
   category: "Relationships",
 
   openGraph: {
-    title: "Free Zodiac Compatibility Calculator | LoveVerse",
+    title: "Zodiac Compatibility Calculator by Birth Date | LoveVerse",
     description:
-      "Use our free zodiac compatibility calculator by birth date to discover your astrology love match. Get soulmate insights, moon sign, rising sign, and relationship compatibility scores instantly.",
+      "Use our free zodiac compatibility calculator by birth date to discover your zodiac love match. Compare romance, trust, communication, passion, and marriage compatibility instantly.",
     url:
       "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator",
     siteName: "LoveVerse",
@@ -94,8 +78,8 @@ export const metadata: Metadata = {
   
     twitter: {
       card: "summary_large_image",
-      title: "Free Zodiac Compatibility Calculator | LoveVerse",
-      description: "Use our free zodiac compatibility calculator by birth date to discover your astrology love match. Get soulmate insights, moon sign, rising sign, and relationship compatibility scores instantly.",
+      title: "Zodiac Compatibility Calculator by Birth Date | LoveVerse",
+      description: "Use our free zodiac compatibility calculator by birth date to discover your zodiac love match. Compare romance, trust, communication, passion, and marriage compatibility instantly.",
       images: ["/og/love-tools.jpg"],
     },
 };

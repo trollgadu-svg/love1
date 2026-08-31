@@ -55,7 +55,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata = {
   title: optimizedTitle || "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
   description:
-    "Discover the complete guide to love letters — from history and psychology to how-to guides, templates, examples, and expert tips. Explore 400+ romantic letters, heartfelt messages, love notes, and relationship letters for every occasion. Reviewed by relationship experts.",
+    "Explore 400+ romantic love letters for her and him — sweet, heartfelt, deep, anniversary, long-distance and apology letters, plus free writing guides.",
   keywords: [
     "love letters",
     "romantic letter",
@@ -1979,13 +1979,13 @@ export default function LoveLettersHub() {
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
           {[
-            { label: "How to Write a Love Letter", href: "#how-to-write" },
+            { label: "How to Write a Love Letter", href: "#guide-section-how-to-write" },
             { label: "Love Letter Ideas", href: "/love-letters/romantic-love-letters" },
             { label: "Love Letter Examples", href: "/love-letters/deep-love-letters" },
             { label: "Love Letter Templates", href: "/love-letter-generator" },
-            { label: "Love Letter Format", href: "#how-to-write" },
+            { label: "Love Letter Format", href: "#guide-section-how-to-write" },
             { label: "Common Love Letter Mistakes", href: "#guide-section-mistakes" },
-            { label: "Short Love Letters", href: "/love-letters/romantic-love-letters" },
+            { label: "Short Love Letters", href: "/love-letters/short-love-letters" },
             { label: "Handwritten vs Digital Letters", href: "#guide-section-psychology" },
           ].map((item, i) => (
             <Link

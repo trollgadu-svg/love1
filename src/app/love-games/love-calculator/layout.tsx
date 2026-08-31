@@ -3,33 +3,18 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:
-    "Love Calculator | Free Love Percentage Calculator by Name | LoveVerse",
+  title: "Love Calculator by Name | Free Love Percentage | LoveVerse",
 
   description:
-    "Calculate your love percentage instantly with the free LoveVerse Love Calculator. Enter two names to reveal compatibility score, love meter reading, and romantic chemistry. Free · Privacy First · No Signup",
+    "Use LoveVerse's free love calculator by name to calculate a love percentage, compatibility score, and romantic match for two names. No signup required.",
 
   keywords: [
     "love calculator",
-    "free love calculator",
     "love calculator by name",
     "love percentage calculator",
     "love compatibility calculator",
     "love test",
-    "love match calculator",
-    "online love calculator",
-    "romance calculator",
-    "love meter",
     "love percentage",
-    "love score",
-    "compatibility test",
-    "relationship calculator",
-    "couple compatibility",
-    "romantic compatibility",
-    "soulmate calculator",
-    "name love calculator",
-    "love score calculator",
-    "compatibility calculator",
   ],
 
   authors: [
@@ -63,9 +48,9 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Love Calculator by Name | Free Love Percentage & Compatibility Test | LoveVerse",
+    title: "Love Calculator by Name | Free Love Percentage | LoveVerse",
     description:
-      "Calculate love percentage for any two names. Discover your compatibility score, romantic chemistry, soulmate match, and love meter reading — all free, no signup, privacy first.",
+      "Free love calculator by name. Get a love percentage, compatibility score, and romantic match for two names instantly — no signup.",
     url: "https://www.myloveverse.com/love-games/love-calculator",
     siteName: "LoveVerse",
     locale: "en_US",
@@ -82,9 +67,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Love Calculator by Name | Free Love Percentage Calculator Online | LoveVerse",
+    title: "Free Love Calculator by Name | Love Percentage & Compatibility | LoveVerse",
     description:
-      "Check your love percentage, relationship compatibility, and soulmate match instantly. Free love calculator by name. Results in seconds.",
+      "Check your love percentage and compatibility score for any two names — instantly. Free love calculator by name, no signup.",
     images: ["/og/love-calculator.jpg"],
   },
 };

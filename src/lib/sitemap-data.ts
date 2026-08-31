@@ -414,6 +414,11 @@ export const staticPagePaths = [
   "/relationship-advisor",
   "/gift-finder",
 
+  "/birthday-surprise",
+  "/anniversary-surprise",
+  "/proposal-surprise",
+  "/create-surprise-page",
+
   "/",
   "/love-stories/submit",
 ];

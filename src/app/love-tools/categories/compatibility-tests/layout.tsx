@@ -4,36 +4,22 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
-    "Free Compatibility Tests for Couples — Love, Relationship & Soulmate Quizzes | LoveVerse",
+    "Compatibility Tests for Couples | Love & Relationship Quizzes | LoveVerse",
 
-  description:"Take our free Relationship Compatibility Tests to discover your compatibility score, trust, communication, emotional connection, and long-term relationship potential.",
+  description:
+    "Take free compatibility tests for couples to explore love, communication, trust, emotional connection, and relationship compatibility with instant results.",
 
   keywords: [
     "compatibility tests for couples",
-    "free relationship compatibility test",
-    "love compatibility quiz",
+    "relationship compatibility test",
+    "couple compatibility test",
+    "love compatibility test",
+    "compatibility quiz for couples",
+    "relationship compatibility quiz",
+    "romantic compatibility test",
     "couple compatibility assessment",
-    "marriage compatibility test",
-    "crush compatibility test",
-    "soulmate calculator",
-    "zodiac compatibility calculator",
-    "love percentage calculator",
-    "relationship readiness test",
-    "attachment style test",
-    "green flag test",
-    "red flag test",
-    "toxic relationship test",
-    "love bombing test",
-    "love language quiz",
-    "relationship health quiz",
-    "online relationship quiz",
-    "dating compatibility quiz",
-    "romantic compatibility assessment",
-    "partner alignment test",
-    "couple alignment quiz",
-    "relationship evaluation tool",
-    "free couple assessment",
-    "love compatibility test online",
+    "free relationship compatibility test",
+    "online compatibility test",
   ],
 
   authors: [
@@ -68,11 +54,10 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title:
-      "Free Compatibility Tests for Couples — Love, Relationship & Soulmate Quizzes | LoveVerse",
+    title: "Compatibility Tests for Couples | Love & Relationship Quizzes | LoveVerse",
 
     description:
-      "Take the best free compatibility tests for couples. Discover relationship, crush, soulmate, marriage, zodiac, and love compatibility quizzes with instant personalized insights and expert relationship guidance.",
+      "LoveVerse offers free compatibility tests for couples, covering love, communication, trust, and emotional connection with instant results.",
 
     url:
       "https://www.myloveverse.com/love-tools/categories/compatibility-tests",
@@ -88,7 +73,7 @@ export const metadata: Metadata = {
         url: "/og/compatibility-tests.jpg",
         width: 1200,
         height: 630,
-        alt: "LoveVerse Compatibility Tests Hub — Free relationship, love, soulmate, and marriage compatibility quizzes for couples",
+        alt: "LoveVerse Compatibility Tests for Couples — free love and relationship compatibility quizzes",
       },
     ],
   },
@@ -96,10 +81,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Free Compatibility Tests for Couples — Love, Relationship & Soulmate Quizzes | LoveVerse",
+    title: "Compatibility Tests for Couples | LoveVerse",
 
     description:
-      "Take the best free relationship, love, soulmate, marriage, and compatibility quizzes with instant personalized results and expert relationship guidance.",
+      "Take free compatibility tests for couples to explore love, communication, trust, and relationship compatibility with instant results.",
 
     images: ["/og/compatibility-tests.jpg"],
   },

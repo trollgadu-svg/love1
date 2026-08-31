@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import {
   ArrowRight,
   Heart,
@@ -39,48 +38,46 @@ import {
   websiteSchema,
 } from "@/lib/schema-utils";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Free Compatibility Calculators | Relationship Tests | LoveVerse",
-  description: "Take free compatibility tests for couples. Deep-dive assessments to understand your alignment in values, communication, lifestyle, emotional connection, and future goals. Free, instant, and expert-designed.",
+  title: {
+    absolute: "Compatibility Tests for Couples | Love & Relationship Quizzes | LoveVerse",
+  },
+  description:
+    "Take free compatibility tests for couples to explore love, communication, trust, emotional connection, and relationship compatibility with instant results.",
   keywords: [
     "compatibility tests for couples",
-    "free relationship compatibility test",
-    "love compatibility quiz",
+    "relationship compatibility test",
+    "couple compatibility test",
+    "love compatibility test",
+    "compatibility quiz for couples",
+    "relationship compatibility quiz",
+    "romantic compatibility test",
     "couple compatibility assessment",
-    "marriage compatibility test",
-    "crush compatibility test",
-    "soulmate calculator",
-    "zodiac compatibility calculator",
-    "love percentage calculator",
-    "relationship readiness test",
-    "attachment style test",
-    "love language quiz",
-    "relationship health quiz",
-    "dating compatibility quiz",
-    "partner alignment test",
-    "free couple assessment",
+    "free relationship compatibility test",
+    "online compatibility test",
   ],
   openGraph: {
-    title: "Compatibility Tests for Couples — Free Relationship & Love Compatibility Quizzes | LoveVerse",
-    description: "Take free relationship compatibility tests. Deep-dive assessments to understand alignment in values, communication, lifestyle, emotional connection, and future goals.",
+    title: "Compatibility Tests for Couples | Love & Relationship Quizzes | LoveVerse",
+    description:
+      "LoveVerse offers free compatibility tests for couples, covering love, communication, trust, and emotional connection with instant results.",
     url: "https://www.myloveverse.com/love-tools/categories/compatibility-tests",
     siteName: "LoveVerse",
     type: "website",
     images: [
       {
-        url: "https://www.myloveverse.com/og/love-tools.jpg",
+        url: "/og/compatibility-tests.jpg",
         width: 1200,
         height: 630,
-        alt: "LoveVerse Compatibility Tests for Couples — Free relationship and love compatibility quizzes",
+        alt: "LoveVerse Compatibility Tests for Couples — free love and relationship compatibility quizzes",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free Compatibility Calculators | Relationship Tests | LoveVerse",
-    description: "Take free relationship compatibility tests. Understand alignment in values, communication, lifestyle, and future goals.",
-    images: ["https://www.myloveverse.com/og/love-tools.jpg"],
+    title: "Compatibility Tests for Couples | LoveVerse",
+    description:
+      "Take free compatibility tests for couples to explore love, communication, trust, and relationship compatibility with instant results.",
+    images: ["/og/compatibility-tests.jpg"],
   },
   alternates: {
     canonical: "https://www.myloveverse.com/love-tools/categories/compatibility-tests",
@@ -757,3 +754,4 @@ export default function CompatibilityTestsPage() {
     </main>
   );
 }
+

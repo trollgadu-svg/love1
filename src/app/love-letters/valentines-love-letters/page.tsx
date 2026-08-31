@@ -7,8 +7,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:
-    optimizedTitle || "100+ Valentine's Love Letters for Couples (2026) | LoveVerse",
+  title:"100+ Valentine's Love Letters for Couples | LoveVerse",
 
   description:
     "Discover 100+ Valentine's love letters, romantic Valentine messages, heartfelt letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special on Valentine's Day.",

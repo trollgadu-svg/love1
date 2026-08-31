@@ -6,7 +6,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: optimizedTitle || "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+  title:"100+ Best Short Love Letters – Sweet & Short | LoveVerse",
 
   description:
     "Discover 100+ short love letters, sweet romantic notes, heartfelt message examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special.",

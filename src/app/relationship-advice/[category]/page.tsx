@@ -80,6 +80,7 @@ export default async function CategoryPage({ params }: Props) {
       <CategoryHero
         name={category.name}
         tagline={category.tagline || ""}
+        h1={category.h1}
         description={category.description}
         icon={category.icon}
         color={category.color}

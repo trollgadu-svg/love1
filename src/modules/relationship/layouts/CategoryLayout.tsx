@@ -1,6 +1,6 @@
 "use client";
 
-import { ReactNode, useEffect, useState } from "react";
+import { ReactNode } from "react";
 import { ReadingProgress } from "@/modules/relationship/components";
 
 interface CategoryLayoutProps {
@@ -23,9 +23,6 @@ const colorMap: Record<string, string> = {
 };
 
 export function CategoryLayout({ children, category }: CategoryLayoutProps) {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => { setMounted(true); }, []);
-
   const gradientFrom = colorMap[category.color ?? ""] ?? "from-rose-500/10";
 
   return (

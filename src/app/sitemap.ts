@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/share-your-story": 0.6,
     "/contact-us-surprise": 0.6,
     "/relationship-advisor": 0.9,
+    "/create-surprise-page": 0.9,
   };
 
   const staticPages: MetadataRoute.Sitemap = staticPagePaths.map(

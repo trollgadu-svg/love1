@@ -3,6 +3,7 @@ import React from "react";
 interface CategoryHeroProps {
   name: string;
   tagline: string;
+  h1?: string;
   description: string;
   icon: string;
   color: string;
@@ -100,7 +101,7 @@ const ICON_MAP: Record<string, React.ReactNode> = {
   ),
 };
 
-export function CategoryHero({ name, tagline, description, icon, color, articleCount, heroImage }: CategoryHeroProps) {
+export function CategoryHero({ name, tagline, h1, description, icon, color, articleCount, heroImage }: CategoryHeroProps) {
   const c = colorMap[color] ?? colorMap.rose;
   const IconEl = ICON_MAP[icon];
 
@@ -129,7 +130,7 @@ export function CategoryHero({ name, tagline, description, icon, color, articleC
         </div>
 
         <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.1] tracking-tight mb-3 max-w-3xl">
-          {tagline || name}
+          {h1 || tagline || name}
         </h1>
 
         <p className="text-base sm:text-lg text-white/60 leading-relaxed max-w-2xl mb-6">

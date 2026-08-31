@@ -1,6 +1,6 @@
 "use client";
 
-import { ReactNode, useEffect, useState } from "react";
+import { ReactNode } from "react";
 import { ReadingProgress } from "@/modules/relationship/components";
 
 interface AdviceLayoutProps {
@@ -8,9 +8,6 @@ interface AdviceLayoutProps {
 }
 
 export function AdviceLayout({ children }: AdviceLayoutProps) {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => { setMounted(true); }, []);
-
   return (
     <div className="relative min-h-screen bg-gradient-to-b from-[#0a0a0f] via-[#0d0d14] to-[#0a0a0f]">
       {/* Ambient gradient glow */}
