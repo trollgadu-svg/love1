@@ -6,7 +6,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
-  Building2,
   Cake,
   CheckCircle,
   ChevronLeft,
@@ -95,13 +94,6 @@ const CATEGORY_CARDS = [
     guideCount: "14 guides",
   },
   {
-    slug: "rooftop-proposals",
-    title: "Rooftop Proposals",
-    description: "Skyline views and candlelit romance above the city.",
-    icon: Building2,
-    guideCount: "8 guides",
-  },
-  {
     slug: "destination-proposals",
     title: "Destination Proposals",
     description: "Propose in paradise with breathtaking travel backdrops.",
@@ -167,7 +159,7 @@ const RELATIONSHIP_SECTIONS = [
   {
     title: "For Wife",
     description: "Meaningful proposals for your life partner",
-    slug: "marriage-proposal-ideas",
+    slug: "marriage-proposal-ideas-at-home",
     icon: Heart,
   },
   {
@@ -211,12 +203,6 @@ const LOCATION_SECTIONS = [
     description: "Sunset shores and ocean breeze",
     slug: "beach-proposals",
     icon: Umbrella,
-  },
-  {
-    title: "Rooftop Proposals",
-    description: "City skyline and starlit skies",
-    slug: "rooftop-proposals",
-    icon: Building2,
   },
   {
     title: "Mountain Proposals",

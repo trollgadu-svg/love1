@@ -25,6 +25,9 @@ export const metadata: Metadata = {
   creator: "LoveVerse",
   publisher: "LoveVerse",
   category: "relationship health",
+  alternates: {
+    canonical: "https://www.myloveverse.com/love-tools/red-flag-test",
+  },
   openGraph: {
     title: "Toxic Relationship Test – Identify Warning Signs & Red Flags",
     description:

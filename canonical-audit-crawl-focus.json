@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://www.myloveverse.com/messages/paragraphs-for-girlfriend/2",
+    "page_status": 200,
+    "page_location": null,
+    "canonicalsOnPage": 1,
+    "canonical": "https://www.myloveverse.com/messages/paragraphs-for-girlfriend/2",
+    "canonical_uses_www": true,
+    "canonical_is_bare": false,
+    "canonical_is_http": false,
+    "canonical_is_preview": false,
+    "canonical_final_status": 200,
+    "canonical_location": null,
+    "PASS": true
+  },
+  {
+    "url": "https://www.myloveverse.com/quotes/friendship-love-quotes/3",
+    "page_status": 200,
+    "page_location": null,
+    "canonicalsOnPage": 1,
+    "canonical": "https://www.myloveverse.com/quotes/friendship-love-quotes/3",
+    "canonical_uses_www": true,
+    "canonical_is_bare": false,
+    "canonical_is_http": false,
+    "canonical_is_preview": false,
+    "canonical_final_status": 200,
+    "canonical_location": null,
+    "PASS": true
+  },
+  {
+    "url": "https://www.myloveverse.com/quotes/quotes-for-wife/6",
+    "page_status": 200,
+    "page_location": null,
+    "canonicalsOnPage": 1,
+    "canonical": "https://www.myloveverse.com/quotes/quotes-for-wife/6",
+    "canonical_uses_www": true,
+    "canonical_is_bare": false,
+    "canonical_is_http": false,
+    "canonical_is_preview": false,
+    "canonical_final_status": 200,
+    "canonical_location": null,
+    "PASS": true
+  },
+  {
+    "url": "https://www.myloveverse.com/",
+    "page_status": 200,
+    "page_location": null,
+    "canonicalsOnPage": 1,
+    "canonical": "https://www.myloveverse.com",
+    "canonical_uses_www": true,
+    "canonical_is_bare": false,
+    "canonical_is_http": false,
+    "canonical_is_preview": false,
+    "canonical_final_status": 200,
+    "canonical_location": null,
+    "PASS": true
+  }
+]

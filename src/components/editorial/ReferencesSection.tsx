@@ -17,19 +17,9 @@ const TRUSTED_SOURCES: Reference[] = [
     source: "The Knot",
   },
   {
-    title: "Brides - Real Love Stories",
-    url: "https://www.brides.com/story/real-love-stories",
-    source: "Brides",
-  },
-  {
     title: "Marriage.com - Relationship Advice",
     url: "https://www.marriage.com/advice/",
     source: "Marriage.com",
-  },
-  {
-    title: "Psychology Today - Relationships",
-    url: "https://www.psychologytoday.com/us/basics/relationships",
-    source: "Psychology Today",
   },
   {
     title: "Greater Good Science Center - Love & Relationships",

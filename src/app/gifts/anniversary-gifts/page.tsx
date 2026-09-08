@@ -1161,10 +1161,6 @@ export default function AnniversaryGiftsPage() {
                   <span className="text-lg font-semibold text-gray-900 group-hover:text-rose-700 transition-colors">Luxury Romantic Gifts</span>
                   <span className="text-rose-600 group-hover:translate-x-1 transition-transform">→</span>
                 </Link>
-                <Link href="/quotes/anniversary-wishes" className="group flex items-center justify-between p-5 bg-gray-50 rounded-[20px] border border-gray-100 hover:border-rose-200 hover:shadow-md transition-all">
-                  <span className="text-lg font-semibold text-gray-900 group-hover:text-rose-700 transition-colors">Anniversary Wishes</span>
-                  <span className="text-rose-600 group-hover:translate-x-1 transition-transform">→</span>
-                </Link>
                 <Link href="/quotes/anniversary-quotes" className="group flex items-center justify-between p-5 bg-gray-50 rounded-[20px] border border-gray-100 hover:border-rose-200 hover:shadow-md transition-all">
                   <span className="text-lg font-semibold text-gray-900 group-hover:text-rose-700 transition-colors">Anniversary Quotes</span>
                   <span className="text-rose-600 group-hover:translate-x-1 transition-transform">→</span>

@@ -1,0 +1,44 @@
+[
+  {
+    "url": "http://localhost:3000/love-tools/red-flag-test",
+    "page_status": 200,
+    "page_location": null,
+    "canonicalsOnPage": 1,
+    "canonical": "https://www.myloveverse.com/love-tools/red-flag-test",
+    "canonical_uses_www": true,
+    "canonical_is_bare": false,
+    "canonical_is_http": false,
+    "canonical_is_preview": false,
+    "canonical_final_status": 200,
+    "canonical_location": null,
+    "PASS": true
+  },
+  {
+    "url": "http://localhost:3000/love-tools/love-bombing-test",
+    "page_status": 200,
+    "page_location": null,
+    "canonicalsOnPage": 1,
+    "canonical": "https://www.myloveverse.com/love-tools/love-bombing-test",
+    "canonical_uses_www": true,
+    "canonical_is_bare": false,
+    "canonical_is_http": false,
+    "canonical_is_preview": false,
+    "canonical_final_status": 200,
+    "canonical_location": null,
+    "PASS": true
+  },
+  {
+    "url": "http://localhost:3000/love-tools/love-percentage-calculator",
+    "page_status": 200,
+    "page_location": null,
+    "canonicalsOnPage": 1,
+    "canonical": "https://www.myloveverse.com/love-tools/love-percentage-calculator",
+    "canonical_uses_www": true,
+    "canonical_is_bare": false,
+    "canonical_is_http": false,
+    "canonical_is_preview": false,
+    "canonical_final_status": 200,
+    "canonical_location": null,
+    "PASS": true
+  }
+]

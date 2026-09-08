@@ -13,7 +13,6 @@ const replacements = {
   '/quotes/healing-quotes/1': '/quotes/heart-touching-love-quotes/1',
   '/quotes/forgiveness-quotes/1': '/quotes/relationship-quotes/1',
   '/quotes/new-year-quotes/1': '/quotes/romantic-love-quotes/1',
-  '/travel/honeymoon-destinations/stargazing-for-couples': '/travel/honeymoon-destinations',
   '/love-stories/true-love-stories': '/love-stories/real-love-stories',
   '/love-tools/couples-therapy': '/love-tools/categories/relationship-health',
   '/love-tools/marriage-advice': '/relationship-advice/marriage',

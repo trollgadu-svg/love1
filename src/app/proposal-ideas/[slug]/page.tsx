@@ -144,8 +144,7 @@ const DEFAULT_INTERNAL_LINKS = [
   { href: "/proposal-ideas/low-budget-proposal-ideas", label: "Low Budget Proposal Ideas" },
   { href: "/proposal-ideas/proposal-ideas-for-girlfriend", label: "Proposal Ideas for Girlfriend" },
   { href: "/proposal-ideas/simple-proposal-ideas", label: "Simple Proposal Ideas" },
-  { href: "/proposal-ideas/beach-proposal-ideas", label: "Beach Proposal Ideas" },
-  { href: "/proposal-ideas/rooftop-proposal-ideas", label: "Rooftop Proposal Ideas" },
+  { href: "/proposal-ideas/beach-proposals", label: "Beach Proposal Ideas" },
 ];
 
 const DEFAULT_TIMELINE = [

@@ -295,7 +295,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: "easeOut" }}
             >
               <Heart size={10} style={{ fill: colors.luxuryRose, color: colors.luxuryRose }} />
-              <span className="text-xs font-semibold" style={{ color: colors.luxuryRose }}>Trusted by 500K+ Couples Worldwide</span>
+              <span className="text-xs font-semibold" style={{ color: colors.luxuryRose }}>Best For Couples Worldwide</span>
             </motion.div>
 
             {/* H1 */}
@@ -347,12 +347,12 @@ export default function Hero() {
               <div className="w-px h-3.5" style={{ backgroundColor: `${colors.dustyRose}1a` }} />
               <div className="flex items-center gap-1.5">
                 <Heart size={11} style={{ color: colors.luxuryRose }} />
-                <span className="text-sm" style={{ color: "#6B5B6B" }}>500K+ Memories</span>
+                <span className="text-sm" style={{ color: "#6B5B6B" }}>Unforgettable Memories</span>
               </div>
               <div className="w-px h-3.5" style={{ backgroundColor: `${colors.dustyRose}1a` }} />
               <div className="flex items-center gap-1.5">
                 <Users size={11} style={{ color: colors.luxuryRose }} />
-                <span className="text-sm" style={{ color: "#6B5B6B" }}>100K+ Readers</span>
+                <span className="text-sm" style={{ color: "#6B5B6B" }}>Happy Couples</span>
               </div>
               <div className="w-px h-3.5" style={{ backgroundColor: `${colors.dustyRose}1a` }} />
               <div className="flex items-center gap-1.5" style={{ backgroundColor: `${colors.luxuryRose}0d`, padding: "2px 8px", borderRadius: "999px", border: `1px solid ${colors.luxuryRose}1a` }}>

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import {
   Heart, Star, Gift, Plane, Ship, Wine, PartyPopper,
-  Gem, BookOpen, Sun, Snowflake, Leaf, Flower2, Globe2, Landmark, Home
+  Gem, BookOpen, Sun, Snowflake, Leaf, Flower2, Globe2, Landmark
 } from "lucide-react";
 
 const faqData = [
@@ -470,8 +470,6 @@ export default function SeoContent() {
               { href: "/travel/romantic-destinations", icon: Globe2, title: "Romantic Destinations", desc: "The world's most romantic places" },
               { href: "/travel/honeymoon-destinations", icon: Ship, title: "Honeymoon Destinations", desc: "Perfect escapes for newlyweds" },
               { href: "/proposal-ideas", icon: Gem, title: "Proposal Ideas", desc: "Unforgettable ways to propose" },
-              { href: "/travel/romantic-hotels", icon: Home, title: "Romantic Hotels", desc: "Stay in the most romantic hotels" },
-              { href: "/travel/weekend-getaways", icon: Plane, title: "Weekend Getaways", desc: "Quick romantic escapes" },
               { href: "/date-ideas/india", icon: Landmark, title: "Date Ideas in India", desc: "Romantic dates across Indian cities" },
               { href: "/date-ideas/world", icon: Globe2, title: "Date Ideas Worldwide", desc: "International romantic experiences" },
               { href: "/gifts/experience-gifts-for-couples", icon: Gift, title: "Experience Gifts", desc: "Give the gift of an experience" },

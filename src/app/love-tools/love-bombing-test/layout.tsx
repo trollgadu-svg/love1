@@ -25,6 +25,9 @@ export const metadata: Metadata = {
   creator: "LoveVerse",
   publisher: "LoveVerse",
   category: "relationship assessment",
+  alternates: {
+    canonical: "https://www.myloveverse.com/love-tools/love-bombing-test",
+  },
   openGraph: {
     title: "Love Bombing Test – Free Quiz: Are You Being Love Bombed?",
     description:

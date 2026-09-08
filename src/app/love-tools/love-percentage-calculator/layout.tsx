@@ -51,6 +51,9 @@ export const metadata: Metadata = {
   publisher: "LoveVerse",
   applicationName: "LoveVerse",
   category: "Love Calculator",
+  alternates: {
+    canonical: "https://www.myloveverse.com/love-tools/love-percentage-calculator",
+  },
   openGraph: {
     title: "Love Percentage Calculator | Free Love Calculator",
     description:
