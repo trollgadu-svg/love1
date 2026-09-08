@@ -80,13 +80,13 @@ export default function SubmitStoryCTA() {
         </div>
 
         {/* MAIN GLASS CARD */}
-        <div className="relative mx-auto flex w-full max-w-7xl items-center justify-center overflow-hidden rounded-3xl sm:rounded-[56px] border border-white/40 bg-white/65 px-6 py-12 sm:px-12 sm:py-20 shadow-[0_35px_120px_rgba(219,112,147,0.14)] backdrop-blur-2xl">
+        <div className="relative mx-auto flex w-full max-w-6xl items-center justify-center overflow-hidden rounded-3xl sm:rounded-[56px] border border-white/40 bg-white/65 px-6 py-12 sm:px-12 sm:py-20 shadow-[0_35px_120px_rgba(219,112,147,0.14)] backdrop-blur-2xl">
 
           {/* INNER BORDER */}
           <div className="pointer-events-none absolute inset-0 rounded-[56px] border border-white/30" />
 
           {/* CONTENT */}
-          <div className="flex w-full max-w-7xl flex-col items-center justify-center text-center px-2 sm:px-0">
+          <div className="flex w-full max-w-6xl flex-col items-center justify-center text-center px-2 sm:px-0">
 
             {/* HEADING */}
             <h2
@@ -102,7 +102,7 @@ export default function SubmitStoryCTA() {
 
             {/* DESCRIPTION */}
             <p
-              className="mt-6 max-w-7xl text-center text-[clamp(16px,2.2vw,28px)] leading-relaxed tracking-[0.01em] text-[#6a5963]"
+              className="mt-6 max-w-6xl text-center text-[clamp(16px,2.2vw,28px)] leading-relaxed tracking-[0.01em] text-[#6a5963]"
               style={{ fontFamily: "'Cormorant Garamond', serif" }}
             >
               Inspire couples through your soulmate journey, unforgettable
@@ -143,7 +143,7 @@ export default function SubmitStoryCTA() {
             {/* BUTTON */}
             <Link
               href="/share-your-story"
-              className="mt-8 w-full sm:inline-flex sm:w-auto items-center justify-center gap-3 rounded-[34px] bg-gradient-to-r from-[#6b1d3a] via-[#8c2548] to-[#c45d80] px-6 py-4 sm:px-12 sm:py-6 text-[18px] font-bold text-white shadow-[0_20px_60px_rgba(219,112,147,0.30)] transition-all duration-300 hover:scale-[1.04] hover:shadow-[0_30px_90px_rgba(219,112,147,0.42)] max-w-7xl"
+              className="mt-8 w-full sm:inline-flex sm:w-auto items-center justify-center gap-3 rounded-[34px] bg-gradient-to-r from-[#6b1d3a] via-[#8c2548] to-[#c45d80] px-6 py-4 sm:px-12 sm:py-6 text-[18px] font-bold text-white shadow-[0_20px_60px_rgba(219,112,147,0.30)] transition-all duration-300 hover:scale-[1.04] hover:shadow-[0_30px_90px_rgba(219,112,147,0.42)] max-w-6xl"
             >
               Start Your Story
 

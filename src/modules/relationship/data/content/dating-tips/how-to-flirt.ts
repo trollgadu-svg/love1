@@ -520,55 +520,55 @@ const article: Article = {
         title: "Confidence comes from practice, not perfection",
         content:
           "The more you practice flirting in low-stakes situations — with the barista, a friendly coworker, someone at a party — the more natural it becomes. Start with small interactions: hold eye contact a little longer, smile, give a genuine compliment. Each small success builds your confidence.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       },
       {
         id: "tip-read-and-respond",
         title: "Read and respond, don't perform",
         content:
           "The best flirts are great listeners, not great performers. Pay attention to how they respond and adjust accordingly. If they lean in, you are doing well. If they step back, give them space. Flirting is a dance, not a monologue.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       },
       {
         id: "tip-healthy-flirting",
         title: "The enthusiasm test",
         content:
           "A simple way to check if your flirting is healthy: would you feel comfortable if the other person knew exactly what you were doing? If you are proud of how you are treating someone, it is probably healthy. If you feel the need to hide your approach, examine your motives.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       },
       {
         id: "tip-voice-slow-down",
         title: "The power of the pause",
         content:
           "The most attractive vocal technique is silence. When someone asks you a question, pause for one second before answering. The pause signals that you are considering their question seriously, that you are not rushing, and that you are comfortable with silence. In flirting, comfort with silence reads as confidence.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       },
       {
         id: "tip-consent",
         title: "Enthusiasm is the benchmark",
         content:
           "The standard for consent in flirting is not 'they did not say no' but 'are they actively engaged and enjoying this?' If the answer is not a clear yes, pull back. Enthusiastic participation is the only green light that matters.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       },
       {
         id: "tip-rejection",
         title: "Rejection is redirection",
         content:
           "Every 'no' brings you closer to the right 'yes.' When someone rejects you, they are not saying you are not good enough. They are saying they are not your person. Thank them for their honesty and move on. The right connection will not require convincing.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       }
     ]
   },
   seo: {
     title: "How to Flirt Naturally: The Complete Guide to Authentic Attraction (2026)",
     description:
-      "The definitive guide to natural flirting. Learn the psychology of attraction, conversation frameworks, body language science, boundary awareness, and practical techniques for every setting — from coffee shops to dating apps. Includes self-assessments, decision trees, conversation scripts, and a 30-day confidence challenge. Expert-backed and completely original.",
+      "The definitive guide to natural flirting. Learn the psychology of attraction, conversation frameworks, body language science, boundary awareness, and practical techniques for every setting — from coffee shops to dating apps. Includes self-assessments, decision trees, conversation scripts, and a 30-day confidence challenge. editorially reviewed and completely original.",
     canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/how-to-flirt",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to Flirt Naturally — The Complete Guide",

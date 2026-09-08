@@ -7,7 +7,7 @@ export const EditorialStory = memo(function EditorialStory() {
   return (
     <>
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-900 text-white">
-        <div className="mx-auto max-w-7xl rounded-[40px] border border-white/10 bg-slate-950/70 p-10">
+        <div className="mx-auto max-w-6xl rounded-[40px] border border-white/10 bg-slate-950/70 p-10">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-300">
             The Art Of Romantic Gift Giving
           </p>

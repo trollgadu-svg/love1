@@ -57,7 +57,7 @@ const budgets = [
 export default function BudgetSection() {
   return (
     <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-amber-500">Gift Ideas By Budget</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Romantic Gifts For Every Price Point</h2>

@@ -83,7 +83,7 @@ export default function LoveStoryCategoryPage({
 
       {quickFacts && quickFacts.length > 0 ? (
         <section className="px-4 sm:px-6 lg:px-10 py-12 sm:py-16 lg:py-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="mb-10 text-center">
               <p className="text-sm uppercase tracking-[0.3em] text-pink-500 font-bold">
                 {quickFactsHeading}
@@ -168,7 +168,7 @@ export default function LoveStoryCategoryPage({
 
       {relatedLinks && relatedLinks.length > 0 ? (
         <section className="px-4 sm:px-6 lg:px-10 py-12 sm:py-16 lg:py-20 bg-white">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="mb-10 text-center">
               <p className="text-sm uppercase tracking-[0.3em] text-pink-500 font-bold">
                 {relatedLinksHeadingText}

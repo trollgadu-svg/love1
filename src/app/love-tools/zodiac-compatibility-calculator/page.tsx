@@ -873,7 +873,7 @@ export default function ZodiacCompatibilityPage() {
             HERO SECTION
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pt-8 sm:pt-16 lg:pt-24 pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             {/* BADGE */}
             <div className="mb-6 sm:mb-8">
               <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-fuchsia-300 text-xs sm:text-sm font-black tracking-[0.2em] uppercase">
@@ -890,7 +890,7 @@ export default function ZodiacCompatibilityPage() {
                   Compatibility
                 </span>
               </h1>
-              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
+              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-4 sm:mt-6">
                 Discover Your Cosmic Love Match. Calculate sun sign, moon sign, rising sign compatibility, 
                 romance, trust, communication, passion, and marriage potential.
               </p>
@@ -931,7 +931,7 @@ export default function ZodiacCompatibilityPage() {
             STICKY TOC
         ============================================================ */}
         <div className="sticky top-0 z-40 px-4 sm:px-6 lg:px-10 py-2 bg-[#0f0a2e]/90 backdrop-blur-xl border-b border-white/[0.06]">
-          <div className="max-w-7xl mx-auto flex items-center justify-between">
+          <div className="max-w-6xl mx-auto flex items-center justify-between">
             <button
               onClick={() => setMobileTocOpen(!mobileTocOpen)}
               className="flex items-center gap-2 text-white/60 text-xs font-bold uppercase tracking-wider hover:text-white transition-colors"
@@ -947,7 +947,7 @@ export default function ZodiacCompatibilityPage() {
             </span>
           </div>
           {mobileTocOpen && (
-            <div id="mobile-toc-menu" className="max-w-7xl mx-auto mt-3 pb-3 border-t border-white/[0.06] pt-3">
+            <div id="mobile-toc-menu" className="max-w-6xl mx-auto mt-3 pb-3 border-t border-white/[0.06] pt-3">
               <TableOfContents />
             </div>
           )}
@@ -967,7 +967,7 @@ export default function ZodiacCompatibilityPage() {
             CALCULATOR SECTION
         ============================================================ */}
         <section id="calculator" className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-10">
               <div className="relative">
                 <div className="text-center mb-8">
@@ -1134,7 +1134,7 @@ export default function ZodiacCompatibilityPage() {
             RESULT SECTION
         ============================================================ */}
         {result && (
-        <div ref={resultRef} className="px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20 space-y-8 max-w-7xl mx-auto">
+        <div ref={resultRef} className="px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20 space-y-8 max-w-6xl mx-auto">
           {/* ---- OVERALL COMPATIBILITY CARD ---- */}
           <GlassCard className="p-8 sm:p-12 text-center">
             <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-xs font-black uppercase tracking-[0.18em] mb-6">
@@ -1250,7 +1250,7 @@ export default function ZodiacCompatibilityPage() {
                 {ZODIAC_SIGNS[result.partner.sun].name} {ZODIAC_SIGNS[result.partner.sun].symbol}
               </p>
             </div>
-            <div className="space-y-4 max-w-7xl mx-auto">
+            <div className="space-y-4 max-w-6xl mx-auto">
               <AnimatedBar value={result.compat.romance} label="Romance" color="from-fuchsia-500 to-pink-500" />
               <AnimatedBar value={result.compat.trust} label="Trust" color="from-emerald-500 to-teal-400" />
               <AnimatedBar value={result.compat.communication} label="Communication" color="from-blue-500 to-cyan-400" />
@@ -1372,7 +1372,7 @@ export default function ZodiacCompatibilityPage() {
               <div className="flex justify-center my-6">
                 <CircularScore value={result.compat.marriage} size={160} />
               </div>
-              <p className="text-white/50 text-sm max-w-7xl mx-auto">
+              <p className="text-white/50 text-sm max-w-6xl mx-auto">
                 Based on your zodiac compatibility, your relationship has a{" "}
                 <span className="text-amber-300 font-bold">{result.compat.marriage}%</span> potential for a 
                 lasting, harmonious marriage. Your signs complement each other in ways that build a strong foundation.
@@ -1410,7 +1410,7 @@ export default function ZodiacCompatibilityPage() {
         ============================================================ */}
         {result && (
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-12">
               <div className="text-center mb-8">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-2">
@@ -1448,7 +1448,7 @@ export default function ZodiacCompatibilityPage() {
             FEATURED SNIPPETS SECTION
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" id="featured-snippets">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-8 text-center">
                 Quick{" "}
@@ -1482,7 +1482,7 @@ export default function ZodiacCompatibilityPage() {
             SEO: What Is Zodiac Compatibility?
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="what-is-zodiac-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1515,7 +1515,7 @@ export default function ZodiacCompatibilityPage() {
             SUN SIGN COMPATIBILITY
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="sun-sign-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1545,7 +1545,7 @@ export default function ZodiacCompatibilityPage() {
             MOON SIGN COMPATIBILITY
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="moon-sign-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1575,7 +1575,7 @@ export default function ZodiacCompatibilityPage() {
             RISING SIGN COMPATIBILITY
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="rising-sign-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1605,7 +1605,7 @@ export default function ZodiacCompatibilityPage() {
             MARRIAGE COMPATIBILITY TABLE
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="marriage-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1639,7 +1639,7 @@ export default function ZodiacCompatibilityPage() {
             SOULMATE COMPATIBILITY
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="soulmate-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1669,7 +1669,7 @@ export default function ZodiacCompatibilityPage() {
             TRUST COMPATIBILITY TABLE
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="trust-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1703,7 +1703,7 @@ export default function ZodiacCompatibilityPage() {
             COMMUNICATION COMPATIBILITY TABLE
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="communication-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1748,7 +1748,7 @@ export default function ZodiacCompatibilityPage() {
             PASSION COMPATIBILITY TABLE
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="passion-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1781,7 +1781,7 @@ export default function ZodiacCompatibilityPage() {
             COMPATIBILITY BY ELEMENTS
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="element-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1821,7 +1821,7 @@ export default function ZodiacCompatibilityPage() {
             BEST ZODIAC MATCHES TABLE
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="best-zodiac-matches">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1854,7 +1854,7 @@ export default function ZodiacCompatibilityPage() {
             CHALLENGING ZODIAC MATCHES
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="challenging-zodiac-matches">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1884,7 +1884,7 @@ export default function ZodiacCompatibilityPage() {
             TIPS FOR BETTER RELATIONSHIPS
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="tips-for-better-relationships">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1923,7 +1923,7 @@ export default function ZodiacCompatibilityPage() {
             COMMON ASTROLOGY MYTHS
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="common-astrology-myths">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -1958,7 +1958,7 @@ export default function ZodiacCompatibilityPage() {
             HOW ZODIAC SIGNS AFFECT RELATIONSHIPS
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
                 How Zodiac Signs Affect{" "}
@@ -1982,7 +1982,7 @@ export default function ZodiacCompatibilityPage() {
             MOST COMPATIBLE ZODIAC SIGNS
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
                 Most Compatible{" "}
@@ -2037,7 +2037,7 @@ export default function ZodiacCompatibilityPage() {
             ZODIAC LOVE COMPATIBILITY CHART
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="text-center mb-8">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-2">
@@ -2102,7 +2102,7 @@ export default function ZodiacCompatibilityPage() {
         ============================================================ */}
         {result && (
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="text-center mb-8">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-2">
@@ -2143,7 +2143,7 @@ export default function ZodiacCompatibilityPage() {
             ABOUT THIS CALCULATOR (EEAT)
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="about-this-calculator">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="flex items-start justify-between">
                 <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
@@ -2190,7 +2190,7 @@ export default function ZodiacCompatibilityPage() {
             FAQ
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" id="faq-section">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="text-center mb-10">
                 <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
@@ -2254,7 +2254,7 @@ export default function ZodiacCompatibilityPage() {
             RELATED LOVE TOOLS
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="text-center mb-10">
                 <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
@@ -2298,7 +2298,7 @@ export default function ZodiacCompatibilityPage() {
             YOU MAY ALSO LOVE
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="text-center mb-10">
                 <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
@@ -2341,7 +2341,7 @@ export default function ZodiacCompatibilityPage() {
             EXPLORE LOVEVERSE ECOSYSTEM
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14">
               <div className="text-center mb-10">
                 <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
@@ -2412,7 +2412,7 @@ export default function ZodiacCompatibilityPage() {
             MORE LOVEVERSE TOOLS — CTA
         ============================================================ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-8 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />

@@ -401,7 +401,7 @@ export const proposalCategories: Record<ProposalCategoryId, ProposalCategoryConf
     metadata: {
       title: "Best Destination Proposal Ideas (2026) | Exotic Location Engagement Guide | LoveVerse",
       description:
-        "Plan the ultimate destination proposal with expert guides to Paris, Bali, Santorini, Maldives, and more. Discover exotic engagement ideas, travel tips, and romantic locations at LoveVerse.",
+        "Plan the ultimate destination proposal with Editorial Guides to Paris, Bali, Santorini, Maldives, and more. Discover exotic engagement ideas, travel tips, and romantic locations at LoveVerse.",
       keywords: [
         "destination proposal",
         "destination proposal ideas",

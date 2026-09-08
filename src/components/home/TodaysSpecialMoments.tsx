@@ -49,7 +49,7 @@ export default function TodaysSpecialMoments() {
             </h2>
 
             {/* Premium Subtitle - editorial feel */}
-            <p className="mt-5 sm:mt-7 max-w-7xl mx-auto text-[15px] sm:text-[18px] lg:text-[22px] leading-relaxed text-[#5B5565] font-medium">
+            <p className="mt-5 sm:mt-7 max-w-6xl mx-auto text-[15px] sm:text-[18px] lg:text-[22px] leading-relaxed text-[#5B5565] font-medium">
               Every day, LoveVerse showcases three unforgettable moments —
               proposals, anniversaries and birthdays shared by couples from around the world.
             </p>

@@ -42,7 +42,7 @@ const items = [
 export default function TrendingSection() {
   return (
     <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-pink-600">Trending 2026</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">What Couples Are Loving This Year</h2>

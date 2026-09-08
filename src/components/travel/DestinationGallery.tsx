@@ -145,7 +145,7 @@ export default function DestinationGallery({
 
         {/* Luxury Quote */}
 
-        <div className="mt-16 sm:mt-20 max-w-7xl mx-auto text-center">
+        <div className="mt-16 sm:mt-20 max-w-6xl mx-auto text-center">
 
           <p
             className="

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     "Free Toxic Relationship Test | Is Your Relationship Healthy? | LoveVerse",
 
   description:
-    "Take LoveVerse's free Toxic Relationship Test to identify unhealthy relationship patterns, emotional manipulation, controlling behaviors, communication issues, and relationship red flags with instant personalized results.",
+    "Take LoveVerse's free Toxic Relationship Test to reflect on unhealthy relationship patterns, emotional manipulation, controlling behaviors, communication issues, and relationship red flags. A self-reflection exercise, not a diagnostic tool.",
 
   keywords: [
     "toxic relationship test",

@@ -160,32 +160,32 @@ const article: Article = {
         title: "Trust is a gift, not a right",
         content:
           "No one is entitled to trust. It must be earned through consistent, reliable action over time. The sooner you internalise this, the less anxious you will feel about 'proving' yourself. Focus on being trustworthy rather than demanding to be trusted — trust follows naturally when it is deserved. Expecting trust without earning it signals that you are not yet ready to be trusted.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-repair-matters",
         title: "How you repair matters more than the mistake",
         content:
           "Every relationship experiences rupture. What distinguishes strong partnerships from broken ones is not the absence of mistakes — it is the quality of repair. Own the harm fully, apologise with specificity, change the behaviour, and extend patience to the healing process. Paradoxically, a mistake that is repaired well can deepen trust because it proves the relationship can survive imperfection.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-consistency-key",
         title: "Consistency is the language of trust",
         content:
           "Grand gestures create memorable moments, but they do not build trust. Trust is built in the mundane, everyday choices: showing up when you said you would, telling the truth when it costs you something, keeping your word on small promises. These unremarkable acts of integrity speak louder than any dramatic declaration of love ever could.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-transparency-builds",
         title: "Transparency is trust's best friend",
         content:
           "The more transparent you are — about your feelings, your decisions, your mistakes, your whereabouts — the less space remains for doubt and suspicion. Secrecy creates distance; openness creates closeness. If you catch yourself hiding something from your partner, pause and ask why. Whatever the answer, addressing it proactively will protect the relationship far more than concealment ever could.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

@@ -108,7 +108,7 @@ const games = [
     tag: "Viral Game",
     gradient: "from-pink-500 to-rose-500",
     playTime: "2 min",
-    popularity: "1M+ plays",
+    popularity: "Trending",
     category: "Compatibility",
     questions: "Instant",
   },
@@ -121,7 +121,7 @@ const games = [
     tag: "Couple Favorite",
     gradient: "from-violet-500 to-fuchsia-500",
     playTime: "5 min",
-    popularity: "500K+ plays",
+    popularity: "Popular",
     category: "Quiz",
     questions: "15 Questions",
   },
@@ -134,7 +134,7 @@ const games = [
     tag: "Fun Game",
     gradient: "from-orange-400 to-pink-500",
     playTime: "15 min",
-    popularity: "250K+ plays",
+    popularity: "Popular",
     category: "Fun",
     questions: "100+ Questions",
   },
@@ -147,7 +147,7 @@ const games = [
     tag: "Fun",
     gradient: "from-rose-400 to-pink-500",
     playTime: "1 min",
-    popularity: "500K+ plays",
+    popularity: "Popular",
     category: "Calculator",
     questions: "Instant",
   },
@@ -160,7 +160,7 @@ const games = [
     tag: "Romantic",
     gradient: "from-purple-500 to-pink-500",
     playTime: "3 min",
-    popularity: "350K+ plays",
+    popularity: "Popular",
     category: "Compatibility",
     questions: "15 Questions",
   },
@@ -173,7 +173,7 @@ const games = [
     tag: "New",
     gradient: "from-rose-500 to-purple-500",
     playTime: "1 min",
-    popularity: "10K+ plays",
+    popularity: "New",
     category: "Calculator",
     questions: "Instant",
   },
@@ -262,12 +262,12 @@ export default function LoveGamesPage() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://loveverse.com" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
       {
         "@type": "ListItem",
         position: 2,
         name: "Love Games for Couples",
-        item: "https://loveverse.com/love-games",
+        item: "https://www.myloveverse.com/love-games",
       },
     ],
   };
@@ -278,7 +278,7 @@ export default function LoveGamesPage() {
     name: "Love Games for Couples",
     description:
       "Free online love games for couples including Love Calculator, Couple Quiz, Would You Rather Couples, Soulmate Calculator, Love Percentage Calculator and First Kiss Calculator.",
-    url: "https://loveverse.com/love-games",
+    url: "https://www.myloveverse.com/love-games",
     mainEntity: {
       "@type": "ItemList",
       itemListElement: games.map((game, index) => ({
@@ -286,7 +286,7 @@ export default function LoveGamesPage() {
         position: index + 1,
         name: game.title,
         description: game.description,
-        url: `https://loveverse.com${game.href.startsWith("/") ? game.href : "/love-games/" + game.href}`,
+        url: `https://www.myloveverse.com${game.href.startsWith("/") ? game.href : "/love-games/" + game.href}`,
       })),
     },
   };
@@ -326,7 +326,7 @@ export default function LoveGamesPage() {
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(233,69,96,0.06),transparent_60%)]" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-5 text-center">
+        <div className="relative z-10 max-w-6xl mx-auto px-5 text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-pink-500/20 bg-white/5 px-4 py-2 backdrop-blur-xl mb-6 md:mb-8">
             <Sparkles className="w-3 h-3 text-pink-400 md:w-4 md:h-4" />
             <span className="text-[10px] uppercase tracking-[0.4em] text-pink-300/80 md:text-xs font-medium">
@@ -344,7 +344,7 @@ export default function LoveGamesPage() {
             </span>
           </h1>
 
-          <p className="max-w-7xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
+          <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
             Play romantic compatibility games, couple quizzes, fun conversation
             games and interactive experiences designed to bring couples closer
             together. All completely free.
@@ -390,7 +390,7 @@ export default function LoveGamesPage() {
       </section>
 
       {/* ─────── FEATURED GAME ─────── */}
-      <section id="popular" className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section id="popular" className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <Link
           href="/love-games/love-calculator"
           className="group relative block overflow-hidden rounded-3xl md:rounded-[48px] bg-gradient-to-br from-[#1a1a2e] via-[#16213e] to-[#0f3460] shadow-[0_20px_60px_rgba(233,69,96,0.15)] hover:shadow-[0_30px_90px_rgba(233,69,96,0.25)] transition-all duration-700 hover:-translate-y-2"
@@ -415,7 +415,7 @@ export default function LoveGamesPage() {
             </div>
 
             <div className="absolute inset-0 flex items-center z-20">
-              <div className="px-5 sm:px-12 lg:px-16 max-w-7xl">
+              <div className="px-5 sm:px-12 lg:px-16 max-w-6xl">
                 <p className="inline-flex items-center gap-1 text-pink-300 text-[10px] sm:text-[14px] font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-2 sm:mb-4">
                   <Star className="w-3 h-3 sm:w-4 sm:h-4" strokeWidth={2} />
                   Most Played Game
@@ -423,7 +423,7 @@ export default function LoveGamesPage() {
                 <h2 className="text-white text-[24px] sm:text-[52px] lg:text-[64px] leading-[1.1] sm:leading-tight tracking-[-1px] sm:tracking-[-2px] font-black mb-2 sm:mb-4">
                   Love Calculator
                 </h2>
-                <p className="text-white/70 text-[12px] sm:text-[18px] leading-relaxed font-medium mb-4 sm:mb-8 max-w-7xl">
+                <p className="text-white/70 text-[12px] sm:text-[18px] leading-relaxed font-medium mb-4 sm:mb-8 max-w-6xl">
                   Discover your romantic compatibility score and see if you&#39;re truly made for each other. The most popular love game on LoveVerse.
                 </p>
                 <div className="inline-flex items-center gap-1.5 sm:gap-3 px-4 py-2.5 sm:px-7 sm:py-4 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white font-black text-[11px] sm:text-[17px] shadow-lg shadow-pink-500/25 group-hover:shadow-pink-500/40 transition-all duration-500 group-hover:scale-105">
@@ -437,7 +437,7 @@ export default function LoveGamesPage() {
       </section>
 
       {/* ─────── CATEGORY PILLS ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-4 md:py-8">
+      <section className="max-w-6xl mx-auto px-5 py-4 md:py-8">
         <div className="flex flex-wrap justify-center gap-2 md:gap-3">
           {categories.map((cat, index) => (
             <button
@@ -455,7 +455,7 @@ export default function LoveGamesPage() {
       </section>
 
       {/* ─────── GAMES GRID ─────── */}
-      <section id="games" className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section id="games" className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="text-center mb-8 md:mb-14">
           <div className="inline-flex items-center gap-2 rounded-full border border-pink-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <div className="w-1.5 h-1.5 rounded-full bg-pink-400 animate-pulse" />
@@ -527,7 +527,7 @@ export default function LoveGamesPage() {
       </section>
 
       {/* ─────── SEO CONTENT + FAQ ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-5 md:p-10 lg:p-14">
           <h2 className="text-xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4 md:mb-8">
             <span className="bg-gradient-to-r from-white to-pink-200 bg-clip-text text-transparent">
@@ -601,7 +601,7 @@ export default function LoveGamesPage() {
       </section>
 
       {/* ─────── INTERNAL LINKS ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight text-center mb-6 md:mb-12">
           <span className="bg-gradient-to-r from-white to-pink-200 bg-clip-text text-transparent">
             Explore More LoveVerse
@@ -659,7 +659,7 @@ export default function LoveGamesPage() {
       </section>
 
       {/* ─────── RELATED CONTENT ─────── */}
-      <section className="border-t border-white/5 max-w-7xl mx-auto px-5 pt-12 md:pt-20 pb-8 md:pb-16">
+      <section className="border-t border-white/5 max-w-6xl mx-auto px-5 pt-12 md:pt-20 pb-8 md:pb-16">
         <div className="text-center mb-8 md:mb-14">
           <div className="inline-flex items-center gap-2 rounded-full border border-pink-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <div className="w-1.5 h-1.5 rounded-full bg-pink-400 animate-pulse" />
@@ -735,7 +735,7 @@ export default function LoveGamesPage() {
       </section>
 
       {/* ─────── CTA ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="relative overflow-hidden rounded-3xl md:rounded-[40px] bg-gradient-to-br from-pink-900/40 via-rose-900/30 to-purple-900/40 border border-pink-500/10 p-8 md:p-16 text-center">
           <div className="absolute -top-20 -right-20 w-60 h-60 md:w-80 md:h-80 bg-pink-500/5 blur-[120px] rounded-full" />
           <div className="absolute -bottom-20 -left-20 w-60 h-60 md:w-80 md:h-80 bg-rose-500/5 blur-[120px] rounded-full" />
@@ -746,7 +746,7 @@ export default function LoveGamesPage() {
             <h2 className="text-2xl md:text-5xl lg:text-6xl font-black tracking-tight text-white mb-3 md:mb-4">
               Ready to Play?
             </h2>
-            <p className="text-white/50 text-xs md:text-sm font-medium mb-6 md:mb-8 max-w-7xl mx-auto">
+            <p className="text-white/50 text-xs md:text-sm font-medium mb-6 md:mb-8 max-w-6xl mx-auto">
               Start playing love games with your partner and discover new things about each other today.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 md:gap-4">
@@ -768,7 +768,7 @@ export default function LoveGamesPage() {
       </section>
 
       {/* ─────── MORE FROM LOVERSE ─────── */}
-      <section className="border-t border-white/5 max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="border-t border-white/5 max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="text-center mb-6 md:mb-10">
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
             <span className="bg-gradient-to-r from-white to-pink-200 bg-clip-text text-transparent">More from LoveVerse</span>

@@ -47,13 +47,13 @@ export function DecisionTreeSection({ tree }: Props) {
 
   return (
     <section className="bg-stone-50 py-20 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="mb-12">
           <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Gift Chooser</p>
           <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
             Find the Perfect Wedding Gift
           </h2>
-          <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+          <p className="mt-4 max-w-6xl text-stone-600 text-lg leading-relaxed">
             Answer a few quick questions and we will recommend the ideal gift for the couple.
           </p>
         </div>

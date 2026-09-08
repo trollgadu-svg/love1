@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Romantic Love Letters – Heartfelt | LoveVerse",
+  title:"20+ Best Romantic Love Letters – Heartfelt | LoveVerse",
 
   description:
-    "Discover 100+ romantic love letters, heartfelt love letter examples, emotional messages, and ready-to-copy templates to express your deepest feelings for your girlfriend, boyfriend, wife, husband, or someone special.",
+    "Discover 20 romantic love letters, heartfelt love letter examples, emotional messages, and ready-to-copy templates to express your deepest feelings for your girlfriend, boyfriend, wife, husband, or someone special.",
 
   keywords: [
     "romantic love letters",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Romantic Love Letters – Heartfelt Messages & Templates (2026) | LoveVerse",
+      "20+ Romantic Love Letters – Heartfelt Messages & Templates (2026) | LoveVerse",
 
     description:
       "Read romantic love letters, heartfelt letter examples, emotional messages, and meaningful templates to express your deepest feelings beautifully.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+    title: "20+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
 
     description:
       "Discover romantic love letters, heartfelt messages, emotional letter examples, and beautiful templates for every relationship.",

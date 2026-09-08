@@ -1,7 +1,7 @@
 export function EditorRecommendation() {
   return (
     <section className="bg-[#111111] px-4 sm:px-6 lg:px-8 py-16 lg:py-24 text-white">
-      <div className="mx-auto max-w-7xl text-center">
+      <div className="mx-auto max-w-6xl text-center">
         <span className="inline-block text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">Editor&rsquo;s Pick</span>
         <h2 className="mt-6 text-3xl font-light sm:text-4xl lg:text-5xl">
           Our Top Recommendation:{' '}

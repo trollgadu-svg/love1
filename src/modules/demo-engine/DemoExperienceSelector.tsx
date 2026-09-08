@@ -63,7 +63,7 @@ export function DemoExperienceSelector({
         <div className="absolute bottom-0 right-0 h-[320px] w-[520px] rounded-full bg-[#8b3a5a]/10 blur-[110px]" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl">
+      <div className="relative z-10 mx-auto max-w-6xl">
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-[11px] font-semibold uppercase tracking-[0.32em] text-[#c9a84c]">
             {eyebrow}

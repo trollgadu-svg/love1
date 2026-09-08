@@ -20,7 +20,7 @@ export const GiftFinder = memo(function GiftFinder() {
 
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8" aria-label="Surprise Box Finder">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="rounded-3xl border border-amber-100 bg-amber-50 p-8 shadow-sm">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div>

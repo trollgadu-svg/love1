@@ -19,7 +19,7 @@ const article: Article = {
   slug: "healthy-relationship-checklist",
   title: "Healthy Relationship Checklist: 40 Signs Your Relationship Is on Track",
   subtitle:
-    "A comprehensive, therapist-backed checklist to evaluate the health of your relationship across communication, trust, respect, intimacy, boundaries, and growth.",
+    "A comprehensive, research-informed checklist to evaluate the health of your relationship across communication, trust, respect, intimacy, boundaries, and growth.",
   excerpt:
     "Use this healthy relationship checklist to evaluate your partnership across 40 key signs. Covers communication, trust, respect, emotional intimacy, boundaries, conflict resolution, shared values, and individual growth. Includes expert tips, red flags to watch for, and a do & don't table.",
   category: category("relationship-health"),
@@ -145,32 +145,32 @@ const article: Article = {
         title: "Look for patterns, not isolated incidents",
         content:
           "One argument does not make an unhealthy relationship, and one romantic gesture does not make a healthy one. Look for consistent patterns over time. Ask yourself: Is this behaviour the exception or the rule? Patterns reveal the true health of a relationship far more than isolated moments do.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-both",
         title: "Both partners must be invested",
         content:
           "A healthy relationship requires both people to be committed to its wellbeing. If only one person is doing the work, reading the articles, and trying to improve, the relationship will not thrive regardless of how many checklist items are checked. Relationship health is a shared responsibility.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-growth",
         title: "Health is a journey, not a destination",
         content:
           "No relationship is perfectly healthy all the time. Every couple goes through seasons where communication is harder, intimacy is lower, or conflict is more frequent. The goal is not perfection — it is the ability to recognise when things are off and to course-correct together. A growth mindset is the most important factor in long-term relationship health.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-self",
         title: "Your own wellbeing matters too",
         content:
           "A relationship cannot be healthy if you are not healthy. Pay attention to how the relationship makes you feel. Do you feel more energized or drained? More confident or insecure? More like yourself or less? Your emotional and mental health within the relationship is one of the most important indicators of its health.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -324,7 +324,7 @@ const article: Article = {
   seo: {
     title: "Healthy Relationship Checklist: 40 Signs Your Love Is on Track (2026)",
     description:
-      "Use this healthy relationship checklist to evaluate your partnership across 40 key signs. Covers communication, trust, respect, intimacy, boundaries, and growth. Expert-backed and therapist reviewed.",
+      "Use this healthy relationship checklist to evaluate your partnership across 40 key signs. Covers communication, trust, respect, intimacy, boundaries, and growth. editorially reviewed and editorially reviewed.",
     canonical: "https://www.myloveverse.com/relationship-advice/relationship-health/healthy-relationship-checklist",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Healthy relationship checklist — 40 signs of a strong partnership",

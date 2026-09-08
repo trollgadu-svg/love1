@@ -573,7 +573,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- HERO SECTION ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pt-8 sm:pt-16 lg:pt-24 pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             {/* BADGE */}
             <div className="mb-6 sm:mb-8">
               <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-xs sm:text-sm font-black tracking-[0.2em] uppercase">
@@ -590,7 +590,7 @@ export default function SoulmateCalculatorPage() {
                   Calculator
                 </span>
               </h1>
-              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
+              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-4 sm:mt-6">
                 Calculate your soulmate compatibility,
                 emotional connection, romantic chemistry,
                 and relationship potential instantly.
@@ -598,7 +598,7 @@ export default function SoulmateCalculatorPage() {
             </div>
 
             {/* PREMIUM HERO MOCKUP */}
-            <div className="max-w-7xl mx-auto mb-8 sm:mb-12">
+            <div className="max-w-6xl mx-auto mb-8 sm:mb-12">
               <div className="relative overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-xl p-6 text-center shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
                 <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                   <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" />
@@ -632,7 +632,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- CALCULATOR + RESULT SECTION ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             {/* CALCULATOR CARD */}
             <GlassCard className="p-6 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
               <div className="relative">
@@ -809,7 +809,7 @@ export default function SoulmateCalculatorPage() {
                     </div>
 
                     {/* Compatibility Breakdown */}
-                    <div className="max-w-7xl mx-auto space-y-4 mb-8">
+                    <div className="max-w-6xl mx-auto space-y-4 mb-8">
                       <AnimatedBar
                         label="Emotional Bond"
                         value={result.scores.emotional}
@@ -852,7 +852,7 @@ export default function SoulmateCalculatorPage() {
                         <BookHeart className="w-4 h-4" />
                         Soulmate Insights
                       </div>
-                      <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-7xl mx-auto">
+                      <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-6xl mx-auto">
                         Your relationship shows deep emotional alignment, strong communication, and long-term compatibility.
                       </p>
                     </div>
@@ -893,7 +893,7 @@ export default function SoulmateCalculatorPage() {
                     <div className="rounded-2xl bg-gradient-to-b from-amber-500/10 via-pink-500/5 to-transparent border border-amber-500/20 p-6 sm:p-8 text-center">
                       <Crown className="w-8 h-8 text-amber-400 mx-auto mb-3" />
                       <h4 className="text-base sm:text-lg font-black mb-3">Soulmate Advice</h4>
-                      <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-7xl mx-auto">
+                      <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-6xl mx-auto">
                         {result.advice}
                       </p>
                     </div>
@@ -942,7 +942,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- SEO CONTENT: What Is A Soulmate ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
                 What Is A Soulmate?
@@ -970,7 +970,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- SEO CONTENT: How Soulmate Compatibility Works ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
                 How Soulmate Compatibility Works
@@ -998,7 +998,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- SEO CONTENT: Signs You Found Your Soulmate ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
                 Signs You Found Your Soulmate
@@ -1035,7 +1035,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- SEO CONTENT: Soulmate vs Twin Flame ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
                 Soulmate vs Twin Flame
@@ -1075,7 +1075,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- SEO CONTENT: Can A Soulmate Calculator Predict Love ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">
                 Can A Soulmate Calculator Predict Love?
@@ -1106,7 +1106,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- FAQ ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/8 via-pink-500/5 to-fuchsia-500/5">
               <div className="text-center mb-10">
                 <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
@@ -1171,7 +1171,7 @@ export default function SoulmateCalculatorPage() {
 
         {/* ---------- RELATED TOOLS ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-8 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
@@ -1187,7 +1187,7 @@ export default function SoulmateCalculatorPage() {
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">
+                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-6xl mx-auto mb-8 font-medium">
                   Discover more romantic tools to explore your relationships, check zodiac compatibility, and celebrate your unique love story.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-4">

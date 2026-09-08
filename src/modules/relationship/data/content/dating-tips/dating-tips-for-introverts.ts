@@ -56,7 +56,7 @@ const article: Article = {
   difficulty: "Beginner",
   readingLevel: "Basic",
   lastReviewed: "2026-07-03",
-  reviewedBy: "LoveVerse Clinical Review Board",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "introvert dating advice",
     "dating someone introverted",
@@ -629,56 +629,56 @@ const article: Article = {
         title: "Authenticity is your competitive advantage",
         content:
           "In a dating world full of performance, being genuinely yourself stands out enormously. Don't try to be the life of the party — be the person who actually listens and remembers details. That's rare and deeply appreciated.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-quality-over-quantity",
         title: "One good date beats ten forced ones",
         content:
           "Introverts don't benefit from 'practicing' on dozens of mediocre dates. Be selective, go on fewer dates, but make them count. Quality connection is what matters, not dating volume.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-own-your-introversion",
         title: "Own your introversion on dates",
         content:
           "Saying 'I'm an introvert' early filters for compatibility. The right person will say 'Me too' or 'That's cool.' The wrong person will reveal their incompatibility immediately — saving you time.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-social-budget",
         title: "Think of your social energy as a budget, not a battery",
         content:
           "Batteries are passive — they drain and recharge. Budgets require active management. Decide in advance how much social energy you have each week and allocate it intentionally. Dates, parties, work events, and friend catch-ups all draw from the same account. Plan accordingly.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-rejection-information",
         title: "Rejection is information, not a verdict",
         content:
           "When someone doesn't choose you, it tells you something about their preferences, not your worth. Treat rejection like a compatibility data point: 'This person needs X. I offer Y. We don't align.' No judgment, just data.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-momentum-over-perfection",
         title: "Small consistent actions beat waiting for perfect confidence",
         content:
           "Confidence is built through action, not through waiting until you feel ready. Send one message. Go on one short date. Set one boundary. The momentum from small wins creates more confidence than any amount of preparation or self-talk.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-comfortable-silence",
         title: "Comfortable silence is a green flag, not a failure",
         content:
           "When you can sit with someone in silence without feeling anxious, that is a signal of genuine connection. Do not rush to fill every pause. Let the silence breathe. It often leads to deeper conversation naturally.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -805,13 +805,13 @@ const article: Article = {
       {
         id: "quote-pace",
         text: "The right person will not need you to perform. They will want you to be present. And presence is exactly what introverts, at their best, offer the world.",
-        author: "Marcus Bennett",
+        author: "LoveVerse Editorial Team",
         source: "LoveVerse Dating Guide",
       },
       {
         id: "quote-depth",
         text: "Depth is not a barrier to connection. It is the foundation of it. Introverts do not need to learn how to be shallow. They need to find people who are ready to go deep.",
-        author: "Marcus Bennett",
+        author: "LoveVerse Editorial Team",
         source: "LoveVerse Dating Guide",
       },
     ],

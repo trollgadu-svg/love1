@@ -500,80 +500,80 @@ const article: Article = {
         title: "Love is made in the small moments, not the grand gestures",
         content:
           "The day-to-day choices — listening, appreciating, choosing kindness — are what build a lifetime of love. Grand gestures are nice, but they do not sustain a marriage. The small things do: a hand on the shoulder, a genuine thank you, a moment of patience when you are tired. These are the building blocks of lasting love.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-never-stop-dating",
         title: "Never stop dating your partner",
         content:
           "The day you stop dating is the day the relationship starts dying. Keep doing the things you did in the beginning: the flirting, the surprise texts, the thoughtful gestures, the effort to look good for each other. It does not take as much effort as you think — but it takes consistent intention.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-protect-your-time",
         title: "Protect your relationship time fiercely",
         content:
           "The world will constantly demand your attention — work, children, family, obligations. You have to actively protect your relationship time or it will disappear. Schedule it, prioritise it, and defend it against all but the most genuine emergencies. Your relationship is not less important than your other commitments — it is the foundation that makes everything else possible.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-stay-separate",
         title: "Maintain your separate identity",
         content:
           "The healthiest long-term couples are not the ones who do everything together. They are the ones who maintain their own identities, interests, and friendships while also building a shared life. Having separate sources of fulfilment makes you more interesting to each other and prevents the relationship from becoming suffocating.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-consistency-over-grandeur",
         title: "Consistency matters more than grandeur",
         content:
           "A single grand gesture is forgotten. A thousand small, consistent acts of love are remembered forever. The couples who stay in love are not the ones who plan the most elaborate surprises — they are the ones who show up consistently, day after day, with kindness, attention, and care. Consistency builds trust. Trust builds love. Love lasts.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-curiosity-is-key",
         title: "Stay curious about your partner",
         content:
           "The moment you think you know everything about your partner is the moment you start losing them. People change, grow, and evolve. Stay curious. Ask questions. Listen to discover. Your partner is not the same person they were a year ago, and neither are you. Keep learning each other.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-repair-early",
         title: "Repair early, repair often",
         content:
           "The most important skill in any relationship is not how to avoid conflict but how to repair after it. Do not let small hurts accumulate into large resentments. Apologize quickly. Forgive generously. Reconnect intentionally. The couples who master repair stay connected through any challenge.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-gratitude-daily",
         title: "Practice gratitude as a daily discipline",
         content:
           "Gratitude is the most powerful free tool in your relationship toolkit. It costs nothing, takes seconds, and transforms how you see your partner. Make it a daily practice to notice and express appreciation. Over time, this practice rewires your brain to scan for positives rather than negatives.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-shared-growth",
         title: "Grow together or grow apart",
         content:
           "There is no neutral in relationships. You are either growing together or growing apart. Shared experiences, shared goals, and shared learning keep you connected. When you stop growing together, you start drifting apart. The choice is yours, and you make it every day.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-choose-daily",
         title: "Love is a daily choice",
         content:
           "The feeling of love comes and goes. What lasts is the choice to love — to show up, to be kind, to forgive, to prioritize the relationship. In the moments when you do not feel in love, your choices matter most. Choose your partner. Choose your relationship. Choose to act with love even when you do not feel it. The feeling often follows the choice.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

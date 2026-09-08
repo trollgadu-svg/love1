@@ -12,17 +12,15 @@ import {
 import type { DemoStepDef } from "../hooks/useSurpriseExperience";
 
 interface DemoShellProps {
-  scene: React.ReactNode;
-  sceneKey: string;
   index: number;
   total: number;
   progress: number;
   playing: boolean;
   finished: boolean;
-  onTogglePlaying: () => void;
-  onNext: () => void;
-  onBack: () => void;
-  onReplay: () => void;
+  togglePlaying: () => void;
+  next: () => void;
+  back: () => void;
+  replay: () => void;
   onStepSelect: (index: number) => void;
   accent?: string;
   label: string;
@@ -83,24 +81,24 @@ function ControlButton({ onClick, label, disabled, children }: ControlButtonProp
 export function DemoControls(props: DemoShellProps) {
   const reduce = useReducedMotion();
   const accent = props.accent ?? "#c9a84c";
-  const { onNext, onBack, onTogglePlaying } = props;
+  const { next, back, togglePlaying } = props;
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "ArrowRight") {
         e.preventDefault();
-        onNext();
+        next();
       } else if (e.key === "ArrowLeft") {
         e.preventDefault();
-        onBack();
+        back();
       } else if (e.key === " " || e.key === "k") {
         e.preventDefault();
-        onTogglePlaying();
+        togglePlaying();
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [onNext, onBack, onTogglePlaying]);
+  }, [next, back, togglePlaying]);
 
   return (
     <div
@@ -110,7 +108,7 @@ export function DemoControls(props: DemoShellProps) {
       <div className="mx-auto flex max-w-md items-center gap-2 sm:gap-3">
         <button
           type="button"
-          onClick={props.onTogglePlaying}
+          onClick={props.togglePlaying}
           aria-label={props.playing && !props.finished ? "Pause demo" : "Play demo"}
           title={props.playing && !props.finished ? "Pause" : "Play"}
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-[#17120a] shadow-[0_6px_20px_rgba(201,168,76,0.25)] transition-transform hover:scale-105"
@@ -124,7 +122,7 @@ export function DemoControls(props: DemoShellProps) {
         </button>
 
         <ControlButton
-          onClick={props.onBack}
+          onClick={props.back}
           label="Previous step"
           disabled={props.index === 0}
         >
@@ -171,11 +169,11 @@ export function DemoControls(props: DemoShellProps) {
           </div>
         </div>
 
-        <ControlButton onClick={props.onNext} label="Next step" disabled={props.finished}>
+        <ControlButton onClick={props.next} label="Next step" disabled={props.finished}>
           <ChevronRight className="h-4 w-4" />
         </ControlButton>
 
-        <ControlButton onClick={props.onReplay} label="Replay demo">
+        <ControlButton onClick={props.replay} label="Replay demo">
           <RotateCcw className="h-4 w-4" />
         </ControlButton>
       </div>

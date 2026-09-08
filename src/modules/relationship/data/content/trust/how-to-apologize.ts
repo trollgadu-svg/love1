@@ -123,40 +123,40 @@ const article: Article = {
         title: "Drop the word 'but' from your apology",
         content:
           "'I am sorry, but...' is the fastest way to invalidate everything you said before the word 'but.' The word 'but' tells your partner that you are about to justify, deflect, or blame them. If you need to explain context, do it in a separate sentence after the apology is fully received. Never attach a 'but' to an apology.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "ap-tip-2",
         title: "The apology is not about you",
         content:
           "If you find yourself feeling defensive, explaining why you did what you did, or trying to make your partner feel sorry for you during your apology, you have lost the plot. The apology is about their pain, your responsibility, and what you will do differently. Keep the focus entirely on them. Your feelings can be processed separately.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "ap-tip-3",
         title: "Actions speak louder than apologies",
         content:
           "The most powerful apology is changed behavior over time. You can say 'I am sorry' a hundred times, but if you keep doing the same thing, your apologies mean nothing. Each time you repeat the behavior after apologizing, you erode trust further. Let your consistent changed behavior be the apology that speaks loudest.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "ap-tip-4",
         title: "Do not demand forgiveness by a certain deadline",
         content:
           "Asking 'Are you over it yet?' or 'How long do I have to keep apologizing?' communicates that your comfort matters more than their healing. Give them the time they need. Every time you pressure them to forgive, you reset the clock. Patience is the price of repair.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "ap-tip-5",
         title: "A 'repair attempt' is worth a thousand apologies",
         content:
           "In relationship science, a 'repair attempt' is any action that de-escalates tension and reconnects you. A genuine apology is the most powerful form of repair attempt. But so is a gentle touch, a kind word, or a moment of humor. Learn to recognize your partner's repair attempts and respond to them. Sometimes the best apology is showing up differently in the next moment.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

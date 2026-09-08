@@ -18,7 +18,7 @@ export default function DateIdeaStoryIntro({ idea }: Props) {
       <div className="absolute top-0 right-0 w-96 h-96 bg-amber-400/10 rounded-full blur-[150px]" />
       <div className="absolute bottom-0 left-0 w-80 h-80 bg-rose-400/10 rounded-full blur-[120px]" />
 
-      <div className="max-w-7xl mx-auto px-5 md:px-6 lg:px-10">
+      <div className="max-w-6xl mx-auto px-5 md:px-6 lg:px-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Text */}
           <div className="order-2 md:order-1">

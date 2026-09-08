@@ -394,7 +394,7 @@ export default function SoulmateInitialPredictorPage() {
 
         {/* ========== HERO SECTION ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pt-16 pb-10">
-          <div className="max-w-7xl mx-auto w-full">
+          <div className="max-w-6xl mx-auto w-full">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-16 items-center">
               {/* LEFT */}
               <div className="text-center lg:text-left">
@@ -484,7 +484,7 @@ export default function SoulmateInitialPredictorPage() {
 
         {/* ========== INPUTS SECTION ========== */}
         <section id="inputs-section" className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20 scroll-mt-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-5 sm:p-10 md:p-14">
               <div className="text-center mb-6 sm:mb-10">
                 <CosmicBadge>Destiny Input Experience</CosmicBadge>
@@ -602,7 +602,7 @@ export default function SoulmateInitialPredictorPage() {
         {/* ========== LOADING SECTION ========== */}
         {step === "loading" && (
           <section className="relative px-4 sm:px-6 lg:px-10 pb-20">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <GlassCard className="p-8 sm:p-16 text-center">
                 {/* Animated cosmic circle */}
                 <div className="relative w-28 h-28 sm:w-40 sm:h-40 mx-auto mb-6 sm:mb-8">
@@ -648,7 +648,7 @@ export default function SoulmateInitialPredictorPage() {
         {/* ========== RESULT SECTION ========== */}
         {step === "result" && predictedInitial && (
           <section ref={resultRef} className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20 scroll-mt-20">
-            <div className="max-w-7xl mx-auto space-y-6 sm:space-y-8">
+            <div className="max-w-6xl mx-auto space-y-6 sm:space-y-8">
               {/* MAIN RESULT CARD */}
               <GlassCard className="p-6 sm:p-12 md:p-16 text-center">
                 <CosmicBadge>Your Destiny Revealed</CosmicBadge>
@@ -713,7 +713,7 @@ export default function SoulmateInitialPredictorPage() {
                     </h3>
                   </div>
 
-                  <div className="max-w-7xl mx-auto">
+                  <div className="max-w-6xl mx-auto">
                     <p className="text-white/70 text-sm sm:text-base leading-relaxed text-center mb-4 sm:mb-6">
                       {personalityData.personality}
                     </p>
@@ -883,7 +883,7 @@ export default function SoulmateInitialPredictorPage() {
 
         {/* ========== SEO CONTENT SECTION 1 ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 md:p-16">
               <h2 className="text-xl sm:text-3xl md:text-4xl font-black tracking-tight mb-4 sm:mb-6">
                 <span className="bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
@@ -927,7 +927,7 @@ export default function SoulmateInitialPredictorPage() {
 
         {/* ========== SEO CONTENT SECTION 2 ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 md:p-16">
               <h2 className="text-xl sm:text-3xl md:text-4xl font-black tracking-tight mb-4 sm:mb-6">
                 <span className="bg-gradient-to-r from-[#D4AF37] via-[#FF4D8D] to-[#A855F7] bg-clip-text text-transparent">
@@ -961,7 +961,7 @@ export default function SoulmateInitialPredictorPage() {
 
         {/* ========== FAQ SECTION ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 md:p-16">
               <SectionTitle>Frequently Asked Questions</SectionTitle>
 
@@ -1006,7 +1006,7 @@ export default function SoulmateInitialPredictorPage() {
 
         {/* ========== RELATED TOOLS ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12">
               <SectionTitle>Related Love Tools</SectionTitle>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 sm:gap-4">
@@ -1038,7 +1038,7 @@ export default function SoulmateInitialPredictorPage() {
 
         {/* ========== CTA ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl md:rounded-[48px] p-8 sm:p-16 md:p-20 text-center" style={{ background: "linear-gradient(135deg, rgba(212,175,55,0.1), rgba(168,85,247,0.08), rgba(212,175,55,0.05))", border: "1px solid rgba(212,175,55,0.1)" }}>
               <div className="absolute -top-20 -right-20 w-40 sm:w-80 h-40 sm:h-80 rounded-full" style={{ background: "rgba(212,175,55,0.05)", filter: "blur(120px)" }} />
               <div className="absolute -bottom-20 -left-20 w-40 sm:w-80 h-40 sm:h-80 rounded-full" style={{ background: "rgba(168,85,247,0.05)", filter: "blur(120px)" }} />

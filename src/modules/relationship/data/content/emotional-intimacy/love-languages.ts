@@ -224,40 +224,40 @@ const article: Article = {
         title: "Watch what your partner requests most often",
         content:
           "The most reliable way to identify your partner's love language is not to ask them directly — it is to observe what they most frequently request, complain about, or do for you. If they constantly ask you to spend time with them, Quality Time is likely their language. If they often complain that you do not help enough, Acts of Service may be key. Our requests and complaints reveal what matters most to us.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-effort",
         title: "Speaking your partner's language is a choice, not a talent",
         content:
           "Speaking a love language that does not come naturally to you may feel awkward at first. That is normal and okay. The effort itself communicates love — your partner will see that you are trying to love them in their language, and that effort means as much as the gesture itself. Do not let discomfort stop you from trying.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-multilingual",
         title: "Become multilingual in love",
         content:
           "The most loving partners are not the ones who speak only one language perfectly — they are the ones who make an effort to speak all five languages. While prioritising your partner's primary language is essential, expressing love in multiple ways creates a rich, varied, and deeply satisfying relationship. Variety keeps love fresh.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-changes",
         title: "Love languages can change — pay attention",
         content:
           "Your partner's love language may change over time. A new parent who previously valued Quality Time may now feel most loved through Acts of Service. A partner going through a difficult time may need more Physical Touch for comfort. Stay curious and keep checking in. Do not assume that what worked five years ago still works today.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-eeat",
         title: "Love languages are one piece of a healthy relationship",
         content:
           "While love languages are a powerful tool for connection, relationship satisfaction also depends on trust, emotional safety, healthy communication, shared values, conflict repair, and mutual respect. Use love languages as a starting point, but continue building the other foundations of a strong relationship alongside them.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

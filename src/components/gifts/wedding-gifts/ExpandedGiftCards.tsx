@@ -13,11 +13,11 @@ interface Props {
 export function ExpandedGiftCards({ gifts, title, subtitle, badge, id }: Props) {
   return (
     <section id={id} className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="mb-12">
           {badge && <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">{badge}</p>}
           <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">{title}</h2>
-          <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">{subtitle}</p>
+          <p className="mt-4 max-w-6xl text-stone-600 text-lg leading-relaxed">{subtitle}</p>
         </div>
 
         <div className="grid gap-6 lg:grid-cols-2">

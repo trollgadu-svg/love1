@@ -63,7 +63,7 @@ export default function ClientInteractive(props: any) {
         </div>
       </section>
 
-      <div className="max-w-7xl mx-auto px-6 -mt-20 relative z-20">
+      <div className="max-w-6xl mx-auto px-6 -mt-20 relative z-20">
         <div className="flex justify-center">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 w-full max-w-4xl text-white">
             <div className="text-center rounded-[20px] p-4 backdrop-blur-xl bg-white/10 border border-white/10">
@@ -86,7 +86,7 @@ export default function ClientInteractive(props: any) {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 -mt-20">
+      <div className="max-w-6xl mx-auto px-6 -mt-20">
         {/* Editor's Choice - premium horizontal cards */}
         <section className="mb-8">
           <h2 className="text-2xl font-semibold mb-4">Editor's Choice 2026</h2>

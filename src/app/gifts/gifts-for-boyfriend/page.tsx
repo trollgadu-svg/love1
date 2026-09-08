@@ -15,7 +15,7 @@ const tw = {
   title: 'text-4xl md:text-5xl font-bold tracking-[-0.03em]',
   card: 'rounded-[32px] bg-white p-8 shadow-xl border border-[#111111]/5',
   badge: 'inline-flex rounded-full bg-[#C9A96E]/20 px-4 py-2 text-sm font-semibold text-[#C9A96E]',
-  inner: 'max-w-7xl mx-auto',
+  inner: 'max-w-6xl mx-auto',
   grid3: 'grid grid-cols-1 md:grid-cols-3 gap-6',
   grid4: 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6',
   flexCenter: 'flex items-center justify-center',
@@ -206,13 +206,13 @@ export default function GiftsForBoyfriendPage() {
           <div className="absolute inset-0 bg-black/65" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/30" />
         </div>
-        <div className="relative max-w-7xl mx-auto text-center">
+        <div className="relative max-w-6xl mx-auto text-center">
           <span className="inline-flex text-sm uppercase tracking-[0.45em] text-[#C9A96E]">LOVEVERSE EDITORIAL</span>
           <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.05] tracking-[-0.02em] text-white">
             <span className="block">Best Gifts For</span>
             <span className="block mt-2 text-[#C9A96E]">Your Boyfriend</span>
           </h1>
-          <p className="mt-5 max-w-7xl mx-auto text-base sm:text-lg text-white/80 leading-relaxed">A luxe gift guide crafted for romantic moments, premium experiences, and thoughtful keepsakes that feel cinematic from start to finish.</p>
+          <p className="mt-5 max-w-6xl mx-auto text-base sm:text-lg text-white/80 leading-relaxed">A luxe gift guide crafted for romantic moments, premium experiences, and thoughtful keepsakes that feel cinematic from start to finish.</p>
           <div className="mt-4 flex items-center justify-center gap-2 text-xs text-white/60">
             <span>Reviewed by <strong className="text-white/80">LoveVerse Editorial Team</strong></span>
             <span className="w-1 h-1 rounded-full bg-white/30" />
@@ -232,7 +232,7 @@ export default function GiftsForBoyfriendPage() {
       </section>
 
       {/* ===== STATS BAR ===== */}
-      <div className="max-w-7xl mx-auto px-6 -mt-16 relative z-20">
+      <div className="max-w-6xl mx-auto px-6 -mt-16 relative z-20">
         <div className={tw.flexCenter}>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 w-full max-w-4xl">
             {[{ val: '98', label: 'LoveVerse Gift Score™' }, { val: '101+', label: 'Curated Gift Ideas' }, { val: '25', label: 'Expert Categories' }, { val: '100%', label: 'Love Guaranteed' }].map(s => (
@@ -601,7 +601,7 @@ export default function GiftsForBoyfriendPage() {
 
       {/* ===== QUOTE BLOCK ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <p className="text-4xl sm:text-6xl font-extrabold text-white leading-tight">
             &ldquo;The best gifts are the ones that feel like they were made just for him.&rdquo;
           </p>
@@ -632,7 +632,7 @@ export default function GiftsForBoyfriendPage() {
       {/* ===== LUXURY GIFTS ===== */}
       <section id="luxury-gifts" className="relative py-20 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(201,169,110,0.12),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(255,255,255,0.06),transparent_30%)]" />
-        <div className="relative max-w-7xl mx-auto">
+        <div className="relative max-w-6xl mx-auto">
           <p className="text-sm uppercase tracking-[0.35em] text-[#C9A96E]/90 mb-4">LOVEVERSE CURATION</p>
           <h2 className={`${tw.title} mb-4`}>Luxury Gifts For Boyfriend</h2>
           <p className="mt-4 text-lg text-white/60 mb-10">Elevated gift ideas for the most memorable moments.</p>
@@ -912,12 +912,12 @@ export default function GiftsForBoyfriendPage() {
 
       {/* ===== CTA ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Ready To Make His Gift Unforgettable?</h2>
           <p className="text-lg text-white/60 mb-8 max-w-3xl mx-auto">Choose a thoughtful gift that feels personal, premium, and made just for him.</p>
           <Link href="/gifts" className="inline-block rounded-full px-10 py-5 bg-[#C9A96E] text-[#111111] font-bold shadow-2xl transition-transform duration-300 hover:scale-105">Explore All Gift Categories</Link>
         </div>
-        <div className="mt-16 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="mt-16 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
           {[{ t: 'Related Gift Guides', links: [['Anniversary Gifts', '/gifts/anniversary-gifts'], ['Personalized Gifts', '/gifts/personalized-romantic-gifts'], ['Luxury Gifts', '/gifts/luxury-romantic-gifts'], ["Valentine's Day", '/gifts/valentines-day-gifts']] },
             { t: 'Experiences & Ideas', links: [['Date Ideas', '/date-ideas'], ['Proposal Ideas', '/proposal-ideas'], ['Love Stories', '/love-stories'], ['Travel Guides', '/compare/goa-vs-maldives']] },
             { t: 'Gift By Budget', links: [['Under $10', '/gifts/under-500'], ['Under $25', '/gifts/under-2000'], ['Under $60', '/gifts/under-5000'], ['Experience Gifts', '/gifts/experience-gifts-for-couples']] },

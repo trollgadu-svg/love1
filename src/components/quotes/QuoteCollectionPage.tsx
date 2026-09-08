@@ -257,7 +257,7 @@ export function QuoteCollectionPage({
         {/* Subtle top accent line */}
         <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent" />
 
-        <div className="max-w-7xl mx-auto relative">
+        <div className="max-w-6xl mx-auto relative">
           {/* ===== HERO SECTION ===== */}
           <div className="flex flex-col items-center text-center pb-10 sm:pb-14 lg:pb-16 relative z-20">
             {/* Hero Image */}

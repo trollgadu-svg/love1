@@ -171,7 +171,7 @@ export default function DestinationOverview({
         <div
           className="
           mt-16
-          max-w-7xl
+          max-w-6xl
           mx-auto
           text-center
         "

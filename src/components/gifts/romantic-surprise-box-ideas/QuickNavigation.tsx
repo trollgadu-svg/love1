@@ -7,7 +7,7 @@ import { QUICK_NAV_LINKS } from '@/data/romantic-surprise-box-ideas/data';
 export const QuickNavigation = memo(function QuickNavigation() {
   return (
     <section className="bg-white py-10 px-4 sm:px-6 lg:px-8" aria-label="Quick Navigation">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <nav
           className="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm"
           aria-label="Quick page navigation"

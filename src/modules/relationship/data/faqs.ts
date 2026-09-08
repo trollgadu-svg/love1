@@ -24,19 +24,19 @@ export const hubFaqs: FAQ[] = [
     id: "hub-faq-3",
     question: "How can LoveVerse help my relationship?",
     answer:
-      "LoveVerse offers expert-backed, fact-checked guides on every major relationship topic — red flags, green flags, communication, trust, dating, breakups, marriage, attachment styles, boundaries, and more. Every guide is written or reviewed by licensed therapists and relationship professionals, so you get actionable advice you can trust. We also offer free relationship quizzes and compatibility tools to deepen your self-awareness.",
+      "LoveVerse offers research-informed, editorially reviewed guides across relationship topics — red flags, green flags, communication, trust, dating, breakups, marriage, attachment styles, boundaries, and more. Content is written and reviewed by the LoveVerse Editorial Team for clarity and usefulness, and every article clearly states that it is informational rather than professional counseling. We also offer free relationship quizzes and compatibility tools to deepen your self-awareness. For personalized concerns, we encourage readers to consult a qualified professional.",
   },
   {
     id: "hub-faq-4",
     question: "What topics does the LoveVerse Relationship Advice Hub cover?",
     answer:
-      "Our hub covers 15 core relationship categories: Red Flags, Green Flags, Communication, Trust, Dating Tips, Breakups, Long Distance, Marriage, Emotional Intimacy, Self Love, Conflict Resolution, Attachment Styles, Boundaries, Family Relationships, and First Relationships. Each category contains in-depth, therapist-reviewed guides designed to help you navigate real relationship challenges.",
+      "Our hub covers relationship categories including red flags, green flags, communication, trust, dating tips, breakups, long distance, marriage, emotional intimacy, self-love, conflict resolution, attachment styles, boundaries, family relationships, first relationships, problem solving, relationship health, and more. Each category contains in-depth, editorially reviewed guides designed to help you navigate real relationship challenges.",
   },
   {
     id: "hub-faq-5",
     question: "Why should I trust LoveVerse relationship advice?",
     answer:
-      "Every guide on LoveVerse is written or reviewed by qualified relationship professionals — including licensed marriage and family therapists, certified relationship coaches, and counselling psychologists. All content is fact-checked by the LoveVerse Relationship Editorial Team, regularly updated, and grounded in established therapeutic frameworks like Gottman Method, attachment theory, and evidence-based communication practices.",
+      "Every guide is researched using reliable published sources, reviewed by the LoveVerse Editorial Team, and updated regularly. Our content is grounded in established frameworks and research (for example, Gottman relationship research and attachment theory) where relevant, and we always describe advice as informational rather than professional counseling or therapy. We do not invent experts, and we encourage readers to verify time-sensitive details directly.",
   },
   {
     id: "hub-faq-6",
@@ -78,7 +78,7 @@ export const hubFaqs: FAQ[] = [
     id: "hub-faq-12",
     question: "How often is LoveVerse relationship advice updated?",
     answer:
-      "Our relationship guides are reviewed and updated regularly to reflect the latest research, therapist insights, and reader feedback. Each article shows its last updated date, so you can always see how current the information is. Major updates happen at least quarterly, with timely additions for new topics and emerging relationship science.",
+      "Our relationship guides are reviewed and updated regularly to reflect the latest published research and reader feedback. Each article shows its last updated date, so you can always see how current the information is. Major updates happen at least quarterly, with timely additions for new topics and emerging relationship research.",
   },
 ];
 

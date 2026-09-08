@@ -1,6 +1,6 @@
 ﻿export default function RomanticCTA() {
   return (
-    <section className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-24">
+    <section className="max-w-6xl mx-auto px-4 md:px-6 py-12 md:py-24">
       <div className="relative overflow-hidden rounded-2xl md:rounded-[48px] bg-gradient-to-br from-[#1a1a2e] via-[#16213e] to-[#0f0f1a] border border-white/5 shadow-[0_40px_120px_-20px_rgba(0,0,0,0.5)]">
         {/* Ambient glow */}
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-amber-500/5 rounded-full blur-[120px]" />
@@ -64,7 +64,7 @@
                     <div key={i} className="w-4 h-4 md:w-7 md:h-7 rounded-full border-2 border-[#1a1a2e] bg-gradient-to-br from-amber-400 to-rose-400" />
                   ))}
                 </div>
-                <span className="text-[7px] md:text-xs text-white/30 tracking-wider">Join 1M+ couples</span>
+                <span className="text-[7px] md:text-xs text-white/30 tracking-wider">Made for couples</span>
               </div>
 
               <h3 className="text-lg md:text-3xl font-black tracking-tight">

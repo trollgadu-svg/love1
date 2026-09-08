@@ -28,7 +28,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/good-morning-messages",
     tag: "Morning Romance",
     accent: "from-orange-400 to-pink-500",
-    count: 850,
+    count: 150,
   },
   {
     title: "Good Night Messages",
@@ -36,7 +36,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/good-night-messages",
     tag: "Night Love",
     accent: "from-indigo-500 to-purple-600",
-    count: 720,
+    count: 150,
   },
   {
     title: "Thinking of You Messages",
@@ -44,7 +44,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/thinking-of-you-messages",
     tag: "Sweet Thoughts",
     accent: "from-rose-400 to-pink-500",
-    count: 540,
+    count: 150,
   },
   {
     title: "Miss You Messages",
@@ -52,7 +52,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/miss-you-messages",
     tag: "Missing You",
     accent: "from-violet-500 to-purple-600",
-    count: 680,
+    count: 150,
   },
 
   // Romantic Messages
@@ -62,7 +62,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/love-messages",
     tag: "Love Notes",
     accent: "from-pink-500 to-rose-600",
-    count: 1200,
+    count: 150,
   },
   {
     title: "Romantic Messages",
@@ -70,7 +70,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/romantic-messages",
     tag: "Romance",
     accent: "from-red-400 to-pink-500",
-    count: 950,
+    count: 150,
   },
   {
     title: "Deep Love Messages",
@@ -78,7 +78,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/deep-love-messages",
     tag: "Deep Love",
     accent: "from-indigo-500 to-purple-600",
-    count: 900,
+    count: 150,
   },
   {
     title: "Soulmate Messages",
@@ -86,7 +86,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/soulmate-messages",
     tag: "Soulmates",
     accent: "from-rose-500 to-pink-600",
-    count: 500,
+    count: 150,
   },
   {
     title: "I Love You Messages",
@@ -94,7 +94,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/i-love-you-messages",
     tag: "Love Expression",
     accent: "from-red-400 to-pink-500",
-    count: 780,
+    count: 150,
   },
   {
     title: "Emotional Love Messages",
@@ -102,7 +102,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/emotional-love-messages",
     tag: "Emotional",
     accent: "from-violet-500 to-purple-600",
-    count: 650,
+    count: 150,
   },
 
   // Special Occasions
@@ -112,7 +112,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/birthday-messages-for-boyfriend",
     tag: "Boyfriend Love",
     accent: "from-blue-500 to-indigo-500",
-    count: 420,
+    count: 150,
   },
   {
     title: "Birthday Messages for Girlfriend",
@@ -120,7 +120,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/birthday-messages-for-girlfriend",
     tag: "Girlfriend Love",
     accent: "from-pink-400 to-rose-500",
-    count: 450,
+    count: 149,
   },
   {
     title: "Birthday Messages for Husband",
@@ -128,7 +128,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/birthday-messages-for-husband",
     tag: "Husband Love",
     accent: "from-indigo-500 to-blue-600",
-    count: 380,
+    count: 150,
   },
   {
     title: "Birthday Messages for Wife",
@@ -136,7 +136,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/birthday-messages-for-wife",
     tag: "Wife Love",
     accent: "from-rose-400 to-pink-600",
-    count: 400,
+    count: 150,
   },
   {
     title: "Anniversary Messages",
@@ -144,7 +144,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/anniversary-messages",
     tag: "Anniversary",
     accent: "from-rose-400 to-red-500",
-    count: 620,
+    count: 150,
   },
   {
     title: "Wedding Anniversary Messages",
@@ -152,7 +152,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/wedding-anniversary-messages",
     tag: "Wedding Love",
     accent: "from-pink-400 to-rose-500",
-    count: 550,
+    count: 149,
   },
   {
     title: "Valentine Messages",
@@ -160,7 +160,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/valentine-messages",
     tag: "Valentine",
     accent: "from-red-400 to-pink-500",
-    count: 480,
+    count: 150,
   },
   {
     title: "Proposal Messages",
@@ -168,7 +168,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/proposal-messages",
     tag: "Proposal",
     accent: "from-pink-500 to-rose-600",
-    count: 320,
+    count: 150,
   },
   {
     title: "Engagement Messages",
@@ -176,7 +176,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/engagement-messages",
     tag: "Engagement",
     accent: "from-rose-400 to-red-500",
-    count: 280,
+    count: 150,
   },
   {
     title: "Wedding Wishes",
@@ -184,7 +184,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/wedding-wishes",
     tag: "Wedding",
     accent: "from-rose-500 to-pink-600",
-    count: 360,
+    count: 150,
   },
   {
     title: "Marriage Wishes",
@@ -192,7 +192,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/marriage-wishes",
     tag: "Marriage",
     accent: "from-amber-400 to-rose-500",
-    count: 290,
+    count: 150,
   },
 
   // Relationship Support
@@ -202,7 +202,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/sorry-messages",
     tag: "Apology",
     accent: "from-blue-400 to-indigo-500",
-    count: 450,
+    count: 150,
   },
   {
     title: "Apology Messages",
@@ -210,7 +210,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/apology-messages",
     tag: "Forgiveness",
     accent: "from-sky-400 to-blue-500",
-    count: 420,
+    count: 150,
   },
   {
     title: "Thank You Love Messages",
@@ -218,7 +218,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/thank-you-love-messages",
     tag: "Gratitude",
     accent: "from-amber-400 to-orange-500",
-    count: 380,
+    count: 150,
   },
   {
     title: "Appreciation Messages",
@@ -226,7 +226,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/appreciation-messages",
     tag: "Appreciation",
     accent: "from-yellow-400 to-amber-500",
-    count: 350,
+    count: 150,
   },
   {
     title: "Good Luck Messages",
@@ -234,7 +234,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/good-luck-messages",
     tag: "Encouragement",
     accent: "from-green-400 to-emerald-500",
-    count: 280,
+    count: 150,
   },
   {
     title: "Get Well Soon Love Messages",
@@ -242,7 +242,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/get-well-soon-love-messages",
     tag: "Care & Love",
     accent: "from-teal-400 to-cyan-500",
-    count: 240,
+    count: 150,
   },
   {
     title: "Congratulations Messages",
@@ -250,7 +250,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/congratulations-messages",
     tag: "Celebration",
     accent: "from-yellow-400 to-orange-500",
-    count: 310,
+    count: 150,
   },
   {
     title: "Breakup Messages",
@@ -258,7 +258,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/breakup-messages",
     tag: "Heartbreak",
     accent: "from-gray-500 to-slate-600",
-    count: 380,
+    count: 150,
   },
 
   // For Him & For Her
@@ -268,7 +268,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/morning-texts-for-her",
     tag: "For Her",
     accent: "from-pink-400 to-rose-500",
-    count: 520,
+    count: 149,
   },
   {
     title: "Morning Texts for Him",
@@ -276,7 +276,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/morning-texts-for-him",
     tag: "For Him",
     accent: "from-blue-400 to-indigo-500",
-    count: 480,
+    count: 150,
   },
   {
     title: "Night Texts for Her",
@@ -284,7 +284,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/night-texts-for-her",
     tag: "Night For Her",
     accent: "from-indigo-400 to-purple-500",
-    count: 450,
+    count: 150,
   },
   {
     title: "Night Texts for Him",
@@ -292,7 +292,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/night-texts-for-him",
     tag: "Night For Him",
     accent: "from-blue-400 to-indigo-500",
-    count: 420,
+    count: 150,
   },
   {
     title: "Paragraphs for Boyfriend",
@@ -300,7 +300,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/paragraphs-for-boyfriend",
     tag: "For Boyfriend",
     accent: "from-blue-500 to-indigo-600",
-    count: 380,
+    count: 92,
   },
   {
     title: "Paragraphs for Girlfriend",
@@ -308,7 +308,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/paragraphs-for-girlfriend",
     tag: "For Girlfriend",
     accent: "from-pink-400 to-rose-500",
-    count: 400,
+    count: 75,
   },
   {
     title: "Paragraphs for Husband",
@@ -316,7 +316,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/paragraphs-for-husband",
     tag: "For Husband",
     accent: "from-indigo-500 to-blue-600",
-    count: 360,
+    count: 84,
   },
   {
     title: "Paragraphs for Wife",
@@ -324,7 +324,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/paragraphs-for-wife",
     tag: "For Wife",
     accent: "from-rose-400 to-pink-600",
-    count: 370,
+    count: 80,
   },
 
   // Seasonal & Special
@@ -334,7 +334,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/christmas-love-messages",
     tag: "Christmas Love",
     accent: "from-red-500 to-green-600",
-    count: 320,
+    count: 150,
   },
   {
     title: "New Year Love Messages",
@@ -342,7 +342,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/new-year-love-messages",
     tag: "New Year",
     accent: "from-purple-400 to-indigo-500",
-    count: 280,
+    count: 150,
   },
   {
     title: "Flirty Text Messages",
@@ -350,7 +350,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/flirty-text-messages",
     tag: "Flirty",
     accent: "from-pink-400 to-rose-500",
-    count: 520,
+    count: 150,
   },
   {
     title: "Cute Text Messages",
@@ -358,7 +358,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/cute-text-messages",
     tag: "Cute Love",
     accent: "from-pink-300 to-rose-400",
-    count: 480,
+    count: 150,
   },
   {
     title: "Long Distance Messages",
@@ -366,7 +366,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/long-distance-messages",
     tag: "Distance Love",
     accent: "from-violet-500 to-indigo-600",
-    count: 620,
+    count: 150,
   },
   {
     title: "Relationship Messages",
@@ -374,7 +374,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/relationship-messages",
     tag: "Relationship",
     accent: "from-blue-500 to-indigo-600",
-    count: 580,
+    count: 150,
   },
 ];
 
@@ -681,7 +681,7 @@ export default function MessagesPage() {
                           </p>
                         </div>
                         <div className="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/20 backdrop-blur-xl border border-white/20 text-white text-[10px] font-black tracking-[0.15em] uppercase">
-                          Editor's Pick
+                          Editor&apos;s Pick
                         </div>
                       </div>
                       
@@ -831,15 +831,15 @@ export default function MessagesPage() {
             <SectionDivider />
 
             {/* CONTINUE JOURNEY - FULLY RESPONSIVE */}
-            <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
-              <div className="max-w-7xl mx-auto text-center mb-10 sm:mb-14">
+            <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
+              <div className="max-w-6xl mx-auto text-center mb-10 sm:mb-14">
                 <p className="text-[10px] sm:text-[11px] sm:text-[12px] uppercase tracking-[0.35em] text-pink-400 font-black mb-3 sm:mb-4">
                   ♡ Continue Your Journey
                 </p>
                 <h2 className="text-3xl sm:text-4xl sm:text-5xl lg:text-6xl font-black text-[#09122C] leading-tight mb-4 sm:mb-6">
                   Continue Your Love Story
                 </h2>
-                <p className="text-sm sm:text-base sm:text-lg leading-[1.8] text-[#5b6275] max-w-7xl mx-auto px-2 sm:px-0">
+                <p className="text-sm sm:text-base sm:text-lg leading-[1.8] text-[#5b6275] max-w-6xl mx-auto px-2 sm:px-0">
                   Discover proposal ideas, unforgettable love stories, luxury destinations and relationship inspiration curated for every chapter of your love story.
                 </p>
               </div>
@@ -898,7 +898,7 @@ export default function MessagesPage() {
                       PROPOSAL DESTINATIONS
                     </span>
                     <h3 className="text-2xl sm:text-3xl sm:text-[36px] leading-[1.05] tracking-[-0.03em] font-black text-white">
-                      The world's most romantic
+                      The world&apos;s most romantic
                       <span className="block">places to ask the question.</span>
                     </h3>
                       <div className="inline-flex items-center gap-2 text-white font-bold group-hover:gap-3 transition-all mt-3 sm:mt-4">
@@ -912,7 +912,7 @@ export default function MessagesPage() {
             <SectionDivider />
 
             {/* BOTTOM CINEMATIC CTA - FULLY RESPONSIVE */}
-            <div className="max-w-7xl mx-auto mt-16 sm:mt-24 sm:mt-28 sm:mt-32 mb-12 sm:mb-20">
+            <div className="max-w-6xl mx-auto mt-16 sm:mt-24 sm:mt-28 sm:mt-32 mb-12 sm:mb-20">
               <div className="relative overflow-hidden rounded-[32px] sm:rounded-[48px] bg-gradient-to-br from-[#09122C] to-[#1a2744] shadow-[0_30px_80px_rgba(9,18,44,0.3)]">
                 <div className="absolute top-0 right-0 w-[250px] h-[250px] sm:w-[500px] sm:h-[500px] bg-pink-500/10 blur-[100px] sm:blur-[120px] rounded-full" />
                 <div className="absolute bottom-0 left-0 w-[200px] h-[200px] sm:w-[400px] sm:h-[400px] bg-rose-500/10 blur-[80px] sm:blur-[100px] rounded-full" />
@@ -930,7 +930,7 @@ export default function MessagesPage() {
                       </span>
                     </h3>
                     
-                    <p className="text-white/70 text-[13px] sm:text-[14px] sm:text-[22px] leading-[1.8] sm:leading-[1.9] max-w-7xl font-medium mb-8 sm:mb-12 px-2 sm:px-0">
+                    <p className="text-white/70 text-[13px] sm:text-[14px] sm:text-[22px] leading-[1.8] sm:leading-[1.9] max-w-6xl font-medium mb-8 sm:mb-12 px-2 sm:px-0">
                       Explore emotional love messages, romantic texts, heartfelt notes
                       and unforgettable relationship messages crafted for every
                       beautiful moment in your love story.

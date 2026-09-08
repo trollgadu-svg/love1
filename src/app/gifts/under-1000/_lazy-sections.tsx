@@ -26,10 +26,10 @@ const faqData = [
 export function FAQSection() {
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <p className="text-xs uppercase tracking-[0.35em] text-emerald-600 mb-3 font-medium">Help & Guidance</p>
         <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
-        <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Everything you need to know about choosing thoughtful gifts under ₹1,000 ($12).</p>
+        <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Everything you need to know about choosing thoughtful gifts under ₹1,000 ($12).</p>
         <div className="space-y-5">
           {faqData.map((faq) => (
             <details key={faq.q} className="group rounded-2xl border border-emerald-200/80 bg-white/80 backdrop-blur-sm p-6 hover:border-emerald-400/80 transition-all shadow-sm">
@@ -52,9 +52,9 @@ export function FAQSection() {
 export function RelatedSection() {
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8 bg-emerald-50/30">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Related Gift Guides</h2>
-        <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Continue exploring our curated collection of romantic gift guides.</p>
+        <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Continue exploring our curated collection of romantic gift guides.</p>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {internalLinks.map((link) => (
             <Link key={link.title} href={link.href} className="group relative rounded-3xl overflow-hidden h-[320px] block shadow-sm hover:shadow-xl transition-all duration-500">

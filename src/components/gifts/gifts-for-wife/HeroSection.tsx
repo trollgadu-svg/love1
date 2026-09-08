@@ -6,7 +6,7 @@ import Link from 'next/link';
 export const HeroSection = memo(function HeroSection() {
   return (
     <section className="relative py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-rose-50 via-white to-pink-50">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <nav aria-label="Breadcrumb" className="inline-flex items-center gap-2 text-sm text-gray-600 mb-6">
           <Link href="/" className="hover:text-rose-700">Home</Link>
           <span>/</span>
@@ -27,7 +27,7 @@ export const HeroSection = memo(function HeroSection() {
           <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">18 Min Read</div>
           <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">100+ Gift Ideas</div>
           <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">Updated 2026</div>
-          <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">Expert Reviewed</div>
+          <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">editorially reviewed</div>
         </div>
         <div className="flex flex-wrap gap-2 sm:gap-3">
           <span className="inline-block bg-rose-100 text-rose-700 px-4 py-2 rounded-full text-sm font-semibold">

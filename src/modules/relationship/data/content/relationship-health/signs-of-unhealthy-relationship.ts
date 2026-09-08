@@ -134,32 +134,32 @@ const article: Article = {
         title: "Your body knows before your mind admits it",
         content:
           "Pay attention to your physical reactions when you are with them. Tight chest, stomach knots, shallow breathing, tension in your shoulders — your body is signalling danger even if your mind is making excuses. Our nervous system picks up threat cues before our conscious mind processes them. Learn to trust that signal.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-friend-test",
         title: "The friend test never lies",
         content:
           "Would you tell your best friend to stay in this relationship? If not, why are you staying? We often have much clearer insight into others' situations than our own. Use that clarity. Imagine your best friend described their relationship exactly as yours is. What would you tell them? Now tell yourself the same thing.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-leaving-is-strength",
         title: "Leaving is not weakness — it is courage",
         content:
           "Many people stay because they think leaving means they failed. In reality, leaving an unhealthy relationship is one of the most courageous things you can do. It means you value yourself enough to choose your wellbeing over familiarity. That is not weakness. That is profound strength.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-you-deserve-peace",
         title: "You deserve peace, not a project",
         content:
           "A relationship should not feel like a full-time job of fixing, managing, or surviving. You deserve a relationship that feels like rest, not work. If your relationship requires constant emotional labour just to feel okay, that is not a healthy relationship — it is an exhausting one.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

@@ -75,7 +75,7 @@ export default function WhyReadersLoveThis({
   const reasons = getReasons(category);
 
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-20">
+    <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-20">
       <div className="bg-gradient-to-br from-pink-50 to-rose-50 rounded-3xl p-8 sm:p-12 lg:p-16 border border-pink-100">
         <h2 className="text-3xl sm:text-4xl font-black text-[#09122C] mb-4">
           Why Readers Love This Story

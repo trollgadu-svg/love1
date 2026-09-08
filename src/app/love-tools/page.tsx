@@ -129,7 +129,7 @@ export default function LoveToolsPage() {
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-amber-500/5 rounded-full blur-[100px]" />
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-rose-500/5 rounded-full blur-[120px]" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-5 text-center">
+        <div className="relative z-10 max-w-6xl mx-auto px-5 text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-white/5 px-4 py-2 backdrop-blur-xl mb-6 md:mb-8">
             <Sparkles className="w-3 h-3 text-amber-400 md:w-4 md:h-4" />
             <span className="text-[10px] uppercase tracking-[0.4em] text-amber-300/80 md:text-xs font-medium">
@@ -147,7 +147,7 @@ export default function LoveToolsPage() {
             </span>
           </h1>
 
-          <p className="max-w-7xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
+          <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
             Free online relationship tests, compatibility assessments, love quizzes, and calculators designed to help you understand your relationship better and build a stronger connection.
           </p>
 
@@ -196,7 +196,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── QUICK NAV CATEGORY PILLS ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-12">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-12">
         <div className="flex flex-wrap justify-center gap-2 md:gap-3">
           {categories.map((cat) => (
             <Link
@@ -212,7 +212,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── POPULAR TOOLS ─────── */}
-      <section id="popular" className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section id="popular" className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="text-center mb-8 md:mb-14">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
@@ -268,7 +268,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── COMPATIBILITY TESTS ─────── */}
-      <section id="compatibility-tests" className="max-w-7xl mx-auto px-5 py-8 md:py-20">
+      <section id="compatibility-tests" className="max-w-6xl mx-auto px-5 py-8 md:py-20">
         <div className="text-left mb-6 md:mb-10">
           <div className="inline-flex items-center gap-2 rounded-full border border-violet-500/10 bg-violet-500/5 px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <HeartHandshake className="w-3 h-3 text-violet-400 md:w-4 md:h-4" />
@@ -324,7 +324,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── RELATIONSHIP HEALTH TESTS ─────── */}
-      <section id="relationship-health" className="max-w-7xl mx-auto px-5 py-8 md:py-20">
+      <section id="relationship-health" className="max-w-6xl mx-auto px-5 py-8 md:py-20">
         <div className="text-left mb-6 md:mb-10">
           <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/10 bg-emerald-500/5 px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <ShieldCheck className="w-3 h-3 text-emerald-400 md:w-4 md:h-4" />
@@ -380,7 +380,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── COMPATIBILITY CALCULATORS ─────── */}
-      <section id="compatibility-calculators" className="max-w-7xl mx-auto px-5 py-8 md:py-20">
+      <section id="compatibility-calculators" className="max-w-6xl mx-auto px-5 py-8 md:py-20">
         <div className="text-left mb-6 md:mb-10">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-amber-500/5 px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <MoonStar className="w-3 h-3 text-amber-400 md:w-4 md:h-4" />
@@ -436,7 +436,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── LOVE QUIZZES ─────── */}
-      <section id="quizzes" className="max-w-7xl mx-auto px-5 py-8 md:py-20">
+      <section id="quizzes" className="max-w-6xl mx-auto px-5 py-8 md:py-20">
         <div className="text-left mb-6 md:mb-10">
           <div className="inline-flex items-center gap-2 rounded-full border border-pink-500/10 bg-pink-500/5 px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <Sparkles className="w-3 h-3 text-pink-400 md:w-4 md:h-4" />
@@ -492,7 +492,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── ALL TOOLS GRID ─────── */}
-      <section id="collection" className="max-w-7xl mx-auto px-5 py-8 md:py-20">
+      <section id="collection" className="max-w-6xl mx-auto px-5 py-8 md:py-20">
         <div className="text-center mb-8 md:mb-16">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Complete Collection</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight mb-3 md:mb-4">
@@ -536,7 +536,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── CATEGORY SHOWCASE ─────── */}
-      <section id="categories" className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section id="categories" className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="text-center mb-6 md:mb-10">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Curated For You</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -566,7 +566,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── LOVE QUOTES INSPIRATION ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-gradient-to-br from-amber-900/10 via-rose-900/5 to-amber-900/10 p-6 md:p-12 lg:p-16 text-center">
           <Quote className="w-8 h-8 md:w-12 md:h-12 text-amber-400/30 mx-auto mb-4 md:mb-6" />
           <blockquote>
@@ -588,7 +588,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── SEO CONTENT + FAQ ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-5 md:p-10 lg:p-14">
           <h2 className="text-xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4 md:mb-8">
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Best Free Love Tools & Relationship Tests for Couples</span>
@@ -625,13 +625,13 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── CTA ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="relative overflow-hidden rounded-3xl md:rounded-[40px] bg-gradient-to-br from-amber-900/40 via-rose-900/30 to-amber-900/40 border border-amber-500/10 p-8 md:p-16 text-center">
           <div className="absolute -top-20 -right-20 w-60 h-60 md:w-80 md:h-80 bg-amber-500/5 blur-[120px] rounded-full" />
           <div className="absolute -bottom-20 -left-20 w-60 h-60 md:w-80 md:h-80 bg-rose-500/5 blur-[120px] rounded-full" />
           <div className="relative z-10">
             <h2 className="text-2xl md:text-5xl lg:text-6xl font-black tracking-tight text-white mb-3 md:mb-4">Ready to Start?</h2>
-            <p className="text-white/50 text-xs md:text-sm font-medium mb-6 md:mb-8 max-w-7xl mx-auto">Choose a love tool and start discovering more about your relationship today.</p>
+            <p className="text-white/50 text-xs md:text-sm font-medium mb-6 md:mb-8 max-w-6xl mx-auto">Choose a love tool and start discovering more about your relationship today.</p>
             <div className="flex flex-wrap items-center justify-center gap-3 md:gap-4">
               <Link
                 href="/love-tools/relationship-compatibility-test"
@@ -651,7 +651,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── RELATED CONTENT: INTERNAL LINKS ─────── */}
-      <section className="border-t border-white/5 max-w-7xl mx-auto px-5 pt-12 md:pt-20 pb-8 md:pb-16">
+      <section className="border-t border-white/5 max-w-6xl mx-auto px-5 pt-12 md:pt-20 pb-8 md:pb-16">
         <div className="text-center mb-8 md:mb-14">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
@@ -731,7 +731,7 @@ export default function LoveToolsPage() {
       </section>
 
       {/* ─────── RELATED GUIDES ─────── */}
-      <section className="border-t border-white/5 max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="border-t border-white/5 max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="text-center mb-6 md:mb-10">
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">More from LoveVerse</span>

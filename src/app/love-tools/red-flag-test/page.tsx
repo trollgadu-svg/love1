@@ -447,7 +447,7 @@ export default function RedFlagTestPage() {
 
         {/* HERO SECTION */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             <div className="mb-4 sm:mb-8">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-rose-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
                 <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-rose-300/50" />Relationship Health Screening
@@ -458,7 +458,7 @@ export default function RedFlagTestPage() {
                 Toxic Relationship{" "}
                 <span className="block bg-gradient-to-r from-rose-200 via-pink-300 to-amber-200 bg-clip-text text-transparent mt-1 sm:mt-2">Test & Assessment</span>
               </h1>
-              <p className="text-white/50 text-[14px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-white/50 text-[14px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Identify warning signs of toxic relationships including control, gaslighting, emotional abuse, dishonesty, and boundary violations across 7 key relationship categories.
               </p>
             </div>
@@ -483,7 +483,7 @@ export default function RedFlagTestPage() {
 
         {/* QUIZ SECTION */}
         <section ref={quizRef} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Toxic Relationship Test Quiz">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 <div ref={resultRef} className="space-y-6 sm:space-y-10">
@@ -590,7 +590,7 @@ export default function RedFlagTestPage() {
                     <div className="text-center mb-4 sm:mb-6">
                       <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]"><BookHeart className="w-3 h-3 sm:w-4 sm:h-4" />Personalized Advice</div>
                     </div>
-                    <div className="text-center max-w-7xl mx-auto mb-4 sm:mb-6">
+                    <div className="text-center max-w-6xl mx-auto mb-4 sm:mb-6">
                       <p className="text-white/70 text-[13px] sm:text-base leading-relaxed font-medium px-2 sm:px-0">
                         Your strongest area is <span className="text-emerald-400 font-bold">{results.strongestCategory}</span>. Focus on maintaining and strengthening this foundation while addressing areas for growth.
                       </p>
@@ -627,8 +627,8 @@ export default function RedFlagTestPage() {
                   <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(217,70,239,0.3)]"><ShieldAlert className="w-6 h-6 sm:w-9 sm:h-9 text-white" /></div>
                   <div>
                     <h2 className="text-[20px] sm:text-[32px] font-black mb-3 sm:mb-4">Are You in a <span className="bg-gradient-to-r from-rose-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">Toxic Relationship?</span></h2>
-                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">Red flags are warning signs that indicate unhealthy relationship patterns—control, gaslighting, emotional abuse, dishonesty, and boundary violations.</p>
-                    <p className="text-white/40 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">This clinically-informed assessment helps identify potential concerns across 7 key relationship categories and provides personalized guidance for next steps.</p>
+                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto px-2 sm:px-0">Red flags are warning signs that indicate unhealthy relationship patterns—control, gaslighting, emotional abuse, dishonesty, and boundary violations.</p>
+                    <p className="text-white/40 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">This clinically-informed assessment helps identify potential concerns across 7 key relationship categories and provides personalized guidance for next steps.</p>
                   </div>
                   <div className="grid grid-cols-4 gap-1.5 sm:gap-3 max-w-lg mx-auto">
                     {CATEGORIES.map(cat => (
@@ -679,7 +679,7 @@ export default function RedFlagTestPage() {
 
         {/* KEY TAKEAWAYS - AI Overview Optimization */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Key Takeaways">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/8 via-teal-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Key <span className="bg-gradient-to-r from-emerald-200 via-teal-300 to-cyan-200 bg-clip-text text-transparent">Takeaways</span></h2>
@@ -708,7 +708,7 @@ export default function RedFlagTestPage() {
 
         {/* HEALTHY VS TOXIC COMPARISON TABLE */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Healthy vs Toxic Relationship Comparison">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-rose-500/8 via-amber-500/5 to-emerald-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Healthy vs <span className="bg-gradient-to-r from-rose-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">Toxic Relationship</span></h2>
@@ -748,7 +748,7 @@ export default function RedFlagTestPage() {
 
         {/* FEATURED SNIPPETS - Quick Answer Blocks */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Quick Answers About Toxic Relationships">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-blue-500/8 via-indigo-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Quick <span className="bg-gradient-to-r from-blue-200 via-indigo-300 to-purple-200 bg-clip-text text-transparent">Answers</span></h2>
@@ -771,7 +771,7 @@ export default function RedFlagTestPage() {
 
         {/* EXPERT TIPS */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Expert Tips">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-pink-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Expert <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-pink-200 bg-clip-text text-transparent">Tips</span></h2>
@@ -798,7 +798,7 @@ export default function RedFlagTestPage() {
 
         {/* COMMON MISTAKES */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Common Mistakes">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-red-500/8 via-rose-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Common <span className="bg-gradient-to-r from-red-200 via-rose-300 to-pink-200 bg-clip-text text-transparent">Mistakes</span></h2>
@@ -827,7 +827,7 @@ export default function RedFlagTestPage() {
 
         {/* ABOUT THIS TEST - EEAT */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="About This Test">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-purple-500/8 via-indigo-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">About <span className="bg-gradient-to-r from-purple-200 via-indigo-300 to-blue-200 bg-clip-text text-transparent">This Test</span></h2>
@@ -864,7 +864,7 @@ export default function RedFlagTestPage() {
           ]},
         ].map((section, si) => (
           <section key={si} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <GlassCard className="p-4 sm:p-14" glowColor="from-rose-500/5 via-transparent to-transparent">
                 <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">{section.title}</h2>
                 <div className="text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
@@ -883,7 +883,7 @@ export default function RedFlagTestPage() {
 
         {/* FAQ */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Frequently Asked Questions">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-rose-500/8 via-pink-500/5 to-amber-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Frequently Asked <span className="bg-gradient-to-r from-rose-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">Questions</span></h2>
@@ -905,14 +905,14 @@ export default function RedFlagTestPage() {
 
         {/* INTERNAL LINKS - Related Tools */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20" aria-label="Related LoveVerse Tools">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" /></div>
               <div className="absolute inset-0 bg-gradient-to-br from-rose-500/5 via-transparent to-pink-500/5" />
               <div className="relative z-[1]">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]"><Sparkles className="w-6 h-6 sm:w-9 sm:h-9 text-white" /></div>
                 <h2 className="text-[24px] sm:text-[48px] leading-[1.1] tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Explore More <span className="bg-gradient-to-r from-rose-200 via-pink-300 to-amber-200 bg-clip-text text-transparent">Love Tools</span></h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">Discover more relationship tools to assess your connection, identify patterns, and build healthier partnerships.</p>
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">Discover more relationship tools to assess your connection, identify patterns, and build healthier partnerships.</p>
                 <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
                   {[
                     { href: "/relationship-advice/red-flags/relationship-red-flags", label: "Red Flags Guide", icon: <Flag className="w-3.5 h-3.5 sm:w-4 sm:h-4" />, color: "bg-gradient-to-r from-rose-600 to-pink-500" },

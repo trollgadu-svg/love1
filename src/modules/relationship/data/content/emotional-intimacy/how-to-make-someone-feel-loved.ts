@@ -132,32 +132,32 @@ const article: Article = {
         title: "Emotional responsiveness matters more than any technique",
         content:
           "The single most important thing you can do for your partner is to be emotionally responsive — to notice when they reach for connection and to turn toward them. This is not a technique; it is a way of being present. When your partner makes a bid — a comment, a touch, a question — your response teaches them whether you are a safe harbor. Turning toward 86% of the time, as Gottman's research shows, is the difference between a relationship that thrives and one that starves.",
-        authorName: "Sophia Laurent",
-        authorCredentials: "MA in Counselling Psychology · Relationship Writer & Editor",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "ml-tip-2",
         title: "Gratitude is the gateway to feeling loved",
         content:
           "Couples who regularly express specific gratitude report significantly higher relationship satisfaction. Make it a daily practice to notice and verbalize appreciation for something your partner did. 'Thank you for making coffee' or 'I noticed how patient you were with me today' — these small acknowledgments build a culture of appreciation where love can thrive. The key word is 'specific' — generic thanks lands less powerfully than naming exactly what you appreciated.",
-        authorName: "Sophia Laurent",
-        authorCredentials: "MA in Counselling Psychology · Relationship Writer & Editor",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "ml-tip-3",
         title: "Your partner's love language can change — check in regularly",
         content:
           "Love languages are not fixed. Life transitions — parenthood, career changes, health challenges, loss — can shift what a person needs to feel loved. A partner who once valued words of affirmation may now desperately need acts of service. The most loving thing you can do is check in periodically: 'Am I still speaking your language well? Has anything changed in what you need from me?' Love is not a one-time discovery — it is a continuous practice of re-learning who your partner is becoming.",
-        authorName: "Sophia Laurent",
-        authorCredentials: "MA in Counselling Psychology · Relationship Writer & Editor",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "ml-tip-4",
         title: "Non-sexual touch is essential for bonding",
         content:
           "Oxytocin, the bonding hormone, is released during all forms of affectionate touch — not just sex. A 20-second hug, holding hands while watching TV, a hand on the shoulder while passing by — these micro-moments of physical connection build a sense of safety and belonging. When touch only happens as a prelude to sex, the partner may feel objectified rather than loved. Make non-demanding touch a daily practice: hug without expectation, cuddle without agenda, touch without demand.",
-        authorName: "Sophia Laurent",
-        authorCredentials: "MA in Counselling Psychology · Relationship Writer & Editor",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

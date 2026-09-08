@@ -385,7 +385,7 @@ export default function LoveVerseIntroPage() {
 
       {/* ========== 6. LUXURY CTA ========== */}
       <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-32">
-        <div className="max-w-7xl mx-auto rounded-[32px] sm:rounded-[48px] bg-[#09122C] text-white p-8 sm:p-16 lg:p-24 text-center">
+        <div className="max-w-6xl mx-auto rounded-[32px] sm:rounded-[48px] bg-[#09122C] text-white p-8 sm:p-16 lg:p-24 text-center">
           <h2 className={`${playfair.className} text-[clamp(1.8rem,6vw,4rem)] leading-[0.92] tracking-[-0.04em]`}>
             Let's Create Something
             <span className="block text-[#D16D8A]">

@@ -9,7 +9,7 @@ const editorPick = {
 
 export default function EditorPicks() {
   return (
-    <section className="mx-auto max-w-7xl px-6 py-24">
+    <section className="mx-auto max-w-6xl px-6 py-24">
       <div className="mb-10 text-center">
         <p className="text-sm uppercase tracking-[0.35em] text-amber-300">Editor&apos;s Pick</p>
         <h2 className="mt-4 text-4xl font-black text-slate-950 sm:text-5xl">The most romantic experiences of the year.</h2>

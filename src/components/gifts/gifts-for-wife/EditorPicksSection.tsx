@@ -6,7 +6,7 @@ import { editorPicks } from '@/data/gifts-for-wife/data';
 export const EditorPicksSection = memo(function EditorPicksSection() {
   return (
     <section className="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">LoveVerse Editor's Choice</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {editorPicks.map((pick, index) => (

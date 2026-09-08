@@ -35,7 +35,7 @@ export default function TravelCategoryPage({
 
         <div className="relative max-w-[1500px] mx-auto px-6 lg:px-10">
 
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
 
             <div
               className="
@@ -78,7 +78,7 @@ export default function TravelCategoryPage({
             <p
               className="
               mt-8
-              max-w-7xl
+              max-w-6xl
               mx-auto
               text-[#5d6475]
               text-base

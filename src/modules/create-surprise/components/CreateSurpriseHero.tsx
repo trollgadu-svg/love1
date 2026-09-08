@@ -42,7 +42,7 @@ function RevealWords({
 
 export default function CreateSurpriseHero() {
   const [mode, setMode] = useState<CapsuleVariant>("birthday");
-  const reduce = useReducedMotion();
+  const reduce = useReducedMotion() ?? false;
   const { track } = useAnalytics();
 
   return (

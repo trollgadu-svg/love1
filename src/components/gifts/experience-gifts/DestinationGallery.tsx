@@ -10,14 +10,14 @@ interface Props {
 export function DestinationGallery({ galleryItems }: Props) {
   return (
     <section id="luxury-gallery" className="bg-[#111111] px-4 sm:px-6 lg:px-8 py-16 lg:py-24 text-white">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-12 text-center">
           <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">Destinations</span>
           <h2 className="mt-4 text-3xl font-light sm:text-4xl lg:text-5xl">
             Luxury Destinations{' '}
             <span className="font-serif italic text-[#C9A96E]">Gallery</span>
           </h2>
-          <p className="mx-auto mt-4 max-w-7xl text-white/50">
+          <p className="mx-auto mt-4 max-w-6xl text-white/50">
             Four extraordinary places designed for romance, wonder, and timeless memories.
           </p>
         </div>

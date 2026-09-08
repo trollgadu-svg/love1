@@ -22,14 +22,14 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   title: optimizedTitle || "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
   description:
-    "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
+    "Discover what LoveVerse is, why it exists, who creates our content, and what readers can expect — from proposal ideas and relationship advice to love letters, quotes, and tools for couples.",
   alternates: {
     canonical: "https://www.myloveverse.com/about",
   },
   
     openGraph: {
-      title: "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
-      description: "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
+      title: "About LoveVerse | Our Story, Editorial Standards & Values",
+      description: "Discover what LoveVerse is, why it exists, who creates our content, and what readers can expect — from proposal ideas and relationship advice to love letters, quotes, and tools for couples.",
       url: "https://www.myloveverse.com/about",
       type: "website",
       siteName: "LoveVerse",
@@ -38,15 +38,15 @@ export const metadata: Metadata = {
           url: "/og/about-og.jpg",
           width: 1200,
           height: 630,
-          alt: "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
+          alt: "About LoveVerse | Our Story, Editorial Standards & Values",
         },
       ],
     },
 
     twitter: {
       card: "summary_large_image",
-      title: "About LoveVerse | Our Mission to Help Couples Create Beautiful Memories",
-      description: "Discover the story behind LoveVerse - a premium platform dedicated to helping couples create unforgettable romantic moments, proposals, and memories.",
+      title: "About LoveVerse | Our Story, Editorial Standards & Values",
+      description: "Discover what LoveVerse is, why it exists, who creates our content, and what readers can expect — from proposal ideas and relationship advice to love letters, quotes, and tools for couples.",
       images: ["/og/about-og.jpg"],
     },
 };
@@ -79,10 +79,10 @@ const features = [
 ];
 
 const stats = [
-  { value: "50K+", label: "Monthly Readers", icon: Users },
-  { value: "1,000+", label: "Proposal Ideas", icon: Gem },
-  { value: "500+", label: "Love Quotes", icon: Star },
-  { value: "200+", label: "Romantic Stories", icon: Infinity },
+  { value: "43", label: "Message Collections", icon: Users },
+  { value: "22", label: "Quote Collections", icon: Star },
+  { value: "18", label: "Love Letter Collections", icon: Infinity },
+  { value: "20+", label: "Relationship Advice Topics", icon: Gem },
 ];
 
 const values = [
@@ -93,13 +93,40 @@ const values = [
   },
   {
     icon: Award,
-    title: "Premium Quality",
-    description: "Every piece of content is carefully curated and crafted to the highest standards of quality and thoughtfulness."
+    title: "Editorial Quality",
+    description: "Content is planned, written, and reviewed by the LoveVerse Editorial Team for clarity, accuracy, and usefulness — not optimized for search engines at the expense of readers."
   },
   {
     icon: Heart,
     title: "Love-Centered Design",
     description: "Everything we create is designed with love at its core, making every moment truly unforgettable."
+  },
+];
+
+const editorialStandards = [
+  {
+    icon: BookHeart,
+    title: "Who Creates Our Content",
+    description:
+      "Content is created by the LoveVerse Editorial Team — in-house writers and editors who specialise in relationship, wedding, and romantic-travel topics. Our relationship articles are informational, not a substitute for professional counseling, and we do not present them as therapy or clinical advice.",
+  },
+  {
+    icon: Users,
+    title: "What Readers Can Expect",
+    description:
+      "Practical, clearly written guides and inspiration that you can adapt to your own relationship. We review and update content on a rolling basis, and we correct confirmed errors when readers report them.",
+  },
+  {
+    icon: Sparkles,
+    title: "Editorial Independence",
+    description:
+      "Our recommendations are made independently. We do not accept payment in exchange for positive coverage or placement in our guides, and any affiliate or commercial relationships are disclosed transparently.",
+  },
+  {
+    icon: Infinity,
+    title: "Tools & Editorial Content",
+    description:
+      "LoveVerse combines free interactive tools (quizzes, calculators, letter generators) with editorial articles. Tools are designed for self-reflection and fun, while articles provide the guidance and context that help you use them well. The two work together to support, not replace, real-world connection.",
   },
 ];
 
@@ -111,8 +138,8 @@ export default function AboutPage() {
         <div className="absolute top-20 right-0 w-[500px] h-[500px] bg-pink-200/15 rounded-full blur-[150px]" />
         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-rose-200/15 rounded-full blur-[120px]" />
 
-        <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-8">
-          <div className="text-center max-w-7xl mx-auto">
+        <div className="relative w-full max-w-6xl mx-auto px-4 sm:px-8">
+          <div className="text-center max-w-6xl mx-auto">
             <div className="inline-flex items-center gap-3 rounded-full border border-[#F0E6E9] bg-white/80 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
               <Heart className="w-4 h-4 text-[#D16D8A]" />
               <span className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.25em] text-[#D16D8A]">
@@ -128,7 +155,7 @@ export default function AboutPage() {
               </span>
             </h1>
 
-            <p className="mt-6 w-full max-w-7xl mx-auto text-[15px] sm:text-lg lg:text-xl leading-relaxed sm:leading-8 text-[#5F6675] text-center">
+            <p className="mt-6 w-full max-w-6xl mx-auto text-[15px] sm:text-lg lg:text-xl leading-relaxed sm:leading-8 text-[#5F6675] text-center">
               LoveVerse is a premium destination for couples seeking unforgettable romantic experiences. 
               From breathtaking proposal ideas to heartfelt love quotes, inspiring stories, and 
               meticulously curated date concepts — we help you celebrate love in the most beautiful way.
@@ -158,7 +185,7 @@ export default function AboutPage() {
 
       {/* ===== STORY & MISSION ===== */}
       <section className="pb-20 lg:pb-28">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           <div className="grid lg:grid-cols-2 gap-6 lg:gap-8">
             
             <div className="group bg-white rounded-[32px] p-8 lg:p-10 border border-[#F0E6E9] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-500 text-center lg:text-left">
@@ -207,9 +234,9 @@ export default function AboutPage() {
 
       {/* ===== FEATURES SECTION ===== */}
       <section className="pb-20 lg:pb-28">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           
-          <div className="text-center max-w-7xl mx-auto">
+          <div className="text-center max-w-6xl mx-auto">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] px-5 py-2 shadow-sm mx-auto">
               <Gem className="w-4 h-4 text-[#D16D8A]" />
               <span className="text-xs font-bold tracking-[0.2em] uppercase text-[#D16D8A]">
@@ -242,9 +269,7 @@ export default function AboutPage() {
                   <p className="mt-3 text-[#5F6675] leading-7 text-[14px]">
                     {feature.description}
                   </p>
-                
-      <Link href="/company" className="text-sm text-white/40 hover:text-white/60 transition-colors">Company Info</Link>
-</div>
+                </div>
               );
             })}
           </div>
@@ -254,7 +279,7 @@ export default function AboutPage() {
 
       {/* ===== STATS SECTION ===== */}
       <section className="pb-20 lg:pb-28">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           <div className="bg-white rounded-[40px] border border-[#F0E6E9] p-8 lg:p-16 shadow-xl relative overflow-hidden">
             
             <div className="absolute -top-20 -right-20 w-64 h-64 bg-pink-100/20 rounded-full blur-[80px]" />
@@ -284,9 +309,9 @@ export default function AboutPage() {
 <SectionDivider/>
       {/* ===== VALUES SECTION ===== */}
       <section className="pb-20 lg:pb-28">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           
-          <div className="text-center max-w-7xl mx-auto">
+          <div className="text-center max-w-6xl mx-auto">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] px-5 py-2 shadow-sm mx-auto">
               <Award className="w-4 h-4 text-[#D16D8A]" />
               <span className="text-xs font-bold tracking-[0.2em] uppercase text-[#D16D8A]">
@@ -324,16 +349,75 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-<SectionDivider/>
-      {/* ===== CTA SECTION ===== */}
+      <SectionDivider/>
+
+      {/* ===== EDITORIAL STANDARDS ===== */}
+      <section className="pb-20 lg:pb-28">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
+          <div className="text-center max-w-6xl mx-auto">
+            <div className="inline-flex items-center gap-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] px-5 py-2 shadow-sm mx-auto">
+              <BookHeart className="w-4 h-4 text-[#D16D8A]" />
+              <span className="text-xs font-bold tracking-[0.2em] uppercase text-[#D16D8A]">
+                Editorial Standards
+              </span>
+            </div>
+            <h2 className="mt-6 text-[32px] sm:text-[44px] lg:text-[56px] font-black text-[#09122C] tracking-[-0.04em] leading-[0.95] text-center">
+              Who Creates LoveVerse Content
+            </h2>
+            <p className="mt-4 text-[#5F6675] text-base sm:text-lg text-center">
+              We want readers to know exactly what LoveVerse is, who makes it, and how to hold us accountable.
+            </p>
+          </div>
+
+          <div className="mt-14 grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+            {editorialStandards.map((standard, index) => {
+              const EdIcon = standard.icon;
+              return (
+                <div
+                  key={index}
+                  className="group bg-white rounded-[28px] border border-[#F0E6E9] p-8 shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-500 text-center"
+                >
+                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#B76E79] to-[#D16D8A] flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500 mx-auto">
+                    <EdIcon className="w-7 h-7 text-white" />
+                  </div>
+                  <h3 className="mt-6 text-xl font-black text-[#09122C]">
+                    {standard.title}
+                  </h3>
+                  <p className="mt-3 text-[#5F6675] leading-7">
+                    {standard.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Link
+              href="/editorial-policy"
+              className="group inline-flex items-center justify-center gap-3 rounded-full bg-[#09122C] px-8 py-4 text-white font-bold text-sm sm:text-base shadow-lg hover:scale-105 transition-all duration-300"
+            >
+              <BookHeart className="w-4 h-4 text-[#E8A0BF]" />
+              Read Our Editorial Policy
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            </Link>
+            <Link
+              href="/authors/loveverse-editorial-team"
+              className="group inline-flex items-center justify-center gap-2 rounded-full border border-[#F0E6E9] bg-white/80 backdrop-blur-sm px-8 py-4 text-[#09122C] font-bold text-sm sm:text-base hover:bg-white transition-all duration-300"
+            >
+              Meet the Editorial Team
+            </Link>
+          </div>
+        </div>
+      </section>
+      <SectionDivider/>
       <section className="pb-24">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           <div className="relative overflow-hidden rounded-[40px] bg-[#09122C] p-10 sm:p-16 lg:p-20 text-center">
             
             <div className="absolute right-0 top-0 w-[500px] h-[500px] bg-[#D16D8A]/10 blur-[120px]" />
             <div className="absolute left-0 bottom-0 w-[300px] h-[300px] bg-[#B76E79]/10 blur-[100px]" />
             
-            <div className="relative max-w-7xl mx-auto">
+            <div className="relative max-w-6xl mx-auto">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
                 <Crown className="w-4 h-4 text-[#E8A0BF]" />
                 <span className="text-xs font-bold tracking-[0.2em] uppercase text-white/80">
@@ -348,9 +432,9 @@ export default function AboutPage() {
                 </span>
               </h2>
 
-              <p className="mt-6 text-white/60 text-base sm:text-lg lg:text-xl leading-8 max-w-7xl mx-auto text-center">
-                Explore thousands of premium proposal ideas, romantic stories, love quotes 
-                and unforgettable experiences designed to celebrate your unique relationship.
+              <p className="mt-6 text-white/60 text-base sm:text-lg lg:text-xl leading-8 max-w-6xl mx-auto text-center">
+                Explore proposal ideas, relationship advice, love stories, quotes,
+                and free tools designed to celebrate your unique relationship.
               </p>
 
               <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">

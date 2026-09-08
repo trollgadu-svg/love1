@@ -89,7 +89,7 @@ export default function DateIdeaInternalLinks() {
         <div className="absolute inset-0 bg-[#0a0a0f]" />
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-amber-500/[0.02] rounded-full blur-[150px]" />
 
-        <div className="relative max-w-7xl mx-auto px-5 md:px-6 lg:px-10">
+        <div className="relative max-w-6xl mx-auto px-5 md:px-6 lg:px-10">
           <div className="text-center mb-8 md:mb-14">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
               <div className="w-1.5 h-1.5 rounded-full bg-amber-400" />
@@ -138,7 +138,7 @@ export default function DateIdeaInternalLinks() {
         <div className="absolute inset-0 bg-[#F6EEE7]" />
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-rose-500/[0.03] rounded-full blur-[150px]" />
 
-        <div className="relative max-w-7xl mx-auto px-5 md:px-6 lg:px-10">
+        <div className="relative max-w-6xl mx-auto px-5 md:px-6 lg:px-10">
           <div className="text-center mb-8 md:mb-14">
             <div className="inline-flex items-center gap-2 rounded-full border border-rose-500/10 bg-white/80 px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
               <div className="w-1.5 h-1.5 rounded-full bg-rose-400" />

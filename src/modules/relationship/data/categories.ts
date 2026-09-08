@@ -27,7 +27,7 @@ export const categories: Category[] = [
       "https://images.unsplash.com/photo-1516585427167-9f4af9627e6c?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Relationship Red Flags: Warning Signs Guide (2026)",
     metaDescription:
-      "Expert-backed guides on relationship red flags — how to spot warning signs of toxic, manipulative and unsafe relationships early.",
+      "Editorially reviewed guides on relationship red flags — how to spot warning signs of toxic, manipulative and unsafe relationships early.",
   },
   {
     id: "green-flags",
@@ -46,14 +46,14 @@ export const categories: Category[] = [
       "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Relationship Green Flags: Healthy Signs Guide (2026)",
     metaDescription:
-      "Discover relationship green flags — the signs of a healthy, secure and emotionally safe relationship, explained by experts.",
+      "Discover relationship green flags — the signs of a healthy, secure and emotionally safe relationship, explained in plain, editorially reviewed language.",
   },
   {
     id: "communication",
     slug: "communication",
     name: "Communication",
     description:
-      "Practical, therapist-backed frameworks to communicate clearly, listen deeply and feel truly understood.",
+      "Practical, research-informed frameworks to communicate clearly, listen deeply and feel truly understood.",
     tagline: "Be heard, truly understood",
     h1: "Relationship Communication Skills",
     icon: "MessagesSquare",
@@ -65,7 +65,7 @@ export const categories: Category[] = [
       "https://images.unsplash.com/photo-1521737711867-e3b97375f902?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Relationship Communication Skills Guide (2026)",
     metaDescription:
-      "Improve communication in your relationship with expert frameworks for active listening, conflict-free talks and emotional connection.",
+      "Improve communication in your relationship with practical frameworks for active listening, conflict-free talks and emotional connection.",
   },
   {
     id: "trust",
@@ -84,7 +84,7 @@ export const categories: Category[] = [
       "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Building Trust in a Relationship: Expert Guide (2026)",
     metaDescription:
-      "Learn how to build and rebuild trust in your relationship with proven, therapist-backed strategies and real examples.",
+      "Learn how to build and rebuild trust in your relationship with practical, research-informed strategies and real examples.",
   },
   {
     id: "dating-tips",
@@ -341,7 +341,7 @@ export const categories: Category[] = [
       "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Love & Attraction Signs Explained (2026)",
     metaDescription:
-      "Clear, expert-backed guides to love and attraction signs, including how to know whether someone likes you or truly loves you.",
+      "Clear, editorially reviewed guides to love and attraction signs, including how to know whether someone likes you or truly loves you.",
   },
   {
     id: "family-relationships",
@@ -359,14 +359,14 @@ export const categories: Category[] = [
       "https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Family Relationship Advice for Couples (2026)",
     metaDescription:
-      "Navigate in-laws, blended families and family dynamics with expert advice that protects your relationship and keeps the peace.",
+      "Navigate in-laws, blended families and family dynamics with practical advice that protects your relationship and keeps the peace.",
   },
   {
     id: "healthy-relationships",
     slug: "healthy-relationships",
     name: "Healthy Relationships",
     description:
-      "Assess, build, and maintain a healthy relationship with clear signs, practical habits, and expert guidance.",
+      "Assess, build, and maintain a healthy relationship with clear signs, practical habits, and helpful guidance.",
     tagline: "Build a love that lasts",
     h1: "Signs of a Healthy Relationship",
     icon: "HeartPulse",
@@ -378,7 +378,7 @@ export const categories: Category[] = [
       "https://images.unsplash.com/photo-1516585427167-9f4af9627e6c?q=80&w=1800&auto=format&fit=crop",
     metaTitle: "Healthy Relationship Signs & Advice (2026)",
     metaDescription:
-      "Learn the signs of a healthy relationship, how to assess your relationship health, and build habits that keep love strong. Expert-backed guidance from LoveVerse.",
+      "Learn the signs of a healthy relationship, how to assess your relationship health, and build habits that keep love strong. Practical, editorially reviewed guidance from LoveVerse.",
   },
 ];
 

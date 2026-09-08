@@ -4,18 +4,17 @@ import { getSEOTitle } from '@/lib/seo-utils';;
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Contact LoveVerse | Customer Support & Romantic Surprise Assistance",
+  title:"Contact LoveVerse | Customer Support & Romantic Surprise Assistance",
   description:
-    "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
+    "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team aims to respond within 1-2 business days.",
   alternates: {
     canonical: "https://www.myloveverse.com/contact",
   },
 
     openGraph: {
-      title: "100% Privacy Guaranteed",
-      description: "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
+      title: "Contact LoveVerse | Questions, Feedback & Support",
+      description: "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 business days.",
       url: "https://www.myloveverse.com/contact",
       type: "website",
       siteName: "LoveVerse",
@@ -24,14 +23,14 @@ export const metadata: Metadata = {
           url: "/og/contact-og.jpg",
           width: 1200,
           height: 630,
-          alt: "100% Privacy Guaranteed",
+          alt: "Contact LoveVerse | Questions, Feedback & Support",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Contact LoveVerse | Customer Support & Romantic Surprise Assistance",
-      description: "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 hours.",
+      title: "Contact LoveVerse | Questions, Feedback & Support",
+      description: "Get in touch with LoveVerse for questions, feedback, partnerships, or support. Our team typically responds within 1-2 business days.",
       images: ["/og/contact-og.jpg"],
     },
   };
@@ -52,7 +51,7 @@ const contactInfo = [
   {
     icon: Clock,
     label: "Response Time",
-    value: "Within 1-2 Hours",
+    value: "Typically 1-2 Business Days",
     link: null,
   },
 ];
@@ -60,30 +59,30 @@ const contactInfo = [
 const trustIndicators = [
   {
     icon: Shield,
-    title: "100% Privacy Guaranteed",
-    description: "Your information is kept strictly confidential and never shared with third parties.",
+    title: "Privacy First",
+    description: "We only use the details you share to respond to your message. We do not sell or share your personal information with third parties.",
   },
   {
     icon: CheckCircle,
-    title: "Fast Response Time",
-    description: "Our team typically responds within 1-2 hours during business hours.",
+    title: "Clear Response Times",
+    description: "We aim to respond to most messages within 1-2 business days.",
   },
   {
     icon: Users,
-    title: "50K+ Happy Visitors",
-    description: "Trusted by thousands of couples seeking romantic inspiration worldwide.",
+    title: "Reader-First Support",
+    description: "We read every message ourselves — questions, corrections, feedback, and love stories — and answer them honestly.",
   },
   {
     icon: Award,
-    title: "Premium Quality Support",
-    description: "Dedicated support team committed to providing exceptional assistance.",
+    title: "Editorial Care",
+    description: "Our team is committed to providing helpful, accurate support that matches the standards of our content.",
   },
 ];
 
 const faqs = [
   {
     question: "How quickly do you respond?",
-    answer: "Most messages receive a reply within 1-2 hours during business hours.",
+    answer: "We aim to respond to most messages within 1-2 business days. Messages are read by our team in the order they arrive.",
   },
   {
     question: "Can I suggest new content?",
@@ -124,8 +123,8 @@ export default function ContactPage() {
         <div className="absolute top-10 right-0 w-[500px] h-[500px] bg-pink-200/15 rounded-full blur-[150px]" />
         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-rose-200/15 rounded-full blur-[120px]" />
 
-        <div className="relative w-full max-w-7xl mx-auto px-4 sm:px-8">
-          <div className="text-center max-w-7xl mx-auto">
+        <div className="relative w-full max-w-6xl mx-auto px-4 sm:px-8">
+          <div className="text-center max-w-6xl mx-auto">
             <div className="inline-flex items-center gap-3 rounded-full border border-[#F0E6E9] bg-white/80 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
               <MessageCircle className="w-4 h-4 text-[#D16D8A]" />
               <span className="text-[11px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#D16D8A]">
@@ -135,19 +134,19 @@ export default function ContactPage() {
             </div>
 
             <h1 className="mt-8 text-[28px] min-[400px]:text-[36px] sm:text-[56px] lg:text-[80px] xl:text-[90px] font-black leading-[0.9] tracking-[-0.05em] text-[#09122C] text-center">
-              We'd Love To
+              We Would Love To
               <span className="block mt-2 bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">
                 Hear From You
               </span>
             </h1>
 
             <p className="mt-6 mx-auto text-[15px] sm:text-lg lg:text-xl leading-relaxed text-[#5F6675] text-center">
-              Have a question, suggestion, partnership opportunity, or just want to say hello? 
-              We're here to help and typically respond within 1-2 hours.
+              We would love to hear from you. Send us a question, a suggestion, a correction,
+              a partnership idea, or your love story. We aim to respond within 1-2 business days.
             </p>
 
             <div className="mt-10 flex flex-wrap justify-center gap-3 sm:gap-4">
-              {["Premium Support", "Fast Response", "100% Free", "Trusted Platform"].map((badge, i) => (
+              {["Free Support", "Editorially Reviewed", "Reader-First", "Privacy Aware"].map((badge, i) => (
                 <div key={i} className="inline-flex items-center gap-2 rounded-full bg-white/80 border border-[#F0E6E9] px-4 py-2 shadow-sm">
                   <CheckCircle className="w-3.5 h-3.5 text-[#D16D8A]" />
                   <span className="text-[10px] sm:text-xs font-bold text-[#09122C]">{badge}</span>
@@ -161,7 +160,7 @@ export default function ContactPage() {
 
       {/* ===== TRUST INDICATORS BAR ===== */}
       <section className="pb-16 lg:pb-20">
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-4 sm:px-8">
           <div className="bg-white rounded-[32px] border border-[#F0E6E9] p-6 sm:p-8 shadow-lg">
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
               {trustIndicators.map((item, index) => {
@@ -184,7 +183,7 @@ export default function ContactPage() {
 
       {/* ===== CONTACT INFO SECTION ===== */}
       <section className="pb-20 lg:pb-28">
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-4 sm:px-8">
           
           <div className="text-center mb-12">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] px-5 py-2 shadow-sm mx-auto">
@@ -194,7 +193,7 @@ export default function ContactPage() {
               </span>
             </div>
             <h2 className="mt-4 text-[28px] sm:text-[40px] lg:text-[48px] font-black text-[#09122C] tracking-[-0.04em] text-center">
-              We're Here For You
+              We Are Here For You
             </h2>
             <p className="mt-3 text-[#5F6675] text-sm sm:text-base text-center">
               Reach out to us directly through any of the following channels.
@@ -244,25 +243,25 @@ export default function ContactPage() {
               {/* Quick Stats */}
               <div className="bg-gradient-to-br from-[#D16D8A] to-[#B76E79] rounded-[24px] p-6 sm:p-8 shadow-lg">
                 <div className="text-center">
-                  <p className="text-white/80 text-xs font-bold tracking-[0.15em] uppercase mb-5">LoveVerse By The Numbers</p>
+                  <p className="text-white/80 text-xs font-bold tracking-[0.15em] uppercase mb-5">What You Will Find On LoveVerse</p>
                   <div className="grid grid-cols-3 gap-4 sm:gap-6">
                     <div className="text-center">
-                      <p className="text-white text-3xl sm:text-4xl font-black">50K+</p>
-                      <p className="text-white/70 text-[10px] sm:text-xs font-bold mt-1">Monthly Readers</p>
+                      <p className="text-white text-3xl sm:text-4xl font-black">43</p>
+                      <p className="text-white/70 text-[10px] sm:text-xs font-bold mt-1">Message Collections</p>
                     </div>
                     <div className="text-center">
-                      <p className="text-white text-3xl sm:text-4xl font-black">1K+</p>
-                      <p className="text-white/70 text-[10px] sm:text-xs font-bold mt-1">Proposal Ideas</p>
+                      <p className="text-white text-3xl sm:text-4xl font-black">22</p>
+                      <p className="text-white/70 text-[10px] sm:text-xs font-bold mt-1">Quote Collections</p>
                     </div>
                     <div className="text-center">
-                      <p className="text-white text-3xl sm:text-4xl font-black">500+</p>
-                      <p className="text-white/70 text-[10px] sm:text-xs font-bold mt-1">Love Stories</p>
+                      <p className="text-white text-3xl sm:text-4xl font-black">18</p>
+                      <p className="text-white/70 text-[10px] sm:text-xs font-bold mt-1">Love Letter Collections</p>
                     </div>
                   </div>
                 </div>
                 <div className="mt-6 pt-5 border-t border-white/20 text-center">
                   <p className="text-white/80 text-xs sm:text-sm">
-                    Send us an email and we'll get back to you within 1-2 hours
+                    Send us an email and we will get back to you within 1-2 business days.
                   </p>
                 </div>
               </div>
@@ -274,7 +273,7 @@ export default function ContactPage() {
                 </div>
                 <h3 className="mt-4 text-xl font-black text-[#09122C]">Email Us Directly</h3>
                 <p className="mt-2 text-[#5F6675] text-sm leading-relaxed max-w-sm mx-auto">
-                  Prefer writing directly? Click below to send us an email. We typically respond within 1-2 hours.
+                  Prefer writing directly? Click below to send us an email. We aim to respond within 1-2 business days.
                 </p>
                 <a
                   href="mailto:loveverse.support@gmail.com"
@@ -293,7 +292,7 @@ export default function ContactPage() {
 
       {/* ===== ALTERNATIVE CONTACT METHODS ===== */}
       <section className="pb-20 lg:pb-28">
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-4 sm:px-8">
           
           <div className="text-center mb-12">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] px-5 py-2 shadow-sm mx-auto">
@@ -314,7 +313,7 @@ export default function ContactPage() {
               </div>
               <h3 className="mt-5 text-xl font-black text-[#09122C]">Email Us Directly</h3>
               <p className="mt-2 text-[#5F6675] text-sm leading-relaxed">
-                Prefer writing directly? Send us an email and we'll respond within 1-2 hours.
+                Prefer writing directly? Send us an email and we will respond within 1-2 business days.
               </p>
               <a href="mailto:loveverse.support@gmail.com" className="mt-4 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors">
                 loveverse.support@gmail.com
@@ -326,12 +325,12 @@ export default function ContactPage() {
               <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#B76E79] to-[#D16D8A] flex items-center justify-center mx-auto shadow-lg">
                 <MessageCircle className="w-7 h-7 text-white" />
               </div>
-              <h3 className="mt-5 text-xl font-black text-[#09122C]">Email Support</h3>
+              <h3 className="mt-5 text-xl font-black text-[#09122C]">Partnerships</h3>
               <p className="mt-2 text-[#5F6675] text-sm leading-relaxed">
-                For technical support or account-related inquiries.
+                For brands, creators, and collaboration requests.
               </p>
-              <a href="mailto:help@loveverse.com" className="mt-4 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors">
-                help@loveverse.com
+              <a href="mailto:myloveverse.business@gmail.com" className="mt-4 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors">
+                myloveverse.business@gmail.com
                 <ArrowRight className="w-3.5 h-3.5" />
               </a>
             </div>
@@ -355,7 +354,7 @@ export default function ContactPage() {
 <SectionDivider/>
       {/* ===== FAQ SECTION ===== */}
       <section className="pb-20 lg:pb-28">
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-4 sm:px-8">
           
           <div className="text-center mb-14">
             <div className="inline-flex items-center gap-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] px-5 py-2 shadow-sm mx-auto">
@@ -409,12 +408,12 @@ export default function ContactPage() {
 <SectionDivider/>
       {/* ===== CTA ===== */}
       <section className="pb-24">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           <div className="relative overflow-hidden rounded-[32px] sm:rounded-[40px] bg-[#09122C] p-8 sm:p-12 lg:p-16 text-center">
             <div className="absolute right-0 top-0 w-[500px] h-[500px] bg-[#D16D8A]/10 blur-[120px]" />
             <div className="absolute left-0 bottom-0 w-[300px] h-[300px] bg-[#B76E79]/10 blur-[100px]" />
             
-            <div className="relative max-w-7xl mx-auto">
+            <div className="relative max-w-6xl mx-auto">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
                 <Share2 className="w-4 h-4 text-[#E8A0BF]" />
                 <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase text-white/80">
@@ -423,12 +422,12 @@ export default function ContactPage() {
               </div>
 
               <h2 className="mt-6 sm:mt-8 text-white text-[24px] sm:text-[38px] lg:text-[52px] font-black leading-[0.95] tracking-[-0.04em] text-center">
-                Let's Create Something Beautiful Together
+                Let us Create Something Beautiful Together
               </h2>
 
               <p className="mt-4 text-white/60 text-sm sm:text-base lg:text-lg mx-auto text-center">
                 Whether you have a question, an idea, or just want to share your love story — 
-                we're always here to listen and help. Your journey matters to us.
+                we are always here to listen and help. Your journey matters to us.
               </p>
 
               <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">

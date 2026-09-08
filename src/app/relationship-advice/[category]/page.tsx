@@ -239,7 +239,7 @@ export default async function CategoryPage({ params }: Props) {
         <FAQAccordion
           title={`Frequently Asked Questions About ${category.name}`}
           items={[
-            { id: "cat-faq-1", question: `What is ${category.name.toLowerCase()} in relationships?`, answer: `${category.name} is a crucial aspect of healthy relationships. Our expert guides cover the fundamentals, common challenges, and proven strategies.` },
+            { id: "cat-faq-1", question: `What is ${category.name.toLowerCase()} in relationships?`, answer: `${category.name} is a crucial aspect of healthy relationships. Our Editorial Guides cover the fundamentals, common challenges, and proven strategies.` },
             { id: "cat-faq-2", question: `Why is ${category.name.toLowerCase()} important?`, answer: `${category.name} directly impacts the quality of your relationships. Understanding it well helps you make better decisions and build stronger connections.` },
             { id: "cat-faq-3", question: `How can I learn more about ${category.name.toLowerCase()}?`, answer: `Browse our curated collection of ${category.name.toLowerCase()} guides above. Each article is written by relationship professionals.` },
             { id: "cat-faq-4", question: `What are common ${category.name.toLowerCase()} mistakes?`, answer: `Common mistakes include overlooking patterns and avoiding difficult conversations. Our guides cover best practices.` },
@@ -271,7 +271,7 @@ export default async function CategoryPage({ params }: Props) {
         <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] p-8 sm:p-10 text-center overflow-hidden backdrop-blur-sm">
           <div className="relative z-10 max-w-lg mx-auto">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Get Weekly {category.name} Insights</h2>
-            <p className="text-white/50 mb-6">Expert advice delivered to your inbox. Free, no spam, unsubscribe anytime.</p>
+            <p className="text-white/50 mb-6">Practical advice delivered to your inbox. Free, no spam, unsubscribe anytime.</p>
             <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" action="#">
               <input type="email" placeholder="Enter your email" className="flex-1 px-4 py-3 rounded-xl border border-white/10 bg-white/[0.03] text-white placeholder-white/30 focus:outline-none focus:border-rose-500/50 focus:ring-2 focus:ring-rose-500/10 transition-all backdrop-blur-sm" />
               <button type="submit" className="px-6 py-3 rounded-xl bg-gradient-to-r from-rose-500 to-pink-500 text-white font-semibold hover:from-rose-400 hover:to-pink-400 transition-all duration-300">Subscribe</button>
@@ -285,7 +285,7 @@ export default async function CategoryPage({ params }: Props) {
         <div className="relative rounded-2xl bg-gradient-to-br from-rose-500/10 via-purple-500/10 to-pink-500/10 border border-white/10 p-10 sm:p-14 text-center overflow-hidden">
           <div className="relative z-10">
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Continue Learning About {category.name}</h2>
-            <p className="text-lg text-white/50 mb-8 max-w-xl mx-auto">Deepen your understanding with expert guides, practical tools, and AI-powered guidance.</p>
+            <p className="text-lg text-white/50 mb-8 max-w-xl mx-auto">Deepen your understanding with Editorial Guides, practical tools, and AI-powered guidance.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/relationship-advice" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-rose-500 to-pink-500 text-white font-semibold hover:from-rose-400 hover:to-pink-400 transition-all duration-300">
                 Browse All Guides

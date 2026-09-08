@@ -51,8 +51,8 @@ export default function TrustSignals() {
               While love stories are personal narratives, we take factual accuracy seriously. Our team verifies 
               that all stories are original submissions and cross-checks any specific claims, locations, or 
               references made within each narrative. For our informational content — including relationship 
-              advice, proposal guides, and curated recommendations — we cite reputable sources, consult with 
-              relationship experts, and regularly update our content to reflect the latest insights. Our 
+              advice, proposal guides, and curated recommendations — we cite reputable published sources, review
+              it with our editorial team, and regularly update our content to reflect the latest insights. Our 
               fact-checking process ensures that you can trust both the emotional authenticity of our stories 
               and the accuracy of our practical guidance.
             </p>
@@ -64,16 +64,16 @@ export default function TrustSignals() {
               className="text-[#171717] text-[24px] sm:text-[28px] leading-[1.1] font-black mb-4"
               style={{ fontFamily: "'Playfair Display', serif" }}
             >
-              Why Millions Trust LoveVerse
+              Why Readers Trust LoveVerse
             </h3>
             <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.9] font-[Poppins] font-light">
-              Since our founding, LoveVerse has grown into a trusted destination for millions of readers 
-              seeking authentic love stories, practical relationship guidance, and romantic inspiration. Our 
-              commitment to editorial integrity, user privacy, and community respect sets us apart. Every 
-              story on our platform is published with the explicit consent of its author, and we provide 
-              clear attribution and credit for all content. We do not use deceptive advertising practices, 
-              sell user data, or compromise the trust our readers place in us. When you read a story on 
-              LoveVerse, you are experiencing a genuine human moment — carefully curated, respectfully 
+              LoveVerse has grown into a destination for readers seeking authentic love stories,
+              practical relationship guidance, and romantic inspiration. Our
+              commitment to editorial integrity, user privacy, and community respect sets us apart. Every
+              story on our platform is published with the explicit consent of its author, and we provide
+              clear attribution and credit for all content. We do not use deceptive advertising practices,
+              sell user data, or compromise the trust our readers place in us. When you read a story on
+              LoveVerse, you are experiencing a genuine human moment — carefully curated, respectfully
               presented, and shared with love.
             </p>
           </div>

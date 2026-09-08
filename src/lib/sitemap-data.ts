@@ -232,9 +232,9 @@ const honeymoonSlugs = honeymoonDestinations.map(
 const proposalDestSlugs = proposalDestinations.map(
   (d) => `/travel/proposal-destinations/${d.slug}`
 );
-const romanticDestSlugs = romanticDestinations.map(
-  (d) => `/travel/romantic-destinations/${d.slug}`
-);
+const romanticDestSlugs = romanticDestinations
+  .filter((d) => d.category === "romantic-destination")
+  .map((d) => `/travel/romantic-destinations/${d.slug}`);
 
 export const travelPages = [
   "/travel",
@@ -404,6 +404,8 @@ export const staticPagePaths = [
   "/about",
   "/contact",
   "/company",
+  "/editorial-policy",
+  "/affiliate-disclosure",
   "/faq",
   "/privacy-policy",
   "/terms-and-conditions",

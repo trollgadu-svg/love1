@@ -6,7 +6,7 @@ import Link from 'next/link';
 export const CtaSection = memo(function CtaSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-rose-600 to-pink-600 text-white">
-      <div className="max-w-7xl mx-auto text-center">
+      <div className="max-w-6xl mx-auto text-center">
         <h2 className="text-3xl sm:text-4xl font-bold mb-4">
           Celebrate The Woman You Love
         </h2>

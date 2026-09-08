@@ -112,7 +112,7 @@ export default function LoginPage() {
     <Heart className="hidden lg:block absolute bottom-[6%] left-[4%] w-24 h-24 text-pink-200/30 fill-pink-200/30" />
 
     {/* MAIN CONTAINER */}
-    <div className="relative z-10 w-full max-w-7xl grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+    <div className="relative z-10 w-full max-w-6xl grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
 
       {/* LEFT SIDE */}
       <div className="hidden lg:block">

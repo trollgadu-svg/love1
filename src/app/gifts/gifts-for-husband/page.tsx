@@ -647,7 +647,7 @@ Months later, they would return to that story as proof that love can be refreshe
     <main className="min-h-screen bg-white">
       {/* Hero Section */}
       <section className="relative py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-slate-50 via-white to-blue-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="flex flex-wrap gap-2 sm:gap-3 mb-6">
             <span className="inline-block bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold">
               ✓ Reviewed by Relationship Experts
@@ -702,7 +702,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Quick Summary Table */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <p className="text-sm uppercase tracking-[0.35em] text-slate-600 mb-3">Quick Summary</p>
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">Best Gifts For Your Husband At A Glance</h2>
           <div className="overflow-auto rounded-[2rem] border border-slate-200 shadow-sm">
@@ -734,7 +734,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Sticky TOC */}
       <section className="sticky top-16 z-10 bg-white border-b border-slate-200 py-4">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl border border-slate-200 bg-white shadow-sm p-4 md:p-5">
             <div className="mb-3 text-sm font-semibold uppercase tracking-[0.28em] text-slate-600">Jump to</div>
             <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 md:gap-3 text-sm">
@@ -754,11 +754,11 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Gift Finder */}
       <section id="gift-finder" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-slate-50 to-slate-100">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 text-center">
             Gift Finder For The Husband Who Deserves More
           </h2>
-          <p className="text-center text-gray-600 mb-10 max-w-7xl mx-auto">
+          <p className="text-center text-gray-600 mb-10 max-w-6xl mx-auto">
             Browse curated paths for every husband, whenever you want to make the next celebration feel richer, more memorable, and unmistakably personal.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -782,7 +782,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Gift Decision Tree */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-slate-900 text-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold mb-3 text-center">{decisionTree.title}</h2>
           <p className="text-slate-300 text-center mb-10 max-w-2xl mx-auto">Follow this simple flowchart to find the perfect gift based on your budget, occasion, and his personality.</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -812,10 +812,10 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section id="editors-choice" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="rounded-[2rem] bg-slate-950 text-white p-10 shadow-[0_25px_70px_-40px_rgba(15,23,42,0.8)] overflow-hidden">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">The Art Of Gifting A Husband</h2>
-            <p className="max-w-7xl text-slate-200 text-base sm:text-lg leading-relaxed mb-8">
+            <p className="max-w-6xl text-slate-200 text-base sm:text-lg leading-relaxed mb-8">
               The best husband gifts are more than presents. They are stories, rituals, and reminders that say &ldquo;I see you&rdquo; in a way that feels luxurious, editorial, and deeply personal.
             </p>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -839,7 +839,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section id="why-gifts-matter" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="flex flex-wrap gap-2 sm:gap-3 mb-6 justify-center">
             <span className="inline-block bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold">✓ Reviewed by Relationship Experts</span>
             <span className="inline-block bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-semibold">✓ Fact Checked</span>
@@ -879,7 +879,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="rounded-[2rem] bg-slate-950 text-white p-10 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.9)]">
             <blockquote className="text-xl sm:text-2xl font-semibold tracking-tight leading-relaxed">
               &ldquo;The most memorable gifts are not the ones that cost the most. They are the ones that say, I know who you are.&rdquo;
@@ -890,7 +890,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section id="gifts-by-age" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Best Gifts For Husband By Age</h2>
           <p className="text-gray-600 mb-10 text-lg">
             Age shapes his interests, priorities, and the way he wants a gift to feel. Choose a present that matches his decade with sensitivity, style, and purpose.
@@ -915,16 +915,16 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-slate-950 text-white overflow-hidden">
-        <div className="relative max-w-7xl mx-auto rounded-[3rem] overflow-hidden border border-white/10 bg-slate-900/95 shadow-[0_30px_90px_rgba(15,23,42,0.55)]">
+        <div className="relative max-w-6xl mx-auto rounded-[3rem] overflow-hidden border border-white/10 bg-slate-900/95 shadow-[0_30px_90px_rgba(15,23,42,0.55)]">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(56,189,248,0.28),transparent_25%),radial-gradient(circle_at_bottom_right,rgba(59,130,246,0.2),transparent_30%)] pointer-events-none" />
           <div className="relative grid gap-10 lg:grid-cols-[1.7fr_1fr] p-10 sm:p-16">
             <div>
               <span className="text-sm uppercase tracking-[0.3em] text-sky-300">LoveVerse Editorial</span>
               <h2 className="mt-6 text-4xl font-bold">The Gift That Reads Like A Love Letter</h2>
-              <p className="mt-6 max-w-7xl text-lg text-slate-300 leading-relaxed">
+              <p className="mt-6 max-w-6xl text-lg text-slate-300 leading-relaxed">
                 The most luxurious husband gift is one that feels editorial in its curation and intimate in its meaning. Choose something that can become part of his story rather than just another purchase.
               </p>
-              <p className="mt-4 max-w-7xl text-slate-300 leading-relaxed">
+              <p className="mt-4 max-w-6xl text-slate-300 leading-relaxed">
                 This is an opportunity to showcase LoveVerse style: elegant, carefully written, and deeply personal. A beautifully selected item paired with a thoughtful narrative is what turns a gift into a memory.
               </p>
             </div>
@@ -943,7 +943,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Top Gifts */}
       <section id="top-gifts" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
             Top Romantic Gifts For Husband
           </h2>
@@ -968,7 +968,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Trending Gifts */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
             Trending Gifts For Husband (2026)
           </h2>
@@ -1000,7 +1000,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Luxury Gifts */}
       <section id="luxury-gifts" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Luxury Gifts For Husband
           </h2>
@@ -1050,7 +1050,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Personalized Gifts */}
       <section id="personalized-gifts" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-50 to-slate-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
             Personalized Gifts For Husband
           </h2>
@@ -1070,7 +1070,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section id="new-husband-gifts" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Best Gifts For New Husband</h2>
           <p className="text-gray-600 mb-10 text-lg">
             Whether he is newly married or celebrating a decade together, these ideas are designed to mark the moment with warmth and sophistication.
@@ -1096,7 +1096,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Anniversary & Special Occasion */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             Anniversary & Special Occasion Gifts
           </h2>
@@ -1138,7 +1138,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Experience Gifts - Combined */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-blue-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
             Experience Gifts For Husband
           </h2>
@@ -1157,7 +1157,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="rounded-[2rem] bg-slate-900 text-white p-10 shadow-[0_20px_60px_-30px_rgba(15,23,42,0.9)]">
             <blockquote className="text-2xl leading-relaxed">
               &ldquo;Luxury is a detail; love is the story it carries. The right gift whispers her message every time he uses it.&rdquo;
@@ -1168,7 +1168,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section id="gift-by-personality" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Husband Gift Ideas By Personality</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {personalityGifts.map((personality, index) => (
@@ -1190,7 +1190,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section id="gift-by-occasion" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Gifts For Husband By Occasion</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {occasionGifts.map((occasion) => (
@@ -1213,7 +1213,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Last Minute & Handmade Gifts */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Last Minute Gifts For Husband</h2>
           <p className="text-gray-600 mb-4 text-lg">No time to plan? These thoughtful last-minute ideas feel anything but rushed.</p>
           <div className="bg-amber-50 rounded-2xl p-6 mb-8 border border-amber-200 shadow-sm">
@@ -1236,7 +1236,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-purple-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Handmade Gifts For Husband</h2>
           <p className="text-gray-600 mb-4 text-lg">DIY gifts carry the most emotional weight because they show time, effort, and love.</p>
           <div className="bg-white rounded-2xl p-6 mb-8 border border-purple-200 shadow-sm">
@@ -1260,7 +1260,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Long Distance Gifts */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-indigo-50 to-blue-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Long Distance Husband Gifts</h2>
           <p className="text-gray-600 mb-8 text-lg">Bridge the miles with gifts that keep you connected no matter the distance.</p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -1275,7 +1275,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section id="gift-timeline" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Husband Gift Timeline</h2>
           <div className="space-y-6">
             {timelineSteps.map((step, index) => (
@@ -1296,7 +1296,7 @@ Months later, they would return to that story as proof that love can be refreshe
       </section>
 
       <section id="loveverse-stories" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-slate-100">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <p className="text-sm uppercase tracking-[0.35em] text-blue-700 mb-3">LoveVerse Husband Stories</p>
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">Real Husband Stories That Make Gifts Feel Alive</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -1317,7 +1317,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Comparison Chart */}
       <section id="comparison-table" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <p className="text-sm uppercase tracking-[0.35em] text-slate-600 mb-3">Comparison Chart</p>
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">Gift Type Comparison</h2>
           <div className="overflow-auto rounded-[2rem] border border-slate-200 shadow-sm">
@@ -1347,7 +1347,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Budget Friendly */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-green-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
             Budget Friendly Gifts For Husband
           </h2>
@@ -1382,7 +1382,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* How To Choose */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             How To Choose The Perfect Gift For Your Husband
           </h2>
@@ -1428,7 +1428,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Mistakes to Avoid */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             Gift Mistakes To Avoid
           </h2>
@@ -1450,7 +1450,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* People Also Ask */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">People Also Ask</h2>
           <div className="space-y-4">
             {peopleAlsoAsk.map((item, idx) => (
@@ -1474,7 +1474,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* FAQ */}
       <section id="faqs" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             Frequently Asked Questions
           </h2>
@@ -1502,7 +1502,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Related Guides */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-gray-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
             Related Gift Guides
           </h2>
@@ -1534,7 +1534,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Long-Form SEO Article */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto prose prose-slate prose-lg">
+        <div className="max-w-6xl mx-auto prose prose-slate prose-lg">
           <h2>Gifts For Husband: Practical, Romantic, and Memorable</h2>
           <p>
             Select gifts that honor his hobbies and show your support. Combine utility with sentiment&mdash;engraving, quality materials, and shared experiences make gifts meaningful.
@@ -1565,7 +1565,7 @@ Months later, they would return to that story as proof that love can be refreshe
 
       {/* Final CTA */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-slate-600 to-blue-600 text-white">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">
             Show Him How Much He Means To You
           </h2>

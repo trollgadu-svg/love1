@@ -265,7 +265,7 @@ export function CompanionPanel({ article, toc, keyTakeaways, quote }: CompanionP
             <h4 className="text-[10px] font-semibold text-white uppercase tracking-wider">Weekly Love Tips</h4>
           </div>
           <p className="text-xs text-slate-400 mb-3 leading-relaxed">
-            Expert advice delivered to your inbox.
+            Practical advice delivered to your inbox.
           </p>
           <div className="flex gap-1.5">
             <input

@@ -121,7 +121,7 @@ export default function Preview() {
         <div className="absolute left-1/2 top-1/2 h-[520px] w-[min(920px,100vw)] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#A78BFA]/10 blur-[120px]" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl">
+      <div className="relative z-10 mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

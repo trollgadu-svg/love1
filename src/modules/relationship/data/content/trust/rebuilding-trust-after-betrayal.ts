@@ -128,32 +128,32 @@ const article: Article = {
         title: "Consistency beats intensity every time",
         content:
           "Grand gestures feel reassuring but rebuild little. A hundred small, reliable moments rebuild far more trust than one dramatic apology. The partner who shows up consistently, keeps small promises, and remains steady over months is the one who truly rebuilds trust. Intensity is exciting; consistency is trustworthy.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-timeline",
         title: "The hurt partner owns the timeline",
         content:
           "One of the most common mistakes in trust repair is the betrayer trying to rush the process. Statements like 'How long do I have to keep apologising?' or 'When will you be over this?' undermine healing. The person who was hurt gets to decide when they feel safe enough to move forward. Pushing for resolution before the hurt partner is ready is itself a form of boundary violation.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-transparency",
         title: "Offer transparency before it is requested",
         content:
           "The most powerful trust-rebuilding gesture is offering information before being asked. When the betrayer voluntarily shares their location, phone, or schedule without being prompted, it signals genuine commitment to change. When transparency has to be demanded, it feels like pulling teeth and provides far less reassurance.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-self-care",
         title: "Both partners need individual support",
         content:
           "Couples therapy is essential, but individual therapy is equally important. The hurt partner needs space to process trauma without worrying about their partner's feelings. The betrayer needs to understand the underlying issues that led to their choices. Both need to heal as individuals to heal as a couple.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -254,7 +254,7 @@ const article: Article = {
   seo: {
     title: "How to Rebuild Trust After It's Been Broken: Step-by-Step (2026)",
     description:
-      "A therapist-backed, step-by-step guide to rebuilding trust after betrayal - accountability, transparency and consistency that actually works. Includes infidelity recovery, emotional affairs, and when to let go.",
+      "A research-informed, step-by-step guide to rebuilding trust after betrayal - accountability, transparency and consistency that actually works. Includes infidelity recovery, emotional affairs, and when to let go.",
     canonical:
       "https://www.myloveverse.com/relationship-advice/trust/rebuilding-trust-after-betrayal",
     ogImage: HUB_OG_IMAGE,

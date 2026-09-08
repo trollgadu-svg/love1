@@ -52,7 +52,7 @@ export function ReadingExperience({
     <div className="reading-experience">
       <ReadingProgress />
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="lg:grid lg:grid-cols-12 lg:gap-12">
           {/* Main content */}
           <div className="lg:col-span-9">

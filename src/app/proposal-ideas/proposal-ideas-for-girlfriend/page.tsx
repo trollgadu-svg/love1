@@ -1464,7 +1464,7 @@ const internalLinks = [
   { href: "/quotes/love-proposal-quotes", label: "Love Proposal Quotes" },
   { href: "/love-letters/proposal-love-letters", label: "Proposal Love Letters" },
   { href: "/love-tools/relationship-compatibility-test", label: "Relationship Compatibility Test" },
-  { href: "/love-tools/love-calculator", label: "Love Calculator" },
+  { href: "/love-games/love-calculator", label: "Love Calculator" },
 ];
 
 const categoryLabels: Record<string, string> = {
@@ -2517,7 +2517,7 @@ export default function ProposalIdeasForGirlfriendPage() {
                   { href: "/messages/proposal-messages", label: "Proposal Messages" },
                   { href: "/quotes/love-proposal-quotes", label: "Proposal Quotes" },
                   { href: "/love-tools/relationship-compatibility-test", label: "Relationship Compatibility Test" },
-                  { href: "/love-tools/love-calculator", label: "Love Calculator" },
+                  { href: "/love-games/love-calculator", label: "Love Calculator" },
                 ].map((link) => (
                   <Link
                     key={link.href}
@@ -2546,7 +2546,7 @@ export default function ProposalIdeasForGirlfriendPage() {
               <div className="mt-10 grid gap-6 sm:grid-cols-3">
                 <div className="rounded-xl border border-[#171717]/10 p-6">
                   <Shield size={24} className="text-[#B76E79]" aria-hidden="true" />
-                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Expert-Backed Content</h3>
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Editorially Reviewed Content</h3>
                   <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
                     Every proposal guide is researched and reviewed by relationship experts and wedding planners to ensure accuracy and actionable advice.
                   </p>

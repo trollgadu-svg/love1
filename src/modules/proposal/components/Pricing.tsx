@@ -8,7 +8,7 @@ import { packages } from "../constants";
 export default function Pricing() {
   return (
     <section id="pricing" className="relative overflow-hidden px-4 py-24 sm:px-6" aria-label="Plans and pricing">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="text-center">
           <p className="text-[11px] font-semibold uppercase tracking-[0.32em] text-[#c9a84c]">Pricing</p>
           <h2 className="mt-4 text-4xl font-extrabold tracking-tight text-[#f4efe6] sm:text-5xl">

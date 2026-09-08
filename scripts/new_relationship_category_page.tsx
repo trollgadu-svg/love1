@@ -797,7 +797,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
     <main className="min-h-screen bg-[#fbf5f9]">
       <section className="relative overflow-hidden py-20" style={{ background: theme.hero }}>
         <div className="absolute inset-x-0 top-0 h-96 bg-[radial-gradient(circle_at_top,_rgba(0,0,0,0.08),_transparent_40%)] blur-3xl" />
-        <div className="relative max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="relative max-w-6xl mx-auto px-5 sm:px-8">
           <nav className="text-sm font-medium text-slate-700">
             <Link href="/relationship-advice" className="hover:underline">
               Relationship Advice
@@ -852,7 +852,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-5 sm:px-8 py-16">
+      <section className="max-w-6xl mx-auto px-5 sm:px-8 py-16">
         <div className="grid gap-10 lg:grid-cols-[1.3fr_0.7fr]">
           <div className="space-y-10">
             <div className="grid gap-5 sm:grid-cols-3">
@@ -1007,7 +1007,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
       </section>
 
       <section className="bg-[#f9f5fb] py-20">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="max-w-6xl mx-auto px-5 sm:px-8">
           <div className="rounded-[32px] border border-[rgba(15,23,42,0.08)] bg-white p-10 shadow-[0_35px_90px_rgba(15,23,42,0.06)]">
             <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
               <div>

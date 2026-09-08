@@ -57,9 +57,9 @@ const categories = [
 export default function GiftIdeasShowcase() {
   return (
     <section className="py-14 sm:py-28 lg:py-32 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
-        <div className="text-center max-w-7xl mx-auto mb-10 sm:mb-20">
+        <div className="text-center max-w-6xl mx-auto mb-10 sm:mb-20">
           <span className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-[#FFF5F8] border border-[#F7D7E1] text-[#D16D8A] text-[9px] sm:text-xs uppercase tracking-[0.3em]">
             <Gift className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
             Gift Guides

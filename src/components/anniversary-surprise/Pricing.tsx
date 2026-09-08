@@ -17,7 +17,7 @@ export default function Pricing() {
 
   return (
     <section id="pricing" className="relative overflow-hidden px-4 py-24 sm:px-6" aria-label="Pricing">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="text-center">
           <span className="text-xs font-medium uppercase tracking-[0.3em] text-pink-400">Pricing</span>
           <h2 className="font-playfair mt-4 text-3xl font-bold text-white sm:text-5xl">

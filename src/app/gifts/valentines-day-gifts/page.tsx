@@ -677,7 +677,7 @@ function TableOfContents() {
 /* Section Separator */
 function SectionSeparator() {
   return (
-    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-hidden="true">
+    <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8" aria-hidden="true">
       <div className="relative py-8">
         <div className="absolute inset-0 flex items-center">
           <div className="w-full border-t border-[#e5ddd0]" />
@@ -837,7 +837,7 @@ export default function ValentinesDayGiftsPage() {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(201,169,110,0.06),transparent_50%)]" aria-hidden="true" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,rgba(201,169,110,0.04),transparent_50%)]" aria-hidden="true" />
 
-          <div className="relative mx-auto w-full max-w-7xl">
+          <div className="relative mx-auto w-full max-w-6xl">
             <div className="grid gap-12 lg:grid-cols-[1.3fr_0.8fr] lg:items-center">
               <motion.div
                 initial="hidden"
@@ -853,7 +853,7 @@ export default function ValentinesDayGiftsPage() {
                     <span className="mt-2 block">DAY GIFTS</span>
                   </h1>
                 </motion.div>
-                <motion.p variants={fadeUp} className="mt-6 max-w-7xl text-2xl font-light leading-relaxed text-white/80">
+                <motion.p variants={fadeUp} className="mt-6 max-w-6xl text-2xl font-light leading-relaxed text-white/80">
                   101 Romantic, Luxury &<br />
                   Personalized Gift Ideas
                 </motion.p>
@@ -913,7 +913,7 @@ export default function ValentinesDayGiftsPage() {
 
         {/* ─── STICKY NAV ─── */}
         <section className="sticky top-0 z-40 border-b border-[#e5ddd0] bg-white/95 backdrop-blur-md py-3" role="navigation" aria-label="Section navigation">
-          <div className="mx-auto flex max-w-7xl overflow-x-auto whitespace-nowrap items-center gap-2 px-4 sm:px-6 scrollbar-hide">
+          <div className="mx-auto flex max-w-6xl overflow-x-auto whitespace-nowrap items-center gap-2 px-4 sm:px-6 scrollbar-hide">
             {[
               { label: 'Featured', href: '#featured-collections' },
               { label: "Editor's Choice", href: '#editor-choice' },
@@ -938,7 +938,7 @@ export default function ValentinesDayGiftsPage() {
           </div>
         </section>
 
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="flex gap-8">
             {/* Sidebar TOC */}
             <aside className="hidden lg:block w-56 shrink-0 pt-20">
@@ -1016,7 +1016,7 @@ export default function ValentinesDayGiftsPage() {
                 className="bg-white -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-12 border-y border-[#e5ddd0]"
                 aria-label="Editorial trust information"
               >
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-6xl">
                   <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
                     <div className="flex items-start gap-4">
                       <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#C9A96E]/10">
@@ -1374,7 +1374,7 @@ export default function ValentinesDayGiftsPage() {
                   whileInView="visible"
                   viewport={{ once: true, margin: '-50px' }}
                   variants={staggerContainer}
-                  className="mx-auto max-w-7xl"
+                  className="mx-auto max-w-6xl"
                 >
                   <div className="mb-12 text-center">
                     <SectionBadge label="Decision Guide" />
@@ -1747,7 +1747,7 @@ export default function ValentinesDayGiftsPage() {
                 variants={fadeIn}
                 className="bg-[#111111] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-16"
               >
-                <div className="mx-auto max-w-7xl text-center">
+                <div className="mx-auto max-w-6xl text-center">
                   <Quote className="mx-auto h-8 w-8 text-[#C9A96E]/30 mb-4" aria-hidden="true" />
                   <blockquote className="text-2xl font-light text-white/90 italic">
                     &ldquo;The best Valentine's gifts are reminders that someone was paying attention to the small details of who you are.&rdquo;
@@ -2104,7 +2104,7 @@ export default function ValentinesDayGiftsPage() {
                 variants={fadeIn}
                 className="bg-[#111111] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-16"
               >
-                <div className="mx-auto max-w-7xl text-center">
+                <div className="mx-auto max-w-6xl text-center">
                   <Quote className="mx-auto h-8 w-8 text-[#C9A96E]/30 mb-4" aria-hidden="true" />
                   <blockquote className="text-2xl font-light text-white/90 italic">
                     &ldquo;The most valuable Valentine's gift is your partner knowing that you see them — completely, honestly, and with intention.&rdquo;
@@ -2257,7 +2257,7 @@ export default function ValentinesDayGiftsPage() {
                 variants={fadeIn}
                 className="bg-[#111111] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-20"
               >
-                <div className="mx-auto max-w-7xl text-center">
+                <div className="mx-auto max-w-6xl text-center">
                   <p className="text-xs uppercase tracking-[0.35em] text-[#C9A96E]/60">Make it unforgettable</p>
                   <h2 className="mt-4 text-3xl font-light text-white sm:text-4xl lg:text-5xl">
                     Make this Valentine's Day the one they remember

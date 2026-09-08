@@ -929,7 +929,7 @@ export default function DateIdeasIndiaPage() {
 
       <article className="bg-white">
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-6">
+        <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-6">
           <ol className="flex flex-wrap items-center gap-1.5 text-sm text-gray-500">
             <li>
               <Link href="/" className="hover:text-pink-600">
@@ -950,7 +950,7 @@ export default function DateIdeasIndiaPage() {
         </nav>
 
         {/* Hero */}
-        <header className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-8 pb-10">
+        <header className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-8 pb-10">
           <div className="max-w-3xl">
             <p className="inline-flex items-center gap-2 rounded-full border border-pink-200 bg-pink-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-pink-600">
               <Heart className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1040,7 +1040,7 @@ export default function DateIdeasIndiaPage() {
         </header>
 
         {/* Body: Sticky TOC (desktop) + Content */}
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-14 lg:grid lg:grid-cols-[260px_1fr] lg:gap-12">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pb-14 lg:grid lg:grid-cols-[260px_1fr] lg:gap-12">
           {/* Sticky TOC with scroll-spy (desktop only) */}
           <aside className="hidden lg:block" aria-label="On this page">
             <IndiaToc items={tocItems} />

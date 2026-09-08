@@ -23,7 +23,7 @@ export const HeroSection = memo(function HeroSection() {
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto max-w-7xl">
+      <div className="relative mx-auto max-w-6xl">
         <p className="text-sm uppercase tracking-[0.32em] text-amber-700">
           LoveVerse Gift Guide
         </p>

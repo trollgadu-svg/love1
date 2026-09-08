@@ -348,7 +348,7 @@ export function MessageCollectionPage({
       <section className="relative px-4 sm:px-6 lg:px-10 pt-6 sm:pt-8 lg:pt-10 pb-24 sm:pb-32">
         <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent" />
 
-        <div className="max-w-7xl mx-auto relative">
+        <div className="max-w-6xl mx-auto relative">
           {/* ===== HERO SECTION ===== */}
           <div className="flex flex-col items-center text-center pb-10 sm:pb-14 lg:pb-16 relative z-20">
             <div className="flex justify-center mb-5 sm:mb-6">
@@ -417,7 +417,7 @@ export function MessageCollectionPage({
             )}
 
             {aeoContent && isFirstPage && (
-              <div className="max-w-7xl mx-auto mb-6 sm:mb-8">
+              <div className="max-w-6xl mx-auto mb-6 sm:mb-8">
                 <div className="rounded-[20px] border border-[#EDE8E2] bg-white p-4 sm:p-6 shadow-sm">
                   <div className="flex items-center gap-2 mb-3">
                     <Brain className="w-4 h-4 sm:w-5 sm:h-5 text-[#D4AF37]" strokeWidth={1.5} />

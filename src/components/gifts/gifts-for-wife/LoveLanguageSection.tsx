@@ -6,7 +6,7 @@ import { loveLanguageSections } from '@/data/gifts-for-wife/data';
 export const LoveLanguageSection = memo(function LoveLanguageSection() {
   return (
     <section id="love-language" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
           Love Language Gift Ideas
         </h2>

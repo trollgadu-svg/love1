@@ -821,7 +821,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- HERO SECTION ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             {/* BADGE */}
             <div className="mb-4 sm:mb-8">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-emerald-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
@@ -838,7 +838,7 @@ export default function GreenFlagTestPage() {
                   Your Relationship?
                 </span>
               </h1>
-              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Discover the green flags that indicate
                 trust, respect, communication,
                 emotional safety, and long-term relationship success.
@@ -887,7 +887,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- QUIZ SECTION ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-emerald-500/10 via-teal-500/5 to-amber-500/5">
               {results && showScoreCard ? (
                 /* ---------- RESULTS ---------- */
@@ -914,7 +914,7 @@ export default function GreenFlagTestPage() {
                       <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" />
                       {levelInfo?.subtitle || ""}
                     </p>
-                    <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-7xl mx-auto font-medium mt-1 sm:mt-2 px-2 sm:px-0">
+                    <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-6xl mx-auto font-medium mt-1 sm:mt-2 px-2 sm:px-0">
                       {levelInfo?.description}
                     </p>
                   </div>
@@ -993,7 +993,7 @@ export default function GreenFlagTestPage() {
                         Personalized LoveVerse Advice
                       </div>
                     </div>
-                    <div className="text-center max-w-7xl mx-auto">
+                    <div className="text-center max-w-6xl mx-auto">
                       <p className="text-white/70 text-[13px] sm:text-base leading-relaxed font-medium px-2 sm:px-0">
                         Your strongest asset is{" "}
                         <span className="text-emerald-400 font-bold">{results.strongestCategory}</span>.
@@ -1065,17 +1065,17 @@ export default function GreenFlagTestPage() {
                         Green Flags?
                       </span>
                     </h2>
-                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">
+                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto px-2 sm:px-0">
                       Green flags are healthy relationship behaviors
                       that indicate trust, respect, emotional maturity,
                       good communication, and long-term compatibility.
                     </p>
-                    <p className="text-white/40 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">
+                    <p className="text-white/40 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">
                       This assessment helps identify strengths
                       within your relationship.
                     </p>
                   </div>
-                  <div className="grid grid-cols-4 gap-1.5 sm:gap-3 max-w-7xl mx-auto">
+                  <div className="grid grid-cols-4 gap-1.5 sm:gap-3 max-w-6xl mx-auto">
                     {CATEGORIES.map((cat) => (
                       <div
                         key={cat.id}
@@ -1198,7 +1198,7 @@ export default function GreenFlagTestPage() {
           ]},
         ].map((section, si) => (
           <section key={si} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
                 <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                   {section.title}
@@ -1228,7 +1228,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- SEO: Green Flags vs Red Flags ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3 sm:mb-6">
                 Green Flags vs Red Flags
@@ -1278,7 +1278,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- SEO: Signs Of A Healthy Relationship ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Signs Of A Healthy Relationship
@@ -1298,7 +1298,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- SEO: How To Build A Strong Relationship ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 How To Build A Strong Relationship
@@ -1317,7 +1317,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- SEO: Can Green Flags Predict Long-Term Success ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Can Green Flags Predict Long-Term Success?
@@ -1334,7 +1334,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- SEO: Healthy Relationship Habits ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 Healthy Relationship Habits
@@ -1354,7 +1354,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- FAQ ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/8 via-teal-500/5 to-amber-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1401,7 +1401,7 @@ export default function GreenFlagTestPage() {
 
         {/* ---------- RELATED TOOLS ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
@@ -1417,7 +1417,7 @@ export default function GreenFlagTestPage() {
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Discover more romantic tools to explore your relationships, check compatibility, and celebrate your unique love story.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">

@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Good Night Love Letters – Romantic | LoveVerse",
+  title:"20+ Best Good Night Love Letters – Romantic | LoveVerse",
 
   description:
-    "Discover 100+ good night love letters, romantic bedtime messages, heartfelt letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special.",
+    "Discover 20 good night love letters, romantic bedtime messages, heartfelt letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special.",
 
   keywords: [
     "good night love letters",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Good Night Love Letters – Romantic Bedtime Messages (2026) | LoveVerse",
+      "20+ Good Night Love Letters – Romantic Bedtime Messages (2026) | LoveVerse",
 
     description:
       "Read romantic good night love letters, heartfelt bedtime messages, emotional letter examples, and meaningful templates to end the day with love.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
+    title: "20+ Best Good Night Love Letters – Romantic (2026) | LoveVerse",
 
     description:
       "Discover romantic good night love letters, heartfelt bedtime messages, and beautiful templates to end your loved one's day with love.",

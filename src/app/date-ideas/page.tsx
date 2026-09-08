@@ -262,7 +262,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── FEATURED CATEGORIES ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-12 md:py-20">
+        <section className="max-w-6xl mx-auto px-5 py-12 md:py-20">
           <div className="text-center mb-8 md:mb-14">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Curated Collections</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -294,7 +294,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── INDIA PREMIUM CARD ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-12">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-12">
           <Link
             href="/date-ideas/india"
             className="group relative block overflow-hidden rounded-2xl md:rounded-3xl border border-white/5 bg-gradient-to-r from-amber-500/10 via-rose-500/5 to-transparent p-6 md:p-10 transition-all duration-500 hover:border-amber-500/20 hover:from-amber-500/15"
@@ -327,7 +327,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── WORLD PREMIUM CARD ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-4 md:py-8">
+        <section className="max-w-6xl mx-auto px-5 py-4 md:py-8">
           <Link
             href="/date-ideas/world"
             className="group relative block overflow-hidden rounded-2xl md:rounded-3xl border border-white/5 bg-gradient-to-r from-sky-500/10 via-indigo-500/5 to-transparent p-6 md:p-10 transition-all duration-500 hover:border-sky-500/20 hover:from-sky-500/15"
@@ -360,7 +360,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── MOOD FILTER ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
           <div className="text-center mb-6 md:mb-10">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Find Your Vibe</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -387,7 +387,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── DATE CATEGORIES ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
           <div className="text-center mb-6 md:mb-10">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Curated For You</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -414,7 +414,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── TRENDING (NO IMAGES - ICON CARDS) ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
           <div className="text-center mb-6 md:mb-10">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Trending Now</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -441,7 +441,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── DATE IDEAS GRID ─────── */}
-        <section id="collection" className="max-w-7xl mx-auto px-5 pb-8 md:pb-20">
+        <section id="collection" className="max-w-6xl mx-auto px-5 pb-8 md:pb-20">
           <div className="text-center mb-8 md:mb-16">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Explore Experiences</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight mb-3 md:mb-4">
@@ -457,7 +457,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── BROWSE BY OCCASION ─────── */}
-        <section id="categories" className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+        <section id="categories" className="max-w-6xl mx-auto px-5 py-8 md:py-16">
           <div className="text-center mb-6 md:mb-10">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Topical Clusters</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -482,7 +482,7 @@ export default function DateIdeasPage() {
         </section>
 
         {/* ─────── LOCATIONS: INDIA ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
           <div className="text-center mb-6 md:mb-10">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Destinations</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">

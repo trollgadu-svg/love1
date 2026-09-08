@@ -249,7 +249,7 @@ function SectionWrapper({ id, title, subtitle, children, className = '' }: {
 }) {
   return (
     <section id={id} className={`py-16 px-4 sm:px-6 lg:px-8 ${className}`}>
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-10 text-center">
           <h2 className="font-playfair text-3xl font-bold text-gray-900 sm:text-4xl">{title}</h2>
           {subtitle && <p className="mt-3 text-gray-600 max-w-2xl mx-auto">{subtitle}</p>}
@@ -315,7 +315,7 @@ function SearchIntentLinks() {
 
   return (
     <section className="py-8 px-4 sm:px-6 lg:px-8 bg-gray-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <p className="mb-4 text-center text-sm font-semibold uppercase tracking-wider text-gray-500">Popular Gift Categories</p>
         <div className="flex flex-wrap justify-center gap-2">
           {links.map((link) => (

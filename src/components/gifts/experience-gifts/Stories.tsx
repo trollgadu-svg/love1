@@ -4,7 +4,7 @@ import { CoupleStory } from '@/data/experience-gifts/stories';
 export function Stories({ stories }: { stories: CoupleStory[] }) {
   return (
     <section className="bg-[#F8F5EF] px-4 py-20 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <span className="inline-block text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">
           LoveVerse Stories
         </span>
@@ -62,13 +62,13 @@ export function Stories({ stories }: { stories: CoupleStory[] }) {
 export function CTASection() {
   return (
     <section className="bg-[#111111] px-4 py-20 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl text-center">
+      <div className="mx-auto max-w-6xl text-center">
         <span className="inline-block text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">LoveVerse</span>
         <h2 className="mt-6 text-3xl font-light leading-tight text-white sm:text-4xl lg:text-5xl">
           Turn your next gift into a{' '}
           <span className="font-serif italic text-[#C9A96E]">memory you keep forever</span>
         </h2>
-        <p className="mx-auto mt-6 max-w-7xl text-base leading-relaxed text-white/50">
+        <p className="mx-auto mt-6 max-w-6xl text-base leading-relaxed text-white/50">
           Choose an experience that feels personal, elevated, and easy to enjoy. The right gift is not just a present — it is a moment you both remember together.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">

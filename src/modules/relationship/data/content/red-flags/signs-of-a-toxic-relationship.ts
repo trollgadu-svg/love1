@@ -19,7 +19,7 @@ const article: Article = {
   slug: "signs-of-a-toxic-relationship",
   title: "Signs of a Toxic Relationship: 30 Warning Signs You Should Not Ignore",
   subtitle:
-    "Recognise the patterns of emotional abuse, manipulation, gaslighting, control, and isolation. A therapist-backed guide to identifying toxicity and knowing what to do next.",
+    "Recognise the patterns of emotional abuse, manipulation, gaslighting, control, and isolation. A research-informed guide to identifying toxicity and knowing what to do next.",
   excerpt:
     "Learn the 30 clearest signs of a toxic relationship, including emotional abuse, manipulation, gaslighting, controlling behaviour, and isolation. Includes expert tips, real examples, when to leave, and how to get help.",
   category: category("red-flags"),
@@ -315,32 +315,32 @@ const article: Article = {
         title: "Trust your gut — it is usually right",
         content:
           "If something feels wrong in your relationship, pay attention. Your intuition often recognises toxic patterns before your conscious mind does. Do not dismiss your feelings as 'overreacting.' Your body and emotions are giving you important information about whether this relationship is safe for you.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-patterns",
         title: "Look at patterns, not apologies",
         content:
           "Toxic partners can be very convincing when they apologise. The key question is not whether they apologise — it is whether their behaviour changes. If the same patterns keep repeating despite promises to change, the apologies are not genuine. Real change requires consistent action over time.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-not-your-fault",
         title: "It is not your fault, and you cannot fix it alone",
         content:
           "Toxic behaviour is the responsibility of the person doing it, not the person receiving it. You cannot love someone out of being toxic. You cannot be perfect enough, patient enough, or understanding enough to fix a toxic dynamic on your own. Both people must be willing to change, and in toxic relationships, the toxic partner often is not.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-you-deserve-better",
         title: "You deserve a relationship that feels safe",
         content:
           "You deserve to be in a relationship where you feel safe, respected, and free to be yourself. You deserve a partner who builds you up, not tears you down. You deserve love that is calm and consistent, not chaotic and conditional. You deserve to feel seen, heard, and valued. Do not settle for less.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -465,7 +465,7 @@ const article: Article = {
   seo: {
     title: "Signs of a Toxic Relationship: 30 Warning Signs & How to Get Help (2026)",
     description:
-      "Recognise the 30 clearest signs of a toxic relationship, including emotional abuse, manipulation, gaslighting, control, and isolation. Expert-backed guide on when to leave and how to get help.",
+      "Recognise the 30 clearest signs of a toxic relationship, including emotional abuse, manipulation, gaslighting, control, and isolation. editorially reviewed guide on when to leave and how to get help.",
     canonical: "https://www.myloveverse.com/relationship-advice/red-flags/signs-of-a-toxic-relationship",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Signs of a toxic relationship — 30 warning signs guide",

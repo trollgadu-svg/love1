@@ -13,7 +13,7 @@ export default function DateIdeaQuote({ quote }: Props) {
       <div className="absolute inset-0 bg-[#0a0a0f]" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-amber-500/[0.03] rounded-full blur-[150px]" />
 
-      <div className="relative max-w-7xl mx-auto px-5 md:px-6 lg:px-10">
+      <div className="relative max-w-6xl mx-auto px-5 md:px-6 lg:px-10">
         <blockquote className="text-center">
           {/* Decorative quote mark */}
           <div className="inline-flex items-center justify-center w-12 h-12 md:w-16 md:h-16 rounded-full border border-amber-500/10 bg-white/[0.02] mb-6 md:mb-8">

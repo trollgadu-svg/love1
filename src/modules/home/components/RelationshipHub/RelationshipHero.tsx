@@ -16,7 +16,7 @@ export function RelationshipHero() {
       {/* Noise Texture */}
       <div className="absolute inset-0 opacity-[0.02] bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJmIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjc1Ii8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsdGVyPSJ1cmwoI2YpIiBvcGFjaXR5PSIwIi8+PC9zdmc+')] pointer-events-none" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-10 md:py-14">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-10 md:py-14">
         {/* Headline - Single line */}
         <h2 className="font-['Playfair_Display'] text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.15] mb-3">
           <span className="text-gray-900">Relationship </span>
@@ -24,8 +24,8 @@ export function RelationshipHero() {
         </h2>
 
         {/* Subtitle - 2 lines max */}
-        <p className="max-w-7xl mx-auto text-sm sm:text-base md:text-lg text-gray-500 mb-6 leading-relaxed line-clamp-2">
-          Expert-backed relationship advice, dating tips, trust-building guides, communication strategies and healthy relationship resources.
+        <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-gray-500 mb-6 leading-relaxed line-clamp-2">
+          editorially reviewed relationship advice, dating tips, trust-building guides, communication strategies and healthy relationship resources.
         </p>
 
         {/* CTA Buttons */}

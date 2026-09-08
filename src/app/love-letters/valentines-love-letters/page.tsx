@@ -7,10 +7,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Valentine's Love Letters for Couples | LoveVerse",
+  title:"15+ Valentine's Love Letters for Couples | LoveVerse",
 
   description:
-    "Discover 100+ Valentine's love letters, romantic Valentine messages, heartfelt letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special on Valentine's Day.",
+    "Discover 15 Valentine's love letters, romantic Valentine messages, heartfelt letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special on Valentine's Day.",
 
   keywords: [
     "valentines love letters",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Valentine's Love Letters for Couples (2026) | LoveVerse",
+      "15+ Valentine's Love Letters for Couples (2026) | LoveVerse",
 
     description:
       "Read romantic Valentine's love letters, heartfelt messages, emotional letter examples, and meaningful templates to celebrate Valentine's Day with someone you love.",
@@ -95,7 +95,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Valentine",
+    title: "15+ Valentine",
 
     description:
       "Discover romantic Valentine's love letters, heartfelt messages, and beautiful templates to make Valentine's Day unforgettable.",

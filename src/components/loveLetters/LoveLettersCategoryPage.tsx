@@ -47,7 +47,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
       <div className="min-h-screen bg-[#FAFAF8] flex items-center justify-center">
         <div className="text-center">
           <h1 className="text-3xl font-bold text-[#1A1A2E] font-playfair mb-4">Category Not Found</h1>
-          <p className="text-gray-500 mb-6 font-poppins">The love letter category you're looking for doesn't exist yet.</p>
+          <p className="text-gray-500 mb-6 font-poppins">The love letter category you&apos;re looking for doesn&apos;t exist yet.</p>
           <Link
             href="/love-letters"
             className="inline-flex items-center gap-2 px-6 py-3 bg-[#1A1A2E] text-white rounded-full font-medium hover:bg-[#2A2A4E] transition-all"
@@ -151,9 +151,13 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                 </span>
               </h1>
 
-              <p className="text-gray-500 font-poppins text-sm sm:text-base leading-relaxed max-w-6xl mx-auto mb-10">
-                Discover beautifully written {categoryName.toLowerCase() || "love"} letters that express romance, appreciation, gratitude, deep emotions, and everlasting love. Perfect for every special moment and every relationship.
-              </p>
+              <div className="text-gray-500 font-poppins text-sm sm:text-base leading-relaxed max-w-6xl mx-auto mb-10 space-y-4">
+                {category.intro
+                  ? category.intro.split("\n\n").map((paragraph, paragraphIndex) => (
+                      <p key={paragraphIndex}>{paragraph}</p>
+                    ))
+                  : `Discover beautifully written ${categoryName.toLowerCase() || "love"} letters that express romance, appreciation, gratitude, deep emotions, and everlasting love. Perfect for every special moment and every relationship.`}
+              </div>
 
               <div className="flex flex-wrap justify-center gap-4">
                 <Link
@@ -266,7 +270,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                   When Should You Send One?
                 </h2>
                 <p className="text-gray-500 leading-relaxed font-poppins text-sm sm:text-base">
-                  In today's fast-paced digital world, taking the time to write a thoughtful love letter stands out as one of the most romantic and meaningful things you can do. Whether you're celebrating a special occasion, apologizing after a disagreement, or simply wanting to remind {recipient} how much they mean to you, these letters provide the perfect words when you need them most.
+                  In today&apos;s fast-paced digital world, taking the time to write a thoughtful love letter stands out as one of the most romantic and meaningful things you can do. Whether you&apos;re celebrating a special occasion, apologizing after a disagreement, or simply wanting to remind {recipient} how much they mean to you, these letters provide the perfect words when you need them most.
                 </p>
               </div>
             </div>
@@ -310,11 +314,11 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
           <section id="featured-letter" className="px-5 lg:px-10 pb-16">
             <div className="max-w-6xl mx-auto">
               <div className="flex items-center gap-3 mb-6">
-                <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Editor's Choice</span>
+                <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Editor&apos;s Choice</span>
                 <div className="h-px flex-1 bg-[#EFE7DB]" />
               </div>
               <p className="text-gray-400 text-xs mb-8 tracking-wide">
-                Most Loved Letter &mdash; our readers' favorite in this collection.
+                Most Loved Letter &mdash; our readers&apos; favorite in this collection.
               </p>
             </div>
 
@@ -411,7 +415,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                               The Power of Written Words
                             </h3>
                             <p className="text-gray-300 text-sm leading-relaxed max-w-6xl mx-auto font-poppins">
-                              When you write a love letter, you're not just sharing feelings&mdash;you're creating a timeless keepsake. Studies show that handwritten letters create deeper emotional bonds than digital messages.
+                              When you write a love letter, you are not just sharing feelings &mdash; you are creating a keepsake that can be read again on hard days. Take your time, write in your own words, and include the details only the two of you share.
                             </p>
                           </div>
                         </div>
@@ -446,7 +450,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               <div className="bg-white rounded-[32px] p-12 text-center border border-[#EFE7DB]">
                 <BookOpen className="w-10 h-10 text-gray-300 mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-[#1A1A2E] font-playfair mb-2">More letters coming soon</h3>
-                <p className="text-gray-400 text-sm">We're adding new love letters to this collection regularly.</p>
+                <p className="text-gray-400 text-sm">We&apos;re adding new love letters to this collection regularly.</p>
               </div>
             )}
           </div>
@@ -521,7 +525,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                 Mistakes to Avoid When Writing
               </h2>
               <p className="text-gray-400 text-sm mb-10">
-                Don't let these common pitfalls ruin your perfect letter.
+                Don&apos;t let these common pitfalls ruin your perfect letter.
               </p>
             </div>
 
@@ -667,7 +671,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               </span>
             </h2>
             <p className="text-gray-400 text-lg mb-12 max-w-xl mx-auto leading-relaxed">
-              Write the words they'll remember forever.
+              Write the words they&apos;ll remember forever.
             </p>
             <div className="flex flex-wrap justify-center items-center gap-4">
               <Link

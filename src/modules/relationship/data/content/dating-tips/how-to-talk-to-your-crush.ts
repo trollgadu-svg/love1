@@ -330,8 +330,8 @@ const article: Article = {
           id: "tip-consent-crush",
           title: "Enthusiasm is the benchmark",
           content: "The standard is not 'they did not say no' but 'are they actively engaged?' If the answer is not a clear yes, pull back.",
-          authorName: "Marcus Bennett",
-          authorCredentials: "ICF-Certified Coach · Dating & Communication Specialist"
+          authorName: "LoveVerse Editorial Team",
+          authorCredentials: ""
         }
       },
 
@@ -687,8 +687,8 @@ const article: Article = {
           id: "tip-rejection-crush",
           title: "Rejection is redirection",
           content: "Every 'no' brings you closer to the right 'yes.' When someone rejects you, they are not saying you are not good enough — they are saying they are not your person. The right connection will not require convincing.",
-          authorName: "Marcus Bennett",
-          authorCredentials: "ICF-Certified Coach · Dating & Communication Specialist"
+          authorName: "LoveVerse Editorial Team",
+          authorCredentials: ""
         }
       },
 
@@ -705,22 +705,22 @@ const article: Article = {
         id: "tip-curiosity-crush",
         title: "Be curious, not impressive",
         content: "The people best at talking to crushes are not the funniest or smoothest — they are the most genuinely curious. Conversation becomes easy when you are learning rather than performing.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       },
       {
         id: "tip-presence-crush",
         title: "Presence is the ultimate skill",
         content: "When you are fully there — not planning, not judging, not performing — people feel seen, heard, and valued. That feeling is more attractive than any clever line.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       },
       {
         id: "tip-consistency-crush",
         title: "Consistency builds trust",
         content: "One great conversation is a good start. Consistent warm engagement over time builds real attraction. Let your character speak through repeated positive interactions.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Communication Specialist"
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: ""
       }
     ],
     faqs: [

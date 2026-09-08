@@ -25,7 +25,7 @@ const article: Article = {
   subtitle:
     "Boundaries are the foundation of every healthy relationship. This comprehensive guide — backed by attachment theory, relationship science, and clinical expertise — shows you exactly how to set, communicate, and maintain boundaries that protect your wellbeing while deepening connection.",
   excerpt:
-    "The definitive guide to healthy relationship boundaries. Covers the psychology of boundaries, 20 signs you need better boundaries, 20 green flags and red flags, 15 myths debunked, a 7-step boundary-setting framework, conversation scripts for every situation, a self-assessment quiz, and 25+ actionable exercises. Evidence-based. Clinically reviewed. Premium editorial quality.",
+    "The definitive guide to healthy relationship boundaries. Covers the psychology of boundaries, 20 signs you need better boundaries, 20 green flags and red flags, 15 myths debunked, a 7-step boundary-setting framework, conversation scripts for every situation, a self-assessment quiz, and 25+ actionable exercises. Research-informed. Editorially reviewed. Premium editorial quality.",
   category: category("boundaries"),
   author: getAuthor("marcus-bennett"),
   publishedAt: "2026-06-28",
@@ -90,7 +90,7 @@ const article: Article = {
   difficulty: "Beginner",
   readingLevel: "Intermediate",
   lastReviewed: "2026-07-03",
-  reviewedBy: "Dr. Elena Vasquez, Licensed Clinical Psychologist",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "setting boundaries in relationships", "how to set boundaries with partner", "emotional boundaries examples",
     "healthy boundaries vs walls", "boundary setting worksheets", "relationship boundaries list",
@@ -479,9 +479,9 @@ Setting boundaries is uncomfortable. It triggers guilt, fear, and sometimes conf
 
     // ===== EXPERT TIPS
     expertTips: [
-      { id: "tip-boundaries-are-selfish", title: "Boundaries are not selfish — they're necessary", content: "Guilt is natural when you first set boundaries. But boundaries aren't about being selfish — they're about being responsible for your own wellbeing. You can't show up fully for others if you're running on empty.", authorName: "Marcus Bennett", authorCredentials: "ICF-Certified Coach · Relationship & Boundaries Specialist" },
-      { id: "tip-consistency", title: "Consistency matters more than intensity", content: "One dramatic boundary-setting moment is less effective than small consistent boundaries over time. Trust is built through small consistent actions, not grand gestures.", authorName: "Marcus Bennett", authorCredentials: "ICF-Certified Coach · Relationship & Boundaries Specialist" },
-      { id: "tip-start-small", title: "Start with small boundaries to build confidence", content: "If setting boundaries feels terrifying, start with low-stakes situations. Say no to a restaurant you don't like. Decline an invitation you don't want. Each small success builds confidence.", authorName: "Marcus Bennett", authorCredentials: "ICF-Certified Coach · Relationship & Boundaries Specialist" }
+      { id: "tip-boundaries-are-selfish", title: "Boundaries are not selfish — they're necessary", content: "Guilt is natural when you first set boundaries. But boundaries aren't about being selfish — they're about being responsible for your own wellbeing. You can't show up fully for others if you're running on empty.", authorName: "LoveVerse Editorial Team", authorCredentials: "" },
+      { id: "tip-consistency", title: "Consistency matters more than intensity", content: "One dramatic boundary-setting moment is less effective than small consistent boundaries over time. Trust is built through small consistent actions, not grand gestures.", authorName: "LoveVerse Editorial Team", authorCredentials: "" },
+      { id: "tip-start-small", title: "Start with small boundaries to build confidence", content: "If setting boundaries feels terrifying, start with low-stakes situations. Say no to a restaurant you don't like. Decline an invitation you don't want. Each small success builds confidence.", authorName: "LoveVerse Editorial Team", authorCredentials: "" }
     ],
 
     // ===== TABLES

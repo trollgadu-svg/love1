@@ -122,8 +122,8 @@ export default function Under5000Page() {
           />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-blue-950/80 via-blue-900/60 to-indigo-900/60" />
-        <div className="mx-auto max-w-7xl w-full relative z-10 pt-24 pb-20">
-          <div className="max-w-7xl">
+        <div className="mx-auto max-w-6xl w-full relative z-10 pt-24 pb-20">
+          <div className="max-w-6xl">
             <div className="flex items-center gap-3 mb-6"><div className="h-px w-8 bg-blue-400" /><span className="text-blue-300 text-xs sm:text-sm uppercase tracking-[0.4em] font-medium">LoveVerse Premium Edit</span><div className="h-px w-8 bg-blue-400" /></div>
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.05] mb-6 text-white">35 Best Romantic Gifts Under ₹5,000 (2026)</h1>
             <p className="text-2xl sm:text-3xl md:text-4xl font-light text-blue-100 mb-4">Luxury Gift Ideas for Girlfriend & Boyfriend <span className="text-blue-300">($60)</span></p>
@@ -131,7 +131,7 @@ export default function Under5000Page() {
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90"><Sparkles className="h-4 w-4 text-blue-300" /> 35+ Premium Gifts</span>
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90"><Heart className="h-4 w-4 text-blue-300" /> Investment Grade • Heirloom Quality</span>
             </div>
-            <p className="text-lg sm:text-xl text-white/80 max-w-7xl leading-relaxed font-light">Discover premium, personalized gifts that prove thoughtfulness outshines price tags.</p>
+            <p className="text-lg sm:text-xl text-white/80 max-w-6xl leading-relaxed font-light">Discover premium, personalized gifts that prove thoughtfulness outshines price tags.</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link href="#editors-choice" className="inline-flex items-center gap-2 rounded-full bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 text-base font-semibold shadow-xl shadow-blue-500/30 transition hover:scale-105">
                 Explore Top Picks <ArrowRight className="h-5 w-5" />
@@ -154,7 +154,7 @@ export default function Under5000Page() {
 
       {/* ===== 2. EDITOR'S CHOICE ===== */}
       <section id="editors-choice" className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16"><p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Featured Collection</p><h2 className="text-4xl sm:text-5xl font-bold text-gray-900">Editor's Choice</h2><p className="text-gray-500 mt-3 max-w-xl leading-relaxed">Our editors personally curated these premium picks for maximum emotional impact.</p></div>
           <div className="grid lg:grid-cols-12 gap-6">
             <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-gradient-to-br from-slate-900 via-blue-900/80 to-indigo-900/40 shadow-2xl">
@@ -196,8 +196,8 @@ export default function Under5000Page() {
 
       {/* ===== 3. TOP 10 ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-50 to-white">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-16"><p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Premium Selection</p><h2 className="text-4xl sm:text-5xl font-bold text-gray-900">Top 10 Premium Ideas Under ₹5,000 <span className="text-blue-600">($60)</span></h2><p className="text-gray-500 mt-3 max-w-7xl leading-relaxed">These investment-grade options represent the pinnacle of premium gifting.</p></div>
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-16"><p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Premium Selection</p><h2 className="text-4xl sm:text-5xl font-bold text-gray-900">Top 10 Premium Ideas Under ₹5,000 <span className="text-blue-600">($60)</span></h2><p className="text-gray-500 mt-3 max-w-6xl leading-relaxed">These investment-grade options represent the pinnacle of premium gifting.</p></div>
           <div className="grid gap-6 lg:grid-cols-2">
             {topFeaturedGifts.map((gift, idx) => (
               <div key={gift.title} className="relative group rounded-3xl border border-blue-200/60 bg-white p-6 sm:p-8 hover:shadow-xl hover:border-blue-400 transition-all duration-500 overflow-hidden">
@@ -219,7 +219,7 @@ export default function Under5000Page() {
 
       {/* ===== 4. STORYTELLING (with inline internal links) ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium text-center">LoveVerse Premium Story</p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-8 text-center">Why ₹5,000 <span className="text-blue-600">($60)</span> Is The Sweet Spot of Premium Gifting</h2>
           <div className="prose prose-lg prose-blue max-w-none">
@@ -238,7 +238,7 @@ export default function Under5000Page() {
 
       {/* ===== 5. COMPARISON ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-blue-50/40">
-        <div className="mx-auto max-w-7xl"><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Premium Gift Comparison</h2><p className="text-gray-600 mb-16 max-w-7xl leading-relaxed">At ₹5,000 ($60), you're making investment-grade choices.</p>
+        <div className="mx-auto max-w-6xl"><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Premium Gift Comparison</h2><p className="text-gray-600 mb-16 max-w-6xl leading-relaxed">At ₹5,000 ($60), you're making investment-grade choices.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {comparisonCards.map((card) => (
               <div key={card.type} className="rounded-3xl border border-blue-200 bg-white p-6 sm:p-8 hover:shadow-lg hover:border-blue-400 transition-all">
@@ -259,7 +259,7 @@ export default function Under5000Page() {
 
       {/* ===== 6. GIRLFRIEND ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-24">
             <div>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Premium Gifts For Girlfriend <span className="text-blue-600">($60)</span></h2>
@@ -287,7 +287,7 @@ export default function Under5000Page() {
 
       {/* ===== 7. BOYFRIEND ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-blue-50/30">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <div className="relative h-[280px] sm:h-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl">
@@ -315,9 +315,9 @@ export default function Under5000Page() {
 
       {/* ===== 8. GIFT GRID ===== */}
       <section id="gift-grid" className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">25+ More Premium Ideas Under ₹5,000 <span className="text-blue-600">($60)</span></h2>
-          <p className="text-gray-600 mb-16 max-w-7xl leading-relaxed">Explore premium alternatives at the highest luxury tiers.</p>
+          <p className="text-gray-600 mb-16 max-w-6xl leading-relaxed">Explore premium alternatives at the highest luxury tiers.</p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {remainingGifts.map((gift) => (
               <div key={gift.title} className="group relative rounded-2xl border border-blue-200 bg-white p-5 hover:border-blue-400 hover:shadow-lg transition-all cursor-default">
@@ -345,9 +345,9 @@ export default function Under5000Page() {
 
       {/* ===== 9. TRENDS ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-blue-50/30">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="flex items-center gap-3 mb-3"><TrendingUp className="h-5 w-5 text-blue-600" /><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Trending Premium Gifts 2026</h2></div>
-          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">These premium gift categories define luxury in 2026.</p>
+          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">These premium gift categories define luxury in 2026.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {trendingGifts.map((item) => (
               <div key={item.title} className="group rounded-2xl border border-blue-200 bg-gradient-to-b from-white to-blue-50/30 p-6 hover:border-blue-400 hover:shadow-lg">
@@ -362,7 +362,7 @@ export default function Under5000Page() {
 
       {/* ===== 10. OCCASIONS ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl"><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Premium Gifts By Occasion</h2><p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Find the perfect premium gift for every milestone moment.</p>
+        <div className="mx-auto max-w-6xl"><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Premium Gifts By Occasion</h2><p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Find the perfect premium gift for every milestone moment.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {occasionGifts.map((occasion) => (
               <Link key={occasion.title} href={occasion.href} className="group relative rounded-3xl overflow-hidden h-[300px] block">
@@ -379,7 +379,7 @@ export default function Under5000Page() {
 
       {/* ===== 11. PEOPLE ALSO SEARCH FOR ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-blue-50/20 border-t border-blue-100">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="flex items-center gap-3 mb-8"><Search className="h-5 w-5 text-blue-600" /><h2 className="text-2xl sm:text-3xl font-bold text-gray-900">People Also Search For</h2></div>
           <div className="flex flex-wrap gap-3">
             {searchLinks.map((item) => (
@@ -393,7 +393,7 @@ export default function Under5000Page() {
 
       {/* ===== 12. FAQ ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-blue-50/30">
-        <div className="mx-auto max-w-7xl"><p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Help & Guidance</p><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2><p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Everything you need to know about choosing premium gifts under ₹5,000 ($60).</p>
+        <div className="mx-auto max-w-6xl"><p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Help & Guidance</p><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2><p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Everything you need to know about choosing premium gifts under ₹5,000 ($60).</p>
           <div className="space-y-5">
             {faqData.map((faq) => (
               <details key={faq.q} className="group rounded-2xl border border-blue-200/80 bg-white/80 backdrop-blur-sm p-6 hover:border-blue-400/80 transition-all shadow-sm">
@@ -410,7 +410,7 @@ export default function Under5000Page() {
 
       {/* ===== 13. RELATED ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl"><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Related Gift Guides</h2><p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Continue exploring our curated collection.</p>
+        <div className="mx-auto max-w-6xl"><h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Related Gift Guides</h2><p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Continue exploring our curated collection.</p>
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {internalLinks.map((link) => (
               <Link key={link.title} href={link.href} className="group relative rounded-3xl overflow-hidden h-[320px] block shadow-sm hover:shadow-xl duration-500">
@@ -429,10 +429,10 @@ export default function Under5000Page() {
       {/* ===== 14. CTA ===== */}
       <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-950 via-indigo-900 to-blue-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-10"><div className="absolute top-10 left-10 text-[200px] font-black text-blue-200 select-none">LV</div><div className="absolute bottom-10 right-10 text-[200px] font-black text-blue-200 select-none">26</div></div>
-        <div className="mx-auto max-w-7xl text-center relative z-10">
+        <div className="mx-auto max-w-6xl text-center relative z-10">
           <p className="text-xs uppercase tracking-[0.4em] text-blue-300 mb-6 font-medium">LoveVerse Premium</p>
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight mb-8">At ₹5,000 ($60), every choice creates a legacy.</h2>
-          <p className="text-lg sm:text-xl lg:text-2xl max-w-7xl mx-auto text-blue-100 font-light">These are not just gifts—they are monuments to your love.</p>
+          <p className="text-lg sm:text-xl lg:text-2xl max-w-6xl mx-auto text-blue-100 font-light">These are not just gifts—they are monuments to your love.</p>
           <Link href="/gifts" className="mt-10 inline-flex items-center justify-center rounded-full border-2 border-blue-200 bg-blue-600 px-8 py-4 text-lg font-semibold text-white shadow-xl shadow-blue-500/30 transition hover:bg-blue-500 hover:border-blue-300 hover:scale-105">
             Explore All Gift Guides <ArrowRight className="ml-3 h-5 w-5" />
           </Link>

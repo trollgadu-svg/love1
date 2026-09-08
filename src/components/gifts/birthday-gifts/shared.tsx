@@ -33,7 +33,7 @@ export const SectionTitle = memo(function SectionTitle({
         {title}
       </h2>
       {description && (
-        <p className={`mt-4 max-w-7xl mx-auto ${isDark ? 'text-rose-100' : 'text-gray-600'}`}>
+        <p className={`mt-4 max-w-6xl mx-auto ${isDark ? 'text-rose-100' : 'text-gray-600'}`}>
           {description}
         </p>
       )}

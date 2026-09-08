@@ -214,7 +214,7 @@ export default function RelationshipAdvicePage() {
     <main className="bg-[#f7f5f7] min-h-screen">
       <section className="relative overflow-hidden bg-white py-20">
         <div className="absolute inset-x-0 top-0 h-96 bg-[radial-gradient(circle_at_top,_rgba(236,72,153,0.20),_transparent_45%)] blur-3xl" />
-        <div className="relative max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="relative max-w-6xl mx-auto px-5 sm:px-8">
           <div className="grid gap-12 lg:grid-cols-[0.95fr_0.65fr] items-center">
             <div className="max-w-3xl">
               <span className="inline-flex items-center gap-2 rounded-full border border-[#f4c3d9] bg-[#fff4f8] px-4 py-2 text-sm font-semibold uppercase tracking-[0.24em] text-[#c026d3] shadow-sm">
@@ -268,7 +268,7 @@ export default function RelationshipAdvicePage() {
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-5 sm:px-8 pb-24">
+      <section className="max-w-6xl mx-auto px-5 sm:px-8 pb-24">
         <div className="flex flex-col gap-4 text-center">
           <p className="text-sm uppercase tracking-[0.3em] text-[#be185d] font-semibold">Category Grid</p>
           <h2 className="text-4xl sm:text-5xl font-black text-slate-900">Explore every relationship theme with its own luxury identity</h2>
@@ -305,7 +305,7 @@ export default function RelationshipAdvicePage() {
       </section>
 
       <section className="bg-[#fff4f9] py-24">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="max-w-6xl mx-auto px-5 sm:px-8">
           <div className="flex flex-col gap-4 text-center">
             <p className="text-sm uppercase tracking-[0.3em] text-[#be185d] font-semibold">Featured Articles</p>
             <h2 className="text-4xl sm:text-5xl font-black text-slate-900">Editor-approved stories that feel premium and practical</h2>
@@ -354,7 +354,7 @@ export default function RelationshipAdvicePage() {
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-5 sm:px-8 py-24">
+      <section className="max-w-6xl mx-auto px-5 sm:px-8 py-24">
         <div className="grid gap-10 xl:grid-cols-[0.9fr_0.5fr]">
           <div className="space-y-10">
             <article className="rounded-[32px] border border-[#f3d7e2] bg-white p-10 shadow-[0_35px_90px_rgba(236,72,153,0.08)]">

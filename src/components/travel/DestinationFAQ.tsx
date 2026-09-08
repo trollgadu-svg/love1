@@ -29,7 +29,7 @@ export default function DestinationFAQ({
 
       <div className="absolute bottom-0 right-0 w-72 h-72 sm:w-96 sm:h-96 bg-rose-200/20 blur-[150px] rounded-full" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
 
@@ -51,7 +51,7 @@ export default function DestinationFAQ({
             <span className="block">Want To Know</span>
           </h2>
 
-          <p className="mt-6 text-[#5d6475] text-[clamp(15px,2vw,18px)] leading-relaxed max-w-7xl mx-auto">
+          <p className="mt-6 text-[#5d6475] text-[clamp(15px,2vw,18px)] leading-relaxed max-w-6xl mx-auto">
             Answers to the most common questions
             couples ask before planning their
             romantic getaway.

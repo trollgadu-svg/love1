@@ -710,7 +710,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== HERO SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4" aria-label="Love Percentage Calculator Hero">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-12 items-center">
               {/* LEFT - Text Content */}
               <div className="text-center lg:text-left">
@@ -762,7 +762,7 @@ export default function LovePercentageCalculatorPage() {
                       <Star key={i} className="w-3 h-3 sm:w-4 sm:h-4 fill-amber-400 text-amber-400" />
                     ))}
                   </div>
-                  <span className="text-white/40 text-[10px] sm:text-xs font-bold">Millions of Love Calculations</span>
+                  <span className="text-white/40 text-[10px] sm:text-xs font-bold">Free Love Calculations for Couples</span>
                 </div>
               </div>
 
@@ -854,7 +854,7 @@ export default function LovePercentageCalculatorPage() {
         {/* ========== RESULTS SECTION ========== */}
         {showResult && score !== null && (
           <section ref={resultRef} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20 scroll-mt-20" aria-label="Your Love Compatibility Results">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <GlassCard className="p-4 sm:p-14" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
                 <div className="text-center mb-6 sm:mb-10">
                   <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
@@ -887,7 +887,7 @@ export default function LovePercentageCalculatorPage() {
                   </div>
 
                   {/* Description */}
-                  <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-3 px-2 sm:px-0">
+                  <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-3 px-2 sm:px-0">
                     {level?.description}
                   </p>
                 </div>
@@ -1030,9 +1030,9 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== FEATURED SNIPPETS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Quick answers about love percentage calculator">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <div className="text-center mb-6 sm:mb-10">
                   <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-amber-500 to-rose-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
                     <Lightbulb className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
@@ -1043,7 +1043,7 @@ export default function LovePercentageCalculatorPage() {
                       Love Compatibility
                     </span>
                   </h2>
-                  <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                  <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                     Get instant answers to common questions about love calculators, compatibility scores, and relationship potential.
                   </p>
                 </div>
@@ -1076,9 +1076,9 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== HOW IT WORKS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="How the love percentage calculator works">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
-              <div className="max-w-7xl mx-auto text-center">
+              <div className="max-w-6xl mx-auto text-center">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-pink-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
                   <Brain className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                 </div>
@@ -1089,10 +1089,10 @@ export default function LovePercentageCalculatorPage() {
                   </span>{" "}
                   Work?
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] leading-relaxed max-w-7xl mx-auto font-medium mb-3 sm:mb-4 px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[17px] leading-relaxed max-w-6xl mx-auto font-medium mb-3 sm:mb-4 px-2 sm:px-0">
                   Our Love Percentage Calculator uses a fun compatibility algorithm to analyze names and generate a romantic compatibility score. The calculator considers character patterns, name similarities and relationship matching logic to create an entertaining compatibility result.
                 </p>
-                <p className="text-white/40 text-[12px] sm:text-[15px] leading-relaxed max-w-7xl mx-auto font-medium px-2 sm:px-0 italic">
+                <p className="text-white/40 text-[12px] sm:text-[15px] leading-relaxed max-w-6xl mx-auto font-medium px-2 sm:px-0 italic">
                   This calculator is designed for entertainment purposes only and should not be considered a scientific relationship assessment.
                 </p>
                 <div className="mt-5 sm:mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-white/40 text-[10px] sm:text-xs font-bold uppercase tracking-wider">
@@ -1107,7 +1107,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== LOVE SCORE MEANING ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Love score meaning and interpretation">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1116,7 +1116,7 @@ export default function LovePercentageCalculatorPage() {
                     Meaning
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   Understand what your love percentage score means and discover insights about your relationship compatibility.
                 </p>
               </div>
@@ -1157,7 +1157,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== RELATIONSHIP FACTORS TABLE ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Key relationship compatibility factors">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-blue-500/8 via-emerald-500/5 to-rose-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-blue-600 to-emerald-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(0,150,200,0.3)]">
@@ -1169,7 +1169,7 @@ export default function LovePercentageCalculatorPage() {
                     Compatibility Factors
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   These key factors contribute to lasting relationship compatibility beyond what any love calculator can measure.
                 </p>
               </div>
@@ -1204,7 +1204,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== COMPATIBILITY FACTORS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Factors that influence relationship compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1213,7 +1213,7 @@ export default function LovePercentageCalculatorPage() {
                     Relationship Compatibility
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   Real relationship compatibility goes beyond name matching. Here are the key factors that contribute to a healthy, lasting partnership.
                 </p>
               </div>
@@ -1246,7 +1246,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== COMMON MYTHS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Common love calculator myths debunked">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-purple-500/8 via-rose-500/5 to-amber-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-purple-600 to-rose-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(200,50,200,0.3)]">
@@ -1258,7 +1258,7 @@ export default function LovePercentageCalculatorPage() {
                     Myths Debunked
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   Let's separate fact from fiction when it comes to love percentage calculators and relationship compatibility.
                 </p>
               </div>
@@ -1288,7 +1288,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== TIPS TO IMPROVE COMPATIBILITY ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Tips to improve relationship compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-emerald-500/8 via-teal-500/5 to-rose-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-emerald-600 to-teal-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(0,200,150,0.3)]">
@@ -1300,7 +1300,7 @@ export default function LovePercentageCalculatorPage() {
                     Relationship Compatibility
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   While our love calculator is for fun, these real-world tips can help you build a stronger, more compatible relationship with your partner.
                 </p>
               </div>
@@ -1343,7 +1343,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== E-E-A-T ABOUT SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="About this calculator">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-blue-500/8 via-indigo-500/5 to-rose-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-blue-600 to-indigo-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(100,50,200,0.3)]">
@@ -1384,7 +1384,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== FAQ SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Frequently asked questions about love percentage calculator">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1427,7 +1427,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== RELATED TOOLS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Related love tools and quizzes">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1436,7 +1436,7 @@ export default function LovePercentageCalculatorPage() {
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   Discover more relationship tools, quizzes, and calculators to deepen your understanding of love and compatibility.
                 </p>
               </div>
@@ -1489,7 +1489,7 @@ export default function LovePercentageCalculatorPage() {
 
         {/* ========== CTA SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20" aria-label="Discover more relationship tools">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
@@ -1505,7 +1505,7 @@ export default function LovePercentageCalculatorPage() {
                     Your Relationship
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Explore LoveVerse's collection of quizzes, compatibility tests and relationship tools to deepen your understanding of love and connection.
                 </p>
                 <a

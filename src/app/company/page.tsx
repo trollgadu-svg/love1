@@ -1,19 +1,16 @@
 export { default } from "../about/page";
 
 import type { Metadata } from "next";
-import { getSEOTitle } from '@/lib/seo-utils';
-
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
-  description: "Learn about LoveVerse - the premium platform for romantic experiences, proposal ideas, and love-related content.",
+  title: "About LoveVerse | Our Story, Editorial Standards & Values",
+  description: "Learn about LoveVerse — who we are, why we exist, who creates our content, and the editorial standards behind our guides, tools, and romantic content.",
   alternates: {
     canonical: "https://www.myloveverse.com/company",
   },
 
     openGraph: {
-      title: "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
-      description: "Learn about LoveVerse - the premium platform for romantic experiences, proposal ideas, and love-related content.",
+      title: "About LoveVerse | Our Story, Editorial Standards & Values",
+      description: "Learn about LoveVerse — who we are, why we exist, who creates our content, and the editorial standards behind our guides, tools, and romantic content.",
       url: "https://www.myloveverse.com/company",
       type: "website",
       siteName: "LoveVerse",
@@ -22,14 +19,14 @@ export const metadata: Metadata = {
           url: "/og/loveverse-og.jpg",
           width: 1200,
           height: 630,
-          alt: "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
+          alt: "About LoveVerse | Our Story, Editorial Standards & Values",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Romantic Love Stories | Forever Memories & Journeys | LoveVerse",
-      description: "Learn about LoveVerse - the premium platform for romantic experiences, proposal ideas, and love-related content.",
+      title: "About LoveVerse | Our Story, Editorial Standards & Values",
+      description: "Learn about LoveVerse — who we are, why we exist, who creates our content, and the editorial standards behind our guides, tools, and romantic content.",
       images: ["/og/loveverse-og.jpg"],
     },
   };

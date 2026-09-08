@@ -199,7 +199,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
           </div>
           <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0f]/20 via-[#0a0a0f]/40 to-[#0a0a0f]/90" />
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(251,191,36,0.12),transparent_40%)]" />
-          <div className="relative z-10 mx-auto flex min-h-[85vh] max-w-7xl flex-col items-center justify-center px-6 text-center">
+          <div className="relative z-10 mx-auto flex min-h-[85vh] max-w-6xl flex-col items-center justify-center px-6 text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-5 py-2.5 backdrop-blur-xl mb-6">
               <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
               <span className="text-[9px] md:text-xs uppercase tracking-[0.4em] text-amber-400/70">LoveVerse Collection 2026</span>
@@ -271,7 +271,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
           </div>
         </section>
 
-        <section id="top-ideas" className="mx-auto max-w-7xl px-6 pb-16">
+        <section id="top-ideas" className="mx-auto max-w-6xl px-6 pb-16">
           <div className="mb-10 md:mb-12 text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
               <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Curated Collection</span>
@@ -286,7 +286,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
         </section>
 
         {data.luxuryExperiences.length > 0 && (
-          <section className="mx-auto max-w-7xl px-6 pb-20">
+          <section className="mx-auto max-w-6xl px-6 pb-20">
             <div className="mb-8 md:mb-10 text-center">
               <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                 <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Premium Selection</span>
@@ -300,7 +300,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
 
         {data.budgetDateIdeas.length > 0 && (
           <section className="border-t border-white/5 py-16 md:py-20">
-            <div className="mx-auto max-w-7xl px-6">
+            <div className="mx-auto max-w-6xl px-6">
               <div className="mb-8 md:mb-10 text-center">
                 <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                   <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Budget Friendly</span>
@@ -314,7 +314,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
         )}
 
         {data.dateIdeasByTime.length > 0 && (
-          <section className="mx-auto max-w-7xl px-6 py-16 md:py-20">
+          <section className="mx-auto max-w-6xl px-6 py-16 md:py-20">
             <div className="mb-8 md:mb-10 text-center">
               <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                 <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">By Time</span>
@@ -343,7 +343,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
 
         {data.budgetGuide && data.budgetGuide.length > 0 && (
           <section id="budget-guide" className="border-t border-white/5 py-16 md:py-20">
-            <div className="mx-auto max-w-7xl px-6">
+            <div className="mx-auto max-w-6xl px-6">
               <div className="mb-10 md:mb-12 text-center">
                 <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                   <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Budget Guide</span>
@@ -367,7 +367,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
 
         {data.relationshipStages && data.relationshipStages.length > 0 && (
           <section className="border-t border-white/5 py-16 md:py-20">
-            <div className="mx-auto max-w-7xl px-6">
+            <div className="mx-auto max-w-6xl px-6">
               <div className="mb-10 md:mb-12 text-center">
                 <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                   <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">By Stage</span>
@@ -391,7 +391,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
 
         {data.weatherIdeas && data.weatherIdeas.length > 0 && (
           <section className="border-t border-white/5 py-16 md:py-20">
-            <div className="mx-auto max-w-7xl px-6">
+            <div className="mx-auto max-w-6xl px-6">
               <div className="mb-10 md:mb-12 text-center">
                 <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                   <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">By Weather</span>
@@ -415,7 +415,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
 
         {data.hiddenGems && data.hiddenGems.length > 0 && (
           <section className="border-t border-white/5 py-16 md:py-20">
-            <div className="mx-auto max-w-7xl px-6">
+            <div className="mx-auto max-w-6xl px-6">
               <div className="mb-10 md:mb-12 text-center">
                 <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                   <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Hidden Gems</span>
@@ -444,7 +444,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
         )}
 
         <section className="border-t border-white/5 py-16">
-          <div className="mx-auto max-w-7xl px-6 text-center">
+          <div className="mx-auto max-w-6xl px-6 text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
               <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Why Visit</span>
             </div>
@@ -456,7 +456,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
 
         {data.internalGuides && data.internalGuides.length > 0 && (
           <section className="border-t border-white/5 py-16">
-            <div className="mx-auto max-w-7xl px-6">
+            <div className="mx-auto max-w-6xl px-6">
               <div className="mb-8 md:mb-10 text-center">
                 <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                   <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">LoveVerse Guides</span>
@@ -497,7 +497,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
         </section>
 
         <section className="border-t border-white/5">
-          <div className="mx-auto max-w-7xl px-6 py-16 md:py-20">
+          <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
             <div className="mb-8 md:mb-10 text-center">
               <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                 <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Explore More</span>

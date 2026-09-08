@@ -234,13 +234,13 @@ export default function ApologyGiftsPage() {
         />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.4em] text-rose-300 mb-6">LoveVerse Curated</p>
           <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
             Apology Gifts
             <span className="block mt-2">That Speak From The Heart</span>
           </h1>
-          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-7xl mx-auto leading-relaxed">
+          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-6xl mx-auto leading-relaxed">
             When words are not enough, a thoughtful gift can open the door to healing. Curated keepsakes and experiences that show you care.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
@@ -256,7 +256,7 @@ export default function ApologyGiftsPage() {
 
       {/* EEAT BAR — Editorial credibility */}
       <section className="bg-stone-900 border-b border-stone-800">
-        <div className="max-w-7xl mx-auto px-5 md:px-8 py-4">
+        <div className="max-w-6xl mx-auto px-5 md:px-8 py-4">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-stone-400">
             <span className="flex items-center gap-1.5">
               <Shield size={13} className="text-rose-400" aria-hidden="true" />
@@ -278,7 +278,7 @@ export default function ApologyGiftsPage() {
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle size={13} className="text-emerald-400" aria-hidden="true" />
-              <span>Expert Reviewed</span>
+              <span>editorially reviewed</span>
             </span>
           </div>
         </div>
@@ -286,7 +286,7 @@ export default function ApologyGiftsPage() {
 
       {/* QUICK FACTS ROW */}
       <section id="quick-facts" className="py-10 px-4 sm:px-6 lg:px-8 bg-white border-b border-gray-100">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
             {[
               { icon: <Gift className="h-5 w-5" aria-hidden="true" />, label: 'Personalized Gifts', desc: 'Custom keepsakes that show thought' },
@@ -310,7 +310,7 @@ export default function ApologyGiftsPage() {
 
       {/* STICKY TABLE OF CONTENTS */}
       <nav className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-200 shadow-sm" aria-label="Table of Contents">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 overflow-x-auto">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 overflow-x-auto">
           <div className="flex items-center gap-1 sm:gap-2 text-sm whitespace-nowrap">
             <span className="text-xs uppercase tracking-wider text-gray-400 font-semibold mr-2 hidden sm:inline">Jump to:</span>
             {TOC_SECTIONS.map((s) => (
@@ -328,11 +328,11 @@ export default function ApologyGiftsPage() {
 
       {/* HOW TO CHOOSE — Expert editorial guide */}
       <section id="how-to-choose" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Expert Guide</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">How To Choose The Right Apology Gift</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">An apology gift is not about buying forgiveness — it is about showing that you understand the hurt and are committed to making things right.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">An apology gift is not about buying forgiveness — it is about showing that you understand the hurt and are committed to making things right.</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 md:gap-12">
@@ -455,11 +455,11 @@ export default function ApologyGiftsPage() {
 
       {/* COMPARISON GUIDES — Editorial tables */}
       <section id="comparison-guides" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Quick Picks</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Compare & Choose the Perfect Apology Gift</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">Not sure where to start? Use our comparison tables to find the ideal apology gift based on budget, relationship, or situation.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Not sure where to start? Use our comparison tables to find the ideal apology gift based on budget, relationship, or situation.</p>
           </div>
 
           {/* Compare by Budget */}
@@ -587,7 +587,7 @@ export default function ApologyGiftsPage() {
 
       {/* APOLOGY GIFTS FOR GIRLFRIEND — Emotional connection focus */}
       <section id="gifts-for-girlfriend" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
               <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 mb-3">Recipient Guide</p>
@@ -651,7 +651,7 @@ export default function ApologyGiftsPage() {
 
       {/* APOLOGY GIFTS FOR BOYFRIEND — Practical gifts focus */}
       <section id="gifts-for-boyfriend" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
               <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 mb-3">Recipient Guide</p>
@@ -715,7 +715,7 @@ export default function ApologyGiftsPage() {
 
       {/* APOLOGY GIFTS FOR WIFE — Rebuilding trust focus */}
       <section id="gifts-for-wife" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
               <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 mb-3">Recipient Guide</p>
@@ -779,7 +779,7 @@ export default function ApologyGiftsPage() {
 
       {/* APOLOGY GIFTS FOR HUSBAND — Long-term commitment focus */}
       <section id="gifts-for-husband" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
               <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 mb-3">Recipient Guide</p>
@@ -843,7 +843,7 @@ export default function ApologyGiftsPage() {
 
       {/* WHY APOLOGY GIFTS MATTER — Philosophy section */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">The Philosophy</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Why Apology Gifts Matter</h2>
@@ -887,11 +887,11 @@ export default function ApologyGiftsPage() {
 
       {/* 20 BEST APOLOGY GIFT IDEAS */}
       <section id="best-ideas" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Curated List</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">20 Best Apology Gift Ideas</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">Thoughtfully curated apology gifts that show genuine remorse and a commitment to making things right.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Thoughtfully curated apology gifts that show genuine remorse and a commitment to making things right.</p>
           </div>
           <div className="max-w-4xl mx-auto">
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -931,7 +931,7 @@ export default function ApologyGiftsPage() {
 
       {/* INTERNAL LINK GRID */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">More Gift Guides</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Explore LoveVerse Gift Collections</h2>
@@ -971,12 +971,12 @@ export default function ApologyGiftsPage() {
 
       {/* FAQ */}
       <section id="faq" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Frequently Asked Questions</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Apology Gift FAQs</h2>
           </div>
-          <div className="mx-auto max-w-7xl space-y-4">
+          <div className="mx-auto max-w-6xl space-y-4">
             {FAQS.map((faq, i) => (
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
@@ -996,10 +996,10 @@ export default function ApologyGiftsPage() {
 
       {/* CTA */}
       <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] text-white">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-300 mb-6">LoveVerse Editorial</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">The best apology is sincere words followed by meaningful action.</h2>
-          <p className="mt-8 text-base sm:text-lg max-w-7xl mx-auto text-rose-100">
+          <p className="mt-8 text-base sm:text-lg max-w-6xl mx-auto text-rose-100">
             Let LoveVerse help you find a gift that opens the door to healing.<br />Because every relationship deserves a chance to grow stronger.
           </p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">
@@ -1010,7 +1010,7 @@ export default function ApologyGiftsPage() {
       </section>
 
       {/* BREADCRUMB + SCHEMAS */}
-      <nav aria-label="Breadcrumb" className="hidden md:block max-w-7xl mx-auto px-5 py-4 text-sm text-gray-600">
+      <nav aria-label="Breadcrumb" className="hidden md:block max-w-6xl mx-auto px-5 py-4 text-sm text-gray-600">
         <Link href="/" className="hover:text-rose-700">Home</Link>
         <span className="mx-2">/</span>
         <Link href="/gifts" className="hover:text-rose-700">Gifts</Link>

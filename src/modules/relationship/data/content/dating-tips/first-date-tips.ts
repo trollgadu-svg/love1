@@ -22,7 +22,7 @@ const article: Article = {
   subtitle:
     "From matching to the morning after — practical, emotionally intelligent first date tips that help you feel confident, stay authentic, and build genuine connection.",
   excerpt:
-    "The definitive first date tips guide. 25 actionable strategies covering preparation, conversation, body language, what to avoid, best date ideas, after-date etiquette, and real-life examples. Expert-backed and ready for your next first date.",
+    "The definitive first date tips guide. 25 actionable strategies covering preparation, conversation, body language, what to avoid, best date ideas, after-date etiquette, and real-life examples. editorially reviewed and ready for your next first date.",
   category: category("dating-tips"),
   author: getAuthor("marcus-bennett"),
   publishedAt: "2026-07-07",
@@ -70,7 +70,7 @@ const article: Article = {
   difficulty: "Beginner",
   readingLevel: "Basic",
   lastReviewed: "2026-07-07",
-  reviewedBy: "LoveVerse Clinical Review Board",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "first date tips for women",
     "first date tips for men",
@@ -121,7 +121,7 @@ const article: Article = {
     },
   ],
   aiSummary:
-    "This comprehensive first date tips guide covers everything you need for a successful first date. It includes 25 expert-backed tips organised by preparation, during the date, and after the date. The guide covers conversation strategies, body language signals, what NOT to do, the best first date ideas for every personality type, real-life examples from real daters, expert tips, a 20-item checklist, a 15-row do vs don't table, and FAQs targeting Google's People Also Ask and AI Overviews. The core message: authenticity beats performance every time. Focus on connection, not impression.",
+    "This comprehensive first date tips guide covers everything you need for a successful first date. It includes 25 editorially reviewed tips organised by preparation, during the date, and after the date. The guide covers conversation strategies, body language signals, what NOT to do, the best first date ideas for every personality type, real-life examples from real daters, expert tips, a 20-item checklist, a 15-row do vs don't table, and FAQs targeting Google's People Also Ask and AI Overviews. The core message: authenticity beats performance every time. Focus on connection, not impression.",
   featuredSnippetAnswer:
     "The best first date tips: choose a low-pressure venue, listen more than you talk, ask genuine follow-up questions, keep it to 60-90 minutes, put your phone away, be yourself, and follow up within 24 hours if interested. Focus on connection, not performance.",
   content: {
@@ -809,40 +809,40 @@ const article: Article = {
         title: "Curiosity is your superpower",
         content:
           "When you are genuinely interested in learning about someone, you stop worrying about how you are coming across. That outward focus is magnetic.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "etip-2",
         title: "One good follow-up beats ten prepared questions",
         content:
           "When they share something, ask one more question before sharing your own story. That single follow-up transforms surface chat into genuine connection.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "etip-3",
         title: "Your only job is to discover mutual interest",
         content:
           "You are not auditioning for a role in their life. Lower the stakes and you will actually perform better.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "etip-4",
         title: "End on a high note, not a long note",
         content:
           "60-90 minutes is ideal. Leaving them wanting more is far better than staying until the energy dips.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "etip-5",
         title: "Rejection is redirection",
         content:
           "When someone is not interested, they are redirecting you toward someone who is a better fit. Thank them, learn what you can, keep moving.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -933,19 +933,19 @@ const article: Article = {
       {
         id: "quote-authenticity",
         text: "The most attractive thing you can wear is your authenticity. The right person will not want a performance — they will want the real you.",
-        author: "Marcus Bennett",
+        author: "LoveVerse Editorial Team",
         source: "LoveVerse Dating Guide",
       },
       {
         id: "quote-curiosity",
         text: "Curiosity is the engine of connection. When you are genuinely interested in someone, you stop worrying about how you are coming across. And that outward focus is naturally magnetic.",
-        author: "Marcus Bennett",
+        author: "LoveVerse Editorial Team",
         source: "LoveVerse Dating Guide",
       },
       {
         id: "quote-discovery",
         text: "A first date is not an audition. It is a discovery conversation. Your only job is to find out if there is enough mutual interest for a second one.",
-        author: "Marcus Bennett",
+        author: "LoveVerse Editorial Team",
         source: "LoveVerse Dating Guide",
       },
     ],
@@ -996,7 +996,7 @@ const article: Article = {
   seo: {
     title: "First Date Tips: 25 Expert Strategies for a Successful First Date (2026)",
     description:
-      "The definitive first date tips guide. 25 expert-backed strategies covering preparation, conversation, body language, what to avoid, best date ideas, after-date etiquette, and real-life examples. Research-informed and ready for your next date.",
+      "The definitive first date tips guide. 25 editorially reviewed strategies covering preparation, conversation, body language, what to avoid, best date ideas, after-date etiquette, and real-life examples. Research-informed and ready for your next date.",
     canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/first-date-tips",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "First date tips comprehensive guide with 25 expert strategies",

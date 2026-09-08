@@ -704,18 +704,10 @@ export default function LoveLetterGenerator() {
               <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-3 mt-6 text-[11px] text-gray-500">
                 <div className="flex items-center gap-1.5 bg-white/60 backdrop-blur-sm rounded-full px-3 py-1.5 border border-amber-200/40">
                   <Globe className="w-3.5 h-3.5 text-amber-500" />
-                  <span className="font-semibold text-gray-700">120+</span> Countries
+                  <span className="font-semibold text-gray-700">Worldwide</span> Reach
                 </div>
                 <div className="flex items-center gap-1.5 bg-white/60 backdrop-blur-sm rounded-full px-3 py-1.5 border border-rose-200/40">
                   <Heart className="w-3.5 h-3.5 text-rose-500" />
-                  <span className="font-semibold text-gray-700">1M+</span> Moments Created
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/60 backdrop-blur-sm rounded-full px-3 py-1.5 border border-green-200/40">
-                  <Sparkles className="w-3.5 h-3.5 text-green-500" />
-                  <span className="font-semibold text-gray-700">100%</span> Free
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/60 backdrop-blur-sm rounded-full px-3 py-1.5 border border-blue-200/40">
-                  <Gem className="w-3.5 h-3.5 text-blue-500" />
                   <span className="font-semibold text-gray-700">Private</span> & Secure
                 </div>
               </div>

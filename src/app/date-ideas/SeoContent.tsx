@@ -404,7 +404,7 @@ export default function SeoContent() {
       </section>
 
       {/* ─────── RELATED GUIDES ─────── */}
-      <section className="border-t border-white/5 max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="border-t border-white/5 max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="text-center mb-6 md:mb-10">
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Related Guides</span>

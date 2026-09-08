@@ -755,7 +755,7 @@ const WhatIsAttachmentTheory = memo(function WhatIsAttachmentTheory() {
   return (
     <section className="relative py-20 sm:py-28 px-4 overflow-hidden" aria-labelledby="attachment-theory-title">
       <DecorativeBackground />
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-6xl mx-auto relative z-10">
         <SectionHeading>
           What Is <span className="text-[#C6A969]">Attachment Theory</span>?
         </SectionHeading>
@@ -936,7 +936,7 @@ const RelationshipExamplesSection = memo(function RelationshipExamplesSection() 
   return (
     <section className="relative py-20 sm:py-28 px-4 overflow-hidden" aria-labelledby="examples-title">
       <DecorativeBackground />
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-6xl mx-auto relative z-10">
         <SectionHeading subtitle="How different attachment styles interact in romantic relationships">
           Attachment Style <span className="text-[#C6A969]">Relationship Dynamics</span>
         </SectionHeading>
@@ -974,7 +974,7 @@ const ImproveAttachmentSection = memo(function ImproveAttachmentSection() {
   return (
     <section className="relative py-20 sm:py-28 px-4 overflow-hidden" aria-labelledby="improve-title">
       <DecorativeBackground />
-      <div className="max-w-7xl mx-auto relative z-10">
+      <div className="max-w-6xl mx-auto relative z-10">
         <SectionHeading subtitle="Practical steps to move toward a more secure attachment style">
           How to <span className="text-[#C6A969]">Improve</span> Your Attachment Style
         </SectionHeading>
@@ -1198,7 +1198,7 @@ const RelatedArticlesSection = memo(function RelatedArticlesSection() {
     <section className="relative py-20 sm:py-28 px-4 overflow-hidden" aria-labelledby="articles-title">
       <DecorativeBackground />
       <div className="max-w-6xl mx-auto relative z-10">
-        <SectionHeading subtitle="Deepen your understanding of relationships with these expert guides">
+        <SectionHeading subtitle="Deepen your understanding of relationships with these Editorial Guides">
           Related <span className="text-[#C6A969]">Articles</span>
         </SectionHeading>
 
@@ -1422,7 +1422,7 @@ export default function AttachmentStyleTestPage() {
         <div className="absolute bottom-[25%] left-[10%] w-4 h-4 rounded-full bg-[#C6A969]/10" />
         <ParticleBackground />
 
-        <div className="relative z-10 max-w-7xl mx-auto w-full">
+        <div className="relative z-10 max-w-6xl mx-auto w-full">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
             {/* LEFT: Typography */}
             <div>
@@ -1461,7 +1461,7 @@ export default function AttachmentStyleTestPage() {
                     <Star key={i} className="w-4 h-4 fill-[#C6A969] text-[#C6A969]" />
                   ))}
                 </div>
-                <span className="text-sm sm:text-base text-[#64748B] font-medium">Trusted by thousands of couples</span>
+                <span className="text-sm sm:text-base text-[#64748B] font-medium">Trusted by couples</span>
               </motion.div>
 
               {/* CTA Buttons */}
@@ -2026,7 +2026,7 @@ export default function AttachmentStyleTestPage() {
       {/* ===== COMPARE STYLES SECTION ===== */}
       <section className="relative py-20 sm:py-28 px-4 overflow-hidden bg-[#FFF9F6]" aria-labelledby="compare-title">
         <DecorativeBackground />
-        <div className="max-w-7xl mx-auto relative z-10">
+        <div className="max-w-6xl mx-auto relative z-10">
           <SectionHeading>
             Compare Attachment <span className="text-[#C6A969]">Styles</span>
           </SectionHeading>

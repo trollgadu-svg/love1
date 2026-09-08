@@ -8,7 +8,7 @@ import { ScoreBadge } from './shared';
 export const EditorsChoice = memo(function EditorsChoice() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50" aria-label="Editor's Choice">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-10 text-center">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-700">
             Editor's Choice

@@ -19,7 +19,7 @@ export default function HeroSection() {
       <div className="absolute top-40 right-[20%] w-4 h-4 rounded-full bg-rose-300/15 blur-sm pointer-events-none" />
       <div className="absolute bottom-1/3 left-[10%] w-2 h-2 rounded-full bg-pink-200/25 blur-sm pointer-events-none" />
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Desktop: split layout. Mobile: stacked */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center min-h-[600px] lg:min-h-[620px] pt-12 sm:pt-16 lg:pt-0">
           {/* ===== LEFT: TEXT CONTENT ===== */}

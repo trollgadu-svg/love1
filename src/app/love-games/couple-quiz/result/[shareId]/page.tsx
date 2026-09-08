@@ -78,7 +78,7 @@ export default function CoupleQuizResultPage() {
 
       <section className="relative px-4 sm:px-6 lg:px-10 pt-12 pb-24">
 
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
 
           {/* RESULT CARD */}
           <div className="rounded-[42px] border border-pink-100 bg-white/90 p-6 sm:p-10 shadow-[0_30px_80px_rgba(255,105,180,0.15)]">
@@ -115,7 +115,7 @@ export default function CoupleQuizResultPage() {
             </h3>
 
             {/* MESSAGE */}
-            <p className="text-[#6b6575] text-[16px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto mb-8 sm:mb-12 font-medium">
+            <p className="text-[#6b6575] text-[16px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto mb-8 sm:mb-12 font-medium">
 
               {result.resultMessage}
 

@@ -983,7 +983,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- HERO SECTION ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             {/* BADGE */}
             <div className="mb-4 sm:mb-8">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
@@ -1000,7 +1000,7 @@ export default function RelationshipCompatibilityTestPage() {
                   Compatibility Test
                 </span>
               </h1>
-              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Answer 23 questions across 10 relationship dimensions to discover your compatibility score, communication strengths, trust level, emotional connection, and personalized relationship insights in just 5 minutes.
               </p>
             </div>
@@ -1032,7 +1032,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- QUIZ SECTION ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Compatibility quiz">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             {/* STEP INDICATOR */}
             {!result && (
               <nav className="flex items-center justify-center gap-2 mb-8" aria-label="Quiz progress">
@@ -1138,7 +1138,7 @@ export default function RelationshipCompatibilityTestPage() {
                         Relationship Timeline
                       </div>
                     </div>
-                    <div className="space-y-4 max-w-7xl mx-auto">
+                    <div className="space-y-4 max-w-6xl mx-auto">
                       <TimelineBar label="Communication" value={result.breakdown.communication} color="#60a5fa" />
                       <TimelineBar label="Trust" value={result.breakdown.trust} color="#34d399" />
                       <TimelineBar label="Romance" value={result.breakdown.romance} color="#f472b6" />
@@ -1154,7 +1154,7 @@ export default function RelationshipCompatibilityTestPage() {
                         Relationship Insights
                       </div>
                     </div>
-                    <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-7xl mx-auto text-center mb-8">
+                    <p className="text-white/60 text-sm sm:text-base leading-relaxed max-w-6xl mx-auto text-center mb-8">
                       {result.insight}
                     </p>
                     <div className="grid sm:grid-cols-2 gap-6 mb-6">
@@ -1191,7 +1191,7 @@ export default function RelationshipCompatibilityTestPage() {
                     <div className="rounded-2xl bg-gradient-to-b from-amber-500/10 via-pink-500/5 to-transparent border border-amber-500/20 p-6 sm:p-8">
                       <Crown className="w-8 h-8 text-amber-400 mx-auto mb-3" aria-hidden="true" />
                       <h4 className="text-base sm:text-lg font-black text-center mb-4">Personalized LoveVerse Advice</h4>
-                      <ul className="space-y-3 max-w-7xl mx-auto" role="list">
+                      <ul className="space-y-3 max-w-6xl mx-auto" role="list">
                         {result.advice.map((a, i) => (
                           <li key={i} className="flex items-start gap-3 text-white/60 text-sm">
                             <span className="w-5 h-5 rounded-full bg-gradient-to-br from-fuchsia-500 to-amber-400 flex items-center justify-center text-[10px] text-white font-black shrink-0 mt-0.5">
@@ -1342,7 +1342,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- WHAT IS RELATIONSHIP COMPATIBILITY ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="what-is-compatibility">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <h2 id="what-is-compatibility" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3">
                 What Is Relationship Compatibility?
@@ -1407,7 +1407,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- WHY COMPATIBILITY MATTERS ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="why-compatibility-matters">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <h2 id="why-compatibility-matters" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3">
                 Why Compatibility Matters
@@ -1481,7 +1481,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- KEY SIGNS ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="key-signs">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <h2 id="key-signs" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3">
                 Key Signs of a Healthy Relationship
@@ -1543,7 +1543,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- EMOTIONAL COMPATIBILITY ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="emotional-compat">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <h2 id="emotional-compat" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-6 text-center">
               Emotional Compatibility
             </h2>
@@ -1593,7 +1593,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- HOW WE CREATED THIS TEST (EEAT) ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20 bg-gradient-to-b from-white/[0.01] to-transparent" aria-labelledby="how-we-created">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-[10px] font-black uppercase tracking-[0.18em] mb-4">
                 <GraduationCap className="w-4 h-4" aria-hidden="true" />
@@ -1635,7 +1635,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- RESEARCH BEHIND HEALTHY RELATIONSHIPS ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="research-section">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] font-black uppercase tracking-[0.18em] mb-4">
                 <Search className="w-4 h-4" aria-hidden="true" />
@@ -1701,7 +1701,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- HOW TO IMPROVE COMPATIBILITY ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="improve-compat">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <h2 id="improve-compat" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3">
                 How To Improve Compatibility
@@ -1776,7 +1776,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- FACTORS RANKED ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="factors-ranked">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <h2 id="factors-ranked" className="text-[22px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-3">
                 Compatibility{" "}
@@ -1819,7 +1819,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- PREMIUM TRUST SECTION ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="trust-section">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <div className="inline-flex items-center gap-2 mb-4">
                 <Crown className="w-6 h-6 sm:w-8 sm:h-8 text-amber-400" aria-hidden="true" />
@@ -1874,7 +1874,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- FAQ ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-20" aria-labelledby="faq">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-10 sm:mb-14">
               <h2 id="faq" className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">
                 Frequently Asked{" "}
@@ -1947,7 +1947,7 @@ export default function RelationshipCompatibilityTestPage() {
                     relationship?
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">
+                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-6xl mx-auto mb-8 font-medium">
                   Start your free test in seconds. 23 questions. 5 minutes. Instant results. No signup.
                 </p>
                 <button
@@ -1964,7 +1964,7 @@ export default function RelationshipCompatibilityTestPage() {
 
         {/* ---------- RELATED TOOLS ---------- */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20" aria-labelledby="related-tools">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-8 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
@@ -1980,7 +1980,7 @@ export default function RelationshipCompatibilityTestPage() {
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">
+                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-6xl mx-auto mb-8 font-medium">
                   Discover more romantic tools to explore your relationships, check compatibility, and celebrate your unique love story.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-4">

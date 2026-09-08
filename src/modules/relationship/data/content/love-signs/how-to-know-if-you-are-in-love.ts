@@ -144,40 +144,40 @@ const article: Article = {
         title: "Love is a verb, not just a noun",
         content:
           "You do not have to wait to 'feel' in love before you act loving. Love is also a choice you make through your actions â€” being kind, attentive, committed, and vulnerable. Do not wait for the feeling to be perfect; practice love through your choices, and the feeling will follow.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach Â· Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "il-tip-2",
         title: "The 'no-phone test' reveals a lot",
         content:
           "When you are with this person, do you feel the urge to check your phone? Do you feel bored or restless? Genuine love makes you present. You do not need external stimulation because their presence is enough. If you constantly need distractions when you are with them, your feelings may not be as deep as you think.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach Â· Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "il-tip-3",
         title: "Anxiety is not love â€” it is often attachment trauma",
         content:
           "If your feelings for someone are characterized by anxiety, obsession, and emotional instability, that is not love â€” it is likely your attachment system activating old wounds. Real love calms your nervous system; it does not keep it in a state of alert. If you feel more anxious than peaceful with someone, explore whether you are in love or in a trauma bond.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach Â· Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "il-tip-4",
         title: "You can love someone and still need to leave",
         content:
           "You can genuinely love someone and recognize that the relationship is not healthy, not aligned with your values, or not right for your long-term happiness. Love is not enough when there is incompatibility, abuse, or fundamental misalignment. You can love someone and still choose yourself.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach Â· Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "il-tip-5",
         title: "Time reveals what feelings hide",
         content:
           "The best test of love is time. Infatuation fades within 6-18 months. Love deepens over years. Give the relationship time to let the initial intensity settle. The quieter, steadier feeling that remains â€” that is where you will find your answer.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach Â· Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -379,7 +379,7 @@ const article: Article = {
   seo: {
     title: "How to Know If You're in Love: 25 Real Signs It's Love (2026)",
     description:
-      "Wondering 'Am I in love?' Discover 25 signs you are truly in love, plus how to distinguish love from attraction, infatuation, and lust. Expert-backed guide with self-assessment checklist.",
+      "Wondering 'Am I in love?' Discover 25 signs you are truly in love, plus how to distinguish love from attraction, infatuation, and lust. editorially reviewed guide with self-assessment checklist.",
     canonical: "https://www.myloveverse.com/relationship-advice/love-and-attraction/how-to-know-if-you-are-in-love",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to know if you are in love - 25 real signs",

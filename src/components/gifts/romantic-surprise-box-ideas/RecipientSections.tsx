@@ -9,7 +9,7 @@ import { memo } from 'react';
 export const ForWifeSection = memo(function ForWifeSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white" id="for-wife">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Surprise Boxes For Wife</h2>
           <p>
@@ -48,7 +48,7 @@ export const ForWifeSection = memo(function ForWifeSection() {
 export const ForHusbandSection = memo(function ForHusbandSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50" id="for-husband">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Surprise Boxes For Husband</h2>
           <p>
@@ -87,7 +87,7 @@ export const ForHusbandSection = memo(function ForHusbandSection() {
 export const ForCouplesSection = memo(function ForCouplesSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#faf8f7]" id="for-couples">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Surprise Boxes For Couples</h2>
           <p>
@@ -130,7 +130,7 @@ export const ForCouplesSection = memo(function ForCouplesSection() {
 export const ForGirlfriendSection = memo(function ForGirlfriendSection() {
   return (
     <section id="for-girlfriend" className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Surprise Boxes For Girlfriend</h2>
           <p>
@@ -169,7 +169,7 @@ export const ForGirlfriendSection = memo(function ForGirlfriendSection() {
 export const ForBoyfriendSection = memo(function ForBoyfriendSection() {
   return (
     <section id="for-boyfriend" className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Surprise Boxes For Boyfriend</h2>
           <p>

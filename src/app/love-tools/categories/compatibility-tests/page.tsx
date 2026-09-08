@@ -233,7 +233,7 @@ export default function CompatibilityTestsPage() {
       ))}
 
       {/* ─────── VISIBLE BREADCRUMBS ─────── */}
-      <nav className="max-w-7xl mx-auto px-5 pt-4 md:pt-6" aria-label="Breadcrumb">
+      <nav className="max-w-6xl mx-auto px-5 pt-4 md:pt-6" aria-label="Breadcrumb">
         <ol className="flex flex-wrap items-center gap-1.5 text-[10px] md:text-xs text-white/40 font-medium">
           <li>
             <Link href="/" className="hover:text-violet-400 transition-colors">Home</Link>
@@ -266,7 +266,7 @@ export default function CompatibilityTestsPage() {
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-[140px] animate-pulse" style={{ animationDelay: "1s" }} />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-violet-600/5 rounded-full blur-[160px]" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-5 text-center">
+        <div className="relative z-10 max-w-6xl mx-auto px-5 text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-white/5 px-4 py-2 backdrop-blur-xl mb-6 md:mb-8">
             <Sparkles className="w-3 h-3 text-violet-400 md:w-4 md:h-4" />
             <span className="text-[10px] uppercase tracking-[0.4em] text-violet-300/80 md:text-xs font-medium">
@@ -356,7 +356,7 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── QUICK INTRO ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-12" aria-label="What are compatibility tests">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-12" aria-label="What are compatibility tests">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-3 md:gap-4">
           {[
             { icon: Heart, title: "What They Are", desc: "Structured assessments measuring alignment across values, communication, lifestyle, and emotional connection." },
@@ -379,14 +379,14 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── SEO INTRO ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-4 md:py-6 speakable-content" aria-label="About compatibility tests for couples">
+      <section className="max-w-6xl mx-auto px-5 py-4 md:py-6 speakable-content" aria-label="About compatibility tests for couples">
         <p className="text-xs md:text-sm text-white/50 leading-relaxed max-w-4xl mx-auto text-center">
           Free couple assessments measure alignment across values, communication styles, emotional connection, lifestyle preferences, and future goals. Whether you are dating, engaged, or married, these free partner compatibility tools help you identify relationship strengths and growth areas. Discover how well you and your partner truly align.
         </p>
       </section>
 
       {/* ─────── TOOLS GRID ─────── */}
-      <section id="collection" className="max-w-7xl mx-auto px-5 pb-8 md:pb-20" aria-label="Available compatibility assessments">
+      <section id="collection" className="max-w-6xl mx-auto px-5 pb-8 md:pb-20" aria-label="Available compatibility assessments">
         <div className="text-center mb-8 md:mb-16">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-violet-500/80 font-medium mb-3">Curated Assessments</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight mb-3 md:mb-4">
@@ -449,7 +449,7 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── WHY COMPATIBILITY MATTERS ─────── */}
-      <section id="why" className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Why compatibility matters">
+      <section id="why" className="max-w-6xl mx-auto px-5 py-8 md:py-16" aria-label="Why compatibility matters">
         <div className="text-center mb-6 md:mb-10">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-violet-500/80 font-medium mb-3">Deep Dive</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -537,7 +537,7 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── TYPES OF COMPATIBILITY ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Types of relationship compatibility">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16" aria-label="Types of relationship compatibility">
         <div className="text-center mb-8 md:mb-12">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-violet-500/80 font-medium mb-3">Relationship Psychology</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight mb-3 md:mb-4">
@@ -565,7 +565,7 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── FAQ ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Frequently asked questions about compatibility tests">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16" aria-label="Frequently asked questions about compatibility tests">
         <div className="text-center mb-8 md:mb-12">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-violet-500/80 font-medium mb-3">FAQ</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight mb-3 md:mb-4">
@@ -597,7 +597,7 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── EEAT ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="About LoveVerse compatibility tests">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16" aria-label="About LoveVerse compatibility tests">
         <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-5 md:p-10 lg:p-16">
           <div className="grid md:grid-cols-2 gap-6 md:gap-10">
             <div>
@@ -629,11 +629,11 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── CTA ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Ready to discover your compatibility">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16" aria-label="Ready to discover your compatibility">
         <div className="relative overflow-hidden rounded-3xl md:rounded-[48px] bg-gradient-to-br from-violet-900/40 via-purple-900/30 to-violet-900/40 border border-violet-500/10 p-8 md:p-16 lg:p-20 text-center">
           <div className="absolute -top-20 -right-20 w-60 h-60 md:w-80 md:h-80 bg-violet-500/5 blur-[120px] rounded-full" />
           <div className="absolute -bottom-20 -left-20 w-60 h-60 md:w-80 md:h-80 bg-purple-500/5 blur-[120px] rounded-full" />
-          <div className="relative z-10 max-w-7xl mx-auto">
+          <div className="relative z-10 max-w-6xl mx-auto">
             <div className="mb-4 md:mb-8 flex justify-center">
               <div className="w-14 h-14 md:w-20 md:h-20 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
                 <Heart className="w-6 h-6 md:w-10 md:h-10 text-violet-400" strokeWidth={1.5} />
@@ -666,7 +666,7 @@ export default function CompatibilityTestsPage() {
       </section>
 
       {/* ─────── INTERNAL LINKS ─────── */}
-      <section className="border-t border-white/5 max-w-7xl mx-auto px-5 py-8 md:py-16" aria-label="Explore more LoveVerse">
+      <section className="border-t border-white/5 max-w-6xl mx-auto px-5 py-8 md:py-16" aria-label="Explore more LoveVerse">
         <div className="text-center mb-6 md:mb-10">
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
             <span className="bg-gradient-to-r from-white to-violet-200 bg-clip-text text-transparent">Explore More LoveVerse</span>

@@ -2239,7 +2239,7 @@ export default function MarriageProposalIdeasAtHomePage() {
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
                   ))}
-                  <span className="ml-1">Trusted by thousands</span>
+                  <span className="ml-1">Trusted by couples</span>
                 </span>
                 <span className="text-white/30" aria-hidden="true">|</span>
                 <span>200+ Proposal Ideas</span>
@@ -2969,7 +2969,7 @@ export default function MarriageProposalIdeasAtHomePage() {
               <div className="mt-10 grid gap-6 sm:grid-cols-3">
                 <div className="rounded-xl border border-[#171717]/10 p-6">
                   <Shield size={24} className="text-[#B76E79]" aria-hidden="true" />
-                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Expert-Backed Content</h3>
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Editorially Reviewed Content</h3>
                   <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
                     Every proposal guide is researched and reviewed by relationship experts and wedding planners to ensure accuracy and actionable advice.
                   </p>

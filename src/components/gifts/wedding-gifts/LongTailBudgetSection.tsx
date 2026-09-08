@@ -11,13 +11,13 @@ export function LongTailBudgetSection({ sections }: Props) {
     <>
       {sections.map((section) => (
         <section key={section.budgetLabel} className="py-20 px-4 sm:px-6 lg:px-8 bg-white even:bg-stone-50">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="mb-12">
               <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Budget Guide</p>
               <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
                 Wedding Gifts {section.budgetLabel}
               </h2>
-              <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+              <p className="mt-4 max-w-6xl text-stone-600 text-lg leading-relaxed">
                 {section.description}
               </p>
             </div>

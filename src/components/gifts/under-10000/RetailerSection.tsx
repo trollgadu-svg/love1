@@ -4,10 +4,10 @@ import Link from 'next/link';
 export function RetailerSection() {
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Trusted Retailers</p>
         <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Where to Buy Ultimate Gifts Under ₹10,000 <span className="text-pink-600">($120)</span></h2>
-        <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Shop with confidence from these trusted luxury retailers in India and the USA.</p>
+        <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Shop with confidence from these trusted luxury retailers in India and the USA.</p>
 
         <div className="grid gap-12 lg:grid-cols-2">
           {/* India Retailers */}

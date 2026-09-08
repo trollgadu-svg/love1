@@ -24,7 +24,7 @@ export default function DateIdeaDetailHero({ idea }: Props) {
       <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0f] via-[#0a0a0f]/50 to-transparent" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(244, 242, 237, 0.12),transparent_40%)]" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pb-10 sm:pb-16 lg:pb-24 w-full">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 pb-10 sm:pb-16 lg:pb-24 w-full">
         <span className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
           <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
           <span className="text-[8px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">

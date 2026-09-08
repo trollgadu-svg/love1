@@ -21,7 +21,7 @@ export const HUB_OG_IMAGE = "/og/loveverse-og.jpg" as const;
 
 /** Public-facing brand description used as a sensible meta fallback. */
 export const HUB_DESCRIPTION =
-  "Expert-backed relationship advice on red flags, communication, trust, dating, breakups, marriage and more — curated by the LoveVerse Relationship Editorial Team." as const;
+  "editorially reviewed relationship advice on red flags, communication, trust, dating, breakups, marriage and more — curated by the LoveVerse Relationship Editorial Team." as const;
 
 /** Reading speed used to estimate article reading time (words per minute). */
 export const WORDS_PER_MINUTE = 200 as const;

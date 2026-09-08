@@ -205,7 +205,7 @@ function ClientBucketListGenerator() {
   if (step === "results" && result) {
     return (
       <section className="relative px-4 sm:px-6 lg:px-10 pb-20">
-        <div className="max-w-7xl mx-auto space-y-12">
+        <div className="max-w-6xl mx-auto space-y-12">
           <div className="text-center">
             <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-xs font-bold tracking-[0.18em] uppercase mb-4">
               <DynIcon name="Sparkles" className="w-3 h-3" />Your Personalized Love List

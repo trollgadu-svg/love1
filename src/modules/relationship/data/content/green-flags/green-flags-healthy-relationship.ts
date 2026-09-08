@@ -341,32 +341,32 @@ const article: Article = {
         title: "Green flags are grown, not just found",
         content:
           "You can actively cultivate green flags by modelling them yourself: honour your own boundaries, repair quickly after conflict, and celebrate your partner's independence. Security is contagious — when you model healthy behaviour, you invite the same in return. Do not wait for your partner to change first; start with what you can control.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach - Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-calmmess",
         title: "Learn to trust calmness",
         content:
           "If you grew up in chaos, calmness may feel unfamiliar or even suspicious. You may find yourself wondering 'What is wrong? Why is it so quiet?' when things are actually going well. Learn to recognise calm as a green flag, not a warning sign. Security feels different from excitement — and it is worth learning to trust.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach - Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-boundaries",
         title: "Test green flags by setting a boundary",
         content:
           "One of the most effective ways to test for green flags is to set a small, clear boundary early in a relationship and observe the response. Say 'I cannot make it tonight, but I am free on Thursday.' A green-flag partner accepts easily. A red-flag partner pressures, guilts, or punishes. Boundaries reveal character quickly.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach - Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-consistency-key",
         title: "Look for consistency across contexts",
         content:
           "A single green-flag behaviour in one context is promising but not conclusive. Look for consistency across different situations: how they treat you in private and public, how they treat people they do not need to impress, how they behave when tired, stressed, or frustrated. Consistent patterns across contexts reveal true character.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach - Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

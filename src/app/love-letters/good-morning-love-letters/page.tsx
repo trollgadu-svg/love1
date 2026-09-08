@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Good Morning Love Letters – Sweet Ideas | LoveVerse",
+  title:"20+ Best Good Morning Love Letters – Sweet Ideas | LoveVerse",
 
   description:
-    "Discover 100+ good morning love letters, sweet morning messages, romantic good morning wishes, and heartfelt letter templates for your girlfriend, boyfriend, wife, or husband to brighten every morning.",
+    "Discover 20 good morning love letters, sweet morning messages, romantic good morning wishes, and heartfelt letter templates for your girlfriend, boyfriend, wife, or husband to brighten every morning.",
 
   keywords: [
     "good morning love letters",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Good Morning Love Letters – Sweet Morning Messages (2026) | LoveVerse",
+      "20+ Good Morning Love Letters – Sweet Morning Messages (2026) | LoveVerse",
 
     description:
       "Read romantic good morning love letters, sweet morning messages, and heartfelt letter templates to make your partner smile every morning.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+    title: "20+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
 
     description:
       "Discover romantic good morning love letters, sweet morning messages, and heartfelt templates to brighten your loved one's day.",

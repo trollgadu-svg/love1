@@ -1152,7 +1152,7 @@ const internalLinks = [
   { label: "Jaipur Proposal Ideas", href: "/proposal-ideas/jaipur-proposal-ideas" },
   { label: "Date Ideas", href: "/date-ideas" },
   { label: "Proposal Gifts", href: "/gifts/proposal-gifts" },
-  { label: "Love Quotes", href: "/love-quotes" },
+  { label: "Love Quotes", href: "/quotes/romantic-love-quotes" },
   { label: "Love Letters", href: "/love-letters" },
   { label: "Relationship Advice", href: "/relationship-advice" },
 ];
@@ -1411,7 +1411,7 @@ export default function KeralaProposalIdeasPage() {
           <span className="sr-only" role="img" aria-label="Kerala backwaters at sunset with houseboat and palm trees — romantic proposal backdrop" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
           <div className="absolute bottom-0 left-0 right-0">
-            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-1">
+            <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pb-1">
               <p className="text-[10px] text-white/40 text-right">Kerala backwaters at sunset — romantic proposal backdrop</p>
             </div>
           </div>
@@ -1451,7 +1451,7 @@ export default function KeralaProposalIdeasPage() {
           </div>
         </div>
 
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="lg:grid lg:grid-cols-[280px_1fr] lg:gap-12">
             {/* ===== SIDEBAR / TOC ===== */}
             <aside className="hidden lg:block pt-16" aria-label="Table of Contents">
@@ -1505,7 +1505,7 @@ export default function KeralaProposalIdeasPage() {
                   <div className="mt-4 flex flex-wrap items-center gap-4 text-[12px] text-[#4a4a4a]/70 border-t border-[#B76E79]/10 pt-4">
                     <span className="flex items-center gap-1">✓ 100+ Proposal Guides</span>
                     <span className="flex items-center gap-1">✓ 50+ Destinations</span>
-                    <span className="flex items-center gap-1">✓ 50k+ Readers</span>
+                    <span className="flex items-center gap-1">Editorially reviewed</span>
                     <span className="flex items-center gap-1">✓ Updated Monthly</span>
                     <span className="flex items-center gap-1">✓ Fact Checked</span>
                   </div>

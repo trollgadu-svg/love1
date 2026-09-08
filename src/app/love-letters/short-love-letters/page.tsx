@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Short Love Letters – Sweet & Short | LoveVerse",
+  title:"20+ Best Short Love Letters – Sweet & Short | LoveVerse",
 
   description:
-    "Discover 100+ short love letters, sweet romantic notes, heartfelt message examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special.",
+    "Discover 20 short love letters, sweet romantic notes, heartfelt message examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, husband, or someone special.",
 
   keywords: [
     "short love letters",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Short Love Letters – Sweet Romantic Notes & Messages (2026) | LoveVerse",
+      "20+ Short Love Letters – Sweet Romantic Notes & Messages (2026) | LoveVerse",
 
     description:
       "Read short love letters, romantic notes, heartfelt message examples, and meaningful templates to express your love in just a few words.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+    title: "20+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
 
     description:
       "Discover short love letters, romantic notes, heartfelt messages, and beautiful templates to express your love in just a few words.",

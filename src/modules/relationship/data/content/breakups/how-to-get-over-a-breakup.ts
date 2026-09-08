@@ -25,7 +25,7 @@ const article: Article = {
   subtitle:
     "The compassionate, research-backed roadmap for navigating heartbreak — from the neuroscience behind the pain to a practical 90-day recovery plan, emotional toolkit, and expert guidance on when you are ready to love again.",
   excerpt:
-    "Breakups hurt because love is real. Learn why heartbreak affects you physically and emotionally, the 7 stages of healing, a structured recovery roadmap, and how to avoid common mistakes. Includes expert advice on no contact, social media, self-care, attachment styles, emotional regulation, and when you are ready to date again. Backed by neuroscience, attachment theory, and grief research.",
+    "Breakups hurt because love is real. Learn why heartbreak affects you physically and emotionally, the 7 stages of healing, a structured recovery roadmap, and how to avoid common mistakes. Includes Practical advice on no contact, social media, self-care, attachment styles, emotional regulation, and when you are ready to date again. Backed by neuroscience, attachment theory, and grief research.",
   category: category("breakups"),
   author: getAuthor("sophia-laurent"),
   publishedAt: "2026-07-01",
@@ -79,7 +79,7 @@ const article: Article = {
   difficulty: "Beginner",
   readingLevel: "Basic",
   lastReviewed: "2026-07-03",
-  reviewedBy: "Dr. Elena Rivera, PhD, LMFT",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "breakup recovery tips",
     "how to heal a broken heart",

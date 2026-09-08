@@ -43,7 +43,7 @@ const jsonLd = {
       '@type': 'WebPage',
       '@id': 'https://www.myloveverse.com/relationship-advisor',
       url: "https://www.myloveverse.com/relationship-advisor",
-      name: 'LoveVerse Relationship Advisor — Personalized Guidance from Expert Guides',
+      name: 'LoveVerse Relationship Advisor — Personalized Guidance from Editorial Guides',
       description:
         "Get personalized relationship advice powered by LoveVerse's expert relationship library. Describe your situation and receive guidance based on real articles from relationship experts.",
       isPartOf: {
@@ -94,7 +94,7 @@ const jsonLd = {
           name: 'How do I rebuild trust in my relationship?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Rebuilding trust requires open communication, consistency, accountability, and patience. LoveVerse has multiple expert guides on rebuilding trust after betrayal, infidelity, and broken promises.',
+            text: 'Rebuilding trust requires open communication, consistency, accountability, and patience. LoveVerse has multiple Editorial Guides on rebuilding trust after betrayal, infidelity, and broken promises.',
           },
         },
         {
@@ -114,9 +114,9 @@ const jsonLd = {
       description: 'Get personalized relationship advice in four simple steps.',
       step: [
         { '@type': 'HowToStep', position: 1, name: 'Describe your situation', text: 'Write a few sentences about what\'s happening in your relationship.' },
-        { '@type': 'HowToStep', position: 2, name: 'We search our relationship library', text: 'Our engine scans 120+ expert guides to find the most relevant advice for your unique situation.' },
+        { '@type': 'HowToStep', position: 2, name: 'We search our relationship library', text: 'Our engine scans 120+ Editorial Guides to find the most relevant advice for your unique situation.' },
         { '@type': 'HowToStep', position: 3, name: 'We combine relevant advice', text: 'We pull key takeaways from multiple guides to give you a comprehensive, personalized response.' },
-        { '@type': 'HowToStep', position: 4, name: 'Read expert guides', text: 'Each piece of advice links back to the original expert guide so you can dive deeper.' },
+        { '@type': 'HowToStep', position: 4, name: 'Read Editorial Guides', text: 'Each piece of advice links back to the original expert guide so you can dive deeper.' },
       ],
     },
     {

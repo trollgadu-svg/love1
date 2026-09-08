@@ -462,7 +462,7 @@ const faqSchema = {
         <div className="max-w-[1600px] mx-auto">
 
           {/* HERO */}
-          <div className="text-center max-w-7xl mx-auto mb-24">
+          <div className="text-center max-w-6xl mx-auto mb-24">
 
             <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white border border-pink-100 text-pink-600 text-xs sm:text-sm font-black uppercase tracking-[0.2em] shadow-sm mb-8">
               ♡ Romantic Collections
@@ -477,20 +477,20 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
               </span>
             </h1>
 
-            <p className="text-[18px] sm:text-[22px] leading-[1.6] text-[#5b6275] max-w-7xl mx-auto font-medium">
+            <p className="text-[18px] sm:text-[22px] leading-[1.6] text-[#5b6275] max-w-6xl mx-auto font-medium">
               Discover proposal quotes, anniversary wishes, emotional heartbreak
               lines, cute relationship words and unforgettable romantic feelings.
             </p>
 
           </div>
 
-          <section className="max-w-7xl mx-auto px-6 pb-20 text-center">
+          <section className="max-w-6xl mx-auto px-6 pb-20 text-center">
 
   <h2 className="text-2xl md:text-5xl font-black text-[#09122C] mb-8">
     Romantic Quotes For Every Relationship
   </h2>
 
-  <p className="text-16px leading-relaxed text-[#5b6275] max-w-7xl mx-auto">
+  <p className="text-16px leading-relaxed text-[#5b6275] max-w-6xl mx-auto">
     Discover thousands of romantic love quotes,
     proposal quotes, marriage quotes, anniversary wishes,
     soulmate messages, heartbreak quotes, long distance
@@ -619,16 +619,16 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
 
           </div>
 
-          <section className="max-w-7xl mx-auto px-6 py-24">
+          <section className="max-w-6xl mx-auto px-6 py-24">
 
-  <div className="max-w-7xl mx-auto text-center mb-14">
+  <div className="max-w-6xl mx-auto text-center mb-14">
     <p className="text-[11px] sm:text-[12px] uppercase tracking-[0.35em] text-pink-400 font-black mb-4">
       ♡ Continue Your Journey
     </p>
     <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#09122C] leading-tight mb-6">
       Continue Your Love Story
     </h2>
-    <p className="text-base sm:text-lg leading-[1.8] text-[#5b6275] max-w-7xl mx-auto">
+    <p className="text-base sm:text-lg leading-[1.8] text-[#5b6275] max-w-6xl mx-auto">
       Discover proposal ideas, unforgettable love stories, luxury destinations and relationship inspiration curated for every chapter of your love story.
     </p>
   </div>
@@ -746,7 +746,7 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
 
     <div className="relative px-8 sm:px-14 lg:px-20 py-16 sm:py-20">
 
-      <div className="max-w-7xl">
+      <div className="max-w-6xl">
 
         {/* MINI BADGE */}
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/10 backdrop-blur-xl text-pink-300 text-[11px] sm:text-xs font-black tracking-[0.18em] uppercase mb-8">
@@ -766,7 +766,7 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
         </h3>
 
         {/* DESCRIPTION */}
-        <p className="text-white/70 text-[14px] sm:text-[22px] leading-[1.9] max-w-7xl font-medium">
+        <p className="text-white/70 text-[14px] sm:text-[22px] leading-[1.9] max-w-6xl font-medium">
 
           Explore emotional proposal quotes, anniversary wishes,
           heartbreak memories and unforgettable romantic feelings
@@ -785,7 +785,7 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
       </section>
       <SectionDivider/>
 
-      <section className="max-w-7xl mx-auto px-6 pb-28">
+      <section className="max-w-6xl mx-auto px-6 pb-28">
 
   <h2 className="text-4xl font-black text-[#09122C] mb-8">
     Best Romantic Quotes Collection Online

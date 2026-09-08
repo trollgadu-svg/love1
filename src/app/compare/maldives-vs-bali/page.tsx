@@ -294,7 +294,7 @@ export default function Page() {
         </section>
 
         {/* ─────── BEST FOR CARDS ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-12 md:py-20">
+        <section className="max-w-6xl mx-auto px-5 py-12 md:py-20">
           <div className="text-center mb-8 md:mb-14">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">At A Glance</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -317,7 +317,7 @@ export default function Page() {
         </section>
 
         {/* ─────── DESTINATION SHOWCASE ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-14">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Destinations</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -363,7 +363,7 @@ export default function Page() {
         </section>
 
         {/* ─────── PREMIUM COMPARISON SCOREBOARD ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-14">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Scoreboard</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -393,7 +393,7 @@ export default function Page() {
         </section>
 
         {/* ─────── GEO COMPARISON TABLE ─────── */}
-        <section id="comparison-table" className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section id="comparison-table" className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Quick Comparison</p>
           <h2 className="text-2xl md:text-4xl font-black tracking-tight mb-4 md:mb-6">
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Maldives vs Bali Comparison Table: Cost, Luxury, Culture & More</span>
@@ -421,7 +421,7 @@ export default function Page() {
         </section>
 
         {/* ─────── BUDGET CARDS ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Budget Guide</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -509,7 +509,7 @@ export default function Page() {
         </section>
 
         {/* ─────── PROS & CONS ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Pros & Cons</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -591,7 +591,7 @@ export default function Page() {
         </section>
 
         {/* ─────── MASTERCLASS ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Masterclass</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -651,7 +651,7 @@ export default function Page() {
         </section>
 
         {/* ─────── PEOPLE ALSO COMPARE ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">More Comparisons</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -685,7 +685,7 @@ export default function Page() {
         </section>
 
         {/* ─────── RELATED GUIDES ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Related Guides</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -713,7 +713,7 @@ export default function Page() {
         </section>
 
         {/* ─────── FOOTER INTERLINK HUB ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Explore LoveVerse</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">

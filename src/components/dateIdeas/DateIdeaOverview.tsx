@@ -14,7 +14,7 @@ export default function DateIdeaOverview({ idea }: Props) {
       <div className="absolute left-0 top-0 w-80 h-80 sm:w-100 sm:h-100 bg-amber-500/[0.03] rounded-full blur-[150px]" />
       <div className="absolute right-0 bottom-0 w-80 h-80 sm:w-100 sm:h-100 bg-rose-500/[0.03] rounded-full blur-[150px]" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header */}
         <div className="text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">

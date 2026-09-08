@@ -44,7 +44,7 @@ export function LuxuryHero({ article }: LuxuryHeroProps) {
         >
           {article.category.name}
         </Link>
-        <TrustBadge icon={<Star className="h-3.5 w-3.5" fill="currentColor" />} label="Expert Reviewed" />
+        <TrustBadge icon={<Star className="h-3.5 w-3.5" fill="currentColor" />} label="editorially reviewed" />
         <TrustBadge icon={<Brain className="h-3.5 w-3.5" />} label="Psychology Based" />
         <TrustBadge icon={<ShieldCheck className="h-3.5 w-3.5" />} label="Fact Checked" />
       </motion.div>

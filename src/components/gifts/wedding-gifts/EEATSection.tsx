@@ -7,7 +7,7 @@ export function EEATSection() {
 
   return (
     <section className="bg-stone-950 py-20 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="mb-12">
           <div className="inline-flex items-center gap-3 mb-4">
             <span className="h-px w-8 bg-amber-400/60" />

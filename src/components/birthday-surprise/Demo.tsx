@@ -634,7 +634,7 @@ export default function Demo() {
         <div className="absolute bottom-0 right-0 h-[380px] w-[min(560px,90vw)] rounded-full bg-[#A78BFA]/10 blur-[120px]" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl">
+      <div className="relative z-10 mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 28 }}
           whileInView={{ opacity: 1, y: 0 }}

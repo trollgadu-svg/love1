@@ -25,7 +25,7 @@ const article: Article = {
   subtitle:
     "Becoming a better partner is a journey of growth, not perfection. Discover the habits, mindsets, psychology, and daily practices that make you the partner your relationship deserves.",
   excerpt:
-    "Want to become the partner your relationship deserves? This science-backed guide reveals the 20 essential habits of great partners, the psychology of healthy relationships, and a step-by-step growth plan. Start your transformation today with actionable daily practices, expert advice, and a self-assessment quiz.",
+    "Want to become the partner your relationship deserves? This science-backed guide reveals the 20 essential habits of great partners, the psychology of healthy relationships, and a step-by-step growth plan. Start your transformation today with actionable daily practices, Practical advice, and a self-assessment quiz.",
   category: category("communication"),
   author: getAuthor("marcus-bennett"),
   publishedAt: "2026-07-01",
@@ -69,7 +69,7 @@ const article: Article = {
   difficulty: "Beginner",
   readingLevel: "Basic",
   lastReviewed: "2026-07-03",
-  reviewedBy: "Dr. Elena Rivera, PhD, LMFT",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "how to be a good partner",
     "become a better partner",
@@ -307,7 +307,7 @@ const article: Article = {
         id: "therapist-advice",
         title: "Therapist Advice: Expert Guidance for Becoming a Better Partner",
         content:
-          "Relationship therapists and coaches offer these insights for partners committed to growth.\n\n**Dr. Elena Rivera on accountability:** 'The partners who grow the most are the ones who can say, 'I was wrong' without adding 'but.' A clean apology is the fastest path to repair.'\n\n**Marcus Bennett on emotional regulation:** 'You cannot be a good partner when you are flooded. Learn to recognize your signs — racing heart, tight chest, raised voice — and take breaks before you say something you will regret.'\n\n**Dr. Elena Rivera on attachment:** 'Your attachment style is not your fault, but it is your responsibility. Understanding your patterns helps you stop repeating them.'\n\n**Marcus Bennett on communication:** 'Most arguments are not about the surface issue. They are about feeling unheard, unloved, or unsupported. Address the deeper need, and the surface issue becomes easier to solve.'\n\n**Dr. Elena Rivera on self-care:** 'You cannot pour from an empty cup. Taking care of yourself is not selfish — it is essential to being a good partner.'\n\n**Marcus Bennett on growth:** 'Growth takes time. Be patient with yourself and your partner. Celebrate progress, not perfection.'",
+          "The LoveVerse editorial team offers these relationship insights for partners committed to growth.\n\n**On accountability:** 'The partners who grow the most are the ones who can say, 'I was wrong' without adding 'but.' A clean apology is the fastest path to repair.'\n\n**On emotional regulation:** 'You cannot be a good partner when you are flooded. Learn to recognize your signs — racing heart, tight chest, raised voice — and take breaks before you say something you will regret.'\n\n**On attachment:** 'Your attachment style is not your fault, but it is your responsibility. Understanding your patterns helps you stop repeating them.'\n\n**On communication:** 'Most arguments are not about the surface issue. They are about feeling unheard, unloved, or unsupported. Address the deeper need, and the surface issue becomes easier to solve.'\n\n**On self-care:** 'You cannot pour from an empty cup. Taking care of yourself is not selfish — it is essential to being a good partner.'\n\n**On growth:** 'Growth takes time. Be patient with yourself and your partner. Celebrate progress, not perfection.'",
       },
       {
         id: "research-findings",
@@ -340,64 +340,64 @@ const article: Article = {
         title: "The best partners are not perfect — they are accountable",
         content:
           "Many people think being a great partner means never making mistakes. In reality, the best partners are the ones who take accountability when they mess up. They apologize genuinely, learn from their mistakes, and change their behavior. Perfection is not the goal — growth is. Your partner does not need you to be perfect; they need you to be accountable.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bp-tip-2",
         title: "Your partner's complaints are a gift — they tell you what they need",
         content:
           "When your partner complains, they are giving you valuable information about what they need. Instead of getting defensive, listen for the need underneath. 'You never spend time with me' means 'I need more quality time.' 'You never help around here' means 'I need more support.' Responding to the need eliminates the complaint.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bp-tip-3",
         title: "The small things are actually the big things",
         content:
           "Being a great partner is not about grand gestures — it is about the small, consistent choices you make every day. Making them coffee, sending a thoughtful text, listening without interrupting, saying thank you. These small actions, done consistently, build a relationship where both people feel loved and valued.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bp-tip-4",
         title: "You cannot pour from an empty cup",
         content:
           "Being a great partner requires taking care of yourself first. If you are exhausted, stressed, or neglecting your own needs, you will not have the energy to show up well for your partner. Self-care is not selfish — it is essential. Take care of your physical health, mental health, and personal fulfillment.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bp-tip-5",
         title: "Growth is a journey, not a destination",
         content:
           "You will never 'arrive' at being the perfect partner. There will always be room to grow, learn, and improve. That is not a failure — it is the nature of relationships. Embrace the journey of continuous growth. Celebrate how far you have come while staying committed to going further.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bp-tip-6",
         title: "Your attachment style is not your destiny",
         content:
           "Many people believe their attachment style is permanent. Research shows that attachment styles can change through intentional behavior, self-awareness, and sometimes therapy. If you are anxiously attached, you can learn to self-soothe. If you are avoidantly attached, you can learn to stay present. The brain is capable of change at any age.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bp-tip-7",
         title: "Reliability is more attractive than grand gestures",
         content:
           "Grand romantic gestures feel good, but they do not build trust. Reliability does. When you consistently do what you say you will do, your partner learns that you are safe. That safety is the foundation of deep love. Focus less on impressing your partner and more on being someone they can count on.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bp-tip-8",
         title: "Healing your own wounds helps your relationship",
         content:
           "Many relationship problems are actually individual problems showing up in the relationship. If you have abandonment fears, trust issues, or emotional reactivity from past experiences, those patterns will affect your partnership. Investing in your own healing — through therapy, support groups, or self-work — is one of the best things you can do for your relationship.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

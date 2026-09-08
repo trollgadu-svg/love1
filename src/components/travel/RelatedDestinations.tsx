@@ -26,7 +26,7 @@ export default function RelatedDestinations({
 
         {/* Header */}
 
-        <div className="text-center max-w-7xl mx-auto">
+        <div className="text-center max-w-6xl mx-auto">
 
           <span className="text-[#ff2f7b] uppercase tracking-[0.25em] text-xs font-black">
             Continue Exploring
@@ -37,7 +37,7 @@ export default function RelatedDestinations({
             <span className="block">Romantic Destinations</span>
           </h2>
 
-          <p className="mt-8 text-[#5d6475] text-[clamp(15px,2vw,18px)] leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">
+          <p className="mt-8 text-[#5d6475] text-[clamp(15px,2vw,18px)] leading-relaxed max-w-6xl mx-auto px-2 sm:px-0">
             Every love story deserves a different backdrop. Explore more breathtaking destinations, unforgettable honeymoon escapes, and dream journeys for couples.
           </p>
 

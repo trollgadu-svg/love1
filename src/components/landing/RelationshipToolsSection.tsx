@@ -84,10 +84,10 @@ const toolCards = [
 ];
 
 const stats = [
-  { value: "1M+", label: "Love Calculations" },
-  { value: "250K+", label: "Compatibility Reports" },
-  { value: "50K+", label: "Daily Users" },
-  { value: "98%", label: "User Satisfaction" },
+  { value: "20+", label: "Relationship Topics" },
+  { value: "43", label: "Message Collections" },
+  { value: "22", label: "Quote Collections" },
+  { value: "18", label: "Love Letter Collections" },
 ];
 
 const trustReasons = [
@@ -120,7 +120,7 @@ export default function RelationshipToolsSection() {
       <div className="absolute top-[-200px] left-[-200px] w-[500px] h-[500px] bg-pink-500/20 blur-[150px] rounded-full" />
       <div className="absolute bottom-[-200px] right-[-200px] w-[500px] h-[500px] bg-purple-500/20 blur-[150px] rounded-full" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* ===== HEADER ===== */}
         <div className="text-center mb-10 md:mb-24">
           {/* BADGE */}
@@ -142,9 +142,9 @@ export default function RelationshipToolsSection() {
           </h2>
 
           {/* SUBTITLE - shorter on mobile */}
-          <p className="text-white/60 text-[13px] sm:text-[18px] lg:text-[20px] leading-[1.6] sm:leading-[1.9] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+          <p className="text-white/60 text-[13px] sm:text-[18px] lg:text-[20px] leading-[1.6] sm:leading-[1.9] max-w-6xl mx-auto font-medium px-2 sm:px-0">
             Discover compatibility insights, relationship assessments,
-            and romantic connection tools trusted by thousands of couples.
+            and romantic connection tools trusted by couples.
           </p>
           <div className="mt-4">
             <Link href="/love-tools" className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-white/70 hover:bg-white/10 transition">
@@ -288,13 +288,13 @@ export default function RelationshipToolsSection() {
         </div>
 
         {/* ===== SEO CONTENT BLOCK - compact on mobile ===== */}
-        <div className="max-w-7xl mx-auto space-y-6 md:space-y-14">
+        <div className="max-w-6xl mx-auto space-y-6 md:space-y-14">
           {/* BLOCK 1 */}
           <div className="text-center">
             <h2 className="text-[16px] sm:text-[22px] md:text-[28px] lg:text-[36px] font-black text-white leading-[1.2] tracking-[-0.5px] md:tracking-[-1px] mb-3 md:mb-6">
               Best Online Love & Relationship Tools
             </h2>
-            <p className="text-white/50 text-[11px] sm:text-[13px] md:text-[15px] lg:text-[16px] leading-[1.5] md:leading-[1.9] max-w-7xl mx-auto">
+            <p className="text-white/50 text-[11px] sm:text-[13px] md:text-[15px] lg:text-[16px] leading-[1.5] md:leading-[1.9] max-w-6xl mx-auto">
               LoveVerse offers one of the largest collections of online relationship tools including{" "}
               <Link href="/love-games/love-calculator" className="text-pink-400 hover:text-pink-300 underline underline-offset-2">
                 compatibility calculators
@@ -324,7 +324,7 @@ export default function RelationshipToolsSection() {
             <h2 className="text-[16px] sm:text-[22px] md:text-[28px] lg:text-[36px] font-black text-white leading-[1.2] tracking-[-0.5px] md:tracking-[-1px] mb-3 md:mb-6">
               Popular Relationship Compatibility Tests
             </h2>
-            <p className="text-white/50 text-[11px] sm:text-[13px] md:text-[15px] lg:text-[16px] leading-[1.5] md:leading-[1.9] max-w-7xl mx-auto">
+            <p className="text-white/50 text-[11px] sm:text-[13px] md:text-[15px] lg:text-[16px] leading-[1.5] md:leading-[1.9] max-w-6xl mx-auto">
               Our compatibility tools analyze communication styles, emotional connection, trust levels, romantic preferences and relationship patterns. Millions of users use LoveVerse to better understand their relationships and discover meaningful insights. Explore our{" "}
               <Link href="/love-tools/green-flag-test" className="text-pink-400 hover:text-pink-300 underline underline-offset-2">
                 Green Flag Test

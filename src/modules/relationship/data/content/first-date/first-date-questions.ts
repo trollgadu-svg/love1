@@ -428,24 +428,24 @@ What to do: Pivot without making it awkward. 'Switching gears — what's somethi
         title: "One 'why' changes everything",
         content:
           "The simplest way to go deeper: ask 'What drew you to that?' or 'Why do you love it?' These follow-ups transform factual answers into stories. A single 'why' takes a conversation from surface-level to genuinely connecting in seconds.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-share-too",
         title: "Conversation is a two-way street",
         content:
           "A common mistake is asking too many questions without sharing anything about yourself. This makes the date feel like an interview. Share your own stories naturally — when you share, you give them permission to share too. Mutual disclosure builds trust faster than any question ever could.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-follow-energy",
         title: "Follow their energy, not your plan",
         content:
           "If they light up talking about travel, explore that road. If they go quiet on deeper topics, keep it light. Flexibility is a superpower on a first date. Have categories in your back pocket, but let their responses decide which one you draw from next.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

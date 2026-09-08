@@ -100,7 +100,7 @@ export default function CoupleBucketListPage() {
 
       {/* ========== BREADCRUMB ========== */}
       <nav className="relative px-4 sm:px-6 lg:px-10 pt-6" aria-label="Breadcrumb">
-        <ol className="max-w-7xl mx-auto flex items-center gap-2 text-xs text-white/30">
+        <ol className="max-w-6xl mx-auto flex items-center gap-2 text-xs text-white/30">
           <li><a href="/" className="hover:text-white/60 transition-colors">Home</a></li>
           <li aria-hidden="true">/</li>
           <li><a href="/love-tools" className="hover:text-white/60 transition-colors">Love Tools</a></li>
@@ -111,7 +111,7 @@ export default function CoupleBucketListPage() {
 
       {/* ========== HERO ========== */}
       <section className="relative px-4 sm:px-6 lg:px-10 pt-8 sm:pt-16 lg:pt-24 pb-4">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <div className="mb-6 sm:mb-8">
             <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-fuchsia-300 text-xs sm:text-sm font-bold tracking-[0.2em] uppercase">
               <DynIcon name="Sparkles" className="w-3 h-3" />
@@ -207,7 +207,7 @@ export default function CoupleBucketListPage() {
 
       {/* ========== INTERACTIVE GENERATOR ========== */}
       <section id="bucket-list-generator" className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-16">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10">
             <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-fuchsia-500/10 border border-fuchsia-500/20 text-fuchsia-300 text-xs font-bold tracking-[0.18em] uppercase mb-4">
               <DynIcon name="Sparkles" className="w-3 h-3" />
@@ -224,7 +224,7 @@ export default function CoupleBucketListPage() {
 
       {/* ========== BROWSE CATEGORIES ========== */}
       <section id="browse-categories" className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-16">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-serif">Browse All Categories</h2>
             <p className="text-white/50 text-base sm:text-lg max-w-2xl mx-auto">Explore {BUCKET_LIST.length}+ ideas across 8 categories designed for every type of couple.</p>
@@ -278,7 +278,7 @@ export default function CoupleBucketListPage() {
 
       {/* ========== RELATED GUIDES - ALL LOVE TOOLS ========== */}
       <section className="relative px-4 sm:px-6 lg:px-10 py-12 sm:py-16">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-serif">All Love Tools</h2>
             <p className="text-white/50 text-base sm:text-lg">Explore more free relationship tools, quizzes, and calculators.</p>

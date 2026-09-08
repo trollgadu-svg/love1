@@ -676,7 +676,7 @@ export default function FlirtingStyleQuizPage() {
 
         {/* ─────── HERO SECTION ─────── */}
         <section className="relative px-4 sm:px-6 lg:px-10 pt-24 pb-10" style={{ paddingTop: "5px" }}>
-          <div className="max-w-7xl mx-auto w-full text-center">
+          <div className="max-w-6xl mx-auto w-full text-center">
             <div className="mb-4">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-fuchsia-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
                 <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-fuchsia-300/50" />
@@ -695,12 +695,12 @@ export default function FlirtingStyleQuizPage() {
                   Quiz
                 </span>
               </h1>
-              <p className="text-white/80 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-4 px-2 sm:px-0">
+              <p className="text-white/80 text-[13px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-4 px-2 sm:px-0">
                 Discover how you naturally create attraction,
                 <br className="hidden sm:block" />
                 build chemistry and connect with people.
               </p>
-              <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-7xl mx-auto mt-1 sm:mt-2 px-2">
+              <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-6xl mx-auto mt-1 sm:mt-2 px-2">
                 Your flirting style influences how you express interest, communicate attraction and develop romantic connections. Take this assessment to reveal your unique flirting personality.
               </p>
             </div>
@@ -724,7 +724,7 @@ export default function FlirtingStyleQuizPage() {
 
         {/* ─────── FLIRTING ARCHETYPES BENTO GRID ─────── */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-fuchsia-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase mb-4 sm:mb-6">
                 <Compass className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
@@ -736,7 +736,7 @@ export default function FlirtingStyleQuizPage() {
                   Flirting Personality
                 </span>
               </h2>
-              <p className="text-white/60 text-[13px] sm:text-base max-w-7xl mx-auto">
+              <p className="text-white/60 text-[13px] sm:text-base max-w-6xl mx-auto">
                 Each archetype represents a unique way of expressing attraction and building romantic connections. Which one resonates with you?
               </p>
             </div>
@@ -778,7 +778,7 @@ export default function FlirtingStyleQuizPage() {
 
         {/* ─────── QUIZ EXPERIENCE ─────── */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 /* ── RESULTS ── */
@@ -1002,7 +1002,7 @@ export default function FlirtingStyleQuizPage() {
                         Flirting Style Quiz
                       </span>
                     </h2>
-                    <p className="text-white/80 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">
+                    <p className="text-white/80 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto px-2 sm:px-0">
                       This psychology-based assessment reveals how you naturally express attraction, build chemistry, and connect with others. Answer 20 questions to discover your unique flirting archetype.
                     </p>
                   </div>
@@ -1086,7 +1086,7 @@ export default function FlirtingStyleQuizPage() {
 
         {/* ─────── SEO SECTION: What Is A Flirting Style? ─────── */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">What Is A Flirting Style?</h2>
               <div className="text-white/70 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
@@ -1103,7 +1103,7 @@ export default function FlirtingStyleQuizPage() {
 
         {/* ─────── SEO SECTION: Different Types of Flirting Styles ─────── */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-pink-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">Different Types of Flirting Styles</h2>
               <div className="text-white/70 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4">
@@ -1163,7 +1163,7 @@ export default function FlirtingStyleQuizPage() {
 
         {/* ─────── FAQ ─────── */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-fuchsia-500/8 via-pink-500/5 to-amber-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1195,7 +1195,7 @@ export default function FlirtingStyleQuizPage() {
 
         {/* ─────── RELATED TOOLS ─────── */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-12">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.08] to-white/[0.03] backdrop-blur-2xl border border-white/[0.12] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/30 via-white/10 to-transparent" /></div>
               <div className="absolute inset-0 bg-gradient-to-br from-fuchsia-500/5 via-transparent to-pink-500/5" />
@@ -1207,7 +1207,7 @@ export default function FlirtingStyleQuizPage() {
                   Explore More{" "}
                   <span className="bg-gradient-to-r from-fuchsia-400 via-pink-300 to-amber-300 bg-clip-text text-transparent drop-shadow-[0_0_20px_rgba(217,70,239,0.4)]">Love Tools</span>
                 </h2>
-                <p className="text-white/80 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
+                <p className="text-white/80 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Discover more relationship tools to assess your connection, identify patterns, and build healthier partnerships.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">

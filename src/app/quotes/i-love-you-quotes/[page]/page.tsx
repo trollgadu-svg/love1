@@ -118,14 +118,14 @@ export default async function ILoveYouQuotesPage({ params }: { params: Promise<{
         />
         <section className="relative max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-20 lg:py-28 overflow-hidden">
           <div className="relative z-10 px-1">
-            <div className="text-center max-w-7xl mx-auto mb-24">
+            <div className="text-center max-w-6xl mx-auto mb-24">
               <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/80 backdrop-blur border border-[#D4AF37]/20 shadow-sm text-[#6B7280] text-sm font-medium tracking-[0.15em] uppercase mb-8">
                 ♡ More Romantic Collections
               </div>
               <h2 className="text-[32px] sm:text-[48px] md:text-[64px] lg:text-[78px] leading-[1] tracking-[-0.04em] font-serif text-[#1B1B1B] text-center">
                 Explore More Love Quotes
               </h2>
-              <p className="mt-6 text-[15px] sm:text-[18px] md:text-[22px] text-[#6B7280] leading-[1.8] max-w-7xl mx-auto font-light">
+              <p className="mt-6 text-[15px] sm:text-[18px] md:text-[22px] text-[#6B7280] leading-[1.8] max-w-6xl mx-auto font-light">
                 Discover emotional soulmate messages, deep romantic feelings, heartfelt captions, forever-love sayings, and timeless words written for couples deeply in love.
               </p>
             </div>
@@ -154,7 +154,7 @@ export default async function ILoveYouQuotesPage({ params }: { params: Promise<{
               ))}
             </div>
             <div className="mt-20 rounded-[32px] border border-[#D4AF37]/10 bg-white/90 p-8 sm:p-10 lg:p-12 shadow-sm">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <div className="text-center mb-10">
                   <p className="text-[#6B7280] uppercase tracking-[0.2em] text-xs font-medium mb-4">Discover More LoveVerse Sections</p>
                   <h3 className="text-3xl sm:text-4xl font-serif font-medium text-[#1B1B1B]">Explore other ways to celebrate love across the site</h3>

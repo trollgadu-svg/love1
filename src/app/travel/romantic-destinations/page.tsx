@@ -3,12 +3,9 @@ import TravelCategoryPage from "@/components/travel/TravelCategoryPage";
 import {
   romanticDestinations,
 } from "@/data/travel/romanticDestinations"
-import { getSEOTitle } from '@/lib/seo-utils';
-
-const optimizedTitle = getSEOTitle(__filename);
 
 export const metadata = {
-  title: optimizedTitle || "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
+  title:"Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
 
   description:
     "Discover the world's most romantic destinations for couples. Explore Paris, Santorini, Venice, Bali, Kyoto, Kashmir, Ooty, Udaipur and other unforgettable places for love, proposals, anniversaries and romantic getaways.",
@@ -76,7 +73,9 @@ export default function Page() {
       memories.
       "
 
-      destinations={romanticDestinations}
+      destinations={romanticDestinations.filter(
+        (item) => item.category === "romantic-destination"
+      )}
     />
   );
 }

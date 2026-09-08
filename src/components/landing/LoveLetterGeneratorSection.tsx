@@ -563,7 +563,7 @@ export default function LoveLetterGeneratorSection() {
       />
 
       {/* Main content wrapper */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
           {/* ═══ LEFT COLUMN: HERO TEXT ═══ */}
           <motion.div
@@ -813,7 +813,7 @@ export default function LoveLetterGeneratorSection() {
       </div>
 
       {/* ─── SEO EDITORIAL CONTENT ─── */}
-      <div className="relative z-10 mt-16 sm:mt-24 lg:mt-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mt-16 sm:mt-24 lg:mt-32 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="border-t border-white/[0.06] pt-12 sm:pt-16 lg:pt-20">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-white font-serif text-[clamp(1.4rem,3vw,2.4rem)] leading-tight mb-5 sm:mb-8 tracking-[-0.02em]">

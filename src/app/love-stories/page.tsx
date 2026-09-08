@@ -363,7 +363,7 @@ export default function LoveStoriesPage() {
         <InternalLinksHub />
         
         {/* 11b. BROWSE ALL CATEGORIES - Direct Links */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-[rgba(23,23,23,0.06)]">
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-[rgba(23,23,23,0.06)]">
           <h2 className="font-playfair text-2xl sm:text-3xl text-[#1A1A2E] mb-6">Browse All Story Categories</h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             <Link href="/love-stories/soulmate-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Soulmate Stories</Link>

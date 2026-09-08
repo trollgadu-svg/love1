@@ -722,7 +722,7 @@ const goaData: LocationData = {
     { name: "Couple Games", href: "/love-games/couple-quiz", description: "Fun games for two" },
     { name: "Romantic Quotes", href: "/quotes", description: "Express your feelings with words" },
     { name: "Gift Finder", href: "/gift-finder", description: "Find the perfect gift for any occasion" },
-    { name: "Relationship Advice", href: "/relationship-advisor", description: "Expert advice for couples" },
+    { name: "Relationship Advice", href: "/relationship-advisor", description: "Practical advice for couples" },
     { name: "Goa Proposal Ideas", href: "/proposal-ideas/goa-proposal-ideas", description: "Romantic proposal ideas in Goa" },
   ],
 };

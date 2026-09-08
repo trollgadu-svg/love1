@@ -111,7 +111,7 @@ const TOC_ITEMS = [
   { label: 'By Budget', href: '#budget' },
   { label: 'By Personality', href: '#personality' },
   { label: 'By Occasion', href: '#occasion' },
-  { label: 'Expert Advice', href: '#advice' },
+  { label: 'Practical advice', href: '#advice' },
   { label: 'Checklist', href: '#checklist' },
   { label: 'Luxury', href: '#luxury' },
   { label: 'Destinations', href: '#destinations' },
@@ -143,7 +143,7 @@ export default function GiftsForGirlfriendPage() {
           <div className="absolute inset-0 bg-black/65" />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/30" />
         </div>
-        <div className="relative max-w-7xl mx-auto text-center">
+        <div className="relative max-w-6xl mx-auto text-center">
           <span className="text-sm uppercase tracking-[0.45em] text-[#C9A96E]">LOVEVERSE EDITORIAL</span>
           <h1 className="mt-5 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.05] tracking-[-0.02em] text-white">
             <span className="block">101 Best Gifts For</span>
@@ -155,7 +155,7 @@ export default function GiftsForGirlfriendPage() {
           {/* Trust row */}
           <div className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-1.5 text-xs text-white/60">
             <span className="flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-[#C9A96E]" />Updated monthly</span>
-            <span className="flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-[#C9A96E]" />Expert reviewed</span>
+            <span className="flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-[#C9A96E]" />editorially reviewed</span>
             <span className="flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-[#C9A96E]" />101 curated ideas</span>
             <span className="flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-[#C9A96E]" />₹500 to luxury</span>
             <span className="flex items-center gap-1.5"><span className="w-1.5 h-1.5 rounded-full bg-[#C9A96E]" />Personality-matched</span>
@@ -171,7 +171,7 @@ export default function GiftsForGirlfriendPage() {
 
       {/* ═══ STICKY TOC ═══ */}
       <nav className="sticky top-0 z-50 py-2.5 px-4 bg-white/95 backdrop-blur-md border-b border-[#111111]/5 shadow-sm" aria-label="Page sections">
-        <div className="max-w-7xl mx-auto flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs sm:text-sm">
+        <div className="max-w-6xl mx-auto flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs sm:text-sm">
           {TOC_ITEMS.map(i => (
             <a key={i.href} href={i.href} className="text-[#111111]/60 hover:text-[#C9A96E] transition-colors font-medium whitespace-nowrap">{i.label}</a>
           ))}
@@ -280,11 +280,11 @@ export default function GiftsForGirlfriendPage() {
         </div>
       </section>
 
-      {/* ═══ EXPERT ADVICE (Mistakes + Tips merged) ═══ */}
-      <section id="advice" className="py-16 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white" aria-label="Expert advice">
+      {/* ═══ Practical advice (Mistakes + Tips merged) ═══ */}
+      <section id="advice" className="py-16 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white" aria-label="Practical advice">
         <div className="max-w-6xl mx-auto">
-          <p className={SECTION_SUBTITLE}>LOVEVERSE EXPERT ADVICE</p>
-          <h2 className="text-3xl md:text-4xl font-bold tracking-[-0.03em]">Expert Advice & Buying Mistakes</h2>
+          <p className={SECTION_SUBTITLE}>LOVEVERSE Practical advice</p>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-[-0.03em]">Practical advice & Buying Mistakes</h2>
           <p className="mt-3 text-base text-white/60">Pro strategies from relationship experts — and what to avoid.</p>
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div>

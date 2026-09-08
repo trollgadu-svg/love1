@@ -580,7 +580,7 @@ const article: Article = {
         id: "editorial-process",
         title: "Editorial Process & Research Standards",
         content:
-          "This guide is based on peer-reviewed research from Dr. John Gottman (40+ years of couple observation), Dr. Sue Johnson's EFT, Dr. Harriet Lerner, Dr. Brené Brown, and attachment theory (Bowlby, Ainsworth). Clinically reviewed, fact-checked against published research. Last checked: May 2026. Next review: December 2026.\n\nFor relationships involving abuse, conflict resolution techniques are not appropriate — contact a domestic violence helpline.",
+          "This guide is based on peer-reviewed research from Dr. John Gottman (40+ years of couple observation), Dr. Sue Johnson's EFT, Dr. Harriet Lerner, Dr. Brené Brown, and attachment theory (Bowlby, Ainsworth). Editorially reviewed and fact-checked against published research. Last checked: May 2026. Next review: December 2026.\n\nFor relationships involving abuse, conflict resolution techniques are not appropriate — contact a domestic violence helpline.",
       },
       // ── 22. REFERENCES ──
       {
@@ -645,56 +645,56 @@ const article: Article = {
         title: "The 4-Second Window of Choice",
         content:
           "Between a trigger and your response lies a window of roughly four seconds. Inserting one conscious breath into that window changes the trajectory of the fight.",
-        authorName: "Dr. Julie Gottman",
-        authorCredentials: "Research Psychologist · Co-founder, Gottman Institute",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "expert-tip-2",
         title: "Fight About the Present, Not the Past",
         content:
           "Keep your focus on the current incident and current feeling. The past can be revisited in a separate, calmer conversation about patterns.",
-        authorName: "Dr. Harriet Lerner",
-        authorCredentials: "Clinical Psychologist · Author, The Dance of Anger",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "expert-tip-3",
         title: "Speak at Half Volume",
         content:
           "When your voice rises, your partner's defensiveness rises with it. Speaking at half volume forces them to lean in and listen.",
-        authorName: "Mark Goulston MD",
-        authorCredentials: "Psychiatrist · Author, Just Listen",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "expert-tip-5",
         title: "Repair Doesn't Require Their Cooperation",
         content:
           "You can repair unilaterally — send the text, leave the note, sit close. Paradoxically, this often melts defensiveness by breaking the expected pattern.",
-        authorName: "Esther Perel",
-        authorCredentials: "Psychotherapist · Author, Mating in Captivity",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "expert-tip-8",
         title: "The 24-Hour Rule",
         content:
           "Never make permanent decisions during temporary emotional states. Major decisions require a 24-hour cooling-off period.",
-        authorName: "Dr. Gary Chapman",
-        authorCredentials: "Relationship Counselor · Author, The 5 Love Languages",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "expert-tip-9",
         title: "Touch First, Talk Second",
         content:
           "Physical connection lowers cortisol and increases oxytocin — the biological prerequisites for productive conversation.",
-        authorName: "Dr. Alexandra Solomon",
-        authorCredentials: "Clinical Psychologist · Author, Loving Bravely",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "expert-tip-11",
         title: "Use the HALT Check",
         content:
           "Check if you're Hungry, Angry, Lonely, or Tired before conflict. HALT states dramatically lower conflict tolerance.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

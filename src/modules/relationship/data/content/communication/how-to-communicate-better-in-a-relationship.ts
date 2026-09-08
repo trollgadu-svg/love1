@@ -74,7 +74,7 @@ const article: Article = {
   difficulty: "Beginner",
   readingLevel: "Basic",
   lastReviewed: "2026-07-03",
-  reviewedBy: "Dr. Elena Rivera, PhD, LMFT",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "how to communicate in a relationship",
     "communication exercises for couples",
@@ -129,7 +129,7 @@ const article: Article = {
       answer: "Attachment style shapes how partners react to conflict, closeness, and distance. Anxiously attached partners may pursue and seek reassurance; avoidantly attached partners may withdraw and need space. Secure attachment allows for direct, calm communication. Understanding your style helps you communicate more intentionally."
     },
   ],
-  aiSummary: "This comprehensive guide covers relationship communication from every angle: active listening, I-statements, conflict resolution, emotional validation, communication psychology and neuroscience, attachment-aware communication, digital boundaries, difficult conversation frameworks, communication scripts, conflict recovery, daily habits, weekly check-ins, a 30-day challenge, a communication health assessment, decision trees, case studies, and 40 expert-backed FAQs.",
+  aiSummary: "This comprehensive guide covers relationship communication from every angle: active listening, I-statements, conflict resolution, emotional validation, communication psychology and neuroscience, attachment-aware communication, digital boundaries, difficult conversation frameworks, communication scripts, conflict recovery, daily habits, weekly check-ins, a 30-day challenge, a communication health assessment, decision trees, case studies, and 40 editorially reviewed FAQs.",
   featuredSnippetAnswer: "Better relationship communication starts with listening to understand, not to respond. Use 'I feel' statements, validate emotions before problem-solving, choose good timing, and focus on repair rather than winning. Healthy communication is built through small daily choices: asking instead of assuming, pausing before reacting, apologizing specifically, and returning to hard conversations after emotions settle.",
   content: {
     quickAnswer: {
@@ -347,48 +347,48 @@ const article: Article = {
         title: "Master the repair attempt",
         content:
           "Successful relationships are not conflict-free — they are good at repair. A repair attempt de-escalates tension: a joke, a touch, 'I am sorry, I got frustrated,' or 'Can we restart?' Agree on signals in advance.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-practice-before-crisis",
         title: "Practice skills before you need them",
         content:
           "Do not wait for a fight to learn communication. Practice active listening and I-statements during calm moments. When conflict arises, you already have the muscle memory.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-soft-startup",
         title: "Begin hard talks softly",
         content:
           "The first thirty seconds predict the conversation's direction. 'You never care about our plans' invites defense. 'I felt disappointed tonight' invites listening. Ask: 'What outcome do I want?'",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-validate-first",
         title: "Validate before you explain",
         content:
           "An explanation before validation sounds like dismissal. Say 'I can see why that hurt' first. Validation tells your partner their experience matters.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-name-the-need",
         title: "Name the need under the complaint",
         content:
           "'You are always late' may mean 'I need reliability.' Translate complaints into needs before speaking. Conversations become more solvable.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-end-with-reassurance",
         title: "End difficult talks with reassurance",
         content:
           "After a hard conversation, signal the relationship is secure. 'I love you,' 'Thank you for talking this through,' 'We are okay.' Close the emotional loop so both people can return to daily life without silent fear.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

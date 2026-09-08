@@ -1,3 +1,4 @@
+import { loveLetterCategoryMeta } from "./categoryMeta";
 export interface LoveLetter {
   id: string;
   title: string;
@@ -9932,5 +9933,13 @@ export const loveLetterCategories: CategoryInfo[] = [
 ];
 
 export function getCategoryData(slug: string): CategoryData | null {
-  return loveLettersByCategory[slug] || null;
+  const base = loveLettersByCategory[slug];
+  if (!base) return null;
+  const meta = loveLetterCategoryMeta[slug];
+  if (!meta) return base;
+  return {
+    ...base,
+    intro: meta.intro,
+    faq: meta.faq,
+  };
 }

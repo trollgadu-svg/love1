@@ -35,7 +35,7 @@ export default async function Image({ params }: Props) {
   const title = article?.seo.title ?? "Relationship Advice";
   const description =
     article?.excerpt ??
-    "Expert-backed relationship advice for healthier communication, trust, and lasting connection.";
+    "editorially reviewed relationship advice for healthier communication, trust, and lasting connection.";
   const category = article?.category.name ?? "Relationship Advice";
   const author = article?.author.name ?? "LoveVerse Editorial Team";
   const readingTime = article?.readingTime ? `${article.readingTime} min read` : "Expert guide";
@@ -187,7 +187,7 @@ export default async function Image({ params }: Props) {
                 color: "#ffffff",
               }}
             >
-              <span style={{ color: theme.accent }}>Expert-backed</span>
+              <span style={{ color: theme.accent }}>editorially reviewed</span>
               <span style={{ color: "rgba(255,255,255,0.46)" }}>.</span>
               <span>{readingTime}</span>
             </div>

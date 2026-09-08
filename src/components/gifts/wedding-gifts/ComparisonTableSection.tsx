@@ -9,13 +9,13 @@ interface Props {
 export function ComparisonTableSection({ gifts }: Props) {
   return (
     <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="mb-12">
           <p className="text-xs uppercase tracking-[0.35em] text-amber-600 font-medium">Comparison</p>
           <h2 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-950">
             Wedding Gifts Compared Side By Side
           </h2>
-          <p className="mt-4 max-w-7xl text-stone-600 text-lg leading-relaxed">
+          <p className="mt-4 max-w-6xl text-stone-600 text-lg leading-relaxed">
             Quickly compare top wedding gifts across romance, luxury, practicality, longevity, and budget.
           </p>
         </div>

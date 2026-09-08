@@ -1,7 +1,7 @@
 export function MoreInspiration() {
   return (
     <section className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-12 text-center">
           <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">More Inspiration</span>
           <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">

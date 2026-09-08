@@ -96,7 +96,7 @@ export default function GiftsPage() {
 
       {/* ===== 3. WHY LOVERVERSE ===== */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-pink-600">Why Choose Us</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">The LoveVerse Difference</h2>
@@ -129,7 +129,7 @@ export default function GiftsPage() {
 
       {/* ===== 10. EXTENDED EDITORIAL CONTENT ===== */}
       <section className="py-10 sm:py-14 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto prose prose-pink prose-lg">
+        <div className="max-w-6xl mx-auto prose prose-pink prose-lg">
           <h2>How To Choose Romantic Gifts That Feel Luxurious</h2>
           <p>Luxury is a feeling, not just a price tag. The most meaningful romantic gifts are the ones crafted for your partner's tastes, presented beautifully, and given at the right moment.</p>
           <h3>Build trust with every gift</h3>

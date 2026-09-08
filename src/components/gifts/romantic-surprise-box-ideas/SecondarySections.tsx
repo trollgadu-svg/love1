@@ -19,7 +19,7 @@ import {
 export const QuoteBlock = memo(function QuoteBlock() {
   return (
     <section className="py-10 px-4 sm:px-6 lg:px-8" aria-label="Quote">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <blockquote className="rounded-3xl border-l-4 border-amber-400 bg-amber-50 p-8 text-gray-700">
           <p className="text-2xl font-semibold">&ldquo;The best surprises are proof that someone was paying attention.&rdquo;</p>
           <footer className="mt-5 text-sm uppercase tracking-[0.24em] text-gray-500">{QUOTE.attribution}</footer>
@@ -35,7 +35,7 @@ export const QuoteBlock = memo(function QuoteBlock() {
 export const LoveLanguageSection = memo(function LoveLanguageSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-10 text-center">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Surprise Boxes By Love Language</p>
           <h2 className="mt-4 text-4xl font-semibold text-gray-900">Match Your Gift to Their Heart</h2>
@@ -59,7 +59,7 @@ export const LoveLanguageSection = memo(function LoveLanguageSection() {
 export const PersonalitySection = memo(function PersonalitySection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-10 text-center">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Surprise Boxes By Personality</p>
           <h2 className="mt-4 text-4xl font-semibold text-gray-900">Find the Perfect Match</h2>
@@ -83,7 +83,7 @@ export const PersonalitySection = memo(function PersonalitySection() {
 export const StoriesSection = memo(function StoriesSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8" aria-label="LoveVerse Surprise Stories">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-10 text-center">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-700">LoveVerse Surprise Stories</p>
           <h2 className="mt-4 text-4xl font-semibold text-gray-900">Real Moments, Real Magic</h2>
@@ -109,7 +109,7 @@ export const StoriesSection = memo(function StoriesSection() {
 export const HowToSection = memo(function HowToSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#faf8f7]">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>How To Build A Perfect Surprise Box</h2>
           <p>The best surprise boxes are built with intention. Follow these steps to create a box that feels cohesive, luxurious, and deeply meaningful.</p>
@@ -134,7 +134,7 @@ export const HowToSection = memo(function HowToSection() {
 export const UnboxingSection = memo(function UnboxingSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-10 text-center">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Unboxing Experience Guide</p>
           <h2 className="mt-4 text-4xl font-semibold text-gray-900">Make the Reveal Unforgettable</h2>
@@ -176,7 +176,7 @@ export const UnboxingSection = memo(function UnboxingSection() {
 export const MistakesSection = memo(function MistakesSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Mistakes To Avoid</h2>
           <ul>
@@ -199,7 +199,7 @@ export const MistakesSection = memo(function MistakesSection() {
 export const ComparisonTable = memo(function ComparisonTable() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl overflow-x-auto rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+      <div className="mx-auto max-w-6xl overflow-x-auto rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
         <h2 className="text-3xl font-semibold text-gray-900">Comparison Table</h2>
         <div className="mt-6 min-w-full">
           <table className="min-w-full divide-y divide-slate-200 text-left text-sm text-gray-700">
@@ -260,7 +260,7 @@ const PAA_QAS = [
 export const PeopleAlsoAskSection = memo(function PeopleAlsoAskSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>People Also Ask</h2>
           <div className="space-y-6">
@@ -283,7 +283,7 @@ export const PeopleAlsoAskSection = memo(function PeopleAlsoAskSection() {
 export const FAQSection = memo(function FAQSection() {
   return (
     <section id="faq" className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>FAQ</h2>
           {FAQS.map((faq) => (
@@ -304,7 +304,7 @@ export const FAQSection = memo(function FAQSection() {
 export const RelatedGuidesSection = memo(function RelatedGuidesSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Related Guides</h2>
           <ul className="list-disc pl-5 space-y-3">
@@ -328,7 +328,7 @@ export const RelatedGuidesSection = memo(function RelatedGuidesSection() {
 export const CTASection = memo(function CTASection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-linear-to-br from-amber-50 to-orange-100">
-      <div className="mx-auto max-w-7xl rounded-3xl border border-amber-200 bg-white/90 p-10 shadow-xl">
+      <div className="mx-auto max-w-6xl rounded-3xl border border-amber-200 bg-white/90 p-10 shadow-xl">
         <div className="text-center">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Final CTA</p>
           <h2 className="mt-4 text-4xl font-semibold text-gray-900">Build a surprise box they'll never forget.</h2>

@@ -284,7 +284,7 @@ export default function EditorialCategoryPage({
               <div className="flex items-center gap-2 text-white/70">
                 <Heart className="w-4 h-4" />
                 <span className="text-[12px] sm:text-[13px] font-bold tracking-[0.08em] uppercase font-[Poppins]">
-                  Millions of Readers Inspired
+                  Readers Inspired
                 </span>
               </div>
               <div className="flex items-center gap-2 text-white/70">

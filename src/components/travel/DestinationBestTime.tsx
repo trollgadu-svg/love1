@@ -19,7 +19,7 @@ export default function DestinationBestTime({
 
       <div className="absolute bottom-0 right-0 w-80 h-80 sm:w-100 sm:h-100 bg-rose-200/20 blur-[150px] rounded-full" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
 
         {/* Header */}
 
@@ -72,7 +72,7 @@ export default function DestinationBestTime({
 
         {/* Bottom Quote */}
 
-        <div className="mt-16 text-center max-w-7xl mx-auto">
+        <div className="mt-16 text-center max-w-6xl mx-auto">
 
           <p className="text-[#09122C] italic text-[clamp(18px,2.2vw,28px)] leading-relaxed font-medium">The right season can transform a beautiful destination into an unforgettable love story.</p>
 

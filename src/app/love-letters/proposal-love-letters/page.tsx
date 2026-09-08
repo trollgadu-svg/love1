@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Romantic Love Letters – Heartfelt | LoveVerse",
+  title:"15+ Best Romantic Love Letters – Heartfelt | LoveVerse",
 
   description:
-    "Explore 75+ proposal love letters, romantic proposal messages, heartfelt proposal letter examples, and emotional templates to help you propose with confidence and love.",
+    "Explore 15 proposal love letters, romantic proposal messages, heartfelt proposal letter examples, and emotional templates to help you propose with confidence and love.",
 
   keywords: [
     "proposal love letters",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "75+ Proposal Love Letters & Romantic Proposal Messages",
+      "15+ Proposal Love Letters & Romantic Proposal Messages",
 
     description:
       "Discover romantic proposal love letters, proposal messages, heartfelt examples, and emotional templates to help you express your feelings beautifully.",
@@ -99,7 +99,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+    title: "15+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
 
     description:
       "Find romantic proposal love letters, proposal messages, and heartfelt examples to create the perfect proposal.",

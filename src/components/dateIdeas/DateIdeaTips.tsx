@@ -11,7 +11,7 @@ export default function DateIdeaTips({ tips }: Props) {
       <div className="absolute top-0 left-0 w-80 h-80 bg-amber-500/[0.03] rounded-full blur-[150px]" />
       <div className="absolute bottom-0 right-0 w-80 h-80 bg-rose-500/[0.03] rounded-full blur-[150px]" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
         {/* Header */}
         <div className="text-center mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">

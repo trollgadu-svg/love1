@@ -54,7 +54,7 @@ const storyCategories = [
 export default function LoveStoriesShowcase() {
   return (
     <section className="py-32 bg-[#faf8f7] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-6xl mx-auto px-6">
 
         {/* Heading */}
 

@@ -192,8 +192,8 @@ export default function Under1000Page() {
           <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025832/pexels-jill-wellington-1638660-3309877_wkmbve.jpg" alt="Romantic gift background" fill sizes="100vw" className="object-cover" priority variant="hero" />
         </div>
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-emerald-950/80 via-emerald-900/60 to-teal-900/60" />
-        <div className="mx-auto max-w-7xl w-full relative z-10 pt-24 pb-20">
-          <div className="max-w-7xl">
+        <div className="mx-auto max-w-6xl w-full relative z-10 pt-24 pb-20">
+          <div className="max-w-6xl">
             <div className="flex items-center gap-3 mb-6">
               <div className="h-px w-8 bg-emerald-400" />
               <span className="text-emerald-300 text-xs sm:text-sm uppercase tracking-[0.4em] font-medium">LoveVerse Nature Collection</span>
@@ -206,9 +206,9 @@ export default function Under1000Page() {
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90"><Heart aria-hidden="true" className="h-4 w-4 text-emerald-300" /> For Girlfriend • Boyfriend • Couples</span>
             </div>
             <div className="w-24 h-px bg-gradient-to-r from-emerald-400 to-transparent mb-8" />
-            <p className="text-lg sm:text-xl text-white/80 max-w-7xl leading-relaxed font-light">Meaningful Gifts Without Overspending. Discover handpicked, personalized presents that prove thoughtfulness outshines price tags.</p>
+            <p className="text-lg sm:text-xl text-white/80 max-w-6xl leading-relaxed font-light">Meaningful Gifts Without Overspending. Discover handpicked, personalized presents that prove thoughtfulness outshines price tags.</p>
           </div>
-          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-7xl">
+          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-6xl">
             <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-5 text-center">
               <div className="text-2xl sm:text-3xl font-bold text-emerald-200">35</div>
               <p className="text-xs text-white/60 mt-1 uppercase tracking-wider" aria-hidden="true">Ideas</p>
@@ -231,12 +231,12 @@ export default function Under1000Page() {
 
       {/* ===== 2. HOW WE CHOSE ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-12 text-center">
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-emerald-600 mb-5 font-semibold">Editorial Process</span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-gray-900 tracking-tight">How We Chose These 35 Gifts</h2>
             <div className="w-16 h-[3px] bg-emerald-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">Every gift on this list was evaluated against six criteria to ensure it delivers genuine value and emotional resonance.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-6xl mx-auto leading-relaxed">Every gift on this list was evaluated against six criteria to ensure it delivers genuine value and emotional resonance.</p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {howWeChose.map((item) => (
@@ -259,12 +259,12 @@ export default function Under1000Page() {
 
       {/* ===== 3. TOP 10 - GREEN CARDS ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-emerald-50/40">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-emerald-600 mb-5 font-semibold">Top Picks</span>
             <h2 className="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 tracking-tight">Top 10 Gifts Under ₹1,000 <span className="text-emerald-500">($12)</span></h2>
             <div className="w-16 h-[3px] bg-emerald-600 mx-auto mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-7xl mx-auto leading-relaxed">These handpicked options offer exceptional value, personalization potential, and lasting emotional impact.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-6xl mx-auto leading-relaxed">These handpicked options offer exceptional value, personalization potential, and lasting emotional impact.</p>
           </div>
           <div className="grid gap-6 lg:grid-cols-2">
             {topFeaturedGifts.map((gift, idx) => (
@@ -301,7 +301,7 @@ export default function Under1000Page() {
 
       {/* ===== 4. STORYTELLING - IMAGE LEFT / TEXT RIGHT ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative h-[300px] sm:h-[450px] rounded-3xl overflow-hidden shadow-xl order-2 lg:order-1">
               <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025834/pexels-naresh99-5301351_gm69ow.jpg" alt="Thoughtful romantic gift on display" fill className="object-cover" variant="card" />
@@ -321,7 +321,7 @@ export default function Under1000Page() {
 
       {/* ===== 5. QUOTE + THREE PILLARS ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-emerald-50/60">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="bg-emerald-100/60 rounded-3xl p-8 sm:p-12 mb-12 border-l-4 border-emerald-600">
             <Quote aria-hidden="true" className="h-8 w-8 text-emerald-600 mb-4 opacity-60" />
             <p className="text-xl sm:text-2xl text-gray-700 italic font-light leading-relaxed">&ldquo;Luxury at ₹1,000 ($12) isn't an oxymoron—it's a mindset. It's attention to detail. The quality of the leather, the precision of the engraving, the weight of the paper. It's knowing they'll open this gift and feel seen, understood, and cherished.&rdquo;</p>
@@ -344,12 +344,12 @@ export default function Under1000Page() {
 
       {/* ===== 6. COMPARISON TABLE ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-14">
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-emerald-700 mb-5 font-semibold">At a Glance</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">Comparison Table</h2>
             <div className="w-12 h-[3px] bg-emerald-600 mt-5 rounded-full" />
-            <p className="text-lg text-gray-600 mt-6 max-w-7xl leading-relaxed">See how top gift categories compare across emotion, quality, and best use cases.</p>
+            <p className="text-lg text-gray-600 mt-6 max-w-6xl leading-relaxed">See how top gift categories compare across emotion, quality, and best use cases.</p>
           </div>
           <div className="overflow-x-auto rounded-3xl border border-emerald-200 shadow-sm">
             <table className="w-full text-left">
@@ -385,7 +385,7 @@ export default function Under1000Page() {
 
       {/* ===== 7. GIFTS FOR GIRLFRIEND + BOYFRIEND (side-by-side) ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-emerald-50/50">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="grid lg:grid-cols-2 gap-8">
             <div className="bg-white rounded-3xl p-8 border border-emerald-100 shadow-sm">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">For Her <span className="text-emerald-600">($12)</span></h2>
@@ -423,7 +423,7 @@ export default function Under1000Page() {
 
       {/* ===== 8. 25 MORE CARDS ===== */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-14 text-center">
             <span className="inline-block text-[11px] uppercase tracking-[0.45em] text-emerald-700 mb-5 font-semibold">Complete Collection</span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 tracking-tight">25 More Ideas Under ₹1,000 <span className="text-emerald-600">($12)</span></h2>
@@ -451,12 +451,12 @@ export default function Under1000Page() {
 
       {/* ===== 9. TRENDS ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-emerald-50/30">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="flex items-center gap-3 mb-3">
             <TrendingUp aria-hidden="true" className="h-5 w-5 text-emerald-600" />
             <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Trending In 2026</h2>
           </div>
-          <p className="text-gray-500 mb-12 max-w-7xl leading-relaxed">These gift categories are gaining popularity this year.</p>
+          <p className="text-gray-500 mb-12 max-w-6xl leading-relaxed">These gift categories are gaining popularity this year.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
             {trendingGifts.map((item) => (
               <div key={item.title} className="rounded-2xl border border-emerald-200 bg-white p-6 hover:border-emerald-400 hover:shadow-lg transition-all duration-300">
@@ -473,9 +473,9 @@ export default function Under1000Page() {
 
       {/* ===== 10. OCCASIONS (no images - reduces image count) ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Gifts By Occasion</h2>
-          <p className="text-gray-500 mb-12 max-w-7xl leading-relaxed">Find the perfect gift for every special moment.</p>
+          <p className="text-gray-500 mb-12 max-w-6xl leading-relaxed">Find the perfect gift for every special moment.</p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {occasionGifts.map((occasion) => (
               <Link key={occasion.title} href={occasion.href} className="group rounded-2xl border border-emerald-200 bg-white p-6 hover:border-emerald-400 hover:shadow-md transition-all">
@@ -490,9 +490,9 @@ export default function Under1000Page() {
 
       {/* ===== 11. USA SEO - Buying Guides ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-emerald-50/40 border-t border-emerald-100">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Where to Buy</h2>
-          <p className="text-gray-500 mb-12 max-w-7xl leading-relaxed">Whether you're shopping in India or the USA, here are the best places to find these thoughtful gifts.</p>
+          <p className="text-gray-500 mb-12 max-w-6xl leading-relaxed">Whether you're shopping in India or the USA, here are the best places to find these thoughtful gifts.</p>
           <div className="grid sm:grid-cols-2 gap-8">
             <div className="bg-white rounded-2xl p-6 border border-emerald-200 shadow-sm">
               <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2"><span className="text-2xl" aria-hidden="true">🇮🇳</span> Buying in India</h3>
@@ -524,7 +524,7 @@ export default function Under1000Page() {
 
       {/* ===== 12. PEOPLE ALSO SEARCH FOR ===== */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white border-t border-emerald-100">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="flex items-center gap-3 mb-8">
             <Search aria-hidden="true" className="h-5 w-5 text-emerald-600" />
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900">People Also Search For</h2>
@@ -564,10 +564,10 @@ export default function Under1000Page() {
           <div className="absolute top-10 left-10 text-[200px] font-black text-emerald-200 select-none" aria-hidden="true">LV</div>
           <div className="absolute bottom-10 right-10 text-[200px] font-black text-emerald-200 select-none" aria-hidden="true">26</div>
         </div>
-        <div className="mx-auto max-w-7xl text-center relative z-10">
+        <div className="mx-auto max-w-6xl text-center relative z-10">
           <p className="text-xs uppercase tracking-[0.4em] text-emerald-300 mb-6 font-medium">LoveVerse Editorial</p>
           <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight mb-8">Luxury isn't about the price. It's about how thoughtfully you choose.</h2>
-          <p className="text-lg sm:text-xl lg:text-2xl leading-relaxed max-w-7xl mx-auto text-emerald-100 font-light">At ₹1,000 ($12), you can afford to be intentional.</p>
+          <p className="text-lg sm:text-xl lg:text-2xl leading-relaxed max-w-6xl mx-auto text-emerald-100 font-light">At ₹1,000 ($12), you can afford to be intentional.</p>
           <div className="grid sm:grid-cols-3 gap-4 max-w-4xl mx-auto mt-12 mb-12">
             <div className="rounded-2xl border border-emerald-200/20 bg-white/5 backdrop-blur-sm p-5">
               <p className="text-2xl font-bold text-emerald-200">₹900</p>
@@ -582,7 +582,7 @@ export default function Under1000Page() {
               <p className="text-emerald-300 text-sm mt-1">($9.60) Personalized becomes favorite</p>
             </div>
           </div>
-          <p className="text-emerald-200/80 font-light mb-10 max-w-7xl mx-auto">And that intentionality is what truly feels luxurious.</p>
+          <p className="text-emerald-200/80 font-light mb-10 max-w-6xl mx-auto">And that intentionality is what truly feels luxurious.</p>
           <Link href="/gifts" className="inline-flex items-center justify-center rounded-full border-2 border-emerald-200 bg-emerald-600 px-8 py-4 text-lg font-semibold text-white shadow-xl shadow-emerald-500/30 transition hover:bg-emerald-500 hover:border-emerald-300 hover:scale-105 active:scale-95">
             Explore All Gift Guides <ArrowRight aria-hidden="true" className="ml-3 h-5 w-5" />
           </Link>

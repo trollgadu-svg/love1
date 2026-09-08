@@ -3,7 +3,7 @@ import Link from 'next/link';
 export function QuoteSection() {
   return (
     <section className="bg-[#111111] px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
-      <div className="mx-auto max-w-7xl text-center">
+      <div className="mx-auto max-w-6xl text-center">
         <span className="inline-block text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">LoveVerse Wisdom</span>
         <blockquote className="mt-8">
           <p className="text-3xl font-light leading-relaxed text-white sm:text-4xl lg:text-5xl">

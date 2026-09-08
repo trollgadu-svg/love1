@@ -1298,10 +1298,10 @@ export const QUICK_CATEGORIES = [
 ];
 
 export const HERO_STATS = [
-  { value: '1000+', label: 'Gift Ideas' },
-  { value: '9.4', label: 'Avg. Rating' },
-  { value: '98%', label: 'Satisfaction' },
-  { value: '1k+', label: 'Couples Helped' },
+  { value: '20+', label: 'Gift Categories' },
+  { value: 'Free', label: 'To Use' },
+  { value: 'Curated', label: 'Editorial Picks' },
+  { value: 'Private', label: '& Secure' },
 ];
 
 /* ────────────────────────────────────────────────

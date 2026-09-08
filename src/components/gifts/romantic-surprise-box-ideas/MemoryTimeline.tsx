@@ -7,7 +7,7 @@ import { TIMELINE_STEPS } from '@/data/romantic-surprise-box-ideas/data';
 export const MemoryTimeline = memo(function MemoryTimeline() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-950 text-white" aria-label="Memory Timeline">
-      <div className="mx-auto max-w-7xl rounded-[40px] border border-white/10 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.18),transparent_40%)] p-10">
+      <div className="mx-auto max-w-6xl rounded-[40px] border border-white/10 bg-[radial-gradient(circle_at_top_left,rgba(245,158,11,0.18),transparent_40%)] p-10">
         <p className="text-sm uppercase tracking-[0.32em] text-amber-300">
           Memory Timeline
         </p>

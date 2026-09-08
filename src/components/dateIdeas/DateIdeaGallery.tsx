@@ -17,7 +17,7 @@ export default function DateIdeaGallery({ images, ideaTitle }: { images?: string
   const displayImages = galleryImages.slice(0, 3);
 
   return (
-    <section className="mx-auto max-w-7xl px-6 py-24">
+    <section className="mx-auto max-w-6xl px-6 py-24">
       <div className="mb-10 text-center">
         <p className="text-sm uppercase tracking-[0.35em] text-amber-300">Gallery</p>
         <h2 className="mt-4 text-4xl font-black text-slate-950 sm:text-5xl">Visual inspiration for every date.</h2>

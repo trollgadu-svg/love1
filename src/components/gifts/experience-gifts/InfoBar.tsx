@@ -1,7 +1,7 @@
 export function InfoBar() {
   return (
     <section className="border-b border-[#111111]/10 bg-white px-4 sm:px-6 lg:px-8 py-6">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-center">
           <div>
             <p className="text-[10px] uppercase tracking-[0.25em] text-[#111111]/40">Written By</p>

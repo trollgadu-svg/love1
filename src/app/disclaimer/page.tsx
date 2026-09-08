@@ -116,8 +116,8 @@ export default function DisclaimerPage() {
       <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F7] via-white to-[#FAF8F7] py-16 sm:py-24 lg:py-32">
         <div className="absolute top-10 right-0 w-[400px] h-[400px] bg-pink-200/15 rounded-full blur-[120px]" />
         
-        <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-8">
-          <div className="text-center max-w-7xl mx-auto">
+        <div className="relative w-full max-w-6xl mx-auto px-5 sm:px-8">
+          <div className="text-center max-w-6xl mx-auto">
             <div className="inline-flex items-center gap-3 rounded-full border border-[#F0E6E9] bg-white/80 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
               <Scale className="w-4 h-4 text-[#D16D8A]" />
               <span className="text-[11px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#D16D8A]">
@@ -143,7 +143,7 @@ export default function DisclaimerPage() {
 
       {/* ===== SECTIONS ===== */}
       <section className="pb-24">
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           {sections.map((section) => {
             const SectionIcon = section.icon;
             return (
@@ -180,11 +180,11 @@ export default function DisclaimerPage() {
 
       {/* ===== CTA ===== */}
       <section className="pb-24">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           <div className="relative overflow-hidden rounded-[32px] sm:rounded-[40px] bg-[#09122C] p-8 sm:p-12 lg:p-16 text-center">
             <div className="absolute right-0 top-0 w-[400px] h-[400px] bg-[#D16D8A]/10 blur-[120px]" />
             
-            <div className="relative max-w-7xl mx-auto">
+            <div className="relative max-w-6xl mx-auto">
               <h2 className="text-white text-[24px] sm:text-[36px] lg:text-[48px] font-black leading-[0.95] tracking-[-0.04em] text-center">
                 Have Questions?
               </h2>

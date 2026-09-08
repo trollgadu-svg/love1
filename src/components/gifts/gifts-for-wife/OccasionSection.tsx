@@ -13,7 +13,7 @@ const renderParagraphs = (text: string) =>
 export const OccasionSection = memo(function OccasionSection() {
   return (
     <section id="gifts-by-occasion" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-white to-rose-50">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
           Gifts By Occasion
         </h2>

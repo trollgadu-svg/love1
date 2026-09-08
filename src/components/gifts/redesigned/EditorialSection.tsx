@@ -49,7 +49,7 @@ export default function EditorialSection({ compact = false }: EditorialSectionPr
   const sections = compact ? editorialSections.slice(0, 2) : editorialSections
   return (
     <section className="py-10 sm:py-14 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-pink-600">Gift Guides</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Curated Editorial Collections</h2>

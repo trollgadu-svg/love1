@@ -23,7 +23,7 @@ const CATEGORY_OVERVIEWS: Record<string, { definition: string; whyMatters: strin
     definition: "Communication in relationships is the practice of expressing needs, feelings, and thoughts clearly while listening with empathy and without defensiveness.",
     whyMatters: "Communication is the single most important skill for relationship success. Most conflicts aren't about the issue — they're about how the issue is communicated.",
     whoShouldRead: "Couples who argue too much, struggle to express needs, or want to deepen emotional connection through better communication.",
-    whatLearn: "Therapist-backed frameworks for active listening, non-violent communication, conflict resolution, and expressing needs without fear of retaliation.",
+    whatLearn: "research-informed frameworks for active listening, non-violent communication, conflict resolution, and expressing needs without fear of retaliation.",
     topics: ["Active listening", "Non-violent communication", "Expressing needs", "Conflict de-escalation", "Emotional validation", "Repair attempts"],
   },
   "trust": {

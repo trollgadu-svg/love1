@@ -253,7 +253,7 @@ export default function StoryFAQSection({
   const faqs = getFAQs(category, title);
 
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-20">
+    <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-20">
       <h2 className="text-3xl sm:text-4xl font-black text-[#09122C] mb-4">
         Frequently Asked Questions
       </h2>

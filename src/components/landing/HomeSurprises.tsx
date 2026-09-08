@@ -843,7 +843,7 @@ function EditorialGallery({ mediaList }: { mediaList: MediaItem[] }) {
   return (
     <div
       ref={ref}
-      className={`relative max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 py-16 sm:py-20 transition-all duration-1000 ${
+      className={`relative max-w-6xl mx-auto px-4 sm:px-8 lg:px-12 py-16 sm:py-20 transition-all duration-1000 ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
       }`}
     >

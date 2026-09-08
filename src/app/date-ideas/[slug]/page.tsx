@@ -215,7 +215,7 @@ export default async function DateIdeaPage({
           aria-labelledby="quick-ideas-heading"
         >
           <div className="absolute inset-0 bg-linear-to-b from-rose-50/50 to-transparent" />
-          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
             <div className="text-center mb-10 sm:mb-14">
               <span className="inline-block text-[#ff2f7b] uppercase tracking-[0.25em] text-xs font-black">
                 Quick Ideas
@@ -280,7 +280,7 @@ export default async function DateIdeaPage({
       >
         <div className="absolute inset-0 bg-linear-to-b from-rose-50/50 to-transparent" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12 sm:mb-16">
             <span className="inline-block text-[#ff2f7b] uppercase tracking-[0.25em] text-xs font-black">
               Plan Your Day
@@ -311,7 +311,7 @@ export default async function DateIdeaPage({
           aria-labelledby="comparison-heading"
         >
           <div className="absolute inset-0 bg-[#0a0a0f]" />
-          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
             <div className="text-center mb-10 sm:mb-14">
               <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
                 <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
@@ -373,7 +373,7 @@ export default async function DateIdeaPage({
           aria-labelledby="paa-heading"
         >
           <div className="absolute inset-0 bg-[#F6EEE7]" />
-          <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
             <div className="text-center mb-10 sm:mb-14">
               <span className="inline-block text-[#ff2f7b] uppercase tracking-[0.25em] text-xs font-black">
                 People Also Ask
@@ -410,7 +410,7 @@ export default async function DateIdeaPage({
       {/* EEAT NOTE */}
       {idea.eeatNote && (
         <section className="relative py-8 sm:py-10 overflow-hidden">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
             <div className="max-w-4xl mx-auto p-4 sm:p-6 bg-[#F6EEE7] rounded-2xl border border-[rgba(183,110,121,0.15)]">
               <p className="text-[#5A5552] text-xs sm:text-sm leading-relaxed text-center italic">
                 {idea.eeatNote}

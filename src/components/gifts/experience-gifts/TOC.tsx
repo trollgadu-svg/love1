@@ -10,7 +10,7 @@ export function TOC() {
 
   return (
     <section className="sticky top-0 z-40 border-b border-[#111111]/10 bg-white/95 backdrop-blur-sm px-4 sm:px-6 lg:px-8 py-3 shadow-sm">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="flex items-center justify-center gap-1.5 sm:gap-3 overflow-x-auto no-scrollbar">
           {items.map((item) => (
             <a

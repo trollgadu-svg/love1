@@ -542,7 +542,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- HERO SECTION ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             <div className="mb-4 sm:mb-8">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-rose-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
                 <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-rose-300/50" />
@@ -556,7 +556,7 @@ export default function LoveBombingTestPage() {
                   Love Bombed?
                 </span>
               </h1>
-              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Take our free assessment to identify love bombing patterns,
                 emotional manipulation, and relationship red flags.
               </p>
@@ -566,9 +566,9 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- INTRO CARD: What Is Love Bombing ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
-              <div className="max-w-7xl mx-auto text-center">
+              <div className="max-w-6xl mx-auto text-center">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-pink-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
                   <Heart className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
                 </div>
@@ -578,7 +578,7 @@ export default function LoveBombingTestPage() {
                     Love Bombing?
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] leading-relaxed max-w-7xl mx-auto font-medium mb-3 sm:mb-4 px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[17px] leading-relaxed max-w-6xl mx-auto font-medium mb-3 sm:mb-4 px-2 sm:px-0">
                   Love bombing involves excessive attention, affection, and gifts to create rapid attachment and dependency.
                   Our assessment helps identify these patterns early.
                 </p>
@@ -606,7 +606,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- QUIZ SECTION ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 /* ---------- RESULTS ---------- */
@@ -638,7 +638,7 @@ export default function LoveBombingTestPage() {
                         Relationship Health Summary
                       </div>
                     </div>
-                    <p className="text-white/50 text-[12px] sm:text-sm leading-relaxed max-w-7xl mx-auto text-center font-medium px-2 sm:px-0">
+                    <p className="text-white/50 text-[12px] sm:text-sm leading-relaxed max-w-6xl mx-auto text-center font-medium px-2 sm:px-0">
                       {results.percentage >= 50
                         ? "Your results indicate relationship patterns that may resemble love bombing. Be aware of rapid attachment, emotional pressure, dependency, or isolation. Prioritize your well-being and seek support if needed."
                         : "Your relationship shows generally healthy patterns. Maintain balanced pacing, clear boundaries, and mutual respect. Continue nurturing healthy dynamics while staying aware of potential warning signs."}
@@ -753,9 +753,9 @@ export default function LoveBombingTestPage() {
                         Bombing Test
                       </span>
                     </h2>
-                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">Answer 25 questions to assess relationship patterns and identify potential warning signs.</p>
+                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto px-2 sm:px-0">Answer 25 questions to assess relationship patterns and identify potential warning signs.</p>
                   </div>
-                  <div className="grid grid-cols-4 gap-1.5 sm:gap-3 max-w-7xl mx-auto">
+                  <div className="grid grid-cols-4 gap-1.5 sm:gap-3 max-w-6xl mx-auto">
                     {CATEGORIES.map((cat) => (
                       <div key={cat.id} className="rounded-xl sm:rounded-2xl bg-white/[0.03] border border-white/[0.06] p-2 sm:p-3 text-center hover:bg-white/[0.06] transition-all duration-300">
                         <span className="text-lg sm:text-2xl block mb-0.5 sm:mb-1" aria-hidden="true">{cat.icon}</span>
@@ -822,7 +822,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- KEY TAKEAWAYS ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/5 via-rose-500/5 to-transparent">
               <h2 className="text-[20px] sm:text-[28px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6 flex items-center gap-2">
                 <Sparkles className="w-5 h-5 sm:w-6 sm:h-6 text-amber-400" />
@@ -848,7 +848,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- QUICK ANSWERS ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[28px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">Quick Answers</h2>
               <QuickAnswer question="What is love bombing?" answer="Love bombing is a manipulation pattern involving excessive attention, affection, gifts, and emotional intensity designed to create rapid attachment and dependency." />
@@ -862,7 +862,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- EXPERT TIPS & MYTHS ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/5 via-rose-500/5 to-transparent">
               <h2 className="text-[20px] sm:text-[28px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">Expert Insights</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-6 sm:mb-8">
@@ -884,7 +884,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- FREQUENTLY MISSED WARNING SIGNS ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-rose-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[28px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6 flex items-center gap-2">
                 <Eye className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400" />
@@ -911,7 +911,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- LOVE BOMBING VS GENUINE LOVE ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/10 via-rose-500/5 to-transparent">
               <div className="text-center mb-4 sm:mb-8">
                 <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]">
@@ -954,7 +954,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- WHEN TO SEEK HELP ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-rose-500/8 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[28px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6 flex items-center gap-2">
                 <ShieldAlert className="w-5 h-5 sm:w-6 sm:h-6 text-rose-400" />
@@ -977,7 +977,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- INTERNAL LINKS ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-amber-500/5 via-rose-500/5 to-transparent">
               <h2 className="text-[20px] sm:text-[28px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">Related Resources</h2>
               <p className="text-white/50 text-[13px] sm:text-sm leading-relaxed mb-4 sm:mb-6">Continue your relationship health journey with these free LoveVerse tools:</p>
@@ -1013,7 +1013,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- FAQ ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1044,7 +1044,7 @@ export default function LoveBombingTestPage() {
 
         {/* ---------- RELATED TOOLS ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
@@ -1060,7 +1060,7 @@ export default function LoveBombingTestPage() {
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">Discover more relationship tools to assess your connection and build healthier partnerships.</p>
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">Discover more relationship tools to assess your connection and build healthier partnerships.</p>
                 <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
                   <a href="/love-tools/red-flag-test" className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:scale-[1.03] transition-all duration-300"><AlertTriangle className="w-3.5 h-3.5 sm:w-4 sm:h-4" />Red Flag Test</a>
                   <a href="/love-tools/love-language-quiz" className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:bg-white/[0.06] hover:text-white transition-all duration-300"><Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4" />Love Language</a>

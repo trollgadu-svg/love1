@@ -237,64 +237,64 @@ const article: Article = {
         title: "Jealousy is a signal, not a verdict",
         content:
           "Treat jealousy as information that something needs attention — within you, in the relationship, or both. A signal tells you to look, not to act. Investigate with curiosity, not accusation.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "jealousy-tip-2",
         title: "The opposite of jealousy is not trust — it is security",
         content:
           "Trust is about your partner's trustworthiness. Security is about your ability to handle uncertainty. You can trust your partner completely and still feel insecure. Build your own security through self-worth, resilience, and a full life.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "jealousy-tip-3",
         title: "Stay curious instead of jumping to conclusions",
         content:
           "When you are certain about what is happening, you close yourself off to other possibilities. Stay curious: 'I wonder why this is triggering me?' 'I wonder what is actually going on?' Curiosity keeps your mind open while certainty locks you into a story that may not be true.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "jealousy-tip-4",
         title: "Your jealousy is not your partner's responsibility to fix",
         content:
           "While partners should be considerate and trustworthy, managing your jealousy is ultimately your responsibility. If you rely on your partner to constantly reassure you, you give away your power. Build your own emotional regulation skills.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "jealousy-tip-5",
         title: "Ask yourself: Am I afraid of losing them, or afraid of losing myself?",
         content:
           "Often, what we fear most about losing a partner is what it would say about us — that we were not good enough, that we failed. Identify whether your jealousy is about the relationship or about your own self-worth. The answer guides what needs healing.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "jealousy-tip-6",
         title: "Not every thought needs to be shared",
         content:
           "You do not need to tell your partner every jealous thought. If you can process the feeling on your own and it passes, that is emotional maturity. Share your jealousy only when it persists, has evidence behind it, or would benefit from a collaborative conversation.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "jealousy-tip-7",
         title: "Repeated false accusations are a form of emotional abuse",
         content:
           "If you constantly accuse your partner without evidence, you are harming them. Being falsely accused is deeply painful and erodes their sense of being trusted. If this is a pattern, seek help. Balanced with gratitude, your perspective shifts from what you might lose to what you already have.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "jealousy-tip-8",
         title: "You cannot control your partner's fidelity through surveillance",
         content:
           "Someone who wants to cheat will find a way regardless of monitoring. Someone faithful does not deserve to be treated like a suspect. Surveillance does not prevent infidelity — it prevents intimacy. Choose trust and accept the vulnerability that comes with it.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology · LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -427,7 +427,7 @@ const article: Article = {
     title:
       "How to Deal With Jealousy in a Relationship: 15 Proven Strategies (2026)",
     description:
-      "Learn how to deal with jealousy in a relationship with 15 practical strategies. Discover what causes jealousy, how to communicate about it, and when to seek help. Expert-backed guide from LoveVerse.",
+      "Learn how to deal with jealousy in a relationship with 15 practical strategies. Discover what causes jealousy, how to communicate about it, and when to seek help. editorially reviewed guide from LoveVerse.",
     canonical:
       "https://www.myloveverse.com/relationship-advice/trust/how-to-deal-with-jealousy-in-a-relationship",
     ogImage: HUB_OG_IMAGE,

@@ -208,7 +208,7 @@ export default function AnniversaryGiftsPage() {
           <p className="uppercase tracking-[0.4em] text-xs text-white/60 font-semibold mb-6">
             LoveVerse Curated 2026
           </p>
-          <h1 className="max-w-7xl text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[0.92] text-white mb-6">
+          <h1 className="max-w-6xl text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight leading-[0.92] text-white mb-6">
             Anniversary
             <br />
             <span className="italic font-serif font-light">Gifts That Tell</span>
@@ -248,7 +248,7 @@ export default function AnniversaryGiftsPage() {
       {/* EEAT BAR — Editorial credibility          */}
       {/* ─────────────────────────────────────── */}
       <section className="bg-stone-900 border-b border-stone-800">
-        <div className="max-w-7xl mx-auto px-5 md:px-8 py-4">
+        <div className="max-w-6xl mx-auto px-5 md:px-8 py-4">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-stone-400">
             <span className="flex items-center gap-1.5">
               <Shield size={13} className="text-rose-400" aria-hidden="true" />
@@ -270,7 +270,7 @@ export default function AnniversaryGiftsPage() {
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle size={13} className="text-emerald-400" aria-hidden="true" />
-              <span>Expert Reviewed</span>
+              <span>editorially reviewed</span>
             </span>
           </div>
         </div>
@@ -280,7 +280,7 @@ export default function AnniversaryGiftsPage() {
       {/* PREMIUM GALLERY — Magazine grid (reduced)*/}
       {/* ─────────────────────────────────────── */}
       <section className="py-20 md:py-28 px-5 md:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid grid-cols-12 gap-4 auto-rows-[280px] md:auto-rows-[400px]">
             <div className="relative col-span-12 md:col-span-7 row-span-1 rounded-[28px] overflow-hidden">
               <SmartImage
@@ -310,8 +310,8 @@ export default function AnniversaryGiftsPage() {
       {/* COMPARISON GUIDES — Editorial tables      */}
       {/* ─────────────────────────────────────── */}
       <section id="ComparisonGuides" className="py-20 md:py-28 px-5 md:px-8 bg-stone-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-6xl mb-16">
             <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
               Quick Picks
             </p>
@@ -486,8 +486,8 @@ export default function AnniversaryGiftsPage() {
       {/* FEATURED COLLECTION — Story section      */}
       {/* ─────────────────────────────────────── */}
       <section id="FeaturedCollection" className="py-20 md:py-28 px-5 md:px-8 bg-stone-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-6xl mb-16">
             <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
               Featured Collection
             </p>
@@ -597,7 +597,7 @@ export default function AnniversaryGiftsPage() {
       {/* HOW TO CHOOSE — Expert editorial guide    */}
       {/* ─────────────────────────────────────── */}
       <section className="py-20 md:py-28 px-5 md:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-16">
             {/* How to Choose */}
             <div>
@@ -726,8 +726,8 @@ export default function AnniversaryGiftsPage() {
       {/* WHY ANNIVERSARY GIFTS MATTER            */}
       {/* ─────────────────────────────────────── */}
       <section className="py-20 md:py-28 px-5 md:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mx-auto text-center mb-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-6xl mx-auto text-center mb-16">
             <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
               The Philosophy
             </p>
@@ -780,8 +780,8 @@ export default function AnniversaryGiftsPage() {
       {/* ANNIVERSARY BY YEAR — Major milestones   */}
       {/* ─────────────────────────────────────── */}
       <section id="ExploreByYear" className="py-20 md:py-28 px-5 md:px-8 bg-gray-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-6xl mb-16">
             <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
               Anniversary Guide
             </p>
@@ -828,8 +828,8 @@ export default function AnniversaryGiftsPage() {
       {/* GIFT CATEGORIES — Romantic, Luxury, ...  */}
       {/* ─────────────────────────────────────── */}
       <section className="py-20 md:py-28 px-5 md:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-6xl mb-16">
             <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
               Gift Categories
             </p>
@@ -936,8 +936,8 @@ export default function AnniversaryGiftsPage() {
       {/* ORIGINAL INSIGHTS — Editor's perspective  */}
       {/* ─────────────────────────────────────── */}
       <section className="py-20 md:py-28 px-5 md:px-8 bg-stone-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-12">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-6xl mb-12">
             <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
               From Our Editors
             </p>
@@ -999,7 +999,7 @@ export default function AnniversaryGiftsPage() {
       <section className="relative py-28 md:py-36 px-5 md:px-8 bg-stone-900 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-stone-900/90 via-stone-900/70 to-stone-900/90" />
 
-        <div className="relative max-w-7xl mx-auto text-center">
+        <div className="relative max-w-6xl mx-auto text-center">
           <p className="text-sm uppercase tracking-[0.4em] text-rose-400 font-semibold mb-8">
             LoveVerse Featured Story
           </p>
@@ -1007,7 +1007,7 @@ export default function AnniversaryGiftsPage() {
             &ldquo;He surprised her with a small engraved charm hidden inside her coffee cup. She cried, laughed, and later said it was the best gift because it brought back the whole story.&rdquo;
           </blockquote>
           <div className="h-px w-16 mx-auto bg-rose-600 mb-10" />
-          <p className="text-xl text-stone-400 max-w-7xl mx-auto leading-relaxed">
+          <p className="text-xl text-stone-400 max-w-6xl mx-auto leading-relaxed">
             On their fifth anniversary, Michael recreated the café where they had their first date — down to the tablecloth and playlist. That emotional investment created a moment far more valuable than the charm itself.
           </p>
           <Link href="/love-stories" className="mt-10 inline-flex items-center gap-2 text-rose-400 font-semibold hover:text-rose-300 transition group">
@@ -1021,8 +1021,8 @@ export default function AnniversaryGiftsPage() {
       {/* LUXURY VISUAL SHOWCASE (reduced to 2)     */}
       {/* ─────────────────────────────────────── */}
       <section className="py-20 md:py-28 px-5 md:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-6xl mb-16">
             <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
               Luxury Showcase
             </p>
@@ -1089,8 +1089,8 @@ export default function AnniversaryGiftsPage() {
       {/* BEST-SELLING GIFTS — Most Loved          */}
       {/* ─────────────────────────────────────── */}
       <section className="py-20 md:py-28 px-5 md:px-8 bg-stone-50">
-        <div className="max-w-7xl mx-auto">
-          <div className="max-w-7xl mb-16">
+        <div className="max-w-6xl mx-auto">
+          <div className="max-w-6xl mb-16">
             <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
               Editor's Choice
             </p>
@@ -1133,7 +1133,7 @@ export default function AnniversaryGiftsPage() {
       {/* EXPLORE MORE GUIDES + FAQ side-by-side   */}
       {/* ─────────────────────────────────────── */}
       <section className="py-20 md:py-28 px-5 md:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-16">
             {/* Explore More */}
             <div>
@@ -1234,7 +1234,7 @@ export default function AnniversaryGiftsPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(120,50,50,0.15)_0%,_transparent_70%)]" />
 
         <div className="absolute inset-0 flex items-center justify-center px-6">
-          <div className="max-w-7xl text-center">
+          <div className="max-w-6xl text-center">
             <p className="uppercase tracking-[0.4em] text-xs text-rose-400 font-semibold mb-6">
               LoveVerse
             </p>
@@ -1273,7 +1273,7 @@ export default function AnniversaryGiftsPage() {
       {/* ─────────────────────────────────────── */}
       {/* BREADCRUMB + SCHEMAS                     */}
       {/* ─────────────────────────────────────── */}
-      <nav aria-label="Breadcrumb" className="hidden md:block max-w-7xl mx-auto px-5 py-4 text-sm text-gray-600">
+      <nav aria-label="Breadcrumb" className="hidden md:block max-w-6xl mx-auto px-5 py-4 text-sm text-gray-600">
         <Link href="/" className="hover:text-rose-700">Home</Link>
         <span className="mx-2">/</span>
         <Link href="/gifts" className="hover:text-rose-700">Gifts</Link>

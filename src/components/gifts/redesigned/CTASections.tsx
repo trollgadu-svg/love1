@@ -4,7 +4,7 @@ import { ArrowRight } from 'lucide-react'
 export function LightweightCTA() {
   return (
     <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <div className="relative overflow-hidden rounded-[32px] bg-gradient-to-br from-rose-900 to-pink-800 p-8 sm:p-12 lg:p-16">
           <div className="relative">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-pink-300">LoveVerse</p>
@@ -38,7 +38,7 @@ export function LightweightCTA() {
 export function FinalCTA() {
   return (
     <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] text-white">
-      <div className="max-w-7xl mx-auto text-center">
+      <div className="max-w-6xl mx-auto text-center">
         <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-pink-300 mb-4">LoveVerse Editorial</p>
         <h2 className="text-xl sm:text-3xl md:text-4xl font-bold leading-tight">The most memorable gifts are never about price.</h2>
         <p className="mt-6 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto text-pink-100">

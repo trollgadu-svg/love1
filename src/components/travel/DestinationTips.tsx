@@ -25,11 +25,11 @@ export default function DestinationTips({
 
       <div className="absolute right-0 bottom-0 w-72 h-72 sm:w-96 sm:h-96 bg-rose-200/20 blur-[140px] rounded-full" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
 
         {/* Header */}
 
-        <div className="text-center max-w-7xl mx-auto">
+        <div className="text-center max-w-6xl mx-auto">
 
           <span
             className="
@@ -48,7 +48,7 @@ export default function DestinationTips({
             <span className="block">A Perfect Romantic Escape</span>
           </h2>
 
-          <p className="mt-6 text-[#5d6475] text-[clamp(15px,1.8vw,18px)] leading-relaxed max-w-7xl mx-auto">
+          <p className="mt-6 text-[#5d6475] text-[clamp(15px,1.8vw,18px)] leading-relaxed max-w-6xl mx-auto">
             Make the most of your journey with practical tips, romantic recommendations, and travel insights curated for couples.
           </p>
 
@@ -104,7 +104,7 @@ export default function DestinationTips({
 
         {/* Closing Quote */}
 
-        <div className="mt-16 max-w-7xl mx-auto text-center">
+        <div className="mt-16 max-w-6xl mx-auto text-center">
 
           <div className="flex justify-center mb-5">
             <Sparkles size={28} className="text-[#ff2f7b]" />

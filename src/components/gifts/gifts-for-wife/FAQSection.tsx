@@ -6,7 +6,7 @@ import { faqs } from '@/data/gifts-for-wife/data';
 export const FAQSection = memo(function FAQSection() {
   return (
     <section id="faqs" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
           Frequently Asked Questions
         </h2>

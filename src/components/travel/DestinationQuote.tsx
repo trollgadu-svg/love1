@@ -15,7 +15,7 @@ export default function DestinationQuote() {
 
       <div className="relative max-w-[1400px] mx-auto px-6 lg:px-10">
 
-        <div className="text-center max-w-7xl mx-auto">
+        <div className="text-center max-w-6xl mx-auto">
 
           {/* Quote Symbol */}
 

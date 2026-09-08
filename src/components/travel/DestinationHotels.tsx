@@ -31,7 +31,7 @@ export default function DestinationHotels({
 
         {/* Header */}
 
-        <div className="text-center max-w-7xl mx-auto">
+        <div className="text-center max-w-6xl mx-auto">
 
           <span
             className="
@@ -50,7 +50,7 @@ export default function DestinationHotels({
             <span className="block">Couples & Honeymooners</span>
           </h2>
 
-          <p className="mt-6 text-[#5d6475] text-[clamp(14px,1.9vw,18px)] leading-relaxed max-w-7xl mx-auto">
+          <p className="mt-6 text-[#5d6475] text-[clamp(14px,1.9vw,18px)] leading-relaxed max-w-6xl mx-auto">
             Handpicked romantic resorts, luxury retreats, beachfront villas, and unforgettable stays designed for couples seeking extraordinary memories.
           </p>
 
@@ -154,7 +154,7 @@ export default function DestinationHotels({
 
         {/* Closing Quote */}
 
-        <div className="mt-24 max-w-7xl mx-auto text-center">
+        <div className="mt-24 max-w-6xl mx-auto text-center">
 
           <p
             className="

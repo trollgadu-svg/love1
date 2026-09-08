@@ -102,7 +102,7 @@ export default function Footer() {
                     href="/relationship-advice"
                     className="text-sm text-white/60 hover:text-pink-400 transition"
                   >
-                    RelationShip Hub
+                    Relationship Advice
                   </Link>
 
                    <Link
@@ -161,6 +161,34 @@ export default function Footer() {
                   </Link>
 
                   <Link
+                    href="/company"
+                    className="text-sm text-white/60 hover:text-pink-400 transition"
+                  >
+                    Company
+                  </Link>
+
+                  <Link
+                    href="/authors/loveverse-editorial-team"
+                    className="text-sm text-white/60 hover:text-pink-400 transition"
+                  >
+                    Authors
+                  </Link>
+
+                  <Link
+                    href="/editorial-policy"
+                    className="text-sm text-white/60 hover:text-pink-400 transition"
+                  >
+                    Editorial Policy
+                  </Link>
+
+                  <Link
+                    href="/affiliate-disclosure"
+                    className="text-sm text-white/60 hover:text-pink-400 transition"
+                  >
+                    Affiliate Disclosure
+                  </Link>
+
+                  <Link
                     href="/contact"
                     className="text-sm text-white/60 hover:text-pink-400 transition"
                   >
@@ -193,6 +221,13 @@ export default function Footer() {
                     className="text-sm text-white/60 hover:text-pink-400 transition"
                   >
                     FAQ
+                  </Link>
+
+                  <Link
+                    href="/sitemap"
+                    className="text-sm text-white/60 hover:text-pink-400 transition"
+                  >
+                    Sitemap
                   </Link>
 
                 </div>

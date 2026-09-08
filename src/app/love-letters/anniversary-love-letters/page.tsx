@@ -5,10 +5,10 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Anniversary Love Letters (2026) | LoveVerse",
+  title:"12+ Best Anniversary Love Letters (2026) | LoveVerse",
 
   description:
-    "Discover 100+ romantic anniversary love letters, heartfelt anniversary messages, emotional letter examples, and ready-to-copy templates for your wife, husband, boyfriend, or girlfriend.",
+    "Discover 12 romantic anniversary love letters, heartfelt anniversary messages, emotional letter examples, and ready-to-copy templates for your wife, husband, boyfriend, or girlfriend.",
 
   keywords: [
     "anniversary love letters",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Anniversary Love Letters – Romantic Anniversary Messages (2026) | LoveVerse",
+      "12+ Anniversary Love Letters – Romantic Anniversary Messages (2026) | LoveVerse",
 
     description:
       "Discover romantic anniversary love letters, heartfelt anniversary messages, emotional letter examples, and meaningful words to celebrate your love journey together.",
@@ -93,10 +93,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Anniversary Love Letters (2026) | LoveVerse",
+    title: "12+ Best Anniversary Love Letters (2026) | LoveVerse",
 
     description:
-      "Read 100+ romantic anniversary love letters, heartfelt anniversary messages, and emotional letter templates for every relationship.",
+      "Read 12 romantic anniversary love letters, heartfelt anniversary messages, and emotional letter templates for every relationship.",
 
     images: ["/og/anniversary-love-letters.jpg"],
   },

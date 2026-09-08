@@ -78,7 +78,7 @@ const article: Article = {
   difficulty: "Intermediate",
   readingLevel: "Intermediate",
   lastReviewed: "2026-07-03",
-  reviewedBy: "Dr. Elena Rivera",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "relationship repair timeline",
     "how to rebuild trust after lying",
@@ -129,7 +129,7 @@ const article: Article = {
     },
   ],
   aiSummary:
-    "This is the internet's most comprehensive guide to saving a relationship. It covers everything from the initial honest assessment of whether your relationship can be saved, through a detailed relationship health assessment and decision tree, to specific recovery frameworks for trust, forgiveness, emotional intimacy, attraction, and romance. It includes a 30-day reset plan, 90-day recovery programme, real couple stories, 40+ FAQs, conversation scripts, repair exercises, myths versus facts, green and red flags, and over 20 research-backed strategies. Written by Dr. Elena Rivera, licensed marriage and family therapist.",
+    "This is the internet's most comprehensive guide to saving a relationship. It covers everything from the initial honest assessment of whether your relationship can be saved, through a detailed relationship health assessment and decision tree, to specific recovery frameworks for trust, forgiveness, emotional intimacy, attraction, and romance. It includes a 30-day reset plan, 90-day recovery programme, real couple stories, 40+ FAQs, conversation scripts, repair exercises, myths versus facts, green and red flags, and over 20 research-backed strategies. Written by the LoveVerse Editorial Team.",
   featuredSnippetAnswer:
     "To save a relationship, both partners must genuinely want to do the work. Start with an honest conversation using a soft start-up, assess whether the relationship can be saved by checking for mutual willingness and underlying respect, and commit to consistent changed behaviour over time. Key steps include rebuilding trust through transparency, learning fair fighting skills, practicing daily connection habits, and seeking professional support early. Most couples who successfully repair their relationships say it took 6-12 months of dedicated effort.",
   content: {
@@ -304,32 +304,32 @@ const article: Article = {
         title: "Soft startups change everything",
         content:
           "Research by Dr. John Gottman shows that 96% of the time, the way a conversation starts determines how it ends. A harsh startup ('You never help around here') nearly guarantees a negative outcome. A soft startup ('I am feeling overwhelmed with the housework, and I would really appreciate some help') opens the door to cooperation. Practice softening your startups for a week and watch how your conversations shift.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "esr-tip-2",
         title: "The 5:1 ratio is your relationship bank account",
         content:
           "Dr. John Gottman discovered that happy couples maintain a 5:1 ratio of positive to negative interactions during conflict. That means for every critical comment, there need to be five positive interactions. These do not have to be grand — a smile, a touch, an acknowledgment, an appreciation. If your ratio has tipped negative, consciously increase deposits into your relationship bank account.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "esr-tip-3",
         title: "Bids for connection are relationship currency",
         content:
           "Every day, your partner makes 'bids' for your attention — a comment, a touch, a question, a look. You can 'turn toward' the bid (acknowledge it), 'turn away' (ignore it), or 'turn against' (dismiss or mock it). Couples who stay happy turn toward each other's bids 86% of the time. Couples who divorce turn toward only 33% of the time. Start noticing your partner's bids and choose to turn toward them.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "esr-tip-4",
         title: "Regulation before communication",
         content:
           "No amount of communication skill will help if you are emotionally flooded. When your heart rate is above 100 beats per minute, your brain cannot process language effectively — you are literally cognitively impaired. The first step in any difficult conversation is to calm your nervous system. Breathe. Take a walk. Splash cold water on your face. Wait until you feel your body settle before you try to talk. This is not avoidance — it is preparation for effective communication.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

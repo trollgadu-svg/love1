@@ -9,7 +9,7 @@ interface StatItem {
 }
 
 const STATS: StatItem[] = [
-  { value: 120, suffix: '+', label: 'Expert Guides' },
+  { value: 120, suffix: '+', label: 'Editorial Guides' },
   { value: 15, suffix: '', label: 'Categories' },
   { value: 100, suffix: '+', label: 'Relationship Tips' },
   { value: 10, suffix: 'K+', label: 'Readers Helped' },
@@ -57,7 +57,7 @@ function AnimatedNumber({ target, suffix }: { target: number; suffix: string }) 
 export function RelationshipStats() {
   return (
     <section className="py-12 md:py-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
           {STATS.map((stat) => (
             <div

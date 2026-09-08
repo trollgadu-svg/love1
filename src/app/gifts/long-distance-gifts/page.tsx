@@ -234,7 +234,7 @@ export default function LongDistanceGiftsPage() {
 
       {/* ═══ TOP PICKS + SCORE EXPLANATION ═══ */}
       <section id="picks" className="py-14 px-4 sm:px-6 bg-white" aria-label="Top picks">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">LoveVerse Top Picks</p>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Best Long Distance Gifts Ranked</h2>
           <p className="mt-3 text-gray-600">Every gift scored by our <span className="text-rose-600 font-medium">LoveVerse Distance Score™</span>.</p>
@@ -309,7 +309,7 @@ export default function LongDistanceGiftsPage() {
 
       {/* ═══ GIFT TYPES (editorial grid) ═══ */}
       <section id="types" className="py-14 px-4 sm:px-6 bg-white" aria-label="Gift types">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">Curated Collections</p>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">LDR Gift Ideas By Type</h2>
           <p className="mt-3 text-gray-600">Bridge the distance with gifts chosen from the heart.</p>
@@ -334,7 +334,7 @@ export default function LongDistanceGiftsPage() {
 
       {/* ═══ BUDGET + PERSONALITY + OCCASION (3-column) ═══ */}
       <section className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="Gift guides">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-6">
           <div id="budget-guide" className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm">
             <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">By Budget</p>
             <h3 className="text-lg font-bold text-gray-900 mb-4">Every Price Point</h3>
@@ -421,7 +421,7 @@ export default function LongDistanceGiftsPage() {
       {/* ═══ COMMON MISTAKES ═══ */}
       <section id="mistakes" className="py-14 px-4 sm:px-6 bg-[#111111] text-white" aria-label="Common mistakes to avoid">
         <div className="max-w-5xl mx-auto">
-          <p className="text-xs uppercase tracking-[0.35em] text-rose-300 mb-3">LoveVerse Expert Advice</p>
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-300 mb-3">LoveVerse Practical advice</p>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold">5 Mistakes To Avoid When Buying Long Distance Gifts</h2>
           <p className="mt-3 text-gray-400 text-sm">Even well-intentioned gifts can miss the mark. Here&rsquo;s what to watch out for.</p>
           <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -461,7 +461,7 @@ export default function LongDistanceGiftsPage() {
 
       {/* ═══ 25 IDEAS (compact) ═══ */}
       <section className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="25 gift ideas">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">The Complete List</p>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">25 Best Long Distance Gift Ideas</h2>
           <p className="mt-3 text-gray-600">Every idea ranked by <span className="text-rose-600 font-medium">LoveVerse Distance Score™</span>.</p>
@@ -510,7 +510,7 @@ export default function LongDistanceGiftsPage() {
 
       {/* ═══ RELATED GUIDES ═══ */}
       <section className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="Related guides">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">LoveVerse Guides</p>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Explore LoveVerse Gift Collections</h2>
           <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2.5">

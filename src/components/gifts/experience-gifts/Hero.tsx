@@ -17,7 +17,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#111111]/90 via-[#111111]/70 to-[#111111]/50" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/60 via-transparent to-[#111111]/40" />
       </div>
-      <div className="relative mx-auto max-w-7xl text-center">
+      <div className="relative mx-auto max-w-6xl text-center">
         <span className="inline-block text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">
           LoveVerse Editorial
         </span>
@@ -30,7 +30,7 @@ export function Hero() {
           <br />
           <span className="text-[#C9A96E]">The Best Gifts Are Lived.</span>
         </p>
-        <p className="mx-auto mt-6 max-w-7xl text-base leading-relaxed text-white/50">
+        <p className="mx-auto mt-6 max-w-6xl text-base leading-relaxed text-white/50">
           Curated Romantic Escapes, Luxury Adventures & Memories For A Lifetime
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">

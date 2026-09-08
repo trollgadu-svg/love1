@@ -612,7 +612,7 @@ export default function FirstKissCalculatorPage() {
 
         {/* ========== HERO SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-28 pb-2 sm:pb-4">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-12 items-center">
               {/* LEFT - Text */}
               <div className="text-center lg:text-left">
@@ -753,7 +753,7 @@ export default function FirstKissCalculatorPage() {
         {/* ========== RESULTS SECTION ========== */}
         {showResult && dateDiff && (
           <section ref={resultRef} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20 scroll-mt-20">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <GlassCard className="p-4 sm:p-14">
                 {/* Names Display */}
                 {(yourName || partnerName) && (
@@ -916,7 +916,7 @@ export default function FirstKissCalculatorPage() {
                       Your Relationship Time Capsule
                     </div>
                   </div>
-                  <div className="max-w-7xl mx-auto text-center bg-gradient-to-b from-rose-500/10 to-purple-500/5 border border-rose-500/20 rounded-2xl sm:rounded-3xl p-6 sm:p-10">
+                  <div className="max-w-6xl mx-auto text-center bg-gradient-to-b from-rose-500/10 to-purple-500/5 border border-rose-500/20 rounded-2xl sm:rounded-3xl p-6 sm:p-10">
                     <div className="text-3xl sm:text-4xl mb-4">💝</div>
                     <p className="text-white/80 text-sm sm:text-lg font-medium leading-relaxed">
                       It's been <strong className="text-rose-300">{dateDiff.totalDays.toLocaleString()} days</strong> since your first kiss.
@@ -1029,9 +1029,9 @@ export default function FirstKissCalculatorPage() {
 
         {/* ========== SEO CONTENT 1 ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-rose-500/8 via-purple-500/5 to-transparent">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <div className="text-center mb-6 sm:mb-10">
                   <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-purple-600 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(255,77,141,0.3)]">
                     <HeartHandshake className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
@@ -1043,7 +1043,7 @@ export default function FirstKissCalculatorPage() {
                     </span>
                   </h2>
                 </div>
-                <div className="space-y-4 sm:space-y-6 text-[13px] sm:text-[16px] leading-relaxed text-white/50 font-medium max-w-7xl mx-auto">
+                <div className="space-y-4 sm:space-y-6 text-[13px] sm:text-[16px] leading-relaxed text-white/50 font-medium max-w-6xl mx-auto">
                   <p>
                     The first kiss is one of the most significant romantic milestones in any relationship. It's a moment that etches itself into our memory, often accompanied by a rush of emotions—nervousness, excitement, butterflies, and the feeling of something truly magical beginning. Research in relationship psychology suggests that the first kiss serves as a powerful bonding experience, releasing dopamine and oxytocin that create feelings of attachment and euphoria.
                   </p>
@@ -1064,9 +1064,9 @@ export default function FirstKissCalculatorPage() {
 
         {/* ========== SEO CONTENT 2 ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-purple-500/8 via-rose-500/5 to-amber-500/5">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <div className="text-center mb-6 sm:mb-10">
                   <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-purple-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(168,85,247,0.3)]">
                     <Crown className="w-6 h-6 sm:w-9 sm:h-9 text-white" />
@@ -1100,7 +1100,7 @@ export default function FirstKissCalculatorPage() {
                     </div>
                   ))}
                 </div>
-                <p className="text-[13px] sm:text-[16px] leading-relaxed text-white/50 font-medium max-w-7xl mx-auto text-center">
+                <p className="text-[13px] sm:text-[16px] leading-relaxed text-white/50 font-medium max-w-6xl mx-auto text-center">
                   <strong className="text-white/70">Every relationship milestone</strong> is a thread in the beautiful tapestry of your love story. Whether you're celebrating your first kiss anniversary or your golden wedding anniversary, each moment matters. Use the First Kiss Calculator to track your journey and celebrate every beautiful step along the way. Your love story deserves to be remembered and cherished.
                 </p>
               </div>
@@ -1110,7 +1110,7 @@ export default function FirstKissCalculatorPage() {
 
         {/* ========== FAQ ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14">
               <div className="text-center mb-6 sm:mb-10">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-amber-500 to-rose-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(251,191,36,0.2)]">
@@ -1123,7 +1123,7 @@ export default function FirstKissCalculatorPage() {
                   </span>
                 </h2>
               </div>
-              <div className="max-w-7xl mx-auto space-y-2 sm:space-y-3">
+              <div className="max-w-6xl mx-auto space-y-2 sm:space-y-3">
                 {FAQ_DATA.map((faq, i) => (
                   <div
                     key={i}
@@ -1158,7 +1158,7 @@ export default function FirstKissCalculatorPage() {
 
         {/* ========== RELATED TOOLS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1201,7 +1201,7 @@ export default function FirstKissCalculatorPage() {
 
         {/* ========== CTA ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl sm:rounded-[40px] bg-gradient-to-br from-rose-900/40 via-purple-900/30 to-rose-900/40 border border-rose-500/10 p-8 sm:p-16 text-center">
               <div className="absolute -top-20 -right-20 w-60 h-60 sm:w-80 sm:h-80 bg-rose-500/5 blur-[120px] rounded-full" />
               <div className="absolute -bottom-20 -left-20 w-60 h-60 sm:w-80 sm:h-80 bg-purple-500/5 blur-[120px] rounded-full" />

@@ -178,40 +178,40 @@ const article: Article = {
         title: "The 'gut check' is your most reliable tool",
         content:
           "If you are unsure about your relationship's health, pay attention to how you feel after spending time with your partner. Do you feel energized or drained? Peaceful or anxious? Safe or on edge? Your body often knows the truth before your mind is ready to accept it. Trust your gut — it is picking up on patterns your conscious mind may be rationalizing away.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "rh-tip-2",
         title: "Healthy relationships have a 5:1 positivity ratio",
         content:
           "Dr. John Gottman's research shows that healthy relationships maintain a 5:1 ratio of positive to negative interactions. For every critical or negative moment, there need to be five positive ones. If your ratio has tipped negative, consciously increase positive interactions — appreciation, affection, kindness, humor — to restore balance.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "rh-tip-3",
         title: "The healthiest couples have separate selves",
         content:
           "A common misconception is that healthy couples do everything together. In reality, the healthiest relationships are between two whole individuals who maintain their own identities, friendships, and interests. Codependence is not closeness — it is enmeshment. True intimacy requires two separate people choosing to share their lives, not two half-people trying to complete each other.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "rh-tip-4",
         title: "How you fight matters more than what you fight about",
         content:
           "Every couple has disagreements. The couples who stay happy are not the ones who never fight — they are the ones who fight fair. They avoid contempt, take breaks when flooded, make repair attempts, and stay curious about each other's perspective. If you want to improve your relationship health, start by improving how you handle conflict.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "rh-tip-5",
         title: "Relationship health requires regular maintenance",
         content:
           "You would not expect your car to run smoothly without regular oil changes and check-ups. Your relationship is the same. Schedule regular 'state of the union' conversations — weekly or monthly — where you check in on how things are going. Address small issues before they become big problems. Prevention is much easier than repair.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

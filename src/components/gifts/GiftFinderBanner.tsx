@@ -160,7 +160,7 @@ export function GiftFinderBanner({
 
       <BackgroundGlow />
 
-      <div className="relative z-10 mx-auto max-w-7xl">
+      <div className="relative z-10 mx-auto max-w-6xl">
 
         <div className="overflow-hidden rounded-[24px] bg-[#111018]/90 backdrop-blur-xl shadow-[0_30px_80px_rgba(0,0,0,.45)]">
 

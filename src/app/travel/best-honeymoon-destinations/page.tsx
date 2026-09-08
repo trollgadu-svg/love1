@@ -316,7 +316,7 @@ export default function BestHoneymoonDestinationsPage() {
             </h1>
 
             <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
-              Discover the world's most romantic honeymoon destinations for couples. From overwater villas in Maldives to sunset cliffs in Santorini and alpine luxury in Switzerland — expert guides, budget tips and comparison tools for every couple.
+              Discover the world's most romantic honeymoon destinations for couples. From overwater villas in Maldives to sunset cliffs in Santorini and alpine luxury in Switzerland — Editorial Guides, budget tips and comparison tools for every couple.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 md:gap-5">
@@ -352,7 +352,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── FEATURED DESTINATIONS ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-12 md:py-20">
+        <section className="max-w-6xl mx-auto px-5 py-12 md:py-20">
           <div className="text-center mb-8 md:mb-14">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">LoveVerse Editor's Collection</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -364,7 +364,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── TOP 12 RANKINGS ─────── */}
-        <section id="top-destinations" className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section id="top-destinations" className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-14">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Top Rankings</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -388,7 +388,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── DETAILED DESTINATION BREAKDOWN ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-14">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Editor's Pick</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -421,7 +421,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── GEO COMPARISON TABLE ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Quick Comparison</p>
           <h2 className="text-2xl md:text-4xl font-black tracking-tight mb-4 md:mb-6">
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Honeymoon Destinations At A Glance</span>
@@ -453,7 +453,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── PROS & CONS ─────── */}
-        <section id="pros-cons" className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section id="pros-cons" className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Pros & Cons</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -496,7 +496,7 @@ export default function BestHoneymoonDestinationsPage() {
           <div className="text-center mb-6 md:mb-10">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Why Trust LoveVerse</p>
             <h2 className="text-2xl md:text-4xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Expert-Reviewed Honeymoon Research</span>
+              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Editorially Reviewed Honeymoon Research</span>
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
@@ -532,7 +532,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── MONTH GUIDE ─────── */}
-        <section id="months" className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section id="months" className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Month Guide</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -556,7 +556,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── COUNTRY GUIDE ─────── */}
-        <section id="country" className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section id="country" className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Country Guide</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -586,7 +586,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── BUDGET & COUPLE TYPE ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Budget Guide</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -604,7 +604,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── COMPARISONS ─────── */}
-        <section id="compare" className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section id="compare" className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Comparisons</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -624,7 +624,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── USER STORIES ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Real Couple Stories</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -645,12 +645,12 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── INTERACTIVE FILTER ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <InteractiveFilterSection destinations={destinations} additionalDeepDives={additionalDeepDives} destinationTagMap={destinationTagMap} filterTags={filterTags} />
         </section>
 
         {/* ─────── MASTERCLASS ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Masterclass</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -699,7 +699,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── RELATED GUIDES ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Related Guides</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -727,7 +727,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── FOOTER INTERLINK HUB ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Explore LoveVerse</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">

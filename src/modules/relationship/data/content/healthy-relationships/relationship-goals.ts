@@ -159,40 +159,40 @@ const article: Article = {
         title: "Focus on process goals, not outcome goals",
         content:
           "Outcome goals ('We will never fight') set you up for failure. Process goals ('We will take a break when we feel flooded') create habits that lead to better outcomes. Focus on the daily practices that build a healthy relationship rather than the idealized result.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "rg-tip-2",
         title: "Your goals should reflect both of you, not just one of you",
         content:
           "Relationship goals are not one person's agenda for the other. They should be co-created and reflect both partners' needs, dreams, and values. If one person is always compromising or sacrificing their desires, the goals will not strengthen the relationship — they will create resentment.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "rg-tip-3",
         title: "Celebrate progress, not just completion",
         content:
           "Relationship growth is ongoing — you never 'arrive' at a perfect relationship. 'We handled that conflict better than we would have six months ago' is worth celebrating. Acknowledging progress keeps both partners motivated and reinforces the positive changes you are making.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "rg-tip-4",
         title: "Be willing to revise your goals as you grow",
         content:
           "The goals that made sense when you first got together may not make sense five years later. People change, circumstances change, and relationships evolve. Regularly revisiting and revising your goals is not a sign of failure — it is a sign of growth.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "rg-tip-5",
         title: "Do not compare your goals to other couples'",
         content:
           "Your relationship goals should be unique to you. What works for another couple may not be right for you. Your relationship has its own rhythm, values, and priorities. Trust that you know what is best for your partnership.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

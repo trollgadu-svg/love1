@@ -64,7 +64,7 @@ const article: Article = {
   difficulty: "Beginner",
   readingLevel: "Basic",
   lastReviewed: "2026-07-07",
-  reviewedBy: "LoveVerse Clinical Review Board",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "what to talk about on a first date with a guy",
     "what to talk about on a first date with a girl",
@@ -503,32 +503,32 @@ const article: Article = {
         title: "Curiosity is your conversation superpower",
         content:
           "When you are genuinely curious about someone, you naturally ask better questions and listen more carefully. That outward focus is magnetic — it makes you more attractive than any clever line.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "etip-2",
         title: "One follow-up question changes everything",
         content:
           "After they answer, ask one more thing before sharing your own experience. That single follow-up transforms surface chat into genuine connection.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "etip-3",
         title: "Silence shared is intimacy, not awkwardness",
         content:
           "When you can sit in comfortable silence with someone on a first date, that is a green flag. It means you do not need constant performance to feel connected.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "etip-4",
         title: "Reciprocity is the most honest signal",
         content:
           "If they ask you questions and remember your answers, they are engaged. If they only answer without asking back, that is meaningful data. Mutual curiosity is non-negotiable.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -567,13 +567,13 @@ const article: Article = {
       {
         id: "quote-curiosity",
         text: "Curiosity is the engine of connection. When you are genuinely interested in someone, you stop worrying about how you are coming across. And that outward focus is naturally magnetic.",
-        author: "Marcus Bennett",
+        author: "LoveVerse Editorial Team",
         source: "LoveVerse Dating Guide",
       },
       {
         id: "quote-silence",
         text: "Comfortable silence on a first date is not a failure. It is a green flag. It means you do not need constant entertainment to enjoy each other.",
-        author: "Marcus Bennett",
+        author: "LoveVerse Editorial Team",
         source: "LoveVerse Dating Guide",
       },
     ],
@@ -606,7 +606,7 @@ const article: Article = {
     title:
       "What to Talk About on a First Date: 15 Topics, Expert Tips & Conversation Guide (2026)",
     description:
-      "The definitive guide on what to talk about on a first date. 15 conversation topics with starters and examples, 10 meaningful questions, topics to avoid, body language tips, real-life scenarios, expert advice, and a complete checklist. Written by a relationship coach.",
+      "The definitive guide on what to talk about on a first date. 15 conversation topics with starters and examples, 10 meaningful questions, topics to avoid, body language tips, real-life scenarios, Practical advice, and a complete checklist. Written by a relationship coach.",
     canonical:
       "https://www.myloveverse.com/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
     ogImage: HUB_OG_IMAGE,

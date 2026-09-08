@@ -10,7 +10,7 @@ export default function DateIdeaHowToPlan({ content }: Props) {
       <div className="absolute inset-0 bg-[#0a0a0f]" />
       <div className="absolute top-0 right-0 w-96 h-96 bg-amber-500/[0.03] rounded-full blur-[150px]" />
 
-      <div className="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-10">
+      <div className="relative max-w-6xl mx-auto px-5 sm:px-6 lg:px-10">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-8 sm:mb-14">
             <div className="inline-flex items-center gap-2.5 rounded-full border border-amber-500/10 bg-white/[0.02] px-4 py-2 md:px-4 md:py-2 mb-5 md:mb-6">

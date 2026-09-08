@@ -40,7 +40,7 @@ export default function DestinationStoryIntro({
 
         {/* Editorial Heading */}
 
-        <div className="mt-6 sm:mt-8 max-w-7xl mx-auto text-center">
+        <div className="mt-6 sm:mt-8 max-w-6xl mx-auto text-center">
 
             <h2
               className="
@@ -61,7 +61,7 @@ export default function DestinationStoryIntro({
 
         {/* Luxury Intro */}
 
-        <div className="mt-12 sm:mt-14 max-w-7xl mx-auto text-center">
+        <div className="mt-12 sm:mt-14 max-w-6xl mx-auto text-center">
 
           <p
             className="
@@ -82,7 +82,7 @@ export default function DestinationStoryIntro({
         <div
           className="
           mt-12 sm:mt-14
-          max-w-7xl
+          max-w-6xl
           mx-auto
           text-center
           space-y-8 sm:space-y-10

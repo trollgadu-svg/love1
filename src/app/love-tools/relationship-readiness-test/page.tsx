@@ -430,7 +430,7 @@ export default function RelationshipReadinessTestPage() {
 
         {/* ===== SECTION 1 — HERO ===== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             <div className="mb-4 sm:mb-8">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-purple-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
                 <Diamond className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-purple-300/50" />Psychology-Based Self Assessment
@@ -441,10 +441,10 @@ export default function RelationshipReadinessTestPage() {
                 Relationship{" "}
                 <span className="block bg-gradient-to-r from-purple-200 via-pink-300 to-purple-200 bg-clip-text text-transparent mt-1 sm:mt-2">Readiness Test</span>
               </h1>
-              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Discover whether you're emotionally, mentally and practically prepared for a healthy relationship.
               </p>
-              <p className="text-white/30 text-[11px] sm:text-sm max-w-7xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">
+              <p className="text-white/30 text-[11px] sm:text-sm max-w-6xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">
                 Evaluate your emotional availability, communication habits, self-awareness, boundaries, trust and relationship goals through our comprehensive readiness assessment.
               </p>
             </div>
@@ -481,7 +481,7 @@ export default function RelationshipReadinessTestPage() {
 
         {/* ===== SECTION 2 — WHAT IS RELATIONSHIP READINESS ===== */}
         <section id="how-it-works" className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-5 sm:p-14" glowColor="from-violet-500/10 via-pink-500/5 to-transparent">
               <div className="text-center mb-4 sm:mb-8">
                 <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-3 sm:mb-4"><Brain className="w-3 h-3 sm:w-4 sm:h-4" />Understanding Readiness</div>
@@ -489,7 +489,7 @@ export default function RelationshipReadinessTestPage() {
               <h2 className="text-[22px] sm:text-[40px] leading-tight tracking-[-1px] sm:tracking-[-2px] font-black text-center mb-4 sm:mb-6">
                 What Does It Mean To Be <span className="bg-gradient-to-r from-purple-200 via-pink-300 to-purple-200 bg-clip-text text-transparent">Ready For A Relationship?</span>
               </h2>
-              <div className="max-w-7xl mx-auto text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4 text-center">
+              <div className="max-w-6xl mx-auto text-white/50 text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4 text-center">
                 <p>Being ready for a relationship goes beyond wanting companionship. Healthy relationships often require emotional availability, communication skills, self-awareness, trust, personal stability and clear expectations.</p>
                 <p>Understanding your readiness can help create stronger and healthier future relationships. Our comprehensive assessment evaluates you across six essential dimensions of relationship readiness.</p>
               </div>
@@ -499,7 +499,7 @@ export default function RelationshipReadinessTestPage() {
 
         {/* ===== SECTION 3 — READINESS DIMENSIONS (Bento Grid) ===== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-6 sm:mb-10">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-3 sm:mb-4"><Layers className="w-3 h-3 sm:w-4 sm:h-4" />Readiness Dimensions</div>
               <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black">
@@ -520,7 +520,7 @@ export default function RelationshipReadinessTestPage() {
 
         {/* ===== SECTION 4 — QUIZ EXPERIENCE ===== */}
         <section ref={quizRef} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-violet-500/10 via-pink-500/5 to-purple-500/5">
               {results ? (
                 /* ===== RESULTS DASHBOARD ===== */
@@ -608,7 +608,7 @@ export default function RelationshipReadinessTestPage() {
                     <div className="text-center mb-4 sm:mb-6">
                       <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-violet-500/10 border border-violet-500/20 text-violet-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em]"><BookHeart className="w-3 h-3 sm:w-4 sm:h-4" />Personalized Guidance</div>
                     </div>
-                    <div className="text-center max-w-7xl mx-auto mb-4 sm:mb-6">
+                    <div className="text-center max-w-6xl mx-auto mb-4 sm:mb-6">
                       <p className="text-white/70 text-[13px] sm:text-base leading-relaxed font-medium px-2 sm:px-0">
                         Your strongest area is <span className="text-emerald-400 font-bold">{results.strongestCategory}</span>. Your growth area is <span className="text-amber-400 font-bold">{results.weakestCategory}</span>. Focus on maintaining your strengths while developing areas for growth.
                       </p>
@@ -658,8 +658,8 @@ export default function RelationshipReadinessTestPage() {
                   <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-violet-600 to-pink-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(139,92,246,0.3)]"><Brain className="w-6 h-6 sm:w-9 sm:h-9 text-white" /></div>
                   <div>
                     <h2 className="text-[20px] sm:text-[32px] font-black mb-3 sm:mb-4">Are You Ready For <span className="bg-gradient-to-r from-purple-200 via-pink-300 to-purple-200 bg-clip-text text-transparent">Love?</span></h2>
-                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">This comprehensive assessment evaluates your emotional availability, communication habits, self-awareness, boundaries, trust, and life stability.</p>
-                    <p className="text-white/40 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">Answer 24 questions across 6 dimensions to discover your relationship readiness score and personalized insights.</p>
+                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto px-2 sm:px-0">This comprehensive assessment evaluates your emotional availability, communication habits, self-awareness, boundaries, trust, and life stability.</p>
+                    <p className="text-white/40 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto mt-2 sm:mt-4 px-2 sm:px-0">Answer 24 questions across 6 dimensions to discover your relationship readiness score and personalized insights.</p>
                   </div>
                   <div className="grid grid-cols-6 gap-1.5 sm:gap-3 max-w-lg mx-auto">
                     {DIMENSIONS.map(dim => (
@@ -718,7 +718,7 @@ export default function RelationshipReadinessTestPage() {
 
         {/* ===== SECTION 9 — EXPERT INSIGHTS ===== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-5 sm:p-14" glowColor="from-violet-500/8 via-pink-500/5 to-purple-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-3 sm:mb-4"><BookHeart className="w-3 h-3 sm:w-4 sm:h-4" />Expert Insights</div>
@@ -743,7 +743,7 @@ export default function RelationshipReadinessTestPage() {
 
         {/* ===== SECTION 10 — HEALTHY RELATIONSHIP FOUNDATION ===== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-6 sm:mb-10">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-3 sm:mb-4"><HeartHandshake className="w-3 h-3 sm:w-4 sm:h-4" />Foundation</div>
               <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black">
@@ -764,7 +764,7 @@ export default function RelationshipReadinessTestPage() {
 
         {/* ===== FAQ ===== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-violet-500/8 via-pink-500/5 to-purple-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Frequently Asked <span className="bg-gradient-to-r from-purple-200 via-pink-300 to-purple-200 bg-clip-text text-transparent">Questions</span></h2>
@@ -786,14 +786,14 @@ export default function RelationshipReadinessTestPage() {
 
         {/* ===== RELATED TOOLS ===== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" /></div>
               <div className="absolute inset-0 bg-gradient-to-br from-violet-500/5 via-transparent to-pink-500/5" />
               <div className="relative z-[1]">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-violet-600 to-pink-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(139,92,246,0.3)]"><Sparkles className="w-6 h-6 sm:w-9 sm:h-9 text-white" /></div>
                 <h2 className="text-[24px] sm:text-[48px] leading-[1.1] tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">Ready To Learn More <span className="bg-gradient-to-r from-purple-200 via-pink-300 to-purple-200 bg-clip-text text-transparent">About Yourself?</span></h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">Explore LoveVerse's psychology tests, compatibility assessments and relationship tools to better understand yourself and your future relationships.</p>
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">Explore LoveVerse's psychology tests, compatibility assessments and relationship tools to better understand yourself and your future relationships.</p>
                 <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
                   {RELATED_TOOLS.map((link, i) => (
                     <NextLink key={i} href={link.href} className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 h-[42px] sm:h-[56px] rounded-full border border-white/[0.15] text-white/70 hover:bg-white/[0.06] hover:text-white font-black tracking-[0.06em] sm:tracking-[0.08em] uppercase text-[11px] sm:text-sm hover:scale-[1.03] transition-all duration-300">

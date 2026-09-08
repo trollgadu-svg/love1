@@ -426,7 +426,7 @@ export default function MarriageCompatibilityTestPage() {
 
         {/* ========== SECTION 1: HERO ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             {/* BADGE */}
             <div className="flex justify-center mb-4 sm:mb-8">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-[#D4AF37] text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
@@ -443,7 +443,7 @@ export default function MarriageCompatibilityTestPage() {
                   Compatibility Test
                 </span>
               </h1>
-              <p className="text-[#94A3B8] text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-[#94A3B8] text-[13px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Evaluate your relationship across communication, trust, finances, family values, emotional connection, lifestyle alignment and future goals.
               </p>
             </div>
@@ -480,12 +480,12 @@ export default function MarriageCompatibilityTestPage() {
 
         {/* ========== SECTION 2: WHY COMPATIBILITY MATTERS ========== */}
         <section id="why-matters" className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-14" glowColor="from-[#D4AF37]/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6 text-center">
                 Why Marriage Compatibility Matters
               </h2>
-              <div className="text-[#94A3B8] text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4 max-w-7xl mx-auto text-center">
+              <div className="text-[#94A3B8] text-[13px] sm:text-[16px] leading-[1.8] sm:leading-[1.9] space-y-3 sm:space-y-4 max-w-6xl mx-auto text-center">
                 <p>
                   Successful marriages are built on more than attraction. Long-term compatibility often depends on communication, shared values, financial habits, emotional support, future planning and mutual respect.
                 </p>
@@ -502,12 +502,12 @@ export default function MarriageCompatibilityTestPage() {
 
         {/* ========== SECTION 3: ASSESSMENT OVERVIEW ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <h2 className="text-[24px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4">
                 Assessment Overview
               </h2>
-              <p className="text-[#94A3B8] text-sm sm:text-base max-w-7xl mx-auto">
+              <p className="text-[#94A3B8] text-sm sm:text-base max-w-6xl mx-auto">
                 Six essential pillars of marriage compatibility evaluated in depth
               </p>
             </div>
@@ -535,7 +535,7 @@ export default function MarriageCompatibilityTestPage() {
         {/* ========== SECTION 4: QUIZ START CARD ========== */}
         {!showQuiz && !result && (
           <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-            <div className="max-w-7xl mx-auto text-center">
+            <div className="max-w-6xl mx-auto text-center">
               <GlassCard className="p-8 sm:p-14" glowColor="from-[#D4AF37]/10 via-[#8B5CF6]/5 to-[#10B981]/5">
                 <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#8B5CF6] flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(212,175,55,0.3)]">
                   <Heart className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
@@ -568,7 +568,7 @@ export default function MarriageCompatibilityTestPage() {
         {/* ========== SECTION 5: MULTI-STEP QUESTIONNAIRE ========== */}
         {showQuiz && (
           <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               {/* STICKY PROGRESS */}
               <div className="sticky top-[72px] z-50 mb-6 sm:mb-8">
                 <GlassCard className="p-4 sm:p-6" glowColor="from-[#D4AF37]/5 via-transparent to-transparent">
@@ -662,7 +662,7 @@ export default function MarriageCompatibilityTestPage() {
           <div ref={resultRef}>
             {/* LARGE CIRCULAR SCORE */}
             <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-              <div className="max-w-7xl mx-auto text-center">
+              <div className="max-w-6xl mx-auto text-center">
                 <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/20 text-[#D4AF37] text-xs font-black uppercase tracking-[0.18em] mb-6">
                   <Sparkles className="w-4 h-4" />
                   Your Marriage Compatibility Score
@@ -681,7 +681,7 @@ export default function MarriageCompatibilityTestPage() {
 
             {/* COMPATIBILITY BREAKDOWN */}
             <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <div className="text-center mb-8">
                   <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/20 text-[#8B5CF6] text-xs font-black uppercase tracking-[0.18em] mb-4">
                     <BarChart3 className="w-4 h-4" />
@@ -704,7 +704,7 @@ export default function MarriageCompatibilityTestPage() {
 
             {/* MARRIAGE READINESS INDEX */}
             <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <GlassCard className="p-6 sm:p-10" glowColor="from-[#D4AF37]/8 via-[#8B5CF6]/5 to-[#10B981]/5">
                   <div className="text-center mb-6">
                     <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#D4AF37]/10 border border-[#D4AF37]/20 text-[#D4AF37] text-xs font-black uppercase tracking-[0.18em]">
@@ -718,7 +718,7 @@ export default function MarriageCompatibilityTestPage() {
                     </p>
                     <p className="text-[#94A3B8] text-sm mt-2">Overall Readiness Score</p>
                   </div>
-                  <div className="space-y-4 max-w-7xl mx-auto">
+                  <div className="space-y-4 max-w-6xl mx-auto">
                     <AnimatedBar label="Emotional Readiness" value={Math.min(99, result.communication + 5)} color="#D4AF37" />
                     <AnimatedBar label="Commitment Readiness" value={Math.min(99, result.trust + 3)} color="#8B5CF6" />
                     <AnimatedBar label="Conflict Resolution" value={Math.min(99, result.communication - 2)} color="#10B981" />
@@ -731,7 +731,7 @@ export default function MarriageCompatibilityTestPage() {
 
             {/* STRENGTHS & GROWTH */}
             <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
                   {/* STRENGTHS */}
                   <GlassCard className="p-6 sm:p-8" glowColor="from-[#10B981]/10 via-transparent to-transparent">
@@ -780,7 +780,7 @@ export default function MarriageCompatibilityTestPage() {
 
             {/* EXPERT INSIGHTS */}
             <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <GlassCard className="p-6 sm:p-10" glowColor="from-[#8B5CF6]/10 via-transparent to-transparent">
                   <div className="text-center mb-6">
                     <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/20 text-[#8B5CF6] text-xs font-black uppercase tracking-[0.18em]">
@@ -806,7 +806,7 @@ export default function MarriageCompatibilityTestPage() {
 
             {/* SHARE & ACTIONS */}
             <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-              <div className="max-w-7xl mx-auto">
+              <div className="max-w-6xl mx-auto">
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
                   <button onClick={shareResult} className="inline-flex items-center justify-center gap-3 px-10 h-[56px] rounded-full bg-gradient-to-r from-[#D4AF37] to-[#8B5CF6] text-white font-black tracking-[0.08em] uppercase hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(212,175,55,0.2)]">
                     <Share2 className="w-4 h-4" />
@@ -854,7 +854,7 @@ export default function MarriageCompatibilityTestPage() {
 
         {/* ========== SECTION 10: EXPERT INSIGHTS (SEO) ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-14" glowColor="from-[#D4AF37]/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-6 text-center">
                 What Makes a Successful Marriage?
@@ -894,12 +894,12 @@ export default function MarriageCompatibilityTestPage() {
 
         {/* ========== SECTION 11: COMPATIBILITY PILLARS (BENTO GRID) ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-12">
               <h2 className="text-[24px] sm:text-[36px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4">
                 Compatibility Pillars
               </h2>
-              <p className="text-[#94A3B8] text-sm sm:text-base max-w-7xl mx-auto">
+              <p className="text-[#94A3B8] text-sm sm:text-base max-w-6xl mx-auto">
                 The six essential pillars that form the foundation of a successful marriage
               </p>
             </div>
@@ -929,7 +929,7 @@ export default function MarriageCompatibilityTestPage() {
 
         {/* ========== SECTION 13: FAQ ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-14" glowColor="from-[#D4AF37]/8 via-[#8B5CF6]/5 to-[#10B981]/5">
               <div className="text-center mb-8 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[36px] leading-tight tracking-[-1px] font-black mb-4">
@@ -967,7 +967,7 @@ export default function MarriageCompatibilityTestPage() {
 
         {/* ========== SECTION 14: RELATED TOOLS ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-14 text-center" glowColor="from-[#D4AF37]/10 via-[#8B5CF6]/5 to-[#10B981]/5">
               <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#8B5CF6] flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(212,175,55,0.3)]">
                 <Sparkles className="w-7 h-7 sm:w-9 sm:h-9 text-white" />
@@ -978,7 +978,7 @@ export default function MarriageCompatibilityTestPage() {
                   Love Tools
                 </span>
               </h2>
-              <p className="text-[#94A3B8] text-sm sm:text-base max-w-7xl mx-auto mb-8">
+              <p className="text-[#94A3B8] text-sm sm:text-base max-w-6xl mx-auto mb-8">
                 Discover more relationship tools to explore your connection, check compatibility, and celebrate your unique love story.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
@@ -1006,7 +1006,7 @@ export default function MarriageCompatibilityTestPage() {
 
         {/* ========== SECTION 15: CTA ========== */}
         <section className="relative px-4 sm:px-6 lg:px-10 py-8 sm:py-16">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             <GlassCard className="p-8 sm:p-14" glowColor="from-[#D4AF37]/15 via-[#8B5CF6]/10 to-[#10B981]/5">
               <Crown className="w-12 h-12 sm:w-16 sm:h-16 text-[#D4AF37] mx-auto mb-4" />
               <h2 className="text-[24px] sm:text-[36px] leading-tight tracking-[-1px] font-black mb-4">
@@ -1016,7 +1016,7 @@ export default function MarriageCompatibilityTestPage() {
                 </span>
                 ?
               </h2>
-              <p className="text-[#94A3B8] text-sm sm:text-base max-w-7xl mx-auto mb-8">
+              <p className="text-[#94A3B8] text-sm sm:text-base max-w-6xl mx-auto mb-8">
                 Understanding your compatibility is the first step toward building the marriage you've always dreamed of. Take the assessment, discover your strengths, and start meaningful conversations with your partner today.
               </p>
               <button

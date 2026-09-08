@@ -3,7 +3,7 @@ import { SmartImage } from '@/components/ui/SmartImage';
 export function EditorialIntro() {
   return (
     <section className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="grid gap-10 lg:grid-cols-[1.2fr,0.8fr] lg:items-center">
           <div>
             <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">The LoveVerse Philosophy</span>

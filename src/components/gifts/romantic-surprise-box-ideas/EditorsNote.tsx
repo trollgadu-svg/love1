@@ -19,7 +19,7 @@ import {
 export const WhatIsSection = memo(function WhatIsSection() {
   return (
     <section id="what-is-a-surprise-box" className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>What Is A Romantic Surprise Box?</h2>
           <p>
@@ -88,7 +88,7 @@ export const WhatIsSection = memo(function WhatIsSection() {
 export const WhyPersonalSection = memo(function WhyPersonalSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Why Surprise Boxes Feel More Personal</h2>
           <p>
@@ -132,7 +132,7 @@ export const WhyPersonalSection = memo(function WhyPersonalSection() {
 export const MemoryBoxesSection = memo(function MemoryBoxesSection() {
   return (
     <section id="memory-boxes" className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-10 text-center">
           <p className="text-sm uppercase tracking-[0.32em] text-amber-700">Memory Boxes</p>
           <h2 className="mt-4 text-4xl font-semibold text-gray-900">The Heart of LoveVerse</h2>
@@ -191,7 +191,7 @@ export const MemoryBoxesSection = memo(function MemoryBoxesSection() {
 export const LongDistanceSection = memo(function LongDistanceSection() {
   return (
     <section id="long-distance" className="py-16 px-4 sm:px-6 lg:px-8 bg-[#faf8f7]">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Long Distance Surprise Boxes</h2>
           <p>
@@ -226,7 +226,7 @@ export const LongDistanceSection = memo(function LongDistanceSection() {
 export const AnniversarySection = memo(function AnniversarySection() {
   return (
     <section id="anniversary" className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Anniversary Surprise Boxes</h2>
           <p>
@@ -256,7 +256,7 @@ export const AnniversarySection = memo(function AnniversarySection() {
 export const BirthdaySection = memo(function BirthdaySection() {
   return (
     <section id="birthday" className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Birthday Surprise Boxes</h2>
           <p>
@@ -279,7 +279,7 @@ export const BirthdaySection = memo(function BirthdaySection() {
 export const ValentineSection = memo(function ValentineSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8" id="valentines">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Valentine's Surprise Boxes</h2>
           <p>
@@ -303,7 +303,7 @@ export const ValentineSection = memo(function ValentineSection() {
 export const ByOccasionSection = memo(function ByOccasionSection() {
   return (
     <section className="py-16 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Surprise Boxes By Occasion</h2>
           <p>
@@ -344,7 +344,7 @@ export const ByOccasionSection = memo(function ByOccasionSection() {
 export const DIYSection = memo(function DIYSection() {
   return (
     <section id="diy" className="py-16 px-4 sm:px-6 lg:px-8 bg-amber-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>DIY Surprise Boxes</h2>
           <p>
@@ -398,7 +398,7 @@ export const DIYSection = memo(function DIYSection() {
 export const LuxurySection = memo(function LuxurySection() {
   return (
     <section id="luxury" className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Luxury Surprise Boxes</h2>
           <p>
@@ -440,7 +440,7 @@ export const LuxurySection = memo(function LuxurySection() {
 export const PersonalizedSection = memo(function PersonalizedSection() {
   return (
     <section id="personalized" className="py-16 px-4 sm:px-6 lg:px-8 bg-slate-50">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="prose prose-amber prose-lg max-w-none">
           <h2>Personalized Surprise Boxes</h2>
           <p>

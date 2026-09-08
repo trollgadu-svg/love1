@@ -66,7 +66,7 @@ export default function FeaturedCelebrationsSection() {
             </h2>
 
             {/* Editorial Subtitle */}
-            <p className="mt-4 sm:mt-6 max-w-7xl mx-auto text-[14px] sm:text-[17px] lg:text-[20px] leading-relaxed text-[#5B5565] font-medium">
+            <p className="mt-4 sm:mt-6 max-w-6xl mx-auto text-[14px] sm:text-[17px] lg:text-[20px] leading-relaxed text-[#5B5565] font-medium">
               Celebrate love in the spotlight. Discover premium secrete messages,proposal announcements, anniversary tributes,
               birthday surprises and romantic dedications featured across LoveVerse.
             </p>

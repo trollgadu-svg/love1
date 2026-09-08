@@ -42,7 +42,7 @@ export default function WantToSurpriseSection() {
         </div>
 
         {/* Heading */}
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
 
           <h2 className={`${playfair.className} leading-[0.95] tracking-[-0.03em]`}>
 

@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Long Distance Love Letters for Couples | LoveVerse",
+  title:"15+ Best Long Distance Love Letters for Couples | LoveVerse",
 
   description:
-    "Discover 100+ long distance love letters, heartfelt LDR letter examples, emotional messages, and ready-to-copy templates to stay connected with your girlfriend, boyfriend, wife, or husband across the miles.",
+    "Discover 15 long distance love letters, heartfelt LDR letter examples, emotional messages, and ready-to-copy templates to stay connected with your girlfriend, boyfriend, wife, or husband across the miles.",
 
   keywords: [
     "long distance love letters",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Long Distance Love Letters – Emotional Messages for Couples (2026) | LoveVerse",
+      "15+ Long Distance Love Letters – Emotional Messages for Couples (2026) | LoveVerse",
 
     description:
       "Read heartfelt long distance love letters, emotional LDR messages, and meaningful letter templates to keep your relationship strong across the miles.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
+    title: "15+ Best Long Distance Love Letters for Couples (2026) | LoveVerse",
 
     description:
       "Discover heartfelt long distance love letters, emotional LDR messages, and romantic templates to stay connected with the one you love.",

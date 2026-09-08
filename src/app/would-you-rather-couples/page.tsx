@@ -1,4 +1,5 @@
 import { Metadata } from "next"
+import Link from "next/link";
 import { getSEOTitle } from '@/lib/seo-utils';
 import { createSEOMetadata } from "@/lib/seo-utils";
 import WYRGameClient from "@/components/would-you-rather/WYRGameClient";
@@ -286,7 +287,7 @@ export default function WouldYouRatherPage() {
               <div className="mt-4 flex flex-wrap items-center gap-3 text-xs text-white/40">
                 <span className="inline-flex items-center gap-1">
                   <span className="w-1 h-1 rounded-full bg-emerald-400" />
-                  Expert Reviewed
+                  editorially reviewed
                 </span>
                 <span className="text-white/20">•</span>
                 <span>Last updated: {lastUpdated}</span>
@@ -593,7 +594,7 @@ export default function WouldYouRatherPage() {
                 </p>
                 <div className="mt-4 flex flex-wrap gap-2 text-xs">
                   <span className="px-2 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                    ✓ Expert Reviewed
+                    ✓ editorially reviewed
                   </span>
                   <span className="px-2 py-1 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20">
                     ✓ Research-Backed
@@ -633,7 +634,12 @@ export default function WouldYouRatherPage() {
               experiencing serious relationship difficulties, please consult a licensed relationship therapist or counselor.
             </p>
             <p className="mt-2">
-              LoveVerse uses affiliate links for some products. We may earn a commission at no extra cost to you.
+              LoveVerse may include affiliate links for some products. We may earn a commission at
+              no extra cost to you.{" "}
+              <Link href="/affiliate-disclosure" className="underline text-white/50 hover:text-pink-300">
+                Read our Affiliate Disclosure
+              </Link>
+              .
               All games and tools on this page are completely free to use with no sign-up required.
             </p>
           </div>

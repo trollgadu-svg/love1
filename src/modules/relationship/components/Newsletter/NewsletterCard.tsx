@@ -5,7 +5,7 @@ interface NewsletterCardProps {
 
 export function NewsletterCard({
   title = "Get Relationship Tips in Your Inbox",
-  description = "Weekly expert advice to strengthen your relationship.",
+  description = "Weekly Practical advice to strengthen your relationship.",
 }: NewsletterCardProps) {
   return (
     <div className="rounded-xl border border-purple-500/30 bg-purple-500/5 p-6 sm:p-8 mb-8">

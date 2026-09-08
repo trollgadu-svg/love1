@@ -53,7 +53,7 @@ export default function Trust() {
         <div className="absolute top-0 left-1/2 h-[300px] w-[600px] -translate-x-1/2 rounded-full bg-[#E91E63]/10 blur-[120px]" />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-7xl">
+      <div className="relative z-10 mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -62,7 +62,7 @@ export default function Trust() {
           className="mx-auto max-w-3xl text-center"
         >
           <p className="editorial-subheading mb-4 text-pink-400">
-            Trusted by Thousands
+            Trusted by Couples
           </p>
           <h2 className="font-playfair text-3xl font-bold text-white sm:text-5xl">
             You're in Good Hands

@@ -759,7 +759,7 @@ export default function LoveLanguageQuizPage() {
 
         {/* ---------- HERO SECTION ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             {/* BADGE */}
             <div className="mb-4 sm:mb-8">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-[10px] sm:text-sm font-black tracking-[0.15em] sm:tracking-[0.2em] uppercase">
@@ -776,7 +776,7 @@ export default function LoveLanguageQuizPage() {
                   Love Language
                 </span>
               </h1>
-              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
+              <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
                 Understand how you give and receive love.
                 Discover your dominant love language and
                 build stronger, healthier relationships.
@@ -823,7 +823,7 @@ export default function LoveLanguageQuizPage() {
 
         {/* ---------- QUIZ SECTION ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 /* ---------- RESULTS ---------- */
@@ -1012,7 +1012,7 @@ export default function LoveLanguageQuizPage() {
                         Love Language
                       </span>
                     </h2>
-                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">
+                    <p className="text-white/50 text-[13px] sm:text-base leading-relaxed max-w-6xl mx-auto px-2 sm:px-0">
                       Answer 20 simple questions to discover your primary love language.
                       Are you Words of Affirmation, Acts of Service, Receiving Gifts,
                       Quality Time, or Physical Touch?
@@ -1118,7 +1118,7 @@ export default function LoveLanguageQuizPage() {
 
         {/* ---------- COUPLE MATCHING MODE ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-10" glowColor="from-fuchsia-500/10 via-pink-500/5 to-amber-500/5">
               <div className="text-center mb-6 sm:mb-8">
                 <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-gradient-to-r from-fuchsia-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
@@ -1134,7 +1134,7 @@ export default function LoveLanguageQuizPage() {
                     Love Languages
                   </span>
                 </h2>
-                <p className="text-white/50 text-[12px] sm:text-sm max-w-7xl mx-auto px-2 sm:px-0">
+                <p className="text-white/50 text-[12px] sm:text-sm max-w-6xl mx-auto px-2 sm:px-0">
                   See how your love languages work together. Enter your results and discover your couple compatibility.
                 </p>
               </div>
@@ -1265,7 +1265,7 @@ export default function LoveLanguageQuizPage() {
           { title: "Common Love Language Mistakes", content: ["Even with the best intentions, many couples make common mistakes when it comes to love languages. Understanding these pitfalls can help you avoid them.", "<strong>Giving Gifts to Someone Who Only Values Quality Time.</strong> What they really want is your presence and attention.", "<strong>Offering Help to Someone Who Needs Verbal Affirmation.</strong> A simple 'I love you' can mean more than any action.", "<strong>Assuming Your Partner's Love Language Is the Same as Yours.</strong> The solution is to learn your partner's language—not assume they speak yours.", "<strong>Neglecting Your Partner's Language Because It Doesn't Come Naturally.</strong> The effort itself is an expression of love.", "<strong>Using Love Languages as a Scorecard.</strong> Love languages are not a transactional system. The goal is genuine connection, not meeting a quota."] },
         ].map((section, si) => (
           <section key={si} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
                 <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                   {section.title}
@@ -1284,7 +1284,7 @@ export default function LoveLanguageQuizPage() {
 
         {/* ---------- SEO: Five Love Languages Explained ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
                 The Five Love Languages Explained
@@ -1310,7 +1310,7 @@ export default function LoveLanguageQuizPage() {
 
         {/* ---------- FAQ ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-pink-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1366,7 +1366,7 @@ export default function LoveLanguageQuizPage() {
 
         {/* ---------- RELATED TOOLS ---------- */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
@@ -1382,7 +1382,7 @@ export default function LoveLanguageQuizPage() {
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Discover more romantic tools to explore your relationships, check compatibility, and celebrate your unique love story.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">

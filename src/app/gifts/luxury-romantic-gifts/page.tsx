@@ -889,7 +889,7 @@ export default function LuxuryRomanticGiftsPage() {
     <main className="min-h-screen bg-[#F8F5EF]">
       {/* Breadcrumb */}
       <section className="px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto py-4 text-sm text-[#6B6B6B]">
+        <div className="max-w-6xl mx-auto py-4 text-sm text-[#6B6B6B]">
           <nav aria-label="Breadcrumb" className="inline-flex items-center gap-2">
             <Link href="/" className="hover:text-[#C9A96E]">
               Home
@@ -992,7 +992,7 @@ export default function LuxuryRomanticGiftsPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/10" />
         <div className="absolute bottom-0 left-0 right-0 p-8 sm:p-12 lg:p-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-4 font-medium">
               Editor's Collection 2026
             </p>
@@ -1029,7 +1029,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 2. Quick Answer Section */}
       <section id="quick-answer" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="mb-8 text-center">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">
               Quick Answer
@@ -1064,7 +1064,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 3. Comparison Tables — Best By Budget */}
       <section id="comparison" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="mb-8 text-center">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">
               Comparison
@@ -1166,7 +1166,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 4. Editor's Choice */}
       <section id="editors-choice" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="mb-8 text-center">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">
               Editor's Choice
@@ -1212,7 +1212,7 @@ export default function LuxuryRomanticGiftsPage() {
         id="loveverse-scores"
         className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white"
       >
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="mb-8 text-center">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">
               LoveVerse Framework
@@ -1813,7 +1813,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 19. Internal Linking — Content Network */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">
             Explore More
           </p>
@@ -1839,7 +1839,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 20. Gift Categories */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#F8F5EF]">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">
             Find Your Gift
           </p>
@@ -1894,7 +1894,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 22. Explore Collections */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="mb-8 text-center">
             <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-3 font-medium">
               Collections
@@ -1927,7 +1927,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 23. Author Section — EEAT */}
       <section className="py-10 px-4 sm:px-6 lg:px-8 bg-white border-t border-[#E5D9C5]">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <div className="w-14 h-14 rounded-full bg-[#111111] flex items-center justify-center mx-auto mb-3">
             <svg
               className="w-7 h-7 text-[#C9A96E]"
@@ -1957,7 +1957,7 @@ export default function LuxuryRomanticGiftsPage() {
 
       {/* 24. Dark CTA */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#111111] text-white">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <p className="text-[#C9A96E] uppercase tracking-[0.3em] text-sm mb-4 font-medium">
             LoveVerse
           </p>

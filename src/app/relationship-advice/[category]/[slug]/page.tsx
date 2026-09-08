@@ -111,6 +111,16 @@ export default async function ArticlePage({ params }: Props) {
 
       <ArticleContent content={article.content} references={article.references} />
 
+      <div className="mt-8 rounded-[1.15rem] border border-white/10 bg-white/[0.03] p-5 sm:p-6">
+        <p className="text-xs leading-relaxed text-slate-400">
+          <strong className="text-slate-200">Informational purpose only:</strong> LoveVerse relationship
+          advice is written for general informational and educational purposes. It is not professional
+          counseling, therapy, or medical advice, and the guidance here does not replace care from a
+          qualified professional. If you are experiencing abuse, feel unsafe, or are in crisis, please reach
+          out to a trusted person or a local support service.
+        </p>
+      </div>
+
       {article.tags?.length > 0 && (
         <div className="mt-10">
           <Tags tags={article.tags} />
@@ -231,7 +241,7 @@ export default async function ArticlePage({ params }: Props) {
       <div className="mb-8 mt-8">
         <RelationshipCTA
           title="Deepen Your Relationship Knowledge"
-          description="Explore more expert-backed guides to build stronger, healthier connections."
+          description="Explore more editorially reviewed guides to build stronger, healthier connections."
           buttonText="Browse All Guides"
           buttonHref="/relationship-advice"
         />

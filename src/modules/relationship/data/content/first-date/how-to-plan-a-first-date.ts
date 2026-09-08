@@ -19,9 +19,9 @@ const article: Article = {
   slug: "how-to-plan-a-first-date",
   title: "How to Plan a First Date: The Complete Guide to a Great First Impression",
   subtitle:
-    "From choosing the right venue to reading the moment — expert advice on planning a first date that builds genuine connection. Includes safety tips, budget guidance, venue selection, conversation strategies, and the decision framework for a second date.",
+    "From choosing the right venue to reading the moment — Practical advice on planning a first date that builds genuine connection. Includes safety tips, budget guidance, venue selection, conversation strategies, and the decision framework for a second date.",
   excerpt:
-    "Plan a first date that builds real connection. Expert advice on venue selection, conversation, safety, timing, budget, and knowing when to plan a second date. Includes a complete checklist and decision tree.",
+    "Plan a first date that builds real connection. Practical advice on venue selection, conversation, safety, timing, budget, and knowing when to plan a second date. Includes a complete checklist and decision tree.",
   category: category("dating-tips"),
   author: getAuthor("elena-rodriguez"),
   publishedAt: "2026-03-15",
@@ -201,24 +201,24 @@ const article: Article = {
         title: "Plan less, be more present",
         content:
           "Over-planning kills spontaneity. Have a general direction — coffee, then a walk if it goes well — but leave room for the moment to unfold. The best date memories often come from unexpected moments, not a perfectly executed script. Trust yourself to handle whatever comes up.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-dates-are-discovery",
         title: "First dates are for discovery, not commitment",
         content:
           "Your only goal is to find out if you enjoy each other's company. You are not deciding on marriage, exclusivity, or even a second date tonight. You are seeing if there is enough interest for another conversation. Lower the stakes, and you will actually perform better.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-curiosity-over-validation",
         title: "Be curious, not validation-seeking",
         content:
           "There is a difference between wanting to know someone and wanting them to like you. Focus on the first. Genuine curiosity about another person is magnetic, while desperate need for validation is off-putting. Ask questions because you actually want to know the answers.",
-        authorName: "Elena Rodriguez",
-        authorCredentials: "Relationship Coach · Communication Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -342,7 +342,7 @@ const article: Article = {
   seo: {
     title: "How to Plan a First Date: Complete Guide to a Great First Impression (2026)",
     description:
-      "Plan a first date that builds real connection. Expert advice on venue selection, conversation, safety tips, budget, timing, and a decision tree for the second date.",
+      "Plan a first date that builds real connection. Practical advice on venue selection, conversation, safety tips, budget, timing, and a decision tree for the second date.",
     canonical: "https://www.myloveverse.com/relationship-advice/dating-tips/how-to-plan-a-first-date",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to plan a first date complete guide",

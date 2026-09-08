@@ -338,48 +338,48 @@ const article: Article = {
         title: "Watch actions more than words",
         content:
           "Men are often trained to communicate through action. If he shows up consistently, remembers your life, and makes space for you, those are stronger signals than anything he says in a moment of confidence. Trust what he does, not just what he says.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-match-effort",
         title: "Match his effort — do not outpace it",
         content:
           "If he sends long texts, reply with equal depth. If he makes plans, show up warmly. Mismatched effort creates confusion and imbalance. Calm, matched energy builds trust and allows connection to develop naturally.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-clarity-is-kind",
         title: "Clarity is always kinder than guessing",
         content:
           "If you have been observing consistent signals for several weeks and are still unsure, a simple, honest conversation is the kindest path for both of you. 'I enjoy our time together and I am wondering how you are feeling about us' opens the door for honest conversation. Rejection is uncomfortable; uncertainty is exhausting.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-trust-patterns",
         title: "Trust patterns over moments",
         content:
           "One romantic gesture does not mean he is interested. But a pattern of consistent attention, effort, and inclusion over several weeks is reliable evidence. Do not get caught up in analysing single interactions. Look at the overall trajectory of his behaviour.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-nervousness-vs-disinterest",
         title: "Nervousness is not the opposite of interest — it is often proof of it",
         content:
           "When a man stumbles over his words or fidgets around you, do not confuse his nerves for disinterest. Nervousness signals that you affect him. The key is to distinguish anxious energy from avoidant behaviour. Anxiety wants connection but fears it; disinterest simply does not care.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-attraction-vs-readiness",
         title: "Do not confuse attraction with readiness",
         content:
           "He can genuinely like you and still be unable to offer a relationship. His past may be unresolved, his life circumstances may be overwhelming, or he may simply not be ready. Recognise the difference: his feelings for you may be real, but timing matters. Protect your heart by looking for both attraction and availability.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

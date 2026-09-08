@@ -100,7 +100,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
     description:
-      "Complete guide to love letters — history, psychology, how-to guides, templates & 400+ examples. Expert-reviewed.",
+      "Complete guide to love letters — history, psychology, how-to guides, templates & 400+ examples. Editorially reviewed.",
     images: ["https://www.myloveverse.com/og/love-letters.jpg"],
   },
 };
@@ -288,7 +288,7 @@ During the World Wars, love letters took on new significance as soldiers wrote t
   {
     id: "psychology",
     heading: "The Psychology Behind Love Letters: Why They Work",
-    content: `Love letters are scientifically proven tools for deepening emotional intimacy. Written expressions of love activate the brain's reward centers, releasing dopamine and oxytocin — the same chemicals associated with bonding and attachment.
+    content: `Love letters are a powerful, time-honored way to deepen emotional intimacy. Written expressions of love activate the brain's reward centers, releasing dopamine and oxytocin — the same chemicals associated with bonding and attachment.
 
 When you write a love letter, you engage in "elaborated emotional processing." The act of writing forces you to organize your thoughts, reflect on your feelings, and articulate them clearly, deepening your understanding of your emotions and strengthening your connection to your partner.
 
@@ -1893,7 +1893,7 @@ export default function LoveLettersHub() {
             </div>
             <div>
               <h3 className="text-xl font-bold text-[#111827] font-playfair">Reviewed By Relationship Experts</h3>
-              <p className="text-xs text-gray-400">Expert-reviewed for emotional authenticity & relationship science</p>
+              <p className="text-xs text-gray-400">editorially reviewed for emotional authenticity & relationship science</p>
             </div>
           </div>
 
@@ -1921,7 +1921,7 @@ export default function LoveLettersHub() {
           <div className="flex flex-wrap items-center gap-6 mt-6 pt-6 border-t border-[#D4AF37]/10">
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-[#8B1538]" />
-              <span className="text-xs font-medium text-gray-700">Relationship Expert Reviewed</span>
+              <span className="text-xs font-medium text-gray-700">editorially reviewed</span>
             </div>
             <div className="flex items-center gap-2">
               <Award className="w-4 h-4 text-[#8B1538]" />
@@ -2090,7 +2090,7 @@ export default function LoveLettersHub() {
       </section>
 
       {/* More Love Letter Collections - Internal Links */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h2 className="text-2xl sm:text-3xl font-bold text-[#1A1A2E] font-playfair mb-6">More Love Letter Collections</h2>
         <div className="flex flex-wrap gap-3">
           <Link href="/love-letters/first-love-letter" className="px-4 py-2 rounded-full bg-[#FAFAF8] border border-[#EFE7DB] text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all">First Love Letters</Link>

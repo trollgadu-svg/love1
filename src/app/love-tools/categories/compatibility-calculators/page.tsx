@@ -95,7 +95,7 @@ export default function CompatibilityCalculatorsPage() {
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-amber-500/5 rounded-full blur-[100px]" aria-hidden="true" />
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-orange-500/5 rounded-full blur-[120px]" aria-hidden="true" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-5 text-center">
+        <div className="relative z-10 max-w-6xl mx-auto px-5 text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-white/5 px-4 py-2 backdrop-blur-xl mb-6 md:mb-8">
             <Sparkles className="w-3 h-3 text-amber-400 md:w-4 md:h-4" aria-hidden="true" />
             <span className="text-[10px] uppercase tracking-[0.4em] text-amber-300/80 md:text-xs font-medium">
@@ -113,7 +113,7 @@ export default function CompatibilityCalculatorsPage() {
             </span>
           </h1>
 
-          <p className="max-w-7xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
+          <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
             Playful calculators to measure your romantic connection and discover cosmic compatibility. Try our Zodiac Compatibility Calculator and Soulmate Calculator today.
           </p>
 
@@ -147,7 +147,7 @@ export default function CompatibilityCalculatorsPage() {
       </section>
 
       {/* ─────── TOOLS SECTION ─────── */}
-      <section id="collection" className="max-w-7xl mx-auto px-5 pb-8 md:pb-20">
+      <section id="collection" className="max-w-6xl mx-auto px-5 pb-8 md:pb-20">
         <div className="text-center mb-8 md:mb-16">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Curated Tools</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight mb-3 md:mb-4">
@@ -209,7 +209,7 @@ export default function CompatibilityCalculatorsPage() {
       </section>
 
       {/* ─────── WHY CALCULATORS MATTER ─────── */}
-      <section id="why" className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section id="why" className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="text-center mb-6 md:mb-10">
           <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Deep Dive</p>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -288,7 +288,7 @@ export default function CompatibilityCalculatorsPage() {
       </section>
 
       {/* ─────── SEO CONTENT ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-5 md:p-10 lg:p-16">
           <h2 className="text-xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4 md:mb-8">
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">The Complete Guide to Compatibility Calculators for Couples</span>
@@ -302,11 +302,11 @@ export default function CompatibilityCalculatorsPage() {
       </section>
 
       {/* ─────── CTA ─────── */}
-      <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="relative overflow-hidden rounded-3xl md:rounded-[48px] bg-gradient-to-br from-amber-900/40 via-orange-900/30 to-amber-900/40 border border-amber-500/10 p-8 md:p-16 lg:p-20 text-center">
           <div className="absolute -top-20 -right-20 w-60 h-60 md:w-80 md:h-80 bg-amber-500/5 blur-[120px] rounded-full" aria-hidden="true" />
           <div className="absolute -bottom-20 -left-20 w-60 h-60 md:w-80 md:h-80 bg-orange-500/5 blur-[120px] rounded-full" aria-hidden="true" />
-          <div className="relative z-10 max-w-7xl mx-auto">
+          <div className="relative z-10 max-w-6xl mx-auto">
             <div className="mb-4 md:mb-8 flex justify-center">
               <div className="w-14 h-14 md:w-20 md:h-20 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
                 <Moon className="w-6 h-6 md:w-10 md:h-10 text-amber-400" strokeWidth={1.5} aria-hidden="true" />
@@ -315,7 +315,7 @@ export default function CompatibilityCalculatorsPage() {
             <h2 className="text-2xl md:text-5xl lg:text-6xl font-black tracking-tight text-white mb-3 md:mb-6">
               Discover Your Cosmic Connection
             </h2>
-            <p className="text-white/50 text-xs md:text-sm leading-relaxed font-medium mb-6 md:mb-10 max-w-7xl mx-auto px-2 md:px-0">
+            <p className="text-white/50 text-xs md:text-sm leading-relaxed font-medium mb-6 md:mb-10 max-w-6xl mx-auto px-2 md:px-0">
               Calculate your zodiac compatibility or soulmate score today. Fun, free, and designed for couples who love a little cosmic magic.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 md:gap-5">
@@ -337,7 +337,7 @@ export default function CompatibilityCalculatorsPage() {
       </section>
 
       {/* ─────── INTERNAL LINKS ─────── */}
-      <section className="border-t border-white/5 max-w-7xl mx-auto px-5 py-8 md:py-16">
+      <section className="border-t border-white/5 max-w-6xl mx-auto px-5 py-8 md:py-16">
         <div className="text-center mb-6 md:mb-10">
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Explore More LoveVerse</span>

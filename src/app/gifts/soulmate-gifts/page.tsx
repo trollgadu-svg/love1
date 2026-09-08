@@ -344,7 +344,7 @@ export default function SoulmateGiftsPage() {
         <div aria-hidden className="absolute top-10 right-10 w-96 h-96 rounded-full bg-rose-100/40 blur-3xl" />
         <div aria-hidden className="absolute bottom-10 left-10 w-[500px] h-[500px] rounded-full bg-pink-100/20 blur-3xl" />
 
-        <div className="relative mx-auto max-w-7xl w-full px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+        <div className="relative mx-auto max-w-6xl w-full px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
           <div className="grid gap-16 lg:grid-cols-[1.3fr_0.7fr] lg:items-center">
 
             {/* Hero Content */}
@@ -436,7 +436,7 @@ export default function SoulmateGiftsPage() {
           SECTION 2: STICKY NAV — Anchor Bar
          ══════════════════════════════════════════════════ */}
       <nav className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md" aria-label="Section navigation">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-8 overflow-x-auto py-4 scrollbar-none" role="tablist">
             <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 shrink-0">Jump to</span>
             {[
@@ -463,7 +463,7 @@ export default function SoulmateGiftsPage() {
          ══════════════════════════════════════════════════ */}
       <section id="formula" className="relative overflow-hidden bg-slate-950 py-24 lg:py-32">
         <div aria-hidden className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(190,24,93,0.12),transparent_50%),radial-gradient(circle_at_80%_70%,rgba(124,58,237,0.08),transparent_50%)]" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="inline-flex items-center gap-2 rounded-full bg-rose-900/40 border border-rose-800/30 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-rose-300">
               <Zap className="h-3.5 w-3.5" /> Exclusive
@@ -521,7 +521,7 @@ export default function SoulmateGiftsPage() {
           SECTION 4: SOULMATE GIFT BLUEPRINTS — Editorial Magazine
          ══════════════════════════════════════════════════ */}
       <section id="blueprints" className="bg-white py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Deep Dive</span>
             <h2 className="mt-3 text-4xl font-bold text-slate-950 sm:text-5xl">Soulmate Gift Blueprints</h2>
@@ -659,7 +659,7 @@ export default function SoulmateGiftsPage() {
           SECTION 5: GIFT DNA COMPARISON — Matrix
          ══════════════════════════════════════════════════ */}
       <section id="gift-dna" className="bg-slate-50 py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] items-start">
             <div>
               <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Gift DNA</span>
@@ -718,7 +718,7 @@ export default function SoulmateGiftsPage() {
           SECTION 6: MEMORY JOURNEY TIMELINE — Horizontal Scroll
          ══════════════════════════════════════════════════ */}
       <section id="timeline" className="bg-white py-24 lg:py-32 overflow-hidden">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between mb-12">
             <div>
               <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Your Journey</span>
@@ -769,7 +769,7 @@ export default function SoulmateGiftsPage() {
           SECTION 7: DECISION TREE — Interactive Selector
          ══════════════════════════════════════════════════ */}
       <section id="decision-tree" className="bg-slate-50 py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Decision Engine</span>
             <h2 className="mt-3 text-4xl font-bold text-slate-950 sm:text-5xl">Soulmate Gift Decision Tree</h2>
@@ -808,7 +808,7 @@ export default function SoulmateGiftsPage() {
           SECTION 8: GIFT PSYCHOLOGY — Scrollytelling
          ══════════════════════════════════════════════════ */}
       <section id="psychology" className="bg-white py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">The Science</span>
             <h2 className="mt-3 text-4xl font-bold text-slate-950 sm:text-5xl">Gift Psychology &ndash; Why Soulmate Gifts Work</h2>
@@ -838,7 +838,7 @@ export default function SoulmateGiftsPage() {
           SECTION 9: SECRET QUESTIONS — Accordion Style
          ══════════════════════════════════════════════════ */}
       <section className="bg-slate-50 py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">You Asked</span>
             <h2 className="mt-3 text-4xl font-bold text-slate-950 sm:text-5xl">Questions You Did Not Know You Had</h2>
@@ -869,7 +869,7 @@ export default function SoulmateGiftsPage() {
           SECTION 10: JEWELRY / MEMORY / EXPERIENCE — Bento Gallery
          ══════════════════════════════════════════════════ */}
       <section className="bg-white py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-3">
             {/* Jewelry */}
             <div className="rounded-3xl bg-gradient-to-br from-rose-50 via-white to-pink-50 border border-rose-200 p-8 shadow-sm lg:col-span-2">
@@ -928,7 +928,7 @@ export default function SoulmateGiftsPage() {
           SECTION 11: BUDGET GUIDE — Tiered Cards
          ══════════════════════════════════════════════════ */}
       <section id="budget" className="bg-slate-50 py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Every Budget</span>
             <h2 className="mt-3 text-4xl font-bold text-slate-950 sm:text-5xl">Budget Guide</h2>
@@ -1008,7 +1008,7 @@ export default function SoulmateGiftsPage() {
           SECTION 12: REVEAL IDEAS — Magazine Grid
          ══════════════════════════════════════════════════ */}
       <section id="reveal" className="bg-white py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">The Presentation</span>
             <h2 className="mt-3 text-4xl font-bold text-slate-950 sm:text-5xl">Gift Reveal Ideas</h2>
@@ -1032,7 +1032,7 @@ export default function SoulmateGiftsPage() {
           SECTION 13: STORIES — Editorial Article Grid
          ══════════════════════════════════════════════════ */}
       <section className="bg-slate-50 py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Real Moments</span>
             <h2 className="mt-3 text-4xl font-bold text-slate-950 sm:text-5xl">Soulmate Stories</h2>
@@ -1068,7 +1068,7 @@ export default function SoulmateGiftsPage() {
           SECTION 14: EDITOR'S PICKS + STAGE/OCCASION — Collage
          ══════════════════════════════════════════════════ */}
       <section className="bg-white py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           {/* Editor Picks — 2+1 layout */}
           <div className="mb-20">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Curated</span>
@@ -1192,7 +1192,7 @@ export default function SoulmateGiftsPage() {
           SECTION 15: CHECKLIST + TIMELINE — Split
          ══════════════════════════════════════════════════ */}
       <section className="bg-slate-50 py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-[1fr_1fr] items-start">
             {/* Checklist */}
             <div>
@@ -1239,7 +1239,7 @@ export default function SoulmateGiftsPage() {
           SECTION 16: MISTAKES + QUOTE — Split Editorial
          ══════════════════════════════════════════════════ */}
       <section className="bg-white py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] items-center">
             <div className="rounded-3xl bg-gradient-to-br from-rose-50 via-white to-pink-50 border border-rose-200 p-10 shadow-sm">
               <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Avoid These</span>
@@ -1268,7 +1268,7 @@ export default function SoulmateGiftsPage() {
           SECTION 17: RELATED GUIDES + PEOPLE ALSO SEARCH
          ══════════════════════════════════════════════════ */}
       <section className="bg-slate-50 py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-[1fr_1fr]">
             <div>
               <h3 className="text-sm font-bold uppercase tracking-wider text-slate-400 mb-6">Related Guides</h3>
@@ -1301,7 +1301,7 @@ export default function SoulmateGiftsPage() {
           SECTION 18: FAQ — Grid
          ══════════════════════════════════════════════════ */}
       <section id="faq" className="bg-white py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
             <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Questions</span>
             <h2 className="mt-3 text-4xl font-bold text-slate-950 sm:text-5xl">Frequently Asked Questions</h2>
@@ -1322,7 +1322,7 @@ export default function SoulmateGiftsPage() {
           SECTION 19: AUTHOR + CTA
          ══════════════════════════════════════════════════ */}
       <section className="bg-slate-50 py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl bg-white border border-slate-200 p-10 shadow-sm">
             <div className="grid gap-8 lg:grid-cols-[1.3fr_0.7fr] lg:items-center">
               <div className="flex items-center gap-6">

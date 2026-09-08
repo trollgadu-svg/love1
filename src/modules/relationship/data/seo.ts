@@ -270,21 +270,22 @@ export function buildFaqSchema(faqs: FAQ[]): JsonLd {
   };
 }
 
-/** Person schema for an article author (E-E-A-T). */
-export function buildAuthorSchema(article: Article): JsonLd {
-  const { author } = article;
+/**
+ * Person schema for an article author (E-E-A-T).
+ *
+ * Attribution policy: articles are written and reviewed by the LoveVerse
+ * Editorial Team. We do not claim individual expert credentials we cannot
+ * verify, so this emits an honest Organization attribution instead of a
+ * fabricated Person profile.
+ */
+export function buildAuthorSchema(_article: Article): JsonLd {
   return {
     "@context": "https://schema.org",
-    "@type": "Person",
-    name: author.name,
-    jobTitle: author.title,
-    description: author.bio,
-    image: author.avatar,
-    knowsAbout: author.expertise,
-    url: author.socialLinks?.website ?? `${SITE_URL}/about`,
-    sameAs: author.socialLinks
-      ? Object.values(author.socialLinks).filter(Boolean)
-      : undefined,
+    "@type": "Organization",
+    name: "LoveVerse Editorial Team",
+    url: `${SITE_URL}/about`,
+    description:
+      "The LoveVerse Editorial Team researches, writes, and reviews relationship guidance that is informational and educational, not a substitute for professional counseling.",
   };
 }
 
@@ -312,11 +313,11 @@ export function buildArticleSchema(article: Article): JsonLd {
     datePublished: isoDate(article.publishedAt),
     dateModified: isoDate(article.updatedAt),
     author: {
-      "@type": "Person",
-      name: article.author.name,
-      jobTitle: article.author.title,
-      description: article.author.bio,
-      url: article.author.socialLinks?.website ?? `${SITE_URL}/about`,
+      "@type": "Organization",
+      name: "LoveVerse Editorial Team",
+      url: `${SITE_URL}/about`,
+      description:
+        "The LoveVerse Editorial Team researches, writes, and reviews relationship guidance that is informational and educational, not a substitute for professional counseling.",
     },
     publisher: ORGANIZATION,
     mainEntityOfPage: {

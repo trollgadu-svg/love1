@@ -286,32 +286,32 @@ const article: Article = {
         title: "Look for patterns, not moments",
         content:
           "One enthusiastic conversation does not mean she likes you. But a pattern of consistent warmth, inclusion, and attention over several weeks almost certainly does. Step back and look at the overall trajectory before drawing conclusions.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-respond-in-kind",
         title: "Match her energy without playing games",
         content:
           "Reciprocate the level of warmth she shows. If she sends long messages, reply with equal depth. If she makes plans, show up reliably. Mismatched effort is the fastest way to cool attraction.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-dont-overthink",
         title: "Clarity is kind — for both of you",
         content:
           "If you have been seeing signs for several weeks and are still unsure, seek clarity. A simple, respectful expression of interest is better than weeks of guessing. Rejection is uncomfortable; uncertainty is exhausting.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-trust-actions",
         title: "Trust what she does over what she says",
         content:
           "Words can be polite or friendly. Actions reveal true interest. Does she make time for you? Does she remember what you say? Does she initiate contact? Those are the signals that matter most.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

@@ -81,14 +81,14 @@ export default function BirthdayGiftsPage() {
           <SmartImage src={RECIPIENT_IMAGES.hero} alt="Luxury birthday gift arrangements on elegant table" fill className="object-cover" priority variant="hero" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/35 to-black/70" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 text-center">
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-20 text-center">
           {/* Trust Signals */}
           <div className="flex flex-wrap justify-center gap-3 sm:gap-6 mb-6">
             <span className="inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-rose-300 bg-black/30 backdrop-blur-sm px-3 py-1.5 rounded-full">
               <Star className="h-3 w-3 text-amber-400" /> LoveVerse Curated 2026
             </span>
             <span className="inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-rose-300 bg-black/30 backdrop-blur-sm px-3 py-1.5 rounded-full">
-              <Shield className="h-3 w-3 text-amber-400" /> 100% Expert Reviewed
+              <Shield className="h-3 w-3 text-amber-400" /> 100% Editorially Reviewed
             </span>
             <span className="inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-rose-300 bg-black/30 backdrop-blur-sm px-3 py-1.5 rounded-full">
               <Heart className="h-3 w-3 text-amber-400" /> 50+ Gift Ideas
@@ -142,11 +142,11 @@ export default function BirthdayGiftsPage() {
           FEATURED COLLECTIONS — Recipient-Based
       ============================================================ */}
       <section id="gift-guides" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Curated Collections</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gifts By Recipient</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">Choose the perfect birthday gift for the one you love. Every recommendation includes LoveVerse scoring for confidence.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Choose the perfect birthday gift for the one you love. Every recommendation includes LoveVerse scoring for confidence.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
             {recipients.map((cat, i) => (
@@ -185,11 +185,11 @@ export default function BirthdayGiftsPage() {
           BUDGET SECTION — With LoveVerse Scores
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]" aria-labelledby="budget-heading">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-500">By Budget</p>
             <h2 id="budget-heading" className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gifts For Every Budget</h2>
-            <p className="text-gray-600 max-w-7xl mx-auto mt-4">Find the perfect birthday gift within your budget, from thoughtful affordable options to premium luxury selections. LoveVerse Value Score™ helps you compare.</p>
+            <p className="text-gray-600 max-w-6xl mx-auto mt-4">Find the perfect birthday gift within your budget, from thoughtful affordable options to premium luxury selections. LoveVerse Value Score™ helps you compare.</p>
           </div>
 
           {/* Budget Tier Cards */}
@@ -218,7 +218,7 @@ export default function BirthdayGiftsPage() {
           </div>
 
           {/* Budget SEO Content — Expanded with EEAT depth */}
-          <div className="mt-16 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 prose prose-rose prose-lg">
+          <div className="mt-16 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 prose prose-rose prose-lg">
             <div>
               <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under ₹500</h3>
               <p className="text-gray-600 text-sm mt-2">
@@ -283,7 +283,7 @@ export default function BirthdayGiftsPage() {
           LOVEVERSE SCORING SYSTEM — Proprietary Framework
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#fffdf9] via-rose-50 to-amber-50">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Proprietary Technology</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">LoveVerse Gift Intelligence™</h2>
@@ -318,11 +318,11 @@ export default function BirthdayGiftsPage() {
           50+ GIFT IDEAS GRID
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Comprehensive Guide</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">50+ Best Birthday Gift Ideas</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">Every gift idea rated by LoveVerse Gift Intelligence™ — organized by category for easy browsing.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Every gift idea rated by LoveVerse Gift Intelligence™ — organized by category for easy browsing.</p>
           </div>
 
           {/* Category Filters as visual badges */}
@@ -355,7 +355,7 @@ export default function BirthdayGiftsPage() {
           EDITORIAL CONTENT — EEAT Depth
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="max-w-4xl mx-auto prose prose-rose prose-lg">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 text-center mb-6">LoveVerse Editorial</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 text-center mb-8">How To Choose The Perfect Birthday Gift</h2>
@@ -404,11 +404,11 @@ export default function BirthdayGiftsPage() {
           QUICK DECISION COMPARISON TABLE
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Decision Framework</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gift Decision Matrix</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">Not sure what to choose? Use this quick comparison table to make the right decision.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Not sure what to choose? Use this quick comparison table to make the right decision.</p>
           </div>
           <div className="overflow-x-auto rounded-3xl shadow-xl">
             <table className="w-full border-collapse bg-white" role="table">
@@ -452,11 +452,11 @@ export default function BirthdayGiftsPage() {
           OCCASION INTERLINKS — Expanded
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Gift Ideas By Occasion</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Explore More Gift Guides</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">From anniversaries to surprise boxes, find the perfect gift for every romantic occasion.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">From anniversaries to surprise boxes, find the perfect gift for every romantic occasion.</p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4">
             {OCCASION_LINKS.map((item, i) => (
@@ -490,7 +490,7 @@ export default function BirthdayGiftsPage() {
           KEY TAKEAWAYS — For AI Search Optimization
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="max-w-4xl mx-auto">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 text-center mb-6">Quick Summary</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 text-center mb-8">Key Takeaways: Birthday Gifts</h2>
@@ -521,13 +521,13 @@ export default function BirthdayGiftsPage() {
           FAQ — Expanded to 25 questions
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]" aria-labelledby="faq-heading">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Frequently Asked Questions</p>
             <h2 id="faq-heading" className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gift FAQs</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">Expert answers to all your birthday gift questions. LoveVerse has curated answers for every situation.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Expert answers to all your birthday gift questions. LoveVerse has curated answers for every situation.</p>
           </div>
-          <div className="mx-auto max-w-7xl space-y-4">
+          <div className="mx-auto max-w-6xl space-y-4">
             {FAQS.map((faq, i) => (
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
@@ -551,10 +551,10 @@ export default function BirthdayGiftsPage() {
           FINAL CTA
       ============================================================ */}
       <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] text-white">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-300 mb-6">LoveVerse Editorial</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">Celebrate their birthday with a gift that tells your story.</h2>
-          <p className="mt-8 text-base sm:text-lg max-w-7xl mx-auto text-rose-100">
+          <p className="mt-8 text-base sm:text-lg max-w-6xl mx-auto text-rose-100">
             The best birthday gifts are chosen with intention, presented with care, and remembered forever.<br />
             LoveVerse helps you create moments that last a lifetime.
           </p>

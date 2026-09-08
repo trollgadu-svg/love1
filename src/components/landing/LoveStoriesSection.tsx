@@ -53,10 +53,10 @@ const storyCategories = [
 export default function LoveStoriesSection() {
   return (
     <section className="py-14 sm:py-28 lg:py-36 bg-[#faf8f7] overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Heading */}
-        <div className="text-center max-w-7xl mx-auto">
+        <div className="text-center max-w-6xl mx-auto">
 
           <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-white border border-[#F7D7E1] text-[#D16D8A] text-[9px] sm:text-xs uppercase tracking-[0.3em] font-medium">
             <BookHeart className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
@@ -69,7 +69,7 @@ export default function LoveStoriesSection() {
             Forever Possible
           </h2>
 
-          <p className="mt-3 sm:mt-8 text-[12px] sm:text-lg text-slate-600 leading-relaxed max-w-7xl mx-auto px-2 sm:px-0">
+          <p className="mt-3 sm:mt-8 text-[12px] sm:text-lg text-slate-600 leading-relaxed max-w-6xl mx-auto px-2 sm:px-0">
             Real journeys, unforgettable proposals, soulmates who found
             each other and stories that prove love is still the greatest
             adventure of all.
@@ -253,7 +253,7 @@ export default function LoveStoriesSection() {
 
         {/* Quote Banner */}
         <div className="mt-6 sm:mt-12 bg-gradient-to-r from-[#FFF5F8] via-white to-[#FFF5F8] rounded-[20px] sm:rounded-[40px] p-4 sm:p-12 text-center border border-[#F7D7E1]">
-          <p className="text-lg sm:text-3xl md:text-4xl font-serif text-[#B76E79] leading-relaxed max-w-7xl mx-auto">
+          <p className="text-lg sm:text-3xl md:text-4xl font-serif text-[#B76E79] leading-relaxed max-w-6xl mx-auto">
             &ldquo;Every love story is beautiful,
             but some become unforgettable.&rdquo;
           </p>

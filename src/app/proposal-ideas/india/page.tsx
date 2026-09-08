@@ -1303,7 +1303,7 @@ export default function Page() {
           />
           <div className="absolute inset-0 bg-gradient-to-r from-gray-900/80 via-gray-900/50 to-transparent" />
         </div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-2 text-sm text-white/70">
               <li><Link href="/" className="hover:text-white transition-colors">Home</Link></li>
@@ -1341,7 +1341,7 @@ export default function Page() {
               </div>
               <div className="flex items-center gap-2 text-white/70 text-sm">
                 <Shield className="w-4 h-4" />
-                <span>Fact checked &bull; Expert reviewed</span>
+                <span>Fact checked &bull; editorially reviewed</span>
               </div>
               <div className="flex items-center gap-2 text-white/70 text-sm">
                 <BadgeCheck className="w-4 h-4" />
@@ -1377,7 +1377,7 @@ export default function Page() {
       </section>
 
       {/* ── QUICK ANSWER ── */}
-      <section id="quick-answer" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Quick Answer">
+      <section id="quick-answer" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Quick Answer">
         <div className="bg-gradient-to-br from-pink-50 to-rose-50 rounded-2xl p-6 sm:p-8 border border-pink-100">
           <h2 id="qa-heading" className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Quick Answer: Where Should You Propose in India?</h2>
           <p className="text-gray-700 leading-relaxed mb-4">
@@ -1390,7 +1390,7 @@ export default function Page() {
       </section>
 
       {/* ── QUICK FACTS ── */}
-      <section id="quick-facts" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8" aria-label="Quick Facts">
+      <section id="quick-facts" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8" aria-label="Quick Facts">
         <h2 id="facts-heading" className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Quick Facts About Proposing in India</h2>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
           {[
@@ -1410,7 +1410,7 @@ export default function Page() {
       </section>
 
       {/* ── FEATURED SNIPPETS ── */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Quick Answers">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Quick Answers">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Quick Answers at a Glance</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <div className="bg-gradient-to-br from-amber-50 to-yellow-50 rounded-xl p-5 border border-amber-100">
@@ -1447,7 +1447,7 @@ export default function Page() {
       </section>
 
       {/* ── QUICK NAVIGATION ── */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8" aria-label="Quick Navigation">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8" aria-label="Quick Navigation">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Explore Proposal Types</h2>
         <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 gap-3">
           {[
@@ -1477,7 +1477,7 @@ export default function Page() {
       </section>
 
       {/* ── EDITOR'S PICKS ── */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8" aria-label="Editor's Picks">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8" aria-label="Editor's Picks">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Editor's Picks ⭐</h2>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
           <div className="bg-gradient-to-br from-amber-50 to-yellow-50 rounded-xl p-4 border border-amber-100 text-center">
@@ -1514,7 +1514,7 @@ export default function Page() {
       </section>
 
       {/* ── WHY INDIA ── */}
-      <section id="why-india" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Why India Is Perfect for Proposals">
+      <section id="why-india" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Why India Is Perfect for Proposals">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Why India Is Perfect for Proposals</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {[
@@ -1559,7 +1559,7 @@ export default function Page() {
       </section>
 
       {/* ── WHICH PROPOSAL CITY IS RIGHT FOR YOU? ── */}
-      <section id="decision-table" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Which Proposal City Is Right For You">
+      <section id="decision-table" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Which Proposal City Is Right For You">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Which Proposal City Is Right For You?</h2>
         <p className="text-gray-600 mb-6">Find your perfect city based on what matters most to you and your partner.</p>
         <div className="overflow-x-auto rounded-xl border border-gray-200">
@@ -1601,7 +1601,7 @@ export default function Page() {
       </section>
 
       {/* ── COMPLETE COMPARISON MATRIX ── */}
-      <section id="comparison-matrix" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Complete City Comparison Matrix">
+      <section id="comparison-matrix" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Complete City Comparison Matrix">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Complete Comparison Matrix</h2>
         <p className="text-gray-600 mb-6">Every detail about all 15 cities compared side by side to help you make the perfect choice.</p>
         <div className="overflow-x-auto rounded-xl border border-gray-200">
@@ -1660,7 +1660,7 @@ export default function Page() {
       </section>
 
       {/* ── BEST CITIES BY CATEGORY ── */}
-      <section id="best-by-category" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Best Cities By Category">
+      <section id="best-by-category" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Best Cities By Category">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Best Cities By Category</h2>
         <p className="text-gray-600 mb-6">Top recommendations for every proposal style, each linked to the full city guide.</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -1690,7 +1690,7 @@ export default function Page() {
       </section>
 
       {/* ── CITY COMPARISON TABLE ── */}
-      <section id="city-comparison" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="City Comparison Table">
+      <section id="city-comparison" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="City Comparison Table">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Best Proposal Cities in India</h2>
         <p className="text-gray-600 mb-6">Compare all 15 cities side by side to find your perfect proposal destination.</p>
         <div className="overflow-x-auto rounded-xl border border-gray-200">
@@ -1730,7 +1730,7 @@ export default function Page() {
       </section>
 
       {/* ── PROPOSAL IDEAS BY CATEGORY ── */}
-      <section id="proposal-categories" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Ideas by Category">
+      <section id="proposal-categories" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Ideas by Category">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Proposal Ideas by Category</h2>
         <p className="text-gray-600 mb-6">Explore different proposal styles and find the cities that offer them best.</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -1741,7 +1741,7 @@ export default function Page() {
       </section>
 
       {/* ── CITY CARDS ── */}
-      <section id="city-guides" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="City Proposal Guides">
+      <section id="city-guides" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="City Proposal Guides">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Detailed City Guides</h2>
         <p className="text-gray-600 mb-6">Click any city to read the complete proposal guide with specific locations, tips, and budgets.</p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -1752,7 +1752,7 @@ export default function Page() {
       </section>
 
       {/* ── PROPOSAL PLANNING TIMELINE ── */}
-      <section id="planning-timeline" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Planning Timeline">
+      <section id="planning-timeline" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Planning Timeline">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Proposal Planning Timeline</h2>
         <p className="text-gray-600 mb-6">Follow this week-by-week timeline to stay on track and ensure nothing is missed.</p>
         <div className="relative">
@@ -1781,7 +1781,7 @@ export default function Page() {
       </section>
 
       {/* ── BUDGET GUIDE ── */}
-      <section id="budget-guide" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Budget Guide">
+      <section id="budget-guide" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Budget Guide">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Proposal Budget Guide</h2>
         <p className="text-gray-600 mb-6">Understand what each budget tier includes and which cities offer the best value.</p>
         <div className="overflow-x-auto rounded-xl border border-gray-200 mb-8">
@@ -1837,7 +1837,7 @@ export default function Page() {
       </section>
 
       {/* ── LUXURY GUIDE ── */}
-      <section id="luxury-guide" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Luxury Proposal Guide">
+      <section id="luxury-guide" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Luxury Proposal Guide">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Luxury Proposal Guide</h2>
         <p className="text-gray-700 leading-relaxed mb-6">
           For those seeking the ultimate proposal experience, India offers world-class luxury that rivals any destination. Udaipur's Taj Lake Palace and The Oberoi Udaivilas provide palace luxury with private butlers and lake-view suites. Goa's W Goa and Taj Fort Aguada offer beachfront luxury with infinity pools and private beach dinners. Jaipur's Rambagh Palace and Suján Rajmahal Palace provide royal heritage luxury with sprawling gardens and elephant rides. Kerala's Coconut Lagoon and Vythiri Village Resort offer backwater and treehouse luxury.
@@ -1858,7 +1858,7 @@ export default function Page() {
       </section>
 
       {/* ── PHOTOGRAPHY GUIDE ── */}
-      <section id="photography-guide" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Photography Guide">
+      <section id="photography-guide" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Photography Guide">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Proposal Photography Guide</h2>
         <p className="text-gray-700 leading-relaxed mb-6">
           Your proposal is a once-in-a-lifetime moment, and professional photography ensures you can relive it forever. Here are essential tips for getting the best proposal photos in India.
@@ -1915,7 +1915,7 @@ export default function Page() {
       </section>
 
       {/* ── BEST SEASONS ── */}
-      <section id="best-seasons" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Best Seasons for Proposals">
+      <section id="best-seasons" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Best Seasons for Proposals">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Best Seasons for Proposals in India</h2>
         <p className="text-gray-600 mb-6">Choose the right season for your proposal based on weather, crowds, and budget.</p>
         <div className="overflow-x-auto rounded-xl border border-gray-200">
@@ -1945,7 +1945,7 @@ export default function Page() {
       </section>
 
       {/* ── WEATHER GUIDE ── */}
-      <section id="weather-guide" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Month-by-Month Weather Guide">
+      <section id="weather-guide" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Month-by-Month Weather Guide">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Month-by-Month Weather Guide</h2>
         <p className="text-gray-600 mb-6">Plan your proposal around the best weather conditions in each city.</p>
         <div className="overflow-x-auto rounded-xl border border-gray-200">
@@ -1975,7 +1975,7 @@ export default function Page() {
       </section>
 
       {/* ── COMMON MISTAKES ── */}
-      <section id="common-mistakes" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Common Mistakes to Avoid">
+      <section id="common-mistakes" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Common Mistakes to Avoid">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">22 Common Proposal Mistakes to Avoid</h2>
         <p className="text-gray-700 leading-relaxed mb-6">Learn from others' experiences and avoid these common proposal planning pitfalls.</p>
         <div className="space-y-4">
@@ -1996,7 +1996,7 @@ export default function Page() {
       </section>
 
       {/* ── PLANNING CHECKLIST ── */}
-      <section id="planning-checklist" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Planning Checklist">
+      <section id="planning-checklist" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Planning Checklist">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Printable Proposal Checklist</h2>
         <p className="text-gray-700 leading-relaxed mb-6">Print this checklist and tick off items as you complete them to ensure nothing is missed.</p>
         <div className="grid sm:grid-cols-2 gap-4">
@@ -2026,7 +2026,7 @@ export default function Page() {
       </section>
 
       {/* ── PACKING CHECKLISTS ── */}
-      <section id="packing-checklist" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Packing Checklists">
+      <section id="packing-checklist" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Proposal Packing Checklists">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Packing Checklists by Proposal Type</h2>
         <p className="text-gray-700 leading-relaxed mb-6">Pack smart for your proposal with these type-specific packing lists.</p>
         <div className="grid sm:grid-cols-2 gap-6">
@@ -2050,7 +2050,7 @@ export default function Page() {
       </section>
 
       {/* ── FAQ ── */}
-      <section id="faq" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Frequently Asked Questions">
+      <section id="faq" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Frequently Asked Questions">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
         <div className="space-y-3" itemScope itemType="https://schema.org/FAQPage">
           {faqItems.map((faq, index) => (
@@ -2068,7 +2068,7 @@ export default function Page() {
       </section>
 
       {/* ── EEAT SECTION ── */}
-      <section id="editorial-standards" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-gray-200" aria-label="Editorial Standards">
+      <section id="editorial-standards" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-gray-200" aria-label="Editorial Standards">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Our Editorial Standards</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           <div className="bg-white rounded-xl border border-gray-100 p-5">
@@ -2099,13 +2099,13 @@ export default function Page() {
       </section>
 
       {/* ── WHY TRUST LOVERVERSE ── */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Why Trust LoveVerse">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Why Trust LoveVerse">
         <div className="bg-gradient-to-br from-pink-50 to-rose-50 rounded-2xl p-6 sm:p-8 border border-pink-100">
           <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Why Trust LoveVerse?</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="text-center">
               <BadgeCheck className="w-8 h-8 text-pink-500 mx-auto mb-2" />
-              <h3 className="font-bold text-gray-900 mb-1">Expert Reviewed</h3>
+              <h3 className="font-bold text-gray-900 mb-1">editorially reviewed</h3>
               <p className="text-sm text-gray-600">All content reviewed by relationship and travel experts</p>
             </div>
             <div className="text-center">
@@ -2128,7 +2128,7 @@ export default function Page() {
       </section>
 
       {/* ── RELATED GUIDES ── */}
-      <section id="related-guides" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-gray-200" aria-label="Related Guides">
+      <section id="related-guides" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-gray-200" aria-label="Related Guides">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Related Proposal Guides</h2>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
           {internalLinks.map((link) => (
@@ -2144,7 +2144,7 @@ export default function Page() {
       </section>
 
       {/* ── PEOPLE ALSO READ ── */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8" aria-label="People Also Read">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8" aria-label="People Also Read">
         <h2 className="text-xl font-bold text-gray-900 mb-4">People Also Read</h2>
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
           {cities.slice(0, 8).map((city) => (
@@ -2161,7 +2161,7 @@ export default function Page() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Call to Action">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Call to Action">
         <div className="bg-gradient-to-br from-pink-500 to-rose-600 rounded-2xl p-8 sm:p-12 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Ready to Plan Your Perfect Proposal?</h2>
           <p className="text-white/80 mb-6 max-w-xl mx-auto">

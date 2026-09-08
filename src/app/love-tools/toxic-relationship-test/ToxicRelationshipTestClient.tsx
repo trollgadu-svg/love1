@@ -141,7 +141,7 @@ function calculateResults(answers: Record<number, number>): Results {
   }
 
   const percentage = totalMax > 0 ? Math.round((totalScore / totalMax) * 100) : 0;
-  let riskLevel: Results["riskLevel"] = percentage >= 90 ? "healthy" : percentage >= 75 ? "mostlyHealthy" : percentage >= 60 ? "moderate" : percentage >= 40 ? "toxicPatterns" : "highToxicity";
+  const riskLevel: Results["riskLevel"] = percentage >= 90 ? "healthy" : percentage >= 75 ? "mostlyHealthy" : percentage >= 60 ? "moderate" : percentage >= 40 ? "toxicPatterns" : "highToxicity";
 
   const healthySigns: string[] = [];
   if (categoryPercentages.communication >= 80) healthySigns.push("✓ Shared interests");
@@ -396,7 +396,7 @@ export default function ToxicRelationshipTestClient() {
 
         {/* HERO SECTION */}
         <section className="relative px-4 sm:px-6 lg:px-10 pt-8 sm:pt-16 lg:pt-24 pb-4">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             <div className="mb-6 sm:mb-8">
               <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-amber-300 text-xs sm:text-sm font-black tracking-[0.2em] uppercase">
                 <Diamond className="w-3 h-3 fill-amber-300/50" />
@@ -410,7 +410,7 @@ export default function ToxicRelationshipTestClient() {
                   Healthy Or Toxic?
                 </span>
               </h1>
-              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-7xl mx-auto font-medium mt-4 sm:mt-6">
+              <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-4 sm:mt-6">
                 Identify unhealthy relationship patterns, communication problems, emotional pressure, and discover ways to build healthier connections.
               </p>
             </div>
@@ -419,7 +419,7 @@ export default function ToxicRelationshipTestClient() {
 
         {/* QUIZ SECTION */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-10" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
               {results ? (
                 <div ref={resultRef} className="space-y-10">
@@ -435,6 +435,16 @@ export default function ToxicRelationshipTestClient() {
                     </p>
                     <p className="text-white/60 text-sm leading-relaxed max-w-md mx-auto font-medium mt-2">{riskInfo?.description}</p>
                   </div>
+{(results.riskLevel === "highToxicity" || results.riskLevel === "toxicPatterns") && (
+                      <div className="rounded-2xl border border-rose-500/25 bg-rose-500/[0.06] p-4 sm:p-5 text-left">
+                        <p className="text-sm text-rose-100/90 leading-relaxed">
+                          <strong className="text-white">Please take this seriously — your safety comes first.</strong>{" "}
+                          This self-reflection tool is not a diagnosis. If you are experiencing fear, threats, harm, or
+                          control, reach out to a trusted person or a local support service, and if you are in immediate
+                          danger, contact your local emergency number.
+                        </p>
+                      </div>
+                    )}
 
                   <div>
                     <div className="text-center mb-6"><div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs font-black uppercase tracking-[0.18em]"><Target className="w-4 h-4" />Breakdown Analysis</div></div>
@@ -474,9 +484,9 @@ export default function ToxicRelationshipTestClient() {
                   <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto shadow-[0_20px_50px_rgba(217,70,239,0.3)]"><TriangleAlert className="w-7 h-7 sm:w-9 sm:h-9 text-white" /></div>
                   <div>
                     <h2 className="text-[24px] sm:text-[32px] font-black mb-4">Toxic Relationship <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">Test</span></h2>
-                    <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-7xl mx-auto">Answer 25 questions across 7 categories to assess your relationship health. Identify toxic patterns, healthy signs, and get personalized advice.</p>
+                    <p className="text-white/50 text-sm sm:text-base leading-relaxed max-w-6xl mx-auto">Answer 25 questions across 7 categories to assess your relationship health. Identify toxic patterns, healthy signs, and get personalized advice.</p>
                   </div>
-                  <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 sm:gap-3 max-w-7xl mx-auto">{CATEGORIES.map((cat) => (<div key={cat.id} className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-3 text-center hover:bg-white/[0.06] transition-all duration-300"><span className="text-2xl block mb-1">{cat.icon}</span><span className="text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">{cat.label}</span></div>))}</div>
+                  <div className="grid grid-cols-4 sm:grid-cols-7 gap-2 sm:gap-3 max-w-6xl mx-auto">{CATEGORIES.map((cat) => (<div key={cat.id} className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-3 text-center hover:bg-white/[0.06] transition-all duration-300"><span className="text-2xl block mb-1">{cat.icon}</span><span className="text-[7px] sm:text-[9px] text-white/50 font-bold leading-tight block">{cat.label}</span></div>))}</div>
                   <div className="text-white/40 text-xs font-medium">25 questions · 7 categories · 3-4 minutes</div>
                   <button onClick={() => setShowIntro(false)} className="inline-flex items-center justify-center gap-3 px-10 h-[60px] rounded-full bg-gradient-to-r from-rose-600 to-amber-500 text-white font-black tracking-[0.08em] uppercase text-sm hover:scale-[1.03] active:scale-[0.97] transition-all duration-300 shadow-[0_10px_30px_rgba(217,70,239,0.25)]"><Zap className="w-5 h-5" />Start The Test</button>
                 </div>
@@ -505,20 +515,20 @@ export default function ToxicRelationshipTestClient() {
 
         {/* SEO CONTENT */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">What Is A Toxic Relationship?</h2>
               <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
                 <p>A toxic relationship is characterized by persistent, harmful patterns that undermine emotional well-being, self-esteem, and personal growth. Unlike normal relationship challenges, toxic relationships involve consistent dynamics causing more harm than good. The term describes unhealthy patterns—control, disrespect, manipulation, criticism, and isolation—not bad people.</p>
-                <p>These dynamics exist in romantic relationships, friendships, family, and professional contexts. Signs include power imbalances, poor communication, emotional manipulation, and controlling behaviors. What makes a relationship toxic isn't occasional conflict, but persistent negativity, disrespect, and emotional harm that intensifies over time.</p>
-                <p>Understanding toxicity helps you recognize warning signs and take action. The LoveVerse Toxic Relationship Test evaluates 7 key areas—Communication, Respect, Trust, Control, Emotional Health, Independence, and Conflict Resolution—providing clarity about your relationship's health and what needs attention.</p>
+                <p>These dynamics exist in romantic relationships, friendships, family, and professional contexts. Signs include power imbalances, poor communication, emotional manipulation, and controlling behaviors. What makes a relationship toxic isn&apos;t occasional conflict, but persistent negativity, disrespect, and emotional harm that intensifies over time.</p>
+                <p>Understanding toxicity helps you recognize warning signs and take action. The LoveVerse Toxic Relationship Test evaluates 7 key areas&mdash;Communication, Respect, Trust, Control, Emotional Health, Independence, and Conflict Resolution&mdash;providing clarity about your relationship&apos;s health and what needs attention.</p>
               </div>
             </GlassCard>
           </div>
         </section>
 
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">Signs Of A Toxic Relationship</h2>
               <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
@@ -539,7 +549,7 @@ export default function ToxicRelationshipTestClient() {
         </section>
 
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">Healthy vs Toxic Relationships</h2>
               <div className="overflow-x-auto rounded-2xl border border-white/[0.06]">
@@ -556,7 +566,7 @@ export default function ToxicRelationshipTestClient() {
         </section>
 
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">Why People Stay In Toxic Relationships</h2>
               <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
@@ -564,7 +574,7 @@ export default function ToxicRelationshipTestClient() {
                 <p><strong>Trauma Bonding.</strong> The cycle of idealization and devaluation creates intense emotional highs and lows through intermittent reinforcement, making the bond addictive and hard to break.</p>
                 <p><strong>Hope.</strong> Remembering how good things were in the beginning, or believing that with enough love and patience, a partner will change. Occasional good periods reinforce this hope.</p>
                 <p><strong>Dependency.</strong> Toxic relationships create dependency—financial, emotional, social, and practical—by systematically undermining confidence and self-trust, making it difficult to imagine leaving.</p>
-                <p><strong>Low Self-Esteem.</strong> Constant criticism, belittling, and gaslighting make you doubt your worth. After months or years, you may genuinely believe you don't deserve better.</p>
+                <p><strong>Low Self-Esteem.</strong> Constant criticism, belittling, and gaslighting make you doubt your worth. After months or years, you may genuinely believe you don&apos;t deserve better.</p>
                 <p><strong>Normalization.</strong> If you grew up with toxic dynamics, you may not recognize toxicity when you see it. Behaviors that would alarm someone with healthy models may seem normal to you.</p>
               </div>
             </GlassCard>
@@ -572,7 +582,7 @@ export default function ToxicRelationshipTestClient() {
         </section>
 
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">Can Toxic Relationships Be Fixed?</h2>
               <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
@@ -585,12 +595,12 @@ export default function ToxicRelationshipTestClient() {
         </section>
 
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/5 via-transparent to-transparent">
               <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">How To Build A Healthy Relationship</h2>
               <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
-                <p><strong>Trust.</strong> Believe in your partner's reliability, honesty, and good intentions. Build trust through consistency and transparency.</p>
-                <p><strong>Communication.</strong> Express needs and feelings clearly without blame, using "I" statements, and be open to hearing your partner's perspective.</p>
+                <p><strong>Trust.</strong> Believe in your partner&apos;s reliability, honesty, and good intentions. Build trust through consistency and transparency.</p>
+                <p><strong>Communication.</strong> Express needs and feelings clearly without blame, using &ldquo;I&rdquo; statements, and be open to hearing your partner&apos;s perspective.</p>
                 <p><strong>Respect.</strong> Value each other as equal partners in how you speak, handle disagreements, and honor boundaries. Respect is non-negotiable.</p>
                 <p><strong>Boundaries.</strong> Clearly communicate needs and limits. Healthy boundaries maintain individual identity and prevent resentment.</p>
                 <p><strong>Emotional Support.</strong> Be present, validate feelings, and celebrate successes. Both partners should feel safe to express themselves.</p>
@@ -602,7 +612,7 @@ export default function ToxicRelationshipTestClient() {
 
         {/* FAQ */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-8 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-10">
                 <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-4">Frequently Asked <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">Questions</span></h2>
@@ -622,14 +632,77 @@ export default function ToxicRelationshipTestClient() {
           </div>
         </section>
 
+{/* KNOW THE LIMITS + SUPPORT */}
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+          <div className="max-w-6xl mx-auto">
+            <GlassCard className="p-8 sm:p-14" glowColor="from-rose-500/5 via-transparent to-transparent">
+              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-6">Know The Limits Of This Test</h2>
+              <div className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] space-y-4">
+                <p>
+                  <strong className="text-white/80">This is not a diagnostic tool.</strong> The Toxic
+                  Relationship Test is an informal self-reflection exercise based on patterns that are widely
+                  discussed in relationship-health literature. It cannot diagnose personality disorders,
+                  mental health conditions, or relationship pathologies, and it does not replace an assessment
+                  by a qualified professional.
+
+                </p>
+                <p>
+                  A score on this page is a conversation starter, not a verdict. Real relationship health
+                  depends on context, history, effort, and safety — things no quiz can fully capture. If you
+                  are unsure about your situation, talk with someone you trust or with a licensed counselor
+                  who can help you think it through in the context of your own life.
+                </p>
+              </div>
+            </GlassCard>
+          </div>
+        </section>
+
+        {/* SUPPORT & SAFETY */}
+        <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
+          <div className="max-w-6xl mx-auto">
+            <GlassCard className="p-8 sm:p-14" glowColor="from-rose-600/10 via-rose-500/5 to-transparent">
+              <h2 className="text-[24px] sm:text-[34px] leading-tight tracking-[-1px] font-black mb-4">If You Are Unsafe, Help Comes First</h2>
+              <p className="text-white/50 text-[14px] sm:text-[16px] leading-[1.9] mb-6">
+                If you are experiencing physical harm, threats, intimidation, stalking, coercion, or feel
+                unsafe in any way, the priority is your safety — not the quiz, not the relationship grade.
+              </p>
+              <div className="grid gap-4 sm:grid-cols-3 mt-6">
+                <div className="rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] p-5">
+                  <h3 className="text-sm font-bold text-white mb-2">In immediate danger</h3>
+                  <p className="text-white/50 text-sm leading-relaxed">
+                    Call your local emergency number (e.g., 100/112 in India, 911 in the US, 999/112 in the
+                    UK/EU) and leave the situation if you safely can. Keep a bag and important documents ready if you
+                    need to run.
+                  </p>
+                </div>
+                <div className="rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] p-5">
+                  <h3 className="text-sm font-bold text-white mb-2">Talk to someone</h3>
+                  <p className="text-white/50 text-sm leading-relaxed">
+                    A trusted friend, family member, or coworker can be a first step. Local domestic-violence
+                    helplines and support organisations in your country offer free, confidential
+                    advice by phone or chat.
+                  </p>
+                </div>
+                <div className="rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] border border-white/[0.06] p-5">
+                  <h3 className="text-sm font-bold text-white mb-2">Professional support</h3>
+                  <p className="text-white/50 text-sm leading-relaxed">
+                    A licensed counselor or therapist can help you sort out your options, plan for your safety,
+                    and rebuild your confidence. Many services offer sliding-scale or low-cost sessions and online
+                    options.
+                  </p>
+                </div>
+              </div>
+            </GlassCard>
+          </div>
+        </section>
         {/* RELATED TOOLS */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-12 sm:pb-20">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-8 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="relative z-[1]">
                 <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]"><Sparkles className="w-7 h-7 sm:w-9 sm:h-9 text-white" /></div>
                 <h2 className="text-[28px] sm:text-[48px] leading-[1.1] tracking-[-2px] font-black mb-4">Related <span className="bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent">LoveVerse Tools</span></h2>
-                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-7xl mx-auto mb-8 font-medium">Discover more tools to understand your relationship patterns, identify warning signs, and build healthier connections.</p>
+                <p className="text-white/50 text-[15px] sm:text-[17px] max-w-6xl mx-auto mb-8 font-medium">Discover more tools to understand your relationship patterns, identify warning signs, and build healthier connections.</p>
                 <div className="flex flex-wrap items-center justify-center gap-4">
                   <a href="/love-tools/red-flag-test" className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 text-white font-black tracking-[0.08em] uppercase shadow-[0_20px_60px_rgba(217,70,239,0.25)] hover:scale-[1.03] transition-all duration-300"><AlertTriangle className="w-4 h-4" />Red Flag Test</a>
                   <a href="/love-tools/green-flag-test" className="inline-flex items-center justify-center gap-3 px-8 h-[56px] rounded-full border border-white/[0.15] text-white/70 font-black tracking-[0.08em] uppercase hover:bg-white/[0.06] hover:text-white transition-all duration-300"><CheckCircle className="w-4 h-4" />Green Flag Test</a>

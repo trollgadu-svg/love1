@@ -135,7 +135,7 @@ const NAV_LINKS = [
 ] as const;
 
 const RELATED_CALCULATORS = [
-  { href: "/love-tools/kiss-calculator", label: "Kiss Calculator", icon: <Heart className="w-4 h-4 text-fuchsia-300" /> },
+  { href: "/love-tools/first-kiss-calculator", label: "Kiss Calculator", icon: <Heart className="w-4 h-4 text-fuchsia-300" /> },
   { href: "/love-tools/soulmate-calculator", label: "Soulmate Calculator", icon: <Star className="w-4 h-4 text-fuchsia-300" /> },
   { href: "/love-tools/relationship-compatibility-test", label: "Compatibility Test", icon: <ShieldCheck className="w-4 h-4 text-fuchsia-300" /> },
   { href: "/love-tools/crush-compatibility-test", label: "Crush Calculator", icon: <Sparkles className="w-4 h-4 text-fuchsia-300" /> },
@@ -412,7 +412,7 @@ export default function LoveCalculatorPage() {
 
         {/* NAV */}
         <nav className="sticky top-0 z-50 w-full bg-[#020617]/80 backdrop-blur-xl border-b border-white/[0.06]" aria-label="Page navigation">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
             <div className="flex items-center gap-1 sm:gap-0 overflow-x-auto scrollbar-none py-2 sm:py-0 sm:h-12">
               {NAV_LINKS.map((link) => (
                 <a key={link.id} href={`#${link.id}`} onClick={(e) => { e.preventDefault(); document.getElementById(link.id)?.scrollIntoView({ behavior: "smooth" }); }}
@@ -424,7 +424,7 @@ export default function LoveCalculatorPage() {
 
         {/* HERO */}
         <section className="relative px-4 sm:px-6 lg:px-10 pt-6 sm:pt-12 lg:pt-16 pb-4" aria-labelledby="love-calculator-title">
-          <div className="max-w-7xl mx-auto text-center">
+          <div className="max-w-6xl mx-auto text-center">
             <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4 mb-4 sm:mb-6">
               <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-[10px] sm:text-xs font-bold text-emerald-300"><CheckCircle2 className="w-3 h-3" aria-hidden="true" /><span>Free</span></div>
               <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-[10px] sm:text-xs font-bold text-fuchsia-300"><Lock className="w-3 h-3" aria-hidden="true" /><span>Privacy First</span></div>
@@ -673,7 +673,7 @@ export default function LoveCalculatorPage() {
 
         {/* HOW IT WORKS */}
         <section id="how-it-works" className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20 scroll-mt-20" aria-labelledby="how-it-works-heading">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="text-center mb-8 sm:mb-14">
               <h2 id="how-it-works-heading" className="text-[28px] sm:text-[44px] leading-tight tracking-[-1px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
                 How It <span className="bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent">Works</span>
@@ -698,7 +698,7 @@ export default function LoveCalculatorPage() {
 
         {/* SCORE EXPLAINED */}
         <section id="score-explained" className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20 scroll-mt-20" aria-labelledby="score-explained-heading">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 lg:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
               <div className="max-w-4xl mx-auto">
                 <h2 id="score-explained-heading" className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
@@ -721,7 +721,7 @@ export default function LoveCalculatorPage() {
 
         {/* LOVE PSYCHOLOGY */}
         <section id="love-psychology" className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20 scroll-mt-20" aria-labelledby="psychology-heading">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 lg:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
               <div className="max-w-4xl mx-auto">
                 <h2 id="psychology-heading" className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6">
@@ -774,7 +774,7 @@ export default function LoveCalculatorPage() {
 
         {/* SCORE MEANING */}
         <section id="score-meaning" className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20 scroll-mt-20" aria-labelledby="score-meaning-heading">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 lg:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
               <div className="max-w-4xl mx-auto">
                 <h2 id="score-meaning-heading" className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6 text-center">
@@ -794,7 +794,7 @@ export default function LoveCalculatorPage() {
 
         {/* EXAMPLES */}
         <section id="examples" className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20 scroll-mt-20" aria-labelledby="examples-heading">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 lg:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
               <div className="max-w-4xl mx-auto">
                 <h2 id="examples-heading" className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6 text-center">
@@ -819,7 +819,7 @@ export default function LoveCalculatorPage() {
 
         {/* PAA */}
         <section className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20" aria-labelledby="paa-heading">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 lg:p-14" glowColor="from-fuchsia-500/5 via-transparent to-transparent">
               <div className="max-w-4xl mx-auto">
                 <h2 id="paa-heading" className="text-[20px] sm:text-[34px] leading-tight tracking-[-0.5px] sm:tracking-[-1px] font-black mb-4 sm:mb-6 text-center">
@@ -843,7 +843,7 @@ export default function LoveCalculatorPage() {
 
         {/* FAQ */}
         <section id="faq" className="relative px-4 sm:px-6 lg:px-10 pb-10 sm:pb-20 scroll-mt-20" aria-labelledby="faq-heading">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-6 sm:p-12 lg:p-14" glowColor="from-fuchsia-500/8 via-pink-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 id="faq-heading" className="text-[24px] sm:text-[38px] leading-tight tracking-[-1px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">

@@ -143,40 +143,40 @@ const article: Article = {
         title: "Soft startups predict the outcome of every conversation",
         content:
           "Research by Dr. John Gottman shows that 96% of the time, the way a conversation starts determines how it ends. A harsh startup ('You never help around here') predicts a negative outcome. A soft startup ('I am feeling overwhelmed with the housework, and I would really appreciate some help') opens the door to cooperation. Practice softening your startups for a week and watch how your conversations shift.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "sf-tip-2",
         title: "Know when to take a break",
         content:
           "When your heart rate exceeds 100 beats per minute, your body enters fight-or-flight mode. In this state, you cannot hear your partner, process information, or respond rationally. The best thing you can do is say 'I am flooded. I need 20 minutes to calm down, and then I will come back and we will finish this conversation.' A real break is at least 20 minutes — anything less and you will still be physiologically activated.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "sf-tip-3",
         title: "The 5:1 ratio is your relationship's immune system",
         content:
           "Dr. John Gottman discovered that happy couples maintain a 5:1 ratio of positive to negative interactions during conflict. For every critical or negative comment, there need to be five positive interactions. These do not have to be grand — a smile, a touch, an acknowledgment, an appreciation. If your ratio has tipped negative, consciously increase positive deposits into your relationship bank account.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "sf-tip-4",
         title: "Perpetual problems are normal — learn to manage them",
         content:
           "Research shows that 69% of relationship problems are perpetual. They are based on fundamental differences in personality, needs, or values that will never fully go away. The goal is not to eliminate these differences but to learn to manage them with humor, acceptance, and dialogue. Trying to 'solve' a perpetual problem is like trying to solve the fact that you are an introvert and your partner is an extrovert. Accept the difference and build strategies around it.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "sf-tip-5",
         title: "Your partner's complaints are clues to their needs",
         content:
           "When your partner complains, they are telling you what they need. 'You never spend time with me' means 'I need more quality time with you.' 'You always leave your mess' means 'I need help keeping our home organized.' Instead of getting defensive about the complaint, listen for the need underneath. Responding to the need eliminates the complaint.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
      
       {
@@ -184,8 +184,8 @@ const article: Article = {
         title: "Emotional bids are the foundation of connection",
         content:
           "Every interaction is a bid for connection. A comment about the weather, a shared laugh, a touch on the shoulder — these are bids. In happy relationships, partners turn toward each other's bids 86% of the time. In unhappy relationships, they turn toward them only 33% of the time. During conflict, bids for connection are easy to miss. Your partner's sarcastic comment may be a bid for you to engage. Their silence may be a bid for you to reach out. Learn to see the bids hidden in the conflict.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
      
       {
@@ -193,16 +193,16 @@ const article: Article = {
         title: "The story you tell yourself matters more than what happened",
         content:
           "Every conflict is filtered through the stories you tell yourself about your partner's intentions. 'They left their mess because they do not respect me.' 'They are late because they do not care about my time.' These stories may not be true, but they feel true, and they determine your response. Challenge your stories. Ask: 'Is there another possible explanation? What would a kind interpretation look like?' The story you choose to believe determines whether the conflict escalates or resolves.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "sf-tip-8",
         title: "After the fight is more important than during the fight",
         content:
           "What happens after a conflict determines whether it strengthens or damages your relationship. Couples who repair effectively after fights stay happy regardless of how often they fight. Couples who do not repair drift apart even if they rarely fight. The repair conversation — where you acknowledge your part, validate your partner's experience, and reconnect — is the most important conversation you will have. Do not skip it.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT) · PhD in Clinical Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

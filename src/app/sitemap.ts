@@ -25,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about": 0.8,
     "/contact": 0.8,
     "/company": 0.8,
+    "/editorial-policy": 0.5,
+    "/affiliate-disclosure": 0.4,
     "/privacy-policy": 0.5,
     "/terms-and-conditions": 0.5,
     "/faq": 0.6,
@@ -37,7 +39,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/create-surprise-page": 0.9,
   };
 
-  const staticPages: MetadataRoute.Sitemap = staticPagePaths.map(
+  // Normalize the homepage to a single canonical form (no trailing slash).
+  // staticPagePaths contains both "" and "/" which would otherwise produce
+  // two duplicate sitemap entries for the same page.
+  const staticPaths = Array.from(
+    new Set(
+      staticPagePaths.map((path: string) => (path === "/" ? "" : path))
+    )
+  );
+
+  const staticPages: MetadataRoute.Sitemap = staticPaths.map(
     (path: string) => ({
       url: `${baseUrl}${path}`,
       lastModified: new Date(),

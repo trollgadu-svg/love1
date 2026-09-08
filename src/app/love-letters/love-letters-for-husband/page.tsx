@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"75+ Best Love Letters for Husband – Heartfelt | LoveVerse",
+  title:"40+ Best Love Letters for Husband – Heartfelt | LoveVerse",
 
   description:
-    "Discover 75+ heartfelt love letters for your husband, romantic letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, gratitude, and deepest feelings.",
+    "Discover 40 heartfelt love letters for your husband, romantic letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, gratitude, and deepest feelings.",
 
   keywords: [
     "love letters for husband",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "75+ Love Letters for Husband – Heartfelt Romantic Letters (2026) | LoveVerse",
+      "40+ Love Letters for Husband – Heartfelt Romantic Letters (2026) | LoveVerse",
 
     description:
       "Read heartfelt love letters for your husband, romantic messages, emotional letter examples, and meaningful templates to express your love and appreciation.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "75+ Best Love Letters for Husband – Heartfelt (2026) | LoveVerse",
+    title: "40+ Best Love Letters for Husband – Heartfelt (2026) | LoveVerse",
 
     description:
       "Discover heartfelt love letters for your husband, romantic messages, and emotional templates to express your love beautifully.",

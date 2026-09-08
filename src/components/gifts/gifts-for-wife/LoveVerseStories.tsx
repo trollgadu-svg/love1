@@ -6,7 +6,7 @@ import { loveVerseStories } from '@/data/gifts-for-wife/data';
 export const LoveVerseStories = memo(function LoveVerseStories() {
   return (
     <section id="loveverse-stories" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-rose-50 to-pink-50">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
           LoveVerse Stories
         </h2>

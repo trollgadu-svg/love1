@@ -262,7 +262,7 @@ export default function DestinationRichContent({
             Complete Destination Guide
           </h2>
 
-          <p className="mt-6 text-[#5d6475] text-[clamp(15px,1.8vw,18px)] leading-relaxed max-w-7xl mx-auto">
+          <p className="mt-6 text-[#5d6475] text-[clamp(15px,1.8vw,18px)] leading-relaxed max-w-6xl mx-auto">
             Everything couples need to know before planning a romantic escape, honeymoon, anniversary trip or proposal journey.
           </p>
 
@@ -274,7 +274,7 @@ export default function DestinationRichContent({
 
           {enrichedSections.map((section, index) => (
 
-            <article key={index} className="mx-auto mb-16 w-full max-w-7xl p-6 sm:p-8 lg:p-10 bg-[#fff4f9]/60 ring-1 ring-pink-50/40 shadow-xl rounded-[34px]">
+            <article key={index} className="mx-auto mb-16 w-full max-w-6xl p-6 sm:p-8 lg:p-10 bg-[#fff4f9]/60 ring-1 ring-pink-50/40 shadow-xl rounded-[34px]">
 
               {/* Section Number */}
 

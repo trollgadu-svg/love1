@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Missing You Love Letters – Express Feelings | LoveVerse",
+  title:"20+ Best Missing You Love Letters – Express Feelings | LoveVerse",
 
   description:
-    "Discover 100+ missing you love letters, heartfelt miss you messages, emotional letter examples, and ready-to-copy templates to express how much you miss your girlfriend, boyfriend, wife, husband, or someone special.",
+    "Discover 20 missing you love letters, heartfelt miss you messages, emotional letter examples, and ready-to-copy templates to express how much you miss your girlfriend, boyfriend, wife, husband, or someone special.",
 
   keywords: [
     "missing you love letters",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Missing You Love Letters – Emotional Messages for Someone You Miss (2026) | LoveVerse",
+      "20+ Missing You Love Letters – Emotional Messages for Someone You Miss (2026) | LoveVerse",
 
     description:
       "Read heartfelt missing you love letters, emotional miss you messages, and meaningful letter templates to express your feelings for someone special.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
+    title: "20+ Best Missing You Love Letters – Express Feelings (2026) | LoveVerse",
 
     description:
       "Discover heartfelt missing you love letters, emotional messages, and romantic templates to tell someone how much you miss them.",

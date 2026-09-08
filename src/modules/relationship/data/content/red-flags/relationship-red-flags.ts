@@ -20,7 +20,7 @@ const article: Article = {
   slug: "relationship-red-flags",
   title: "Relationship Red Flags: 15 Warning Signs You Should Never Ignore",
   subtitle:
-    "A therapist-backed guide to spotting unhealthy patterns early — and knowing what to do next.",
+    "A research-informed guide to spotting unhealthy patterns early — and knowing what to do next.",
   excerpt:
     "Relationship red flags are early warning signs of unhealthy, manipulative or unsafe behaviour. Learn the 15 most important red flags, why people ignore them, how to distinguish them from yellow flags, and exactly what to do when you notice them.",
   category: category("red-flags"),
@@ -413,40 +413,40 @@ const article: Article = {
         title: "Trust the pattern, not the apology",
         content:
           "Apologies are easy; changed behaviour over time is the only reliable evidence. Watch what someone does across several weeks, not what they promise in a single emotional conversation.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-yellow-flags",
         title: "Treat yellow flags as data, not drama",
         content:
           "When you notice a yellow flag, resist the urge to either ignore it or catastrophise it. Simply note it, communicate it calmly, and observe what happens next. A partner who responds with curiosity and care is showing you a green flag in real time.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-trust-body",
         title: "Your body knows before your mind does",
         content:
           "Pay attention to physical signals: tension in your chest, a knot in your stomach, shallow breathing, or feeling tired after spending time with your partner. Your nervous system registers safety and danger before your conscious mind catches up.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-support-system",
         title: "Keep your support system close",
         content:
           "Isolation is both a red flag and a risk factor. Maintain your friendships and family connections even when deeply in love. A trusted friend who knows you well can often see patterns you are too close to recognise. If multiple people in your life express concern, pay attention.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-leaving-is-strength",
         title: "Leaving is not failure — it is wisdom",
         content:
           "Many people stay in unhealthy relationships because they see leaving as admitting failure. But staying in a relationship that harms you is not loyalty — it is self-abandonment. Recognising when a relationship is not healthy and choosing yourself is one of the strongest decisions you can make.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "PhD in Clinical Psychology - LMFT",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -541,7 +541,7 @@ const article: Article = {
   seo: {
     title: "Relationship Red Flags: 15 Warning Signs You Should Never Ignore (2026)",
     description:
-      "Discover the 15 biggest relationship red flags — from gaslighting to financial control — plus why people ignore them, how to spot yellow flags, and therapist-backed advice on what to do next.",
+      "Discover the 15 biggest relationship red flags — from gaslighting to financial control — plus why people ignore them, how to spot yellow flags, and research-informed advice on what to do next.",
     canonical: "https://www.myloveverse.com/relationship-advice/red-flags/relationship-red-flags",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "Relationship red flags warning signs guide — 15 patterns to watch for",

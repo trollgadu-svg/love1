@@ -21,7 +21,7 @@ const article: Article = {
   subtitle:
     "Proven, research-backed habits that build trust, deepen intimacy, improve communication, and keep your relationship strong through every season of life.",
   excerpt:
-    "Learn how to make a relationship stronger with 20 daily habits covering trust, communication, respect, intimacy, date nights, shared goals, and avoiding common mistakes. Expert-backed advice for couples who want to build a love that lasts.",
+    "Learn how to make a relationship stronger with 20 daily habits covering trust, communication, respect, intimacy, date nights, shared goals, and avoiding common mistakes. editorially reviewed advice for couples who want to build a love that lasts.",
   category: category("communication"),
   author: getAuthor("dr-elena-rivera"),
   publishedAt: "2026-07-01",
@@ -262,32 +262,32 @@ const article: Article = {
         title: "Consistency beats intensity every time",
         content:
           "Many couples make the mistake of waiting for a crisis to invest in their relationship. The couples who thrive are the ones who show up consistently every day — not with grand gestures, but with small, reliable acts of love and attention. A five-minute check-in every day is worth more than a weekend getaway once a year.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-repair",
         title: "Master the art of repair",
         content:
           "Every couple has conflict. The difference between strong and struggling couples is not the absence of conflict — it is the ability to repair after it. Learn to apologise sincerely, to accept apologies gracefully, and to reconnect after disagreement. Repair is a skill, and like any skill, it improves with practice.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-curiosity",
         title: "Stay curious about your partner",
         content:
           "The couples who stay in love are the ones who stay curious about each other. They ask questions. They listen to the answers. They notice how their partner is changing and growing. They do not assume they already know everything. Curiosity is the antidote to taking each other for granted.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-fun",
         title: "Do not forget to have fun together",
         content:
           "When relationships become all responsibility and no fun, they start to feel like work. Make sure you are still playing together. Laughing together. Being silly together. Having fun is not a distraction from building a strong relationship — it is an essential part of it.",
-        authorName: "Dr. Elena Rivera",
-        authorCredentials: "Licensed Marriage & Family Therapist (LMFT)",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

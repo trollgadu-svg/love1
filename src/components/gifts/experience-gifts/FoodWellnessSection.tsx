@@ -10,14 +10,14 @@ interface Props {
 export function FoodWellnessSection({ galleryItems }: Props) {
   return (
     <section id="food-experiences" className="bg-white px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         <div className="mb-12 text-center">
           <span className="text-xs font-light uppercase tracking-[0.4em] text-[#C9A96E]">05 — Food & Wellness</span>
           <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
             Food, Wine & Wellness{' '}
             <span className="font-serif italic text-[#C9A96E]">For Two</span>
           </h2>
-          <p className="mx-auto mt-4 max-w-7xl text-[#111111]/60">
+          <p className="mx-auto mt-4 max-w-6xl text-[#111111]/60">
             Shared meals and wellness rituals are a classic way to celebrate connection and restore balance together.
           </p>
         </div>

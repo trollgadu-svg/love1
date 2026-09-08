@@ -150,40 +150,40 @@ const article: Article = {
         title: "Small, consistent changes beat grand gestures",
         content:
           "One big apology does not rebuild trust. Small, consistent choices over months do. Show up. Be reliable. Speak kindly. Change the pattern. Grand gestures feel good in the moment but do not create lasting change. It is the daily, unremarkable choices that rebuild a relationship.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-both-must-want-it",
         title: "Both people must want to fix it",
         content:
           "You cannot carry a relationship alone. If only one person is doing the work, the relationship will not heal. Both partners must be willing to look at their own behaviour, take responsibility, and make changes. If your partner is not willing, you have a choice: accept the relationship as it is, or accept that it may be over.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-focus-on-your-part",
         title: "Focus on your part, not their part",
         content:
           "You cannot control your partner's behaviour. You can only control your own. Instead of waiting for them to change first, focus on what you can do differently. Often, when one person changes their side of the pattern, the whole dynamic shifts. Lead by example.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-be-patient",
         title: "Healing takes longer than you want it to",
         content:
           "Most people underestimate how long relationship repair takes. Initial improvement can happen in weeks, but deep healing takes months to a year. Be patient with the process and with each other. Progress is not linear — there will be setbacks. That is normal. Keep going.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-celebrate-progress",
         title: "Celebrate small wins along the way",
         content:
           "Relationship repair is hard work. Acknowledge the progress you are making, even if it feels small. 'We handled that conversation better than we would have three months ago' is worth celebrating. Recognising progress keeps both partners motivated and hopeful.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

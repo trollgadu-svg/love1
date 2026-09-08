@@ -3188,7 +3188,7 @@ const internalLinks = [
   { href: "/messages/proposal-messages", label: "Proposal Messages" },
   { href: "/quotes/love-proposal-quotes", label: "Love Proposal Quotes" },
   { href: "/love-letters/proposal-love-letters", label: "Proposal Love Letters" },
-  { href: "/love-tools/love-calculator", label: "Love Calculator" },
+  { href: "/love-games/love-calculator", label: "Love Calculator" },
   { href: "/love-tools/relationship-compatibility-test", label: "Relationship Compatibility Test" },
 ];
 
@@ -3505,7 +3505,7 @@ export default function BirthdayProposalIdeasPage() {
             </span>
             <span className="flex items-center gap-1.5">
               <Star size={12} className="text-yellow-500" aria-hidden="true" />
-              Expert Reviewed
+              editorially reviewed
             </span>
           </div>
         </div>
@@ -3575,7 +3575,7 @@ export default function BirthdayProposalIdeasPage() {
               <div className="mt-6 flex flex-wrap gap-4">
                 <div className="flex items-center gap-2 text-[11px] text-[#4a4a4a]/60">
                   <Shield size={12} className="text-green-600" aria-hidden="true" />
-                  <span>Expert-backed ideas</span>
+                  <span>editorially reviewed ideas</span>
                 </div>
                 <div className="flex items-center gap-2 text-[11px] text-[#4a4a4a]/60">
                   <CheckCircle size={12} className="text-green-600" aria-hidden="true" />
@@ -4665,7 +4665,7 @@ export default function BirthdayProposalIdeasPage() {
               <div className="mt-10 grid gap-6 sm:grid-cols-3">
                 <div className="rounded-xl border border-[#171717]/10 p-6">
                   <Shield size={24} className="text-[#B76E79]" aria-hidden="true" />
-                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Expert-Backed Content</h3>
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Editorially Reviewed Content</h3>
                   <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
                     Every birthday proposal guide is researched and reviewed by relationship experts, wedding planners, and celebration specialists to ensure accurate, actionable advice.
                   </p>
@@ -4823,7 +4823,7 @@ export default function BirthdayProposalIdeasPage() {
                   <ArrowRight size={14} className="text-[#B76E79]/40 transition-all duration-300 group-hover:text-[#B76E79] group-hover:translate-x-1" aria-hidden="true" />
                 </Link>
                 <Link
-                  href="/love-tools/love-calculator"
+                  href="/love-games/love-calculator"
                   className="group flex items-center justify-between border border-[#171717]/10 rounded-lg px-6 py-5 transition-all duration-300 hover:border-[#B76E79]/30 hover:bg-[#B76E79]/5"
                 >
                   <span className="text-[14px] font-medium text-[#171717] transition-colors duration-300 group-hover:text-[#B76E79]">Love Calculator</span>

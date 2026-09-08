@@ -113,7 +113,7 @@ export default function RegisterPage() {
 </div>
 
       {/* MAIN */}
-      <div className="relative z-10 w-full max-w-7xl grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+      <div className="relative z-10 w-full max-w-6xl grid lg:grid-cols-2 gap-10 lg:gap-20 items-center">
 
         {/* LEFT SIDE */}
         <div className="hidden lg:block">

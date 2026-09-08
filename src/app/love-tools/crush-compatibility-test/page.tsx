@@ -984,7 +984,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== HERO SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pt-6 sm:pt-16 lg:pt-24 pb-2 sm:pb-4" aria-label="Quiz introduction">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-12 items-center">
               {/* LEFT - Text Content */}
               <div className="text-center lg:text-left">
@@ -1117,7 +1117,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== FEATURED SNIPPETS SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Quick answers about crush compatibility" ref={snippetRef}>
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-blue-500/8 via-cyan-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1126,7 +1126,7 @@ export default function CrushCompatibilityTestPage() {
                     Crush Compatibility
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   Everything you need to know about crush compatibility, love quizzes, and relationship potential in a nutshell.
                 </p>
               </div>
@@ -1174,7 +1174,7 @@ export default function CrushCompatibilityTestPage() {
         {/* ========== QUIZ SECTION ========== */}
         {quizStarted && !quizComplete && (
           <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20 scroll-mt-20" aria-label="Quiz questions">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               {/* Progress Bar - Sticky */}
               <div className="sticky top-[70px] z-10 mb-4 sm:mb-6">
                 <div className="rounded-2xl bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.08] p-3 sm:p-4 shadow-[0_20px_60px_rgba(0,0,0,0.3)]">
@@ -1276,7 +1276,7 @@ export default function CrushCompatibilityTestPage() {
         {/* ========== LOADING STATE ========== */}
         {isCalculating && (
           <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Calculating results">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <GlassCard className="p-4 sm:p-14 text-center" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
                 <div className="w-16 h-16 sm:w-24 sm:h-24 rounded-full bg-gradient-to-r from-rose-600 to-amber-500 flex items-center justify-center mx-auto mb-4 sm:mb-6 shadow-[0_20px_50px_rgba(217,70,239,0.3)]">
                   <Sparkles className="w-8 h-8 sm:w-12 sm:h-12 text-white" aria-hidden="true" />
@@ -1296,7 +1296,7 @@ export default function CrushCompatibilityTestPage() {
         {/* ========== RESULTS SECTION ========== */}
         {quizComplete && !isCalculating && score !== null && (
           <section ref={resultRef} className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20 scroll-mt-20" aria-label="Your compatibility results">
-            <div className="max-w-7xl mx-auto">
+            <div className="max-w-6xl mx-auto">
               <GlassCard className="p-4 sm:p-14" glowColor="from-rose-500/10 via-pink-500/5 to-amber-500/5">
                 <div className="text-center mb-6 sm:mb-10">
                   <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 py-1.5 sm:px-5 sm:py-2 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.12em] sm:tracking-[0.18em] mb-4 sm:mb-6">
@@ -1322,7 +1322,7 @@ export default function CrushCompatibilityTestPage() {
                   </div>
 
                   {/* Description */}
-                  <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-7xl mx-auto font-medium mt-2 sm:mt-3 px-2 sm:px-0">
+                  <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-3 px-2 sm:px-0">
                     {category?.description}
                   </p>
                 </div>
@@ -1582,7 +1582,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== AI OVERVIEW SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Crush compatibility overview">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-violet-500/8 via-fuchsia-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1712,7 +1712,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== CRUSH SIGNALS ANALYSIS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Signs your crush may like you">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-rose-500/8 via-pink-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1721,7 +1721,7 @@ export default function CrushCompatibilityTestPage() {
                     Like You
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   Understanding these subtle signals can help you decode your crush's feelings and navigate your connection with more confidence.
                 </p>
               </div>
@@ -1745,7 +1745,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== RELATIONSHIP POTENTIAL ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="What makes two people compatible">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-transparent">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1754,7 +1754,7 @@ export default function CrushCompatibilityTestPage() {
                     Compatible?
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   True compatibility goes beyond surface-level attraction. Here are the key elements that create lasting, meaningful relationships.
                 </p>
               </div>
@@ -1778,7 +1778,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== COMPATIBILITY TIPS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="How to build a better connection">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1787,7 +1787,7 @@ export default function CrushCompatibilityTestPage() {
                     With Your Crush
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   Building a meaningful connection takes intention and authenticity. These tips can help you strengthen your bond naturally.
                 </p>
               </div>
@@ -1811,7 +1811,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== EEAT SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="About this quiz and disclaimers">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1887,7 +1887,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== FAQ SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Frequently asked questions">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1940,7 +1940,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== RELATED TOOLS ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-6 sm:pb-20" aria-label="Related love tools">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <GlassCard className="p-4 sm:p-14" glowColor="from-amber-500/8 via-rose-500/5 to-fuchsia-500/5">
               <div className="text-center mb-6 sm:mb-10">
                 <h2 className="text-[24px] sm:text-[40px] leading-tight tracking-[-1.5px] sm:tracking-[-2px] font-black mb-3 sm:mb-4">
@@ -1949,7 +1949,7 @@ export default function CrushCompatibilityTestPage() {
                     Love Tools
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-7xl mx-auto font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
                   Discover more relationship tools, quizzes, and calculators to deepen your understanding of love and compatibility.
                 </p>
               </div>
@@ -1981,7 +1981,7 @@ export default function CrushCompatibilityTestPage() {
 
         {/* ========== CTA SECTION ========== */}
         <section className="relative px-3 sm:px-6 lg:px-10 pb-8 sm:pb-20" aria-label="Discover more about your love life">
-          <div className="max-w-7xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <div className="relative overflow-hidden rounded-2xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-5 sm:p-14 text-center shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
               <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none">
                 <div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/15 via-white/5 to-transparent" />
@@ -1997,7 +1997,7 @@ export default function CrushCompatibilityTestPage() {
                     Your Love Life
                   </span>
                 </h2>
-                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-7xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
+                <p className="text-white/50 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
                   Explore LoveVerse's collection of quizzes, compatibility tests and relationship tools to deepen your understanding of love and connection.
                 </p>
                 <a

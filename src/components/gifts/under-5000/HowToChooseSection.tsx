@@ -5,10 +5,10 @@ export function HowToChooseSection() {
     <>
       {/* How to Choose a Premium Gift */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Buying Guide</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">How to Choose a Premium Gift Under ₹5,000 <span className="text-blue-600">($60)</span></h2>
-          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Follow our framework to select a gift that truly resonates.</p>
+          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Follow our framework to select a gift that truly resonates.</p>
 
           <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {[
@@ -31,10 +31,10 @@ export function HowToChooseSection() {
 
       {/* Luxury vs Personalized Gifts */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-blue-50/30">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Decision Guide</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Luxury vs. Personalized: Which Wins at ₹5,000 <span className="text-blue-600">($60)</span>?</h2>
-          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Both approaches have unique strengths. Here's how to decide.</p>
+          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Both approaches have unique strengths. Here's how to decide.</p>
 
           <div className="grid gap-8 lg:grid-cols-2">
             <div className="rounded-3xl border border-blue-200 bg-white p-8 sm:p-10 hover:shadow-xl transition-all">
@@ -82,10 +82,10 @@ export function HowToChooseSection() {
 
       {/* Gifts by Relationship Stage */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Relationship Guide</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Premium Gifts by Relationship Stage</h2>
-          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">The right gift depends on where you are in your journey together.</p>
+          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">The right gift depends on where you are in your journey together.</p>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
@@ -110,10 +110,10 @@ export function HowToChooseSection() {
 
       {/* Gifts by Personality */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-blue-50/30">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Personality Guide</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Gifts by Personality Type</h2>
-          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Match the gift to their unique personality for maximum impact.</p>
+          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Match the gift to their unique personality for maximum impact.</p>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
@@ -139,10 +139,10 @@ export function HowToChooseSection() {
 
       {/* Gifts to Avoid */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="flex items-center gap-3 mb-3"><AlertTriangle className="h-5 w-5 text-amber-500" /><p className="text-xs uppercase tracking-[0.35em] text-amber-600 mb-3 font-medium">Common Mistakes</p></div>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Premium Gifts to Avoid at ₹5,000 <span className="text-blue-600">($60)</span></h2>
-          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">Even at premium price points, some gifts miss the mark. Here's what to skip.</p>
+          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Even at premium price points, some gifts miss the mark. Here's what to skip.</p>
 
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {[
@@ -165,10 +165,10 @@ export function HowToChooseSection() {
 
       {/* Presentation & Wrapping Ideas */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-50 to-white">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <p className="text-xs uppercase tracking-[0.35em] text-blue-600 mb-3 font-medium">Presentation Guide</p>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Premium Presentation & Wrapping Ideas</h2>
-          <p className="text-gray-500 mb-16 max-w-7xl leading-relaxed">The reveal is half the magic. Make your ₹5,000 ($60) gift feel like a million bucks.</p>
+          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">The reveal is half the magic. Make your ₹5,000 ($60) gift feel like a million bucks.</p>
 
           <div className="grid gap-8 md:grid-cols-2">
             <div className="space-y-6">

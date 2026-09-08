@@ -6,7 +6,7 @@ import SectionDivider from "@/components/common/SectionDivider";
 
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+  title:"FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
   description:
     "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
   alternates: {
@@ -36,7 +36,13 @@ export const metadata: Metadata = {
     },
   };
 
-const faqs = [
+interface FaqItem {
+  question: string;
+  answer: string;
+  link?: { label: string; href: string };
+}
+
+const faqs: { category: string; items: FaqItem[] }[] = [
   {
     category: "Getting Started",
     items: [
@@ -60,6 +66,15 @@ const faqs = [
   {
     category: "Content & Usage",
     items: [
+      {
+        question: "How is LoveVerse content created?",
+        answer:
+          "LoveVerse content is planned and written by our in-house team and reviewed by the LoveVerse Editorial Team before publication. We are transparent about our research, fact-checking, corrections, and AI usage — you can read the full details in our Editorial Policy.",
+        link: {
+          label: "Read our Editorial Policy",
+          href: "/editorial-policy",
+        },
+      },
       {
         question: "Can I use LoveVerse proposal ideas for my own proposal?",
         answer:
@@ -123,7 +138,7 @@ const faqs = [
       {
         question: "How can I contact LoveVerse?",
         answer:
-          "You can reach us through our Contact page for support, feedback, questions, or partnership inquiries. We typically respond within 1-2 hours during business hours.",
+          "You can reach us through our Contact page for support, feedback, questions, or partnership inquiries. We aim to respond within 1-2 business days.",
       },
     ],
   },
@@ -138,8 +153,8 @@ export default function FAQPage() {
         <div className="absolute top-10 right-0 w-[400px] h-[400px] bg-pink-200/15 rounded-full blur-[120px]" />
         <div className="absolute bottom-0 left-0 w-[350px] h-[350px] bg-rose-200/15 rounded-full blur-[100px]" />
 
-        <div className="relative w-full max-w-7xl mx-auto px-5 sm:px-8">
-          <div className="text-center max-w-7xl mx-auto">
+        <div className="relative w-full max-w-6xl mx-auto px-5 sm:px-8">
+          <div className="text-center max-w-6xl mx-auto">
             <div className="inline-flex items-center gap-3 rounded-full border border-[#F0E6E9] bg-white/80 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
               <HelpCircle className="w-4 h-4 text-[#D16D8A]" />
               <span className="text-[11px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#D16D8A]">
@@ -183,7 +198,7 @@ export default function FAQPage() {
 
       {/* ===== QUICK LINKS ===== */}
       <section className="pb-16 lg:pb-20">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
             {faqs.map((group) => (
               <a
@@ -205,7 +220,7 @@ export default function FAQPage() {
 
       {/* ===== FAQ ACCORDIONS ===== */}
       <section className="pb-20 sm:pb-28">
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6">
+        <div className="w-full max-w-6xl mx-auto px-4 sm:px-6">
           {faqs.map((group, groupIndex) => (
             <div
               key={group.category}
@@ -240,6 +255,15 @@ export default function FAQPage() {
                       <p className="text-[#5F6675] text-[14px] sm:text-base lg:text-lg leading-[1.8] sm:leading-[1.9]">
                         {faq.answer}
                       </p>
+                      {faq.link && (
+                        <Link
+                          href={faq.link.href}
+                          className="mt-3 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors"
+                        >
+                          {faq.link.label}
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
+                      )}
                     </div>
                   </details>
                 ))}
@@ -252,13 +276,13 @@ export default function FAQPage() {
 
       {/* ===== STILL HAVE QUESTIONS ===== */}
       <section className="pb-24">
-        <div className="w-full max-w-7xl mx-auto px-5 sm:px-8">
+        <div className="w-full max-w-6xl mx-auto px-5 sm:px-8">
           <div className="relative overflow-hidden rounded-[32px] sm:rounded-[40px] bg-[#09122C] p-8 sm:p-12 lg:p-16 text-center">
             
             <div className="absolute right-0 top-0 w-[400px] h-[400px] bg-[#D16D8A]/10 blur-[120px]" />
             <div className="absolute left-0 bottom-0 w-[250px] h-[250px] bg-[#B76E79]/10 blur-[80px]" />
 
-            <div className="relative max-w-7xl mx-auto">
+            <div className="relative max-w-6xl mx-auto">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm px-5 py-2.5 shadow-sm mx-auto">
                 <MessageCircle className="w-4 h-4 text-[#E8A0BF]" />
                 <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase text-white/80">

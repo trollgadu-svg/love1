@@ -355,32 +355,32 @@ const article: Article = {
         title: "Love is often boring — and that is a good thing",
         content:
           "Movies teach us love is dramatic and intense. Real love is often quiet: grocery runs, shared silence, someone making you tea without being asked. If your love feels calm and steady, that is not a bad sign — it is a great one. The most passionate love stories often flourish in the quiet, unremarkable moments.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-pay-attention",
         title: "Pay attention to how they treat you on bad days",
         content:
           "Anyone can love you when you are fun and easy. Look at how they respond when you are sick, stressed, struggling, or not at your best. That is where real love lives. A partner who shows up consistently on hard days is a partner who truly loves you.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-love-is-verb",
         title: "Love is a verb, not just a feeling",
         content:
           "Love is not just something you feel — it is something you do. It shows up in choices, actions, and consistent behaviour over time. If someone says they love you but their actions do not match, believe the actions. Real love is demonstrated through thousands of small, consistent choices.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-dont-confuse-intensity",
         title: "Do not confuse intensity with depth",
         content:
           "Early relationships can feel incredibly intense. That intensity is often mistaken for love. But intensity is not depth. Depth is built over time through shared experiences, vulnerability, conflict navigated well, and consistent care. Give relationships time before deciding it is love.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

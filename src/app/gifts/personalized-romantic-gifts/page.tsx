@@ -230,7 +230,7 @@ export default function PersonalizedRomanticGiftsPage() {
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0a]/30 via-[#0a0a0a]/70 to-[#0a0a0a]" />
-        <div className="relative z-10 mx-auto flex min-h-[90vh] max-w-7xl flex-col items-center justify-center px-6 text-center">
+        <div className="relative z-10 mx-auto flex min-h-[90vh] max-w-6xl flex-col items-center justify-center px-6 text-center">
           <span className="text-[10px] font-light uppercase tracking-[0.5em] text-[#C9A96E] motion-safe:animate-[fadeUp_0.6s_ease-out_both]">
             LoveVerse Gifts
           </span>
@@ -313,7 +313,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 02 · DISCOVER (editorial gallery) ===== */}
       <section id="discover" className="bg-white px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="text-center">
             <SectionNumber num="02" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -367,7 +367,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 03 · EDITOR'S CHOICE ===== */}
       <section className="bg-[#F8F5EF] px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <SectionNumber num="03" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -453,7 +453,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 04 · LOVE LANGUAGE GUIDE ===== */}
       <section className="bg-white px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="text-center">
             <SectionNumber num="04" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -490,7 +490,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 05 · FOR HER ===== */}
       <section id="for-her" className="bg-[#F8F5EF] px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <SectionNumber num="05" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -587,7 +587,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 06 · FOR HIM ===== */}
       <section id="for-him" className="bg-white px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <SectionNumber num="06" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -684,7 +684,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 07 · BESPOKE & LUXURY ===== */}
       <section id="luxury" className="bg-[#0a0a0a] px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <SectionNumber num="07" />
             <h2 className="mt-4 text-3xl font-extralight text-white sm:text-4xl lg:text-5xl">
@@ -734,7 +734,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 08 · BUYING GUIDE ===== */}
       <section id="guide" className="bg-[#F8F5EF] px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <SectionNumber num="08" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -824,7 +824,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 09 · MISTAKES + RELATIONSHIP STAGE ===== */}
       <section className="bg-white px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-20 text-center">
             <SectionNumber num="09" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -931,7 +931,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 11 · COLLECTIONS ===== */}
       <section id="collections" className="bg-white px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <SectionNumber num="11" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -966,7 +966,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
       {/* ===== 12 · RELATED GUIDES ===== */}
       <section className="bg-[#F8F5EF] px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <SectionNumber num="12" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
@@ -1040,7 +1040,7 @@ export default function PersonalizedRomanticGiftsPage() {
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a0a]/60 via-[#0a0a0a] to-[#0a0a0a]" />
-        <div className="relative mx-auto max-w-7xl text-center">
+        <div className="relative mx-auto max-w-6xl text-center">
           <span className="text-[10px] font-light uppercase tracking-[0.5em] text-[#C9A96E]/60">LoveVerse</span>
           <blockquote className="mt-8 text-2xl font-extralight leading-snug text-white sm:text-3xl lg:text-4xl">
             &ldquo;A personalized gift is not just an object. It is a moment wrapped in meaning, designed for one person, and destined to be remembered forever.&rdquo;

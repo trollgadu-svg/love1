@@ -144,7 +144,7 @@ function Tag({ t, color }: { t: string; color: string }) {
 }
 
 export default function ExperienceCards() {
-  const reduce = useReducedMotion();
+  const reduce = useReducedMotion() ?? false;
   return (
     <section id="experiences" className="relative overflow-hidden bg-[#0B0710] px-4 py-20 sm:px-6 sm:py-28" aria-label="Three surprise experiences">
       <div className="mx-auto max-w-6xl">

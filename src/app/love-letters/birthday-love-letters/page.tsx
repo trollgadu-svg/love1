@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"75+ Best Birthday Love Letters – Romantic Wishes| LoveVerse",
+  title:"15+ Best Birthday Love Letters – Romantic Wishes| LoveVerse",
 
   description:
-    "Discover 75+ romantic birthday love letters, heartfelt birthday messages, emotional letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, or husband to make their special day unforgettable.",
+    "Discover 15 romantic birthday love letters, heartfelt birthday messages, emotional letter examples, and ready-to-copy templates for your girlfriend, boyfriend, wife, or husband to make their special day unforgettable.",
 
   keywords: [
     "birthday love letters",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "75+ Birthday Love Letters – Romantic Birthday Wishes & Messages (2026) | LoveVerse",
+      "15+ Birthday Love Letters – Romantic Birthday Wishes & Messages (2026) | LoveVerse",
 
     description:
       "Read romantic birthday love letters, heartfelt birthday wishes, emotional messages, and meaningful letter templates to celebrate your partner's special day.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "75+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
+    title: "15+ Best Birthday Love Letters – Romantic Wishes (2026) | LoveVerse",
 
     description:
       "Discover romantic birthday love letters, heartfelt birthday wishes, emotional messages, and ready-to-use birthday letter templates for your loved one.",

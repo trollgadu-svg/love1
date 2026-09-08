@@ -413,7 +413,7 @@ function TrustIndicators() {
           <path d="M9 12l2 2 4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" strokeWidth="1.5" fill="currentColor" opacity="0.25" />
         </svg>
-        <span className="text-xs font-light" style={{ color: '#B8956E' }}>Expert-reviewed</span>
+        <span className="text-xs font-light" style={{ color: '#B8956E' }}>Editorially reviewed</span>
       </div>
       <div className="flex items-center gap-1.5">
         <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" style={{ color: '#C98A8A' }}>
@@ -1439,7 +1439,7 @@ export function RelationshipAdvisor() {
                     onMouseEnter={(e) => { e.currentTarget.style.color = '#B07A7A'; }}
                     onMouseLeave={(e) => { e.currentTarget.style.color = '#C98A8A'; }}
                   >
-                    Browse all expert guides
+                    Browse all Editorial Guides
                     <svg className="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                     </svg>
@@ -1555,7 +1555,7 @@ export function RelationshipAdvisor() {
             {/* ── Disclaimer ── */}
             <div className="mt-6 animate-fade-slide-up">
               <p className="text-xs leading-relaxed text-center font-light" style={{ color: 'rgba(139,115,85,0.35)' }}>
-                This guidance is drawn from expert-reviewed relationship articles. Not a substitute for professional therapy.
+                This guidance is drawn from editorially reviewed relationship articles. Not a substitute for professional therapy.
               </p>
             </div>
 
@@ -1656,7 +1656,7 @@ export function RelationshipAdvisor() {
 
             <div className="mt-10 text-center">
               <p className="text-xs font-light" style={{ color: 'rgba(139,115,85,0.2)' }}>
-                Powered by LoveVerse · {articles.length} expert guides
+                Powered by LoveVerse · {articles.length} Editorial Guides
               </p>
             </div>
           </div>

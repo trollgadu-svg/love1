@@ -107,7 +107,7 @@ export default function ChristmasGiftsPage() {
         />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70" />
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.4em] text-red-300 mb-6">LoveVerse Holiday Collection</p>
           <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
             Romantic Christmas Gifts
@@ -135,11 +135,11 @@ export default function ChristmasGiftsPage() {
 
       {/* FEATURED COLLECTIONS */}
       <section id="gift-guides" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-600">Curated Collections</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Christmas Gifts By Recipient</h2>
-            <p className="text-gray-600 mt-4 max-w-7xl mx-auto">Find the perfect Christmas gift for your partner.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Find the perfect Christmas gift for your partner.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
@@ -173,11 +173,11 @@ export default function ChristmasGiftsPage() {
 
       {/* BUDGET SECTION */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-500">By Budget</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Christmas Gifts For Every Budget</h2>
-            <p className="text-gray-600 max-w-7xl mx-auto mt-4">Thoughtful holiday gifts at every price point.</p>
+            <p className="text-gray-600 max-w-6xl mx-auto mt-4">Thoughtful holiday gifts at every price point.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
             {[
@@ -232,7 +232,7 @@ export default function ChristmasGiftsPage() {
 
       {/* EDITORIAL CONTENT */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto prose prose-red prose-lg">
+        <div className="max-w-6xl mx-auto prose prose-red prose-lg">
           <h2>How To Choose The Perfect Christmas Gift</h2>
           <p>Christmas is a season of warmth, togetherness, and love. The most romantic Christmas gifts feel chosen with intention — they reflect your partner's heart and create memories that outlast the holiday season.</p>
           
@@ -254,7 +254,7 @@ export default function ChristmasGiftsPage() {
 
       {/* HIGH-VOLUME SECTIONS */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-        <div className="max-w-7xl mx-auto space-y-12">
+        <div className="max-w-6xl mx-auto space-y-12">
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts For Girlfriend</h2>
             <p className="text-gray-600 leading-relaxed">
@@ -306,7 +306,7 @@ export default function ChristmasGiftsPage() {
 
       {/* 25 BEST CHRISTMAS GIFT IDEAS LIST */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-600">Curated Selection</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">25 Best Christmas Gift Ideas</h2>
@@ -352,7 +352,7 @@ export default function ChristmasGiftsPage() {
 
       {/* OCCASION INTERLINKS */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-600">Gift Ideas By Occasion</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Explore More Gift Guides</h2>
@@ -393,12 +393,12 @@ export default function ChristmasGiftsPage() {
 
       {/* FAQ */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-600">Frequently Asked Questions</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Christmas Gift FAQs</h2>
           </div>
-          <div className="mx-auto max-w-7xl space-y-4">
+          <div className="mx-auto max-w-6xl space-y-4">
             {faqs.map((faq, i) => (
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
@@ -418,10 +418,10 @@ export default function ChristmasGiftsPage() {
 
       {/* CTA */}
       <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] text-white">
-        <div className="max-w-7xl mx-auto text-center">
+        <div className="max-w-6xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-300 mb-6">LoveVerse Holiday Collection</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">Make this Christmas one they will never forget.</h2>
-          <p className="mt-8 text-base sm:text-lg max-w-7xl mx-auto text-red-100">
+          <p className="mt-8 text-base sm:text-lg max-w-6xl mx-auto text-red-100">
             The most romantic holiday gifts are chosen with intention and presented with love.<br />LoveVerse helps you create Christmas magic that lasts a lifetime.
           </p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">

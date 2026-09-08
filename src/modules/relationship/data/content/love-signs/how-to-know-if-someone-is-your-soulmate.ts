@@ -285,32 +285,32 @@ const article: Article = {
         title: "Focus on building, not finding",
         content:
           "The most fulfilling relationships are built, not found. Instead of searching for a pre-made perfect match, focus on being a good partner and building a connection with someone who shares your values and commitment to growth. A soulmate is someone you grow with, not someone you stumble upon.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "Certified Relationship Coach",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-self",
         title: "Become the partner you are looking for",
         content:
           "Before searching for a soulmate, focus on becoming the kind of partner you would want to be with. Work on your emotional health, communication skills, and self-awareness. The healthiest relationships are between two people who have done their own inner work.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "Certified Relationship Coach",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-choice",
         title: "Love is a choice, not just a feeling",
         content:
           "Soulmate connections are sustained through daily choices — choosing to communicate, to be vulnerable, to forgive, to prioritise each other. Feelings fluctuate, but commitment is a choice. The couples who stay connected are the ones who keep choosing each other.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "Certified Relationship Coach",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-realism",
         title: "Keep expectations grounded in reality",
         content:
           "Unrealistic soulmate expectations can sabotage a perfectly good relationship. No one will meet every need or understand you without communication. Keep your expectations grounded in reality, and you will be able to appreciate the genuine, imperfect, beautiful connection you have.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "Certified Relationship Coach",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [

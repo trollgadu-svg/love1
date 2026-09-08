@@ -14,10 +14,10 @@ import {
   CheckCircle
 } from "lucide-react";
 
-const optimizedTitle = getSEOTitle(__filename);
+
 
 export const metadata = {
-  title: optimizedTitle || "Best Romantic Destinations & Honeymoon Guides for Couples (2026) | LoveVerse",
+  title:"Best Romantic Destinations & Honeymoon Guides for Couples (2026) | LoveVerse",
 
   description:
     "Discover romantic destinations, honeymoon guides, proposal destinations, luxury couple getaways, travel itineraries and unforgettable love-inspired adventures worldwide.",
@@ -123,7 +123,7 @@ const footerHubLinks = [
     { title: "Maldives Guide", href: "/travel/romantic-destinations/maldives-honeymoon-guide" },
     { title: "Bali Guide", href: "/travel/romantic-destinations/bali-for-couples" },
     { title: "Santorini Guide", href: "/travel/romantic-destinations/santorini-romance-guide" },
-    { title: "Stargazing For Couples", href: "/travel/romantic-destinations/stargazing-for-couples" },
+    { title: "Udaipur Romance Guide", href: "/travel/romantic-destinations/udaipur-romance-guide" },
   ]},
   { category: "Relationships", links: [
     { title: "Date Ideas", href: "/date-ideas" },
@@ -307,7 +307,7 @@ export default function TravelPage() {
         </section>
 
         {/* ─────── CURATED ESCAPES ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-12 md:py-20">
+        <section className="max-w-6xl mx-auto px-5 py-12 md:py-20">
           <div className="text-center mb-8 md:mb-14">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Curated Collections</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -385,7 +385,7 @@ export default function TravelPage() {
         </section>
 
         {/* ─────── MOST LOVED DESTINATIONS ─────── */}
-        <section id="collection" className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+        <section id="collection" className="max-w-6xl mx-auto px-5 py-8 md:py-16">
           <div className="text-center mb-6 md:mb-10">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Editor's Pick</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
@@ -420,7 +420,7 @@ export default function TravelPage() {
         </section>
 
         {/* ─────── THE COMPLETE COLLECTION ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16">
           <div className="flex items-center justify-between mb-6 md:mb-10">
             <div>
               <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-2">The Complete Collection</p>
@@ -1120,7 +1120,7 @@ export default function TravelPage() {
         </section>
 
         {/* ─────── FOOTER INTERLINK HUB ─────── */}
-        <section className="max-w-7xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-12">
             <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Explore LoveVerse</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">

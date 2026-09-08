@@ -139,7 +139,7 @@ export const SectionWrapper = memo(function SectionWrapper({
 }: SectionWrapperProps) {
   return (
     <Tag id={id} className={`py-16 px-4 sm:px-6 lg:px-8 ${className}`}>
-      <div className="mx-auto max-w-7xl">{children}</div>
+      <div className="mx-auto max-w-6xl">{children}</div>
     </Tag>
   );
 });

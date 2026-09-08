@@ -118,7 +118,7 @@ export const categoryContent: Record<string, CategoryContent> = {
       ]},
       { title: "Stress Relief", paragraphs: [
         "Life gets stressful, and couples often need a way to decompress together. Funny would you rather questions provide the perfect escape from daily pressures. When you're laughing at ridiculous scenarios, you're not thinking about work deadlines, bills, or responsibilities.",
-        "Laughter has been scientifically proven to reduce cortisol levels, lower blood pressure, and boost immune function. By making funny questions a regular part of your relationship, you're actively improving both your mental and physical health together.",
+        "Research has shown that laughter can help reduce stress hormones like cortisol and support cardiovascular health. By making funny questions a regular part of your relationship, you're actively improving both your mental and physical health together.",
       ]},
       { title: "Personality Insights", paragraphs: [
         "Your partner's sense of humor reveals more about their personality than you might think. When they choose between two hilarious options, you learn about how they think, what they find funny, and what kind of scenarios appeal to them.",

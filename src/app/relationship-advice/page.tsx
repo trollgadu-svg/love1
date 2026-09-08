@@ -73,15 +73,15 @@ const TRUST_PILLARS = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
       </svg>
     ),
-    title: "Research-Backed",
-    description: "Every guide is grounded in established therapeutic frameworks including Gottman Method and attachment theory.",
+    title: "Research-Informed",
+    description: "Guides draw on widely published relationship frameworks — including attachment theory and Gottman research — with sources cited where claims are made.",
     color: "from-rose-500/20 to-rose-400/5",
     border: "border-rose-500/20",
     iconColor: "text-rose-400",
   
     openGraph: {
-      title: "Research-Backed",
-      description: "Every guide is grounded in established therapeutic frameworks including Gottman Method and attachment theory.",
+      title: "Research-Informed",
+      description: "Guides draw on widely published relationship frameworks — including attachment theory and Gottman research — with sources cited where claims are made.",
       url: "https://www.myloveverse.com/relationship-advice",
       type: "website",
       siteName: "LoveVerse",
@@ -90,14 +90,14 @@ const TRUST_PILLARS = [
           url: "/og/loveverse-og.jpg",
           width: 1200,
           height: 630,
-          alt: "Research-Backed",
+          alt: "Research-Informed",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Research-Backed",
-      description: "Every guide is grounded in established therapeutic frameworks including Gottman Method and attachment theory.",
+      title: "Research-Informed",
+      description: "Guides draw on widely published relationship frameworks — including attachment theory and Gottman research — with sources cited where claims are made.",
       images: ["/og/loveverse-og.jpg"],
     },
   },
@@ -107,8 +107,8 @@ const TRUST_PILLARS = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-    title: "Expert-Reviewed",
-    description: "Licensed therapists and certified relationship coaches review each article for accuracy and clinical soundness.",
+    title: "Editorial Review",
+    description: "Every guide is written and reviewed by the LoveVerse Editorial Team and updated regularly so the advice stays practical, current, and clearly labeled as informational.",
     color: "from-purple-500/20 to-purple-400/5",
     border: "border-purple-500/20",
     iconColor: "text-purple-400",
@@ -327,7 +327,7 @@ export default function RelationshipAdviceHomePage() {
               name: SITE_NAME,
               url: SITE_URL,
               logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png` },
-              description: "LoveVerse is the premium relationship advice platform offering expert-backed guides, tools, and resources.",
+              description: "LoveVerse is an online publication offering relationship advice, tools, and resources for couples.",
               sameAs: [
                 "https://twitter.com/myloveverse",
                 "https://instagram.com/myloveverseofficial",
@@ -397,8 +397,8 @@ export default function RelationshipAdviceHomePage() {
 
           {/* Luxury subtitle */}
           <p className="text-lg sm:text-xl text-white/60 leading-relaxed max-w-2xl mb-8">
-            Expert-backed guides on communication, trust, dating, breakups, marriage and more — written by
-            licensed therapists and reviewed by our editorial team. Free, private, and always up to date.
+            Research-informed guides on communication, trust, dating, breakups, marriage and more —
+            written and reviewed by our editorial team. Free, private, and always up to date.
           </p>
 
           {/* CTA buttons */}
@@ -432,15 +432,15 @@ export default function RelationshipAdviceHomePage() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6">
             <div className="rounded-xl border border-white/5 bg-white/[0.03] backdrop-blur-sm px-4 py-3">
               <p className="text-2xl sm:text-3xl font-bold text-white">{totalArticles}</p>
-              <p className="text-xs sm:text-sm text-white/40 mt-1">Expert Guides</p>
+              <p className="text-xs sm:text-sm text-white/40 mt-1">Editorial Guides</p>
             </div>
             <div className="rounded-xl border border-white/5 bg-white/[0.03] backdrop-blur-sm px-4 py-3">
               <p className="text-2xl sm:text-3xl font-bold text-white">{totalCategories}</p>
               <p className="text-xs sm:text-sm text-white/40 mt-1">Categories</p>
             </div>
             <div className="rounded-xl border border-white/5 bg-white/[0.03] backdrop-blur-sm px-4 py-3">
-              <p className="text-2xl sm:text-3xl font-bold text-white">3</p>
-              <p className="text-xs sm:text-sm text-white/40 mt-1">Expert Authors</p>
+              <p className="text-2xl sm:text-3xl font-bold text-white">1</p>
+              <p className="text-xs sm:text-sm text-white/40 mt-1">Editorial Team</p>
             </div>
             <div className="rounded-xl border border-white/5 bg-white/[0.03] backdrop-blur-sm px-4 py-3">
               <p className="text-2xl sm:text-3xl font-bold text-white">{Math.round(totalReadingTime / totalArticles)}</p>
@@ -467,7 +467,7 @@ export default function RelationshipAdviceHomePage() {
           <p className="text-lg sm:text-xl text-white/70 leading-relaxed max-w-3xl mb-6">
             <span className="text-white font-medium">Relationship advice</span> is expert or experience-based guidance
             that helps people improve communication, trust, emotional connection, and long-term relationship success.
-            At LoveVerse, we provide therapist-backed, research-driven advice on every major relationship topic —
+            At LoveVerse, we provide research-informed, editorially reviewed advice on every major relationship topic —
             from red flags and green flags to communication, trust, dating, breakups, marriage, and more.
           </p>
 
@@ -485,9 +485,9 @@ export default function RelationshipAdviceHomePage() {
                 a breakup. It is equally valuable for individuals seeking self-growth and couples looking to strengthen their bond.
               </p>
               <p>
-                <strong className="text-white/80">How can LoveVerse help?</strong> LoveVerse offers fact-checked,
-                expert-reviewed guides across 15 categories, free relationship quizzes, compatibility tools, and an
-                AI-powered advisor. Every resource is designed to give you actionable, compassionate guidance you can trust.
+                <strong className="text-white/80">How can LoveVerse help?</strong> LoveVerse offers
+                editorially reviewed guides across the major relationship categories, free relationship quizzes, compatibility
+                tools, and an AI-powered advisor. Every resource is designed to give you actionable, compassionate guidance you can trust.
               </p>
               <p>
                 <strong className="text-white/80">What topics are covered?</strong> Our hub covers red flags, green flags,
@@ -495,9 +495,10 @@ export default function RelationshipAdviceHomePage() {
                 self love, conflict resolution, attachment styles, boundaries, family relationships, and first relationships.
               </p>
               <p>
-                <strong className="text-white/80">Why trust LoveVerse?</strong> Every guide is written or reviewed by
-                licensed relationship professionals, fact-checked by our editorial team, and grounded in established
-                therapeutic frameworks like Gottman Method and attachment theory.
+                <strong className="text-white/80">Why trust LoveVerse?</strong> Our guides are researched using
+                reliable published sources, reviewed by the LoveVerse Editorial Team, and clearly labeled as
+                informational rather than professional counseling. Where they draw on established frameworks
+                such as Gottman relationship research and attachment theory, we attribute them honestly.
               </p>
             </div>
           </details>
@@ -906,7 +907,7 @@ export default function RelationshipAdviceHomePage() {
               Get Weekly Relationship Insights
             </h2>
             <p className="text-white/50 mb-6">
-              Expert advice delivered to your inbox every week. Free, no spam, unsubscribe anytime.
+              Practical advice delivered to your inbox every week. Free, no spam, unsubscribe anytime.
             </p>
             <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" action="#">
               <input
@@ -938,7 +939,7 @@ export default function RelationshipAdviceHomePage() {
               Your Healthier Relationship Starts Here
             </h2>
             <p className="text-lg text-white/50 mb-8 max-w-xl mx-auto">
-              Thousands of readers trust LoveVerse for expert, compassionate relationship guidance.
+              Readers trust LoveVerse for practical, compassionate relationship guidance.
               Start your journey today — free, private, and always here when you need it.
             </p>
             <div className="flex flex-wrap justify-center gap-4">

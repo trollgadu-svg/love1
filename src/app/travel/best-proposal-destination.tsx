@@ -507,7 +507,7 @@ export default function BestProposalDestinationPage() {
         <p>Historic cities like Prague and Udaipur offer palace settings, timeless architecture and storybook backdrops.</p>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 py-12">
+      <section className="max-w-6xl mx-auto px-4 py-12">
         <h2 className="text-3xl font-black mb-8">Related Proposal Guides</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
           {destinations.map((destination) => (
@@ -523,7 +523,7 @@ export default function BestProposalDestinationPage() {
         </div>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 py-12">
+      <section className="max-w-6xl mx-auto px-4 py-12">
         <h2 className="text-3xl font-black mb-6">Proposal Ideas & Romantic Destinations</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
           {[
@@ -605,7 +605,7 @@ export default function BestProposalDestinationPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
 
-      <section className="max-w-7xl mx-auto px-4 py-12 overflow-x-auto">
+      <section className="max-w-6xl mx-auto px-4 py-12 overflow-x-auto">
         <h2 id="destination-comparison" className="text-3xl font-black mb-6">Destination Comparison</h2>
         <table className="w-full table-auto bg-white rounded-2xl overflow-hidden text-left">
           <thead className="bg-gray-50">
@@ -694,7 +694,7 @@ export default function BestProposalDestinationPage() {
         </p>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 py-12">
+      <section className="max-w-6xl mx-auto px-4 py-12">
         <h2 className="text-3xl font-black mb-8 text-center">Explore More from LoveVerse</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
           <Link href="/travel/proposal-destinations" className="bg-white rounded-2xl p-4 shadow text-center">Best Proposal Destinations</Link>

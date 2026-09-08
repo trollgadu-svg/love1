@@ -3551,7 +3551,7 @@ export default function LowBudgetProposalIdeasPage() {
             </span>
             <span className="flex items-center gap-1.5">
               <Star size={12} className="text-yellow-500" aria-hidden="true" />
-              Expert Reviewed
+              editorially reviewed
             </span>
           </div>
         </div>
@@ -3621,7 +3621,7 @@ export default function LowBudgetProposalIdeasPage() {
               <div className="mt-6 flex flex-wrap gap-4">
                 <div className="flex items-center gap-2 text-[11px] text-[#4a4a4a]/60">
                   <Shield size={12} className="text-green-600" aria-hidden="true" />
-                  <span>Expert-backed ideas</span>
+                  <span>editorially reviewed ideas</span>
                 </div>
                 <div className="flex items-center gap-2 text-[11px] text-[#4a4a4a]/60">
                   <CheckCircle size={12} className="text-green-600" aria-hidden="true" />
@@ -4507,7 +4507,7 @@ export default function LowBudgetProposalIdeasPage() {
               <div className="mt-10 grid gap-6 sm:grid-cols-3">
                 <div className="rounded-xl border border-[#171717]/10 p-6">
                   <Shield size={24} className="text-[#B76E79]" aria-hidden="true" />
-                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Expert-Backed Content</h3>
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Editorially Reviewed Content</h3>
                   <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
                     Every proposal guide is researched and reviewed by relationship experts, wedding planners, and budget specialists to ensure accuracy and actionable advice.
                   </p>

@@ -1041,7 +1041,7 @@ export default function JaipurProposalIdeasPage() {
           </div>
         </div>
 
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="lg:grid lg:grid-cols-[280px_1fr] lg:gap-12">
             {/* SIDEBAR */}
             <aside className="hidden lg:block pt-16" aria-label="Table of Contents">

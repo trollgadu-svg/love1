@@ -6,7 +6,7 @@ import { personalizedGifts } from '@/data/gifts-for-wife/data';
 export const PersonalizedSection = memo(function PersonalizedSection() {
   return (
     <section id="personalized" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-6xl mx-auto">
         <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
           Personalized Gifts For Wife
         </h2>

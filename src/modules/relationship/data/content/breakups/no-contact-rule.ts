@@ -65,7 +65,7 @@ const article: Article = {
   difficulty: "Beginner",
   readingLevel: "Basic",
   lastReviewed: "2026-07-07",
-  reviewedBy: "Sophia Laurent, MA in Counselling Psychology",
+  reviewedBy: "LoveVerse Editorial Team",
   relatedKeywords: [
     "does no contact rule work",
     "how to do no contact after breakup",
@@ -702,7 +702,7 @@ const article: Article = {
             type: "action-box",
             title: "You Are Not Alone in This",
             description:
-              "Healing from a breakup is one of the hardest emotional experiences most of us go through. LoveVerse is here with compassionate, expert-backed guidance for every step of your journey.",
+              "Healing from a breakup is one of the hardest emotional experiences most of us go through. LoveVerse is here with compassionate, editorially reviewed guidance for every step of your journey.",
             buttonText: "Explore Relationship Advice",
             buttonHref: "/relationship-advice",
           },
@@ -753,24 +753,24 @@ const article: Article = {
         title: "Journal Before You React",
         content:
           "Before you send a message to your ex, write it in your journal first. Read it back to yourself. Most of what we want to say in the heat of emotion is for our own processing, not for their eyes. Give yourself 24 hours before deciding whether the message still needs to be sent.",
-        authorName: "Sophia Laurent",
-        authorCredentials: "MA in Counselling Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "et-nc-block",
         title: "Block Early, Block Completely",
         content:
           "The single best thing you can do to protect your no contact is block your ex on every platform before the urge to check hits. You can unblock later when you are healed. Temporarily blocking is not petty — it is a practical boundary that protects your healing.",
-        authorName: "Sophia Laurent",
-        authorCredentials: "MA in Counselling Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "et-nc-plan",
         title: "Plan Ahead for Hard Moments",
         content:
           "You know the hard moments are coming — the places you used to go together, the songs that remind you of them, the time of day you used to call. Plan for these moments before they happen. Have a response ready: a friend to call, a place to go, an activity to redirect your attention.",
-        authorName: "Sophia Laurent",
-        authorCredentials: "MA in Counselling Psychology",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     summary:

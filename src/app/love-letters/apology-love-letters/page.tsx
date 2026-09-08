@@ -4,10 +4,10 @@ import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategor
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"75+ Best Apology Love Letters – Forgiveness | LoveVerse",
+  title:"20+ Best Apology Love Letters – Forgiveness | LoveVerse",
 
   description:
-    "Discover 75+ heartfelt apology love letters, sincere sorry messages, forgiveness letter examples, and ready-to-use templates to rebuild trust, heal relationships, and reconnect with your loved one.",
+    "Discover 20 heartfelt apology love letters, sincere sorry messages, forgiveness letter examples, and ready-to-use templates to rebuild trust, heal relationships, and reconnect with your loved one.",
 
   keywords: [
     "apology love letters",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "75+ Apology Love Letters – Sorry Messages & Forgiveness Letters (2026) | LoveVerse",
+      "20+ Apology Love Letters – Sorry Messages & Forgiveness Letters (2026) | LoveVerse",
 
     description:
       "Read heartfelt apology love letters, sincere sorry messages, forgiveness letter examples, and meaningful words to rebuild trust and reconnect with your loved one.",
@@ -92,7 +92,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "75+ Best Apology Love Letters – Forgiveness (2026) | LoveVerse",
+    title: "20+ Best Apology Love Letters – Forgiveness (2026) | LoveVerse",
 
     description:
       "Discover heartfelt apology love letters, sincere sorry messages, and forgiveness letter templates to heal your relationship.",

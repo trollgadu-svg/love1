@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { proposalIdeas } from "@/data/proposalIdeas"
-import { getSEOTitle } from '@/lib/seo-utils';
+
 import { memo } from "react";
 
 // ─── Static Data ────────────────────────────────────────────────────────────
@@ -11,16 +11,15 @@ const PAGE_URL = `${SITE_URL}/authors/loveverse-editorial-team`;
 const LOGO_URL = `${SITE_URL}/logo.png`;
 const SITE_NAME = "LoveVerse";
 
-const optimizedTitle = getSEOTitle(__filename);
 
 const expertise = [
   {
-    title: optimizedTitle || "LoveVerse Editorial Team | Relationship & Wedding Experts | LoveVerse",
+    title:"LoveVerse Editorial Team | Relationship & Wedding Content | LoveVerse",
     desc: "200+ detailed proposal guides covering every style, budget, and destination.",
   },
   {
     title: "Relationship Advice",
-    desc: "Expert-backed guidance on communication, commitment, and building lasting partnerships.",
+    desc: "Informational, research-informed guidance on communication, commitment, and building lasting partnerships.",
   },
   {
     title: "Wedding Planning",
@@ -33,10 +32,10 @@ const expertise = [
 ] as const;
 
 const trustIndicators = [
-  "✓ Expert Reviewed",
+  "✓ Editorially Reviewed",
   "✓ Updated Regularly",
-  "✓ Relationship Specialists",
-  "✓ Wedding Planning Experts",
+  "✓ Research-Informed",
+  "✓ Independent Content",
 ] as const;
 
 const stats = [
@@ -49,15 +48,11 @@ const stats = [
 const editorialProcess = [
   {
     title: "Research",
-    desc: "Every guide begins with thorough research across industry sources, expert interviews, and real-couple experiences.",
+    desc: "Every guide begins with research across reliable published sources, official tourism and industry information, and practical real-couple experiences.",
   },
   {
-    title: "Fact Checking",
-    desc: "All statistics, claims, and recommendations are verified against authoritative sources before publication.",
-  },
-  {
-    title: "Expert Review",
-    desc: "Content is reviewed by wedding planners, relationship counselors, or industry professionals.",
+    title: "Editing & Review",
+    desc: "Drafts are edited and reviewed by the LoveVerse editorial team for clarity, accuracy, and usefulness before publication.",
   },
   {
     title: "Regular Updates",
@@ -86,29 +81,29 @@ const trustedSources = [
 ] as const;
 
 const contentStandards = [
-  "Researched using authoritative sources",
-  "Reviewed by industry professionals",
+  "Researched using reliable published sources",
+  "Edited and reviewed before publication",
   "Updated regularly to maintain accuracy",
-  "Fact-checked before publication",
+  "Checked for factual claims and citations",
   "Written for readers first, not search engines",
 ] as const;
 
 const trustReasons = [
   {
     title: "Editorial Standards",
-    desc: "Every piece of content follows a strict editorial framework: research, outline, expert review, and publication.",
+    desc: "Every piece of content follows a clear editorial framework: research, outline, review, and publication.",
   },
   {
     title: "Independent Research",
-    desc: "Our team conducts independent research, consulting real couples, wedding planners, and relationship experts.",
+    desc: "Our team researches each topic using reliable published sources and practical, real-world experience.",
   },
   {
     title: "Regular Updates",
     desc: "We continuously review and refresh our content to ensure it remains accurate, relevant, and helpful.",
   },
   {
-    title: "Expert Review",
-    desc: "Content is reviewed by qualified professionals before publication to ensure accuracy and reliability.",
+    title: "Editorial Review",
+    desc: "Drafts are reviewed by the LoveVerse editorial team before publication to ensure accuracy and reliability.",
   },
   {
     title: "Reader Focus",
@@ -120,7 +115,7 @@ const faqItems = [
   {
     question: "Who writes LoveVerse articles?",
     answer:
-      "LoveVerse articles are written by our editorial team — a group of relationship enthusiasts, wedding industry professionals, and content specialists with backgrounds in event planning, relationship counseling, journalism, and digital media.",
+      "LoveVerse articles are written by the LoveVerse Editorial Team — content specialists focused on proposals, relationships, gift ideas, and romantic travel. Our content is informational and educational; it is not a substitute for professional counseling, therapy, or legal advice.",
   },
   {
     question: "How often are articles updated?",
@@ -130,12 +125,12 @@ const faqItems = [
   {
     question: "How do you verify proposal advice?",
     answer:
-      "Our proposal advice is verified through multiple channels: consultation with professional wedding planners, research of industry standards, feedback from real couples, and cross-referencing with authoritative sources like The Knot and WeddingWire.",
+      "Our proposal advice is researched using official sources, industry information, and cross-referencing with established publications like The Knot and WeddingWire. Where specific prices, venues, or figures change over time, we describe them as estimates and encourage readers to verify current details directly.",
   },
   {
     question: "Can readers trust LoveVerse?",
     answer:
-      "Yes. LoveVerse is committed to editorial independence, expert review, and transparent sourcing. We do not accept payment for positive coverage, and every guide is written with the reader's best interest as the top priority.",
+      "LoveVerse is committed to editorial independence and transparent sourcing. We do not accept payment for positive coverage, we do not invent experts, and every guide is written with the reader's best interest as the top priority.",
   },
   {
     question: "How can readers contact LoveVerse?",
@@ -152,6 +147,8 @@ const internalLinks = [
   { href: "/love-games/love-calculator", label: "Love Calculator" },
   { href: "/quotes/marriage-quotes", label: "Marriage Quotes" },
   { href: "/date-ideas", label: "Date Ideas" },
+  { href: "/editorial-policy", label: "Editorial Policy" },
+  { href: "/affiliate-disclosure", label: "Affiliate Disclosure" },
   { href: "/contact", label: "Contact" },
   { href: "/about", label: "About" },
 ] as const;
@@ -160,10 +157,9 @@ const internalLinks = [
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title:
-    optimizedTitle || "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists",
+  title:"LoveVerse Editorial Team | Relationship & Wedding Content | LoveVerse",
   description:
-    "Meet the LoveVerse Editorial Team — relationship experts, wedding planners, and proposal specialists dedicated to helping you create the perfect engagement moment with expert-backed, independently researched guides.",
+    "Meet the LoveVerse Editorial Team — the content specialists behind our proposal guides, relationship advice, gift ideas, and romantic travel content, all researched and reviewed in-house.",
   applicationName: SITE_NAME,
   authors: [{ name: "LoveVerse Editorial Team", url: PAGE_URL }],
   creator: "LoveVerse Editorial Team",
@@ -171,9 +167,9 @@ export const metadata: Metadata = {
   category: "Relationships",
   keywords: [
     "LoveVerse editorial team",
-    "relationship experts",
-    "wedding planners",
-    "proposal specialists",
+    "relationship content",
+    "wedding content",
+    "proposal guides",
     "engagement planning",
     "relationship advice",
   ],
@@ -181,9 +177,9 @@ export const metadata: Metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists",
+    title: "LoveVerse Editorial Team | Relationship & Wedding Content",
     description:
-      "Meet the LoveVerse Editorial Team — relationship experts, wedding planners, and proposal specialists dedicated to helping you create the perfect engagement moment.",
+      "Meet the LoveVerse Editorial Team — the content specialists behind our proposal guides, relationship advice, and romantic travel content.",
     url: PAGE_URL,
     siteName: SITE_NAME,
     type: "profile",
@@ -199,9 +195,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists",
+    title: "LoveVerse Editorial Team | Relationship & Wedding Content",
     description:
-      "Meet the LoveVerse Editorial Team — relationship experts, wedding planners, and proposal specialists.",
+      "Meet the LoveVerse Editorial Team — the content specialists behind our proposal guides, relationship advice, and romantic travel content.",
     images: [LOGO_URL],
   },
   robots: {
@@ -225,7 +221,7 @@ const organizationSchema = {
   url: SITE_URL,
   logo: LOGO_URL,
   description:
-    "The LoveVerse Editorial Team is a group of relationship experts, wedding planners, and proposal specialists dedicated to helping couples create unforgettable engagement moments.",
+    "The LoveVerse Editorial Team researches, writes, and reviews content about proposals, relationships, gifts, and romantic travel. Our content is informational and educational.",
   foundingDate: "2023",
   sameAs: [
     `${SITE_URL}/about`,
@@ -243,10 +239,10 @@ const organizationSchema = {
 const webpageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  name: "LoveVerse Editorial Team | Relationship Experts & Wedding Planning Specialists",
+  name: "LoveVerse Editorial Team | Relationship & Wedding Content",
   url: PAGE_URL,
   description:
-    "Meet the LoveVerse Editorial Team — relationship experts, wedding planners, and proposal specialists dedicated to helping you create the perfect engagement moment.",
+    "Meet the LoveVerse Editorial Team — the content specialists behind our proposal guides, relationship advice, and romantic travel content.",
   inLanguage: "en-US",
   isPartOf: {
     "@type": "WebSite",
@@ -638,10 +634,10 @@ const ContactSection = memo(function ContactSection() {
 export default function AuthorPage() {
   const totalProposals = proposalIdeas.length;
 
-  const expertiseWithCount = expertise.map((area) => ({
+  const expertiseWithCount = expertise.map((area, index) => ({
     ...area,
     desc:
-      area.title === "Proposal Planning"
+      index === 0
         ? `${totalProposals}+ detailed proposal guides covering every style, budget, and destination.`
         : area.desc,
   }));
@@ -713,7 +709,7 @@ export default function AuthorPage() {
               combined experience to every guide we publish.
             </p>
             <p className="mt-4 text-[16px] leading-[1.9] text-[#4a4a4a]">
-              Our team has helped thousands of couples plan their proposals
+              Our team has helped couples plan their proposals
               through carefully researched, actionable advice. We work directly
               with wedding planners, photographers, and real couples to ensure
               our content reflects the latest trends, practical realities, and
@@ -776,10 +772,10 @@ export default function AuthorPage() {
             Our Content
           </h2>
           <p className="mt-4 text-[16px] leading-[1.9] text-[#4a4a4a]">
-            Every guide on LoveVerse follows a rigorous editorial process:
-            research, outline, writing, expert review, and regular updates. We
+            Every guide on LoveVerse follows a clear editorial process:
+            research, outline, writing, review, and regular updates. We
             cite industry sources including WeddingWire, The Knot, and Brides,
-            and we consult real wedding planners to ensure accuracy.
+            and we aim for accuracy in every guide we publish.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Link

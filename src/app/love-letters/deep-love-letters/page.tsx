@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Deep Love Letters – Emotional| LoveVerse",
+  title:"20+ Best Deep Love Letters – Emotional| LoveVerse",
 
   description:
-    "Discover 100+ deep love letters, emotional love letter examples, heart touching messages, and ready-to-copy templates to express your deepest feelings for your girlfriend, boyfriend, wife, or husband.",
+    "Discover 20 deep love letters, emotional love letter examples, heart touching messages, and ready-to-copy templates to express your deepest feelings for your girlfriend, boyfriend, wife, or husband.",
 
   keywords: [
     "deep love letters",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Deep Love Letters – Emotional & Heart Touching Messages (2026) | LoveVerse",
+      "20+ Deep Love Letters – Emotional & Heart Touching Messages (2026) | LoveVerse",
 
     description:
       "Read deep love letters, emotional love letter examples, heart touching messages, and meaningful templates to express your deepest emotions.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
+    title: "20+ Best Deep Love Letters – Emotional & Moving (2026) | LoveVerse",
 
     description:
       "Discover deep love letters, emotional messages, and heart touching letter templates to express your deepest feelings.",

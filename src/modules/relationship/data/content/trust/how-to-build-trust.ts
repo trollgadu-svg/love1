@@ -129,40 +129,40 @@ const article: Article = {
         title: "Trust is built in drops and lost in buckets",
         content:
           "A single betrayal can undo months or years of trust-building. This is not fair, but it is true. Protect the trust you have built by being vigilant about the small things. A small lie, a broken promise, a moment of unreliability — these may seem insignificant, but they accumulate. And when trust is broken, rebuilding takes exponentially more effort than maintaining.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bt-tip-2",
         title: "Trust your partner until they give you a reason not to",
         content:
           "Many people approach trust as something that must be earned before it is given. But this creates a self-fulfilling prophecy — if you are looking for reasons not to trust, you will find them. A healthier approach is to extend trust as a gift and only withdraw it when there is clear evidence it has been violated. This does not mean being naive — it means giving your partner the benefit of the doubt.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bt-tip-3",
         title: "Your response to vulnerability determines trust levels",
         content:
           "Every time your partner is vulnerable with you, they are giving you a trust deposit. How you respond determines whether that deposit grows or is lost. If you respond with care, compassion, and respect, trust deepens. If you respond with judgment, dismissal, or by using the information against them later, trust erodes. Handle every vulnerability with the care it deserves.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bt-tip-4",
         title: "Trust and control cannot coexist",
         content:
           "If you are trying to control your partner — monitoring their phone, questioning their whereabouts, demanding passwords — you do not have trust. And without trust, control will never create the safety you are looking for. The only path to genuine security is to build real trust, not to increase control. Let go of control and invest in trust-building instead.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "bt-tip-5",
         title: "Trust is rebuilt through action, not time",
         content:
           "Time alone does not heal trust. You can wait a year and still not trust someone if their behavior has not changed. Trust is rebuilt through consistent, trustworthy actions over time. The person who broke trust must actively demonstrate change, not just wait for the hurt to fade. And the person who was hurt must be willing to notice and acknowledge genuine change when they see it.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -329,7 +329,7 @@ const article: Article = {
   seo: {
     title: "How to Build Trust in a Relationship: 20 Essential Habits (2026)",
     description:
-      "Learn how to build trust in a relationship with 20 proven habits. Discover why trust matters, how it is built, and how to rebuild after it is broken. Expert-backed guide with practical exercises.",
+      "Learn how to build trust in a relationship with 20 proven habits. Discover why trust matters, how it is built, and how to rebuild after it is broken. editorially reviewed guide with practical exercises.",
     canonical: "https://www.myloveverse.com/relationship-advice/trust/how-to-build-trust",
     ogImage: HUB_OG_IMAGE,
     ogImageAlt: "How to build trust in a relationship - 20 essential habits",

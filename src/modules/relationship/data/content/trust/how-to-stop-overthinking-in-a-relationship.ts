@@ -180,40 +180,40 @@ const article: Article = {
         title: "Your thoughts are not facts",
         content:
           "Just because you think something doesn't make it true. Your mind generates thousands of thoughts daily, most of which are not accurate reflections of reality. Learn to observe your thoughts without automatically believing them. This is the foundation of all the strategies in this guide. The goal isn't to stop thinking — it's to stop believing every thought that passes through your mind.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-scheduled-worry",
         title: "Schedule your worry time",
         content:
           "Instead of worrying throughout the day, designate a 15-minute 'worry window.' When anxious thoughts arise outside that time, jot them down and postpone them. This contains overthinking to a specific period rather than letting it dominate your entire day. After two weeks of practice, most people find their worry window gets shorter or becomes unnecessary.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-reality-check",
         title: "Use the 24-hour rule for emotional reactions",
         content:
           "When something triggers your overthinking, wait 24 hours before reacting. Most relationship anxieties resolve on their own within a day. This simple pause prevents unnecessary drama and allows clarity to emerge. The issue that feels catastrophic at midnight often seems manageable by noon the next day.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-attachment-overthinking",
         title: "Your attachment style drives your overthinking patterns",
         content:
           "If you have anxious attachment, you overthink about abandonment. If you have avoidant attachment, you overthink about losing freedom. Neither is 'crazy' — they're predictable patterns based on your attachment programming. Understanding this helps you stop taking your thoughts so seriously. 'Of course I'm thinking this — I have anxious attachment. This is my pattern, not reality.'",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
       {
         id: "tip-self-compassion",
         title: "Self-compassion breaks the overthinking cycle",
         content:
           "When you berate yourself for overthinking, you add another layer of anxiety on top of the original worry. Instead, practice self-compassion: 'Of course I'm overthinking — I've been hurt before and my mind is trying to protect me. Thank you, mind, but I've got this.' This approach reduces the secondary anxiety and makes the original thoughts easier to manage.",
-        authorName: "Marcus Bennett",
-        authorCredentials: "ICF-Certified Coach · Dating & Attachment Specialist",
+        authorName: "LoveVerse Editorial Team",
+        authorCredentials: "",
       },
     ],
     tables: [
@@ -333,7 +333,7 @@ const article: Article = {
     description: "Learn how to stop overthinking in a relationship with 30 proven strategies backed by psychology. Break the cycle of overanalysis, understand your attachment style, use CBT techniques, build self-trust, and find peace in your relationship. Expert guide for anxious thoughts.",
     canonical: "https://www.myloveverse.com/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship",
     ogImage: HUB_OG_IMAGE,
-    ogImageAlt: "How to stop overthinking in a relationship — 30 proven strategies and expert advice",
+    ogImageAlt: "How to stop overthinking in a relationship — 30 proven strategies and Practical advice",
     keywords: [
       "how to stop overthinking in a relationship",
       "overthinking in relationships",

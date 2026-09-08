@@ -6,10 +6,10 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"100+ Best Love Letters for Boyfriend | LoveVerse",
+  title:"50+ Best Love Letters for Boyfriend | LoveVerse",
 
   description:
-    "Discover 100+ romantic love letters for your boyfriend, heartfelt letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, and deepest feelings.",
+    "Discover 50 romantic love letters for your boyfriend, heartfelt letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, and deepest feelings.",
 
   keywords: [
     "love letters for boyfriend",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "100+ Love Letters for Boyfriend – Romantic Examples & Templates (2026) | LoveVerse",
+      "50+ Love Letters for Boyfriend – Romantic Examples & Templates (2026) | LoveVerse",
 
     description:
       "Read romantic love letters for your boyfriend, heartfelt messages, emotional letter examples, and meaningful templates to express your deepest feelings.",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "100+ Best Love Letters for Boyfriend – Examples (2026) | LoveVerse",
+    title: "50+ Best Love Letters for Boyfriend – Examples (2026) | LoveVerse",
 
     description:
       "Discover romantic love letters for your boyfriend, heartfelt messages, and emotional templates to express your love beautifully.",
