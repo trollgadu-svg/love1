@@ -45,6 +45,10 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
+  other: {
+    "Impact-Site-Verification":"7fecbfb3-7d85-4061-9a99-dd1e34d6dddb",
+  },
+
   title: {
     default: "LoveVerse | Love Surprises, Relationship Advice & Proposal Ideas",
     template: "%s | LoveVerse",
