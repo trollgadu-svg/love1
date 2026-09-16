@@ -361,7 +361,7 @@ export const metadata: Metadata = {
 export default function ApologyGiftsPage() {
   return (
     <main className="min-h-screen bg-[#f7f2eb] text-[#29231f]">
-      <section className="relative isolate flex min-h-[620px] items-end overflow-hidden md:min-h-[720px]">
+      <section className="relative isolate flex min-h-130 items-end overflow-hidden md:min-h-155">
         <div className="absolute inset-0 -z-10">
           <SmartImage
             src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg"

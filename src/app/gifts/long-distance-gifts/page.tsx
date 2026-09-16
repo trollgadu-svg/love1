@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 /* ── Static data ── */
 
 const IMAGES = {
-  hero: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998542/harper-sunday-uRuF9ABj0NY-unsplash_lzjp6i.jpg',
+  hero: 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=85&w=2400&auto=format&fit=crop',
   care: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/tamara-bellis-IwVRO3TLjLc-unsplash_pwbrfa.jpg',
   keepsake: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg',
   experience: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998537/nexaro-studio-FgTgTAyCgwQ-unsplash_adq5en.jpg',
@@ -226,33 +226,35 @@ export default function LongDistanceGiftsPage() {
   return (
     <main className="min-h-screen bg-[#faf7f2]">
       {/* ═══ HERO ═══ */}
-      <section className="relative overflow-hidden min-h-[65vh] flex items-center justify-center px-4 sm:px-6" aria-label="Hero">
+      <section className="relative isolate flex min-h-[min(760px,82vh)] items-center overflow-hidden px-4 py-20 sm:px-6 lg:py-24" aria-label="Hero">
         <div className="absolute inset-0 -z-10">
           <SmartImage src={IMAGES.hero} alt="Long distance relationship gift ideas - couple connected by distance" fill className="object-cover" priority variant="hero" />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
-        <div className="relative max-w-4xl mx-auto text-center">
-          <p className="text-xs sm:text-sm uppercase tracking-[0.4em] text-rose-300 mb-4">LoveVerse LDR Collection</p>
-          <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
-            Best Long Distance Relationship Gifts
-            <span className="block mt-2">50+ Romantic Ideas That Bridge The Miles</span>
-          </h1>
-          <p className="mt-5 text-base sm:text-lg text-rose-100 max-w-3xl mx-auto leading-relaxed">
-            Discover thoughtful, romantic, affordable, and personalized gifts for couples living apart — from touch lamps and love letter collections to care packages, custom photo books, and reunion ideas.
-          </p>
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(24,15,18,.9),rgba(40,24,28,.58),rgba(40,24,28,.2))]" />
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,rgba(24,15,18,.82),transparent_62%)]" />
+        <div className="relative mx-auto flex w-full max-w-5xl flex-col items-center text-center text-white">
+          <div className="mx-auto flex max-w-3xl flex-col items-center border-x border-white/20 px-5 text-center sm:px-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.42em] text-rose-200 sm:text-sm">LoveVerse LDR Collection</p>
+            <h1 className="mx-auto mt-6 max-w-3xl text-4xl font-semibold leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">
+              Best Long Distance Relationship Gifts: 50+ Romantic Ideas That Bridge the Miles
+            </h1>
+            <p className="mx-auto mt-7 max-w-3xl text-center text-base leading-8 text-rose-50 sm:text-lg">
+              Discover thoughtful, romantic, affordable, and personalized gifts for couples living apart — from touch lamps and love letter collections to care packages, custom photo books, and reunion ideas.
+            </p>
+          </div>
           {/* EEAT + trust row */}
-          <div className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs text-rose-200/70">
+          <div className="mt-8 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs text-rose-100/80">
             <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />By LoveVerse Editorial Team</span>
             <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />Updated September 2026</span>
             <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />50+ curated ideas</span>
             <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />Top 3 recommendations</span>
           </div>
-          <nav className="mt-5 flex flex-wrap justify-center gap-2" aria-label="Quick links">
-            <a href="#quick-answer" className="rounded-full px-5 py-2.5 bg-white text-rose-700 text-sm font-semibold transition-all duration-300 hover:bg-rose-50">Quick Answer</a>
-            <a href="#picks" className="rounded-full px-5 py-2.5 bg-white/10 text-white text-sm font-medium border border-white/20 backdrop-blur-sm transition-all duration-300 hover:bg-white/20">Top Picks</a>
-            <a href="#comparison" className="rounded-full px-5 py-2.5 bg-white/10 text-white text-sm font-medium border border-white/20 backdrop-blur-sm transition-all duration-300 hover:bg-white/20">Compare</a>
-            <a href="#mistakes" className="rounded-full px-5 py-2.5 bg-white/10 text-white text-sm font-medium border border-white/20 backdrop-blur-sm transition-all duration-300 hover:bg-white/20">Mistakes</a>
-            <a href="#faqs" className="rounded-full px-5 py-2.5 bg-white/10 text-white text-sm font-medium border border-white/20 backdrop-blur-sm transition-all duration-300 hover:bg-white/20">FAQs</a>
+          <nav className="mt-6 flex flex-wrap justify-center gap-2" aria-label="Quick links">
+            <a href="#quick-answer" className="border border-white bg-white px-5 py-2.5 text-sm font-semibold text-rose-800 shadow-lg transition-all duration-300 hover:bg-rose-50">Quick Answer</a>
+            <a href="#picks" className="border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/20">Top Picks</a>
+            <a href="#comparison" className="border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/20">Compare</a>
+            <a href="#mistakes" className="border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/20">Mistakes</a>
+            <a href="#faqs" className="border border-white/30 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/20">FAQs</a>
           </nav>
         </div>
       </section>
