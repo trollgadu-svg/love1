@@ -2,9 +2,11 @@ import Link from 'next/link';
 
 export function WeddingGiftFinalCTA() {
   return (
-    <section className="bg-[#b48a5c] px-5 py-16 text-center sm:px-8">
+    <section className="relative isolate overflow-hidden bg-[#29251f] px-5 py-24 text-center sm:px-8 sm:py-28">
+      <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_0%,rgba(232,205,168,.22),transparent_48%)]" />
       <div className="mx-auto max-w-4xl">
-        <h2 className="font-(--font-playfair) text-4xl text-[#fffaf4] sm:text-5xl">
+        <p className="text-xs font-semibold uppercase tracking-[0.32em] text-[#e8cda8]">The thoughtful finish</p>
+        <h2 className="mt-5 font-(--font-playfair) text-4xl text-[#fffaf4] sm:text-5xl">
           Find a Wedding Gift They’ll Remember
         </h2>
         <p className="mx-auto mt-4 max-w-2xl leading-7 text-[#fffaf4]/90">
@@ -12,7 +14,7 @@ export function WeddingGiftFinalCTA() {
         </p>
         <Link
           href="#gift-picks"
-          className="mt-7 inline-block bg-[#29251f] px-7 py-3 text-sm font-semibold text-[#fffaf4] transition hover:bg-white hover:text-[#29251f]"
+          className="mt-8 inline-block border border-[#e8cda8] bg-[#e8cda8] px-7 py-3 text-sm font-semibold text-[#29251f] transition hover:border-white hover:bg-white"
         >
           Explore the 20 Wedding Gifts
         </Link>

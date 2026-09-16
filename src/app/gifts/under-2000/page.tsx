@@ -104,7 +104,7 @@ const allGifts = [...topFeaturedGifts, ...remainingGifts];
 
 export default function Under2000Page() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="min-h-screen bg-[radial-gradient(circle_at_top,rgba(168,85,247,0.12),transparent_28%),linear-gradient(180deg,#faf7ff_0%,#ffffff_35%,#f4f1ff_100%)] text-slate-900">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema()) }} />
       <script
@@ -182,7 +182,7 @@ export default function Under2000Page() {
         }}
       />
 
-      <section className="relative isolate overflow-hidden min-h-[75vh] flex items-center px-4 sm:px-6 lg:px-8">
+      <section className="relative isolate overflow-hidden min-h-[75vh] flex items-center px-4 shadow-[0_40px_90px_-50px_rgba(79,70,229,0.8)] sm:px-6 lg:px-8">
         <div className="absolute inset-0 -z-10">
           <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781037924/pexels-olly-2854012_kiw5ev.jpg" alt="Gift ideas under 2000" fill sizes="100vw" className="object-cover" priority variant="hero" />
         </div>
@@ -233,18 +233,18 @@ export default function Under2000Page() {
           </div>
           <div id="top-gifts" className="grid gap-6 lg:grid-cols-2">
             {topFeaturedGifts.map((gift, index) => (
-              <div key={gift.title} className="relative group rounded-3xl border border-purple-200/70 bg-white p-6 sm:p-8 hover:shadow-xl hover:border-purple-400 transition-all overflow-hidden">
+              <div key={gift.title} className="relative group overflow-hidden rounded-[1.75rem] border border-purple-200/80 bg-linear-to-br from-white via-violet-50/80 to-fuchsia-50 p-6 shadow-[0_24px_60px_-40px_rgba(109,40,217,0.75)] transition-all duration-300 hover:-translate-y-1 hover:border-purple-400 hover:shadow-[0_30px_70px_-38px_rgba(109,40,217,0.8)] sm:p-8">
                 <div className="absolute -top-4 -right-4 text-[120px] sm:text-[140px] font-black text-purple-100/70 select-none leading-none pointer-events-none">{String(index + 1).padStart(2, '0')}</div>
                 <div className="relative z-10">
-                  <div className="flex items-start justify-between gap-3 mb-3">
-                    <h3 className="text-xl sm:text-2xl font-bold text-gray-900 flex-1">{gift.title}</h3>
+                  <div className="mb-3 flex items-start justify-between gap-3">
+                    <h3 className="flex-1 text-xl font-bold text-gray-900 sm:text-2xl">{gift.title}</h3>
                     <span className="text-base font-semibold text-purple-600">#{index + 1}</span>
                   </div>
-                  <p className="text-gray-600 leading-relaxed mb-5 max-w-xl">{gift.description}</p>
+                  <p className="mb-5 max-w-xl leading-relaxed text-gray-600">{gift.description}</p>
                   <div className="flex flex-wrap gap-4 sm:gap-6">
-                    <div className="bg-purple-50 rounded-xl px-4 py-2.5"><PriceTag inr={gift.budget} size="sm" /><p className="text-gray-500 text-[10px] uppercase tracking-wider">Budget</p></div>
-                    <div className="bg-purple-50 rounded-xl px-4 py-2.5"><p className="text-purple-700 font-bold text-lg">{gift.tag}</p><p className="text-gray-500 text-[10px] uppercase tracking-wider">Type</p></div>
-                    <div className="bg-purple-50 rounded-xl px-4 py-2.5"><p className="text-purple-700 font-bold text-lg">{gift.bestFor}</p><p className="text-gray-500 text-[10px] uppercase tracking-wider">Best For</p></div>
+                    <div className="rounded-2xl bg-purple-50 px-4 py-2.5"><PriceTag inr={gift.budget} size="sm" /><p className="text-[10px] uppercase tracking-wider text-gray-500">Budget</p></div>
+                    <div className="rounded-2xl bg-purple-50 px-4 py-2.5"><p className="text-lg font-bold text-purple-700">{gift.tag}</p><p className="text-[10px] uppercase tracking-wider text-gray-500">Type</p></div>
+                    <div className="rounded-2xl bg-purple-50 px-4 py-2.5"><p className="text-lg font-bold text-purple-700">{gift.bestFor}</p><p className="text-[10px] uppercase tracking-wider text-gray-500">Best For</p></div>
                   </div>
                 </div>
               </div>

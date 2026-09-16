@@ -15,6 +15,8 @@ function StarRating({ rating }: { rating: number }) {
 }
 
 export function GiftCard({ gift }: Props) {
+  const budgetLabel = gift.budget?.trim() ? gift.budget : 'Budget varies by provider and location';
+
   return (
     <div className="rounded-[24px] border border-[#111111]/10 bg-white p-5 transition hover:border-[#C9A96E]/50 hover:shadow-lg hover:-translate-y-0.5">
       <h3 className="text-base font-light text-[#111111] sm:text-lg">{gift.name}</h3>
@@ -26,7 +28,7 @@ export function GiftCard({ gift }: Props) {
         </div>
         <div className="flex items-center justify-between">
           <span className="uppercase tracking-wider text-[10px] text-[#111111]/40">Budget</span>
-          <span className="font-medium text-[#C9A96E]">{gift.budget}</span>
+          <span className="font-medium text-[#C9A96E]">{budgetLabel}</span>
         </div>
         <div className="flex items-center justify-between">
           <span className="uppercase tracking-wider text-[10px] text-[#111111]/40">Duration</span>

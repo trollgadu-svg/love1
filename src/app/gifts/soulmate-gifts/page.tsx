@@ -277,76 +277,76 @@ const faqs = [
 
 export default function SoulmateGiftsPage() {
   return (
-    <main className="bg-white text-slate-900">
-      <section className="relative overflow-hidden bg-white">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(251,113,133,0.15),transparent_35%),radial-gradient(circle_at_bottom_right,_rgba(244,114,182,0.08),transparent_30%)]" />
-        <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+    <main className="bg-[#fbf8f3] text-[#241b1b]">
+      <section className="relative overflow-hidden border-b border-[#5d2333]/10 bg-[#fbf8f3]">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(183,110,121,0.16),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(201,168,76,0.12),transparent_30%)]" />
+        <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8 lg:py-32">
           <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
             <div>
-              <span className="inline-flex items-center gap-2 rounded-full bg-rose-100 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.24em] text-rose-700 ring-1 ring-rose-200">
+              <span className="inline-flex items-center gap-2 border border-[#c9a84c]/40 bg-[#fffdf9]/70 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.24em] text-[#8b3a5a] shadow-sm">
                 <Sparkles className="h-3.5 w-3.5" /> LoveVerse Guide 2026
               </span>
 
-              <h1 className="mt-6 text-5xl font-black tracking-tight text-slate-950 sm:text-6xl lg:text-7xl">
+              <h1 className="mt-6 max-w-4xl font-serif text-5xl font-semibold leading-[1.04] tracking-tight text-[#241b1b] sm:text-6xl lg:text-7xl">
                 <span className="block">15 Soulmate Gifts</span>
-                <span className="block bg-gradient-to-r from-rose-600 via-pink-600 to-rose-500 bg-clip-text text-transparent">
+                <span className="block font-serif italic text-[#8b3a5a]">
                   That Feel Truly Meaningful
                 </span>
               </h1>
 
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">
+              <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#241b1b]/65">
                 Looking for a soulmate gift that feels personal rather than ordinary? These meaningful soulmate gift ideas are chosen around shared memories, emotional connection, and the story you are building together.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link href="#gift-list" className="inline-flex items-center gap-2 rounded-full bg-slate-950 px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition hover:bg-slate-800">
+                <Link href="#gift-list" className="inline-flex items-center gap-2 bg-[#241b1b] px-7 py-3.5 text-sm font-semibold text-[#fffdf9] shadow-[0_14px_30px_-18px_rgba(36,27,27,0.7)] transition hover:bg-[#8b3a5a]">
                   Explore Soulmate Gifts <ArrowRight className="h-4 w-4" />
                 </Link>
-                <Link href="#how-to-choose" className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-7 py-3.5 text-sm font-semibold text-slate-900 transition hover:border-rose-300 hover:bg-rose-50">
+                <Link href="#how-to-choose" className="inline-flex items-center gap-2 border border-[#5d2333]/20 bg-[#fffdf9]/70 px-7 py-3.5 text-sm font-semibold text-[#5d2333] transition hover:border-[#b76e79] hover:bg-[#f6eee7]">
                   Find a Meaningful Gift
                 </Link>
               </div>
 
-              <p className="mt-5 text-sm text-slate-500">
+              <p className="mt-5 text-sm text-[#241b1b]/50">
                 Thoughtful ideas for your soulmate, from memory keepsakes to deeply personal gifts.
               </p>
             </div>
 
-            <div className="rounded-[28px] border border-rose-100 bg-white p-7 shadow-[0_30px_80px_-40px_rgba(244,114,182,0.45)]">
+            <div className="border border-[#c9a84c]/35 bg-[#fffdf9]/80 p-7 shadow-[0_30px_80px_-40px_rgba(93,35,51,0.35)] backdrop-blur-sm">
               <div className="flex items-center justify-between">
-                <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-rose-600">Featured idea</p>
-                <span className="rounded-full bg-rose-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-rose-700">
+                <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">Featured idea</p>
+                <span className="border border-[#c9a84c]/40 bg-[#f6eee7] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b3a5a]">
                   Soulmate pick
                 </span>
               </div>
               <div className="mt-5 flex items-center gap-3">
-                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-100 text-rose-600">
+                <span className="flex h-12 w-12 items-center justify-center bg-[#f6eee7] text-[#8b3a5a]">
                   <Heart className="h-5 w-5" />
                 </span>
                 <div>
-                  <p className="text-xl font-black text-slate-950">Custom Love Story Book</p>
-                  <p className="text-sm text-slate-500">A lasting chapter of your relationship.</p>
+                  <p className="font-serif text-xl font-semibold text-[#241b1b]">Custom Love Story Book</p>
+                  <p className="text-sm text-[#241b1b]/55">A lasting chapter of your relationship.</p>
                 </div>
               </div>
 
               <div className="mt-7 grid grid-cols-2 gap-3">
-                <div className="rounded-2xl bg-slate-50 p-4">
-                  <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">Why it works</p>
-                  <p className="mt-2 text-sm font-semibold text-slate-900">It turns your story into a keepsake.</p>
+                <div className="border border-[#241b1b]/10 bg-[#f6eee7] p-4">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#241b1b]/45">Why it works</p>
+                  <p className="mt-2 text-sm font-semibold text-[#241b1b]">It turns your story into a keepsake.</p>
                 </div>
-                <div className="rounded-2xl bg-rose-50 p-4">
-                  <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-rose-400">Best for</p>
-                  <p className="mt-2 text-sm font-semibold text-slate-900">Memory-loving partners.</p>
+                <div className="border border-[#b76e79]/20 bg-[#fce8ee] p-4">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b3a5a]/65">Best for</p>
+                  <p className="mt-2 text-sm font-semibold text-[#241b1b]">Memory-loving partners.</p>
                 </div>
               </div>
 
-              <div className="mt-7 rounded-2xl border border-slate-200 bg-slate-50 p-4">
-                <div className="flex items-center gap-2 text-amber-500">
+              <div className="mt-7 border border-[#241b1b]/10 bg-[#fbf8f3] p-4">
+                <div className="flex items-center gap-2 text-[#c9a84c]">
                   {[1, 2, 3, 4, 5].map((star) => (
                     <Star key={star} className="h-4 w-4 fill-current" />
                   ))}
                 </div>
-                <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                <p className="mt-3 font-serif text-base italic leading-relaxed text-[#241b1b]/65">
                   “The best soulmate gifts feel like a beautiful memory you can keep holding onto.”
                 </p>
               </div>
@@ -355,70 +355,70 @@ export default function SoulmateGiftsPage() {
         </div>
       </section>
 
-      <section className="border-y border-slate-200 bg-slate-50">
+      <section className="border-y border-[#5d2333]/10 bg-[#f6eee7]">
         <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-center gap-6 text-sm text-slate-600">
-            <span className="font-bold uppercase tracking-[0.2em] text-slate-400">Quick answer</span>
-            <span className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 shadow-sm ring-1 ring-slate-200">
-              <MapPin className="h-4 w-4 text-rose-500" /> Shared memory
+          <div className="flex flex-wrap items-center gap-6 text-sm text-[#241b1b]/65">
+            <span className="font-semibold uppercase tracking-[0.2em] text-[#8b3a5a]/60">Quick answer</span>
+            <span className="inline-flex items-center gap-2 border border-[#5d2333]/10 bg-[#fffdf9] px-3 py-1.5 shadow-sm">
+              <MapPin className="h-4 w-4 text-[#b76e79]" /> Shared memory
             </span>
-            <span className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 shadow-sm ring-1 ring-slate-200">
-              <Heart className="h-4 w-4 text-rose-500" /> Personal meaning
+              <span className="inline-flex items-center gap-2 border border-[#5d2333]/10 bg-[#fffdf9] px-3 py-1.5 shadow-sm">
+              <Heart className="h-4 w-4 text-[#b76e79]" /> Personal meaning
             </span>
-            <span className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 shadow-sm ring-1 ring-slate-200">
-              <Gift className="h-4 w-4 text-rose-500" /> Emotional value
+              <span className="inline-flex items-center gap-2 border border-[#5d2333]/10 bg-[#fffdf9] px-3 py-1.5 shadow-sm">
+              <Gift className="h-4 w-4 text-[#b76e79]" /> Emotional value
             </span>
           </div>
         </div>
       </section>
 
-      <section className="bg-white py-20 lg:py-24">
+      <section className="bg-[#fffdf9] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">What is a good gift for your soulmate?</p>
-            <h2 className="mt-3 text-4xl font-black text-slate-950 sm:text-5xl">Meaning matters more than price.</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">What is a good gift for your soulmate?</p>
+            <h2 className="mt-3 font-serif text-4xl font-semibold text-[#241b1b] sm:text-5xl">Meaning matters more than price.</h2>
           </div>
 
-          <div className="mt-8 max-w-3xl text-lg leading-relaxed text-slate-600">
+          <div className="mt-8 max-w-3xl text-lg leading-relaxed text-[#241b1b]/65">
             The best soulmate gift connects to a shared memory, something only you two understand, or a moment that changed your relationship. It should reflect the story you are building together, not just look beautiful in a box. A meaningful gift can be a keepsake, a heartfelt letter, a custom item, or a shared experience that creates a new memory worth keeping. The goal is not to impress people around you. The goal is to make your soulmate feel seen, known, and deeply loved.
           </div>
         </div>
       </section>
 
-      <section id="gift-list" className="bg-slate-50 py-20 lg:py-24">
+      <section id="gift-list" className="bg-[#f6eee7] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">15 best soulmate gifts</p>
-            <h2 className="mt-3 text-4xl font-black text-slate-950 sm:text-5xl">15 meaningful ideas for the person who feels like forever.</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">15 best soulmate gifts</p>
+            <h2 className="mt-3 font-serif text-4xl font-semibold text-[#241b1b] sm:text-5xl">15 meaningful ideas for the person who feels like forever.</h2>
           </div>
 
           <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
             {soulmateGiftIdeas.map((gift, index) => (
-              <article key={gift.name} className="group rounded-[28px] border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+              <article key={gift.name} className="group border border-[#5d2333]/12 bg-[#fffdf9] p-6 shadow-[0_12px_35px_-25px_rgba(93,35,51,0.55)] transition hover:-translate-y-1 hover:border-[#c9a84c]/50 hover:shadow-[0_24px_45px_-25px_rgba(93,35,51,0.45)]">
                 <div className="flex items-center justify-between">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-rose-100 text-sm font-black text-rose-700">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#fce8ee] text-sm font-semibold text-[#8b3a5a]">
                     {index + 1}
                   </span>
-                  <span className="rounded-full bg-slate-100 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-600">
+                  <span className="border border-[#241b1b]/10 bg-[#f6eee7] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#241b1b]/55">
                     Meaningful
                   </span>
                 </div>
 
-                <h3 className="mt-5 text-2xl font-black text-slate-950">{gift.name}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-slate-600">{gift.description}</p>
+                <h3 className="mt-5 font-serif text-2xl font-semibold text-[#241b1b]">{gift.name}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-[#241b1b]/65">{gift.description}</p>
 
-                <div className="mt-5 rounded-2xl bg-rose-50 p-4">
-                  <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-rose-600">Why it’s meaningful</p>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-700">{gift.whyMeaningful}</p>
+                <div className="mt-5 border-l-2 border-[#b76e79] bg-[#fce8ee]/70 p-4">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b3a5a]">Why it’s meaningful</p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#241b1b]/70">{gift.whyMeaningful}</p>
                 </div>
 
-                <div className="mt-5 text-sm text-slate-600">
-                  <p className="font-bold text-slate-900">Best for:</p>
+                <div className="mt-5 text-sm text-[#241b1b]/65">
+                  <p className="font-semibold text-[#241b1b]">Best for:</p>
                   <p className="mt-1 leading-relaxed">{gift.bestFor}</p>
                 </div>
 
-                <div className="mt-5 text-sm text-slate-600">
-                  <p className="font-bold text-slate-900">Make it personal:</p>
+                <div className="mt-5 text-sm text-[#241b1b]/65">
+                  <p className="font-semibold text-[#241b1b]">Make it personal:</p>
                   <p className="mt-1 leading-relaxed">{gift.personalTouch}</p>
                 </div>
               </article>
@@ -427,11 +427,11 @@ export default function SoulmateGiftsPage() {
         </div>
       </section>
 
-      <section id="how-to-choose" className="bg-white py-20 lg:py-24">
+      <section id="how-to-choose" className="bg-[#fffdf9] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">How to choose</p>
-            <h2 className="mt-3 text-4xl font-black text-slate-950 sm:text-5xl">How to choose a soulmate gift.</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">How to choose</p>
+            <h2 className="mt-3 font-serif text-4xl font-semibold text-[#241b1b] sm:text-5xl">How to choose a soulmate gift.</h2>
           </div>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-5">
@@ -442,32 +442,32 @@ export default function SoulmateGiftsPage() {
               'Add one personal detail.',
               'Consider whether they will still value it years later.',
             ].map((tip, index) => (
-              <div key={tip} className="rounded-[24px] border border-slate-200 bg-slate-50 p-5">
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-rose-100 font-black text-rose-700">
+              <div key={tip} className="rounded-3xl border border-[#5d2333]/12 bg-[#f6eee7] p-5">
+                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#fce8ee] font-semibold text-[#8b3a5a]">
                   {index + 1}
                 </div>
-                <p className="mt-4 text-base font-semibold leading-relaxed text-slate-900">{tip}</p>
+                <p className="mt-4 text-base font-semibold leading-relaxed text-[#241b1b]">{tip}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="bg-slate-50 py-20 lg:py-24">
+      <section className="bg-[#f6eee7] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">By personality</p>
-            <h2 className="mt-3 text-4xl font-black text-slate-950 sm:text-5xl">Meaningful soulmate gifts by personality.</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">By personality</p>
+            <h2 className="mt-3 font-serif text-4xl font-semibold text-[#241b1b] sm:text-5xl">Meaningful soulmate gifts by personality.</h2>
           </div>
 
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             {personalityGroups.map((group) => (
-              <div key={group.title} className="rounded-[28px] border border-slate-200 bg-white p-6 shadow-sm">
-                <h3 className="text-xl font-black text-slate-950">{group.title}</h3>
+              <div key={group.title} className="border border-[#5d2333]/12 bg-[#fffdf9] p-6 shadow-[0_12px_35px_-25px_rgba(93,35,51,0.5)]">
+                <h3 className="font-serif text-xl font-semibold text-[#241b1b]">{group.title}</h3>
                 <ul className="mt-5 space-y-3">
                   {group.ideas.map((idea) => (
-                    <li key={idea} className="flex items-start gap-3 text-sm text-slate-700">
-                      <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+                    <li key={idea} className="flex items-start gap-3 text-sm text-[#241b1b]/70">
+                      <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#b76e79]" />
                       <span>{idea}</span>
                     </li>
                   ))}
@@ -478,27 +478,27 @@ export default function SoulmateGiftsPage() {
         </div>
       </section>
 
-      <section className="bg-slate-50 py-20 lg:py-24">
+      <section className="bg-[#f6eee7] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Budget guide</p>
-            <h2 className="mt-3 text-4xl font-black text-slate-950 sm:text-5xl">Soulmate gifts for every budget.</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">Budget guide</p>
+            <h2 className="mt-3 font-serif text-4xl font-semibold text-[#241b1b] sm:text-5xl">Soulmate gifts for every budget.</h2>
           </div>
 
           <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {budgetTiers.map((tier) => (
-              <div key={tier.title} className="rounded-[28px] border border-slate-200 bg-white p-6 shadow-sm">
+              <div key={tier.title} className="border border-[#5d2333]/12 bg-[#fffdf9] p-6 shadow-[0_12px_35px_-25px_rgba(93,35,51,0.5)]">
                 <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-rose-100 text-rose-600">
+                  <span className="flex h-10 w-10 items-center justify-center bg-[#fce8ee] text-[#8b3a5a]">
                     <Wallet className="h-5 w-5" />
                   </span>
-                  <h3 className="text-lg font-black text-slate-950">{tier.title}</h3>
+                  <h3 className="font-serif text-lg font-semibold text-[#241b1b]">{tier.title}</h3>
                 </div>
 
-                <ul className="mt-5 space-y-3 text-sm text-slate-700">
+                <ul className="mt-5 space-y-3 text-sm text-[#241b1b]/70">
                   {tier.items.map((item) => (
                     <li key={item} className="flex items-start gap-3">
-                      <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+                      <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#b76e79]" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -509,11 +509,11 @@ export default function SoulmateGiftsPage() {
         </div>
       </section>
 
-      <section className="bg-white py-20 lg:py-24">
+      <section className="bg-[#fffdf9] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">What makes it feel like a soulmate gift?</p>
-            <h2 className="mt-3 text-4xl font-black text-slate-950 sm:text-5xl">What makes a gift feel like a soulmate gift?</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">What makes it feel like a soulmate gift?</p>
+            <h2 className="mt-3 font-serif text-4xl font-semibold text-[#241b1b] sm:text-5xl">What makes a gift feel like a soulmate gift?</h2>
           </div>
 
           <div className="mt-12 space-y-6">
@@ -524,34 +524,34 @@ export default function SoulmateGiftsPage() {
               'It represents the future — the life you are building together, not just the past you have shared.',
               'It feels chosen, not simply purchased — the thought behind it matters as much as the item itself.',
             ].map((point, index) => (
-              <div key={point} className="flex gap-4 rounded-[24px] border border-slate-200 bg-slate-50 p-5">
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-rose-100 font-black text-rose-700">
+              <div key={point} className="flex gap-4 rounded-3xl border border-[#5d2333]/12 bg-[#f6eee7] p-5">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#fce8ee] font-semibold text-[#8b3a5a]">
                   {index + 1}
                 </span>
-                <p className="text-lg leading-relaxed text-slate-700">{point}</p>
+                <p className="text-lg leading-relaxed text-[#241b1b]/70">{point}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section id="faq" className="bg-slate-50 py-20 lg:py-24">
+      <section id="faq" className="bg-[#f6eee7] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Frequently asked questions</p>
-            <h2 className="mt-3 text-4xl font-black text-slate-950 sm:text-5xl">Common questions about soulmate gifts.</h2>
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">Frequently asked questions</p>
+            <h2 className="mt-3 font-serif text-4xl font-semibold text-[#241b1b] sm:text-5xl">Common questions about soulmate gifts.</h2>
           </div>
 
           <div className="mt-12 grid gap-5 md:grid-cols-2">
             {faqs.map((faq) => (
-              <div key={faq.question} className="rounded-[28px] border border-slate-200 bg-white p-6 shadow-sm">
+              <div key={faq.question} className="border border-[#5d2333]/12 bg-[#fffdf9] p-6 shadow-[0_12px_35px_-25px_rgba(93,35,51,0.5)]">
                 <div className="flex items-start gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-rose-100 text-rose-600">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#fce8ee] text-[#8b3a5a]">
                     <Quote className="h-4 w-4" />
                   </span>
                   <div>
-                    <h3 className="text-lg font-black text-slate-950">{faq.question}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-600">{faq.answer}</p>
+                    <h3 className="font-serif text-lg font-semibold text-[#241b1b]">{faq.question}</h3>
+                    <p className="mt-3 text-sm leading-relaxed text-[#241b1b]/65">{faq.answer}</p>
                   </div>
                 </div>
               </div>
@@ -560,30 +560,30 @@ export default function SoulmateGiftsPage() {
         </div>
       </section>
 
-      <section className="bg-white py-20 lg:py-24">
+      <section className="bg-[#fffdf9] py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-[1fr_1fr]">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Related guides</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">Related guides</p>
               <div className="mt-6 grid gap-4 sm:grid-cols-2">
                 {relatedLinks.map((link) => (
-                  <Link key={link.href} href={link.href} className="group rounded-[22px] border border-slate-200 bg-slate-50 p-5 transition hover:border-rose-200 hover:bg-rose-50">
+                  <Link key={link.href} href={link.href} className="group border border-[#5d2333]/12 bg-[#f6eee7] p-5 transition hover:border-[#b76e79]/50 hover:bg-[#fce8ee]">
                     <div className="flex items-center justify-between gap-3">
-                      <span className="text-sm font-semibold text-slate-900">{link.title}</span>
-                      <ArrowRight className="h-4 w-4 shrink-0 text-rose-600 transition group-hover:translate-x-1" />
+                      <span className="text-sm font-semibold text-[#241b1b]">{link.title}</span>
+                      <ArrowRight className="h-4 w-4 shrink-0 text-[#8b3a5a] transition group-hover:translate-x-1" />
                     </div>
                   </Link>
                 ))}
               </div>
             </div>
 
-            <div className="rounded-[30px] border border-slate-200 bg-gradient-to-br from-rose-50 to-white p-7">
-              <p className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">Next step</p>
-              <h3 className="mt-3 text-3xl font-black text-slate-950">Choose a gift that feels like your story.</h3>
-              <p className="mt-4 text-base leading-relaxed text-slate-600">
+            <div className="border border-[#c9a84c]/35 bg-linear-to-br from-[#fce8ee] to-[#fffdf9] p-7">
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8b3a5a]">Next step</p>
+              <h3 className="mt-3 font-serif text-3xl font-semibold text-[#241b1b]">Choose a gift that feels like your story.</h3>
+              <p className="mt-4 text-base leading-relaxed text-[#241b1b]/65">
                 The most memorable soulmate gifts do not try to be everything. They focus on one strong emotional truth: this is our story, and this gift carries it forward.
               </p>
-              <Link href="/gifts/personalized-romantic-gifts" className="mt-8 inline-flex items-center gap-2 rounded-full bg-slate-950 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
+              <Link href="/gifts/personalized-romantic-gifts" className="mt-8 inline-flex items-center gap-2 bg-[#241b1b] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#8b3a5a]">
                 Explore personalized gifts <ArrowRight className="h-4 w-4" />
               </Link>
             </div>

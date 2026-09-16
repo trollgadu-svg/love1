@@ -125,7 +125,7 @@ export default function Under1000Page() {
   const allGifts = [...topFeaturedGifts, ...remainingGifts];
 
   return (
-    <main className="min-h-screen bg-emerald-50/30">
+    <main className="min-h-screen bg-[radial-gradient(circle_at_top,rgba(16,185,129,0.10),transparent_22%),linear-gradient(180deg,#f1fdf9_0%,#ffffff_36%,#f6faf8_100%)] text-slate-900">
       {/* JSON-LD: Organization */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify({
@@ -190,11 +190,11 @@ export default function Under1000Page() {
       }} />
 
       {/* ===== 1. HERO ===== */}
-      <section className="relative isolate overflow-hidden min-h-[90vh] flex items-center px-4 sm:px-6 lg:px-8">
+      <section className="relative isolate overflow-hidden min-h-[90vh] flex items-center px-4 shadow-[0_40px_90px_-50px_rgba(5,36,29,0.8)] sm:px-6 lg:px-8">
         <div className="absolute inset-0 -z-10">
           <SmartImage src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025832/pexels-jill-wellington-1638660-3309877_wkmbve.jpg" alt="Budget gift inspiration background" fill sizes="100vw" className="object-cover" priority variant="hero" />
         </div>
-        <div className="absolute inset-0 -z-10 bg-linear-to-r from-emerald-950/80 via-emerald-900/60 to-teal-900/60" />
+        <div className="absolute inset-0 -z-10 bg-linear-to-r from-emerald-950/85 via-emerald-900/72 to-teal-900/68" />
         <div className="mx-auto max-w-6xl w-full relative z-10 pt-24 pb-20">
           <div className="max-w-6xl">
             <div className="flex items-center gap-3 mb-6">
@@ -243,7 +243,7 @@ export default function Under1000Page() {
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {howWeChose.map((item) => (
-              <div key={item.criterion} className="flex gap-4 items-start bg-emerald-50/60 rounded-2xl p-5 border border-emerald-100">
+              <div key={item.criterion} className="flex gap-4 items-start rounded-3xl border border-emerald-100 bg-linear-to-br from-emerald-50 via-white to-teal-50 p-5 shadow-[0_20px_45px_-35px_rgba(12,74,110,0.7)]">
                 <BadgeCheck aria-hidden="true" className="h-6 w-6 text-emerald-600 shrink-0 mt-0.5" />
                 <div>
                   <h3 className="font-bold text-gray-900 mb-1">{item.criterion}</h3>

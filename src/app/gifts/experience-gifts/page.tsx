@@ -154,6 +154,8 @@ const schemaData = [organizationSchema, websiteSchema, webpageSchema, breadcrumb
 const sectionHeading = 'font-serif text-3xl font-semibold tracking-tight text-[#111111] sm:text-4xl';
 const sectionShell = 'mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20';
 
+const getBudgetLabel = (budget?: string) => (budget && budget.trim() ? budget : 'Budget varies by provider and location');
+
 export default function ExperienceGiftsPage() {
   return (
     <main className="bg-[#F8F5EF] text-[#111111]">
@@ -214,7 +216,7 @@ export default function ExperienceGiftsPage() {
               <article id={`gift-${gift.number}`} key={gift.number} className="rounded-2xl border border-[#111111]/10 bg-[#F8F5EF] p-6 sm:p-7">
                 <div className="flex items-start justify-between gap-5 border-b border-[#111111]/10 pb-5">
                   <p className="text-xs font-semibold tracking-[0.22em] text-[#9b7740]">{gift.number}</p>
-                  <p className="text-sm font-medium text-[#111111]/55">{gift.budget}</p>
+                  <p className="text-sm font-medium text-[#111111]/55">{getBudgetLabel(gift.budget)}</p>
                 </div>
                 <h3 className="mt-5 font-serif text-2xl font-semibold">{gift.title}</h3>
                 <p className="mt-4 text-sm leading-7 text-[#111111]/70">{gift.description}</p>
@@ -222,7 +224,7 @@ export default function ExperienceGiftsPage() {
                 <dl className="mt-6 grid grid-cols-1 gap-3 border-t border-[#111111]/10 pt-5 text-xs sm:grid-cols-3">
                   <div><dt className="uppercase tracking-[0.16em] text-[#111111]/45">Best for</dt><dd className="mt-1 leading-5 text-[#111111]/80">{gift.bestFor}</dd></div>
                   <div><dt className="uppercase tracking-[0.16em] text-[#111111]/45">Planning</dt><dd className="mt-1 text-[#111111]/80">{gift.planning}</dd></div>
-                  <div><dt className="uppercase tracking-[0.16em] text-[#111111]/45">Budget</dt><dd className="mt-1 text-[#111111]/80">{gift.budget}</dd></div>
+                  <div><dt className="uppercase tracking-[0.16em] text-[#111111]/45">Budget</dt><dd className="mt-1 text-[#111111]/80">{getBudgetLabel(gift.budget)}</dd></div>
                 </dl>
               </article>
             ))}

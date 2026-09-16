@@ -205,10 +205,10 @@ const bestIdeas = [
 ];
 
 const SectionDivider = () => (
-  <div className="mx-auto my-16 flex items-center justify-center gap-4 text-sm uppercase tracking-[0.45em] text-rose-300">
-    <span className="inline-block h-px w-16 bg-rose-200" aria-hidden="true" />
+  <div className="mx-auto my-16 flex items-center justify-center gap-4 text-sm uppercase tracking-[0.45em] text-[#b28a4a]">
+    <span className="inline-block h-px w-16 bg-[#d7bd91]" aria-hidden="true" />
     <span aria-hidden="true">♥</span>
-    <span className="inline-block h-px w-16 bg-rose-200" aria-hidden="true" />
+    <span className="inline-block h-px w-16 bg-[#d7bd91]" aria-hidden="true" />
   </div>
 );
 
@@ -360,8 +360,8 @@ export const metadata: Metadata = {
 
 export default function ApologyGiftsPage() {
   return (
-    <main className="min-h-screen bg-[#faf7f2] text-gray-900">
-      <section className="relative isolate flex min-h-[500px] items-center overflow-hidden md:h-[70vh]">
+    <main className="min-h-screen bg-[#f7f2eb] text-[#29231f]">
+      <section className="relative isolate flex min-h-[620px] items-end overflow-hidden md:min-h-[720px]">
         <div className="absolute inset-0 -z-10">
           <SmartImage
             src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg"
@@ -373,25 +373,28 @@ export default function ApologyGiftsPage() {
             className="object-cover"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
-        <div className="relative mx-auto max-w-6xl px-4 text-center sm:px-6 lg:px-8">
-          <p className="mb-6 text-xs uppercase tracking-[0.4em] text-rose-200 sm:text-sm">LoveVerse Editorial</p>
-          <h1 className="text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
+        <div className="absolute inset-0 bg-gradient-to-b from-[#201510]/20 via-[#201510]/20 to-[#201510]/85" />
+        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#201510]/60 to-transparent" />
+        <div className="relative mx-auto w-full max-w-6xl px-5 pb-16 sm:px-8 sm:pb-20 lg:px-12">
+          <div className="max-w-3xl">
+            <p className="mb-5 text-[11px] font-medium uppercase tracking-[0.42em] text-[#e8c987] sm:text-xs">LoveVerse / The Gifting Edit</p>
+            <h1 className="font-serif text-4xl font-medium leading-[1.04] tracking-[-0.03em] text-[#fffaf4] sm:text-6xl lg:text-7xl">
             Apology Gifts That Help You Say Sorry
-          </h1>
-          <p className="mx-auto mt-8 max-w-5xl text-base leading-relaxed text-rose-100 sm:text-lg md:text-xl">
+            </h1>
+            <p className="mt-7 max-w-2xl text-base leading-8 text-[#f5e9db] sm:text-lg">
             When a simple “I’m sorry” is not enough, a thoughtful gift can help make the apology feel sincere, personal, and rooted in repair.
-          </p>
-          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
+            </p>
+          </div>
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:gap-4">
             <Link
               href="#quick-answer"
-              className="inline-flex h-12 w-full items-center justify-center rounded-full bg-white px-8 text-base font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition-all hover:-translate-y-0.5 hover:bg-rose-50 sm:w-auto"
+              className="inline-flex h-12 w-full items-center justify-center bg-[#f6e8d2] px-7 text-sm font-semibold uppercase tracking-[0.12em] text-[#5d2333] transition-colors hover:bg-white sm:w-auto"
             >
               Explore gift ideas <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
             <Link
               href="/gifts"
-              className="inline-flex h-12 w-full items-center justify-center rounded-full border border-white/30 bg-white/10 px-8 text-base font-semibold text-white backdrop-blur-sm transition-all hover:bg-white/20 sm:w-auto"
+              className="inline-flex h-12 w-full items-center justify-center border border-[#f6e8d2]/45 bg-[#201510]/20 px-7 text-sm font-semibold uppercase tracking-[0.12em] text-[#fffaf4] backdrop-blur-sm transition-colors hover:bg-[#201510]/40 sm:w-auto"
             >
               All gift guides
             </Link>
@@ -399,20 +402,20 @@ export default function ApologyGiftsPage() {
         </div>
       </section>
 
-      <section className="border-b border-stone-200 bg-stone-900">
-        <div className="mx-auto max-w-6xl px-5 py-4 md:px-8">
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-stone-400">
+      <section className="border-b border-[#c9a96e]/20 bg-[#211a17]">
+        <div className="mx-auto max-w-6xl px-5 py-5 md:px-8">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[11px] uppercase tracking-[0.08em] text-[#cdbca9]">
             <span className="flex items-center gap-1.5">
-              <Clock size={13} className="text-rose-400" aria-hidden="true" />
+              <Clock size={13} className="text-[#d2a85d]" aria-hidden="true" />
               <span>Updated: {BUILD_DATE}</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <Calendar size={13} className="text-rose-400" aria-hidden="true" />
+              <Calendar size={13} className="text-[#d2a85d]" aria-hidden="true" />
               <span>Original publish date: {PUBLISHED_DATE}</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <User size={13} className="text-rose-400" aria-hidden="true" />
-              <Link href="/authors/loveverse-editorial-team" className="text-rose-300 hover:text-rose-200">
+              <User size={13} className="text-[#d2a85d]" aria-hidden="true" />
+              <Link href="/authors/loveverse-editorial-team" className="text-[#e8c987] hover:text-white">
                 LoveVerse Editorial Team
               </Link>
             </span>
@@ -424,16 +427,16 @@ export default function ApologyGiftsPage() {
         </div>
       </section>
 
-      <section id="quick-answer" className="border-b border-gray-100 bg-white px-4 py-10 sm:px-6 lg:px-8">
+      <section id="quick-answer" className="border-b border-[#e4d8ca] bg-[#fffaf4] px-4 py-14 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mb-8 text-center">
-            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Quick answer</p>
-            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">What makes a good apology gift?</h2>
+            <p className="text-xs uppercase tracking-[0.35em] text-[#8b3a5a] sm:text-sm">The short answer</p>
+            <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-[#29231f] sm:text-4xl md:text-5xl">What makes a good apology gift?</h2>
           </div>
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
             {QUICK_FACTS.map(({ icon: Icon, label, copy }) => (
-              <div key={label} className="flex items-start gap-3 rounded-2xl border border-rose-100 bg-rose-50/60 p-4">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-rose-100 text-rose-600">
+              <div key={label} className="flex items-start gap-3 border border-[#eadcca] bg-[#f6eee5] p-5">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#ead7bd] text-[#7b304a]">
                   <Icon className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <div>
@@ -446,15 +449,15 @@ export default function ApologyGiftsPage() {
         </div>
       </section>
 
-      <nav className="sticky top-0 z-40 border-b border-gray-200 bg-white/95 shadow-sm backdrop-blur-md" aria-label="Table of contents">
+      <nav className="sticky top-0 z-40 border-b border-[#dfd2c3] bg-[#f7f2eb]/95 shadow-sm backdrop-blur-md" aria-label="Table of contents">
         <div className="mx-auto max-w-6xl overflow-x-auto px-4 py-3 sm:px-6 lg:px-8">
           <div className="flex items-center gap-1 whitespace-nowrap text-sm sm:gap-2">
-            <span className="mr-2 hidden text-xs font-semibold uppercase tracking-wider text-gray-400 sm:inline">Jump to:</span>
+            <span className="mr-2 hidden text-xs font-semibold uppercase tracking-[0.18em] text-[#8b7d70] sm:inline">Jump to:</span>
             {TOC_SECTIONS.map((section) => (
               <Link
                 key={section.id}
                 href={`#${section.id}`}
-                className="flex-shrink-0 rounded-full bg-gray-50 px-3 py-1.5 text-xs font-medium text-gray-600 transition-colors hover:bg-rose-100 hover:text-rose-700 sm:text-sm"
+                className="flex-shrink-0 border border-transparent bg-[#eee4d8] px-3 py-1.5 text-xs font-medium text-[#6f6257] transition-colors hover:border-[#c9a96e] hover:bg-[#fffaf4] hover:text-[#5d2333] sm:text-sm"
               >
                 {section.label}
               </Link>
@@ -463,11 +466,11 @@ export default function ApologyGiftsPage() {
         </div>
       </nav>
 
-      <section id="how-to-choose" className="bg-[#fffdf9] px-4 py-16 sm:px-6 lg:px-8">
+      <section id="how-to-choose" className="bg-[#f7f2eb] px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 text-center">
-            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">How to choose</p>
-            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">How to choose an apology gift</h2>
+            <p className="text-xs uppercase tracking-[0.35em] text-[#8b3a5a] sm:text-sm">A considered gesture</p>
+            <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-[#29231f] sm:text-4xl md:text-5xl">How to choose an apology gift</h2>
           </div>
 
           <div className="grid gap-8 md:grid-cols-2">
@@ -517,31 +520,31 @@ export default function ApologyGiftsPage() {
         </div>
       </section>
 
-      <section id="what-makes-it-meaningful" className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+      <section id="what-makes-it-meaningful" className="bg-[#fffaf4] px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 text-center">
-            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Meaningful repair</p>
-            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">What makes an apology gift meaningful?</h2>
+            <p className="text-xs uppercase tracking-[0.35em] text-[#8b3a5a] sm:text-sm">The meaning behind it</p>
+            <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-[#29231f] sm:text-4xl md:text-5xl">What makes an apology gift meaningful?</h2>
           </div>
 
           <div className="grid gap-6 lg:grid-cols-3">
-            <div className="rounded-[26px] border border-stone-200 bg-stone-50 p-6">
-              <BookOpen className="mb-4 h-7 w-7 text-rose-600" aria-hidden="true" />
-              <h3 className="mb-3 text-xl font-bold text-gray-900">It acknowledges the hurt</h3>
+            <div className="border border-[#e5d8c9] bg-[#f4ece2] p-7">
+              <BookOpen className="mb-4 h-7 w-7 text-[#8b3a5a]" aria-hidden="true" />
+              <h3 className="mb-3 font-serif text-2xl font-medium text-[#29231f]">It acknowledges the hurt</h3>
               <p className="text-sm leading-relaxed text-gray-600">
                 A meaningful apology gift does not act like the issue was small. It honors the fact that someone felt hurt and shows you understand the impact.
               </p>
             </div>
-            <div className="rounded-[26px] border border-stone-200 bg-stone-50 p-6">
-              <Sparkles className="mb-4 h-7 w-7 text-rose-600" aria-hidden="true" />
-              <h3 className="mb-3 text-xl font-bold text-gray-900">It matches the relationship</h3>
+            <div className="border border-[#e5d8c9] bg-[#f4ece2] p-7">
+              <Sparkles className="mb-4 h-7 w-7 text-[#8b3a5a]" aria-hidden="true" />
+              <h3 className="mb-3 font-serif text-2xl font-medium text-[#29231f]">It matches the relationship</h3>
               <p className="text-sm leading-relaxed text-gray-600">
                 Some people respond best to words, some to quality time, and some to a concrete object. The strongest gift reflects the emotional situation and the person receiving it.
               </p>
             </div>
-            <div className="rounded-[26px] border border-stone-200 bg-stone-50 p-6">
-              <Shield className="mb-4 h-7 w-7 text-rose-600" aria-hidden="true" />
-              <h3 className="mb-3 text-xl font-bold text-gray-900">It supports change</h3>
+            <div className="border border-[#e5d8c9] bg-[#f4ece2] p-7">
+              <Shield className="mb-4 h-7 w-7 text-[#8b3a5a]" aria-hidden="true" />
+              <h3 className="mb-3 font-serif text-2xl font-medium text-[#29231f]">It supports change</h3>
               <p className="text-sm leading-relaxed text-gray-600">
                 A good apology gift is paired with changed behavior. It is part of repair, not a substitute for it. For more practical relationship guidance, explore our <Link href="/love-tools/categories/relationship-health" className="font-semibold text-rose-700 underline decoration-rose-200 underline-offset-2 hover:text-rose-900">relationship health tools</Link>.
               </p>
@@ -552,13 +555,13 @@ export default function ApologyGiftsPage() {
 
       <SectionDivider />
 
-      <section id="apology-vs-romantic" className="bg-[#fffdf9] px-4 py-14 sm:px-6 lg:px-8">
+      <section id="apology-vs-romantic" className="bg-[#f7f2eb] px-4 py-14 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <div className="mb-8 text-center">
-            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Choose with intention</p>
-            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl">Apology gifts vs. romantic gifts</h2>
+            <p className="text-xs uppercase tracking-[0.35em] text-[#8b3a5a] sm:text-sm">Choose with intention</p>
+            <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-[#29231f] sm:text-4xl">Apology gifts vs. romantic gifts</h2>
           </div>
-          <div className="mx-auto max-w-3xl rounded-3xl border border-rose-100 bg-white p-6 shadow-sm sm:p-8">
+          <div className="mx-auto max-w-3xl border border-[#decdb8] bg-[#fffaf4] p-6 shadow-[0_18px_50px_rgba(71,45,25,0.08)] sm:p-8">
             <p className="text-sm leading-relaxed text-gray-600">
               Romantic gifts are usually about celebrating affection, an occasion, or the relationship itself. An apology gift has a different purpose: acknowledging hurt, taking responsibility, and showing that you want to repair what happened. The best apology gift therefore is not necessarily the most expensive or romantic option. It is the one that makes sense for the situation and supports a sincere apology. After hurting someone, a personal letter, repaired item, thoughtful care package, or planned conversation may communicate more than a grand surprise. After an argument, choose something that respects the other person’s timing and leaves room for an honest discussion rather than pressuring them to move on. The same item can serve either purpose; the difference is the context, the words that accompany it, and whether your behavior changes afterward. For broader inspiration, browse our <Link href="/gifts/personalized-romantic-gifts" className="font-semibold text-rose-700 underline decoration-rose-200 underline-offset-2 hover:text-rose-900">personalized romantic gifts</Link>, but keep the gesture grounded in accountability when you are saying sorry.
             </p>
@@ -761,18 +764,18 @@ export default function ApologyGiftsPage() {
 
       <SectionDivider />
 
-      <section id="best-ideas" className="bg-[#faf7f2] px-4 py-16 sm:px-6 lg:px-8">
+      <section id="best-ideas" className="bg-[#f7f2eb] px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 text-center">
-            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Curated list</p>
-            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">20 best apology gift ideas</h2>
+            <p className="text-xs uppercase tracking-[0.35em] text-[#8b3a5a] sm:text-sm">The considered edit</p>
+            <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-[#29231f] sm:text-4xl md:text-5xl">20 best apology gift ideas</h2>
           </div>
           <div className="mx-auto max-w-4xl">
             <ul className="grid gap-4 sm:grid-cols-2">
               {bestIdeas.map((idea, index) => (
-                <li key={idea.title} className="rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:border-rose-200 hover:shadow-md">
+                <li key={idea.title} className="border border-[#e5d8c9] bg-[#fffaf4] p-5 shadow-[0_10px_30px_rgba(71,45,25,0.04)] transition-all hover:border-[#c9a96e] hover:shadow-[0_16px_36px_rgba(71,45,25,0.1)]">
                   <div className="flex items-start gap-3">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm font-bold text-rose-700">{index + 1}</span>
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#ead7bd] text-sm font-semibold text-[#7b304a]">{index + 1}</span>
                     <div>
                       <h3 className="font-semibold text-gray-900">{idea.title}</h3>
                       <p className="mt-2 text-sm leading-relaxed text-gray-600">{idea.description}</p>
@@ -810,18 +813,18 @@ export default function ApologyGiftsPage() {
 
       <SectionDivider />
 
-      <section id="faq" className="bg-[#fffdf9] px-4 py-16 sm:px-6 lg:px-8">
+      <section id="faq" className="bg-[#fffaf4] px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 text-center">
-            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Frequently asked questions</p>
-            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">Apology gift FAQs</h2>
+            <p className="text-xs uppercase tracking-[0.35em] text-[#8b3a5a] sm:text-sm">A little clarity</p>
+            <h2 className="mt-3 font-serif text-3xl font-medium tracking-tight text-[#29231f] sm:text-4xl md:text-5xl">Apology gift FAQs</h2>
           </div>
           <div className="mx-auto max-w-6xl space-y-4">
             {FAQS.map((faq, index) => (
-              <details key={faq.question} className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
+              <details key={faq.question} className="group overflow-hidden border border-[#e5d8c9] bg-[#f7f2eb] shadow-sm">
                 <summary className="flex cursor-pointer list-none items-center justify-between p-5 sm:p-6">
                   <span className="pr-4 text-base font-semibold text-gray-900 sm:text-lg">{index + 1}. {faq.question}</span>
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-rose-100 text-rose-600 transition-transform group-open:rotate-180">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#ead7bd] text-[#7b304a] transition-transform group-open:rotate-180">
                     <svg className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
                   </span>
                 </summary>
@@ -832,14 +835,14 @@ export default function ApologyGiftsPage() {
         </div>
       </section>
 
-      <section className="bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] px-4 py-20 text-white sm:px-6 lg:px-8">
+      <section className="bg-[#211a17] px-4 py-24 text-white sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl text-center">
-          <p className="text-xs uppercase tracking-[0.35em] text-rose-200 sm:text-sm">LoveVerse Editorial</p>
-          <h2 className="mt-6 text-2xl font-bold leading-tight sm:text-4xl md:text-5xl">The best apology is sincere words followed by meaningful action.</h2>
-          <p className="mx-auto mt-8 max-w-5xl text-base text-rose-100 sm:text-lg">A thoughtful gift can help open the conversation, but real repair requires honesty, accountability, and changed behavior.</p>
+          <p className="text-xs uppercase tracking-[0.35em] text-[#e8c987] sm:text-sm">The final note</p>
+          <h2 className="mt-6 font-serif text-3xl font-medium leading-tight text-[#fffaf4] sm:text-5xl md:text-6xl">The best apology is sincere words followed by meaningful action.</h2>
+          <p className="mx-auto mt-8 max-w-3xl text-base leading-8 text-[#d8c9ba] sm:text-lg">A thoughtful gift can help open the conversation, but real repair requires honesty, accountability, and changed behavior.</p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">
-            <Link href="#best-ideas" className="inline-flex h-12 items-center justify-center rounded-full bg-white px-8 text-base font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition hover:bg-rose-50">See best ideas <ArrowRight className="ml-2 h-5 w-5" /></Link>
-            <Link href="/gifts" className="inline-flex h-12 items-center justify-center rounded-full border border-white/30 bg-white/10 px-8 text-base font-semibold text-white transition hover:bg-white/20">All gift guides</Link>
+            <Link href="#best-ideas" className="inline-flex h-12 items-center justify-center bg-[#f6e8d2] px-8 text-sm font-semibold uppercase tracking-[0.12em] text-[#5d2333] transition hover:bg-white">See best ideas <ArrowRight className="ml-2 h-5 w-5" /></Link>
+            <Link href="/gifts" className="inline-flex h-12 items-center justify-center border border-[#f6e8d2]/40 bg-white/5 px-8 text-sm font-semibold uppercase tracking-[0.12em] text-white transition hover:bg-white/10">All gift guides</Link>
           </div>
         </div>
       </section>

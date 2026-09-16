@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
 
 import { HeroSection } from '@/components/gifts/wedding-gifts/HeroSection';
@@ -157,13 +156,13 @@ export default function WeddingGiftsPage() {
       <JsonLd />
       <HeroSection />
 
-      <section className="mx-auto max-w-7xl px-5 py-8 sm:px-8 lg:px-12">
-        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-[#786d60]">
+      <section className="mx-auto max-w-7xl px-5 py-7 sm:px-8 lg:px-12">
+        <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.14em] text-[#786d60]">
           <Link href="/" className="transition hover:text-[#29251f]">Home</Link>
           <span aria-hidden="true">→</span>
           <Link href="/gifts" className="transition hover:text-[#29251f]">Gifts</Link>
           <span aria-hidden="true">→</span>
-          <span className="font-medium text-[#29251f]">Wedding Gifts</span>
+          <span className="font-semibold text-[#986b3f]">Wedding Gifts</span>
         </nav>
       </section>
 
@@ -177,7 +176,7 @@ export default function WeddingGiftsPage() {
       <LastMinuteWeddingGifts />
       <WeddingGiftBuyingGuide />
       <WeddingGiftMistakes />
-      <section className="border-y border-[#d8c8b4] bg-[#fffdf9] px-5 py-20 sm:px-8 lg:px-12">
+      <section className="border-y border-[#d8c8b4] bg-[#fffdf9] px-5 py-24 sm:px-8 lg:px-12 lg:py-28">
         <div className="mx-auto max-w-4xl">
           <h2 className="font-(--font-playfair) text-4xl sm:text-5xl">Wedding Gift FAQs</h2>
           <div className="mt-10">

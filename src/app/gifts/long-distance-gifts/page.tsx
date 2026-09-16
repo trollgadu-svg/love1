@@ -299,7 +299,7 @@ export default function LongDistanceGiftsPage() {
       <section id="picks" className="py-14 px-4 sm:px-6 bg-white" aria-label="Top picks">
         <div className="max-w-6xl mx-auto">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">LoveVerse Top Picks</p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Best Long Distance Relationship Gifts</h2>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Top Long Distance Gift Picks</h2>
           <p className="mt-3 text-gray-600">We selected ideas that best support connection, personalization, usefulness, surprise value, and shared experiences.</p>
 
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
