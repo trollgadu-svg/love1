@@ -7,19 +7,19 @@ import { SmartImage } from '@/components/ui/SmartImage';
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
 export const metadata: Metadata = {
-  title: 'Long Distance Relationship Gifts- 50+ Romantic Ideas',
-  description: 'The ultimate LDR gift guide. Compare ideas by budget, personality, and occasion. LoveVerse Distance Score™ ratings, care package checklist, and expert tips for long distance couples.',
+  title: 'Long Distance Relationship Gifts: 50+ Romantic Ideas (2026)',
+  description: 'Looking for the best long distance relationship gifts? Discover 50+ romantic, personalized, affordable and unique gifts for couples living apart, including touch lamps, care packages, photo gifts and more.',
   alternates: { canonical: pageUrl },
   openGraph: {
-    title: 'Long Distance Relationship Gifts That Bridge The Miles | LoveVerse',
-    description: 'Compare 50+ LDR gift ideas by budget, personality, and occasion. LoveVerse Distance Score™ ratings and expert tips for long distance couples.',
+    title: 'Best Long Distance Relationship Gifts: 50+ Romantic Ideas | LoveVerse',
+    description: 'Looking for the best long distance relationship gifts? Discover 50+ romantic, personalized, affordable and unique gifts for couples living apart, including touch lamps, care packages, photo gifts and more.',
     url: pageUrl,
     siteName,
     images: [{ url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/f_auto,q_auto,c_limit,w_1200/v1780998542/harper-sunday-uRuF9ABj0NY-unsplash_lzjp6i.jpg', width: 1200, height: 630, alt: 'Long Distance Relationship Gifts - LoveVerse' }],
     locale: 'en_US',
     type: 'article',
   },
-  twitter: { card: 'summary_large_image', title: 'Long Distance Gifts (2026) | 50+ Ideas | LoveVerse', description: 'The ultimate LDR gift guide. Compare ideas by budget, personality, occasion. Expert tips for long distance couples.' },
+  twitter: { card: 'summary_large_image', title: 'Long Distance Relationship Gifts: 50+ Romantic Ideas (2026) | LoveVerse', description: 'Looking for the best long distance relationship gifts? Discover romantic, personalized, affordable and unique gifts for couples living apart.' },
 };
 
 /* ── Static data ── */
@@ -33,19 +33,30 @@ const IMAGES = {
 };
 
 const TOP_PICKS = [
-  { name: 'Long Distance Touch Lamp', score: 98, desc: 'Synchronized lamps that glow when your partner touches theirs. Creates instant connection across any distance.' },
-  { name: 'Love Letter Collection', score: 97, desc: 'Handwritten letters in a keepsake box. Under ₹500, maximum emotional impact.' },
-  { name: 'Custom Photo Album', score: 95, desc: 'Curated photo book chronicling your relationship. Each page triggers a shared memory.' },
-  { name: 'Matching Keepsake Jewelry', score: 94, desc: 'Bracelets or necklaces you both wear. Physical reminder of your bond.' },
-  { name: 'Surprise Care Package', score: 93, desc: 'Curated box with snacks, keepsakes, and a handwritten note. Makes ordinary days special.' },
-];
-
-const SCORE_CRITERIA = [
-  { factor: 'Emotional Impact', weight: '30%', what: 'How deeply does it make them feel loved and remembered?' },
-  { factor: 'Practicality', weight: '20%', what: 'Can they use it regularly in their daily life?' },
-  { factor: 'Surprise Factor', weight: '20%', what: 'How unexpected and delightful is the gift experience?' },
-  { factor: 'Personalization', weight: '15%', what: 'How uniquely tailored is it to your relationship?' },
-  { factor: 'Long-term Value', weight: '15%', what: 'Does it remain meaningful over months and years?' },
+  {
+    name: 'Long Distance Touch Lamp',
+    short: 'Best overall for daily connection',
+    why: 'A touch lamp lets partners send a simple visual signal to each other from different homes. It turns proximity into a small daily ritual that quietly says “I’m thinking of you.”',
+    bestFor: 'Daily connection',
+    budget: '₹2,000–₹5,000',
+    chooseIf: 'Choose this if you want a visible, comforting signal that works every day without needing a grand occasion.',
+  },
+  {
+    name: 'Love Letter Collection',
+    short: 'Best affordable romantic gift',
+    why: 'A carefully written letter collection is personal, low-cost, and deeply memorable. It creates words your partner can keep and reread whenever they need reassurance.',
+    bestFor: 'Romantic depth',
+    budget: 'Under ₹500',
+    chooseIf: 'Choose this if your relationship values sincerity, written emotion, and intimate keepsakes over expensive objects.',
+  },
+  {
+    name: 'Custom Photo Album',
+    short: 'Best sentimental keepsake',
+    why: 'A photo album turns shared memories into one lasting object. It gives your partner a clear visual story of your relationship and the different chapters you have lived together.',
+    bestFor: 'Shared memories',
+    budget: '₹500–₹2,000',
+    chooseIf: 'Choose this if you want a heartfelt gift that quietly celebrates the life you already have together across the miles.',
+  },
 ];
 
 const CATEGORIES = [
@@ -63,18 +74,6 @@ const BUDGET_ITEMS = [
   { range: 'Under ₹10,000', vibe: 'Designer', href: '/gifts/under-10000' },
 ];
 
-const GIFT_IDEAS = [
-  { name: 'Touch Lamps', score: 98, best: 'Daily connection', price: '₹2K-₹5K' },
-  { name: 'Love Letters', score: 97, best: 'Deep emotion', price: 'Under ₹500' },
-  { name: 'Photo Album', score: 95, best: 'Memory sharing', price: '₹500-₹2K' },
-  { name: 'Matching Jewelry', score: 94, best: 'Daily reminder', price: '₹2K-₹10K' },
-  { name: 'Care Package', score: 93, best: 'Surprise joy', price: '₹1K-₹3K' },
-  { name: 'Star Map', score: 90, best: 'Anniversary', price: '₹1.5K-₹4K' },
-  { name: 'Custom Portrait', score: 89, best: 'Wall art', price: '₹2K-₹6K' },
-  { name: 'Digital Frame', score: 88, best: 'Real-time photos', price: '₹3K-₹8K' },
-  { name: 'Voice Keepsake', score: 87, best: 'Audio messages', price: '₹1K-₹3K' },
-  { name: 'Couple Journal', score: 86, best: 'Shared thoughts', price: '₹500-₹1.5K' },
-];
 
 const PERSONALITY = [
   { type: 'The Romantic', gift: 'Love letters, star maps, photo books', why: 'Values emotional connection above all.' },
@@ -95,7 +94,7 @@ const OCCASIONS = [
 ];
 
 const MISTAKES = [
-  { m: 'Buying generic gifts she could get from anyone', f: 'Personalize with inside jokes, shared memories, or custom engravings.' },
+  { m: 'Buying generic gifts they could get from anyone', f: 'Personalize with inside jokes, shared memories, or custom engravings.' },
   { m: 'Forgetting the unboxing experience', f: 'Wrap thoughtfully, include a handwritten note, and time the delivery for maximum surprise.' },
   { m: 'Focusing only on big occasions', f: 'Send unexpected gifts on ordinary days — they often mean more than birthday presents.' },
   { m: 'Ignoring delivery logistics', f: 'Check shipping times, customs rules, and whether the recipient will be home to receive it.' },
@@ -111,9 +110,68 @@ const CHECKLIST = [
   'Have you added a handwritten note?',
 ];
 
+const IDEA_CATALOG = [
+  { name: 'Long Distance Touch Lamp', description: 'A touch lamp lets partners send a simple visual signal to each other from different homes. It is especially useful for couples who want a small daily ritual rather than a gift they only use once.', best: 'Daily connection', budget: '₹2,000–₹5,000' },
+  { name: 'Custom Photo Album', description: 'A custom photo album turns your shared memories into one meaningful keepsake. It is ideal for celebrating a timeline of ordinary moments, cute photos, and the story behind your relationship.', best: 'Memory sharing', budget: '₹500–₹2,000' },
+  { name: 'Love Letter Collection', description: 'A set of handwritten letters gives your partner something they can save, reread, and revisit when they miss you. It works well when you want a gift that feels more intimate than expensive.', best: 'Romantic depth', budget: 'Under ₹500' },
+  { name: 'Surprise Care Package', description: 'Care packages work because they carry warmth, food, comfort, and a clear feeling of being thought about. They are most meaningful when each item feels intentionally chosen.', best: 'Surprise joy', budget: '₹1,000–₹3,000' },
+  { name: 'Matching Bracelets', description: 'A matching bracelet becomes a wearable reminder of your relationship. It is a simple, elegant choice for couples who want a small daily symbol of togetherness.', best: 'Daily reminder', budget: '₹2,000–₹10,000' },
+  { name: 'Star Map', description: 'A custom star map marks a special night, date, or memory in the sky. It is especially lovely for anniversaries, first meetings, and relationship milestones.', best: 'Anniversary', budget: '₹1,500–₹4,000' },
+  { name: 'Digital Picture Frame', description: 'A picture frame that updates with new photos gives the relationship a living, changing memory wall. It works especially well for couples who want a visual connection.', best: 'Real-time photos', budget: '₹3,000–₹8,000' },
+  { name: 'Matching Necklaces', description: 'Matching necklaces feel intimate and symbolic without requiring a big visit or expensive shared experience. They can be styled as a simple promise that your relationship is still active.', best: 'Daily reminder', budget: '₹2,000–₹10,000' },
+  { name: 'Couple Journal', description: 'A journal for shared notes, goals, questions, and future plans creates a small relationship practice. It is useful for couples who like writing and reflection.', best: 'Shared thoughts', budget: '₹500–₹1,500' },
+  { name: 'Voice Message Keepsake', description: 'A recording box or voice message keepsake is useful when you want your partner to hear your voice after a stressful day. It is deeply personal and easy to personalize.', best: 'Audio connection', budget: '₹1,000–₹3,000' },
+  { name: 'Countdown Calendar', description: 'A countdown calendar turns the waiting period into a visible ritual. It helps couples look forward to the next date, reunion, or visit with joy.', best: 'Anticipation', budget: '₹500–₹1,500' },
+  { name: 'Personalized Wallet Card', description: 'A compact wallet card can carry a message, photo, inside joke, or upcoming date. It is low budget and personal without being complicated.', best: 'Pocket keepsake', budget: 'Under ₹500' },
+  { name: 'Movie Night Gift Box', description: 'A movie night box can include snacks, a shared film list, a playlist, and a note for a cozy virtual date. It is useful for couples who want a guided evening together.', best: 'Virtual date night', budget: '₹1,000–₹2,500' },
+  { name: 'Adventure Fund Jar', description: 'A jar filled with date coupons or planned savings helps couples work toward a future visit. It is a practical relationship gift with a clear next step.', best: 'Future plans', budget: '₹500–₹2,000' },
+  { name: 'Personalized Blanket', description: 'A blanket is a warm, practical comfort object that physically carries the feeling of care. It is best when paired with a note or a small piece of your clothing.', best: 'Comfort', budget: '₹1,500–₹4,000' },
+  { name: 'Matching Hoodies', description: 'Matching hoodies create a shared visual that works especially well in photos, video calls, and ordinary time apart. It is cozy, inexpensive, and expressive.', best: 'Cozy connection', budget: '₹1,500–₹3,500' },
+  { name: 'Future Travel Map', description: 'A map showing your dream trip or future city visit creates a visual guide to something you both want. It helps distance feel like a temporary chapter.', best: 'Next visit', budget: '₹500–₹2,000' },
+  { name: 'Surprise Snack Box', description: 'A snack box can include favorite sweets, tea, coffee, chips, or regional comfort foods. It is a simple but useful way to make an ordinary day feel cared for.', best: 'Comfort food', budget: '₹500–₹2,500' },
+  { name: 'Coordinates Jewelry', description: 'Coordinates jewelry marks the place where you first met, fell in love, or planned a future reunion. It has lasting meaning without being too formal.', best: 'Memory location', budget: '₹2,000–₹5,000' },
+  { name: 'Custom Couple Portrait', description: 'A couple portrait or illustrated sketch gives the relationship a beautiful object for a shelf or wall. It is ideal for preserving the feeling of your connection visually.', best: 'Wall art', budget: '₹2,000–₹6,000' },
+  { name: 'Experience Voucher', description: 'An experience gift such as a virtual class, restaurant date, or local outing turns your relationship into a shared activity instead of only a package.', best: 'Shared experience', budget: '₹1,000–₹6,000' },
+  { name: 'Subscription Date Box', description: 'A monthly date box gives your relationship a pattern of small surprises. It encourages consistent effort even when you live at a distance.', best: 'Ongoing dates', budget: '₹1,500–₹4,000' },
+  { name: 'Reunion Plan Kit', description: 'A reunion kit can include timeline plans, location ideas, budget notes, and a simple shared checklist. It makes the future visit feel organized and joyful.', best: 'Next reunion', budget: '₹500–₹2,000' },
+  { name: 'Scented Candle Set', description: 'A candle set creates the feeling of home and comfort. It is particularly effective when paired with a letter, playlist, or cozy evening ritual.', best: 'Comfort ritual', budget: '₹500–₹2,000' },
+  { name: 'Personalized Playlist', description: 'A playlist built around your relationship allows your partner to hear memories, inside jokes, and future hopes in one place. It is personal and easy to update.', best: 'Music memory', budget: 'Under ₹500' },
+  { name: 'Handwritten Letter Kit', description: 'A letter kit can include stationery, a note card set, pens, and prompts that invite real reflection. It encourages a thoughtful relationship habit.', best: 'Romantic writing', budget: '₹500–₹1,500' },
+  { name: 'Intimate Memory Box', description: 'A memory box can include notes, photos, a ticket stub, a favorite candy, or a tiny object from your shared history. It makes a relationship feel physically real.', best: 'Sentimental object', budget: '₹750–₹3,000' },
+  { name: 'Virtual Cooking Class', description: 'A virtual cooking class creates a shared activity that becomes a memory. It is useful when you want to turn distance into an event rather than a gap.', best: 'Virtual activity', budget: '₹1,500–₹5,000' },
+  { name: 'A Future Date Jar', description: 'A jar with date ideas and future plans helps a long distance relationship stay active. It gives your partner something specific to choose from when the mood is right.', best: 'Date planning', budget: '₹500–₹1,500' },
+  { name: 'Couples Game Night', description: 'A couples game night can include online games, rules, a snack menu, and a timeline for a virtual date. It is playful and creates structure for connection.', best: 'Online date night', budget: '₹1,000–₹2,500' },
+  { name: 'Shared Board Game', description: 'A shared board game can be sent to both homes or played through a couples app. It gives the relationship a fun ritual that is easy to repeat.', best: 'Activity', budget: '₹500–₹2,000' },
+  { name: 'Love Coupon Set', description: 'Love coupons invite your partner into simple promised moments such as a movie night, breakfast, chore-free day, or favorite meal. They are warm and low pressure.', best: 'Small promises', budget: 'Under ₹500' },
+  { name: 'Favorite Snack Delivery', description: 'A favorite snack delivery can make an ordinary evening feel personal and considered. It is especially helpful when your partner is overwhelmed or missing home.', best: 'Comfort delivery', budget: '₹300–₹1,500' },
+  { name: 'Smart Home Device', description: 'A smart home device adds a useful feature to the relationship and creates a more shared environment. It works best when it solves a real daily need.', best: 'Practical tech', budget: '₹2,000–₹12,000' },
+  { name: 'Cozy Hoodie Set', description: 'A hoodie set or matching loungewear creates comfort and warmth. It is useful for couples who want a physical object that feels daily and practical.', best: 'Cozy comfort', budget: '₹1,500–₹4,000' },
+  { name: 'Personalized Keychain', description: 'A personalized keychain is a useful and inexpensive keepsake. It is easy to send with a note and can carry initials, dates, or meaningful coordinates.', best: 'Everyday keepsake', budget: 'Under ₹500' },
+  { name: 'Mini Kitchen Date Package', description: 'A mini kitchen date package includes ingredients, recipe cards, and a shared plan for an online cooking date. It turns food into a memorable activity.', best: 'Cooking date', budget: '₹1,000–₹2,500' },
+  { name: 'Polaroid Camera', description: 'A Polaroid camera supports spontaneous shared memories. It is a creative gift that encourages the relationship to keep producing new moments.', best: 'Instant memory', budget: '₹2,500–₹5,000' },
+  { name: 'Postcard Set', description: 'A set of postcards can carry daily messages, small scenes, or reminders that you are paying attention. It is simple but romantic and visually memorable.', best: 'Daily note', budget: '₹500–₹1,500' },
+  { name: 'Monthly Memory Mailer', description: 'A memory mailer includes photos, notes, and a short reflection each month. It creates rhythm and attention in a relationship that relies on distance.', best: 'Relationship ritual', budget: '₹500–₹2,000' },
+  { name: 'Couple Portrait Illustration', description: 'A portrait illustration becomes a meaningful artwork for your home or screen. It is personal and more intimate than a generic wall print.', best: 'Art keepsake', budget: '₹1,000–₹4,000' },
+  { name: 'Music Playlist & Mix Tape', description: 'A playlist or mixed audio gift is a warm way to share feelings, important songs, and meaningful memories. It is a personal form of storytelling.', best: 'Audio memory', budget: 'Under ₹500' },
+  { name: 'Mini Vacation Book', description: 'A mini vacation book can include plans for a future getaway and a list of places you want to visit together. It turns love into an itinerary.', best: 'Future trip', budget: '₹500–₹2,500' },
+  { name: 'Love Quest Map', description: 'A love quest map turns the relationship into a journey with steps, checkpoints, and milestones. It works well for a playful, sentimental couple.', best: 'Relationship journey', budget: '₹500–₹2,000' },
+  { name: 'Private Podcast / Message', description: 'A private podcast or audio message lets you create your own relationship series. It is deeply personal and good for couples who like sentimental rituals.', best: 'Audio storytelling', budget: '₹500–₹2,000' },
+  { name: 'Favorite Comfort Food Kit', description: 'A comfort food kit brings familiar and meaningful foods into your partner’s week. It is simple, practical, and easy to customize with a little care.', best: 'Comfort', budget: '₹500–₹2,500' },
+  { name: 'Coffee & Tea Date Pack', description: 'A coffee and tea date pack creates a small invitation for a cozy virtual catch-up or late-night message. It is intimate and useful in everyday life.', best: 'Virtual date ritual', budget: '₹500–₹1,500' },
+  { name: 'Annotated Book', description: 'An annotated book for two can include notes, favorite passages, or chapter prompts for you both. It is excellent for couples who read together or separately.', best: 'Reading date', budget: '₹500–₹2,000' },
+  { name: 'Tickets for Next Visit', description: 'Tickets or a planned visit card are useful for couples who are ready to turn longing into a real reunion. It is direct and gives the relationship a timeline.', best: 'Reunion', budget: '₹2,000+' },
+  { name: 'Customized Bookmark', description: 'A personalized bookmark is simple and parts of everyday life. It can carry a favorite quote, photo, or message that your partner sees every time they read.', best: 'Everyday symbol', budget: 'Under ₹500' },
+  { name: 'Couples Puzzle', description: 'A puzzle gives you both a small collaborative activity that can be solved apart or together. It is calm, thoughtful, and useful for shared routines.', best: 'Shared activity', budget: '₹500–₹1,500' },
+  { name: 'Streaming Date Night', description: 'A streaming date night gift can include a film list, snacks, and a theme for a virtual date. It creates structure around something couples already do together.', best: 'Online night in', budget: '₹1,000–₹2,500' }
+];
+
 const FAQS = [
-  { q: 'What is the best long distance relationship gift?', a: 'The best LDR gift creates a sense of closeness across the miles. A touch lamp, custom photo book, surprise care package, or matching keepsake jewelry all work exceptionally well.' },
-  { q: 'What should I put in a long distance care package?', a: 'Fill it with their favorite snacks, a handwritten letter, a small keepsake, a playlist QR code, a piece of your clothing with your scent, printed photos, and a countdown to your next visit.' },
+  { q: 'What is the best long distance relationship gift?', a: 'The best long distance relationship gift is one that helps your partner feel connected to you despite the distance. Our top choices are a long distance touch lamp for daily connection, a handwritten love letter collection for an affordable romantic gift, and a custom photo album for preserving shared memories.' },
+  { q: 'What should I put in a long distance care package?', a: 'A long distance care package works best when it mixes comfort, thoughtfulness, and a sense of your shared story. Favorite snacks, a handwritten love letter, printed photos, a personalized keepsake, cozy clothing, a QR-linked playlist, a small self-care item, a countdown card to your next visit, a favorite drink or coffee, and an inside-joke gift all help the package feel personal.' },
+  { q: 'What is a good long distance gift for a girlfriend?', a: 'A thoughtful long distance gift for a girlfriend usually combines personalization with affection. Think about a custom photo album, personalized jewelry, a handwritten love letter collection, a care package filled with her favorite snacks, or a digital picture frame that keeps her close to your shared memories.' },
+  { q: 'What is a good long distance gift for a boyfriend?', a: 'A good long distance gift for a boyfriend can be practical, personal, and fun. Personalized keychains, gaming gifts, a care package, a touch lamp, a matching bracelet, a photo album, or a shared experience gift all make the distance feel more connected.' },
+  { q: 'What are the best long distance gifts you can send online?', a: 'The best online long distance gifts include food delivery, digital gift cards, flowers, personalized products shipped directly to their doorstep, subscription boxes, virtual experiences, online date-night gifts, digital photo gifts, and custom gifts ordered through a trusted online shop.' },
+  { q: 'What are good interactive gifts for long distance couples?', a: 'Interactive gifts for long distance couples include touch lamps, synchronized bracelets, digital picture frames, online couple games, virtual date experiences like cooking classes or quizzes, and shared games that turn a video call into an activity.' },
   { q: 'What are the best technology gifts for LDR?', a: 'Touch lamps, smart picture frames that update in real-time, couples app subscriptions, and synchronized bracelets that light up when your partner touches theirs.' },
   { q: 'How can I surprise my long distance partner?', a: 'Send unexpected deliveries — food from their favorite restaurant, a letter on an ordinary day, a custom video message, or a surprise package coordinated with their friends.' },
   { q: 'What personalized gifts work best for distance?', a: 'Coordinates jewelry, custom couple portraits, engraved keepsakes, personalized maps of your love journey, and custom photo books.' },
@@ -132,10 +190,20 @@ const MORE_GUIDES = [
 ];
 
 const TOC_ITEMS = [
-  { label: 'Top Picks', href: '#picks' }, { label: 'Comparison', href: '#comparison' },
-  { label: 'Gift Types', href: '#types' }, { label: 'Budget Guide', href: '#budget-guide' },
-  { label: 'Personality Guide', href: '#personality-guide' }, { label: 'Occasion Guide', href: '#occasion-guide' },
-  { label: 'Mistakes', href: '#mistakes' }, { label: 'Checklist', href: '#checklist' },
+  { label: 'Top Picks', href: '#picks' },
+  { label: 'Compare', href: '#comparison' },
+  { label: 'Gift Types', href: '#types' },
+  { label: 'Care Packages', href: '#care-packages' },
+  { label: 'Personalized Gifts', href: '#personalized-gifts' },
+  { label: 'Interactive Gifts', href: '#interactive-gifts' },
+  { label: 'Online Gifts', href: '#online-gifts' },
+  { label: 'For Girlfriend', href: '#girlfriend' },
+  { label: 'For Boyfriend', href: '#boyfriend' },
+  { label: 'Budget', href: '#budget-guide' },
+  { label: 'Occasions', href: '#occasion-guide' },
+  { label: 'Checklist', href: '#checklist' },
+  { label: 'Mistakes', href: '#mistakes' },
+  { label: '50+ Ideas', href: '#gift-ideas' },
   { label: 'FAQs', href: '#faqs' },
 ];
 
@@ -145,9 +213,9 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     { "@type": "WebPage", "@id": pageUrl, name: "Long Distance Relationship Gifts (2026) | LoveVerse", description: "The ultimate LDR gift guide. Compare ideas by budget, personality, occasion.", url: pageUrl, breadcrumb: { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com/" }, { "@type": "ListItem", position: 2, name: "Gifts", item: "https://www.myloveverse.com/gifts" }, { "@type": "ListItem", position: 3, name: "Long Distance Gifts", item: pageUrl }] } },
-    { "@type": "Article", headline: "Long Distance Relationship Gifts That Bridge The Miles", description: "The ultimate LDR gift guide.", datePublished: "2026-06-01", dateModified: "2026-06-15", author: { "@type": "Organization", name: "LoveVerse Editorial Team" }, publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/logo.png" } } },
+    { "@type": "Article", headline: "Long Distance Relationship Gifts That Bridge The Miles", description: "The ultimate LDR gift guide.", datePublished: "2026-06-01", dateModified: "2026-09-13", author: { "@type": "Organization", name: "LoveVerse Editorial Team" }, publisher: { "@type": "Organization", name: "LoveVerse", logo: { "@type": "ImageObject", url: "https://www.myloveverse.com/logo.png" } } },
     { "@type": "FAQPage", mainEntity: FAQS.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
-    { "@type": "ItemList", name: "Best Long Distance Gifts Ranked", numberOfItems: GIFT_IDEAS.length, itemListElement: GIFT_IDEAS.map((g, i) => ({ "@type": "ListItem", position: i + 1, name: g.name })) },
+    { "@type": "ItemList", "@id": `${pageUrl}#gift-list`, name: "50+ Long Distance Relationship Gift Ideas", numberOfItems: IDEA_CATALOG.length, itemListElement: IDEA_CATALOG.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name })) },
     { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png" },
   ],
 };
@@ -166,19 +234,18 @@ export default function LongDistanceGiftsPage() {
         <div className="relative max-w-4xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.4em] text-rose-300 mb-4">LoveVerse LDR Collection</p>
           <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
-            Long Distance Gifts
-            <span className="block mt-2">That Bridge The Miles</span>
+            Best Long Distance Relationship Gifts
+            <span className="block mt-2">50+ Romantic Ideas That Bridge The Miles</span>
           </h1>
           <p className="mt-5 text-base sm:text-lg text-rose-100 max-w-3xl mx-auto leading-relaxed">
-            50+ curated ideas for girlfriend, boyfriend, wife, and husband.
-            Compare by budget, personality, and occasion with LoveVerse Distance Score™ ratings.
+            Discover thoughtful, romantic, affordable, and personalized gifts for couples living apart — from touch lamps and love letter collections to care packages, custom photo books, and reunion ideas.
           </p>
           {/* EEAT + trust row */}
           <div className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs text-rose-200/70">
             <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />By LoveVerse Editorial Team</span>
-            <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />Updated June 2026</span>
+            <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />Updated September 2026</span>
             <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />50+ curated ideas</span>
-            <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />Distance Score™ rated</span>
+            <span className="flex items-center gap-1"><span className="w-1 h-1 rounded-full bg-rose-400" />Top 3 recommendations</span>
           </div>
           <nav className="mt-5 flex flex-wrap justify-center gap-2" aria-label="Quick links">
             <a href="#quick-answer" className="rounded-full px-5 py-2.5 bg-white text-rose-700 text-sm font-semibold transition-all duration-300 hover:bg-rose-50">Quick Answer</a>
@@ -196,19 +263,15 @@ export default function LongDistanceGiftsPage() {
           <div className="flex flex-wrap items-center gap-3 text-xs text-gray-500 mb-4">
             <span className="font-semibold text-rose-600">By LoveVerse Editorial Team</span>
             <span className="w-1 h-1 rounded-full bg-gray-300" />
-            <span>Updated June 2026</span>
-            <span className="w-1 h-1 rounded-full bg-gray-300" />
-            <span>8 min read</span>
+            <span>Updated September 2026</span>
           </div>
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">LoveVerse Quick Answer</p>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">What Is The Best Long Distance Gift?</h2>
           <div className="mt-5 p-5 sm:p-6 rounded-[20px] bg-[#faf7f2] border-l-4 border-rose-400">
             <p className="text-base sm:text-lg text-gray-800 leading-relaxed">
-              <strong className="text-gray-900">The best long distance gift creates a sense of presence across the miles.</strong>{' '}
-              For daily connection, choose a <strong>touch lamp</strong> or <strong>synchronized bracelet</strong>.
-              For emotional depth, a <strong>handwritten love letter collection</strong> costs under ₹500 but delivers maximum impact.
-              For surprises, a <strong>curated care package</strong> with their favorite snacks and a keepsake makes ordinary days special.
-              <em className="text-rose-600"> The golden rule: choose something that makes the distance feel smaller and your connection feel stronger.</em>
+              <strong className="text-gray-900">The best long distance relationship gifts are the ones that create connection despite the distance.</strong>{' '}
+              Our top three picks are a <strong>long distance touch lamp</strong> for daily connection, a <strong>handwritten love letter collection</strong> for a deeply personal affordable gift, and a <strong>custom photo album</strong> for preserving shared memories.
+              <em className="text-rose-600"> Choose a gift that makes the distance feel smaller while turning your relationship into something visible, practical, and memorable.</em>
             </p>
           </div>
           <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
@@ -232,12 +295,12 @@ export default function LongDistanceGiftsPage() {
         </div>
       </section>
 
-      {/* ═══ TOP PICKS + SCORE EXPLANATION ═══ */}
+      {/* ═══ TOP PICKS + HOW WE CHOSE ═══ */}
       <section id="picks" className="py-14 px-4 sm:px-6 bg-white" aria-label="Top picks">
         <div className="max-w-6xl mx-auto">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">LoveVerse Top Picks</p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Best Long Distance Gifts Ranked</h2>
-          <p className="mt-3 text-gray-600">Every gift scored by our <span className="text-rose-600 font-medium">LoveVerse Distance Score™</span>.</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Best Long Distance Relationship Gifts</h2>
+          <p className="mt-3 text-gray-600">We selected ideas that best support connection, personalization, usefulness, surprise value, and shared experiences.</p>
 
           <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="space-y-3">
@@ -245,31 +308,53 @@ export default function LongDistanceGiftsPage() {
                 <div key={pick.name} className="flex items-start gap-3 p-4 rounded-[16px] bg-[#faf7f2] border border-gray-100">
                   <span className="shrink-0 w-8 h-8 rounded-full bg-rose-100 text-rose-700 font-bold flex items-center justify-center text-sm">#{i + 1}</span>
                   <div className="flex-1 min-w-0">
-                    <div className="flex items-baseline justify-between gap-2">
-                      <h3 className="text-sm font-semibold text-gray-900">{pick.name}</h3>
-                      <span className="shrink-0 text-xs font-bold text-rose-600">{pick.score}<span className="text-gray-400">/100</span></span>
+                    <h3 className="text-sm font-semibold text-gray-900">{pick.name}</h3>
+                    <p className="text-xs font-bold text-rose-600 uppercase tracking-wide mt-1">{pick.short}</p>
+                    <p className="text-xs text-gray-500 mt-1 leading-relaxed">{pick.why}</p>
+                    <div className="mt-2 flex flex-wrap gap-2 text-[10px] text-gray-600">
+                      <span className="rounded-full bg-white px-2 py-1">Best for: {pick.bestFor}</span>
+                      <span className="rounded-full bg-white px-2 py-1">Budget: {pick.budget}</span>
                     </div>
-                    <p className="text-xs text-gray-500 mt-0.5">{pick.desc}</p>
+                    <p className="text-[11px] text-gray-700 mt-2 font-medium">{pick.chooseIf}</p>
                   </div>
                 </div>
               ))}
             </div>
 
-            {/* Score methodology callout */}
             <div className="p-5 rounded-[20px] bg-gradient-to-br from-rose-50 to-white border border-rose-100">
-              <p className="text-xs font-bold text-rose-600 uppercase tracking-wider mb-3">How The Score Works</p>
-              <p className="text-xs text-gray-600 mb-4">The LoveVerse Distance Score™ is a composite of five weighted factors:</p>
+              <p className="text-xs font-bold text-rose-600 uppercase tracking-wider mb-3">How LoveVerse Evaluates Long Distance Gift Ideas</p>
+              <p className="text-xs text-gray-600 mb-4">We prioritize gifts that do at least one of five things well:</p>
               <div className="space-y-2.5">
-                {SCORE_CRITERIA.map(c => (
-                  <div key={c.factor} className="flex items-start gap-2">
-                    <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-rose-400 mt-1.5" />
-                    <div className="text-xs">
-                      <span className="font-semibold text-gray-900">{c.factor}</span>
-                      <span className="text-gray-400"> ({c.weight})</span>
-                      <p className="text-gray-500">{c.what}</p>
-                    </div>
+                <div className="flex items-start gap-2">
+                  <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-rose-400 mt-1.5" />
+                  <div className="text-xs">
+                    <span className="font-semibold text-gray-900">Create a feeling of presence</span>
                   </div>
-                ))}
+                </div>
+                <div className="flex items-start gap-2">
+                  <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-rose-400 mt-1.5" />
+                  <div className="text-xs">
+                    <span className="font-semibold text-gray-900">Encourage regular connection</span>
+                  </div>
+                </div>
+                <div className="flex items-start gap-2">
+                  <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-rose-400 mt-1.5" />
+                  <div className="text-xs">
+                    <span className="font-semibold text-gray-900">Preserve shared memories</span>
+                  </div>
+                </div>
+                <div className="flex items-start gap-2">
+                  <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-rose-400 mt-1.5" />
+                  <div className="text-xs">
+                    <span className="font-semibold text-gray-900">Create something to look forward to</span>
+                  </div>
+                </div>
+                <div className="flex items-start gap-2">
+                  <span className="shrink-0 w-1.5 h-1.5 rounded-full bg-rose-400 mt-1.5" />
+                  <div className="text-xs">
+                    <span className="font-semibold text-gray-900">Stay within a realistic budget</span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -280,30 +365,45 @@ export default function LongDistanceGiftsPage() {
       <section id="comparison" className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="Gift comparison">
         <div className="max-w-5xl mx-auto">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">Quick Compare</p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Compare Top Gifts Side By Side</h2>
-          <p className="mt-3 text-gray-600">Find the perfect match by score, use case, and price range.</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Compare The Best Long Distance Gifts</h2>
+          <p className="mt-3 text-gray-600">Start with the top three choices that best create connection, emotion, and shared memory.</p>
           <div className="mt-6 overflow-x-auto">
             <table className="w-full text-sm border-collapse" role="table" aria-label="Gift comparison">
               <thead>
                 <tr className="border-b-2 border-rose-200">
                   <th className="p-3 text-left font-semibold text-gray-900">Gift</th>
-                  <th className="p-3 text-left font-semibold text-gray-900">Score</th>
                   <th className="p-3 text-left font-semibold text-gray-900">Best For</th>
-                  <th className="p-3 text-left font-semibold text-gray-900">Price</th>
+                  <th className="p-3 text-left font-semibold text-gray-900">Typical Budget</th>
+                  <th className="p-3 text-left font-semibold text-gray-900">Connection</th>
+                  <th className="p-3 text-left font-semibold text-gray-900">Effort</th>
                 </tr>
               </thead>
               <tbody>
-                {GIFT_IDEAS.map((g, i) => (
-                  <tr key={g.name} className={`border-b border-gray-100 ${i % 2 === 0 ? 'bg-white' : 'bg-[#faf7f2]'}`}>
-                    <td className="p-3 font-medium text-gray-900">{g.name}</td>
-                    <td className="p-3"><span className="text-xs font-bold text-rose-600">{g.score}</span></td>
-                    <td className="p-3 text-gray-600 text-xs">{g.best}</td>
-                    <td className="p-3 text-gray-500 text-xs">{g.price}</td>
-                  </tr>
-                ))}
+                <tr className="border-b border-gray-100 bg-white">
+                  <td className="p-3 font-medium text-gray-900">Touch Lamp</td>
+                  <td className="p-3 text-gray-600 text-xs">Daily connection</td>
+                  <td className="p-3 text-gray-500 text-xs">₹2K–₹5K</td>
+                  <td className="p-3 text-gray-600 text-xs">Very high</td>
+                  <td className="p-3 text-gray-600 text-xs">Low</td>
+                </tr>
+                <tr className="border-b border-gray-100 bg-[#faf7f2]">
+                  <td className="p-3 font-medium text-gray-900">Love Letters</td>
+                  <td className="p-3 text-gray-600 text-xs">Emotional romance</td>
+                  <td className="p-3 text-gray-500 text-xs">Under ₹500</td>
+                  <td className="p-3 text-gray-600 text-xs">High</td>
+                  <td className="p-3 text-gray-600 text-xs">Medium</td>
+                </tr>
+                <tr className="border-b border-gray-100 bg-white">
+                  <td className="p-3 font-medium text-gray-900">Photo Album</td>
+                  <td className="p-3 text-gray-600 text-xs">Memories</td>
+                  <td className="p-3 text-gray-500 text-xs">₹500–₹2K</td>
+                  <td className="p-3 text-gray-600 text-xs">High</td>
+                  <td className="p-3 text-gray-600 text-xs">Medium</td>
+                </tr>
               </tbody>
             </table>
           </div>
+          <p className="mt-4 text-sm text-gray-600">Other popular options include matching jewelry, care packages, star maps, digital frames, voice keepsakes, and couple journals.</p>
         </div>
       </section>
 
@@ -332,12 +432,159 @@ export default function LongDistanceGiftsPage() {
         </div>
       </section>
 
+      {/* ═══ CARE PACKAGES ═══ */}
+      <section id="care-packages" className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="Care packages">
+        <div className="max-w-5xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">Care Packages</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Long Distance Care Package Ideas</h2>
+          <p className="mt-4 text-sm text-gray-700 leading-relaxed">
+            A long distance care package is most meaningful when it combines something personal, something comforting, and something they can enjoy during an ordinary day.
+          </p>
+          <p className="mt-4 text-sm font-semibold text-gray-900">What to include:</p>
+          <ol className="mt-4 space-y-2 text-sm text-gray-700 list-decimal list-inside">
+            <li>Handwritten love letter</li>
+            <li>Favorite snacks</li>
+            <li>Printed photos</li>
+            <li>Personalized keepsake</li>
+            <li>Cozy item such as a hoodie or blanket</li>
+            <li>Playlist or QR code</li>
+            <li>Small self-care item</li>
+            <li>Countdown card for your next visit</li>
+            <li>Favorite drink or coffee</li>
+            <li>Inside-joke gift</li>
+          </ol>
+          <Link href="/gifts/romantic-surprise-box-ideas" className="mt-6 inline-flex items-center text-sm font-semibold text-rose-600 hover:text-rose-800">
+            See More Romantic Surprise Box Ideas →
+          </Link>
+        </div>
+      </section>
+
+      {/* ═══ Personalized Gifts ═══ */}
+      <section id="personalized-gifts" className="py-14 px-4 sm:px-6 bg-white" aria-label="Personalized long distance gifts">
+        <div className="max-w-5xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">Personalized Gifts</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Personalized Long Distance Gifts</h2>
+          <p className="mt-4 text-sm text-gray-700 leading-relaxed">
+            Personalization makes a long distance gift feel designed for the exact relationship you share. A custom photo album, coordinates jewelry, a couple portrait, a star map, or a keepsake engraved with a date or place can carry emotion in a way that generic presents cannot.
+          </p>
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {[
+              'Coordinates jewelry',
+              'Custom photo album',
+              'Custom couple portrait',
+              'Star map',
+              'Engraved wallet card',
+              'Personalized blanket',
+              'Custom relationship map',
+            ].map(item => (
+              <div key={item} className="p-3 rounded-[12px] bg-[#faf7f2] border border-gray-100 text-sm font-medium text-gray-700">{item}</div>
+            ))}
+          </div>
+          <Link href="/gifts/personalized-romantic-gifts" className="mt-6 inline-flex items-center text-sm font-semibold text-rose-600 hover:text-rose-800">
+            Explore Personalized Romantic Gifts →
+          </Link>
+        </div>
+      </section>
+
+      {/* ═══ INTERACTIVE GIFTS ═══ */}
+      <section id="interactive-gifts" className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="Interactive gifts">
+        <div className="max-w-5xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">Interactive Gifts</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Interactive Long Distance Gifts for Couples</h2>
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <article className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm">
+              <h3 className="text-base font-bold text-gray-900">Touch Lamps</h3>
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">A simple way to send a visual “I’m thinking of you” signal.</p>
+            </article>
+            <article className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm">
+              <h3 className="text-base font-bold text-gray-900">Synchronized Bracelets</h3>
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">Useful for couples who want a wearable reminder of each other.</p>
+            </article>
+            <article className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm">
+              <h3 className="text-base font-bold text-gray-900">Digital Picture Frames</h3>
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">Good for sharing photos and updating memories.</p>
+            </article>
+            <article className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm">
+              <h3 className="text-base font-bold text-gray-900">Online Couple Games</h3>
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">Turn a normal video call into a shared activity.</p>
+            </article>
+            <article className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm md:col-span-2">
+              <h3 className="text-base font-bold text-gray-900">Virtual Date Experiences</h3>
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">Cooking classes, movie nights, quizzes, and other activities you can do together.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ ONLINE GIFTS ═══ */}
+      <section id="online-gifts" className="py-14 px-4 sm:px-6 bg-white" aria-label="Online gifts">
+        <div className="max-w-5xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">Online Gifts</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Best Long Distance Gifts You Can Send Online</h2>
+          <p className="mt-4 text-sm text-gray-700 leading-relaxed">
+            Online delivery can make long distance gifting easier without making the gesture feel casual. Food delivery, digital gift cards, flowers, personalized products ordered from trusted online shops, subscription boxes, virtual experiences, online date-night gifts, digital photo gifts, and custom presents shipped directly to their home all help you send a meaningful feeling without needing an in-person visit.
+          </p>
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="p-4 rounded-[16px] bg-[#faf7f2] border border-gray-100">
+              <h3 className="text-sm font-bold text-gray-900">Food Delivery</h3>
+              <p className="mt-2 text-xs text-gray-600 leading-relaxed">A favorite meal, snacks, or dessert delivery turns a normal evening into a thoughtful care moment.</p>
+            </div>
+            <div className="p-4 rounded-[16px] bg-[#faf7f2] border border-gray-100">
+              <h3 className="text-sm font-bold text-gray-900">Digital Gift Cards</h3>
+              <p className="mt-2 text-xs text-gray-600 leading-relaxed">Useful for restaurants, online shopping, streaming nights, or everyday treats they can use when they want.</p>
+            </div>
+            <div className="p-4 rounded-[16px] bg-[#faf7f2] border border-gray-100">
+              <h3 className="text-sm font-bold text-gray-900">Flowers & Personalized Products</h3>
+              <p className="mt-2 text-xs text-gray-600 leading-relaxed">Fresh flowers or custom items ordered online can be sent to the doorstep with a personal note attached.</p>
+            </div>
+            <div className="p-4 rounded-[16px] bg-[#faf7f2] border border-gray-100">
+              <h3 className="text-sm font-bold text-gray-900">Subscription Boxes & Virtual Dates</h3>
+              <p className="mt-2 text-xs text-gray-600 leading-relaxed">Subscription boxes and virtual cooking or movie experiences turn distance into a recurring shared ritual.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ GIRLFRIEND ═══ */}
+      <section id="girlfriend" className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="Long distance gifts for girlfriend">
+        <div className="max-w-5xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">For Girlfriend</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Long Distance Gifts for Girlfriend</h2>
+          <p className="mt-4 text-sm text-gray-700 leading-relaxed">
+            A gift for your girlfriend across the miles should feel personal, emotional, and easy to keep close. Personalized jewelry turns your relationship into something wearable and visible, while a love letter collection gives her words she can reread whenever she misses you. A custom photo album or digital picture frame lets your shared memories stay alive in a way that feels intimate and ongoing. A touch lamp can become a small daily symbol of your connection, while a care package gives her comfort on a stressful day.
+          </p>
+          <p className="mt-4 text-sm text-gray-700 leading-relaxed">
+            A star map, a personalized keychain, or a custom keepsake can carry your relationship’s milestones in a physical object. If you want to make the gift more complete, pair the object with an extra handwritten note, a playlist, or a message explaining why you chose it. Keep the gesture thoughtful and consistent with what she actually loves.
+          </p>
+          <Link href="/gifts/gifts-for-girlfriend" className="mt-6 inline-flex items-center text-sm font-semibold text-rose-600 hover:text-rose-800">
+            More Gifts for Girlfriend →
+          </Link>
+        </div>
+      </section>
+
+      {/* ═══ BOYFRIEND ═══ */}
+      <section id="boyfriend" className="py-14 px-4 sm:px-6 bg-white" aria-label="Long distance gifts for boyfriend">
+        <div className="max-w-5xl mx-auto">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">For Boyfriend</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">Long Distance Gifts for Boyfriend</h2>
+          <p className="mt-4 text-sm text-gray-700 leading-relaxed">
+            A good long distance gift for your boyfriend should feel useful, personal, and connected to the life you share. A touch lamp creates a small but meaningful visual signal, while a personalized wallet or keychain makes the package feel more thoughtful. A gaming gift or experience voucher can turn your relationship into an activity, and a care package filled with snacks, lifestyle items, or a favorite drink gives him a comforting surprise. Matching bracelets, custom photo albums, and a personalized gift can carry your relationship forward.
+          </p>
+          <p className="mt-4 text-sm text-gray-700 leading-relaxed">
+            Think about what he already enjoys and what will be meaningful for his daily routine. A practical present can become romantic when it is layered with a handwritten note, a photo, an inside joke, or a plan for your next date. Let the item create a reason to talk, remember, and feel close.
+          </p>
+          <Link href="/gifts/gifts-for-boyfriend" className="mt-6 inline-flex items-center text-sm font-semibold text-rose-600 hover:text-rose-800">
+            More Gifts for Boyfriend →
+          </Link>
+        </div>
+      </section>
+
       {/* ═══ BUDGET + PERSONALITY + OCCASION (3-column) ═══ */}
       <section className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="Gift guides">
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-6">
           <div id="budget-guide" className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm">
             <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">By Budget</p>
-            <h3 className="text-lg font-bold text-gray-900 mb-4">Every Price Point</h3>
+            <h2 className="text-lg font-bold text-gray-900 mb-4">Long Distance Gifts by Budget</h2>
             <div className="space-y-2">
               {BUDGET_ITEMS.map(b => (
                 <Link key={b.range} href={b.href} className="flex items-center justify-between p-3 rounded-[12px] bg-[#faf7f2] hover:bg-rose-50 transition-colors">
@@ -349,7 +596,7 @@ export default function LongDistanceGiftsPage() {
           </div>
           <div id="personality-guide" className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm">
             <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">By Personality</p>
-            <h3 className="text-lg font-bold text-gray-900 mb-4">Match Their Style</h3>
+            <h2 className="text-lg font-bold text-gray-900 mb-4">Long Distance Gifts by Personality</h2>
             <div className="space-y-2">
               {PERSONALITY.map(p => (
                 <div key={p.type} className="p-3 rounded-[12px] bg-[#faf7f2]">
@@ -361,7 +608,7 @@ export default function LongDistanceGiftsPage() {
           </div>
           <div id="occasion-guide" className="p-5 rounded-[20px] bg-white border border-gray-100 shadow-sm">
             <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">By Occasion</p>
-            <h3 className="text-lg font-bold text-gray-900 mb-4">Every Celebration</h3>
+            <h2 className="text-lg font-bold text-gray-900 mb-4">Long Distance Gifts by Occasion</h2>
             <div className="space-y-2">
               {OCCASIONS.map(o => (
                 <Link key={o.occ} href={o.link} className="block p-3 rounded-[12px] bg-[#faf7f2] hover:bg-rose-50 transition-colors">
@@ -383,16 +630,24 @@ export default function LongDistanceGiftsPage() {
           {/* Horizontal timeline-style blocks */}
           <div className="mt-8 space-y-6">
             {[
-              { step: 1, title: 'Create a sense of presence', body: 'The most powerful LDR gifts make your partner feel like you are there with them. A voice-recorded bedtime story, a care package with your hoodie that carries your scent, or a <Link href="/gifts/personalized-romantic-gifts">personalized photo frame</Link> that updates throughout the day — these make the distance feel smaller.' },
-              { step: 2, title: 'Focus on shared experiences', body: 'The strongest LDRs are built on shared activities, even from afar. A subscription date night box, a book you read together, a virtual cooking class you take simultaneously — these create moments of togetherness across the miles. Explore our <Link href="/gifts/experience-gifts-for-couples">experience gifts for couples</Link> collection.' },
-              { step: 3, title: 'Send surprise reminders on ordinary days', body: 'Unexpected surprises are powerful in LDRs. A letter on an ordinary Tuesday, a food delivery on a stressful day, a small gift with a note saying "thinking of you" — these remind your partner the distance is temporary but your love is constant.' },
-              { step: 4, title: 'Plan for the next reunion', body: 'The best LDR gifts look forward to your next time together. A countdown calendar, a surprise trip planned, a custom map of places you will explore — these turn the pain of distance into the joy of anticipation. See our <Link href="/gifts">romantic gift ideas</Link> for inspiration.' },
+              { step: 1, title: 'Create a sense of presence', body: 'The most memorable LDR gifts can make your partner feel like you are there with them. A voice-recorded bedtime story, a care package with your hoodie that carries your scent, or a personalized photo frame that updates throughout the day — these can make the distance feel smaller.', link: { href: '/gifts/personalized-romantic-gifts', label: 'personalized photo frame' } },
+              { step: 2, title: 'Focus on shared experiences', body: 'Shared activities can make an LDR feel more connected, even when you live apart. A subscription date night box, a book you read together, or a virtual cooking class you take simultaneously — these create moments of togetherness across the miles. Explore our experience gifts for couples collection.', link: { href: '/gifts/experience-gifts-for-couples', label: 'experience gifts for couples' } },
+              { step: 3, title: 'Send surprise reminders on ordinary days', body: 'Unexpected surprises can make ordinary days feel more personal in an LDR. A letter on an ordinary Tuesday, a food delivery on a stressful day, or a small gift with a note saying “thinking of you” — these can remind your partner that the distance is temporary but your care is present.', link: null },
+              { step: 4, title: 'Plan for the next reunion', body: 'The best LDR gifts look forward to your next time together. A countdown calendar, a surprise trip planned, a custom map of places you will explore — these turn the pain of distance into the joy of anticipation. See our romantic gift ideas for inspiration.', link: { href: '/gifts', label: 'romantic gift ideas' } },
             ].map((item, i) => (
               <div key={i} className="flex items-start gap-4 p-5 rounded-[20px] bg-[#faf7f2] border border-gray-100">
                 <span className="shrink-0 w-10 h-10 rounded-full bg-rose-100 text-rose-700 font-bold flex items-center justify-center text-sm">{item.step}</span>
                 <div>
                   <h3 className="text-base font-semibold text-gray-900">{item.title}</h3>
-                  <p className="mt-1 text-sm text-gray-600 leading-relaxed" dangerouslySetInnerHTML={{ __html: item.body.replace(/<Link href="([^"]+)">([^<]+)<\/Link>/g, '<a href="$1" class="text-rose-600 underline underline-offset-2 hover:text-rose-800">$2</a>') }} />
+                  <p className="mt-1 text-sm text-gray-600 leading-relaxed">
+                    {item.body}
+                    {item.link && (
+                      <>
+                        {' '}
+                        <Link href={item.link.href} className="text-rose-600 underline underline-offset-2 hover:text-rose-800">{item.link.label}</Link>
+                      </>
+                    )}
+                  </p>
                 </div>
               </div>
             ))}
@@ -403,15 +658,15 @@ export default function LongDistanceGiftsPage() {
             <p className="text-sm font-bold text-gray-900 mb-3">Quick Ideas By Recipient</p>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {[
-                { label: 'For Girlfriend', tip: 'Personalized jewelry, care packages, love letters' },
-                { label: 'For Boyfriend', tip: 'Accessories, gaming gifts, snack care packages' },
-                { label: 'For Wife', tip: 'Custom jewelry, memory books, flower deliveries' },
-                { label: 'For Husband', tip: 'Luxury accessories, keepsakes, virtual experiences' },
+                { label: 'For Girlfriend', tip: 'Personalized jewelry, care packages, love letters', href: '/gifts/gifts-for-girlfriend' },
+                { label: 'For Boyfriend', tip: 'Accessories, gaming gifts, snack care packages', href: '/gifts/gifts-for-boyfriend' },
+                { label: 'For Wife', tip: 'Custom jewelry, memory books, flower deliveries', href: '/gifts/gifts-for-wife' },
+                { label: 'For Husband', tip: 'Luxury accessories, keepsakes, virtual experiences', href: '/gifts/gifts-for-husband' },
               ].map(r => (
-                <div key={r.label} className="p-3 rounded-[12px] bg-white border border-rose-100">
+                <Link key={r.label} href={r.href} className="block p-3 rounded-[12px] bg-white border border-rose-100 hover:border-rose-300 hover:bg-rose-50 transition-all">
                   <span className="text-xs font-bold text-rose-600 uppercase">{r.label}</span>
                   <p className="text-xs text-gray-600 mt-0.5">{r.tip}</p>
-                </div>
+                </Link>
               ))}
             </div>
           </div>
@@ -459,27 +714,17 @@ export default function LongDistanceGiftsPage() {
         </div>
       </section>
 
-      {/* ═══ 25 IDEAS (compact) ═══ */}
-      <section className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="25 gift ideas">
+      {/* ═══ 50+ IDEAS (compact) ═══ */}
+      <section id="gift-ideas" className="py-14 px-4 sm:px-6 bg-[#faf7f2]" aria-label="50+ gift ideas">
         <div className="max-w-6xl mx-auto">
           <p className="text-xs uppercase tracking-[0.35em] text-rose-500 mb-3">The Complete List</p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">25 Best Long Distance Gift Ideas</h2>
-          <p className="mt-3 text-gray-600">Every idea ranked by <span className="text-rose-600 font-medium">LoveVerse Distance Score™</span>.</p>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">50+ Long Distance Relationship Gift Ideas</h2>
+          <p className="mt-3 text-gray-600">A curated list of romantic, personalized, sentimental, affordable, and practical gifts for couples living apart.</p>
           <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-            {[
-              'Touch Lamp (Score: 98)', 'Custom Photo Album (95)', 'Love Letter Collection (97)',
-              'Surprise Care Package (93)', 'Matching Bracelets (94)', 'Star Map (90)',
-              'Digital Picture Frame (88)', 'Matching Necklaces (92)', 'Couple Journal (86)',
-              'Voice Message Keepsake (87)', 'Countdown Calendar (82)', 'Personalized Wallet Card (79)',
-              'Movie Night Gift Box (81)', 'Adventure Fund Jar (80)', 'Personalized Blanket (83)',
-              'Matching Hoodies (84)', 'Future Travel Map (85)', 'Surprise Snack Box (78)',
-              'Coordinates Jewelry (91)', 'Custom Couple Portrait (89)', 'Experience Voucher (88)',
-              'Subscription Date Box (87)', 'Reunion Plan Kit (86)', 'Scented Candle Set (76)',
-              'Personalized Playlist (85)',
-            ].map((item, i) => (
-              <div key={i} className="flex items-center gap-2.5 rounded-[12px] bg-white border border-gray-100 p-2.5 shadow-sm hover:shadow-md hover:border-rose-200 transition-all duration-200">
+            {IDEA_CATALOG.map((item, i) => (
+              <div key={item.name} className="flex items-center gap-2.5 rounded-[12px] bg-white border border-gray-100 p-2.5 shadow-sm hover:shadow-md hover:border-rose-200 transition-all duration-200">
                 <span className="shrink-0 w-6 h-6 rounded-full bg-rose-100 flex items-center justify-center text-rose-700 font-bold text-[10px]">{i + 1}</span>
-                <span className="text-xs font-medium text-gray-800">{item}</span>
+                <span className="text-xs font-medium text-gray-800">{item.name}</span>
               </div>
             ))}
           </div>

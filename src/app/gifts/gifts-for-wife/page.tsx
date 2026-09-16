@@ -1,97 +1,45 @@
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
 import { getSEOTitle } from '@/lib/seo-utils';
 import { HeroSection } from '@/components/gifts/gifts-for-wife/HeroSection';
-import { StickyNavigation } from '@/components/gifts/gifts-for-wife/StickyNavigation';
-import { EditorPicksSection } from '@/components/gifts/gifts-for-wife/EditorPicksSection';
 import { QuickGiftFinder } from '@/components/gifts/gifts-for-wife/QuickGiftFinder';
-import { TopGiftsSection } from '@/components/gifts/gifts-for-wife/TopGiftsSection';
-import { LuxurySection } from '@/components/gifts/gifts-for-wife/LuxurySection';
-import { PersonalizedSection } from '@/components/gifts/gifts-for-wife/PersonalizedSection';
-import { UniqueGiftsSection } from '@/components/gifts/gifts-for-wife/UniqueGiftsSection';
-import { AnniversarySection } from '@/components/gifts/gifts-for-wife/AnniversarySection';
-import { ExperienceSection } from '@/components/gifts/gifts-for-wife/ExperienceSection';
-import { OccasionSection } from '@/components/gifts/gifts-for-wife/OccasionSection';
-import { MarriageStageSection } from '@/components/gifts/gifts-for-wife/MarriageStageSection';
-import { PersonalitySection } from '@/components/gifts/gifts-for-wife/PersonalitySection';
-import { LoveLanguageSection } from '@/components/gifts/gifts-for-wife/LoveLanguageSection';
-import { LoveVerseStories } from '@/components/gifts/gifts-for-wife/LoveVerseStories';
-import { MarriageTimeline } from '@/components/gifts/gifts-for-wife/MarriageTimeline';
-import { QuoteSection } from '@/components/gifts/gifts-for-wife/QuoteSection';
+import { GiftPicksSection } from '@/components/gifts/gifts-for-wife/GiftPicksSection';
+import { GiftTypesSection } from '@/components/gifts/gifts-for-wife/GiftTypesSection';
+import { OccasionsSection } from '@/components/gifts/gifts-for-wife/OccasionsSection';
 import { BudgetSection } from '@/components/gifts/gifts-for-wife/BudgetSection';
-import { DiySection } from '@/components/gifts/gifts-for-wife/DiySection';
+import { HasEverythingSection } from '@/components/gifts/gifts-for-wife/HasEverythingSection';
 import { HowToChooseSection } from '@/components/gifts/gifts-for-wife/HowToChooseSection';
 import { MistakesSection } from '@/components/gifts/gifts-for-wife/MistakesSection';
 import { FAQSection } from '@/components/gifts/gifts-for-wife/FAQSection';
 import { RelatedGuides } from '@/components/gifts/gifts-for-wife/RelatedGuides';
-import { LongFormContent } from '@/components/gifts/gifts-for-wife/LongFormContent';
-import { CtaSection } from '@/components/gifts/gifts-for-wife/CtaSection';
-import { BackToTop } from '@/components/gifts/gifts-for-wife/BackToTop';
-import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
+import { faqItems, giftPicks } from '@/components/gifts/gifts-for-wife/editorial-data';
 
+const pageUrl = 'https://www.myloveverse.com/gifts/gifts-for-wife';
+const title = 'Best Gifts for Wife (2026): 15 Thoughtful & Romantic Ideas';
+const description = 'Find the best gifts for your wife in 2026, from romantic and personalized keepsakes to practical, luxury and experience gifts for every budget in India and the USA.';
 const optimizedTitle = getSEOTitle(__filename);
-export const metadata: Metadata = {
-  title: optimizedTitle || 'Best Gifts for Wife (2026) | 100+ Romantic & Luxury Gift Ideas',
-  description: 'Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.',
-  keywords: 'gifts for wife, best gifts for wife, romantic gifts for wife, anniversary gifts for wife, luxury wife gifts',
-  alternates: {
-    canonical: 'https://www.myloveverse.com/gifts/gifts-for-wife',
-  },
 
-  openGraph: {
-    title: 'Best Gifts for Wife (2026) | 100+ Romantic & Luxury Gift Ideas',
-    description: 'Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.',
-    url: 'https://www.myloveverse.com/gifts/gifts-for-wife',
-    type: 'website',
-    siteName: 'LoveVerse',
-    images: [
-      {
-        url: '/og/gifts.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Best Gifts for Wife (2026) | 100+ Romantic & Luxury Gift Ideas',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Best Gifts for Wife (2026) | 100+ Romantic & Luxury Gift Ideas',
-    description: 'Discover the best gifts for your wife - from romantic surprises to luxury presents, personalized keepsakes, and unforgettable experiences.',
-    images: ['/og/gifts.jpg'],
-  },
+export const metadata: Metadata = {
+  title: optimizedTitle || title,
+  description,
+  keywords: ['gifts for wife', 'best gifts for wife', 'wife gift ideas', 'gift ideas for wife', 'romantic gifts for wife', 'thoughtful gifts for wife', 'unique gifts for wife', 'meaningful gifts for wife', 'personalized gifts for wife', 'luxury gifts for wife', 'practical gifts for wife', 'affordable gifts for wife', 'gifts for wife who has everything', 'last minute gifts for wife', 'birthday gifts for wife', 'anniversary gifts for wife', "Valentine's gifts for wife"].join(', '),
+  alternates: { canonical: pageUrl },
+  openGraph: { title, description, url: pageUrl, type: 'article', siteName: 'LoveVerse', images: [{ url: '/og/gifts.jpg', width: 1200, height: 630, alt: title }] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/og/gifts.jpg'] },
 };
 
+function StructuredData() {
+  const schema = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'WebPage', '@id': pageUrl, url: pageUrl, name: title, description, inLanguage: 'en-US', isPartOf: { '@id': `${pageUrl}#website` }, about: { '@type': 'Thing', name: 'Gifts for Wife' } },
+    { '@type': 'WebSite', '@id': `${pageUrl}#website`, name: 'LoveVerse', url: 'https://www.myloveverse.com', publisher: { '@type': 'Organization', name: 'LoveVerse', url: 'https://www.myloveverse.com' } },
+    { '@type': 'Organization', '@id': 'https://www.myloveverse.com/#organization', name: 'LoveVerse', url: 'https://www.myloveverse.com' },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' }, { '@type': 'ListItem', position: 3, name: 'Gifts for Wife', item: pageUrl }] },
+    { '@type': 'Article', '@id': `${pageUrl}#article`, headline: title, description, author: { '@type': 'Organization', name: 'LoveVerse Editorial Team' }, publisher: { '@type': 'Organization', name: 'LoveVerse' }, datePublished: '2026-09-14', dateModified: '2026-09-14' },
+    { '@type': 'ItemList', '@id': `${pageUrl}#gift-list`, name: '15 Best Gifts for Your Wife', numberOfItems: giftPicks.length, itemListElement: giftPicks.map((gift, index) => ({ '@type': 'ListItem', position: index + 1, name: gift.title, description: gift.description })) },
+    { '@type': 'FAQPage', '@id': `${pageUrl}#faq`, mainEntity: faqItems.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
+  ] };
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
+}
+
 export default function GiftsForWifePage() {
-  return (
-    <main className="min-h-screen bg-white">
-      <HeroSection />
-      <StickyNavigation />
-      <EditorPicksSection />
-      <QuickGiftFinder />
-      <TopGiftsSection />
-      <LuxurySection />
-      <PersonalizedSection />
-      <UniqueGiftsSection />
-      <AnniversarySection />
-      <ExperienceSection />
-      <OccasionSection />
-      <MarriageStageSection />
-      <PersonalitySection />
-      <LoveLanguageSection />
-      <LoveVerseStories />
-      <MarriageTimeline />
-      <QuoteSection />
-      <BudgetSection />
-      <DiySection />
-      <HowToChooseSection />
-      <MistakesSection />
-      <FAQSection />
-      <RelatedGuides />
-      <LongFormContent />
-      <CtaSection />
-      <BackToTop />
-    
-      {/* ═══ GIFT FINDER ═══ */}
-      <GiftFinderBanner heading="Still Not Sure What to Get Her?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect gift for your wife based on her personality, your budget, and the occasion." />
-    </main>
-  );
+  return <main className="min-h-screen bg-white text-[#292321]"><StructuredData /><HeroSection /><QuickGiftFinder /><GiftPicksSection /><GiftTypesSection /><OccasionsSection /><BudgetSection /><HasEverythingSection /><HowToChooseSection /><MistakesSection /><FAQSection /><RelatedGuides /></main>;
 }

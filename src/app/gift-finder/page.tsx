@@ -59,27 +59,54 @@ const iconMap: Record<string, React.ReactNode> = {
 ──────────────────────────────────────────────── */
 
 export const metadata: Metadata = {
-  title: 'Romantic Gift Finder: Personalized Gift Ideas for India & USA | LoveVerse',
+  title: 'Gift Finder: Find the Right Gift for Any Occasion | LoveVerse',
   description:
-    'Find personalized romantic gift ideas for girlfriend, boyfriend, wife, or husband. Our LoveVerse Gift Finder matches by budget, personality, relationship stage, and occasion. Expert-curated gifts for couples in India and the USA.',
+    'Use the LoveVerse Gift Finder to discover gift ideas based on recipient, occasion, budget, personality, relationship stage, and preferences.',
+  keywords: [
+    'gift finder',
+    'gift finder quiz',
+    'gift recommendation tool',
+    'gift recommendation',
+    'find a gift',
+    'find the right gift',
+    'find the perfect gift',
+    'gift ideas finder',
+    'gift suggestion tool',
+    'gift quiz',
+    'gift picker',
+    'gift selector',
+    'gift ideas for anyone',
+    'how to find the right gift',
+    'help me choose a gift',
+    'find a gift by budget',
+    'find a gift by occasion',
+    'find a gift by personality',
+  ],
   openGraph: {
-    title: 'Gift Finder: Find the Perfect Romantic Gift | LoveVerse',
+    title: 'Gift Finder: Find the Right Gift | LoveVerse',
     description:
-      'Find personalized romantic gift ideas by budget, relationship, personality, and occasion. Discover the perfect gifts for girlfriends, boyfriends, wives, husbands, and couples in India and the USA.',
+      'Answer a few questions about the recipient, occasion, budget and preferences to discover suitable gift ideas.',
     url: 'https://www.myloveverse.com/gift-finder',
     siteName: 'LoveVerse',
     type: 'website',
-    images: [{ url: 'https://www.myloveverse.com/og-gift-finder.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.myloveverse.com/og-gift-finder.jpg', width: 1200, height: 630, alt: 'LoveVerse Gift Finder' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gift Finder: Find the Perfect Romantic Gift | LoveVerse',
+    title: 'Gift Finder: Find the Right Gift | LoveVerse',
     description:
-      'Find personalized romantic gift ideas by budget, relationship, personality, and occasion.',
+      'Find gift ideas based on recipient, occasion, budget and preferences.',
+    images: ['https://www.myloveverse.com/og-gift-finder.jpg'],
   },
   alternates: {
     canonical: 'https://www.myloveverse.com/gift-finder',
   },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  authors: [{ name: 'LoveVerse Editorial Team' }],
+  category: 'gift finder',
 };
 
 /* ────────────────────────────────────────────────
@@ -93,9 +120,9 @@ const jsonLd = {
       '@type': 'WebPage',
       '@id': 'https://www.myloveverse.com/gift-finder',
       url: 'https://www.myloveverse.com/gift-finder',
-      name: 'Gift Finder: Find the Perfect Romantic Gift for Every Occasion | LoveVerse',
+      name: 'Gift Finder: Find the Right Gift for Any Occasion | LoveVerse',
       description:
-        'Find personalized romantic gift ideas by budget, relationship, personality, and occasion. Discover the perfect gifts for girlfriends, boyfriends, wives, husbands, and couples in India and the USA.',
+        'Use the LoveVerse Gift Finder to discover gift ideas based on recipient, occasion, budget, personality, relationship stage, and preferences.',
       isPartOf: { '@type': 'WebSite', name: 'LoveVerse', url: 'https://www.myloveverse.com' },
       breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com' },
@@ -113,8 +140,8 @@ const jsonLd = {
     },
     {
       '@type': 'ItemList',
-      name: 'Top Romantic Gifts',
-      description: 'Top 10 romantic gift recommendations',
+      name: 'Gift Finder Suggestions',
+      description: 'Example gift recommendations available through the LoveVerse Gift Finder',
       numberOfItems: 10,
       itemListElement: GIFT_DATABASE.slice(0, 10).map((gift, i) => ({
         '@type': 'ListItem',
@@ -124,33 +151,16 @@ const jsonLd = {
       })),
     },
     {
-      '@type': 'HowTo',
-      name: 'How to Use the LoveVerse Gift Finder',
-      description: 'Answer 5 questions to find the perfect romantic gift',
-      step: [
-        { '@type': 'HowToStep', position: 1, name: 'Select Recipient', text: 'Choose who the gift is for' },
-        { '@type': 'HowToStep', position: 2, name: 'Choose Occasion', text: 'Select the occasion' },
-        { '@type': 'HowToStep', position: 3, name: 'Set Budget', text: 'Choose your budget range' },
-        { '@type': 'HowToStep', position: 4, name: 'Relationship Stage', text: 'Define your relationship stage' },
-        { '@type': 'HowToStep', position: 5, name: 'Select Personality', text: 'Match their personality' },
-      ],
-    },
-    {
       '@type': 'Organization',
       name: 'LoveVerse',
       url: 'https://www.myloveverse.com',
       logo: 'https://www.myloveverse.com/logo.png',
-      description: 'Expert-curated romantic gift recommendations',
+      description: 'Gift recommendations and relationship tools for everyday gifting decisions',
     },
     {
       '@type': 'WebSite',
       name: 'LoveVerse',
       url: 'https://www.myloveverse.com',
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: 'https://www.myloveverse.com/search?q={search_term_string}',
-        'query-input': 'required name=search_term_string',
-      },
     },
   ],
 };
@@ -176,15 +186,15 @@ function HeroSection() {
           </div>
 
           <h1 className="font-playfair text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
-            Find the Perfect{' '}
+            Gift Finder:{' '}
             <span className="bg-gradient-to-r from-rose-300 via-pink-300 to-amber-200 bg-clip-text text-transparent">
-              Romantic Gift
+              Find the Right Gift for Any Occasion
             </span>
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-lg text-rose-100/70 sm:text-xl">
-            Answer 5 quick questions and our recommendation engine finds the perfect gift
-            for your girlfriend, boyfriend, wife, husband, or partner.
+            Answer 5 quick questions about who you're shopping for, the occasion, your budget,
+            and their preferences. LoveVerse will suggest gift ideas that fit your choices.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-6">
@@ -217,7 +227,7 @@ function HeroSection() {
 
         <div className="mt-12">
           <p className="mb-4 text-center text-sm font-semibold uppercase tracking-wider text-rose-300/50">
-            Browse Popular Categories
+            Explore Gift Guides
           </p>
           <div className="flex flex-wrap justify-center gap-2">
             {QUICK_CATEGORIES.map((cat) => (
@@ -271,24 +281,24 @@ function IntroSection() {
         <div className="text-center mb-8">
           <h2 className="font-playfair text-2xl font-bold text-gray-900 sm:text-3xl">How the LoveVerse Gift Finder Works</h2>
           <p className="mt-3 text-gray-600 max-w-2xl mx-auto">
-            Our personalized romantic gift finder matches you with the perfect present based on who you're shopping for, the occasion, your budget, your relationship stage, and their personality. Whether you need a gift for your girlfriend, boyfriend, wife, or husband in India or the USA, we've got you covered.
+            Start with the recipient, occasion, budget, relationship stage, and preferred gift style. The finder narrows the options so you can choose with more confidence and less guesswork.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 text-center">
           <div className="rounded-2xl bg-rose-50 p-6">
             <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-rose-100 text-xl">🎯</div>
-            <h3 className="font-bold text-gray-900">Tell Us Who & Why</h3>
-            <p className="mt-2 text-sm text-gray-600">Select the recipient, occasion, budget, relationship stage, and their personality type. Our system analyzes 30+ data points.</p>
+            <h3 className="font-bold text-gray-900">Choose the basics</h3>
+            <p className="mt-2 text-sm text-gray-600">Pick the recipient, occasion, budget, and relationship stage to narrow the gift pool quickly.</p>
           </div>
           <div className="rounded-2xl bg-rose-50 p-6">
             <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-rose-100 text-xl">🤖</div>
-            <h3 className="font-bold text-gray-900">Smart Matching Engine</h3>
-            <p className="mt-2 text-sm text-gray-600">Our LoveVerse Gift Score™ evaluates each gift across 5 dimensions to find the perfect match for your unique situation.</p>
+            <h3 className="font-bold text-gray-900">Match by preferences</h3>
+            <p className="mt-2 text-sm text-gray-600">Use personality, love-language, and gifting preferences to help the suggestions fit their style.</p>
           </div>
           <div className="rounded-2xl bg-rose-50 p-6">
             <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-rose-100 text-xl">🎁</div>
-            <h3 className="font-bold text-gray-900">Get Your Matches</h3>
-            <p className="mt-2 text-sm text-gray-600">Receive your best match plus alternatives with ratings, prices (INR & USD), pros/cons, and personalized recommendations.</p>
+            <h3 className="font-bold text-gray-900">Review the matches</h3>
+            <p className="mt-2 text-sm text-gray-600">Compare budget, format, planning needs, and occasion fit before choosing the final idea.</p>
           </div>
         </div>
       </div>
@@ -302,21 +312,19 @@ function IntroSection() {
 
 function SearchIntentLinks() {
   const links = [
+    { label: 'Gifts Under ₹500', href: '/gifts/under-500' },
     { label: 'Gifts Under ₹1,000', href: '/gifts/under-1000' },
+    { label: 'Gifts Under ₹2,000', href: '/gifts/under-2000' },
     { label: 'Gifts Under ₹5,000', href: '/gifts/under-5000' },
-    { label: 'Luxury Gifts', href: '/gifts/luxury-romantic-gifts' },
-    { label: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples' },
-    { label: 'Long Distance Gifts', href: '/gifts/long-distance-gifts' },
-    { label: 'First Anniversary', href: '/gifts/anniversary-gifts' },
-    { label: 'Engagement Gifts', href: '/gifts/proposal-gifts' },
-    { label: 'Handmade Gifts', href: '/gifts/personalized-romantic-gifts' },
-    { label: 'Last-Minute Gifts', href: '/gifts/christmas-gifts' },
+    { label: 'Personalized Romantic Gifts', href: '/gifts/personalized-romantic-gifts' },
+    { label: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts' },
+    { label: 'Experience Gifts', href: '/gifts/experience-gifts' },
   ];
 
   return (
     <section className="py-8 px-4 sm:px-6 lg:px-8 bg-gray-50">
       <div className="mx-auto max-w-6xl">
-        <p className="mb-4 text-center text-sm font-semibold uppercase tracking-wider text-gray-500">Popular Gift Categories</p>
+        <p className="mb-4 text-center text-sm font-semibold uppercase tracking-wider text-gray-500">Explore Gift Guides</p>
         <div className="flex flex-wrap justify-center gap-2">
           {links.map((link) => (
             <Link
@@ -337,16 +345,24 @@ function SearchIntentLinks() {
    COMPLETE ROMANTIC PLAN
 ──────────────────────────────────────────────── */
 
-function RomanticPlanSection() {
+function HowFinderMatchesSection() {
+  const steps = [
+    { title: 'Recipient', description: 'Choose who the gift is for to narrow the right ideas.', icon: 'Gift' },
+    { title: 'Occasion', description: 'Match the event, celebration, or milestone you are shopping for.', icon: 'Calendar' },
+    { title: 'Budget', description: 'Set a spending range before you review options.', icon: 'Wallet' },
+    { title: 'Relationship stage', description: 'Use the stage of the relationship to guide the fit.', icon: 'HeartHandshake' },
+    { title: 'Personality', description: 'Refine results based on their tastes and preferences.', icon: 'Sparkles' },
+  ];
+
   return (
     <SectionWrapper
-      id="romantic-plan"
-      title="The Complete Romantic Plan"
-      subtitle="More than a gift — a full romantic experience designed for maximum impact"
+      id="gift-finder-matches"
+      title="How the Gift Finder Chooses Your Matches"
+      subtitle="The 5 inputs that help narrow the best possible gift suggestions."
       className="bg-gradient-to-br from-rose-50 to-pink-50"
     >
-      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
-        {ROMANTIC_PLAN_STEPS.map((step) => (
+      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-5">
+        {steps.map((step) => (
           <div key={step.title} className="rounded-2xl bg-white p-5 text-center shadow-sm border border-rose-100 hover:shadow-md transition-all">
             <div className="flex items-center justify-center mb-3 text-rose-500">
               {iconMap[step.icon] || <Gift className="w-7 h-7" />}
@@ -369,12 +385,6 @@ function GuideGrid({ guides, title, subtitle, className }: { guides: GuideCard[]
     <SectionWrapper title={title} subtitle={subtitle} className={className}>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-5">
         {guides.map((guide) => {
-          const gradientParts = guide.color.split(' ');
-          const fromColor = gradientParts[0]?.replace('from-', '') || 'pink-500';
-          const toColor = gradientParts[1]?.replace('to-', '') || 'rose-500';
-          const lighterFrom = fromColor.replace(/(-\d+)$/, (m) => `-${Math.max(Number(m.slice(1)) - 100, 50)}`);
-          const lighterTo = toColor.replace(/(-\d+)$/, (m) => `-${Math.max(Number(m.slice(1)) - 100, 50)}`);
-
           return (
             <Link
               key={`${guide.href}-${guide.title}`}
@@ -417,7 +427,7 @@ function ComparisonTableSection() {
   return (
     <SectionWrapper
       title="Gift Comparison"
-      subtitle="Compare top-rated romantic gifts across key dimensions"
+      subtitle="Compare suggestions based on budget, format, planning, and occasion fit."
       className="bg-gray-50"
     >
       <p className="mb-3 text-center text-xs text-gray-400 sm:hidden" aria-label="Swipe to compare">
@@ -431,11 +441,9 @@ function ComparisonTableSection() {
             <tr>
               <th className="px-4 py-4 text-left font-semibold text-gray-900">Gift</th>
               <th className="px-4 py-4 text-center font-semibold text-gray-900">Budget</th>
-              <th className="px-4 py-4 text-center font-semibold text-gray-900">Difficulty</th>
-              <th className="px-4 py-4 text-center font-semibold text-gray-900">Romance</th>
-              <th className="px-4 py-4 text-center font-semibold text-gray-900">Personalization</th>
-              <th className="px-4 py-4 text-center font-semibold text-gray-900">Shipping</th>
-              <th className="px-4 py-4 text-center font-semibold text-gray-900">Editor's Score</th>
+              <th className="px-4 py-4 text-center font-semibold text-gray-900">Format</th>
+              <th className="px-4 py-4 text-center font-semibold text-gray-900">Planning</th>
+              <th className="px-4 py-4 text-center font-semibold text-gray-900">Occasion</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-gray-100">
@@ -443,6 +451,7 @@ function ComparisonTableSection() {
               <tr key={gift.name} className="hover:bg-rose-50/50 transition-colors">
                 <td className="px-4 py-3 font-medium text-gray-900">{gift.name}</td>
                 <td className="px-4 py-3 text-center text-gray-600">{gift.budget}</td>
+                <td className="px-4 py-3 text-center text-gray-700">{gift.format}</td>
                 <td className="px-4 py-3 text-center">
                   <span className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ${
                     gift.difficulty === 'Easy' ? 'bg-green-100 text-green-800' :
@@ -452,24 +461,7 @@ function ComparisonTableSection() {
                     {gift.difficulty}
                   </span>
                 </td>
-                <td className="px-4 py-3 text-center">
-                  <div className="flex items-center justify-center gap-1">
-                    <Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />
-                    <span className="font-medium">{gift.romance}</span>
-                  </div>
-                </td>
-                <td className="px-4 py-3 text-center">
-                  <div className="flex items-center justify-center gap-1">
-                    <Award className="w-3.5 h-3.5 text-rose-400" />
-                    <span className="font-medium">{gift.personalization}</span>
-                  </div>
-                </td>
-                <td className="px-4 py-3 text-center text-gray-600">{gift.shipping}</td>
-                <td className="px-4 py-3 text-center">
-                  <span className="inline-flex items-center rounded-full bg-rose-100 px-2.5 py-0.5 text-xs font-bold text-rose-700">
-                    {gift.editorsScore}
-                  </span>
-                </td>
+                <td className="px-4 py-3 text-center text-gray-600">{gift.occasion}</td>
               </tr>
             ))}
           </tbody>
@@ -486,8 +478,8 @@ function ComparisonTableSection() {
 function LoveStoriesSection() {
   return (
     <SectionWrapper
-      title="Love Stories from Our Community"
-      subtitle="Real couples who found their perfect gifts through LoveVerse"
+      title="Gift Inspiration"
+      subtitle="Examples of how different preferences can lead to different gift choices."
       className="bg-gradient-to-br from-pink-50 to-rose-50"
     >
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -527,17 +519,16 @@ function LoveStoriesSection() {
 
 function TrustSection() {
   const trustPoints = [
-    { icon: <Shield className="h-6 w-6 text-rose-500" />, title: 'Editorial Team', desc: 'Expert-curated by our relationship specialists' },
-    { icon: <Award className="h-6 w-6 text-amber-500" />, title: 'Updated 2026', desc: 'All gifts verified for current-year relevance' },
-    { icon: <Heart className="h-6 w-6 text-rose-500" />, title: 'Real Couples', desc: 'Tested and reviewed by real couples' },
-    { icon: <Star className="h-6 w-6 text-amber-500" />, title: 'Expert Picks', desc: 'Recommendations backed by relationship psychology' },
-    { icon: <Sparkles className="h-6 w-6 text-rose-500" />, title: 'Personalized Scoring', desc: 'LoveVerse Gift Score™ across 7 dimensions' },
-    { icon: <Check className="h-6 w-6 text-green-500" />, title: 'No Paid Rankings', desc: 'Every gift earns its place through merit only' },
+    { icon: <Shield className="h-6 w-6 text-rose-500" />, title: 'Clear Preferences', desc: 'Choose the recipient, occasion, budget and preferences that matter to you.' },
+    { icon: <Award className="h-6 w-6 text-amber-500" />, title: 'Updated 2026', desc: 'Gift suggestions and guide links are maintained for current relevance.' },
+    { icon: <Heart className="h-6 w-6 text-rose-500" />, title: 'Multiple Gift Types', desc: 'Explore physical gifts, keepsakes, activities and other gift formats.' },
+    { icon: <Sparkles className="h-6 w-6 text-rose-500" />, title: 'Preference Matching', desc: 'Your answers help narrow the available suggestions.' },
+    { icon: <Check className="h-6 w-6 text-green-500" />, title: 'Budget Filters', desc: 'Start with the spending range that fits your plans.' },
   ];
 
   return (
-    <SectionWrapper title="Why Trust LoveVerse" subtitle="Our commitment to quality, not commissions">
-      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+    <SectionWrapper title="Why Trust LoveVerse" subtitle="A practical tool designed to make choosing easier.">
+      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
         {trustPoints.map((point) => (
           <div key={point.title} className="rounded-2xl bg-white p-5 text-center shadow-sm border border-gray-100">
             <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl bg-rose-50">
@@ -582,7 +573,7 @@ function FAQSection() {
 
 function RelatedGuidesSection() {
   return (
-    <SectionWrapper title="Explore More LoveVerse Guides" subtitle="Continue your romantic journey">
+    <SectionWrapper title="Explore More LoveVerse Guides" subtitle="Explore more LoveVerse gift guides and ideas.">
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {RELATED_GUIDES.map((guide) => (
           <Link
@@ -626,20 +617,20 @@ function FinalCTASection() {
         <Heart className="mx-auto h-12 w-12 text-rose-400 mb-4" />
         <h2 className="font-playfair text-3xl font-bold text-white sm:text-4xl">Still Searching?</h2>
         <p className="mt-4 text-lg text-rose-100/60">
-          Try another recommendation or browse our complete collection of romantic gifts curated by love experts.
+          Try the finder again or browse our gift guides to explore different budgets, styles, and occasions.
         </p>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
             href="#gift-finder"
             className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-rose-500 to-pink-600 px-8 py-4 text-base font-bold text-white shadow-lg transition-all hover:from-rose-600 hover:to-pink-700 hover:shadow-rose-500/25"
           >
-            <Sparkles className="h-5 w-5" /> Try Again
+            <Sparkles className="h-5 w-5" /> Try Gift Finder Again
           </a>
           <Link
-            href="/gifts/gifts-for-girlfriend"
+            href="/gifts"
             className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-8 py-4 text-base font-bold text-white transition-all hover:bg-white/20"
           >
-            Browse All Gifts <ArrowRight className="h-5 w-5" />
+            Browse Gift Guides <ArrowRight className="h-5 w-5" />
           </Link>
         </div>
       </div>
@@ -668,12 +659,12 @@ export default function GiftFinderPage() {
           <GiftFinderWizard />
         </section>
 
-        <RomanticPlanSection />
+        <HowFinderMatchesSection />
 
-        <GuideGrid guides={BUDGET_GUIDES} title="Gift by Budget" subtitle="Find the perfect gift for every price range" />
-        <GuideGrid guides={RELATIONSHIP_GUIDES} title="Gift by Relationship Stage" subtitle="Tailored recommendations for your journey together" className="bg-gray-50" />
-        <GuideGrid guides={PERSONALITY_GUIDES} title="Gift by Personality" subtitle="Match their unique personality with the ideal gift" />
-        <GuideGrid guides={LOVE_LANGUAGE_GUIDES} title="Gift by Love Language" subtitle="Speak their love language with the perfect present" className="bg-gray-50" />
+        <GuideGrid guides={BUDGET_GUIDES} title="Gift by Budget" subtitle="Choose a spending range and explore matching gift guides." />
+        <GuideGrid guides={RELATIONSHIP_GUIDES} title="Gift by Relationship" subtitle="Browse filters that help narrow the right choice by stage and connection." className="bg-gray-50" />
+        <GuideGrid guides={PERSONALITY_GUIDES} title="Gift by Personality" subtitle="Match the gift to their style, habits, and preferences." />
+        <GuideGrid guides={LOVE_LANGUAGE_GUIDES} title="Gift by Love Language" subtitle="Use their preferences to guide the final gift suggestion." className="bg-gray-50" />
 
         <ComparisonTableSection />
         <TrustSection />

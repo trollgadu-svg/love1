@@ -1,7 +1,6 @@
 'use client';
 import { type ReactNode, memo } from 'react';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 
 /* ────────────────────────────────────────────
    SectionTitle
@@ -107,56 +106,16 @@ export const PremiumButton = memo(function PremiumButton({
 });
 
 /* ────────────────────────────────────────────
-   ScoreBadge
-──────────────────────────────────────────── */
-interface ScoreBadgeProps {
-  label: string;
-  value: string;
-}
-export const ScoreBadge = memo(function ScoreBadge({ label, value }: ScoreBadgeProps) {
-  return (
-    <div className="inline-flex items-center gap-2 rounded-full bg-rose-50 px-3 py-1.5 text-xs font-semibold text-rose-800 ring-1 ring-rose-200">
-      <span>{label}</span>
-      <span className="text-rose-600">{value}</span>
-    </div>
-  );
-});
-
-/* ────────────────────────────────────────────
-   LoveVerseScoreMeter
-   Proprietary scoring display component
-──────────────────────────────────────────── */
-interface LoveVerseScoreMeterProps {
-  score: string;
-  label: string;
-  size?: 'sm' | 'md' | 'lg';
-}
-export const LoveVerseScoreMeter = memo(function LoveVerseScoreMeter({
-  score,
-  label,
-  size = 'sm',
-}: LoveVerseScoreMeterProps) {
-  const sizeClasses = size === 'lg' ? 'text-lg' : size === 'md' ? 'text-sm' : 'text-xs';
-  return (
-    <div className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-rose-50 to-amber-50 px-3 py-1 ring-1 ring-rose-200/50">
-      <span className={`font-semibold text-rose-700 ${sizeClasses}`}>{score}</span>
-      <span className={`text-rose-500 ${sizeClasses === 'text-xs' ? 'text-[10px]' : 'text-xs'}`}>{label}</span>
-    </div>
-  );
-});
-
-/* ────────────────────────────────────────────
    GiftCard
    Reusable card for gift ideas
 ──────────────────────────────────────────── */
 interface GiftCardProps {
   name: string;
   category: string;
-  loveverseScore?: string;
   bestFor?: string;
   index: number;
 }
-export const GiftCard = memo(function GiftCard({ name, category, loveverseScore, bestFor, index }: GiftCardProps) {
+export const GiftCard = memo(function GiftCard({ name, category, bestFor, index }: GiftCardProps) {
   const categoryColors: Record<string, string> = {
     romantic: 'bg-pink-100 text-pink-700',
     luxury: 'bg-amber-100 text-amber-700',
@@ -168,7 +127,7 @@ export const GiftCard = memo(function GiftCard({ name, category, loveverseScore,
   };
   const categoryColor = categoryColors[category] || 'bg-gray-100 text-gray-700';
   return (
-    <div className="group rounded-2xl border border-gray-100 bg-white p-5 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-rose-200 hover:-translate-y-0.5">
+    <article className="group rounded-2xl border border-gray-100 bg-white p-5 shadow-sm transition-all duration-300 hover:shadow-lg hover:border-rose-200 hover:-translate-y-0.5">
       <div className="flex items-start justify-between gap-3">
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-1">
@@ -180,12 +139,7 @@ export const GiftCard = memo(function GiftCard({ name, category, loveverseScore,
           <h3 className="text-base font-semibold text-gray-900 group-hover:text-rose-600 transition-colors">{name}</h3>
           {bestFor && <p className="text-xs text-gray-500 mt-1">Best for: {bestFor}</p>}
         </div>
-        {loveverseScore && (
-          <div className="flex-shrink-0 text-right">
-            <span className="text-[10px] font-bold text-rose-600 whitespace-nowrap">{loveverseScore}</span>
-          </div>
-        )}
       </div>
-    </div>
+    </article>
   );
 });

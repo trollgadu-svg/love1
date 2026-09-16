@@ -1,137 +1,240 @@
-import { Metadata } from 'next'
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { Metadata } from 'next';
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
-import { ArrowRight, Gift, Heart, Clock, Shield, CheckCircle, Star, Calendar, User, BookOpen, Sparkles, MessageCircle, Infinity } from 'lucide-react';
+import {
+  ArrowRight,
+  BookOpen,
+  Calendar,
+  CheckCircle,
+  Clock,
+  Gift,
+  Heart,
+  MessageCircle,
+  Shield,
+  Sparkles,
+  User,
+} from 'lucide-react';
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
-const optimizedTitle = getSEOTitle(__filename);
-export const metadata: Metadata = {
-  title:"Best Apology Gifts For GirlFriend And Boyfriend| LoveVerse",
-  description: 'Discover the most meaningful apology gifts to show you care. From personalized keepsakes to heartfelt experiences, find the perfect sorry gift for girlfriend, boyfriend, wife, or husband.',
-  keywords: [
-    "apology gifts",
-    "sorry gifts",
-    "i am sorry gifts",
-    "apology gifts for girlfriend",
-    "apology gifts for boyfriend",
-    "apology gifts for wife",
-    "apology gifts for husband",
-    "romantic apology gifts",
-    "meaningful apology gifts",
-    "gift ideas to say sorry",
-    "best apology gifts",
-    "forgive me gifts",
-    "sorry gift ideas",
-    "personalized apology gifts",
-    "luxury apology gifts",
-    "relationship apology gifts"
-  ],
-  openGraph: {
-    title: 'Apology Gifts That Speak From The Heart | LoveVerse',
-    description: 'Meaningful apology gifts curated to help you express regret and rebuild connection. From personalized keepsakes to heartfelt experiences for her or him.',
-    url: 'https://www.myloveverse.com/gifts/apology-gifts',
-    siteName: 'LoveVerse',
-    images: [{ url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg', width: 1200, height: 630, alt: 'Meaningful Apology Gifts - LoveVerse' }],
-    locale: 'en_US',
-    type: 'article',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: "Apology Gifts (2026) | Meaningful Ideas to Heal Relationships | LoveVerse",
-    description: 'Curated apology gifts to help you express regret and rebuild connection with a meaningful keepsake or experience.',
-    images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg'],
-  },
-  alternates: { canonical: 'https://www.myloveverse.com/gifts/apology-gifts' },
-};
-
-const images = {
-  hero: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg',
-  img1: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/tamara-bellis-IwVRO3TLjLc-unsplash_pwbrfa.jpg',
-  img2: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998542/harper-sunday-uRuF9ABj0NY-unsplash_lzjp6i.jpg',
-  img3: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998544/kira-auf-der-heide-IPx7J1n_xUc-unsplash_gep3lq.jpg',
-  img4: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998537/nexaro-studio-FgTgTAyCgwQ-unsplash_adq5en.jpg',
-  img5: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998539/carlos-esteves-1MWbwTaeJIA-unsplash_egsyva.jpg',
-  proposal: 'https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop',
-};
-
-// ── Build-time constants ──────────────────────────────────────────
-const BUILD_DATE = "July 20, 2026";
-const PUBLISHED_DATE = "2026-01-15";
-const MODIFIED_DATE = "2026-07-20";
+const BUILD_DATE = 'September 14, 2026';
+const PUBLISHED_DATE = '2026-01-15';
+const MODIFIED_DATE = '2026-09-14';
 const BASE_URL = 'https://www.myloveverse.com';
 
-// ── Shared data (module-level, avoids duplication) ────────────────
 const FAQS = [
-  { question: 'What is the best apology gift for a girlfriend?', answer: 'The best apology gift for a girlfriend combines sincerity with a meaningful token. A heartfelt handwritten letter paired with her favorite flowers, a personalized piece of jewelry, or a curated experience that shows you remember what she loves most.' },
-  { question: 'What is the best apology gift for a boyfriend?', answer: 'The best apology gift for a boyfriend is thoughtful and sincere. A personalized keepsake, a premium item he has been wanting, or a planned experience that shows genuine effort, paired with an honest conversation.' },
-  { question: 'How do I apologize with a gift?', answer: 'An apology gift works best when paired with a sincere conversation. The gift should be a symbol of your commitment to change, not a replacement for words. Choose something that reflects what you know about your partner and why you value them.' },
-  { question: 'What makes an apology gift meaningful?', answer: 'Meaningful apology gifts show that you have listened and understood. A personalized item connected to a shared memory, a heartfelt letter explaining your feelings, or an experience that creates space for rebuilding trust.' },
-  { question: 'What apology gift makes a woman emotional?', answer: 'A personal letter that honestly addresses the situation, paired with a meaningful keepsake — like a piece of jewelry engraved with a significant date, a custom photo book of your happiest memories, or a surprise plan that shows effort.' },
-  { question: 'What apology gift makes a man feel understood?', answer: 'Men appreciate apology gifts that show effort and understanding. A planned experience he will enjoy, a practical luxury item he mentioned, or a sincere letter paired with a small meaningful token.' },
-  { question: 'Should I give an apology gift in person?', answer: 'Yes — an apology gift is most impactful when given in person with a sincere conversation. The physical presence and honest words together create the foundation for rebuilding trust.' },
-  { question: 'Can a romantic gesture fix a relationship?', answer: 'A romantic gesture alone cannot fix a relationship, but it can open the door to healing. The most important part is the sincere conversation and commitment to change. A gift shows you care, but words and actions rebuild trust.' },
-  { question: 'What are the best apology gifts for her?', answer: 'The best apology gifts for her include personalized jewelry, handwritten letters, custom photo albums, spa experiences, and romantic surprise dates. Choose something that reflects her personality and shows you truly understand what she values.' },
-  { question: 'What are the best apology gifts for him?', answer: 'The best apology gifts for him include premium accessories, experience gifts like concert tickets or weekend getaways, custom keepsakes, grooming sets, and thoughtful items that align with his hobbies and interests.' },
-  { question: 'Can gifts save a relationship?', answer: 'Gifts alone cannot save a relationship, but they can be a powerful symbol of your commitment to change. A sincere apology paired with meaningful action and consistent effort over time is what truly heals a relationship.' },
-  { question: 'What should I write in an apology gift?', answer: 'Write honestly about what happened, take full responsibility without excuses, express genuine remorse, acknowledge the hurt caused, and share your commitment to doing better. Keep it personal and specific to your situation.' },
-  { question: 'Are personalized apology gifts better?', answer: 'Yes, personalized apology gifts are often more meaningful because they show extra thought and effort. Custom engravings, photo books, and monogrammed items demonstrate that you invested time in creating something unique for your partner.' },
-  { question: 'What apology gifts work for long distance relationships?', answer: 'For long distance relationships, consider sending a care package with handwritten letters, a custom star map of a significant date, a subscription box, a surprise delivery of their favorite treats, or a planned virtual date experience.' },
-  { question: 'How much should I spend on an apology gift?', answer: 'The amount you spend matters less than the thought behind it. Focus on choosing something meaningful within your budget. A heartfelt letter with a small thoughtful gift can be more powerful than an expensive item without sincerity.' },
-  { question: 'What is a luxury apology gift?', answer: 'A luxury apology gift is a premium item that shows you went above and beyond to express regret. This could include designer jewelry, a luxury watch, a high-end spa package, a first-class weekend getaway, or a custom-made piece of art.' },
+  {
+    question: 'What is the best apology gift?',
+    answer:
+      'The best apology gift is personal, practical, and sincere. It helps you acknowledge the hurt, show that you understand the impact, and offer a meaningful gesture that supports repair rather than hiding the issue.',
+  },
+  {
+    question: 'How do I apologize with a gift?',
+    answer:
+      'Use the gift as a supporting gesture, not a replacement for the apology. Say what happened, take responsibility, and choose a gift that reflects care, effort, and a real plan to change the behavior that caused the hurt.',
+  },
+  {
+    question: 'What are the best apology gifts after a fight?',
+    answer:
+      'Apology gifts after an argument can include a handwritten letter, a small personal keepsake, a planned dinner, or a memory-based gift. The goal is calm repair and acknowledgment, not a dramatic gesture meant to erase the conflict.',
+  },
+  {
+    question: 'What apology gifts for girlfriend feel personal?',
+    answer:
+      'A custom photo book, a meaningful jewelry piece, a handwritten letter, or a planned date can feel far more personal than a generic bouquet. The strongest choices show that you understand what matters to her and the context behind the apology.',
+  },
+  {
+    question: 'What apology gifts for boyfriend are thoughtful but not cheesy?',
+    answer:
+      'A thoughtful letter, a gift tied to his interests, or a meaningful shared experience usually works better than a flashy item. When you’re apologizing to your boyfriend, a gift that reflects understanding and respect will feel more genuine than one chosen for sentimentality alone.',
+  },
+  {
+    question: 'What apology gifts for wife reflect accountability?',
+    answer:
+      'When you’re apologizing to your wife, choose a gift that honors the relationship and the seriousness of the repair. A thoughtful note, a keepsake tied to your shared life, or a planned reconnecting moment can make the apology feel grounded and sincere.',
+  },
+  {
+    question: 'What apology gifts for husband feel genuine?',
+    answer:
+      'When you’re apologizing to your husband, a practical yet thoughtful gift paired with honest communication can feel genuine. Choose something aligned with his values or interests and pair it with a note that clearly owns the hurt and your intent to do better.',
+  },
+  {
+    question: 'What are cheap apology gifts?',
+    answer:
+      'A handwritten letter, a favorite snack bundle, a small item tied to a memory, or a heartfelt card can be more meaningful than an expensive but impersonal gift. Thoughtfulness matters more than price.',
+  },
+  {
+    question: 'What are last-minute apology gifts?',
+    answer:
+      'A note, a favorite dessert, a photo print, a same-day outing, or a small care package can all be effective if they are paired with a sincere apology and a clear acknowledgment of the issue.',
+  },
+  {
+    question: "What are good apology gifts that aren't flowers?",
+    answer:
+      "Apology gifts that aren't flowers can include a memory box, a favorite book, a planned outing, a custom keepsake, or a thoughtful care package. These can be more meaningful when the goal is repair instead of romance.",
+  },
+  {
+    question: "What are good apology gifts that aren't chocolate?",
+    answer:
+      "Apology gifts that aren't chocolate can include a letter, a restored memory item, a playlist, a planned date, or a personalized small gift. These often carry more emotional value when the issue is serious or repeated.",
+  },
+  {
+    question: 'What are long-distance apology gifts?',
+    answer:
+      'A handwritten letter, a care package, a surprise delivery, a memory card, or a planned future visit can all help bridge the emotional distance while keeping the focus on accountability and repair.',
+  },
+  {
+    question: 'What should I write with an apology gift?',
+    answer:
+      'Name what happened, take responsibility without excuses, acknowledge the hurt, and say what you will do differently. Avoid demanding forgiveness. Let the note be honest, specific, and rooted in change.',
+  },
+  {
+    question: 'Can a gift fix a relationship?',
+    answer:
+      'No. A gift can help open the door to repair and show sincere effort, but real healing takes accountability, changed behavior, and time. The gift is a support, not a substitute.',
+  },
+  {
+    question: 'When should I not give an apology gift?',
+    answer:
+      'If the other person asked for space, the issue was serious enough to require a different form of repair, or the gift is simply a way to avoid accountability, it may be better to delay the gesture and focus on action instead.',
+  },
 ];
 
 const TOC_SECTIONS = [
-  { id: 'quick-facts', label: 'Quick Facts' },
+  { id: 'quick-answer', label: 'Quick Answer' },
   { id: 'how-to-choose', label: 'How to Choose' },
-  { id: 'comparison-guides', label: 'Compare Gifts' },
+  { id: 'what-makes-it-meaningful', label: 'Why It Matters' },
+  { id: 'apology-vs-romantic', label: 'Apology vs. Romantic' },
+  { id: 'after-a-fight', label: 'After a Fight' },
   { id: 'gifts-for-girlfriend', label: 'For Girlfriend' },
   { id: 'gifts-for-boyfriend', label: 'For Boyfriend' },
   { id: 'gifts-for-wife', label: 'For Wife' },
   { id: 'gifts-for-husband', label: 'For Husband' },
+  { id: 'what-to-write', label: 'What to Write' },
   { id: 'best-ideas', label: '20 Best Ideas' },
   { id: 'faq', label: 'FAQs' },
 ];
 
+const QUICK_FACTS = [
+  { icon: Gift, label: 'Best for a sincere apology', copy: 'Thoughtful, not performative.' },
+  { icon: Clock, label: 'Best after a disagreement', copy: 'Helpful when emotions need a calm reset.' },
+  { icon: MessageCircle, label: 'Best when words are hard', copy: 'A gesture can open the conversation.' },
+  { icon: Heart, label: 'Best for repair', copy: 'It should support healing, not hide the issue.' },
+];
+
+const bestIdeas = [
+  {
+    title: 'Handwritten accountability letter',
+    description: 'A specific note that acknowledges what happened, takes responsibility, and explains what you intend to change. Keep the focus on their experience rather than defending your own intentions, and let the letter stand without asking them to forgive you immediately.',
+  },
+  {
+    title: 'Personalized photo print',
+    description: 'Choose a photograph connected to a genuinely happy memory and add a short message about why that moment matters. This works best when the image supports a sincere conversation instead of suggesting that a good memory should erase the hurt.',
+  },
+  {
+    title: 'Memory repair box',
+    description: 'Gather a few small items connected to your shared history, such as ticket stubs, printed photos, or notes. Include one honest explanation of what you value about the relationship and one concrete promise about how you will handle the situation differently.',
+  },
+  {
+    title: 'Favorite book with a note',
+    description: 'Give a book that reflects the recipient’s interests or a theme you have discussed together, then write a personal note inside the cover. Avoid using the book as a coded message; say plainly what you regret and why you chose it.',
+  },
+  {
+    title: 'Shared meal or date night',
+    description: 'Plan a low-pressure meal or evening around what helps the other person feel comfortable and cared for. Take responsibility before the activity begins, and do not make the experience dependent on receiving an immediate emotional response.',
+  },
+  {
+    title: 'Favorite treat care package',
+    description: 'Put together a small bundle of favorite snacks, drinks, or comfort items that shows you pay attention. Add a note that keeps the gesture grounded in accountability, since a care package should communicate care without trying to buy your way out of the conversation.',
+  },
+  {
+    title: 'Custom keepsake tied to a memory',
+    description: 'A small engraved, printed, or personalized keepsake can feel meaningful when it relates to a shared place, phrase, or milestone. Choose something restrained and specific, then pair it with words that acknowledge the present issue rather than only celebrating the past.',
+  },
+  {
+    title: 'Thoughtful playlist and note',
+    description: 'Create a short playlist with songs that reflect a shared memory, a feeling you are trying to express, or a calmer moment you hope to rebuild. Explain the choices briefly and avoid using lyrics to say what you need to say directly.',
+  },
+  {
+    title: 'Replacement of a meaningful item',
+    description: 'If your actions damaged, lost, or neglected something important, replacing or repairing it can be a practical act of accountability. Be clear that the replacement does not undo the impact, and follow it with the behavioral change the situation requires.',
+  },
+  {
+    title: 'Quality-time day plan',
+    description: 'Design a simple day that gives the relationship room to reconnect without packing it with grand gestures. Include activities the other person actually enjoys, keep the schedule flexible, and make space for listening instead of treating the day as a reset button.',
+  },
+  {
+    title: 'Custom jewelry or charm',
+    description: 'A modest piece of jewelry or a charm can be personal when it reflects a meaningful symbol, place, or shared milestone. It should complement a direct apology, not carry the emotional burden by itself or create pressure to accept the gesture.',
+  },
+  {
+    title: 'Spa or relaxation gift',
+    description: 'A massage, bath set, or relaxation experience can offer care after an emotionally tiring disagreement. Choose it only if the recipient enjoys this kind of gift, and make sure your apology addresses the issue instead of framing relaxation as the solution.',
+  },
+  {
+    title: 'Concert or event tickets',
+    description: 'Tickets can give you both a future point of connection and show that you remember what excites the other person. Check that the timing feels welcome before committing, and do not assume a planned event replaces the conversation that still needs to happen.',
+  },
+  {
+    title: 'Relationship journal',
+    description: 'A shared journal can create a gentler way to reflect on communication, needs, and hopes for the relationship. Introduce it as an invitation rather than an assignment, and use it alongside honest dialogue and consistent follow-through.',
+  },
+  {
+    title: 'Planning a future trip or outing',
+    description: 'A carefully planned future outing can show that you still want to invest in the relationship. Keep the plan realistic and collaborative, and make sure it does not become a promise that distracts from the immediate responsibility of repairing trust.',
+  },
+  {
+    title: 'Framed memory or family photo',
+    description: 'A framed photo can honor a meaningful chapter you share, especially when the picture reflects something the recipient genuinely values. Add a short note about the relationship, but do not imply that shared history requires them to move past current hurt quickly.',
+  },
+  {
+    title: 'Gift box with their favorite things',
+    description: 'A carefully chosen box of familiar favorites can communicate attention without overspending. Select items based on what they actually use or enjoy, and include a direct apology so the gesture feels thoughtful rather than like a generic peace offering.',
+  },
+  {
+    title: 'A small but specific act of service',
+    description: 'Take care of a task that would genuinely make the recipient’s day easier, such as repairing something, preparing a meal, or handling an overdue errand. Explain why you are doing it and follow through consistently instead of treating one act as proof that everything is fixed.',
+  },
+  {
+    title: 'Long-distance care package',
+    description: 'For a relationship across distance, combine familiar treats, a printed photo, a handwritten letter, and one small item that can be kept nearby. The package can reduce the feeling of distance, but the apology should still be direct and the next conversation should be planned.',
+  },
+  {
+    title: 'Meaningful “make it right” gift set',
+    description: 'Combine a sincere note with one personal item and one action that addresses the situation, such as a repaired belonging or a planned conversation. This format works because it connects feeling, thought, and follow-through instead of relying on one expensive object.',
+  },
+];
+
 const SectionDivider = () => (
-  <div className="mx-auto my-16 flex items-center justify-center gap-4 text-rose-300 text-sm uppercase tracking-[0.45em]">
+  <div className="mx-auto my-16 flex items-center justify-center gap-4 text-sm uppercase tracking-[0.45em] text-rose-300">
     <span className="inline-block h-px w-16 bg-rose-200" aria-hidden="true" />
     <span aria-hidden="true">♥</span>
     <span className="inline-block h-px w-16 bg-rose-200" aria-hidden="true" />
   </div>
 );
 
-// ── Combined structured data (single @graph block) ────────────────
 function getStructuredData() {
   const pageUrl = `${BASE_URL}/gifts/apology-gifts`;
+
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      // 1. WebPage — breadcrumb references the standalone BreadcrumbList by @id
       {
         '@type': 'WebPage',
         '@id': pageUrl,
         url: pageUrl,
-        name: 'Meaningful Apology Gifts (2026) | LoveVerse',
-        description: 'Discover apology gifts that speak from the heart. Personalized keepsakes and heartfelt experiences to help heal and rebuild connection.',
+        name: 'Best Apology Gifts: 20 Thoughtful Ways to Say Sorry | LoveVerse',
+        description:
+          'Find thoughtful apology gifts for a girlfriend, boyfriend, wife or husband. Explore meaningful ways to say sorry after a fight, disagreement or hurt, with practical advice on repair and accountability.',
         inLanguage: 'en-US',
         isPartOf: {
           '@type': 'WebSite',
           name: 'LoveVerse',
           url: BASE_URL,
         },
-        about: {
-          '@type': 'Thing',
-          name: 'Apology Gifts',
-        },
-        keywords: 'apology gifts, sorry gifts, apology gifts for girlfriend, apology gifts for boyfriend, apology gifts for wife, apology gifts for husband, meaningful apology gifts',
+        breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
         datePublished: PUBLISHED_DATE,
         dateModified: MODIFIED_DATE,
-        breadcrumb: {
-          '@id': `${pageUrl}#breadcrumb`,
-        },
       },
-      // 2. BreadcrumbList — single authoritative definition
       {
         '@type': 'BreadcrumbList',
         '@id': `${pageUrl}#breadcrumb`,
@@ -141,13 +244,14 @@ function getStructuredData() {
           { '@type': 'ListItem', position: 3, name: 'Apology Gifts', item: pageUrl },
         ],
       },
-      // 3. Article — includes mainEntityOfPage
       {
         '@type': 'Article',
         '@id': `${pageUrl}#article`,
-        headline: 'Apology Gifts (2026): Meaningful Ideas to Heal Relationships',
-        description: 'Discover the most meaningful apology gifts to show you care. From personalized keepsakes to heartfelt experiences, find the perfect sorry gift for girlfriend, boyfriend, wife, or husband. Expert guide including budget comparison, recipient advice, and situation-based recommendations.',
-        image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg',
+        headline: 'Apology Gifts That Help You Say Sorry',
+        description:
+          'A practical editorial guide to apology gifts for girlfriend, boyfriend, wife, and husband. Learn how to choose a thoughtful gift that supports accountability, repair, and trust rebuilding.',
+        image:
+          'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg',
         author: {
           '@type': 'Organization',
           name: 'LoveVerse Editorial Team',
@@ -160,147 +264,181 @@ function getStructuredData() {
         },
         datePublished: PUBLISHED_DATE,
         dateModified: MODIFIED_DATE,
-        mainEntityOfPage: {
-          '@type': 'WebPage',
-          '@id': pageUrl,
-        },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
       },
-      // 4. FAQPage
       {
         '@type': 'FAQPage',
         '@id': `${pageUrl}#faq`,
-        mainEntity: FAQS.map(faq => ({
+        mainEntity: FAQS.map((faq) => ({
           '@type': 'Question',
           name: faq.question,
           acceptedAnswer: { '@type': 'Answer', text: faq.answer },
         })),
       },
-      // 5. Organization
       {
         '@type': 'Organization',
         '@id': `${BASE_URL}/#organization`,
         name: 'LoveVerse',
         url: BASE_URL,
         logo: 'https://www.myloveverse.com/logo.png',
-        description: 'Where Love Stories Begin — Romantic gifts, date ideas, love tools, and relationship inspiration.',
-        sameAs: [
-          'https://instagram.com/myloveverseofficial',
-          'https://pinterest.com/myloveverseofficial',
-          'https://facebook.com/myloveverse',
-        ],
+        description: 'LoveVerse creates relationship guides, gift inspiration, and practical tools for couples.',
       },
-      // 6. ItemList — Best Apology Gifts
-      {
-        '@type': 'ItemList',
-        '@id': `${pageUrl}#itemlist`,
-        name: "Best Apology Gifts — Editor's Choice",
-        description: 'Curated selection of the best apology gifts including Personalized Photo Frame, Custom Jewelry, and Romantic Experience Gift.',
-        url: pageUrl,
-        numberOfItems: 3,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Personalized Photo Frame' },
-          { '@type': 'ListItem', position: 2, name: 'Custom Jewelry' },
-          { '@type': 'ListItem', position: 3, name: 'Romantic Experience Gift' },
-        ],
-      },
-      // 7. WebSite
       {
         '@type': 'WebSite',
         '@id': `${BASE_URL}/#website`,
         name: 'LoveVerse',
         url: BASE_URL,
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: {
-            '@type': 'EntryPoint',
-            urlTemplate: `${BASE_URL}/search?q={search_term_string}`,
-          },
-          'query-input': 'required name=search_term_string',
-        },
+      },
+      {
+        '@type': 'ItemList',
+        '@id': `${pageUrl}#itemlist`,
+        name: 'Best Apology Gift Ideas',
+        description: 'Curated apology gifts featured on this page.',
+        url: pageUrl,
+        numberOfItems: bestIdeas.length,
+        itemListElement: bestIdeas.map((idea, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: idea.title,
+        })),
       },
     ],
   };
 }
 
+export const metadata: Metadata = {
+  title: 'Best Apology Gifts: 20 Thoughtful Ways to Say Sorry | LoveVerse',
+  description:
+    'Find thoughtful apology gifts for a girlfriend, boyfriend, wife or husband. Explore meaningful ways to say sorry after a fight, disagreement or hurt, from handwritten gestures to reconciliation experiences.',
+  keywords: [
+    'apology gifts',
+    'sorry gifts',
+    'gift ideas to say sorry',
+    'apology gift ideas',
+    'meaningful apology gifts',
+    'thoughtful apology gifts',
+    'apology gifts for girlfriend',
+    'apology gifts for boyfriend',
+    'apology gifts for wife',
+    'apology gifts for husband',
+    'apology gifts after a fight',
+    'apology gifts after hurting someone',
+    'apology gifts after an argument',
+    "apology gifts that aren't flowers",
+    "apology gifts that aren't chocolate",
+    'gift after an argument',
+    'cheap apology gifts',
+    'last minute apology gifts',
+    'long distance apology gifts',
+  ],
+  openGraph: {
+    title: 'Apology Gifts That Help You Say Sorry | LoveVerse',
+    description:
+      'Find thoughtful apology gifts for a girlfriend, boyfriend, wife or husband. Explore meaningful ways to say sorry after a fight, disagreement or hurt, from handwritten gestures to reconciliation experiences.',
+    url: 'https://www.myloveverse.com/gifts/apology-gifts',
+    siteName: 'LoveVerse',
+    images: [
+      {
+        url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Apology gifts that help you say sorry',
+      },
+    ],
+    locale: 'en_US',
+    type: 'article',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Best Apology Gifts: 20 Thoughtful Ways to Say Sorry | LoveVerse',
+    description:
+      'Explore meaningful apology gifts for a girlfriend, boyfriend, wife or husband, plus practical advice on how to repair the relationship after a fight or disagreement.',
+    images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg'],
+  },
+  alternates: { canonical: 'https://www.myloveverse.com/gifts/apology-gifts' },
+};
+
 export default function ApologyGiftsPage() {
   return (
-    <main className="min-h-screen bg-[#faf7f2]">
-      {/* HERO — Reduced height */}
-      <section className="relative isolate overflow-hidden h-[70vh] min-h-[500px] flex items-center">
+    <main className="min-h-screen bg-[#faf7f2] text-gray-900">
+      <section className="relative isolate flex min-h-[500px] items-center overflow-hidden md:h-[70vh]">
         <div className="absolute inset-0 -z-10">
-          <SmartImage src={images.hero} alt="Thoughtful apology gift arrangements" fill className="object-cover" priority
-          variant="hero"
-          sizes="100vw"
-        />
+          <SmartImage
+            src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg"
+            alt="Thoughtful apology gift and heartfelt note"
+            fill
+            priority
+            variant="hero"
+            sizes="100vw"
+            className="object-cover"
+          />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
-        <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs sm:text-sm uppercase tracking-[0.4em] text-rose-300 mb-6">LoveVerse Curated</p>
-          <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
-            Apology Gifts
-            <span className="block mt-2">That Speak From The Heart</span>
+        <div className="relative mx-auto max-w-6xl px-4 text-center sm:px-6 lg:px-8">
+          <p className="mb-6 text-xs uppercase tracking-[0.4em] text-rose-200 sm:text-sm">LoveVerse Editorial</p>
+          <h1 className="text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
+            Apology Gifts That Help You Say Sorry
           </h1>
-          <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-6xl mx-auto leading-relaxed">
-            When words are not enough, a thoughtful gift can open the door to healing. Curated keepsakes and experiences that show you care.
+          <p className="mx-auto mt-8 max-w-5xl text-base leading-relaxed text-rose-100 sm:text-lg md:text-xl">
+            When a simple “I’m sorry” is not enough, a thoughtful gift can help make the apology feel sincere, personal, and rooted in repair.
           </p>
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
-            <Link href="#comparison-guides" className="inline-flex items-center justify-center rounded-full bg-white px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition-all hover:bg-rose-50 hover:shadow-xl hover:-translate-y-0.5 w-full sm:w-auto">
-              Explore Apology Gifts <ArrowRight className="ml-2 h-5 w-5" />
+          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
+            <Link
+              href="#quick-answer"
+              className="inline-flex h-12 w-full items-center justify-center rounded-full bg-white px-8 text-base font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition-all hover:-translate-y-0.5 hover:bg-rose-50 sm:w-auto"
+            >
+              Explore gift ideas <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
-            <Link href="/gifts" className="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/10 backdrop-blur-sm px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-white transition-all hover:bg-white/20 hover:border-white/50 w-full sm:w-auto">
-              All Gift Guides
+            <Link
+              href="/gifts"
+              className="inline-flex h-12 w-full items-center justify-center rounded-full border border-white/30 bg-white/10 px-8 text-base font-semibold text-white backdrop-blur-sm transition-all hover:bg-white/20 sm:w-auto"
+            >
+              All gift guides
             </Link>
           </div>
         </div>
       </section>
 
-      {/* EEAT BAR — Editorial credibility */}
-      <section className="bg-stone-900 border-b border-stone-800">
-        <div className="max-w-6xl mx-auto px-5 md:px-8 py-4">
+      <section className="border-b border-stone-200 bg-stone-900">
+        <div className="mx-auto max-w-6xl px-5 py-4 md:px-8">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] text-stone-400">
             <span className="flex items-center gap-1.5">
-              <Shield size={13} className="text-rose-400" aria-hidden="true" />
-              <span>Fact Checked</span>
-            </span>
-            <span className="flex items-center gap-1.5">
               <Clock size={13} className="text-rose-400" aria-hidden="true" />
-              <span>14 min read</span>
-            </span>
-            <span className="flex items-center gap-1.5">
-              <Calendar size={13} className="text-rose-400" aria-hidden="true" />
               <span>Updated: {BUILD_DATE}</span>
             </span>
             <span className="flex items-center gap-1.5">
+              <Calendar size={13} className="text-rose-400" aria-hidden="true" />
+              <span>Original publish date: {PUBLISHED_DATE}</span>
+            </span>
+            <span className="flex items-center gap-1.5">
               <User size={13} className="text-rose-400" aria-hidden="true" />
-              <Link href="/authors/loveverse-editorial-team" className="text-rose-300 hover:text-rose-200 transition-colors">
+              <Link href="/authors/loveverse-editorial-team" className="text-rose-300 hover:text-rose-200">
                 LoveVerse Editorial Team
               </Link>
             </span>
             <span className="flex items-center gap-1.5">
               <CheckCircle size={13} className="text-emerald-400" aria-hidden="true" />
-              <span>editorially reviewed</span>
+              <span>Reviewed for sincerity and repair</span>
             </span>
           </div>
         </div>
       </section>
 
-      {/* QUICK FACTS ROW */}
-      <section id="quick-facts" className="py-10 px-4 sm:px-6 lg:px-8 bg-white border-b border-gray-100">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-            {[
-              { icon: <Gift className="h-5 w-5" aria-hidden="true" />, label: 'Personalized Gifts', desc: 'Custom keepsakes that show thought' },
-              { icon: <Star className="h-5 w-5" aria-hidden="true" />, label: 'Luxury Gifts', desc: 'Premium items for meaningful gestures' },
-              { icon: <Sparkles className="h-5 w-5" aria-hidden="true" />, label: 'Experience Gifts', desc: 'Shared moments that rebuild connection' },
-              { icon: <Clock className="h-5 w-5" aria-hidden="true" />, label: 'Same Day Ideas', desc: 'Last-minute gifts that still impress' },
-            ].map((item, i) => (
-              <div key={i} className="flex items-start gap-3 p-4 rounded-2xl bg-rose-50/50 border border-rose-100/50">
-                <div className="flex-shrink-0 h-10 w-10 rounded-full bg-rose-100 flex items-center justify-center text-rose-600">
-                  {item.icon}
+      <section id="quick-answer" className="border-b border-gray-100 bg-white px-4 py-10 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-8 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Quick answer</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">What makes a good apology gift?</h2>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+            {QUICK_FACTS.map(({ icon: Icon, label, copy }) => (
+              <div key={label} className="flex items-start gap-3 rounded-2xl border border-rose-100 bg-rose-50/60 p-4">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-rose-100 text-rose-600">
+                  <Icon className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <div>
-                  <p className="font-semibold text-gray-900 text-sm">{item.label}</p>
-                  <p className="text-xs text-gray-500 mt-0.5">{item.desc}</p>
+                  <p className="text-sm font-semibold text-gray-900">{label}</p>
+                  <p className="mt-1 text-xs leading-relaxed text-gray-600">{copy}</p>
                 </div>
               </div>
             ))}
@@ -308,340 +446,105 @@ export default function ApologyGiftsPage() {
         </div>
       </section>
 
-      {/* STICKY TABLE OF CONTENTS */}
-      <nav className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-200 shadow-sm" aria-label="Table of Contents">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 overflow-x-auto">
-          <div className="flex items-center gap-1 sm:gap-2 text-sm whitespace-nowrap">
-            <span className="text-xs uppercase tracking-wider text-gray-400 font-semibold mr-2 hidden sm:inline">Jump to:</span>
-            {TOC_SECTIONS.map((s) => (
+      <nav className="sticky top-0 z-40 border-b border-gray-200 bg-white/95 shadow-sm backdrop-blur-md" aria-label="Table of contents">
+        <div className="mx-auto max-w-6xl overflow-x-auto px-4 py-3 sm:px-6 lg:px-8">
+          <div className="flex items-center gap-1 whitespace-nowrap text-sm sm:gap-2">
+            <span className="mr-2 hidden text-xs font-semibold uppercase tracking-wider text-gray-400 sm:inline">Jump to:</span>
+            {TOC_SECTIONS.map((section) => (
               <Link
-                key={s.id}
-                href={`#${s.id}`}
-                className="px-3 py-1.5 rounded-full bg-gray-50 hover:bg-rose-100 hover:text-rose-700 text-gray-600 font-medium transition-colors text-xs sm:text-sm flex-shrink-0"
+                key={section.id}
+                href={`#${section.id}`}
+                className="flex-shrink-0 rounded-full bg-gray-50 px-3 py-1.5 text-xs font-medium text-gray-600 transition-colors hover:bg-rose-100 hover:text-rose-700 sm:text-sm"
               >
-                {s.label}
+                {section.label}
               </Link>
             ))}
           </div>
         </div>
       </nav>
 
-      {/* HOW TO CHOOSE — Expert editorial guide */}
-      <section id="how-to-choose" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Expert Guide</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">How To Choose The Right Apology Gift</h2>
-            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">An apology gift is not about buying forgiveness — it is about showing that you understand the hurt and are committed to making things right.</p>
+      <section id="how-to-choose" className="bg-[#fffdf9] px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">How to choose</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">How to choose an apology gift</h2>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 md:gap-12">
-            {/* How to Choose */}
+          <div className="grid gap-8 md:grid-cols-2">
             <div className="space-y-6">
               <div className="flex gap-4">
-                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-rose-100 flex items-center justify-center">
-                  <span className="text-rose-700 font-bold text-sm">1</span>
-                </div>
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm font-bold text-rose-700">1</div>
                 <div>
-                  <h3 className="font-bold text-gray-900 mb-1">Start with sincerity, not the gift</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    Before presenting any gift, have an honest conversation. Acknowledge what happened, take responsibility, and express genuine regret. The gift should come after the apology, not instead of it. When your words are sincere, the gift becomes a symbol of your commitment rather than a distraction. <Link href="/relationship-advisor" className="text-rose-600 hover:underline font-medium">Need help starting the conversation?</Link>
+                  <h3 className="mb-2 text-lg font-bold text-gray-900">Start with the apology itself</h3>
+                  <p className="text-sm leading-relaxed text-gray-600">
+                    A gift should clarify your regret, not distract from it. Say what happened, own your part, and acknowledge the impact before presenting anything material.
                   </p>
                 </div>
               </div>
               <div className="flex gap-4">
-                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-rose-100 flex items-center justify-center">
-                  <span className="text-rose-700 font-bold text-sm">2</span>
-                </div>
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm font-bold text-rose-700">2</div>
                 <div>
-                  <h3 className="font-bold text-gray-900 mb-1">Choose something deeply personal</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    The most powerful apology gifts are connected to your relationship's unique history. A book they have been wanting to read, a playlist of songs from your early days, a simple item from a place that holds meaning — these show that you know them on a deeper level and value what you share. <Link href="/gifts/personalized-romantic-gifts" className="text-rose-600 hover:underline font-medium">Explore personalized gifts</Link> that make this easy.
+                  <h3 className="mb-2 text-lg font-bold text-gray-900">Make it specific and personal</h3>
+                  <p className="text-sm leading-relaxed text-gray-600">
+                    The right apology gift feels connected to the relationship, not like a random store purchase. A personalized keepsake, favorite book, or planned date is often more meaningful than something generic.
                   </p>
                 </div>
               </div>
               <div className="flex gap-4">
-                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-rose-100 flex items-center justify-center">
-                  <span className="text-rose-700 font-bold text-sm">3</span>
-                </div>
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm font-bold text-rose-700">3</div>
                 <div>
-                  <h3 className="font-bold text-gray-900 mb-1">Include a heartfelt letter</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    A handwritten letter is often more powerful than the gift itself. Write honestly about what happened, why you are sorry, and what you plan to do differently. When paired with a meaningful keepsake, the letter becomes the emotional centerpiece of your apology. <Link href="/love-letter-generator" className="text-rose-600 hover:underline font-medium">Use our love letter generator</Link> for inspiration.
-                  </p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-rose-100 flex items-center justify-center">
-                  <span className="text-rose-700 font-bold text-sm">4</span>
-                </div>
-                <div>
-                  <h3 className="font-bold text-gray-900 mb-1">Pair with a promise for the future</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    The most meaningful apology gifts include a commitment to change. Whether it is a couple experience that rebuilds connection, a journal for better communication, or a plan you will follow through on — the gift becomes the first step in a new direction together. <Link href="/gifts/experience-gifts-for-couples" className="text-rose-600 hover:underline font-medium">Experience gifts for couples</Link> are a great place to start.
-                  </p>
-                </div>
-              </div>
-              <div className="flex gap-4">
-                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-rose-100 flex items-center justify-center">
-                  <span className="text-rose-700 font-bold text-sm">5</span>
-                </div>
-                <div>
-                  <h3 className="font-bold text-gray-900 mb-1">Consider their love language</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    Words of affirmation? A heartfelt letter. Quality time? A planned experience. Physical touch? A spa retreat. Gifts of service? A thoughtful gesture. Align the gift with how they feel most loved to maximize emotional impact. <Link href="/love-tools/love-language-quiz" className="text-rose-600 hover:underline font-medium">Take the love language quiz</Link> to discover their style.
+                  <h3 className="mb-2 text-lg font-bold text-gray-900">Pair it with a clear note</h3>
+                  <p className="text-sm leading-relaxed text-gray-600">
+                    A note should be honest and specific. Name the issue, take responsibility, acknowledge the hurt, and say what you plan to do differently next time.
                   </p>
                 </div>
               </div>
             </div>
 
-            {/* Common Mistakes */}
-            <div>
-              <p className="uppercase tracking-[0.4em] text-xs md:text-sm text-rose-600 font-semibold mb-5">
-                Avoid These
+            <div className="rounded-[28px] border border-rose-100 bg-white p-6 shadow-sm">
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-rose-600">Important reminder</p>
+              <h3 className="mt-4 text-2xl font-bold text-gray-900">An apology gift is not forgiveness</h3>
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">
+                The strongest apology gift is one that supports repair without pretending the hurt never happened. It should make the conversation easier, not hide the work that still needs to happen.
               </p>
-              <h2 className="text-2xl md:text-4xl font-bold tracking-tight text-gray-900 leading-[1.05] mb-6">
-                Common Apology Gift Mistakes
-              </h2>
-              <div className="space-y-4">
-                <div className="rounded-[20px] border border-red-100 bg-red-50/50 p-6">
-                  <h3 className="font-bold text-gray-900 mb-2">❌ Giving the Gift Without an Apology</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    A gift without sincere words can feel like an attempt to buy forgiveness. Always lead with an honest conversation. The gift is a symbol, not a substitute.
-                  </p>
-                </div>
-                <div className="rounded-[20px] border border-red-100 bg-red-50/50 p-6">
-                  <h3 className="font-bold text-gray-900 mb-2">❌ Choosing Something Generic</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    A generic gift says "I had to get something." A personalized gift says "I thought about you." Avoid flowers and chocolates unless they are specifically meaningful to your relationship.
-                  </p>
-                </div>
-                <div className="rounded-[20px] border border-red-100 bg-red-50/50 p-6">
-                  <h3 className="font-bold text-gray-900 mb-2">❌ Overthinking the Budget</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    Neither overspending nor underspending shows love better. What matters is the thought — a well-chosen gift at any price point beats an expensive mismatch. Focus on meaning, not price tags.
-                  </p>
-                </div>
-                <div className="rounded-[20px] border border-red-100 bg-red-50/50 p-6">
-                  <h3 className="font-bold text-gray-900 mb-2">❌ Expecting Immediate Forgiveness</h3>
-                  <p className="text-gray-600 text-sm leading-relaxed">
-                    A gift opens the door, but trust takes time to rebuild. Be patient, consistent, and follow through on your promises. True healing is a process, not a single moment.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Editorial process note */}
-          <div className="mt-16 rounded-[28px] border border-stone-200 bg-stone-50 p-8 md:p-10">
-            <div className="flex items-start gap-4">
-              <Shield size={28} className="text-rose-600 flex-shrink-0 mt-1" aria-hidden="true" />
-              <div>
-                <h3 className="text-lg font-bold text-gray-900 mb-3">Our Editorial Process</h3>
-                <p className="text-gray-600 text-sm leading-relaxed max-w-3xl">
-                  <strong>Our editorial process:</strong> Every apology gift guide on LoveVerse is researched, written and fact-checked by our editorial team. We consult relationship experts, gift stylists and real couples to ensure our advice is accurate, actionable and up to date. Our content is reviewed regularly and updated as trends, prices and best practices evolve. We do not accept payment for positive coverage — every recommendation is based on genuine research and expertise.
-                </p>
-                <div className="mt-4 flex items-center gap-2 text-[12px] text-gray-400">
-                  <Shield size={12} aria-hidden="true" />
-                  <span>Last reviewed by <Link href="/authors/loveverse-editorial-team" className="text-rose-600 hover:underline">LoveVerse Editorial Team</Link> — {BUILD_DATE}</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <SectionDivider />
-
-      {/* COMPARISON GUIDES — Editorial tables */}
-      <section id="comparison-guides" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Quick Picks</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Compare & Choose the Perfect Apology Gift</h2>
-            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Not sure where to start? Use our comparison tables to find the ideal apology gift based on budget, relationship, or situation.</p>
-          </div>
-
-          {/* Compare by Budget */}
-          <div className="mb-16">
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">Compare by Budget</h3>
-            <div className="overflow-x-auto rounded-[20px] border border-gray-200 bg-white shadow-sm">
-              <table className="w-full text-left">
-                <thead className="bg-gray-50 border-b border-gray-200">
-                  <tr>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Budget</th>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Best Gift Ideas</th>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Best For</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-gray-100">
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Under $30</td>
-                    <td className="px-6 py-5 text-gray-700">Handwritten letter, personalized card, small engraved keychain, favorite book</td>
-                    <td className="px-6 py-5 text-gray-700">Sincere gestures, early relationship apologies</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">$30 – $100</td>
-                    <td className="px-6 py-5 text-gray-700">Custom photo frame, love coupon book, personalized mug, memory scrapbook</td>
-                    <td className="px-6 py-5 text-gray-700">Meaningful keepsakes, showing thoughtfulness</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">$100 – $300</td>
-                    <td className="px-6 py-5 text-gray-700">Custom star map, personalized jewelry, spa experience, weekend getaway</td>
-                    <td className="px-6 py-5 text-gray-700">Serious apologies, rebuilding trust</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">$300+</td>
-                    <td className="px-6 py-5 text-gray-700">Designer jewelry, luxury watch, romantic travel, custom art piece</td>
-                    <td className="px-6 py-5 text-gray-700">Major relationship repair, significant milestones</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          {/* Compare by Relationship */}
-          <div className="mb-16">
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">Compare by Relationship</h3>
-            <div className="overflow-x-auto rounded-[20px] border border-gray-200 bg-white shadow-sm">
-              <table className="w-full text-left">
-                <thead className="bg-gray-50 border-b border-gray-200">
-                  <tr>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Relationship</th>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Recommended Gifts</th>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Why It Works</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-gray-100">
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Girlfriend</td>
-                    <td className="px-6 py-5 text-gray-700">Personalized jewelry, handwritten letter, custom photo album, spa day</td>
-                    <td className="px-6 py-5 text-gray-700">Sentimental, romantic, shows emotional investment</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Boyfriend</td>
-                    <td className="px-6 py-5 text-gray-700">Premium accessories, experience gift, custom keepsake, grooming set</td>
-                    <td className="px-6 py-5 text-gray-700">Practical yet meaningful, shows effort and understanding</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Wife</td>
-                    <td className="px-6 py-5 text-gray-700">Luxury jewelry, romantic dinner, couples retreat, memory book</td>
-                    <td className="px-6 py-5 text-gray-700">Deeply personal, honors the commitment</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Husband</td>
-                    <td className="px-6 py-5 text-gray-700">Weekend getaway, premium watch, adventure experience, custom gift</td>
-                    <td className="px-6 py-5 text-gray-700">Creates shared memories, shows genuine effort</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          {/* Compare by Situation */}
-          <div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">Compare by Situation</h3>
-            <div className="overflow-x-auto rounded-[20px] border border-gray-200 bg-white shadow-sm">
-              <table className="w-full text-left">
-                <thead className="bg-gray-50 border-b border-gray-200">
-                  <tr>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Situation</th>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Best Approach</th>
-                    <th className="px-6 py-4 text-sm font-bold text-gray-900 uppercase tracking-wider">Top Gift Picks</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-gray-100">
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Minor Disagreement</td>
-                    <td className="px-6 py-5 text-gray-700">Lighthearted, thoughtful gesture</td>
-                    <td className="px-6 py-5 text-gray-700">Favorite treat, handwritten note, small personalized item</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Forgotten Occasion</td>
-                    <td className="px-6 py-5 text-gray-700">Make-up gift with extra effort</td>
-                    <td className="px-6 py-5 text-gray-700">Surprise date, belated gift + apology, experience together</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Trust Broken</td>
-                    <td className="px-6 py-5 text-gray-700">Deep sincerity, commitment to change</td>
-                    <td className="px-6 py-5 text-gray-700">Heartfelt letter + meaningful keepsake, couples counseling gift</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Long Distance</td>
-                    <td className="px-6 py-5 text-gray-700">Surprise delivery, virtual connection</td>
-                    <td className="px-6 py-5 text-gray-700">Care package, custom star map, subscription box, planned visit</td>
-                  </tr>
-                  <tr className="hover:bg-rose-50/50 transition-colors">
-                    <td className="px-6 py-5 font-semibold text-gray-900">Recurring Issue</td>
-                    <td className="px-6 py-5 text-gray-700">Gift + actionable commitment</td>
-                    <td className="px-6 py-5 text-gray-700">Relationship book, communication journal, therapy gift certificate</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <SectionDivider />
-
-      {/* APOLOGY GIFTS FOR GIRLFRIEND — Emotional connection focus */}
-      <section id="gifts-for-girlfriend" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
-            <div>
-              <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 mb-3">Recipient Guide</p>
-              <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Apology Gifts For Girlfriend</h2>
-              <p className="text-gray-600 mt-4 leading-relaxed">
-                When you have hurt your girlfriend, the right apology gift can speak volumes about your sincerity and commitment to making things right. The key is choosing something that reflects her personality, your shared history, and the depth of your regret.
-              </p>
-            </div>
-          </div>
-
-          <div className="mt-10 grid md:grid-cols-2 gap-8">
-            <div className="space-y-6">
-              <h3 className="text-xl font-bold text-gray-900">Building Emotional Connection</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Start by thinking about what she values most. Is she sentimental? A custom photo album or engraved jewelry will resonate deeply. Does she appreciate experiences? Plan a romantic surprise date or spa day. The most effective apology gifts for girlfriends combine emotional sincerity with a tangible token that proves you have been paying attention to what matters to her.
-              </p>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Avoid generic gifts like standard flower bouquets or boxed chocolates unless they hold specific meaning in your relationship. Instead, opt for something that shows you remember the little things — her favorite flower, a book she mentioned wanting, or a playlist of songs that tell your story.
-              </p>
-              <h3 className="text-xl font-bold text-gray-900 mt-8">Mistakes to Avoid</h3>
-              <ul className="space-y-2 text-gray-600 text-sm">
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Giving an expensive gift without a sincere apology first</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Choosing something for yourself rather than for her</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Repeating a gift you have given before without personalization</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Expecting the gift to immediately fix everything</li>
+              <ul className="mt-6 space-y-3 text-sm text-gray-600">
+                <li className="flex items-start gap-2"><span className="mt-1 text-rose-500">•</span> Acknowledge the impact</li>
+                <li className="flex items-start gap-2"><span className="mt-1 text-rose-500">•</span> Be specific about what changed</li>
+                <li className="flex items-start gap-2"><span className="mt-1 text-rose-500">•</span> Respect their timing</li>
               </ul>
             </div>
-            <div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Top 5 Apology Gifts for Girlfriend</h3>
-              <div className="space-y-4">
-                {[
-                  { name: 'Personalized Name Necklace', budget: '$50–$150', best: 'Sentimental girlfriends who love jewelry' },
-                  { name: 'Custom Photo Memory Book', budget: '$30–$80', best: 'Couples with many shared memories' },
-                  { name: 'Spa Day Experience', budget: '$100–$300', best: 'Stressful situations, need for relaxation' },
-                  { name: 'Handwritten Love Letter Set', budget: 'Under $20', best: 'Sincere apologies, any budget' },
-                  { name: 'Weekend Getaway', budget: '$200–$500+', best: 'Major apologies, rebuilding connection' },
-                ].map((gift, i) => (
-                  <div key={i} className="rounded-2xl bg-rose-50/50 border border-rose-100 p-4">
-                    <div className="flex items-start justify-between">
-                      <div>
-                        <p className="font-semibold text-gray-900">{gift.name}</p>
-                        <p className="text-xs text-gray-500 mt-1">Budget: {gift.budget}</p>
-                        <p className="text-xs text-gray-500">Best for: {gift.best}</p>
-                      </div>
-                      <span className="flex-shrink-0 h-7 w-7 rounded-full bg-rose-200 flex items-center justify-center text-rose-700 font-bold text-xs">{i + 1}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <div className="mt-6">
-                <Link href="/gifts/gifts-for-girlfriend" className="inline-flex items-center gap-2 text-rose-700 font-semibold hover:text-rose-900 transition group text-sm">
-                  Browse all gifts for girlfriend <span className="group-hover:translate-x-1 transition-transform">→</span>
-                </Link>
-              </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="what-makes-it-meaningful" className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Meaningful repair</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">What makes an apology gift meaningful?</h2>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-3">
+            <div className="rounded-[26px] border border-stone-200 bg-stone-50 p-6">
+              <BookOpen className="mb-4 h-7 w-7 text-rose-600" aria-hidden="true" />
+              <h3 className="mb-3 text-xl font-bold text-gray-900">It acknowledges the hurt</h3>
+              <p className="text-sm leading-relaxed text-gray-600">
+                A meaningful apology gift does not act like the issue was small. It honors the fact that someone felt hurt and shows you understand the impact.
+              </p>
+            </div>
+            <div className="rounded-[26px] border border-stone-200 bg-stone-50 p-6">
+              <Sparkles className="mb-4 h-7 w-7 text-rose-600" aria-hidden="true" />
+              <h3 className="mb-3 text-xl font-bold text-gray-900">It matches the relationship</h3>
+              <p className="text-sm leading-relaxed text-gray-600">
+                Some people respond best to words, some to quality time, and some to a concrete object. The strongest gift reflects the emotional situation and the person receiving it.
+              </p>
+            </div>
+            <div className="rounded-[26px] border border-stone-200 bg-stone-50 p-6">
+              <Shield className="mb-4 h-7 w-7 text-rose-600" aria-hidden="true" />
+              <h3 className="mb-3 text-xl font-bold text-gray-900">It supports change</h3>
+              <p className="text-sm leading-relaxed text-gray-600">
+                A good apology gift is paired with changed behavior. It is part of repair, not a substitute for it. For more practical relationship guidance, explore our <Link href="/love-tools/categories/relationship-health" className="font-semibold text-rose-700 underline decoration-rose-200 underline-offset-2 hover:text-rose-900">relationship health tools</Link>.
+              </p>
             </div>
           </div>
         </div>
@@ -649,62 +552,47 @@ export default function ApologyGiftsPage() {
 
       <SectionDivider />
 
-      {/* APOLOGY GIFTS FOR BOYFRIEND — Practical gifts focus */}
-      <section id="gifts-for-boyfriend" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
-            <div>
-              <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 mb-3">Recipient Guide</p>
-              <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Apology Gifts For Boyfriend</h2>
-              <p className="text-gray-600 mt-4 leading-relaxed">
-                Men often appreciate apology gifts that demonstrate effort, understanding, and sincerity rather than extravagance. The best apology gifts for boyfriends combine practicality with personal meaning — showing that you have listened to what he values and are committed to making things right.
-              </p>
-            </div>
+      <section id="apology-vs-romantic" className="bg-[#fffdf9] px-4 py-14 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-4xl">
+          <div className="mb-8 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Choose with intention</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl">Apology gifts vs. romantic gifts</h2>
           </div>
+          <div className="mx-auto max-w-3xl rounded-3xl border border-rose-100 bg-white p-6 shadow-sm sm:p-8">
+            <p className="text-sm leading-relaxed text-gray-600">
+              Romantic gifts are usually about celebrating affection, an occasion, or the relationship itself. An apology gift has a different purpose: acknowledging hurt, taking responsibility, and showing that you want to repair what happened. The best apology gift therefore is not necessarily the most expensive or romantic option. It is the one that makes sense for the situation and supports a sincere apology. After hurting someone, a personal letter, repaired item, thoughtful care package, or planned conversation may communicate more than a grand surprise. After an argument, choose something that respects the other person’s timing and leaves room for an honest discussion rather than pressuring them to move on. The same item can serve either purpose; the difference is the context, the words that accompany it, and whether your behavior changes afterward. For broader inspiration, browse our <Link href="/gifts/personalized-romantic-gifts" className="font-semibold text-rose-700 underline decoration-rose-200 underline-offset-2 hover:text-rose-900">personalized romantic gifts</Link>, but keep the gesture grounded in accountability when you are saying sorry.
+            </p>
+          </div>
+        </div>
+      </section>
 
-          <div className="mt-10 grid md:grid-cols-2 gap-8">
-            <div className="space-y-6">
-              <h3 className="text-xl font-bold text-gray-900">Choosing Practical Gifts That Matter</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Pay attention to his hobbies, interests, and the things he mentions in passing. A premium accessory he has been eyeing, tickets to an event he loves, or a planned experience that aligns with his passions all show that you care enough to notice the details. The most meaningful apology gifts for him are those that reflect genuine effort rather than monetary value.
-              </p>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                A sincere letter paired with a thoughtful gift is particularly effective. Men may not always express it, but receiving a written acknowledgment of your feelings and commitment can be deeply moving. Consider combining a practical gift with something sentimental for maximum impact.
-              </p>
-              <h3 className="text-xl font-bold text-gray-900 mt-8">Mistakes to Avoid</h3>
-              <ul className="space-y-2 text-gray-600 text-sm">
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Buying something generic that shows no thought about his interests</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Over-apologizing with an excessively expensive gift</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Ignoring his practical needs in favor of purely sentimental items</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Forgetting to pair the gift with a genuine conversation</li>
+      <SectionDivider />
+
+      <section id="after-a-fight" className="bg-[#fffdf9] px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-10 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">After a fight</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">Apology gifts after a fight</h2>
+          </div>
+          <div className="grid gap-8 md:grid-cols-2">
+            <div>
+              <h3 className="mb-4 text-xl font-bold text-gray-900">What to choose based on the situation</h3>
+              <ul className="space-y-4 text-sm leading-relaxed text-gray-600">
+                <li><span className="font-semibold text-gray-900">Small disagreement:</span> a thoughtful note, their favorite treat, or a quiet quality-time gesture can lower tension without forcing closure.</li>
+                <li><span className="font-semibold text-gray-900">Heated argument:</span> a calmer option like a planned meal or shared activity helps both of you reset without pretending the conflict did not happen.</li>
+                <li><span className="font-semibold text-gray-900">Broken promise:</span> replace something meaningful or offer a clear plan to follow through, which can matter more than a flashy gift.</li>
+                <li><span className="font-semibold text-gray-900">Hurtful words:</span> a note and a meaningful item can show that you understand the impact, but the apology must address the words directly.</li>
+                <li><span className="font-semibold text-gray-900">Recurring conflict:</span> a journal, a communication tool, or a planned activity paired with honest conversation may be more useful than a one-off object.</li>
               </ul>
             </div>
-            <div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Top 5 Apology Gifts for Boyfriend</h3>
-              <div className="space-y-4">
-                {[
-                  { name: 'Premium Watch or Accessory', budget: '$100–$300', best: 'Practical-minded partners who value quality' },
-                  { name: 'Concert or Event Tickets', budget: '$50–$200', best: 'Music lovers, sports fans, experience seekers' },
-                  { name: 'Custom Engraved Keepsake', budget: '$30–$100', best: 'Sentimental boyfriends who appreciate meaning' },
-                  { name: 'Grooming or Self-Care Set', budget: '$40–$120', best: 'Men who enjoy premium self-care products' },
-                  { name: 'Adventure Experience', budget: '$150–$400', best: 'Active partners, thrill-seekers' },
-                ].map((gift, i) => (
-                  <div key={i} className="rounded-2xl bg-rose-50/50 border border-rose-100 p-4">
-                    <div className="flex items-start justify-between">
-                      <div>
-                        <p className="font-semibold text-gray-900">{gift.name}</p>
-                        <p className="text-xs text-gray-500 mt-1">Budget: {gift.budget}</p>
-                        <p className="text-xs text-gray-500">Best for: {gift.best}</p>
-                      </div>
-                      <span className="flex-shrink-0 h-7 w-7 rounded-full bg-rose-200 flex items-center justify-center text-rose-700 font-bold text-xs">{i + 1}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <div className="mt-6">
-                <Link href="/gifts/gifts-for-boyfriend" className="inline-flex items-center gap-2 text-rose-700 font-semibold hover:text-rose-900 transition group text-sm">
-                  Browse all gifts for boyfriend <span className="group-hover:translate-x-1 transition-transform">→</span>
-                </Link>
+            <div className="rounded-[28px] border border-gray-200 bg-white p-6 shadow-sm">
+              <h3 className="text-xl font-bold text-gray-900">The key principle</h3>
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">
+                A gift after a fight should support accountability and changed behavior. It is not a shortcut around repair. It is one way to say, “I see the hurt, I am sorry, and I want to do better.” When you need a shorter message to open the conversation, browse these <Link href="/messages/apology-messages" className="font-semibold text-rose-700 underline decoration-rose-200 underline-offset-2 hover:text-rose-900">apology message ideas</Link>.
+              </p>
+              <div className="mt-6 space-y-3 rounded-2xl bg-rose-50 p-4 text-sm text-gray-700">
+                <p><span className="font-semibold text-gray-900">Good:</span> apology + specific action + thoughtful gift</p>
+                <p><span className="font-semibold text-gray-900">Not good:</span> gift as a substitute for accountability</p>
               </div>
             </div>
           </div>
@@ -713,213 +601,183 @@ export default function ApologyGiftsPage() {
 
       <SectionDivider />
 
-      {/* APOLOGY GIFTS FOR WIFE — Rebuilding trust focus */}
-      <section id="gifts-for-wife" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
+      <section id="gifts-for-girlfriend" className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Recipient guide</p>
+          <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">Apology gifts for girlfriend</h2>
+          <div className="mt-8 grid gap-8 md:grid-cols-2">
             <div>
-              <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 mb-3">Recipient Guide</p>
-              <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Apology Gifts For Wife</h2>
-              <p className="text-gray-600 mt-4 leading-relaxed">
-                Apologizing to your wife requires a gift that honors the depth of your commitment and the seriousness of your regret. The most effective apology gifts for wives combine emotional sincerity with a tangible expression of your dedication to the relationship. This is not the time for casual gestures — your gift should reflect the weight of your marriage.
+              <h3 className="mb-3 text-xl font-bold text-gray-900">Focus on acknowledgment, not just sentiment</h3>
+              <p className="text-sm leading-relaxed text-gray-600">
+                When you’re apologizing to your girlfriend, choose a gift that shows you understand what hurt her rather than reaching for a generic romantic gesture. The most meaningful options feel personal and connected to your relationship.
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">
+                A custom photo book, handwritten letter, favorite treat bundle, or a planned date can work beautifully when the apology is honest and specific. A <Link href="/love-letters/apology-love-letters" className="font-semibold text-rose-700 underline decoration-rose-200 underline-offset-2 hover:text-rose-900">personal apology letter</Link> can help when the right words are difficult to say aloud.
               </p>
             </div>
-          </div>
-
-          <div className="mt-10 grid md:grid-cols-2 gap-8">
-            <div className="space-y-6">
-              <h3 className="text-xl font-bold text-gray-900">Rebuilding Trust Through Thoughtful Gestures</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Focus on gifts that acknowledge your shared journey and the life you have built together. A piece of jewelry that symbolizes your commitment, a romantic getaway to a place that holds meaning, or a carefully planned evening that recreates a cherished memory can all communicate the depth of your remorse. The key is demonstrating that you value what you have built and are committed to protecting it.
-              </p>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Personalization is crucial. An engraved item with a significant date, a custom illustration of your family, or a memory book documenting your favorite moments together shows that you have invested time and thought into the apology. Pair this with a handwritten letter that honestly addresses the situation and outlines your commitment to change.
-              </p>
-              <h3 className="text-xl font-bold text-gray-900 mt-8">Mistakes to Avoid</h3>
-              <ul className="space-y-2 text-gray-600 text-sm">
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Treating the apology as a transaction rather than a genuine expression</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Choosing a gift that benefits you as much as her</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Relying on past successful gifts instead of finding something new</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Failing to follow through on promises made during the apology</li>
+            <div className="rounded-[28px] border border-rose-100 bg-rose-50/60 p-6">
+              <h3 className="text-xl font-bold text-gray-900">Good examples</h3>
+              <ul className="mt-4 space-y-3 text-sm text-gray-600">
+                <li>• Handwritten letter with a clear acknowledgment of the hurt</li>
+                <li>• Custom photo print or memory box</li>
+                <li>• Favorite-treat care package with a sincere note</li>
+                <li>• Planned evening built around what helps her feel seen</li>
               </ul>
             </div>
-            <div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Top 5 Apology Gifts for Wife</h3>
-              <div className="space-y-4">
-                {[
-                  { name: 'Personalized Jewelry', budget: '$100–$500+', best: 'Sentimental wives who cherish meaningful symbols' },
-                  { name: 'Couples Spa Retreat', budget: '$200–$600', best: 'Stress relief, quality time together' },
-                  { name: 'Custom Family Portrait', budget: '$50–$200', best: 'Wives who value family and memories' },
-                  { name: 'Romantic Weekend Getaway', budget: '$300–$1000+', best: 'Major apologies, reconnecting' },
-                  { name: 'Love Letter + Memory Book', budget: '$30–$80', best: 'Sincere apologies, any budget' },
-                ].map((gift, i) => (
-                  <div key={i} className="rounded-2xl bg-rose-50/50 border border-rose-100 p-4">
-                    <div className="flex items-start justify-between">
-                      <div>
-                        <p className="font-semibold text-gray-900">{gift.name}</p>
-                        <p className="text-xs text-gray-500 mt-1">Budget: {gift.budget}</p>
-                        <p className="text-xs text-gray-500">Best for: {gift.best}</p>
-                      </div>
-                      <span className="flex-shrink-0 h-7 w-7 rounded-full bg-rose-200 flex items-center justify-center text-rose-700 font-bold text-xs">{i + 1}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <div className="mt-6">
-                <Link href="/gifts/gifts-for-wife" className="inline-flex items-center gap-2 text-rose-700 font-semibold hover:text-rose-900 transition group text-sm">
-                  Browse all gifts for wife <span className="group-hover:translate-x-1 transition-transform">→</span>
-                </Link>
-              </div>
-            </div>
           </div>
         </div>
       </section>
 
       <SectionDivider />
 
-      {/* APOLOGY GIFTS FOR HUSBAND — Long-term commitment focus */}
-      <section id="gifts-for-husband" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
+      <section id="gifts-for-boyfriend" className="bg-[#faf7f2] px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Recipient guide</p>
+          <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">Apology gifts for boyfriend</h2>
+          <div className="mt-8 grid gap-8 md:grid-cols-2">
             <div>
-              <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 mb-3">Recipient Guide</p>
-              <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 leading-tight">Apology Gifts For Husband</h2>
-              <p className="text-gray-600 mt-4 leading-relaxed">
-                When apologizing to your husband, the most effective gifts emphasize understanding, effort, and meaningful action. Men often respond well to gifts that show you have been paying attention to his needs, interests, and the things that matter to him. Shared experiences and practical luxury items often resonate more than purely sentimental gestures.
+              <h3 className="mb-3 text-xl font-bold text-gray-900">Think in terms of respect and understanding</h3>
+              <p className="text-sm leading-relaxed text-gray-600">
+                When you’re apologizing to your boyfriend, choose an item or experience that reflects his interests rather than a dramatic or expensive gesture. Practical thoughtfulness often feels more genuine than a grand but generic move.
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">
+                A letter, a book he would actually read, or a planned experience tied to his hobbies can show that you are listening and trying to repair the dynamic, not just smooth over it.
               </p>
             </div>
-          </div>
-
-          <div className="mt-10 grid md:grid-cols-2 gap-8">
-            <div className="space-y-6">
-              <h3 className="text-xl font-bold text-gray-900">Honoring Long-Term Commitment</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                Consider his love language. If he values quality time, plan an experience you can share — a weekend fishing trip, a cooking class, or tickets to a game. If he appreciates acts of service, take something off his plate and combine it with a thoughtful gift. The most successful apology gifts for husbands demonstrate that you understand what makes him feel valued and respected.
-              </p>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                A handwritten letter is just as important for husbands as it is for wives. Taking the time to articulate your feelings, acknowledge the hurt, and express your commitment to change shows emotional maturity and genuine remorse. Pair this with a gift that aligns with his personality — whether that is a premium gadget, a luxury accessory, or an unforgettable experience.
-              </p>
-              <h3 className="text-xl font-bold text-gray-900 mt-8">Mistakes to Avoid</h3>
-              <ul className="space-y-2 text-gray-600 text-sm">
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Assuming he does not want a sentimental or emotional gift</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Choosing a gift that feels like an obligation rather than a choice</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Overlooking the importance of a sincere verbal apology</li>
-                <li className="flex items-start gap-2"><span className="text-rose-500 mt-0.5">•</span> Giving a gift that requires him to do work (e.g., DIY kits without context)</li>
+            <div className="rounded-[28px] border border-rose-100 bg-white p-6 shadow-sm">
+              <h3 className="text-xl font-bold text-gray-900">Good examples</h3>
+              <ul className="mt-4 space-y-3 text-sm text-gray-600">
+                <li>• A meaningful item based on his interests</li>
+                <li>• Tickets or a planned event he would enjoy</li>
+                <li>• Personal note that takes responsibility without defensiveness</li>
+                <li>• A low-pressure gift paired with a calm conversation</li>
               </ul>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      <section id="gifts-for-wife" className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Recipient guide</p>
+          <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">Apology gifts for wife</h2>
+          <div className="mt-8 grid gap-8 md:grid-cols-2">
             <div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Top 5 Apology Gifts for Husband</h3>
-              <div className="space-y-4">
-                {[
-                  { name: 'Premium Watch or Wallet', budget: '$100–$500', best: 'Husbands who appreciate quality craftsmanship' },
-                  { name: 'Weekend Adventure Trip', budget: '$200–$800', best: 'Active husbands, experience lovers' },
-                  { name: 'Personalized Cufflinks or Ring', budget: '$50–$200', best: 'Sentimental husbands who value meaning' },
-                  { name: 'Home Bar or BBQ Set', budget: '$80–$250', best: 'Husbands who enjoy hosting and cooking' },
-                  { name: 'Couples Massage + Dinner', budget: '$150–$400', best: 'Stress relief, quality connection time' },
-                ].map((gift, i) => (
-                  <div key={i} className="rounded-2xl bg-rose-50/50 border border-rose-100 p-4">
-                    <div className="flex items-start justify-between">
-                      <div>
-                        <p className="font-semibold text-gray-900">{gift.name}</p>
-                        <p className="text-xs text-gray-500 mt-1">Budget: {gift.budget}</p>
-                        <p className="text-xs text-gray-500">Best for: {gift.best}</p>
-                      </div>
-                      <span className="flex-shrink-0 h-7 w-7 rounded-full bg-rose-200 flex items-center justify-center text-rose-700 font-bold text-xs">{i + 1}</span>
+              <h3 className="mb-3 text-xl font-bold text-gray-900">The focus should be accountability and repair</h3>
+              <p className="text-sm leading-relaxed text-gray-600">
+                When you’re apologizing to your wife, choose a gift that honors the relationship and the seriousness of the repair. This is not the moment for a casual gesture or a quick distraction.
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">
+                A meaningful note, custom keepsake, or quiet reconnection plan can work well when paired with honest acknowledgment of the issue and a real effort to change.
+              </p>
+            </div>
+            <div className="rounded-[28px] border border-rose-100 bg-rose-50/60 p-6">
+              <h3 className="text-xl font-bold text-gray-900">Good examples</h3>
+              <ul className="mt-4 space-y-3 text-sm text-gray-600">
+                <li>• Personalized keepsake linked to a shared memory</li>
+                <li>• Reconnection plan or quality-time gesture</li>
+                <li>• Letter that names the hurt and your commitment to improve</li>
+                <li>• Thoughtful item that reflects what you are trying to protect</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      <section id="gifts-for-husband" className="bg-[#faf7f2] px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Recipient guide</p>
+          <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">Apology gifts for husband</h2>
+          <div className="mt-8 grid gap-8 md:grid-cols-2">
+            <div>
+              <h3 className="mb-3 text-xl font-bold text-gray-900">Show understanding, not just effort</h3>
+              <p className="text-sm leading-relaxed text-gray-600">
+                When you’re apologizing to your husband, choose a thoughtful gift that reflects what he values, whether that is time, quality, practicality, or a meaningful gesture tied to your shared life.
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">
+                Pair a practical or meaningful item with a sincere discussion. It should feel like a respectful attempt to repair the dynamic, not a dramatic reset meant to end the conversation.
+              </p>
+            </div>
+            <div className="rounded-[28px] border border-rose-100 bg-white p-6 shadow-sm">
+              <h3 className="text-xl font-bold text-gray-900">Good examples</h3>
+              <ul className="mt-4 space-y-3 text-sm text-gray-600">
+                <li>• An item aligned with his interests or habits</li>
+                <li>• A calm, planned quality-time experience</li>
+                <li>• A note that acknowledges and owns the hurt</li>
+                <li>• A follow-through gesture that supports real change</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      <section id="what-to-write" className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">What to write</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">What to write with an apology gift</h2>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="space-y-5">
+              {[1, 2, 3, 4, 5, 6].map((step) => (
+                <div key={step} className="flex gap-4 rounded-[22px] border border-gray-200 bg-stone-50 p-5">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm font-bold text-rose-700">{step}</div>
+                  <div>
+                    <h3 className="text-lg font-bold text-gray-900">
+                      {step === 1 && 'Say what you are sorry for'}
+                      {step === 2 && 'Take responsibility'}
+                      {step === 3 && 'Avoid excuses'}
+                      {step === 4 && 'Acknowledge the hurt'}
+                      {step === 5 && 'State what will change'}
+                      {step === 6 && 'Do not demand instant forgiveness'}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-gray-600">
+                      {step === 1 && 'Name the exact behavior or moment instead of speaking in broad terms.'}
+                      {step === 2 && 'Own your part without minimizing the impact or turning it into someone else’s fault.'}
+                      {step === 3 && 'A real apology is not a defense case. Do not explain away the issue.'}
+                      {step === 4 && 'Show that you understand how the words or actions affected the other person.'}
+                      {step === 5 && 'Give one clear example of how you will do better next time.'}
+                      {step === 6 && 'Let trust rebuild over time. A healthy apology leaves space for healing without pressure.'}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div className="rounded-[28px] border border-rose-100 bg-rose-50/60 p-6 shadow-sm">
+              <h3 className="text-2xl font-bold text-gray-900">Sample wording</h3>
+              <p className="mt-5 rounded-2xl bg-white p-5 text-sm leading-relaxed text-gray-700">“I am sorry for the way I handled this and for the hurt it caused you. I understand my actions were unfair, and I want to take responsibility for that. I am committed to listening better and changing how I respond moving forward.”</p>
+              <p className="mt-6 text-sm leading-relaxed text-gray-600">This is stronger than a dramatic gift because it keeps the apology grounded in accountability and change.</p>
+              <p className="mt-4 text-sm leading-relaxed text-gray-600">For a relationship across distance, pair the note with ideas from our <Link href="/gifts/long-distance-gifts" className="font-semibold text-rose-700 underline decoration-rose-200 underline-offset-2 hover:text-rose-900">long-distance gift guide</Link>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      <section id="best-ideas" className="bg-[#faf7f2] px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Curated list</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">20 best apology gift ideas</h2>
+          </div>
+          <div className="mx-auto max-w-4xl">
+            <ul className="grid gap-4 sm:grid-cols-2">
+              {bestIdeas.map((idea, index) => (
+                <li key={idea.title} className="rounded-2xl border border-gray-100 bg-white p-4 shadow-sm transition-all hover:border-rose-200 hover:shadow-md">
+                  <div className="flex items-start gap-3">
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-100 text-sm font-bold text-rose-700">{index + 1}</span>
+                    <div>
+                      <h3 className="font-semibold text-gray-900">{idea.title}</h3>
+                      <p className="mt-2 text-sm leading-relaxed text-gray-600">{idea.description}</p>
                     </div>
                   </div>
-                ))}
-              </div>
-              <div className="mt-6">
-                <Link href="/gifts/gifts-for-husband" className="inline-flex items-center gap-2 text-rose-700 font-semibold hover:text-rose-900 transition group text-sm">
-                  Browse all gifts for husband <span className="group-hover:translate-x-1 transition-transform">→</span>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <SectionDivider />
-
-      {/* WHY APOLOGY GIFTS MATTER — Philosophy section */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">The Philosophy</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Why Apology Gifts Matter</h2>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 md:gap-12">
-            <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-rose-50 flex items-center justify-center">
-                <MessageCircle className="w-7 h-7 text-rose-600" aria-hidden="true" />
-              </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Open the Door</h3>
-              <p className="text-gray-600 leading-relaxed">
-                A thoughtful gift creates a moment of pause and reflection, making it easier to have the honest conversation that true healing requires.
-              </p>
-            </div>
-
-            <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-rose-50 flex items-center justify-center">
-                <Heart className="w-7 h-7 text-rose-600" aria-hidden="true" />
-              </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Show You Care</h3>
-              <p className="text-gray-600 leading-relaxed">
-                A carefully chosen gift demonstrates that you have invested time and thought into expressing your regret — proving your commitment through action, not just words.
-              </p>
-            </div>
-
-            <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-rose-50 flex items-center justify-center">
-                <Infinity className="w-7 h-7 text-rose-600" aria-hidden="true" />
-              </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Rebuild Trust</h3>
-              <p className="text-gray-600 leading-relaxed">
-                The right apology gift paired with consistent follow-through becomes the first step in rebuilding the trust that makes relationships stronger than before.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <SectionDivider />
-
-      {/* 20 BEST APOLOGY GIFT IDEAS */}
-      <section id="best-ideas" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#faf7f2]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Curated List</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">20 Best Apology Gift Ideas</h2>
-            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Thoughtfully curated apology gifts that show genuine remorse and a commitment to making things right.</p>
-          </div>
-          <div className="max-w-4xl mx-auto">
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {[
-                'Handwritten apology letter',
-                'Personalized photo frame',
-                'Custom star map',
-                'Memory scrapbook',
-                'Love coupon book',
-                'Romantic dinner date',
-                'Spa experience',
-                'Weekend getaway',
-                'Luxury flowers',
-                'Custom jewelry',
-                'Message in a bottle',
-                'Relationship journal',
-                'Couple experience box',
-                'Matching bracelets',
-                'Customized music plaque',
-                'Love jar with notes',
-                'Favorite book collection',
-                'Chocolate gift box',
-                'Memory video montage',
-                'Surprise date night',
-              ].map((item, i) => (
-                <li key={i} className="flex items-center gap-3 rounded-2xl bg-white border border-gray-100 p-4 shadow-sm hover:shadow-md hover:border-rose-200 transition-all duration-300">
-                  <span className="flex-shrink-0 h-8 w-8 rounded-full bg-rose-100 flex items-center justify-center text-rose-600 font-bold text-sm">{i + 1}</span>
-                  <span className="text-gray-800 font-medium">{item}</span>
                 </li>
               ))}
             </ul>
@@ -929,88 +787,64 @@ export default function ApologyGiftsPage() {
 
       <SectionDivider />
 
-      {/* INTERNAL LINK GRID */}
-      <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">More Gift Guides</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Explore LoveVerse Gift Collections</h2>
+      <section className="bg-white px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-10 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Use caution</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">When an apology gift is not the right move</h2>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-            {[
-              { title: 'Gifts For Girlfriend', href: '/gifts/gifts-for-girlfriend' },
-              { title: 'Gifts For Boyfriend', href: '/gifts/gifts-for-boyfriend' },
-              { title: 'Gifts For Wife', href: '/gifts/gifts-for-wife' },
-              { title: 'Gifts For Husband', href: '/gifts/gifts-for-husband' },
-              { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts' },
-              { title: 'Luxury Gifts', href: '/gifts/luxury-romantic-gifts' },
-              { title: 'Long Distance Gifts', href: '/gifts/long-distance-gifts' },
-              { title: 'Proposal Gifts', href: '/gifts/proposal-gifts' },
-              { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts' },
-              { title: 'Birthday Gifts', href: '/gifts/birthday-gifts' },
-              { title: 'Christmas Gifts', href: '/gifts/christmas-gifts' },
-              { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples' },
-              { title: 'Under ₹500', href: '/gifts/under-500' },
-              { title: 'Under ₹1000', href: '/gifts/under-1000' },
-              { title: 'Under ₹2000', href: '/gifts/under-2000' },
-            ].map((item, i) => (
-              <Link key={i} href={item.href} className="group rounded-2xl bg-white border border-gray-100 p-4 shadow-sm hover:shadow-lg hover:border-rose-200 transition-all duration-300 hover:-translate-y-0.5">
-                <div className="flex items-center gap-3">
-                  <div className="flex-shrink-0 h-8 w-8 rounded-lg bg-rose-100 flex items-center justify-center">
-                    <Heart className="h-4 w-4 text-rose-600" aria-hidden="true" />
-                  </div>
-                  <span className="text-sm font-semibold text-gray-900 group-hover:text-rose-600 transition-colors leading-tight">{item.title}</span>
-                </div>
-              </Link>
-            ))}
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="rounded-[24px] border border-red-100 bg-red-50/50 p-6 text-sm leading-relaxed text-gray-700">
+              <p>• The other person asked for space and needs time before any gesture.</p>
+              <p className="mt-3">• The gift is being used to avoid accountability or end the conversation.</p>
+              <p className="mt-3">• The issue involved serious harm and the focus should be on repair, boundaries, and safety.</p>
+            </div>
+            <div className="rounded-[24px] border border-red-100 bg-red-50/50 p-6 text-sm leading-relaxed text-gray-700">
+              <p>• The other person may feel pressured to forgive because of the gift.</p>
+              <p className="mt-3">• The gesture is being used instead of changed behavior or follow-through.</p>
+              <p className="mt-3">• You are trying to compensate for a repeated pattern instead of addressing the root issue.</p>
+            </div>
           </div>
         </div>
       </section>
 
       <SectionDivider />
 
-      {/* FAQ */}
-      <section id="faq" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Frequently Asked Questions</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Apology Gift FAQs</h2>
+      <section id="faq" className="bg-[#fffdf9] px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <p className="text-xs uppercase tracking-[0.35em] text-rose-600 sm:text-sm">Frequently asked questions</p>
+            <h2 className="mt-3 text-2xl font-bold text-gray-900 sm:text-4xl md:text-5xl">Apology gift FAQs</h2>
           </div>
           <div className="mx-auto max-w-6xl space-y-4">
-            {FAQS.map((faq, i) => (
-              <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
-                <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
-                  <span className="text-base sm:text-lg font-semibold text-gray-900 pr-4">{faq.question}</span>
-                  <span className="flex-shrink-0 h-6 w-6 rounded-full bg-rose-100 flex items-center justify-center group-open:bg-rose-200 transition-colors">
-                    <svg className="h-3 w-3 text-rose-600 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
+            {FAQS.map((faq, index) => (
+              <details key={faq.question} className="group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
+                <summary className="flex cursor-pointer list-none items-center justify-between p-5 sm:p-6">
+                  <span className="pr-4 text-base font-semibold text-gray-900 sm:text-lg">{index + 1}. {faq.question}</span>
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-rose-100 text-rose-600 transition-transform group-open:rotate-180">
+                    <svg className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
                   </span>
                 </summary>
-                <div className="px-5 sm:px-6 pb-5 sm:pb-6">
-                  <p className="text-gray-600 leading-relaxed">{faq.answer}</p>
-                </div>
+                <div className="px-5 pb-5 text-sm leading-relaxed text-gray-600 sm:px-6 sm:pb-6">{faq.answer}</div>
               </details>
             ))}
           </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] text-white">
-        <div className="max-w-6xl mx-auto text-center">
-          <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-300 mb-6">LoveVerse Editorial</p>
-          <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">The best apology is sincere words followed by meaningful action.</h2>
-          <p className="mt-8 text-base sm:text-lg max-w-6xl mx-auto text-rose-100">
-            Let LoveVerse help you find a gift that opens the door to healing.<br />Because every relationship deserves a chance to grow stronger.
-          </p>
+      <section className="bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] px-4 py-20 text-white sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl text-center">
+          <p className="text-xs uppercase tracking-[0.35em] text-rose-200 sm:text-sm">LoveVerse Editorial</p>
+          <h2 className="mt-6 text-2xl font-bold leading-tight sm:text-4xl md:text-5xl">The best apology is sincere words followed by meaningful action.</h2>
+          <p className="mx-auto mt-8 max-w-5xl text-base text-rose-100 sm:text-lg">A thoughtful gift can help open the conversation, but real repair requires honesty, accountability, and changed behavior.</p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">
-            <Link href="/gifts/personalized-romantic-gifts" className="inline-flex items-center justify-center rounded-full bg-white px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition hover:bg-rose-100 hover:shadow-xl">Personalized Gifts <ArrowRight className="ml-2 h-5 w-5" /></Link>
-            <Link href="/gifts" className="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/10 backdrop-blur-sm px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-white transition hover:bg-white/20">All Gift Guides</Link>
+            <Link href="#best-ideas" className="inline-flex h-12 items-center justify-center rounded-full bg-white px-8 text-base font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition hover:bg-rose-50">See best ideas <ArrowRight className="ml-2 h-5 w-5" /></Link>
+            <Link href="/gifts" className="inline-flex h-12 items-center justify-center rounded-full border border-white/30 bg-white/10 px-8 text-base font-semibold text-white transition hover:bg-white/20">All gift guides</Link>
           </div>
         </div>
       </section>
 
-      {/* BREADCRUMB + SCHEMAS */}
-      <nav aria-label="Breadcrumb" className="hidden md:block max-w-6xl mx-auto px-5 py-4 text-sm text-gray-600">
+      <nav aria-label="Breadcrumb" className="mx-auto hidden max-w-6xl px-5 py-4 text-sm text-gray-600 md:block">
         <Link href="/" className="hover:text-rose-700">Home</Link>
         <span className="mx-2">/</span>
         <Link href="/gifts" className="hover:text-rose-700">Gifts</Link>
@@ -1018,13 +852,12 @@ export default function ApologyGiftsPage() {
         <span className="text-gray-900">Apology Gifts</span>
       </nav>
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(getStructuredData()) }}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getStructuredData()) }} />
+
+      <GiftFinderBanner
+        heading="Still not sure?"
+        description="Answer a few quick questions and we will suggest an apology gift based on the situation, relationship, and budget."
       />
-    
-      {/* ═══ GIFT FINDER ═══ */}
-      <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with a thoughtful apology gift based on the situation, your relationship stage, and budget." />
     </main>
   );
 }

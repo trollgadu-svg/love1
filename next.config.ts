@@ -259,6 +259,7 @@ const nextConfig: NextConfig = {
       // Quote/Gift redirects
       { source: '/quotes/wedding-quotes/1', destination: '/quotes/marriage-quotes', statusCode: 301 },
       { source: '/gifts/romantic-gifts', destination: '/gifts', permanent: true },
+      { source: '/gifts/experience-gifts-for-couples', destination: '/gifts/experience-gifts', permanent: true },
       
       // Other page redirects
       { source: '/wedding-planning', destination: '/gifts/wedding-gifts', permanent: true },

@@ -1,34 +1,46 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
-import { ArrowRight, Gift, Heart, Sparkles } from 'lucide-react';
-import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
+import { ArrowRight, Gift } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title:"unique Christmas Gifts (2026) - HandPicked",
-  description: 'Discover romantic Christmas gifts for couples, girlfriend, boyfriend, wife, and husband. From cozy experiences to luxury holiday keepsakes curated by LoveVerse.',
+  title: 'Best Christmas Gifts (2026): Unique & Thoughtful Gift Ideas | LoveVerse',
+  description: 'Discover the best Christmas gifts for 2026, from unique and thoughtful presents to affordable holiday gift ideas for couples, partners, family and friends. Find Christmas gifts for every budget.',
   keywords: [
-    "christmas gifts",
-    "christmas gifts for girlfriend",
-    "christmas gifts for boyfriend",
-    "christmas gifts for wife",
-    "christmas gifts for husband",
-    "romantic christmas gifts",
-    "luxury christmas gifts",
-    "personalized christmas gifts",
-    "christmas gifts for couples",
-    "holiday gifts for couples",
-    "meaningful christmas gifts",
-    "christmas gift ideas",
-    "unique christmas gifts",
-    "christmas presents",
-    "christmas gifts under 500",
-    "christmas gifts under 1000",
-    "christmas gifts under 2000",
+    'christmas gifts',
+    'best christmas gifts',
+    'christmas gift ideas',
+    'best christmas gift ideas',
+    'unique christmas gifts',
+    'thoughtful christmas gifts',
+    'meaningful christmas gifts',
+    'christmas presents',
+    'christmas gifts 2026',
+    'christmas gift ideas 2026',
+    'holiday gifts',
+    'holiday gift ideas',
+    'christmas gifts for couples',
+    'christmas gifts for her',
+    'christmas gifts for him',
+    'christmas gifts for girlfriend',
+    'christmas gifts for boyfriend',
+    'christmas gifts for wife',
+    'christmas gifts for husband',
+    'romantic christmas gifts',
+    'affordable christmas gifts',
+    'budget christmas gifts',
+    'christmas gifts under 500',
+    'christmas gifts under 1000',
+    'christmas gifts under 2000',
+    'christmas gifts under 5000',
+    'christmas gifts under 10000',
+    'last minute christmas gifts',
+    'christmas gifts for someone special',
+    'christmas gifts for loved ones',
   ],
   openGraph: {
-    title: 'Romantic Christmas Gifts That Warm The Heart | LoveVerse',
-    description: 'Curated romantic Christmas gifts for couples — from cozy experiences and personalized keepsakes to luxury holiday surprises that celebrate your love.',
+    title: 'Best Christmas Gifts (2026): Unique & Thoughtful Gift Ideas | LoveVerse',
+    description: 'Unique and thoughtful Christmas gift ideas for couples, partners, family and friends across every budget.',
     url: 'https://www.myloveverse.com/gifts/christmas-gifts',
     siteName: 'LoveVerse',
     images: [{ url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg', width: 1200, height: 630, alt: 'Best Christmas Gifts 2026 - LoveVerse' }],
@@ -37,8 +49,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Best Christmas Gifts | Romantic Holiday Ideas | LoveVerse",
-    description: 'Romantic Christmas gifts for couples — holiday keepsakes, experiences, and surprises curated by LoveVerse.',
+    title: 'Best Christmas Gifts (2026) | LoveVerse',
+    description: 'Thoughtful Christmas gift ideas for everyone on your list, from affordable presents to memorable holiday surprises.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780932093/lon-christensen-GVGBs3oN6pg-unsplash_tajr7i.jpg'],
   },
   alternates: { canonical: 'https://www.myloveverse.com/gifts/christmas-gifts' },
@@ -55,6 +67,34 @@ const images = {
   candles: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200&auto=format&fit=crop',
 };
 
+const christmasGiftIdeas = [
+  'Christmas Gift Box',
+  'Personalized Christmas Ornament',
+  'Christmas Photo Album',
+  'Christmas Memory Book',
+  'Cozy Winter Gift Set',
+  'Christmas Candle Set',
+  'Holiday Treat Box',
+  'Christmas Pajama Set',
+  'Personalized Christmas Mug',
+  'Christmas Movie Night Box',
+  'Hot Chocolate Gift Set',
+  'Christmas Baking Kit',
+  'Festive Home Decor Gift',
+  'Christmas Scented Candle Collection',
+  'Winter Self-Care Gift Set',
+  'Christmas Stocking Gift Set',
+  'Holiday Coffee Gift Box',
+  'Christmas Breakfast Basket',
+  'Personalized Christmas Keepsake',
+  'Christmas Letter Gift',
+  'Christmas Date Night Box',
+  'Winter Reading Gift Set',
+  'Christmas Snack Box',
+  'Christmas Surprise Box',
+  'Christmas Memory Jar',
+];
+
 const SectionDivider = () => (
   <div className="mx-auto my-16 flex items-center justify-center gap-4 text-red-300 text-sm uppercase tracking-[0.45em]">
     <span className="inline-block h-px w-16 bg-red-200" />
@@ -65,34 +105,32 @@ const SectionDivider = () => (
 
 export default function ChristmasGiftsPage() {
   const faqs = [
-    { question: 'What is the most romantic Christmas gift for couples?', answer: 'The most romantic Christmas gift for couples is one that creates shared memories. A cozy weekend cabin getaway, a matching keepsake set, or a personalized love story book often makes the holiday season unforgettable.' },
-    { question: 'What Christmas gift makes a girlfriend feel special?', answer: 'A Christmas gift that makes a girlfriend feel special combines romance with holiday magic. Think custom jewelry with a winter-themed design, a cozy luxury robe set, a surprise winter getaway, or a personalized advent calendar filled with love notes.' },
-    { question: 'What Christmas gift makes a boyfriend feel appreciated?', answer: 'A thoughtful Christmas gift for a boyfriend should align with his interests while feeling personal. A premium watch, a curated whiskey tasting set, a cozy cashmere sweater, or a personalized leather wallet shows you care.' },
-    { question: 'What are the best Christmas gifts for a wife?', answer: 'The best Christmas gifts for a wife include personalized jewelry, a luxury spa experience, a romantic weekend getaway, a custom photo album filled with memories, or a designer accessory she has been eyeing.' },
-    { question: 'What are the best Christmas gifts for a husband?', answer: 'Great Christmas gifts for a husband include premium gadgets, a personalized leather wallet, an experience gift like a concert or sports event, a luxury watch, or a curated grooming kit.' },
-    { question: 'What are luxury Christmas gifts?', answer: 'Luxury Christmas gifts include a designer fragrance set, a premium cashmere robe, a fine jewelry piece, a luxury spa weekend, or a first-class winter escape to a snowy destination.' },
-    { question: 'What are personalized Christmas gifts?', answer: 'Personalized Christmas gifts like custom ornaments with your anniversary date, a star map of the night you met, a personalized photo blanket, or a custom love story book are deeply meaningful.' },
-    { question: 'What are Christmas gifts for couples?', answer: 'Christmas gifts for couples include matching keepsakes, cozy staycation packages, personalized home decor, couple adventure experiences, and romantic holiday date night boxes.' },
-    { question: 'How do I surprise my girlfriend on Christmas?', answer: 'Surprise your girlfriend on Christmas with a thoughtful gift presentation — hide gifts around the house with clues, create a romantic breakfast with small wrapped surprises, or plan a surprise winter picnic with personalized gifts.' },
-    { question: 'How do I surprise my boyfriend on Christmas?', answer: 'Surprise your boyfriend on Christmas with an experience-driven approach — set up a scavenger hunt leading to a main gift, arrange a surprise game night with his friends, or plan a weekend getaway as the final reveal.' },
-    { question: 'What are Christmas gifts under ₹1000?', answer: 'Christmas gifts under ₹1000 include personalized mugs, custom photo prints, handmade love coupons, scented candles, small planters, handwritten letter sets, and DIY hot chocolate kits that feel thoughtful without breaking the bank.' },
-    { question: 'What are the best budget-friendly Christmas gifts?', answer: 'Budget-friendly romantic Christmas gifts include a DIY hot cocoa kit, a handwritten love letter in a special frame, a curated playlist on a vintage mixtape, or a homemade coupon book for date nights.' },
+    { question: 'What are the best Christmas gifts for 2026?', answer: 'The best Christmas gifts for 2026 balance usefulness, personality and a festive sense of occasion. Consider a cozy winter set, a holiday food or coffee box, a keepsake ornament, a thoughtful book, or a shared Christmas activity.' },
+    { question: 'What are unique Christmas gift ideas?', answer: 'Unique Christmas gift ideas include a personalized ornament, Christmas memory jar, holiday breakfast basket, winter reading set, Christmas movie night box, or a themed gift box built around the recipient’s favorite interests.' },
+    { question: 'What are thoughtful Christmas gifts?', answer: 'Thoughtful Christmas gifts reflect the recipient’s routines, interests or shared memories. A handwritten Christmas letter, photo album, useful winter accessory or carefully assembled treat box can feel personal without being extravagant.' },
+    { question: 'What are good Christmas gifts for couples?', answer: 'Good Christmas gifts for couples include a Christmas date night box, matching pajamas, a shared breakfast basket, a movie night set, festive home decor or a keepsake they can bring out every holiday season.' },
+    { question: 'What are good Christmas gifts for her?', answer: 'Good Christmas gifts for her can include a winter self-care set, scented candles, a personalized mug, a cozy reading bundle, festive accessories or a Christmas keepsake chosen around her favorite colors and interests.' },
+    { question: 'What are good Christmas gifts for him?', answer: 'Good Christmas gifts for him include a holiday coffee box, useful winter accessories, a Christmas snack set, a book connected to his interests, a cozy pajama set or a practical gift paired with a handwritten note.' },
+    { question: 'What are affordable Christmas gifts?', answer: 'Affordable Christmas gifts can be warm and memorable: try a hot chocolate set, Christmas mug, homemade treat box, small candle set, festive ornament, photo print or handwritten Christmas letter.' },
+    { question: 'What are Christmas gifts under ₹1000?', answer: 'Christmas gifts under ₹1000 include personalized mugs, small candle sets, festive ornaments, hot chocolate kits, Christmas snacks, photo prints, cozy accessories and handwritten letter sets.' },
+    { question: 'What are good last-minute Christmas gifts?', answer: 'Good last-minute Christmas gifts are easy to assemble or find quickly, such as a Christmas gift box, digital book or subscription, holiday treats, a local coffee set, a festive candle or a printable experience planned for a later date.' },
+    { question: 'How do I choose a Christmas gift?', answer: 'Choose a Christmas gift by considering the recipient’s interests, daily routines and relationship to you. Set a budget, select something useful or memorable, and add a festive presentation or personal note.' },
   ];
 
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'WebPage', '@id': 'https://www.myloveverse.com/gifts/christmas-gifts', url: 'https://www.myloveverse.com/gifts/christmas-gifts', name: 'Best Christmas Gifts (2026) | LoveVerse', description: 'Romantic Christmas gifts for couples, girlfriend, boyfriend, wife, and husband curated by LoveVerse.', inLanguage: 'en-US' },
+      { '@type': 'WebPage', '@id': 'https://www.myloveverse.com/gifts/christmas-gifts', url: 'https://www.myloveverse.com/gifts/christmas-gifts', name: 'Best Christmas Gifts (2026) | LoveVerse', description: 'Unique and thoughtful Christmas gifts for everyone on your list, curated by LoveVerse.', inLanguage: 'en-US' },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' }, { '@type': 'ListItem', position: 3, name: 'Christmas Gifts', item: 'https://www.myloveverse.com/gifts/christmas-gifts' }] },
       { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
       {
         '@type': 'ItemList',
-        'name': 'Best Christmas Gifts',
-        'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Custom Christmas Ornament' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Personalized Photo Album' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Luxury Christmas Experience' },
-        ],
+        'name': '25 Best Christmas Gift Ideas',
+        'itemListElement': christmasGiftIdeas.map((item, index) => ({
+          '@type': 'ListItem',
+          'position': index + 1,
+          'name': item,
+        })),
       },
     ],
   };
@@ -106,19 +144,15 @@ export default function ChristmasGiftsPage() {
           variant="hero"
         />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70" />
+        <div className="absolute inset-0 bg-linear-to-b from-black/50 via-black/40 to-black/70" />
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.4em] text-red-300 mb-6">LoveVerse Holiday Collection</p>
           <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-white leading-tight">
-            Romantic Christmas Gifts
-            <span className="block mt-2">For The One You Love</span>
+            Best Christmas Gifts for 2026
+            <span className="block mt-2">Unique &amp; Thoughtful Ideas for Everyone</span>
           </h1>
           <p className="mt-8 text-base sm:text-lg md:text-xl text-red-100 max-w-5xl mx-auto leading-relaxed">
-            Discover the best Christmas gifts for girlfriend,
-            boyfriend, wife and husband. Explore personalized
-            Christmas gifts, luxury holiday presents, romantic
-            surprises and unforgettable Christmas experiences
-            curated by LoveVerse.
+            Discover the best Christmas gifts for 2026, from unique and thoughtful presents to affordable holiday surprises. Explore Christmas gift ideas for couples, partners, family and friends across different budgets and interests.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
             <Link href="#gift-guides" className="inline-flex items-center justify-center rounded-full bg-white px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-red-700 shadow-lg shadow-red-500/20 transition-all hover:bg-red-50 hover:shadow-xl hover:-translate-y-0.5 w-full sm:w-auto">
@@ -139,23 +173,21 @@ export default function ChristmasGiftsPage() {
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-600">Curated Collections</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Christmas Gifts By Recipient</h2>
-            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Find the perfect Christmas gift for your partner.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Find thoughtful Christmas gifts for everyone on your list, from partners and spouses to family and friends.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
-              { title: 'Christmas Gifts For Her', desc: 'Romantic, cozy, and luxury Christmas gifts for the woman you love', href: '/gifts/gifts-for-girlfriend', tag: 'Most Popular', image: images.img1 },
-              { title: 'Christmas Gifts For Him', desc: 'Thoughtful holiday gifts to make his Christmas morning special', href: '/gifts/gifts-for-boyfriend', tag: 'Trending', image: images.img2 },
-              { title: 'Christmas Gifts For Wife', desc: 'Thoughtful Christmas gifts to show your wife how much she means to you', href: '/gifts/gifts-for-wife', tag: 'Romantic', image: images.img3 },
-              { title: 'Christmas Gifts For Husband', desc: 'Meaningful Christmas gifts that make your husband feel appreciated', href: '/gifts/gifts-for-husband', tag: 'Thoughtful', image: images.img5 },
-              { title: 'Luxury Christmas Gifts', desc: 'Premium holiday gifts that make a statement', href: '/gifts/luxury-romantic-gifts', tag: 'Editor\'s Pick', image: images.img4 },
-              { title: 'Christmas Experience Gifts', desc: 'Holiday experiences that create lasting memories', href: '/gifts/experience-gifts-for-couples', tag: 'Memorable', image: images.candles },
+              { title: 'Christmas Gifts For Girlfriend', desc: 'Thoughtful holiday gifts for your girlfriend, from cozy keepsakes to festive surprises', href: '/gifts/gifts-for-girlfriend', tag: 'For Girlfriend', image: images.img1 },
+              { title: 'Christmas Gifts For Boyfriend', desc: 'Useful and meaningful Christmas gifts for your boyfriend, chosen around his interests', href: '/gifts/gifts-for-boyfriend', tag: 'For Boyfriend', image: images.img2 },
+              { title: 'Christmas Gifts For Wife', desc: 'Warm and thoughtful Christmas gifts to celebrate your wife', href: '/gifts/gifts-for-wife', tag: 'For Wife', image: images.img3 },
+              { title: 'Christmas Gifts For Husband', desc: 'Meaningful Christmas gifts chosen around his interests and routines', href: '/gifts/gifts-for-husband', tag: 'For Husband', image: images.img5 },
             ].map((cat, i) => (
-              <Link key={i} href={cat.href} className="group block rounded-[32px] overflow-hidden bg-white shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-1">
-                <div className="relative aspect-[4/5] sm:aspect-[4/3] overflow-hidden">
+              <Link key={i} href={cat.href} className="group block rounded-4xl overflow-hidden bg-white shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-1">
+                <div className="relative aspect-4/5 sm:aspect-4/3 overflow-hidden">
                   <SmartImage src={cat.image} alt={cat.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110"
           variant="card"
         />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+                  <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/20 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 lg:p-8">
                     <span className="inline-block text-xs uppercase tracking-[0.2em] text-red-300 bg-black/30 backdrop-blur-sm px-3 py-1 rounded-full mb-3">{cat.tag}</span>
                     <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white">{cat.title}</h3>
@@ -205,23 +237,31 @@ export default function ChristmasGiftsPage() {
             <div>
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts Under ₹500</h2>
               <p className="text-gray-600 leading-relaxed">
-                Affordable Christmas gifts can still feel meaningful.
-                Photo prints, handwritten letters, personalized mugs
-                and holiday treats remain popular choices.
+                Affordable Christmas gifts can still feel meaningful when they are chosen with care. Look for small keepsakes, festive mugs, handwritten Christmas letters, photo prints, snack boxes, ornaments and simple winter accessories. A small gift becomes more memorable when it reflects a shared joke, a favorite color or a seasonal tradition. Add a handwritten note and thoughtful wrapping to make a budget Christmas gift feel complete without stretching your spending.
               </p>
             </div>
             <div>
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts Under ₹1000</h2>
               <p className="text-gray-600 leading-relaxed">
-                Personalized gifts, couple accessories and creative
-                holiday surprise boxes fit perfectly within this budget.
+                Christmas gifts under ₹1000 can combine usefulness with festive charm. Consider a hot chocolate gift set, candle collection, personalized mug, coffee box, Christmas baking kit or a small home decor piece. For someone special, pair one practical item with a Christmas card or a favorite treat. These affordable holiday gift ideas work well for friends, colleagues, family members and partners because they are easy to tailor without feeling generic.
               </p>
             </div>
             <div>
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts Under ₹2000</h2>
               <p className="text-gray-600 leading-relaxed">
-                Premium keepsakes, experience gifts and customized
-                holiday packages become available at this range.
+                With a budget of ₹2000, choose Christmas presents that feel substantial while staying personal. A cozy winter gift set, Christmas movie night box, holiday breakfast basket, winter reading bundle or curated snack box can suit different interests. This range also leaves room for festive presentation, a keepsake ornament or a small personal touch. Focus on a complete Christmas moment rather than buying several unrelated items.
+              </p>
+            </div>
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts Under ₹5000</h2>
+              <p className="text-gray-600 leading-relaxed">
+                Christmas gifts under ₹5000 are ideal for a more considered holiday surprise. Explore a quality winter accessory, premium coffee or treat box, festive home decor, self-care collection, reading set or a larger personalized keepsake. Choose something the recipient will use beyond Christmas, then connect it to the season with a thoughtful card, ribbon or small ornament. A focused theme makes a mid-range gift feel polished and intentional.
+              </p>
+            </div>
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts Under ₹10000</h2>
+              <p className="text-gray-600 leading-relaxed">
+                For Christmas gifts under ₹10000, prioritize lasting quality and the recipient’s genuine interests. A premium winter set, elegant home piece, carefully planned couple’s Christmas date, curated collection or meaningful keepsake can make a memorable present. This budget does not require excess; it gives you room to choose better materials, stronger presentation and a gift that fits the person. Add a personal message so the holiday surprise still feels warm rather than purely expensive.
               </p>
             </div>
           </div>
@@ -234,19 +274,22 @@ export default function ChristmasGiftsPage() {
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
         <div className="max-w-6xl mx-auto prose prose-red prose-lg">
           <h2>How To Choose The Perfect Christmas Gift</h2>
-          <p>Christmas is a season of warmth, togetherness, and love. The most romantic Christmas gifts feel chosen with intention — they reflect your partner's heart and create memories that outlast the holiday season.</p>
+          <p>Christmas gifts feel most special when they show attention to the person receiving them. Start with what they enjoy, how they spend their time and what would make the holiday season easier, cozier or more memorable.</p>
           
-          <h3>Think beyond the wrapped box</h3>
-          <p>The best Christmas gifts are often those that create shared experiences. A cozy cabin getaway, a festive cooking class together, a holiday concert — these moments become traditions you'll treasure for years.</p>
+          <h3>Think about the recipient</h3>
+          <p>Consider whether you are choosing for a partner, friend, family member or colleague. Christmas gifts for loved ones can be sentimental, while a useful festive gift may be better for someone whose preferences you know less well.</p>
           
-          <h3>Personalize the holiday magic</h3>
-          <p>Add a personal touch to every gift. Custom ornaments with your names and anniversary date, a photo blanket of your best memories together, or a handwritten letter tucked into a keepsake box — the details make the holiday magic real.</p>
+          <h3>Consider their interests</h3>
+          <p>Build your Christmas gift ideas around a hobby, routine or favorite seasonal tradition. A coffee gift box, reading set, baking kit, winter accessory or movie night box is more thoughtful when it matches how the recipient actually relaxes.</p>
           
-          <h3>Create a Christmas morning experience</h3>
-          <p>Transform gift-giving into a full experience. Start with a small sentimental gift, follow with a personalized keepsake, and reveal a larger experience gift as the finale. Layer your gifts with love notes and festive touches throughout.</p>
+          <h3>Set a Christmas gift budget</h3>
+          <p>Decide what you want to spend before browsing. Affordable Christmas gifts can be just as meaningful as larger presents when they are specific to the recipient and presented with care.</p>
           
-          <h3>Balance cozy and luxurious</h3>
-          <p>A romantic Christmas combines comfort with elegance. Pair a cashmere blanket with a premium champagne set, or match a personalized ornament with a luxury weekend getaway. The contrast between cozy and luxurious creates the most memorable holiday moments.</p>
+          <h3>Choose something useful or memorable</h3>
+          <p>The best Christmas gifts either become part of someone’s routine or preserve a meaningful moment. Look for quality, seasonal usefulness and a clear reason why this particular gift belongs with this particular person.</p>
+
+          <h3>Make the presentation special</h3>
+          <p>Festive wrapping, a Christmas card, a small ornament or a favorite treat can turn a simple present into a complete holiday experience. Presentation should support the gift, not compensate for one that does not fit.</p>
         </div>
       </section>
 
@@ -258,9 +301,7 @@ export default function ChristmasGiftsPage() {
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts For Girlfriend</h2>
             <p className="text-gray-600 leading-relaxed">
-              The best Christmas gifts for girlfriends combine romance,
-              thoughtfulness and holiday magic. Personalized keepsakes,
-              custom jewelry and surprise experiences remain popular choices.
+              Christmas gifts for a girlfriend can be romantic without losing the warmth of the season. Consider a cozy winter gift set, Christmas photo album, personalized ornament, self-care collection, favorite treat box or a Christmas date night box built around something you both enjoy.
             </p>
             <Link href="/gifts/gifts-for-girlfriend" className="mt-4 inline-flex items-center gap-2 text-red-600 font-semibold hover:text-red-700 transition-colors">
               Browse gifts for girlfriend <ArrowRight className="h-4 w-4" />
@@ -269,9 +310,7 @@ export default function ChristmasGiftsPage() {
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts For Boyfriend</h2>
             <p className="text-gray-600 leading-relaxed">
-              Looking for Christmas gifts for your boyfriend?
-              Adventure experiences, premium accessories and meaningful
-              personalized gifts create unforgettable holiday memories.
+              Christmas gifts for a boyfriend work best when they connect with his interests and daily routine. A holiday coffee box, winter accessory, snack set, reading gift, useful gadget or Christmas movie night box can feel personal when paired with a note explaining why you chose it.
             </p>
             <Link href="/gifts/gifts-for-boyfriend" className="mt-4 inline-flex items-center gap-2 text-red-600 font-semibold hover:text-red-700 transition-colors">
               Browse gifts for boyfriend <ArrowRight className="h-4 w-4" />
@@ -280,9 +319,7 @@ export default function ChristmasGiftsPage() {
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts For Wife</h2>
             <p className="text-gray-600 leading-relaxed">
-              Show your appreciation this holiday season with luxury
-              Christmas gifts, romantic surprises and personalized
-              keepsakes designed for your wife.
+              Christmas gifts for a wife can celebrate her interests, comfort and the traditions you share. A winter self-care set, festive home decor gift, Christmas breakfast basket, personalized keepsake or carefully chosen reading and relaxation bundle can make the holiday feel considered.
             </p>
             <Link href="/gifts/gifts-for-wife" className="mt-4 inline-flex items-center gap-2 text-red-600 font-semibold hover:text-red-700 transition-colors">
               Browse gifts for wife <ArrowRight className="h-4 w-4" />
@@ -291,9 +328,7 @@ export default function ChristmasGiftsPage() {
           <div>
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Christmas Gifts For Husband</h2>
             <p className="text-gray-600 leading-relaxed">
-              Thoughtful Christmas gifts for husbands include experience
-              gifts, premium gadgets, luxury accessories and meaningful
-              memory-driven presents.
+              Thoughtful Christmas gifts for a husband can be practical, cozy or connected to a favorite hobby. Try a holiday coffee box, winter reading set, quality accessory, Christmas snack box, movie night kit or a small keepsake that recalls a shared holiday memory.
             </p>
             <Link href="/gifts/gifts-for-husband" className="mt-4 inline-flex items-center gap-2 text-red-600 font-semibold hover:text-red-700 transition-colors">
               Browse gifts for husband <ArrowRight className="h-4 w-4" />
@@ -313,34 +348,10 @@ export default function ChristmasGiftsPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              'Personalized Photo Album',
-              'Custom Christmas Ornament',
-              'Luxury Watch',
-              'Custom Jewelry',
-              'Winter Cabin Getaway',
-              'Spa Experience',
-              'Love Letter Box',
-              'Memory Scrapbook',
-              'Custom Star Map',
-              'Personalized Blanket',
-              'Matching Pajamas',
-              'Chocolate Gift Basket',
-              'Premium Perfume',
-              'Couple Adventure Experience',
-              'Movie Night Gift Box',
-              'Luxury Handbag',
-              'Custom Wallet',
-              'Holiday Date Night Box',
-              'Christmas Surprise Box',
-              'Fine Jewelry',
-              'Personalized Music Plaque',
-              'Weekend Getaway',
-              'Designer Accessories',
-              'Hot Chocolate Experience Kit',
-              'Couple Memory Jar',
+              ...christmasGiftIdeas,
             ].map((item, i) => (
               <div key={i} className="flex items-center gap-3 p-4 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:border-red-200 transition-all duration-300">
-                <span className="flex-shrink-0 h-8 w-8 rounded-full bg-red-100 flex items-center justify-center text-sm font-bold text-red-600">{i + 1}</span>
+                <span className="shrink-0 h-8 w-8 rounded-full bg-red-100 flex items-center justify-center text-sm font-bold text-red-600">{i + 1}</span>
                 <span className="text-sm font-medium text-gray-800">{item}</span>
               </div>
             ))}
@@ -350,35 +361,25 @@ export default function ChristmasGiftsPage() {
 
       <SectionDivider />
 
-      {/* OCCASION INTERLINKS */}
+      {/* CHRISTMAS INTERLINKS */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-600">Gift Ideas By Occasion</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Explore More Gift Guides</h2>
+            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-600">Keep Exploring</p>
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">More Christmas Gift Ideas</h2>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
             {[
-              { title: 'Birthday Gifts', href: '/gifts/birthday-gifts' },
-              { title: 'Anniversary Gifts', href: '/gifts/anniversary-gifts' },
-              { title: 'Valentine Gifts', href: '/gifts/valentines-day-gifts' },
-              { title: 'Wedding Gifts', href: '/gifts/wedding-gifts' },
-              { title: 'Proposal Gifts', href: '/gifts/proposal-gifts' },
-              { title: 'Apology Gifts', href: '/gifts/apology-gifts' },
-              { title: 'Long Distance Gifts', href: '/gifts/long-distance-gifts' },
-              { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts' },
-              { title: 'Gifts For Her', href: '/gifts/gifts-for-girlfriend' },
-              { title: 'Gifts For Him', href: '/gifts/gifts-for-boyfriend' },
-              { title: 'Gifts For Wife', href: '/gifts/gifts-for-wife' },
-              { title: 'Gifts For Husband', href: '/gifts/gifts-for-husband' },
-              { title: 'Luxury Gifts', href: '/gifts/luxury-romantic-gifts' },
-              { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts' },
-              { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples' },
-              { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts' },
+              { title: 'Christmas Gifts For Her', href: '/gifts/gifts-for-girlfriend' },
+              { title: 'Christmas Gifts For Him', href: '/gifts/gifts-for-boyfriend' },
+              { title: 'Christmas Gifts For Wife', href: '/gifts/gifts-for-wife' },
+              { title: 'Christmas Gifts For Husband', href: '/gifts/gifts-for-husband' },
+              { title: 'Christmas Gifts Under ₹1,000', href: '/gifts/under-1000' },
+              { title: 'Christmas Gifts Under ₹2,000', href: '/gifts/under-2000' },
             ].map((item, i) => (
               <Link key={i} href={item.href} className="group rounded-2xl bg-white border border-gray-100 p-4 shadow-sm hover:shadow-lg hover:border-red-200 transition-all duration-300 hover:-translate-y-0.5">
                 <div className="flex items-center gap-3">
-                  <div className="flex-shrink-0 h-8 w-8 rounded-lg bg-red-100 flex items-center justify-center">
+                  <div className="shrink-0 h-8 w-8 rounded-lg bg-red-100 flex items-center justify-center">
                     <Gift className="h-4 w-4 text-red-600" />
                   </div>
                   <span className="text-sm font-semibold text-gray-900 group-hover:text-red-600 transition-colors leading-tight">{item.title}</span>
@@ -403,7 +404,7 @@ export default function ChristmasGiftsPage() {
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
                   <span className="text-base sm:text-lg font-semibold text-gray-900 pr-4">{faq.question}</span>
-                  <span className="flex-shrink-0 h-6 w-6 rounded-full bg-red-100 flex items-center justify-center group-open:bg-red-200 transition-colors">
+                  <span className="shrink-0 h-6 w-6 rounded-full bg-red-100 flex items-center justify-center group-open:bg-red-200 transition-colors">
                     <svg className="h-3 w-3 text-red-600 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" /></svg>
                   </span>
                 </summary>
@@ -417,12 +418,12 @@ export default function ChristmasGiftsPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] text-white">
+      <section className="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-linear-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75] text-white">
         <div className="max-w-6xl mx-auto text-center">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-red-300 mb-6">LoveVerse Holiday Collection</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">Make this Christmas one they will never forget.</h2>
           <p className="mt-8 text-base sm:text-lg max-w-6xl mx-auto text-red-100">
-            The most romantic holiday gifts are chosen with intention and presented with love.<br />LoveVerse helps you create Christmas magic that lasts a lifetime.
+            The best holiday gifts are chosen with intention and presented with care.<br />LoveVerse helps you create Christmas magic that lasts a lifetime.
           </p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">
             <Link href="/gifts/gifts-for-girlfriend" className="inline-flex items-center justify-center rounded-full bg-white px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-red-700 shadow-lg shadow-red-500/20 transition hover:bg-red-100 hover:shadow-xl">Gifts For Her <ArrowRight className="ml-2 h-5 w-5" /></Link>
@@ -434,9 +435,6 @@ export default function ChristmasGiftsPage() {
       </section>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    
-      {/* ═══ GIFT FINDER ═══ */}
-      <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect Christmas gift based on budget, personality, and relationship stage." />
     </main>
   );
 }

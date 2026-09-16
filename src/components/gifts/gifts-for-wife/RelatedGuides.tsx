@@ -1,34 +1,6 @@
-'use client';
-
-import { memo } from 'react';
 import Link from 'next/link';
-import { relatedGuides } from '@/data/gifts-for-wife/data';
+import { relatedGuides } from './editorial-data';
 
-export const RelatedGuides = memo(function RelatedGuides() {
-  return (
-    <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-gray-50">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
-          Related Gift Guides
-        </h2>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {relatedGuides.map((guide, index) => (
-            <Link
-              key={index}
-              href={guide.href}
-              className="p-6 bg-gradient-to-br from-rose-50 to-pink-50 border border-rose-200 rounded-lg hover:shadow-lg hover:border-rose-400 transition group"
-            >
-              <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-rose-600 transition">
-                {guide.title} →
-              </h3>
-              <p className="text-gray-600">
-                {guide.description}
-              </p>
-            </Link>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-});
+export function RelatedGuides() {
+  return <><section className="bg-[#f6eee9] px-4 py-16 sm:px-6 lg:px-8"><div className="mx-auto max-w-6xl"><h2 className="font-playfair text-4xl text-[#292321]">Related Wife Gift Guides</h2><div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{relatedGuides.map((guide) => <Link key={guide.href} href={guide.href} className="border border-[#e8d8d2] bg-white p-5 transition hover:-translate-y-1 hover:border-[#b9786e]"><h3 className="font-semibold text-[#292321]">{guide.title}</h3><p className="mt-2 text-sm leading-6 text-[#5d514d]">{guide.description}</p></Link>)}</div></div></section><section className="bg-[#9b4d58] px-4 py-16 text-center text-white sm:px-6 lg:px-8"><div className="mx-auto max-w-3xl"><h2 className="font-playfair text-4xl">Make the gift feel like her</h2><p className="mx-auto mt-4 max-w-xl leading-7 text-[#f7e4dd]">Start with one detail you know she loves, then build the moment around it.</p><a href="#gift-picks" className="mt-7 inline-flex bg-white px-6 py-3 text-sm font-semibold text-[#9b4d58] transition hover:bg-[#f6eee9]">Return to the 15 picks</a></div></section></>;
+}

@@ -1,25 +1,12 @@
 'use client';
 
-import { memo } from 'react';
-import { quickFinderCategories } from '@/data/gifts-for-wife/data';
+import { useState } from 'react';
 
-export const QuickGiftFinder = memo(function QuickGiftFinder() {
-  return (
-    <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-gray-50">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8 text-center">
-          Find The Perfect Gift For Your Wife
-        </h2>
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
-          {quickFinderCategories.map((category, index) => (
-            <div key={index} className="p-4 sm:p-6 bg-white rounded-lg border border-gray-200 hover:border-rose-300 hover:shadow-md transition">
-              <div className="text-3xl sm:text-4xl mb-2">{category.emoji}</div>
-              <h3 className="font-bold text-gray-900 mb-1 text-sm sm:text-base">{category.label}</h3>
-              <p className="text-xs sm:text-sm text-gray-600">{category.items}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-});
+const styles = ['Romantic', 'Personalized', 'Luxury', 'Experience'];
+const budgets = ['Under ₹1,000 / $50', '₹1,000–₹5,000 / $50–$150', '₹5,000–₹15,000 / $150–$500', '₹15,000+ / $500+'];
+
+export function QuickGiftFinder() {
+  const [style, setStyle] = useState('');
+  const [budget, setBudget] = useState('');
+  return <section id="gift-finder" className="scroll-mt-8 bg-[#292321] px-4 py-14 text-white sm:px-6 lg:px-8"><div className="mx-auto max-w-5xl"><p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#e8b7a9]">Quick gift finder</p><h2 className="mt-3 font-playfair text-3xl sm:text-4xl">Find the right direction</h2><p className="mt-3 max-w-2xl text-[#d7c8c3]">Start with the kind of feeling you want the gift to create, then narrow it by budget.</p><div className="mt-8 grid gap-8 md:grid-cols-2"><div><h3 className="mb-3 text-sm font-semibold uppercase tracking-wider text-[#e8b7a9]">What kind of gift?</h3><div className="grid grid-cols-2 gap-2">{styles.map((item) => <button key={item} type="button" onClick={() => setStyle(item)} aria-pressed={style === item} className={`border px-4 py-3 text-left text-sm transition ${style === item ? 'border-[#e8b7a9] bg-[#9b4d58] text-white' : 'border-[#66524d] text-[#f2e7e2] hover:border-[#e8b7a9]'}`}>{item}</button>)}</div></div><div><h3 className="mb-3 text-sm font-semibold uppercase tracking-wider text-[#e8b7a9]">Choose your budget</h3><div className="grid gap-2 sm:grid-cols-2">{budgets.map((item) => <button key={item} type="button" onClick={() => setBudget(item)} aria-pressed={budget === item} className={`border px-4 py-3 text-left text-sm transition ${budget === item ? 'border-[#e8b7a9] bg-[#9b4d58] text-white' : 'border-[#66524d] text-[#f2e7e2] hover:border-[#e8b7a9]'}`}>{item}</button>)}</div></div></div><p className="mt-8 min-h-6 text-sm text-[#f2d8ce]" aria-live="polite">{style && budget ? `A ${style.toLowerCase()} gift in the ${budget.toLowerCase()} range is a good place to start.` : style ? `${style} is selected. Add a budget to narrow the search.` : budget ? `${budget} is selected. Choose a gift style to continue.` : 'Choose one option in each group to narrow your search.'}</p></div></section>;
+}

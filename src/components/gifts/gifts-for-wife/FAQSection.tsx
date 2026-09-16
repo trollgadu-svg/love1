@@ -1,38 +1,5 @@
-'use client';
+import { faqItems } from './editorial-data';
 
-import { memo } from 'react';
-import { faqs } from '@/data/gifts-for-wife/data';
-
-export const FAQSection = memo(function FAQSection() {
-  return (
-    <section id="faqs" className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
-          Frequently Asked Questions
-        </h2>
-
-        <div className="space-y-4">
-          {faqs.map((faq, index) => (
-            <details key={index} className="bg-white rounded-lg border border-gray-200 overflow-hidden group">
-              <summary className="p-6 cursor-pointer flex items-center justify-between hover:bg-gray-50 transition">
-                <h3 className="text-lg font-bold text-gray-900 flex items-center gap-2">
-                  <span className="text-rose-600 font-bold select-none group-open:hidden">+</span>
-                  <span className="text-rose-600 font-bold select-none hidden group-open:inline">−</span>
-                  {faq.question}
-                </h3>
-                <span className="text-gray-400 group-open:rotate-180 transition">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-                  </svg>
-                </span>
-              </summary>
-              <div className="px-6 pb-6 text-gray-700 border-t border-gray-200">
-                {faq.answer}
-              </div>
-            </details>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-});
+export function FAQSection() {
+  return <section id="faq" className="scroll-mt-8 bg-white px-4 py-16 sm:px-6 lg:px-8"><div className="mx-auto max-w-4xl"><h2 className="font-playfair text-4xl text-[#292321]">Frequently Asked Questions</h2><div className="mt-8 divide-y divide-[#e8d8d2] border-y border-[#e8d8d2]">{faqItems.map((faq) => <details key={faq.question} className="group py-5"><summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-[#292321]"><span>{faq.question}</span><span className="text-2xl font-normal text-[#9b4d58] group-open:hidden">+</span><span className="hidden text-2xl font-normal text-[#9b4d58] group-open:inline">−</span></summary><p className="max-w-3xl pt-4 leading-7 text-[#5d514d]">{faq.answer}</p></details>)}</div></div></section>;
+}

@@ -12,7 +12,6 @@ export const GiftRecommendationQuiz = memo(function GiftRecommendationQuiz() {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<Answers>({});
   const [showResult, setShowResult] = useState(false);
-  const [isVisible, setIsVisible] = useState(true);
 
   const currentQuestion = QUIZ_QUESTIONS[step];
   const totalQuestions = QUIZ_QUESTIONS.length;
@@ -33,12 +32,9 @@ export const GiftRecommendationQuiz = memo(function GiftRecommendationQuiz() {
     setStep(0);
     setAnswers({});
     setShowResult(false);
-    setIsVisible(true);
   }, []);
 
-  if (!isVisible) return null;
-
-  const progressPercent = showResult ? 100 : ((step) / totalQuestions) * 100;
+  const progressPercent = showResult ? 100 : ((step + 1) / totalQuestions) * 100;
 
   return (
     <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#1C1B20] via-[#3E0E54] to-[#C32F75]">
@@ -46,7 +42,7 @@ export const GiftRecommendationQuiz = memo(function GiftRecommendationQuiz() {
         <div className="text-center mb-8">
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-300 mb-3">LoveVerse Gift Finder</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-white">Birthday Gift Recommendation</h2>
-          <p className="mt-4 text-rose-100/80">Answer 5 quick questions and we'll find the perfect birthday gift.</p>
+          <p className="mt-4 text-rose-100/80">Answer 5 quick questions and we&apos;ll help you find a birthday gift that fits your recipient, budget, and relationship.</p>
         </div>
 
         {/* Progress Bar */}
@@ -106,9 +102,6 @@ export const GiftRecommendationQuiz = memo(function GiftRecommendationQuiz() {
               </div>
               <h3 className="text-2xl sm:text-3xl font-bold text-white mb-3">{result.title}</h3>
               <p className="text-rose-100/80 mb-2">{result.description}</p>
-              <div className="inline-block rounded-full bg-gradient-to-r from-rose-500/20 to-amber-500/20 border border-rose-400/30 px-4 py-2 mb-6">
-                <span className="text-sm font-bold text-amber-200">{result.loveverseScore}</span>
-              </div>
               <p className="text-rose-100/70 text-sm mb-8 max-w-lg mx-auto">{result.recommendation}</p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
                 <Link

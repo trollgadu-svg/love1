@@ -1,39 +1,5 @@
-'use client';
+const budgets = { India: [['Under ₹1,000', 'Small personalized keepsakes, letters, and photo gifts'], ['₹1,000–₹5,000', 'Fragrance, accessories, and personalized gifts'], ['₹5,000–₹15,000', 'Premium beauty, dining, jewelry, and experiences'], ['₹15,000+', 'Luxury jewelry, handbags, watches, and getaways']], USA: [['Under $50', 'Personalized keepsakes and smaller thoughtful gifts'], ['$50–$150', 'Fragrance, accessories, and personalized gifts'], ['$150–$500', 'Premium experiences, jewelry, and fashion'], ['$500+', 'Luxury jewelry, handbags, watches, and travel']] };
 
-import { memo } from 'react';
-import { DollarSign } from 'lucide-react';
-import { budgetGifts } from '@/data/gifts-for-wife/data';
-
-export const BudgetSection = memo(function BudgetSection() {
-  return (
-    <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-green-50">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-          Thoughtful Gifts At Every Price Point
-        </h2>
-        <p className="text-gray-600 mb-8 text-lg">
-          Meaningful gifts don't require a large budget. Personalization and thought matter most.
-        </p>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {budgetGifts.map((category, index) => (
-            <div key={index} className="bg-white rounded-lg p-6 shadow-sm border-l-4 border-green-600">
-              <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
-                <DollarSign className="w-5 h-5 text-green-600" />
-                {category.budget}
-              </h3>
-              <ul className="space-y-3">
-                {category.items.map((item, itemIndex) => (
-                  <li key={itemIndex} className="text-gray-700 flex items-center gap-2">
-                    <div className="w-1.5 h-1.5 bg-green-600 rounded-full"></div>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-});
+export function BudgetSection() {
+  return <section className="bg-[#f6eee9] px-4 py-16 sm:px-6 lg:px-8"><div className="mx-auto max-w-6xl"><h2 className="font-playfair text-4xl text-[#292321]">Gifts for Wife by Budget</h2><p className="mt-4 text-[#5d514d]">Typical budget ranges vary by brand, location, materials, and customization.</p><div className="mt-8 grid gap-8 md:grid-cols-2">{Object.entries(budgets).map(([country, rows]) => <div key={country}><h3 className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#9b4d58]">{country}</h3><div className="divide-y divide-[#eadbd4] border-y border-[#eadbd4] bg-white">{rows.map(([range, text]) => <div key={range} className="grid gap-2 p-4 sm:grid-cols-[minmax(130px,0.7fr)_1fr]"><strong className="text-[#292321]">{range}</strong><span className="text-sm leading-6 text-[#5d514d]">{text}</span></div>)}</div></div>)}</div></div></section>;
+}

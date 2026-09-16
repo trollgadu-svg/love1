@@ -1,46 +1,16 @@
-'use client';
-
-import { memo } from 'react';
 import Link from 'next/link';
 
-export const HeroSection = memo(function HeroSection() {
+export function HeroSection() {
   return (
-    <section className="relative py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-rose-50 via-white to-pink-50">
-      <div className="max-w-6xl mx-auto">
-        <nav aria-label="Breadcrumb" className="inline-flex items-center gap-2 text-sm text-gray-600 mb-6">
-          <Link href="/" className="hover:text-rose-700">Home</Link>
-          <span>/</span>
-          <Link href="/gifts" className="hover:text-rose-700">Gifts</Link>
-          <span>/</span>
-          <span className="font-semibold text-gray-900" aria-current="page">Gifts For Wife</span>
-        </nav>
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-          Best Gifts For Wife (2026):<br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-600 to-pink-600">
-            Romantic & Luxury Ideas
-          </span>
-        </h1>
-        <p className="text-lg sm:text-xl text-gray-700 leading-relaxed mb-6">
-          Celebrate the woman who shares your life with gifts that express your devotion and appreciation. From luxurious experiences to personalized keepsakes, these ideas will make her feel truly cherished. Whether it's your first year of marriage or your fiftieth anniversary, discover meaningful gifts that honor your partnership.
-        </p>
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8 text-sm text-gray-700">
-          <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">18 Min Read</div>
-          <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">100+ Gift Ideas</div>
-          <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">Updated 2026</div>
-          <div className="rounded-full bg-white border border-gray-200 px-4 py-3 text-center">editorially reviewed</div>
-        </div>
-        <div className="flex flex-wrap gap-2 sm:gap-3">
-          <span className="inline-block bg-rose-100 text-rose-700 px-4 py-2 rounded-full text-sm font-semibold">
-            Editorial Gift Strategy
-          </span>
-          <span className="inline-block bg-pink-100 text-pink-700 px-4 py-2 rounded-full text-sm font-semibold">
-            By Occasion & Stage
-          </span>
-          <span className="inline-block bg-purple-100 text-purple-700 px-4 py-2 rounded-full text-sm font-semibold">
-            Stories & Timeline
-          </span>
-        </div>
+    <section className="border-b border-[#e8d8d2] bg-[#fbf6f1] px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div className="mx-auto max-w-5xl">
+        <nav aria-label="Breadcrumb" className="mb-10 text-sm text-[#806b65]"><Link href="/" className="hover:text-[#9b4d58]">Home</Link><span className="px-2">/</span><Link href="/gifts" className="hover:text-[#9b4d58]">Gifts</Link><span className="px-2">/</span><span aria-current="page">Gifts for Wife</span></nav>
+        <p className="mb-5 text-xs font-semibold uppercase tracking-[0.22em] text-[#9b4d58]">LoveVerse editorial gift guide <span className="ml-3 text-[#806b65]">Updated September 2026</span></p>
+        <h1 className="max-w-4xl font-playfair text-4xl leading-tight text-[#292321] sm:text-6xl lg:text-7xl">Best Gifts for Wife (2026): 15 Thoughtful &amp; Romantic Ideas</h1>
+        <p className="mt-7 max-w-3xl text-lg leading-8 text-[#5d514d] sm:text-xl">Find a gift she&apos;ll genuinely appreciate, from personalized keepsakes and elegant everyday pieces to romantic experiences and meaningful surprises, with ideas for every budget in India and the USA.</p>
+        <div className="mt-9 flex flex-col gap-3 sm:flex-row"><a href="#gift-picks" className="inline-flex items-center justify-center bg-[#9b4d58] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#7f3d48]">Explore 15 Gift Ideas</a><a href="#gift-finder" className="inline-flex items-center justify-center border border-[#9b4d58] px-6 py-3 text-sm font-semibold text-[#9b4d58] transition hover:bg-[#f3e3df]">Find a Gift for Her</a></div>
+        <p className="mt-6 text-sm text-[#806b65]">15 carefully selected ideas <span className="px-2">•</span> India + USA budgets <span className="px-2">•</span> No filler</p>
       </div>
     </section>
   );
-});
+}

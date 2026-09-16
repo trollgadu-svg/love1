@@ -52,6 +52,7 @@ import {
   Camera,
   Music,
   Palette,
+  Film,
   TreePine,
   Utensils,
   Tent,
@@ -114,35 +115,35 @@ const slideInRight = {
 // ─── DATA ─────────────────────────────────────────────────────
 const featuredCollections = [
   {
-    title: 'Luxury Gifts',
-    description: 'Indulgent, timeless pieces crafted for those who appreciate the finest things in life.',
-    href: '#luxury-gifts',
+    title: 'Romantic Surprise Ideas',
+    description: 'Ideas that feel personal, intentional, and built around the mood you want to create this Valentine’s Day.',
+    href: '#best-gifts',
     gradient: 'from-[#111111] to-[#2a2a2a]',
-    icon: Diamond,
-    badge: 'Premium',
-  },
-  {
-    title: 'Romantic Experiences',
-    description: 'Shared moments that become cherished memories — from candlelit dinners to weekend escapes.',
-    href: '#experience-gifts',
-    gradient: 'from-[#1a1a2e] to-[#16213e]',
     icon: Heart,
     badge: 'Popular',
   },
   {
-    title: 'Personalized Keepsakes',
-    description: 'Custom treasures that tell your unique love story through every engraved detail.',
-    href: '#personalized-gifts',
+    title: 'Date-Night Gift Themes',
+    description: 'Thoughtful picks shaped around his or her habits, your shared plans, and the kind of evening you want to remember.',
+    href: '#best-gifts',
+    gradient: 'from-[#1a1a2e] to-[#16213e]',
+    icon: Gift,
+    badge: 'Practical',
+  },
+  {
+    title: 'Couple-Focused Celebrations',
+    description: 'Shared experiences, cozy rituals, and date-night kits that deepen connection instead of adding clutter.',
+    href: '#gifts-for-couples',
     gradient: 'from-[#2d1b00] to-[#3d2b10]',
-    icon: Star,
+    icon: Sparkles,
     badge: 'Trending',
   },
   {
-    title: 'Proposal Gifts',
-    description: 'Extraordinary gestures designed for the moment you ask the question that changes everything.',
-    href: '#gifts-for-couples',
+    title: 'Unique Valentine’s Gifts',
+    description: 'Memorable concepts with a Valentine’s-specific angle, built around attention, memory, and emotional meaning.',
+    href: '#unique-gifts',
     gradient: 'from-[#1a0a0a] to-[#2d1515]',
-    icon: Gift,
+    icon: Star,
     badge: 'Featured',
   },
 ];
@@ -150,81 +151,93 @@ const featuredCollections = [
 const editorChoice = [
   {
     title: 'Best Overall',
-    item: 'Love Story Keepsake Box',
-    description: 'A curated box of handwritten notes, photos, and mementos that tells your relationship story in a way that feels intimate and unforgettable.',
+    item: 'Date-Night Letter Set',
+    description: 'A thoughtful bundle of handwritten notes, playlist prompts, and a simple plan for a cherished Valentine\'s evening.',
     image: '/LoveVerse.png',
     rating: 9.8,
-    bestFor: 'Couples celebrating milestones',
-    budget: '$50–$150',
+    bestFor: 'Couples who want meaning over extravagance',
+    budget: '₹1,000–₹3,000',
     planningDifficulty: 'Easy',
     timeRequired: '1–2 hours',
     romanceRating: '★★★★★',
     adventureRating: '★★☆☆☆',
   },
   {
-    title: 'Best Luxury',
-    item: 'Private Romantic Getaway',
-    description: 'A carefully planned escape with a private dinner, luxury accommodations, and the space to celebrate your love without distractions.',
+    title: 'Best for a New Relationship',
+    item: 'Mini Date-Box',
+    description: 'A small, low-pressure box built around a shared activity, handwritten note, and a light personal touch.',
     image: '/LoveVerse.png',
     rating: 9.6,
-    bestFor: 'Established couples seeking quality time',
-    budget: '$500–$3,000',
-    planningDifficulty: 'Medium',
-    timeRequired: '3–7 days',
-    romanceRating: '★★★★★',
-    adventureRating: '★★★★☆',
+    bestFor: 'New couples looking for thoughtful but balanced gifting',
+    budget: '₹800–₹2,500',
+    planningDifficulty: 'Easy',
+    timeRequired: '1–3 hours',
+    romanceRating: '★★★★☆',
+    adventureRating: '★★★☆☆',
   },
   {
-    title: 'Best Personalized',
-    item: 'Custom Star Map',
-    description: 'A framed star map showing the exact night the two of you met, first said I love you, or shared your favorite moment together.',
+    title: 'Best Last-Minute Option',
+    item: 'Open-When Valentine\'s Card Set',
+    description: 'A playful set of letters and tiny prompts that turns a short-notice surprise into a meaningful experience.',
     image: '/LoveVerse.png',
     rating: 9.4,
-    bestFor: 'Sentimental partners and milestone anniversaries',
-    budget: '$30–$120',
-    planningDifficulty: 'Easy',
-    timeRequired: '30 minutes to order',
-    romanceRating: '★★★★★',
+    bestFor: 'Busy couples or delayed shoppers',
+    budget: '₹500–₹1,800',
+    planningDifficulty: 'Very Easy',
+    timeRequired: '30 minutes',
+    romanceRating: '★★★★☆',
     adventureRating: '★☆☆☆☆',
   },
 ];
 
-const bestGifts = [
-  { name: 'Love Story Book', description: 'A professionally bound book of your relationship — photos, letters, and milestones in one beautiful volume.', bestFor: 'Anniversaries & long-term couples', budget: '$40–$90', icon: BookOpen },
-  { name: 'Custom Jewelry', description: 'Engraved necklaces, coordinate bracelets, or birthstone rings that carry meaning close to the heart.', bestFor: 'Romantic partners at any stage', budget: '$50–$500', icon: Diamond },
-  { name: 'Memory Box', description: 'A curated collection of keepsakes — ticket stubs, notes, photos — that capture your journey together.', bestFor: 'Sentimental partners', budget: '$25–$80', icon: Gift },
-  { name: 'Romantic Getaway', description: 'An escape to a cozy cabin, beach resort, or mountain retreat designed for connection.', bestFor: 'Adventurous couples', budget: '$300–$2,500', icon: Plane },
-  { name: 'Custom Portrait', description: 'An illustrated or painted portrait of the two of you, capturing a favorite moment or style.', bestFor: 'Creative partners', budget: '$50–$200', icon: Palette },
-  { name: 'Love Letter Collection', description: 'A set of heartfelt handwritten letters — or a premium printed collection — expressing your feelings.', bestFor: 'Deeply romantic souls', budget: '$15–$60', icon: Heart },
-  { name: 'Star Map', description: 'A celestial chart of the night sky from your most meaningful date.', bestFor: 'Dreamers & stargazers', budget: '$30–$120', icon: Sparkles },
-  { name: 'Experience Voucher', description: 'A ticket to a shared adventure — cooking class, hot air balloon, spa day, or concert.', bestFor: 'Experience-seekers', budget: '$50–$500', icon: Compass },
-  { name: 'Photo Album', description: 'A beautifully designed album documenting your favorite memories together.', bestFor: 'Visual storytellers', budget: '$25–$100', icon: Camera },
-  { name: 'Luxury Watch', description: 'A timeless timepiece with a personal engraving that marks your anniversary.', bestFor: 'Style-conscious partners', budget: '$200–$2,000', icon: Clock3 },
+const valentinesGiftIdeas = [
+  { name: 'Valentine\'s Date-Night Envelope Set', description: 'A set of handwritten notes, a few “open when” prompts, and a simple date-night plan that feels personal and memorable.', bestFor: 'Couples who want a meaningful evening', budget: '₹500–₹2,000', icon: Heart },
+  { name: 'Conversation Card Deck for Couples', description: 'Questions designed for deeper connection, playful laughter, and an easy way to build a more intimate Valentine\'s night.', bestFor: 'Couples who enjoy talking and listening', budget: '₹600–₹1,800', icon: BookOpen },
+  { name: 'Two-Person Breakfast-in-Bed Kit', description: 'A romantic morning setup with pastries, coffee, a handwritten note, and a quiet early Valentine\'s ritual.', bestFor: 'Slow, intimate mornings', budget: '₹800–₹2,500', icon: Coffee },
+  { name: 'Valentine\'s Movie Night Bundle', description: 'A curated movie-night box with snacks, cozy throws, their favorite films, and a note that sets the tone for the evening.', bestFor: 'Low-key but memorable nights in', budget: '₹700–₹2,200', icon: Film },
+  { name: 'Open-When Valentine\'s Letter Set', description: 'A beautifully written series of letters for different moments — before the date, after dinner, on a busy week, and for a future day.', bestFor: 'Longer-distance or emotionally expressive partners', budget: '₹600–₹2,000', icon: Gift },
+  { name: 'Hidden-Message Chocolate Box', description: 'A themed chocolate box with notes tucked inside, turning a classic treat into a personal keepsake.', bestFor: 'Sweet, playful gifting', budget: '₹500–₹1,500', icon: Sparkle },
+  { name: 'Couple\'s Playlist Card', description: 'A physical card listing songs that remind you of each other, paired with a simple listening night or drive together.', bestFor: 'Music-loving couples', budget: '₹300–₹1,000', icon: Music },
+  { name: 'Love Coupon Book', description: 'A printable or handmade set of small promises — breakfast date, movie night, back-rub, favorite dessert run — that feel personal and useful.', bestFor: 'Partners who value thoughtful gestures', budget: '₹300–₹1,200', icon: Bookmark },
+  { name: 'Valentine\'s Picnic Basket', description: 'A soft picnic setup with snacks, blankets, a handwritten note, and a place to enjoy time together outdoors.', bestFor: 'Couples who prefer relaxed romance', budget: '₹1,000–₹3,500', icon: Compass },
+  { name: 'Midnight Dessert Surprise', description: 'A surprise dessert delivery or homemade treats paired with a short note that makes the evening feel intentionally romantic.', bestFor: 'Late-night celebrations', budget: '₹700–₹2,000', icon: Utensils },
+  { name: 'Favorite-Memory Card Set', description: 'Cards that highlight your favorite shared memories, small details you love, and what made your relationship feel special.', bestFor: 'Sentimental couples', budget: '₹400–₹1,500', icon: Star },
+  { name: 'Two-Person Puzzle Night', description: 'A puzzle, cozy drinks, and a tiny challenge designed to bring you together in an intentionally unhurried way.', bestFor: 'Quiet, interactive evenings', budget: '₹500–₹1,800', icon: CheckSquare },
 ];
 
-const luxuryItems = [
-  { name: 'Luxury Jewelry', description: 'Designer necklaces, diamond studs, or custom gemstone pieces that last a lifetime.', bestFor: 'Elegant partners', budget: '$500–$5,000', icon: Diamond },
-  { name: 'Private Dinner', description: 'A chef-curated dining experience at home or an exclusive restaurant with a personal menu.', bestFor: 'Foodie couples', budget: '$200–$1,000', icon: Utensils },
-  { name: 'Luxury Resort', description: 'A 5-star weekend escape with spa access, fine dining, and breathtaking views.', bestFor: 'Relaxation seekers', budget: '$800–$4,000', icon: Bath },
-  { name: 'Designer Accessories', description: 'Handbags, scarves, belts, or shoes from the world\'s most celebrated fashion houses.', bestFor: 'Fashion lovers', budget: '$300–$3,000', icon: Gem },
-  { name: 'Fine Fragrance Collection', description: 'A curated set of niche perfumes or colognes that become their signature scent.', bestFor: 'Scent-driven romantics', budget: '$100–$500', icon: Sparkle },
+const affordableGiftIdeas = [
+  { name: 'Handwritten Love Note Set', description: 'A stack of notes with little reminders of what you love, admire, and hope for together.', bestFor: 'Small but meaningful gifts', budget: '₹300–₹800', icon: Heart },
+  { name: 'Mini Date Kit', description: 'A simple kit including snacks, a playlist card, and a tiny planned experience for the evening.', bestFor: 'Budget-conscious romance', budget: '₹500–₹1,200', icon: Gift },
+  { name: 'Coffee or Dessert Date Voucher', description: 'A cute card that promises a favorite coffee, dessert, or walk together on a specific date.', bestFor: 'Low-pressure Valentine\'s plans', budget: '₹400–₹1,000', icon: Coffee },
+  { name: 'Personalized Bookmark or Keepsake', description: 'A thoughtful small item with your initials, a date, or a short phrase that carries meaning.', bestFor: 'Practical but sentimental gifts', budget: '₹400–₹1,500', icon: Bookmark },
+  { name: 'Valentine\'s Care Package', description: 'A small box with their favorite snacks, a soft scent, a note, and a tiny token that feels considered.', bestFor: 'Quick surprise gifting', budget: '₹700–₹1,800', icon: Gift },
 ];
 
-const personalizedItems = [
-  { name: 'Custom Star Map', description: 'A framed print of the stars from your most meaningful night together.', bestFor: 'Dreamers', budget: '$30–$120', icon: Star },
-  { name: 'Coordinates Jewelry', description: 'Necklace or bracelet engraved with the GPS coordinates of where you met, got engaged, or married.', bestFor: 'Minimalist romantics', budget: '$40–$200', icon: MapPin },
-  { name: 'Photo Album', description: 'A premium lay-flat album printed on archival paper with your story in pictures.', bestFor: 'Memory keepers', budget: '$35–$150', icon: Camera },
-  { name: 'Custom Portrait', description: 'An original illustration or watercolor of the two of you by a commissioned artist.', bestFor: 'Art lovers', budget: '$50–$250', icon: Palette },
-  { name: 'Memory Book', description: 'A fill-in-the-blank keepsake book that captures your relationship timeline.', bestFor: 'Journaling couples', budget: '$20–$60', icon: BookOpen },
+const bestGifts = valentinesGiftIdeas;
+const uniqueGiftIdeas = valentinesGiftIdeas.slice(0, 8);
+const herGiftIdeas = [
+  { name: 'Valentine\'s Morning Surprise Box', description: 'A small box of her favorite breakfast items, flowers, and a note that makes the start of the day feel intentional.', bestFor: 'Thoughtful, romantic mornings', budget: '₹800–₹2,500', icon: Heart },
+  { name: 'Memory Lane Card Set', description: 'Cards that capture your best moments together, from your first date to the little things you now take for granted.', bestFor: 'Sentimental gift givers', budget: '₹500–₹1,800', icon: BookOpen },
+  { name: 'Intimate Date-Night Box', description: 'A curated box with a playlist, candle, sweets, and a handwritten plan for the evening ahead.', bestFor: 'Couples who love intentional rituals', budget: '₹1,200–₹3,000', icon: Sparkle },
+  { name: 'Weekend-Ready Romantic Kit', description: 'A simple set with a dressy detail, a thoughtful note, and a plan for a memorable evening together.', bestFor: 'Relationship milestones', budget: '₹1,500–₹4,000', icon: Gift },
 ];
-
-const experienceItems = [
-  { name: 'Private Dinner', description: 'An intimate candlelit dinner with a personal chef and custom menu.', bestFor: 'Romantic evenings', budget: '$150–$600', icon: Heart },
-  { name: 'Weekend Escape', description: 'A two-day retreat to a charming bed & breakfast or luxury glampsite.', bestFor: 'Busy couples needing recharge', budget: '$400–$1,500', icon: Tent },
-  { name: 'Spa Day', description: 'Couples massage, facials, and wellness treatments at a premier spa.', bestFor: 'Stress relief', budget: '$200–$800', icon: Bath },
-  { name: 'Hot Air Balloon', description: 'A sunrise or sunset balloon ride with champagne and panoramic views.', bestFor: 'Adventurous spirits', budget: '$250–$600', icon: Sailboat },
-  { name: 'Wine Tasting', description: 'A guided tour of vineyards with curated wine and cheese pairings.', bestFor: 'Connoisseurs', budget: '$80–$250', icon: Coffee },
-  { name: 'Cooking Class', description: 'A couples cooking class where you learn to make a romantic meal together.', bestFor: 'Hands-on learners', budget: '$60–$200', icon: Utensils },
+const himGiftIdeas = [
+  { name: 'His Favorite Coffee & Notes Kit', description: 'A practical but personal set built around a ritual he enjoys and a few notes about why he matters to you.', bestFor: 'Practical romantics', budget: '₹600–₹1,800', icon: Coffee },
+  { name: 'Mini Adventure Date Card', description: 'A small experience card promising a walk, outing, game night, or favorite food plan built around his interests.', bestFor: 'Low-pressure gifting', budget: '₹700–₹2,200', icon: Compass },
+  { name: 'Shared Hobby Night Box', description: 'A quiet, useful gift that supports a hobby he already loves, paired with a date-night plan.', bestFor: 'Partners who value effort over flash', budget: '₹1,000–₹3,000', icon: Gift },
+  { name: 'Open-When Card Bundle', description: 'A playful set of messages for busy weeks, stressful days, or future date ideas that keep the romance alive.', bestFor: 'Long-term partners', budget: '₹500–₹1,500', icon: Heart },
+];
+const couplesGiftIdeas = [
+  { name: 'Valentine\'s Breakfast Date Kit', description: 'A shared morning ritual with pastries, flowers, and a handwritten note that turns the day into a memory.', bestFor: 'Couples celebrating together', budget: '₹800–₹2,500', icon: Coffee },
+  { name: 'At-Home Tasting Night', description: 'A tiny tasting menu of chocolates, desserts, or favorite drinks paired with a quiet evening in.', bestFor: 'Cozy, intimate dates', budget: '₹700–₹2,000', icon: Utensils },
+  { name: 'Love-Themed Book Pairing', description: 'Two books or one book and a note that turns reading into a shared ritual with a romantic twist.', bestFor: 'Book lovers', budget: '₹600–₹2,000', icon: BookOpen },
+  { name: 'Date-Night Dice or Prompt Jar', description: 'A fun tool for choosing a small gesture, plan, or adventure when you want to keep the evening spontaneous.', bestFor: 'Playful couples', budget: '₹400–₹1,200', icon: Sparkles },
+];
+const budgetGuide = [
+  { title: 'Under ₹1,000', description: 'Simple, heartfelt Valentine\'s gifts such as notes, snacks, small keepsakes and a thoughtful date plan.', icon: Heart },
+  { title: '₹1,000–₹2,000', description: 'Great for mini-date kits, memory cards, small boxes and curated at-home experiences.', icon: Gift },
+  { title: '₹2,000–₹5,000', description: 'Ideal for meaningful date-night setups, premium care packages and shared memory gifts.', icon: Star },
+  { title: '₹5,000+', description: 'Best when the gift is tied to a shared experience, a milestone, or a meaningful keepsake.', icon: Diamond },
 ];
 
 const relationshipLength = [
@@ -236,42 +249,20 @@ const relationshipLength = [
 ];
 
 const personalitySections = [
-  { label: 'Romantic', icon: Heart, items: ['Candles & Roses', 'Love Letter Set', 'Satin Robe'] },
-  { label: 'Luxury', icon: Diamond, items: ['Designer Jewelry', 'Private Suite', 'Curated Gift Box'] },
-  { label: 'Adventure', icon: Zap, items: ['Hot Air Balloon', 'Weekend Escape', 'Adventure Tour'] },
-  { label: 'Travel', icon: Plane, items: ['Travel Journal', 'Couples Passport Holder', 'Photo Travel Map'] },
-  { label: 'Foodie', icon: Coffee, items: ['Wine Tasting', 'Private Cooking Class', 'Charcuterie Gift Set'] },
-  { label: 'Creative', icon: Lightbulb, items: ['DIY Keepsake Kit', 'Custom Art Print', 'Scrapbook'] },
-];
-
-const zodiacSections = [
-  { sign: 'Aries', element: 'Fire', gift: 'Adventure experience, bold red jewelry, or a spontaneous weekend trip.' },
-  { sign: 'Taurus', element: 'Earth', gift: 'Luxury spa set, gourmet gift basket, or a high-quality cashmere throw.' },
-  { sign: 'Gemini', element: 'Air', gift: 'A witty custom book, tech gadget, or tickets to a show or event.' },
-  { sign: 'Cancer', element: 'Water', gift: 'A sentimental memory box, custom family portrait, or a cozy home experience.' },
-  { sign: 'Leo', element: 'Fire', gift: 'Designer accessories, a statement watch, or a glamorous photoshoot experience.' },
-  { sign: 'Virgo', element: 'Earth', gift: 'A curated self-care kit, personalized planner, or a high-quality leather journal.' },
-  { sign: 'Libra', element: 'Air', gift: 'Beautiful art piece, luxury perfume, or a couples painting class.' },
-  { sign: 'Scorpio', element: 'Water', gift: 'A deep, personal letter set, a private intimate dinner, or a mystery getaway.' },
-  { sign: 'Sagittarius', element: 'Fire', gift: 'Travel gear, an adventure voucher, or a bucket list journal for two.' },
-  { sign: 'Capricorn', element: 'Earth', gift: 'A timeless watch, investment jewelry, or a luxury business accessory.' },
-  { sign: 'Aquarius', element: 'Air', gift: 'A unique tech gift, subscription to a creative service, or a donation in their name.' },
-  { sign: 'Pisces', element: 'Water', gift: 'A dreamy star map, music box, or a romantic beach escape.' },
-];
-
-const occupationSections = [
-  { role: 'Doctors', icon: Stethoscope, gift: 'A premium stethoscope engraving, spa recovery kit, or a luxury watch for the wrist that saves lives.' },
-  { role: 'Teachers', icon: GraduationCap, gift: 'A personalized classroom plaque, a weekend retreat, or a curated relaxation box for after-school hours.' },
-  { role: 'Engineers', icon: Cpu, gift: 'A high-end gadget, a custom mechanical keyboard, or a subscription to a premium tech service.' },
-  { role: 'Entrepreneurs', icon: Briefcase, gift: 'A leather-bound planner, a networking experience, or a luxury desk accessory that inspires.' },
+  { label: 'The Planner', icon: Calendar, items: ['A Valentine’s itinerary', 'A reservation surprise', 'A scheduled date plan'] },
+  { label: 'The Homebody', icon: Heart, items: ['Movie-night box', 'Dessert date setup', 'Cozy indoor surprise'] },
+  { label: 'The Food Lover', icon: Coffee, items: ['Breakfast surprise', 'Tasting night', 'Favorite dessert pairing'] },
+  { label: 'The Sentimental Partner', icon: BookOpen, items: ['Memory cards', 'Love letter set', 'Time capsule moment'] },
+  { label: 'The Playful Partner', icon: Sparkles, items: ['Couple challenge', 'Prompt deck', 'Scavenger-hunt date'] },
+  { label: 'The Adventurous Partner', icon: Zap, items: ['Surprise outing', 'Day-trip plan', 'Activity challenge'] },
 ];
 
 const stageSections = [
-  { title: 'New Relationship', description: 'Keep it sweet, simple, and sincere. Choose gifts that show you care without overwhelming them.', items: ['A handwritten letter', 'A custom charm', 'A coffee date voucher'] },
-  { title: 'Dating', description: 'Focus on shared experiences and personal details that show you know each other well.', items: ['A couples cookbook', 'A photo memory book', 'A date night package'] },
-  { title: 'Engaged', description: 'Choose keepsakes that honor the promise ahead and the story you are building together.', items: ['A proposal keepsake box', 'Personalized rings', 'Plan a mini celebration retreat'] },
-  { title: 'Married', description: 'Celebrate the strength of your bond with gifts that feel timeless and thoughtful.', items: ['A custom anniversary book', 'Luxury bedding', 'A private dinner'] },
-  { title: 'Long-Term', description: 'Choose gifts that honor the comfort, history, and shared routine of your partnership.', items: ['A memory jar', 'Anniversary tradition kit', 'A customized travel map'] },
+  { title: 'New Relationship', description: 'Keep it sweet, simple, and sincere. The goal is warmth and comfort rather than pressure or over-commitment.', items: ['A handwritten note', 'A low-key date idea', 'A playful surprise that feels personal'] },
+  { title: 'Dating', description: 'Focus on shared rituals and tiny details that make the day feel considered rather than generic.', items: ['A homemade dessert plan', 'A favorite-movie night box', 'A memory card set'] },
+  { title: 'Engaged', description: 'Celebrate the excitement of what is next without turning the day into a wedding milestone event.', items: ['A date-night itinerary', 'A keepsake box with future plans', 'A thoughtful surprise dinner'] },
+  { title: 'Married', description: 'Lean into comfort, routine, and connection. Valentine’s is a reminder to make an ordinary week feel intentional.', items: ['A slow breakfast surprise', 'An at-home date ritual', 'A handwritten love letter'] },
+  { title: 'Long-Term', description: 'Revisit a favorite tradition or create a new one. The best gifts build on the story you already share.', items: ['A memory jar', 'A repeat Valentine’s ritual', 'A future date plan'] },
 ];
 
 const loveVerseStories = [
@@ -303,39 +294,54 @@ const loveVerseStories = [
 
 const faqItems = [
   {
-    question: 'What is the best Valentine\'s Day gift for her?',
+    question: 'What is the best Valentine\'s Day gift?',
     answer:
-      'The best gift is one that feels personal and thoughtful — something that reflects her personality, your shared story, and the moments that matter most to both of you.',
+      'The best Valentine\'s Day gift is one that matches your relationship, feels personal, and reflects a moment or detail only you two share.',
   },
   {
-    question: 'How do I choose a last minute Valentine\'s gift?',
+    question: 'What should I gift my girlfriend on Valentine\'s Day?',
     answer:
-      'Opt for digital gifts, experience vouchers, printable keepsakes, or same-day delivery items that still feel curated and meaningful. Presentation and a thoughtful note make last-minute gifts feel intentional.',
+      'A thoughtful gift for your girlfriend usually combines a personal touch with an experience or shared ritual, such as a handwritten note, date-night kit, or small keepsake tied to your history together.',
   },
   {
-    question: 'What is a romantic Valentine\'s gift for a boyfriend?',
+    question: 'What should I gift my boyfriend on Valentine\'s Day?',
     answer:
-      'Romantic gifts for boyfriends can include personalized keepsakes, adventure experiences, luxury accessories, or a gift tied to a shared memory or goal.',
+      'A thoughtful gift for your boyfriend can be practical, playful, or experiential — the key is to match his interests and your shared plans without forcing a generic “boyfriend gift” formula.',
   },
   {
-    question: 'Why are personalized Valentine\'s gifts so powerful?',
+    question: 'What are unique Valentine\'s Day gifts?',
     answer:
-      'Personalized gifts show that you invested time and attention in choosing something unique. They feel more memorable because they reflect a connection only the two of you share.',
+      'Unique Valentine\'s gifts are often small but highly personal: letter sets, memory cards, a date-night envelope, a playlist card, or a care package built around an inside joke or favorite tradition.',
   },
   {
-    question: 'Can DIY gifts be better than store-bought presents?',
+    question: 'What are good Valentine\'s Day gifts for couples?',
     answer:
-      'Yes, when done with care. DIY gifts that celebrate your relationship story and add a thoughtful touch often feel more emotional and memorable than something generic from a shelf.',
+      'Couples gifts often work best when they invite time together, such as a movie-night bundle, picnic basket, shared memory kit, or a date experience with a meaningful note attached.',
+  },
+  {
+    question: 'What should I give someone in a new relationship for Valentine\'s Day?',
+    answer:
+      'Choose something low-pressure, thoughtful, and easy to enjoy together — a mini date kit, short letter set, dessert surprise, or relaxed activity that feels personal without feeling too intense.',
+  },
+  {
+    question: 'What are affordable Valentine\'s Day gifts?',
+    answer:
+      'Affordable Valentine\'s gifts can still feel meaningful when they are thoughtful and specific. Notes, dessert treats, a planned date, a small keepsake, or a care package often create more emotion than a higher price tag.',
+  },
+  {
+    question: 'What are good last-minute Valentine\'s Day gifts?',
+    answer:
+      'Last-minute gifts work well when they are simple but intentional: a handwritten card set, a favorite dessert, a movie-night bundle, a same-day date plan, or a small keepsake tied to a shared memory.',
   },
   {
     question: 'How much should I spend on a Valentine\'s Day gift?',
     answer:
-      'There is no fixed rule, but thoughtful spending matters more than the amount. A $30 gift chosen with care can mean more than a $300 gift chosen without thought. Focus on meaning over price.',
+      'There is no fixed amount. The most meaningful gifts usually reflect thought, timing, and relevance to your relationship rather than a strict budget rule.',
   },
   {
-    question: 'What are the most popular Valentine\'s Day gifts in 2026?',
+    question: 'What makes a Valentine\'s Day gift feel meaningful?',
     answer:
-      'Personalized keepsakes, experience-based gifts like cooking classes or weekend getaways, luxury self-care items, and custom jewelry lead the trends for 2026.',
+      'A meaningfully romantic gift usually includes a personal detail, a shared reference, and a little effort in presentation or planning. Thoughtfulness matters more than price.',
   },
 ];
 
@@ -365,16 +371,16 @@ const decisionGuide = [
 ];
 
 const planningChecklist = [
-  'Set a budget for the gift and any accompanying experience',
-  'Listen for hints or note their wish list items',
-  'Research and select the perfect gift at least 2 weeks in advance',
-  'Order early to avoid shipping delays',
-  'Plan how you\'ll present the gift (wrapping, setting, timing)',
-  'Write a heartfelt note to accompany the gift',
-  'Arrange any complementary experiences (dinner, outing)',
-  'Prepare a backup plan if the main gift is delayed',
-  'Test any tech or personalized items before the day',
-  'Document the moment — take a photo or video of the gift giving',
+  'Set a Valentine\'s budget that feels comfortable and realistic',
+  'Think about the kind of moment you want to create — at home, out, or somewhere in between',
+  'Choose the gift based on how you know them, not on generic category pressure',
+  'Order early if the gift needs delivery, engraving, or special packaging',
+  'Plan how you\'ll present it so the timing feels intentional, not rushed',
+  'Write a short note that explains why you chose it and what it means to you',
+  'Add one small ritual or touch that makes the gift feel distinctly Valentine\'s',
+  'Have a backup plan if the main idea falls through at the last minute',
+  'Keep the experience simple and personal rather than overly elaborate',
+  'Capture the moment so the memory feels part of the story, not just the purchase',
 ];
 
 // ─── COMPONENTS ───────────────────────────────────────────────
@@ -615,14 +621,9 @@ function TableOfContents() {
     { id: 'featured-collections', label: 'Collections' },
     { id: 'editor-choice', label: 'Editor\'s Choice' },
     { id: 'best-gifts', label: 'Best Gifts' },
-    { id: 'comparison-guide', label: 'Compare' },
-    { id: 'luxury-gifts', label: 'Luxury' },
-    { id: 'personalized-gifts', label: 'Personalized' },
-    { id: 'experience-gifts', label: 'Experiences' },
-    { id: 'decision-guide', label: 'Decision Guide' },
-    { id: 'by-personality', label: 'By Personality' },
-    { id: 'gifts-for-girlfriend', label: 'For Her' },
-    { id: 'gifts-for-boyfriend', label: 'For Him' },
+    { id: 'unique-gifts', label: 'Unique Picks' },
+    { id: 'gifts-for-couples', label: 'For Couples' },
+    { id: 'budget-guide', label: 'Budget' },
     { id: 'faq', label: 'FAQ' },
   ];
 
@@ -697,23 +698,19 @@ const schema = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'WebPage',
+      '@type': 'CollectionPage',
       '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts',
       url: 'https://www.myloveverse.com/gifts/valentines-day-gifts',
-      name: "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas | LoveVerse",
+      name: "Best Valentine's Day Gifts (2026): Unique & Thoughtful Ideas | LoveVerse",
       description:
-        'Discover 101 curated Valentine\'s Day gifts for every relationship. Expert-recommended romantic, luxury, personalized & experience-based ideas.',
+        'Discover thoughtful Valentine\'s Day gift ideas for 2026, including romantic date-night surprises, meaningful keepsakes, and budget-friendly ways to celebrate the season.',
       isPartOf: { '@id': 'https://www.myloveverse.com/#website' },
       about: { '@id': 'https://www.myloveverse.com/#organization' },
       datePublished: '2026-01-01',
-      dateModified: '2026-07-21',
+      dateModified: '2026-09-15',
       breadcrumb: { '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#breadcrumb' },
       primaryImageOfPage: { '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#hero-image' },
       inLanguage: 'en-US',
-      speakable: {
-        '@type': 'SpeakableSpecification',
-        cssSelector: ['h1', 'h2', '#editor-choice .item-description'],
-      },
     },
     {
       '@type': 'ImageObject',
@@ -748,17 +745,17 @@ const schema = {
     {
       '@type': 'Article',
       '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#article',
-      headline: "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas | LoveVerse",
+      headline: "Best Valentine's Day Gifts (2026): Unique & Thoughtful Ideas | LoveVerse",
       description:
-        'Discover 101 curated Valentine\'s Day gifts for every relationship. Expert-recommended romantic, luxury, personalized & experience-based ideas.',
-      name: "101 Best Valentine's Day Gifts (2026)",
+        'Discover thoughtful Valentine\'s Day gifts for 2026, including romantic date-night surprises, meaningful keepsakes, and budget-friendly ways to celebrate the season.',
+      name: "Best Valentine's Day Gifts (2026)",
       author: [{ '@type': 'Organization', name: 'LoveVerse Editorial Team' }],
       publisher: { '@type': 'Organization', name: 'LoveVerse' },
       url: 'https://www.myloveverse.com/gifts/valentines-day-gifts',
       mainEntityOfPage: 'https://www.myloveverse.com/gifts/valentines-day-gifts',
       image: { '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#hero-image' },
       datePublished: '2026-01-01',
-      dateModified: '2026-07-21',
+      dateModified: '2026-09-15',
     },
     {
       '@type': 'FAQPage',
@@ -770,46 +767,16 @@ const schema = {
       })),
     },
     {
-      '@type': 'HowTo',
-      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#howto',
-      name: 'How to Choose the Perfect Valentine\'s Day Gift',
-      description: 'A step-by-step guide to selecting a Valentine\'s Day gift that feels personal and meaningful.',
-      step: [
-        { '@type': 'HowToStep', position: 1, name: 'Set your budget', text: 'Determine how much you want to spend.' },
-        { '@type': 'HowToStep', position: 2, name: 'Consider their personality', text: 'Think about what they love and value.' },
-        { '@type': 'HowToStep', position: 3, name: 'Choose a gift category', text: 'Luxury, personalized, experience, or sentimental.' },
-        { '@type': 'HowToStep', position: 4, name: 'Add a personal touch', text: 'Include a handwritten note or custom detail.' },
-        { '@type': 'HowToStep', position: 5, name: 'Plan the presentation', text: 'Wrap beautifully and choose the right moment.' },
-      ],
-    },
-    {
       '@type': 'ItemList',
       '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#gift-list',
-      itemListElement: bestGifts.map((item, index) => ({
+      itemListElement: valentinesGiftIdeas.map((item, index) => ({
         '@type': 'ListItem',
         position: index + 1,
         name: item.name,
         description: item.description,
         url: `https://www.myloveverse.com/gifts/valentines-day-gifts#best-gifts`,
       })),
-      numberOfItems: bestGifts.length,
-    },
-    {
-      '@type': 'Review',
-      '@id': 'https://www.myloveverse.com/gifts/valentines-day-gifts/#review',
-      itemReviewed: {
-        '@type': 'CreativeWork',
-        name: "LoveVerse Valentine's Day Gift Guide 2026",
-      },
-      author: { '@type': 'Organization', name: 'LoveVerse Editorial Team' },
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: '4.8',
-        bestRating: '5',
-        worstRating: '1',
-      },
-      reviewBody: 'Comprehensive Valentine\'s Day gift guide covering 101 curated ideas across luxury, personalized, experience, and sentimental categories with expert recommendations.',
-      datePublished: '2026-01-01',
+      numberOfItems: valentinesGiftIdeas.length,
     },
   ],
 };
@@ -849,13 +816,12 @@ export default function ValentinesDayGiftsPage() {
                 </motion.p>
                 <motion.div variants={fadeUp} className="mt-6 space-y-2">
                   <h1 className="text-6xl font-light tracking-tight text-white sm:text-7xl lg:text-8xl">
-                    VALENTINE'S
-                    <span className="mt-2 block">DAY GIFTS</span>
+                    50 Best Valentines
+                    <span className="mt-2 block">Day Gifts for 2026</span>
                   </h1>
                 </motion.div>
                 <motion.p variants={fadeUp} className="mt-6 max-w-6xl text-2xl font-light leading-relaxed text-white/80">
-                  101 Romantic, Luxury &<br />
-                  Personalized Gift Ideas
+                  Unique, thoughtful ideas for her, him, couples, and every relationship stage.
                 </motion.p>
                 <motion.p variants={fadeUp} className="mt-6 max-w-xl text-base leading-relaxed text-white/60">
                   The gifts they remember are never the most expensive. They're the ones that say:&nbsp;
@@ -892,7 +858,7 @@ export default function ValentinesDayGiftsPage() {
                       <p className="mt-2 text-sm text-white/60">Curated collection of the finest Valentine's selections for every love story.</p>
                     </div>
                     <div className="grid grid-cols-2 gap-3">
-                      {['Luxury', 'Personalized', 'Experiences', 'Keepsakes'].map((badge) => (
+                      {['Unique', 'Thoughtful', 'Affordable', 'Last-Minute'].map((badge) => (
                         <div key={badge} className="border border-white/10 bg-white/[0.03] px-4 py-3 text-center transition hover:bg-white/[0.06]">
                           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A96E]">
                             {badge}
@@ -902,7 +868,7 @@ export default function ValentinesDayGiftsPage() {
                     </div>
                     <div className="flex items-center gap-3 border-t border-white/10 pt-4">
                       <Shield className="h-4 w-4 text-[#C9A96E]" aria-hidden="true" />
-                      <p className="text-[10px] uppercase tracking-[0.2em] text-white/40">Expert Curated · Updated 2026</p>
+                      <p className="text-[10px] uppercase tracking-[0.2em] text-white/40">LoveVerse Editorial Selection · Updated 2026</p>
                     </div>
                   </div>
                 </div>
@@ -918,13 +884,9 @@ export default function ValentinesDayGiftsPage() {
               { label: 'Featured', href: '#featured-collections' },
               { label: "Editor's Choice", href: '#editor-choice' },
               { label: 'Best Gifts', href: '#best-gifts' },
-              { label: 'Compare', href: '#comparison-guide' },
-              { label: 'By Length', href: '#relationship-length' },
-              { label: 'By Personality', href: '#by-personality' },
-              { label: 'Luxury', href: '#luxury-gifts' },
-              { label: 'For Her', href: '#gifts-for-girlfriend' },
-              { label: 'For Him', href: '#gifts-for-boyfriend' },
-              { label: 'Stories', href: '#stories' },
+              { label: 'Unique Picks', href: '#unique-gifts' },
+              { label: 'For Couples', href: '#gifts-for-couples' },
+              { label: 'Budget', href: '#budget-guide' },
               { label: 'FAQ', href: '#faq' },
             ].map((link) => (
               <a
@@ -1023,8 +985,8 @@ export default function ValentinesDayGiftsPage() {
                         <Award className="h-6 w-6 text-[#C9A96E]" aria-hidden="true" />
                       </div>
                       <div>
-                        <h3 className="text-sm font-semibold text-[#111111]">Expert Curation</h3>
-                        <p className="mt-1 text-xs leading-relaxed text-[#666]">Every gift is reviewed by our editorial team for quality, meaning, and emotional impact.</p>
+                        <h3 className="text-sm font-semibold text-[#111111]">Valentine's-first curation</h3>
+                        <p className="mt-1 text-xs leading-relaxed text-[#666]">We focus on gifts that fit the occasion, a relationship stage, and the kind of moment you want to create.</p>
                       </div>
                     </div>
                     <div className="flex items-start gap-4">
@@ -1032,8 +994,8 @@ export default function ValentinesDayGiftsPage() {
                         <Shield className="h-6 w-6 text-[#C9A96E]" aria-hidden="true" />
                       </div>
                       <div>
-                        <h3 className="text-sm font-semibold text-[#111111]">Trusted Recommendations</h3>
-                        <p className="mt-1 text-xs leading-relaxed text-[#666]">We only recommend gifts we believe in. No paid placements in our curated lists.</p>
+                        <h3 className="text-sm font-semibold text-[#111111]">Relationship-focused guidance</h3>
+                        <p className="mt-1 text-xs leading-relaxed text-[#666]">The best gifts here are chosen for emotional fit, usefulness, and how naturally they fit a real Valentine’s plan.</p>
                       </div>
                     </div>
                     <div className="flex items-start gap-4">
@@ -1042,7 +1004,7 @@ export default function ValentinesDayGiftsPage() {
                       </div>
                       <div>
                         <h3 className="text-sm font-semibold text-[#111111]">Updated for 2026</h3>
-                        <p className="mt-1 text-xs leading-relaxed text-[#666]">This guide is refreshed annually with the latest trends, products, and expert insights.</p>
+                        <p className="mt-1 text-xs leading-relaxed text-[#666]">This guide is reviewed and refreshed for the current Valentine’s season with relevant, timely ideas.</p>
                       </div>
                     </div>
                     <div className="flex items-start gap-4">
@@ -1050,8 +1012,8 @@ export default function ValentinesDayGiftsPage() {
                         <Users className="h-6 w-6 text-[#C9A96E]" aria-hidden="true" />
                       </div>
                       <div>
-                        <h3 className="text-sm font-semibold text-[#111111]">Community Driven</h3>
-                        <p className="mt-1 text-xs leading-relaxed text-[#666]">Our recommendations are shaped by thousands of real couples and real love stories.</p>
+                        <h3 className="text-sm font-semibold text-[#111111]">Useful, not inflated</h3>
+                        <p className="mt-1 text-xs leading-relaxed text-[#666]">We keep the focus on meaningful Valentine’s ideas instead of broad, duplicate collections that compete with other gift pages.</p>
                       </div>
                     </div>
                   </div>
@@ -1072,8 +1034,7 @@ export default function ValentinesDayGiftsPage() {
                     Standout selections our editors trust
                   </motion.h2>
                   <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#555]">
-                    Each pick is tested, reviewed, and chosen for its ability to deliver an unforgettable Valentine's moment.
-                    <br />Last updated: July 2026
+                    Each pick is chosen to feel memorable, thoughtful, and appropriate for the season — without overcomplicating the gift-giving decision.
                   </motion.p>
                 </motion.div>
                 <motion.div
@@ -1204,8 +1165,8 @@ export default function ValentinesDayGiftsPage() {
 
               <SectionSeparator />
 
-              {/* ─── LUXURY GIFTS ─── */}
-              <section id="luxury-gifts" className="scroll-mt-24 bg-[#111111] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-20">
+              {/* ─── UNIQUE GIFTS ─── */}
+              <section id="unique-gifts" className="scroll-mt-24 py-20">
                 <motion.div
                   initial="hidden"
                   whileInView="visible"
@@ -1213,67 +1174,12 @@ export default function ValentinesDayGiftsPage() {
                   variants={staggerContainer}
                   className="mb-12 text-center"
                 >
-                  <SectionBadge label="Luxury Valentine's Gifts" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-white sm:text-4xl lg:text-5xl">
-                    Indulgent, timeless, unforgettable
-                  </motion.h2>
-                  <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-white/50">
-                    For those who believe the best things in life are both beautiful and meaningful.
-                  </motion.p>
-                </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-                >
-                  {luxuryItems.map((item) => {
-                    const Icon = item.icon;
-                    return (
-                      <motion.div
-                        key={item.name}
-                        variants={fadeUp}
-                        className="border border-white/10 bg-white/[0.03] p-6 transition hover:border-[#C9A96E]/50 hover:bg-white/[0.06]"
-                      >
-                        <div className="flex items-center gap-4">
-                          <div className="flex h-10 w-10 items-center justify-center bg-[#C9A96E]/10 text-[#C9A96E]">
-                            <Icon className="h-5 w-5" aria-hidden="true" />
-                          </div>
-                          <h3 className="text-lg font-medium text-white">{item.name}</h3>
-                        </div>
-                        <p className="mt-4 text-sm leading-relaxed text-white/50">{item.description}</p>
-                        <div className="mt-4 flex flex-wrap gap-2">
-                          <span className="rounded-sm bg-[#C9A96E]/20 px-2 py-1 text-[10px] font-medium text-[#C9A96E]">{item.budget}</span>
-                          <span className="rounded-sm bg-white/10 px-2 py-1 text-[10px] font-medium text-white/50">{item.bestFor}</span>
-                        </div>
-                      </motion.div>
-                    );
-                  })}
-                </motion.div>
-                <motion.div variants={fadeUp} className="mt-12 text-center">
-                  <Link href="/gifts/luxury-romantic-gifts" className="group inline-flex items-center gap-2 border border-[#C9A96E] px-8 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A96E] transition hover:bg-[#C9A96E] hover:text-[#111111]">
-                    Explore luxury romantic gifts
-                    <ChevronRight className="h-3 w-3 transition group-hover:translate-x-1" aria-hidden="true" />
-                  </Link>
-                </motion.div>
-              </section>
-
-              {/* ─── PERSONALIZED GIFTS ─── */}
-              <section id="personalized-gifts" className="scroll-mt-24 py-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="mb-12 text-center"
-                >
-                  <SectionBadge label="Personalized Valentine's Gifts" />
+                  <SectionBadge label="Unique Valentine’s Ideas" />
                   <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Custom keepsakes for the love story only you know
+                    Thoughtful gifts that feel personal instead of generic
                   </motion.h2>
                   <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#555]">
-                    Personalized gifts show you invested time and attention. They become treasures that last far beyond February 14th.
+                    The strongest Valentine’s gifts usually include a memory, a ritual, or a note that says you noticed what matters to them.
                   </motion.p>
                 </motion.div>
                 <motion.div
@@ -1281,43 +1187,29 @@ export default function ValentinesDayGiftsPage() {
                   whileInView="visible"
                   viewport={{ once: true, margin: '-50px' }}
                   variants={staggerContainer}
-                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
+                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
                 >
-                  {personalizedItems.map((item) => {
-                    const Icon = item.icon;
+                  {uniqueGiftIdeas.map((gift) => {
+                    const Icon = gift.icon;
                     return (
-                      <motion.div
-                        key={item.name}
-                        variants={fadeUp}
-                        className="border border-[#e5ddd0] bg-[#F7F3ED] p-6 transition hover:border-[#C9A96E] hover:shadow-md"
-                      >
-                        <div className="flex items-center gap-4">
-                          <div className="flex h-10 w-10 items-center justify-center bg-white text-[#C9A96E]">
+                      <motion.div key={gift.name} variants={fadeUp} className="border border-[#e5ddd0] bg-white p-6 transition hover:border-[#C9A96E] hover:shadow-md">
+                        <div className="flex items-center gap-3">
+                          <div className="flex h-10 w-10 items-center justify-center bg-[#F7F3ED] text-[#C9A96E]">
                             <Icon className="h-5 w-5" aria-hidden="true" />
                           </div>
-                          <h3 className="text-lg font-medium text-[#111111]">{item.name}</h3>
+                          <h3 className="text-lg font-medium text-[#111111]">{gift.name}</h3>
                         </div>
-                        <p className="mt-4 text-sm leading-relaxed text-[#666]">{item.description}</p>
-                        <div className="mt-4 flex flex-wrap gap-2">
-                          <span className="rounded-sm bg-[#C9A96E]/10 px-2 py-1 text-[10px] font-medium text-[#C9A96E]">{item.budget}</span>
-                          <span className="rounded-sm bg-[#111111]/5 px-2 py-1 text-[10px] font-medium text-[#555]">{item.bestFor}</span>
-                        </div>
+                        <p className="mt-4 text-sm leading-relaxed text-[#666]">{gift.description}</p>
                       </motion.div>
                     );
                   })}
-                </motion.div>
-                <motion.div variants={fadeUp} className="mt-12 text-center">
-                  <Link href="/gifts/personalized-romantic-gifts" className="group inline-flex items-center gap-2 border border-[#111111] px-8 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#111111] transition hover:bg-[#111111] hover:text-white">
-                    Discover personalized romantic gifts
-                    <ChevronRight className="h-3 w-3 transition group-hover:translate-x-1" aria-hidden="true" />
-                  </Link>
                 </motion.div>
               </section>
 
               <SectionSeparator />
 
-              {/* ─── EXPERIENCE GIFTS ─── */}
-              <section id="experience-gifts" className="scroll-mt-24 py-20">
+              {/* ─── GIFTS BY RECIPIENT ─── */}
+              <section id="gifts-for-couples" className="scroll-mt-24 py-20 bg-[#111111] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8">
                 <motion.div
                   initial="hidden"
                   whileInView="visible"
@@ -1325,40 +1217,95 @@ export default function ValentinesDayGiftsPage() {
                   variants={staggerContainer}
                   className="mb-12 text-center"
                 >
-                  <SectionBadge label="Experience Valentine's Gifts" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    The best gifts are the memories you make together
+                  <SectionBadge label="Valentine’s gift ideas by recipient" />
+                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-white sm:text-4xl lg:text-5xl">
+                    Choose a gift style that fits the relationship you actually have
                   </motion.h2>
-                  <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#555]">
-                    Shared experiences create stronger emotional bonds than material possessions. Here are the experiences couples cherish most.
-                  </motion.p>
+                </motion.div>
+
+                <div className="grid gap-6 lg:grid-cols-3">
+                  <div id="gifts-for-her" className="scroll-mt-24 rounded-sm border border-white/10 bg-white/[0.03] p-6">
+                    <p className="text-[10px] uppercase tracking-[0.3em] text-[#C9A96E]">For Her</p>
+                    <h3 className="mt-4 text-2xl font-light text-white">Romantic, personal, memorable</h3>
+                    <ul className="mt-6 space-y-3 text-sm leading-6 text-white/70">
+                      {herGiftIdeas.map((item) => (
+                        <li key={item.name} className="flex items-start gap-2">
+                          <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
+                          <span>{item.name}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <Link href="#best-gifts" className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A96E]">
+                      Explore Valentine's gift ideas <ChevronRight className="h-3 w-3" aria-hidden="true" />
+                    </Link>
+                  </div>
+
+                  <div id="gifts-for-him" className="scroll-mt-24 rounded-sm border border-white/10 bg-white/[0.03] p-6">
+                    <p className="text-[10px] uppercase tracking-[0.3em] text-[#C9A96E]">For Him</p>
+                    <h3 className="mt-4 text-2xl font-light text-white">Thoughtful, useful, and personal</h3>
+                    <ul className="mt-6 space-y-3 text-sm leading-6 text-white/70">
+                      {himGiftIdeas.map((item) => (
+                        <li key={item.name} className="flex items-start gap-2">
+                          <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
+                          <span>{item.name}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <Link href="#unique-gifts" className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A96E]">
+                      See more unique Valentine’s ideas <ChevronRight className="h-3 w-3" aria-hidden="true" />
+                    </Link>
+                  </div>
+
+                  <div id="gifts-for-couples" className="scroll-mt-24 rounded-sm border border-white/10 bg-white/[0.03] p-6">
+                    <p className="text-[10px] uppercase tracking-[0.3em] text-[#C9A96E]">For Couples</p>
+                    <h3 className="mt-4 text-2xl font-light text-white">Shared moments over more stuff</h3>
+                    <ul className="mt-6 space-y-3 text-sm leading-6 text-white/70">
+                      {couplesGiftIdeas.map((item) => (
+                        <li key={item.name} className="flex items-start gap-2">
+                          <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
+                          <span>{item.name}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <Link href="#budget-guide" className="mt-6 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#C9A96E]">
+                      See budget-friendly ideas <ChevronRight className="h-3 w-3" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </div>
+              </section>
+
+              <SectionSeparator />
+
+              {/* ─── BUDGET GUIDE ─── */}
+              <section id="budget-guide" className="scroll-mt-24 py-20">
+                <motion.div
+                  initial="hidden"
+                  whileInView="visible"
+                  viewport={{ once: true, margin: '-50px' }}
+                  variants={staggerContainer}
+                  className="mb-12 text-center"
+                >
+                  <SectionBadge label="Budget Guide" />
+                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
+                    Valentine’s gifts by budget, without sacrificing meaning
+                  </motion.h2>
                 </motion.div>
                 <motion.div
                   initial="hidden"
                   whileInView="visible"
                   viewport={{ once: true, margin: '-50px' }}
                   variants={staggerContainer}
-                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
+                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
                 >
-                  {experienceItems.map((item) => {
-                    const Icon = item.icon;
+                  {budgetGuide.map((guide) => {
+                    const Icon = guide.icon;
                     return (
-                      <motion.div
-                        key={item.name}
-                        variants={fadeUp}
-                        className="border border-[#e5ddd0] bg-white p-6 transition hover:border-[#C9A96E] hover:shadow-md"
-                      >
-                        <div className="flex items-center gap-4">
-                          <div className="flex h-10 w-10 items-center justify-center bg-[#F7F3ED] text-[#C9A96E]">
-                            <Icon className="h-5 w-5" aria-hidden="true" />
-                          </div>
-                          <h3 className="text-lg font-medium text-[#111111]">{item.name}</h3>
+                      <motion.div key={guide.title} variants={fadeUp} className="border border-[#e5ddd0] bg-[#F7F3ED] p-6 transition hover:border-[#C9A96E] hover:shadow-md">
+                        <div className="flex h-12 w-12 items-center justify-center bg-white text-[#C9A96E]">
+                          <Icon className="h-5 w-5" aria-hidden="true" />
                         </div>
-                        <p className="mt-4 text-sm leading-relaxed text-[#666]">{item.description}</p>
-                        <div className="mt-4 flex flex-wrap gap-2">
-                          <span className="rounded-sm bg-[#C9A96E]/10 px-2 py-1 text-[10px] font-medium text-[#C9A96E]">{item.budget}</span>
-                          <span className="rounded-sm bg-[#111111]/5 px-2 py-1 text-[10px] font-medium text-[#555]">{item.bestFor}</span>
-                        </div>
+                        <h3 className="mt-4 text-xl font-medium text-[#111111]">{guide.title}</h3>
+                        <p className="mt-3 text-sm leading-relaxed text-[#666]">{guide.description}</p>
                       </motion.div>
                     );
                   })}
@@ -1379,10 +1326,10 @@ export default function ValentinesDayGiftsPage() {
                   <div className="mb-12 text-center">
                     <SectionBadge label="Decision Guide" />
                     <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                      Find the perfect gift in 4 questions
+                      Find the right Valentine’s gift in 4 quick questions
                     </motion.h2>
                     <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#555]">
-                      Answer a few quick questions and we'll help narrow down the best gift category for your Valentine.
+                      A few quick answers help narrow the tone, the budget, and the kind of surprise that will land best.
                     </motion.p>
                   </div>
                   <motion.div
@@ -1407,11 +1354,11 @@ export default function ValentinesDayGiftsPage() {
                       Based on your answers, consider browsing:{' '}
                       <Link href="#best-gifts" className="text-[#C9A96E] underline transition hover:text-[#b8955a]">Best Gifts</Link>
                       {' · '}
-                      <Link href="#luxury-gifts" className="text-[#C9A96E] underline transition hover:text-[#b8955a]">Luxury</Link>
+                      <Link href="#unique-gifts" className="text-[#C9A96E] underline transition hover:text-[#b8955a]">Unique Picks</Link>
                       {' · '}
-                      <Link href="#personalized-gifts" className="text-[#C9A96E] underline transition hover:text-[#b8955a]">Personalized</Link>
+                      <Link href="#gifts-for-her" className="text-[#C9A96E] underline transition hover:text-[#b8955a]">For Her</Link>
                       {' · '}
-                      <Link href="#experience-gifts" className="text-[#C9A96E] underline transition hover:text-[#b8955a]">Experiences</Link>
+                      <Link href="#gifts-for-him" className="text-[#C9A96E] underline transition hover:text-[#b8955a]">For Him</Link>
                     </p>
                   </motion.div>
                 </motion.div>
@@ -1429,10 +1376,10 @@ export default function ValentinesDayGiftsPage() {
                 <div className="mb-12 text-center">
                   <SectionBadge label="Planning Checklist" />
                   <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    10 steps to the perfect Valentine's gift
+                    10 steps to a smoother Valentine’s surprise
                   </motion.h2>
                   <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#555]">
-                    Follow this checklist to ensure your Valentine's gift is thoughtful, well-timed, and unforgettable.
+                    A simple plan helps you choose something that feels personal, timely, and easy to deliver.
                   </motion.p>
                 </div>
                 <motion.div
@@ -1466,15 +1413,15 @@ export default function ValentinesDayGiftsPage() {
                 viewport={{ once: true, margin: '-50px' }}
                 variants={staggerContainer}
                 className="py-20"
-                aria-label="Expert gift-giving tips"
+                aria-label="Gift-giving tips"
               >
                 <div className="mb-12 text-center">
-                  <SectionBadge label="Expert Tips" />
+                  <SectionBadge label="Quick Tips" />
                   <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Pro advice from LoveVerse gift experts
+                    Small details make the biggest difference
                   </motion.h2>
                   <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#555]">
-                    These insider tips separate a good gift from an unforgettable one.
+                    The most memorable Valentine’s gifts usually feel specific, personal, and easy to enjoy together.
                   </motion.p>
                 </div>
                 <motion.div
@@ -1513,10 +1460,10 @@ export default function ValentinesDayGiftsPage() {
                 <div className="mb-12 text-center">
                   <SectionBadge label="Mistakes to Avoid" />
                   <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Don't let these common errors ruin your Valentine's surprise
+                    The common traps to skip this Valentine’s Day
                   </motion.h2>
                   <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#555]">
-                    Avoid these pitfalls that even well-meaning gift-givers fall into.
+                    Thoughtful gifting works best when it stays specific, relevant, and consistent with how your relationship actually feels.
                   </motion.p>
                 </div>
                 <motion.div
@@ -1538,204 +1485,6 @@ export default function ValentinesDayGiftsPage() {
                   ))}
                 </motion.div>
               </motion.section>
-
-              <SectionSeparator />
-
-              {/* ─── BY RELATIONSHIP STAGE ─── */}
-              <section id="relationship-stage" className="scroll-mt-24 py-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="mb-12 text-center"
-                >
-                  <SectionBadge label="Gifts By Relationship Stage" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    The right gift depends on where you are together
-                  </motion.h2>
-                </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-                >
-                  {stageSections.map((stage) => (
-                    <motion.div key={stage.title} variants={fadeUp} className="border border-[#e5ddd0] bg-[#F7F3ED] p-6 transition hover:shadow-md">
-                      <h3 className="text-xl font-medium text-[#111111]">{stage.title}</h3>
-                      <p className="mt-3 text-sm leading-relaxed text-[#666]">{stage.description}</p>
-                      <ul className="mt-4 space-y-2 text-sm text-[#555]">
-                        {stage.items.map((item) => (
-                          <li key={item} className="flex items-start gap-2">
-                            <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                            <span>{item}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </motion.div>
-                  ))}
-                </motion.div>
-              </section>
-
-              <SectionSeparator />
-
-              {/* ─── BY RELATIONSHIP LENGTH ─── */}
-              <section id="relationship-length" className="scroll-mt-24 py-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="mb-12 text-center"
-                >
-                  <SectionBadge label="Gifts By Relationship Length" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Every stage of love deserves the perfect expression
-                  </motion.h2>
-                </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5"
-                >
-                  {relationshipLength.map((item) => {
-                    const Icon = item.icon;
-                    return (
-                      <motion.div key={item.label} variants={fadeUp} className="border border-[#e5ddd0] bg-white p-6 transition hover:border-[#C9A96E] hover:shadow-md">
-                        <div className="flex h-10 w-10 items-center justify-center bg-[#F7F3ED] text-[#C9A96E]">
-                          <Icon className="h-5 w-5" aria-hidden="true" />
-                        </div>
-                        <h3 className="mt-4 text-lg font-medium text-[#111111]">{item.label}</h3>
-                        <p className="mt-3 text-sm leading-relaxed text-[#666]">{item.tip}</p>
-                      </motion.div>
-                    );
-                  })}
-                </motion.div>
-              </section>
-
-              <SectionSeparator />
-
-              {/* ─── BY PERSONALITY ─── */}
-              <section id="by-personality" className="scroll-mt-24 py-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="mb-12 text-center"
-                >
-                  <SectionBadge label="Gifts By Personality" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Match the gift to the person, not the moment
-                  </motion.h2>
-                </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-                >
-                  {personalitySections.map((section) => {
-                    const Icon = section.icon;
-                    return (
-                      <motion.div key={section.label} variants={fadeUp} className="border border-[#e5ddd0] bg-[#F7F3ED] p-6 transition hover:border-[#C9A96E] hover:shadow-md">
-                        <div className="flex items-center gap-3">
-                          <div className="flex h-10 w-10 items-center justify-center bg-white text-[#C9A96E]">
-                            <Icon className="h-5 w-5" aria-hidden="true" />
-                          </div>
-                          <h3 className="text-xl font-medium text-[#111111]">{section.label}</h3>
-                        </div>
-                        <ul className="mt-4 space-y-2 text-sm text-[#555]">
-                          {section.items.map((item) => (
-                            <li key={item} className="flex items-start gap-2">
-                              <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E]" aria-hidden="true" />
-                              <span>{item}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </motion.div>
-                    );
-                  })}
-                </motion.div>
-              </section>
-
-              <SectionSeparator />
-
-              {/* ─── BY ZODIAC SIGN ─── */}
-              <section id="zodiac" className="scroll-mt-24 py-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="mb-12 text-center"
-                >
-                  <SectionBadge label="Valentine's Gifts By Zodiac Sign" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    The stars know what they'll love
-                  </motion.h2>
-                </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
-                >
-                  {zodiacSections.map((z) => (
-                    <motion.div key={z.sign} variants={fadeUp} className="border border-[#e5ddd0] bg-white p-6 transition hover:border-[#C9A96E] hover:shadow-md">
-                      <div className="flex items-center justify-between">
-                        <h3 className="text-lg font-medium text-[#111111]">{z.sign}</h3>
-                        <span className="text-[10px] uppercase tracking-[0.2em] text-[#C9A96E]">{z.element}</span>
-                      </div>
-                      <p className="mt-4 text-sm leading-relaxed text-[#666]">{z.gift}</p>
-                    </motion.div>
-                  ))}
-                </motion.div>
-              </section>
-
-              <SectionSeparator />
-
-              {/* ─── BY OCCUPATION ─── */}
-              <section id="occupation" className="scroll-mt-24 py-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="mb-12 text-center"
-                >
-                  <SectionBadge label="Gifts By Occupation" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Thoughtful gifts for the professionals in your life
-                  </motion.h2>
-                </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
-                >
-                  {occupationSections.map((occ) => {
-                    const Icon = occ.icon;
-                    return (
-                      <motion.div key={occ.role} variants={fadeUp} className="border border-[#e5ddd0] bg-[#F7F3ED] p-6 transition hover:border-[#C9A96E] hover:shadow-md">
-                        <div className="flex h-10 w-10 items-center justify-center bg-white text-[#C9A96E]">
-                          <Icon className="h-5 w-5" aria-hidden="true" />
-                        </div>
-                        <h3 className="mt-4 text-lg font-medium text-[#111111]">{occ.role}</h3>
-                        <p className="mt-3 text-sm leading-relaxed text-[#666]">{occ.gift}</p>
-                      </motion.div>
-                    );
-                  })}
-                </motion.div>
-              </section>
 
               <SectionSeparator />
 
@@ -1806,246 +1555,59 @@ export default function ValentinesDayGiftsPage() {
 
               <SectionSeparator />
 
-              {/* ─── GIFTS FOR GIRLFRIEND ─── */}
-              <section id="gifts-for-girlfriend" className="scroll-mt-24 py-20">
+              {/* ─── VALENTINE STYLE GUIDE ─── */}
+              <section id="gift-style-guide" className="scroll-mt-24 py-20">
                 <motion.div
                   initial="hidden"
                   whileInView="visible"
                   viewport={{ once: true, margin: '-50px' }}
                   variants={staggerContainer}
+                  className="mb-12 text-center"
                 >
-                  <SectionBadge label="Valentine's Gifts For Girlfriend" />
+                  <SectionBadge label="Valentine’s Gift Styles" />
                   <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Romantic, thoughtful gifts she will adore
+                    Pick the kind of Valentine’s mood you want to create
                   </motion.h2>
+                  <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#555]">
+                    A thoughtful Valentine’s gift feels best when it matches the tone of your relationship: quiet, playful, romantic, or full of shared experiences.
+                  </motion.p>
                 </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-8 lg:grid-cols-2 mt-8"
-                >
-                  <div className="text-sm leading-8 text-[#555] space-y-4">
-                    <p>
-                      The best gifts for girlfriends are the ones that feel personal, romantic, and thoughtfully chosen. On Valentine's Day, she wants to feel noticed — not just for what she likes, but for who she is. That means blending the unexpected with the familiar, the heartfelt with the beautiful.
-                    </p>
-                    <p>
-                      Start with the story of your relationship. A keepsake that recalls your first date, your favorite song, or your shared dreams can become the kind of gift she returns to again and again. From elegant jewelry and custom portraits to experiences that bring you closer, there are endless ways to say I love you.
-                    </p>
-                  </div>
-                  <div className="text-sm leading-8 text-[#555] space-y-4">
-                    <p>
-                      If you are looking for a guide to gifts for girlfriend, consider these categories: romantic surprises, luxury statements, personalized treasures, and cozy experiences. Each of these can be tailored to the stage of your relationship, whether you are just starting out or celebrating many years together.
-                    </p>
-                    <ul className="space-y-2">
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Custom jewelry</strong> — initials, coordinates, or a hidden message make a piece feel intimate and wearable.</span>
-                      </li>
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Memory albums</strong> — a photo book of your best moments turns your history into a present she can revisit.</span>
-                      </li>
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Private experiences</strong> — a candlelit dinner, a weekend getaway, or a wellness day shows that you value time together.</span>
-                      </li>
-                    </ul>
-                  </div>
-                </motion.div>
-                <motion.div variants={fadeUp} className="mt-10 grid gap-4 sm:grid-cols-3">
-                  <Link href="/gifts/gifts-for-girlfriend" className="border border-[#C9A96E] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#111111] transition hover:bg-[#C9A96E] hover:text-white text-center">
-                    Explore more gifts for girlfriend
-                  </Link>
-                  <Link href="/gifts/personalized-romantic-gifts" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
-                    Personalized Valentine's gifts
-                  </Link>
-                  <Link href="/gifts/luxury-romantic-gifts" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
-                    Luxury gift ideas for her
-                  </Link>
-                </motion.div>
-              </section>
 
-              {/* ─── GIFTS FOR BOYFRIEND ─── */}
-              <section id="gifts-for-boyfriend" className="scroll-mt-24 py-20">
                 <motion.div
                   initial="hidden"
                   whileInView="visible"
                   viewport={{ once: true, margin: '-50px' }}
                   variants={staggerContainer}
+                  className="grid gap-6 lg:grid-cols-3"
                 >
-                  <SectionBadge label="Valentine's Gifts For Boyfriend" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Meaningful gifts that feel thoughtful and masculine
-                  </motion.h2>
+                  {[
+                    {
+                      title: 'Mood: Intimate & Quiet',
+                      text: 'Handwritten notes, cozy date-night rituals, and thoughtful small touches often land deeper than expensive goods.',
+                    },
+                    {
+                      title: 'Mood: Playful & Light',
+                      text: 'A card deck, dessert date, surprise box, or playful challenge keeps the season feeling genuine and fun.',
+                    },
+                    {
+                      title: 'Mood: Experience-First',
+                      text: 'A shared experience, private outing, or date-night plan can be the emotional core of the whole celebration.',
+                    },
+                  ].map((item) => (
+                    <motion.article key={item.title} variants={fadeUp} className="border border-[#e5ddd0] bg-white p-6">
+                      <p className="text-[10px] uppercase tracking-[0.3em] text-[#C9A96E]">Valentine mood</p>
+                      <h3 className="mt-4 text-2xl font-light text-[#111111]">{item.title}</h3>
+                      <p className="mt-4 text-sm leading-relaxed text-[#666]">{item.text}</p>
+                    </motion.article>
+                  ))}
                 </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-8 lg:grid-cols-2 mt-8"
-                >
-                  <div className="text-sm leading-8 text-[#555] space-y-4">
-                    <p>
-                      Gifts for boyfriends should strike a balance between emotion and practicality. The most memorable presents are those that feel like they were chosen specifically for him — a nod to his interests, his style, or a story only the two of you share.
-                    </p>
-                    <p>
-                      Whether he loves tech, travel, style, or shared experiences, Valentine's Day is a chance to give something he can keep close and look back on as a reminder of your care. For boyfriend gifts, consider premium versions of everyday favorites: a leather wallet with a hidden engraving, a custom watch strap, or a curated date night kit.
-                    </p>
-                  </div>
-                  <div className="text-sm leading-8 text-[#555] space-y-4">
-                    <p>
-                      The strongest boyfriend gifts come from paying attention to his everyday life. If he enjoys coffee, surprise him with a personalized espresso cup. If he collects keepsakes, give him a photo book that documents your adventures. If he loves adventure, book a weekend escape that becomes your next memory together.
-                    </p>
-                    <ul className="space-y-2">
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Experience vouchers</strong> — a brewery tour, food tasting, or outdoor adventure can become a shared memory.</span>
-                      </li>
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Custom gear</strong> — engraved tools, monogrammed travel accessories, or personalized tech items feel useful and personal.</span>
-                      </li>
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Sentimental keepsakes</strong> — a scrapbook of your story, a message in a bottle, or a star map of your first date adds emotional weight.</span>
-                      </li>
-                    </ul>
-                  </div>
-                </motion.div>
-                <motion.div variants={fadeUp} className="mt-10 grid gap-4 sm:grid-cols-3">
-                  <Link href="/gifts/gifts-for-boyfriend" className="border border-[#C9A96E] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#111111] transition hover:bg-[#C9A96E] hover:text-white text-center">
-                    Browse more boyfriend gift ideas
-                  </Link>
-                  <Link href="/gifts/romantic-surprise-box-ideas" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
-                    Surprise box gift ideas
-                  </Link>
-                  <Link href="/gifts/proposal-gifts" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
-                    Gift ideas for proposals
-                  </Link>
-                </motion.div>
-              </section>
 
-              {/* ─── GIFTS FOR WIFE ─── */}
-              <section id="gifts-for-wife" className="scroll-mt-24 py-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                >
-                  <SectionBadge label="Valentine's Gifts For Wife" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Timeless, elegant gifts for the woman you married
-                  </motion.h2>
-                </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-8 lg:grid-cols-2 mt-8"
-                >
-                  <div className="text-sm leading-8 text-[#555] space-y-4">
-                    <p>
-                      Valentine's Day for wives is a chance to honor the life you share and the future you are building. The best wife gifts are those that feel luxurious, memorable, and rooted in the depth of your relationship.
-                    </p>
-                    <p>
-                      Choose gifts that feel like an elevated celebration of your partnership: a classic jewelry piece with meaning, a private experience for two, or a personalized keepsake that reflects your story. Presentation matters here too — beautiful packaging adds to the ceremony of the moment.
-                    </p>
-                  </div>
-                  <div className="text-sm leading-8 text-[#555] space-y-4">
-                    <p>
-                      For a wife who values romance, gifts like a custom love story book, an engraved heirloom piece, or a private dinner with a personal menu can feel especially meaningful.
-                    </p>
-                    <ul className="space-y-2">
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Luxury jewelry</strong> — a necklace, bracelet, or ring with a hidden engraving or birthstone.</span>
-                      </li>
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Shared experiences</strong> — a curated spa day, a private concert, or a romantic getaway.</span>
-                      </li>
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Heirloom keepsakes</strong> — a memory box, a wedding timeline canvas, or a custom art piece.</span>
-                      </li>
-                    </ul>
-                  </div>
-                </motion.div>
-                <motion.div variants={fadeUp} className="mt-10 grid gap-4 sm:grid-cols-3">
-                  <Link href="/gifts/gifts-for-wife" className="border border-[#C9A96E] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#111111] transition hover:bg-[#C9A96E] hover:text-white text-center">
-                    See more gift ideas for wife
+                <motion.div variants={fadeUp} className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+                  <Link href="#best-gifts" className="border border-[#C9A96E] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#111111] transition hover:bg-[#C9A96E] hover:text-white text-center">
+                    Explore the best gifts
                   </Link>
-                  <Link href="/gifts/wedding-gifts" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
-                    Wedding & anniversary gift ideas
-                  </Link>
-                  <Link href="/gifts/luxury-romantic-gifts" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
-                    Luxury romantic gifts
-                  </Link>
-                </motion.div>
-              </section>
-
-              {/* ─── GIFTS FOR HUSBAND ─── */}
-              <section id="gifts-for-husband" className="scroll-mt-24 py-20">
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                >
-                  <SectionBadge label="Valentine's Gifts For Husband" />
-                  <motion.h2 variants={fadeUp} className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">
-                    Rich, thoughtful gifts for the man you love
-                  </motion.h2>
-                </motion.div>
-                <motion.div
-                  initial="hidden"
-                  whileInView="visible"
-                  viewport={{ once: true, margin: '-50px' }}
-                  variants={staggerContainer}
-                  className="grid gap-8 lg:grid-cols-2 mt-8"
-                >
-                  <div className="text-sm leading-8 text-[#555] space-y-4">
-                    <p>
-                      Gifts for husbands should celebrate the partnership you have built. Whether your husband values luxury, practicality, or sentiment, Valentine's Day is the occasion to choose something that feels special and intentional.
-                    </p>
-                    <p>
-                      Consider gifts that acknowledge his role in your life and your shared future. A custom timepiece, a private experience together, or a high-quality accessory with a personal detail can all feel more meaningful than something bought without thought.
-                    </p>
-                  </div>
-                  <div className="text-sm leading-8 text-[#555] space-y-4">
-                    <p>
-                      The strongest husband gifts are rooted in your story. Choose something that speaks to your journey.
-                    </p>
-                    <ul className="space-y-2">
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Luxury accessories</strong> — a designer wallet, premium watch, or custom leather piece.</span>
-                      </li>
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Personalized keepsakes</strong> — engraved cufflinks, a custom travel bag, or a monogrammed item.</span>
-                      </li>
-                      <li className="flex items-start gap-2">
-                        <span className="mt-1.5 block h-1.5 w-1.5 bg-[#C9A96E] shrink-0" aria-hidden="true" />
-                        <span><strong>Shared adventures</strong> — a weekend escape, private dinner, or experience gift for two.</span>
-                      </li>
-                    </ul>
-                  </div>
-                </motion.div>
-                <motion.div variants={fadeUp} className="mt-10 grid gap-4 sm:grid-cols-3">
-                  <Link href="/gifts/gifts-for-husband" className="border border-[#C9A96E] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#111111] transition hover:bg-[#C9A96E] hover:text-white text-center">
-                    Browse husband gift ideas
-                  </Link>
-                  <Link href="/gifts/luxury-romantic-gifts" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
-                    Luxury Valentine's gifts for him
-                  </Link>
-                  <Link href="/gifts/personalized-romantic-gifts" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
-                    Personalized Valentine's keepsakes
+                  <Link href="#budget-guide" className="border border-[#e5ddd0] bg-white px-6 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#555] transition hover:border-[#C9A96E] hover:text-[#111111] text-center">
+                    See budget ideas
                   </Link>
                 </motion.div>
               </section>
@@ -2170,10 +1732,10 @@ export default function ValentinesDayGiftsPage() {
                   className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
                 >
                   {[
-                    { title: 'Soulmate Gifts', href: '/gifts/soulmate-gifts', desc: 'Gifts for your cosmic match' },
-                    { title: 'Proposal Gifts', href: '/gifts/proposal-gifts', desc: 'For the question that matters most' },
-                    { title: 'Wedding Gifts', href: '/gifts/wedding-gifts', desc: 'Celebrate their new chapter' },
-                    { title: 'Romantic Surprise Boxes', href: '/gifts/romantic-surprise-box-ideas', desc: 'Curated boxes of love' },
+                    { title: 'Date Night Ideas', href: '/date-night-ideas', desc: 'Plan a memorable Valentine’s evening' },
+                    { title: 'Love Letters', href: '/love-letters', desc: 'Write the note that makes it personal' },
+                    { title: 'Relationship Advice', href: '/relationship-advisor', desc: 'Keep the connection thoughtful and strong' },
+                    { title: 'Romantic Quotes', href: '/quotes', desc: 'Add a line that says exactly what you feel' },
                   ].map((guide) => (
                     <motion.div key={guide.href} variants={fadeUp}>
                       <Link
@@ -2228,23 +1790,23 @@ export default function ValentinesDayGiftsPage() {
                   <div>
                     <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-[#C9A96E]">How We Selected</h3>
                     <p className="mt-4 text-sm leading-7 text-[#555]">
-                      Every gift featured in this guide has been evaluated against five criteria: emotional impact, personalization potential, quality and craftsmanship, value for money, and alignment with relationship stage. Our editorial team reviews hundreds of products annually, consulting relationship experts, professional gift curators, and real user feedback to ensure each recommendation meets our standards.
+                      Every gift featured in this guide is selected for emotional fit, relevance to a Valentine\'s occasion, and how well it suits a specific relationship stage or budget. We prioritize realistic, thoughtful ideas that feel personal rather than generic.
                     </p>
                   </div>
                   <div>
                     <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-[#C9A96E]">Our Content Policy</h3>
                     <p className="mt-4 text-sm leading-7 text-[#555]">
-                      LoveVerse maintains strict editorial independence. We do not accept payment for inclusion in our curated gift lists. Any affiliate relationships are clearly disclosed. Our recommendations are driven by quality, meaning, and user trust — never by commercial incentives. This guide is reviewed and updated at minimum annually, with the most recent update in July 2026.
+                      LoveVerse maintains editorial independence and prioritizes usefulness, clarity, and relevance over inflated category overlap. Our recommendations are shaped by real relationship context and refreshed for the 2026 Valentine's season.
                     </p>
                   </div>
                 </div>
                 <div className="mt-8 border-t border-[#e5ddd0] pt-6">
                   <div className="flex flex-wrap items-center gap-4">
-                    <TrustBadge icon={CheckCircle2} text="Editorially reviewed" />
-                    <TrustBadge icon={Calendar} text="Updated July 2026" />
-                    <TrustBadge icon={Users} text="10K+ couples served" />
+                    <TrustBadge icon={CheckCircle2} text="LoveVerse Editorial Selection" />
+                    <TrustBadge icon={Calendar} text="Updated Sept 2026" />
+                    <TrustBadge icon={Users} text="Relationship-focused gifting" />
                     <TrustBadge icon={Shield} text="Independent curation" />
-                    <TrustBadge icon={Star} text="4.8/5 average rating" />
+                    <TrustBadge icon={Star} text="Valentine's-first guidance" />
                   </div>
                 </div>
               </motion.section>
@@ -2267,20 +1829,20 @@ export default function ValentinesDayGiftsPage() {
                   </p>
                   <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
                     <Link
-                      href="/gifts/luxury-romantic-gifts"
+                      href="#best-gifts"
                       className="group bg-[#C9A96E] px-8 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#111111] transition hover:bg-[#b8955a]"
                     >
                       <span className="flex items-center gap-2">
-                        Discover luxury gifts
+                        Explore the best gifts
                         <ArrowRight className="h-3 w-3 transition group-hover:translate-x-1" aria-hidden="true" />
                       </span>
                     </Link>
                     <Link
-                      href="/gifts/personalized-romantic-gifts"
+                      href="#budget-guide"
                       className="group border border-white/20 px-8 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-white transition hover:border-white/40 hover:bg-white/5"
                     >
                       <span className="flex items-center gap-2">
-                        Shop personalized gifts
+                        Find gifts by budget
                         <ArrowRight className="h-3 w-3 transition group-hover:translate-x-1" aria-hidden="true" />
                       </span>
                     </Link>

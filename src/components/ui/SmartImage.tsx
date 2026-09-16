@@ -73,7 +73,7 @@ function hasCloudinaryTransformations(src: string): boolean {
 function transformCloudinaryUrl(
   src: string,
   width: number,
-  quality: number
+  _quality: number
 ): string {
   if (!isCloudinaryUrl(src)) return src;
 
@@ -83,7 +83,7 @@ function transformCloudinaryUrl(
 
   if (uploadIndex === -1) return src;
 
-  const params = `f_auto,q_${quality},c_limit,w_${width}`;
+  const params = `f_auto,q_auto,c_limit,w_${width}`;
 
   const insertAt = uploadIndex + "/upload/".length;
 

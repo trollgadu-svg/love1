@@ -4,23 +4,23 @@ import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 import { ArrowRight, Search } from 'lucide-react';
 
 const internalLinks = [
-  { title: 'Luxury Gifts For Girlfriend', href: '/gifts/gifts-for-girlfriend', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025834/pexels-naresh99-5301351_gm69ow.jpg', excerpt: 'Find the perfect premium gift she\'ll cherish forever.' },
-  { title: 'Anniversary Gifts', href: '/gifts/anniversary-gifts', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025831/pexels-harold-robles-21433282-13340660_nw8ips.jpg', excerpt: 'Celebrate your love with a meaningful anniversary surprise.' },
-  { title: 'Personalized Romantic Gifts', href: '/gifts/personalized-romantic-gifts', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998534/sheilabox-Ibrpih7rb4M-unsplash_cneh5q.jpg', excerpt: 'Custom gifts that show you put thought into every detail.' },
-  { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025497/sticker-it-E_dvFxEX9XU-unsplash_dnjbvm.jpg', excerpt: 'Premium curated gifts for those special milestone moments.' },
-  { title: 'Experience Gifts For Couples', href: '/gifts/experience-gifts-for-couples', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998542/cornelia-ng-zZLhoEwGCeM-unsplash_odptvd.jpg', excerpt: 'Memories you\'ll share are the greatest gifts of all.' },
-  { title: 'Gifts For Boyfriend', href: '/gifts/gifts-for-boyfriend', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025832/pexels-jill-wellington-1638660-3309877_wkmbve.jpg', excerpt: 'Premium picks for the special man in your life.' },
+  { title: 'Gifts Under ₹500', href: '/gifts/under-500', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025834/pexels-naresh99-5301351_gm69ow.jpg', excerpt: 'Budget-friendly ideas that still feel thoughtful and useful.' },
+  { title: 'Gifts Under ₹2,000', href: '/gifts/under-2000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025831/pexels-harold-robles-21433282-13340660_nw8ips.jpg', excerpt: 'Upgrade your budget with a little extra room for better materials and presentation.' },
+  { title: 'Gifts Under ₹5,000', href: '/gifts/under-5000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998534/sheilabox-Ibrpih7rb4M-unsplash_cneh5q.jpg', excerpt: 'A smarter range for more premium gifting without losing practicality.' },
+  { title: 'Gift Finder', href: '/gift-finder', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025832/pexels-jill-wellington-1638660-3309877_wkmbve.jpg', excerpt: 'Filter by personality, style, and budget to find your best match instantly.' },
+  { title: 'Best Gift Bundles Under ₹1,000', href: '/gifts/under-1000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998534/sheilabox-Ibrpih7rb4M-unsplash_cneh5q.jpg', excerpt: 'Curated sets that feel premium, practical, and easy to gift.' },
+  { title: 'Thoughtful Budget Gifts', href: '/gifts/under-1000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025497/sticker-it-E_dvFxEX9XU-unsplash_dnjbvm.jpg', excerpt: 'A refined list of useful picks with a strong value-to-feel ratio.' },
 ];
 
 const faqData = [
-  { q: 'What is the best romantic gift under ₹1,000 ($12)?', a: 'At this budget level, focus on quality and personalization. Engraved jewelry, premium photo albums, and custom art pieces offer luxury feel with emotional depth. A ₹900 ($10.80) commissioned portrait beats a generic ₹1,000 ($12) item.' },
-  { q: 'What can I gift my girlfriend under ₹1,000 ($12)?', a: 'Personalized jewelry, luxury photo albums, custom portraits, or premium skincare sets work beautifully. Choose items she\'ll use or display daily—pieces that integrate into her life with meaning.' },
-  { q: 'What can I gift my boyfriend under ₹1,000 ($12)?', a: 'Engraved watches, premium wallets, experience vouchers, or custom board games. Focus on items he\'ll use regularly or experiences you\'ll enjoy together.' },
-  { q: 'Is ₹1,000 ($12) enough for a luxury gift?', a: 'Absolutely. Luxury isn\'t just price—it\'s craftsmanship, personalization, and presentation. A ₹800 ($9.60) item beautifully wrapped and thoughtfully chosen feels more luxurious than a rushed ₹2,000 ($24) purchase.' },
-  { q: 'What makes gifts under ₹1,000 feel premium?', a: 'Quality materials, personalization, and presentation. Choose leather, wood, quality printing, or professional services. Engraving, custom design, and premium packaging elevate perceived value.' },
-  { q: 'Can I combine smaller gifts under ₹1,000?', a: 'Yes. A curated collection of items (luxury candle, monogrammed blanket, engraved photo frame) feels more luxurious as a "collection" than individual items.' },
-  { q: 'Are experiences better than physical gifts at this budget?', a: 'Both work brilliantly at ₹1,000 ($12) budget. Experiences create memories; physical gifts become keepsakes. Consider mixing: a premium experience with a meaningful keepsake.' },
-  { q: 'Where do I find personalized items under ₹1,000?', a: 'Etsy, artisan platforms, local jewelers, and premium online retailers. Custom commissions offer the best value—unique items crafted specifically for your partner.' },
+  { q: 'What are the best gifts under ₹1,000?', a: 'The best gifts under ₹1,000 combine usefulness, quality, and good presentation. Great picks often include practical accessories, travel items, home fragrance, photo keepsakes, and curated lifestyle bundles.' },
+  { q: 'What are some unique gifts under ₹1,000?', a: 'Unique gifts under ₹1,000 can feel personal without being niche or overly customized. Examples include custom prints, memory albums, premium candle sets, practical organizers, and beautifully packaged home essentials.' },
+  { q: 'What can I gift someone under ₹1,000?', a: 'A thoughtful gift under ₹1,000 can be practical or nostalgic. Good examples include leather accessories, journals, desk essentials, home fragrance, book sleeves, wellness kits, and small curated bundles.' },
+  { q: 'What are useful gifts under ₹1,000?', a: 'Useful gifts under ₹1,000 are often the strongest options because they fit into real life. Wallets, organizers, fragrance sets, planners, travel accessories, and desk items are especially reliable.' },
+  { q: 'What are creative gifts under ₹1,000?', a: 'Creative gifts under ₹1,000 focus on presentation, memory, or function. A curated evening box, photo album, puzzle gift set, or custom print can feel distinctive while staying practical and budget-friendly.' },
+  { q: 'What can I gift a couple under ₹1,000?', a: 'For couples, practical yet thoughtful gifts work best: curated evening boxes, home fragrance sets, memory-worthy albums, board games, or cozy home accessories with a clean, premium finish.' },
+  { q: 'What are good gifts under ₹1,000 for friends?', a: 'Good gifts under ₹1,000 for friends typically balance usefulness and charm. Travel organizers, fragrance sets, journals, practical desk accessories, or a nicely packaged everyday item all work well.' },
+  { q: 'Where can I find gifts under ₹1,000 in India?', a: 'You can find excellent options on Amazon India, Flipkart, Etsy, local artisan stores, and lifestyle retailers. Look for quality materials, clean design, and practical use to get the best value.' },
 ];
 
 export function FAQSection() {
@@ -54,7 +54,7 @@ export function RelatedSection() {
     <section className="py-24 px-4 sm:px-6 lg:px-8 bg-emerald-50/30">
       <div className="mx-auto max-w-6xl">
         <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Related Gift Guides</h2>
-        <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Continue exploring our curated collection of romantic gift guides.</p>
+        <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">Continue exploring our curated collection of budget-friendly gift guides.</p>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {internalLinks.map((link) => (
             <Link key={link.title} href={link.href} className="group relative rounded-3xl overflow-hidden h-[320px] block shadow-sm hover:shadow-xl transition-all duration-500">

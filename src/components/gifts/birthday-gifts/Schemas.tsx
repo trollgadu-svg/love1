@@ -3,7 +3,7 @@
  * Multiple schema types for maximum Google AI Overviews compatibility.
  */
 
-import { FAQS } from '@/data/birthday-gifts/data';
+import { FAQS, GIFT_IDEAS } from '@/data/birthday-gifts/data';
 
 const BASE_URL = 'https://www.myloveverse.com';
 
@@ -16,9 +16,9 @@ export function BirthdayGiftsSchemas() {
         '@type': 'WebPage',
         '@id': `${BASE_URL}/gifts/birthday-gifts`,
         url: `${BASE_URL}/gifts/birthday-gifts`,
-        name: 'Best Birthday Gifts (2026) | Romantic Ideas For Her & Him | LoveVerse',
+        name: 'Best Birthday Gifts: 50+ Ideas for Her, Him & Couples (2026) | LoveVerse',
         description:
-          'Discover the best birthday gifts for girlfriend, boyfriend, wife, and husband. From luxury experiences to personalized keepsakes and surprise ideas curated by LoveVerse.',
+          'Discover the best birthday gifts for girlfriend, boyfriend, wife, husband and couples, including personalized gifts, romantic surprises, luxury presents and experience gifts for every budget.',
         inLanguage: 'en-US',
         isPartOf: {
           '@type': 'WebSite',
@@ -29,10 +29,8 @@ export function BirthdayGiftsSchemas() {
           '@type': 'Thing',
           name: 'Birthday Gifts',
         },
-        keywords:
-          'birthday gifts, romantic birthday gifts, personalized birthday gifts, luxury birthday gifts, birthday surprise ideas, birthday gifts for girlfriend, birthday gifts for boyfriend, birthday gifts for wife, birthday gifts for husband',
         datePublished: '2026-01-15',
-        dateModified: '2026-07-20',
+        dateModified: '2026-09-14',
         breadcrumb: {
           '@type': 'BreadcrumbList',
           itemListElement: [
@@ -54,36 +52,24 @@ export function BirthdayGiftsSchemas() {
         ],
       },
 
-      // 3. CollectionPage
+      // 3. ItemList
       {
-        '@type': 'CollectionPage',
-        '@id': `${BASE_URL}/gifts/birthday-gifts#collection`,
-        name: 'Best Birthday Gifts Collection',
-        description: 'Curated collection of the best birthday gifts for every relationship and budget.',
-        url: `${BASE_URL}/gifts/birthday-gifts`,
-        mainEntity: {
-          '@type': 'ItemList',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Personalized Photo Album' },
-            { '@type': 'ListItem', position: 2, name: 'Custom Star Map' },
-            { '@type': 'ListItem', position: 3, name: 'Luxury Jewelry' },
-            { '@type': 'ListItem', position: 4, name: 'Weekend Getaway' },
-            { '@type': 'ListItem', position: 5, name: 'Love Story Book' },
-            { '@type': 'ListItem', position: 6, name: 'Memory Scrapbook' },
-            { '@type': 'ListItem', position: 7, name: 'Designer Perfume' },
-            { '@type': 'ListItem', position: 8, name: 'Custom Couple Portrait' },
-            { '@type': 'ListItem', position: 9, name: 'Adventure Experience' },
-            { '@type': 'ListItem', position: 10, name: 'Birthday Surprise Box' },
-          ],
-          numberOfItems: 10,
-        },
+        '@type': 'ItemList',
+        '@id': `${BASE_URL}/gifts/birthday-gifts#gift-list`,
+        name: '50+ Best Birthday Gift Ideas',
+        numberOfItems: GIFT_IDEAS.length,
+        itemListElement: GIFT_IDEAS.map((gift, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: gift.name,
+        })),
       },
 
       // 4. FAQPage
       {
         '@type': 'FAQPage',
         '@id': `${BASE_URL}/gifts/birthday-gifts#faq`,
-        mainEntity: FAQS.map((faq) => ({
+        mainEntity: FAQS.slice(0, 15).map((faq) => ({
           '@type': 'Question',
           name: faq.question,
           acceptedAnswer: {
@@ -97,9 +83,9 @@ export function BirthdayGiftsSchemas() {
       {
         '@type': 'Article',
         '@id': `${BASE_URL}/gifts/birthday-gifts#article`,
-        headline: 'How To Choose The Perfect Birthday Gift: LoveVerse Ultimate Guide',
+        headline: 'Best Birthday Gifts: 50+ Ideas for Her, Him & Couples (2026)',
         description:
-          'Expert guide on choosing the perfect birthday gift for your partner. Tips on personalization, budget, love languages, and creating unforgettable birthday experiences.',
+          'Explore 50+ birthday gift ideas for girlfriend, boyfriend, wife, husband and couples, including personalized gifts, romantic surprises, luxury presents, experience gifts and budget-friendly ideas.',
         image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg',
         author: {
           '@type': 'Organization',
@@ -112,7 +98,7 @@ export function BirthdayGiftsSchemas() {
           logo: { '@type': 'ImageObject', url: 'https://www.myloveverse.com/logo.png' },
         },
         datePublished: '2026-01-15',
-        dateModified: '2026-07-20',
+        dateModified: '2026-09-14',
       },
 
       // 6. Organization
@@ -136,14 +122,6 @@ export function BirthdayGiftsSchemas() {
         '@id': `${BASE_URL}/#website`,
         name: 'LoveVerse',
         url: BASE_URL,
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: {
-            '@type': 'EntryPoint',
-            urlTemplate: `${BASE_URL}/search?q={search_term_string}`,
-          },
-          'query-input': 'required name=search_term_string',
-        },
       },
 
       // 8. ImageObject (hero image)
@@ -152,14 +130,9 @@ export function BirthdayGiftsSchemas() {
         '@id': `${BASE_URL}/gifts/birthday-gifts#hero-image`,
         url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg',
         caption: 'Best Birthday Gifts 2026 — LoveVerse curated collection of romantic birthday presents.',
-        representativeOfPage: 'True',
+        representativeOfPage: true,
       },
 
-      // 9. SpeakableSpecification (for Google Assistant / voice search)
-      {
-        '@type': 'SpeakableSpecification',
-        cssSelector: ['h1', 'h2.speakable', '.drop-cap'],
-      },
     ],
   };
 

@@ -1,10 +1,9 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
 import { SmartImage } from '@/components/ui/SmartImage'
-import { ArrowRight, Gift, Heart, Sparkles, Star, Shield, Award, CheckCircle } from 'lucide-react'
+import { ArrowRight, Gift, Heart, Sparkles, Star, Shield, CheckCircle } from 'lucide-react'
 import {
   FAQS, BUDGET_TIERS, GIFT_IDEAS, OCCASION_LINKS, RECIPIENT_IMAGES,
-  LOVERVERSE_SCORES,
 } from '@/data/birthday-gifts/data'
 import { SectionDivider, GiftCard } from '@/components/gifts/birthday-gifts/shared'
 import { GiftRecommendationQuiz } from '@/components/gifts/birthday-gifts/GiftRecommendationQuiz'
@@ -12,42 +11,12 @@ import { BirthdayGiftsSchemas } from '@/components/gifts/birthday-gifts/Schemas'
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
 export const metadata: Metadata = {
-  title:"HandPicked Birthday Gifts (2026)-Romantic Ideas For Couples",
-  description: 'Discover the best birthday gifts for girlfriend, boyfriend, wife, and husband. From luxury experiences and personalized keepsakes to surprise ideas curated by LoveVerse. Expert gift guides with proprietary LoveVerse scoring.',
-  keywords: [
-    "birthday gifts",
-    "birthday gifts for girlfriend",
-    "birthday gifts for boyfriend",
-    "birthday gifts for wife",
-    "birthday gifts for husband",
-    "romantic birthday gifts",
-    "luxury birthday gifts",
-    "personalized birthday gifts",
-    "birthday surprise ideas",
-    "meaningful birthday gifts",
-    "unique birthday gifts",
-    "birthday gifts for her",
-    "birthday gifts for him",
-    "birthday gift ideas",
-    "birthday presents",
-    "birthday gifts under 500",
-    "birthday gifts under 1000",
-    "birthday gifts under 2000",
-    "best birthday gifts 2026",
-    "birthday gifts by age",
-    "birthday gifts by love language",
-    "birthday gifts by personality",
-    "romantic birthday surprise",
-    "affordable birthday gifts",
-    "premium birthday gifts",
-    "birthday gifts for partner",
-    "birthday experience gifts",
-    "diy birthday gifts",
-    "trending birthday gifts",
-  ],
+  title: 'Best Birthday Gifts: 50 Ideas for Her, Him & Couples (2026) | LoveVerse',
+  description:
+    'Discover the best birthday gifts for girlfriend, boyfriend, wife, husband and couples. Explore personalized gifts, romantic surprises, luxury presents, experience gifts and thoughtful ideas for every budget.',
   openGraph: {
-    title: 'Birthday Gifts That Celebrate Your Love Story | LoveVerse',
-    description: 'Make their birthday unforgettable with luxury romantic gifts curated for the one you love. Discover personalized, experience, and surprise birthday ideas with LoveVerse Gift Score™ ratings.',
+    title: 'Best Birthday Gifts: 50 Ideas for Her, Him & Couples (2026) | LoveVerse',
+    description: 'Explore 50 birthday gift ideas for girlfriend, boyfriend, wife, husband and couples, from personalized keepsakes and romantic surprises to luxury and experience gifts.',
     url: 'https://www.myloveverse.com/gifts/birthday-gifts',
     siteName: 'LoveVerse',
     images: [{ url: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg', width: 1200, height: 630, alt: 'Best Birthday Gifts 2026 - LoveVerse' }],
@@ -56,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Best Birthday Gifts (2026) | Romantic Ideas | LoveVerse",
-    description: 'Luxury, personalized, and surprise birthday gifts for the one you love. LoveVerse Gift Score™ rated.',
+    title: 'Best Birthday Gifts: 50 Ideas for Her, Him & Couples | LoveVerse',
+    description: 'Find thoughtful birthday gifts for girlfriend, boyfriend, wife, husband and couples, including personalized, romantic, luxury and experience gifts.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1781116421/arjun-mj-UEeiZeKFlks-unsplash_ymdfow.jpg'],
   },
   alternates: { canonical: 'https://www.myloveverse.com/gifts/birthday-gifts' },
@@ -65,10 +34,10 @@ export const metadata: Metadata = {
 
 export default function BirthdayGiftsPage() {
   const recipients = [
-    { title: 'Birthday Gifts For Her', desc: 'Romantic, personalized, and luxury birthday gifts for the woman you love. Thoughtful keepsakes, elegant jewelry, and curated experiences.', href: '/gifts/gifts-for-girlfriend', tag: 'Most Popular', image: RECIPIENT_IMAGES.img1, giftScore: 'Gift Score™ 9.6' },
-    { title: 'Birthday Gifts For Him', desc: 'Thoughtful, unique birthday gifts to make him feel celebrated. Adventure experiences, premium accessories, and personalized keepsakes.', href: '/gifts/gifts-for-boyfriend', tag: 'Trending', image: RECIPIENT_IMAGES.img2, giftScore: 'Gift Score™ 9.4' },
-    { title: 'Surprise Birthday Ideas', desc: 'Create an unforgettable surprise birthday experience with multi-layered reveals, curated boxes, and memory-driven celebrations.', href: '/gifts/romantic-surprise-box-ideas', tag: "Editor's Pick", image: RECIPIENT_IMAGES.img4, giftScore: 'Surprise Impact™ 9.7' },
-    { title: 'Luxury Birthday Gifts', desc: 'Premium high-end gifts for milestone birthdays. Designer jewelry, luxury watches, exclusive experiences, and heirloom-quality keepsakes.', href: '/gifts/luxury-romantic-gifts', tag: 'Luxury', image: RECIPIENT_IMAGES.birthdayCake, giftScore: 'Luxury Index™ 9.5' },
+    { title: 'Birthday Gifts for Girlfriend', desc: 'Romantic, personalized, and luxury birthday gifts for the woman you love. Thoughtful keepsakes, elegant jewelry, and curated experiences.', href: '/gifts/gifts-for-girlfriend', tag: 'Most Popular', image: RECIPIENT_IMAGES.img1 },
+    { title: 'Birthday Gifts for Boyfriend', desc: 'Thoughtful, unique birthday gifts to make him feel celebrated. Adventure experiences, premium accessories, and personalized keepsakes.', href: '/gifts/gifts-for-boyfriend', tag: 'Trending', image: RECIPIENT_IMAGES.img2 },
+    { title: 'Surprise Birthday Ideas', desc: 'Create an unforgettable surprise birthday experience with layered reveals, curated boxes, and memory-driven celebrations.', href: '/gifts/romantic-surprise-box-ideas', tag: "Editor's Pick", image: RECIPIENT_IMAGES.img4 },
+    { title: 'Luxury Birthday Gifts', desc: 'Premium birthday gifts for milestone celebrations, including designer jewelry, watches, experiences, and heirloom-quality keepsakes.', href: '/gifts/luxury-romantic-gifts', tag: 'Luxury', image: RECIPIENT_IMAGES.birthdayCake },
   ]
 
   return (
@@ -88,33 +57,17 @@ export default function BirthdayGiftsPage() {
               <Star className="h-3 w-3 text-amber-400" /> LoveVerse Curated 2026
             </span>
             <span className="inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-rose-300 bg-black/30 backdrop-blur-sm px-3 py-1.5 rounded-full">
-              <Shield className="h-3 w-3 text-amber-400" /> 100% Editorially Reviewed
+              <Shield className="h-3 w-3 text-amber-400" /> LoveVerse Editorial Review
             </span>
             <span className="inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-rose-300 bg-black/30 backdrop-blur-sm px-3 py-1.5 rounded-full">
-              <Heart className="h-3 w-3 text-amber-400" /> 50+ Gift Ideas
+              <Heart className="h-3 w-3 text-amber-400" /> 50 Gift Ideas
             </span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-black tracking-tight text-white leading-tight">
-            Birthday Gifts
-            <span className="block mt-2 bg-gradient-to-r from-rose-200 via-amber-200 to-rose-200 bg-clip-text text-transparent">For Your Forever Person</span>
-          </h1>
+          <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-black tracking-tight text-white leading-tight">Best Birthday Gifts: 50 Ideas for Her, Him &amp; Couples</h1>
           <p className="mt-8 text-base sm:text-lg md:text-xl text-rose-100 max-w-5xl mx-auto leading-relaxed">
-            Discover the best birthday gifts for girlfriend, boyfriend,
-            wife and husband. Explore personalized birthday gifts,
-            luxury birthday presents, surprise gift ideas and meaningful
-            birthday experiences — all rated by LoveVerse proprietary scoring.
+            Discover thoughtful birthday gifts for your girlfriend, boyfriend, wife, husband, partner, or someone special — from personalized keepsakes and romantic surprises to luxury presents, experience gifts, and affordable ideas for every budget.
           </p>
-
-          {/* Quick Stats Bar */}
-          <div className="mt-10 flex flex-wrap justify-center gap-6 sm:gap-10">
-            {LOVERVERSE_SCORES.slice(0, 4).map((score) => (
-              <div key={score.label} className="text-center">
-                <p className="text-xl sm:text-2xl font-bold text-amber-300">{score.value}</p>
-                <p className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-rose-200/80">{score.label}</p>
-              </div>
-            ))}
-          </div>
 
           {/* CTA Buttons */}
           <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
@@ -145,8 +98,8 @@ export default function BirthdayGiftsPage() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Curated Collections</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gifts By Recipient</h2>
-            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Choose the perfect birthday gift for the one you love. Every recommendation includes LoveVerse scoring for confidence.</p>
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Featured Birthday Gift Guides</h2>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Choose a birthday gift by recipient, relationship, personality, and the kind of memory you want to create.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
             {recipients.map((cat, i) => (
@@ -157,9 +110,6 @@ export default function BirthdayGiftsPage() {
                   <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 lg:p-8">
                     <div className="flex items-center gap-2 mb-3">
                       <span className="inline-block text-xs uppercase tracking-[0.2em] text-rose-300 bg-black/30 backdrop-blur-sm px-3 py-1 rounded-full">{cat.tag}</span>
-                      {cat.giftScore && (
-                        <span className="inline-block text-[10px] font-bold text-amber-300 bg-black/30 backdrop-blur-sm px-2 py-1 rounded-full">{cat.giftScore}</span>
-                      )}
                     </div>
                     <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-white">{cat.title}</h3>
                     <p className="text-sm text-rose-100 mt-2 line-clamp-2">{cat.desc}</p>
@@ -182,14 +132,14 @@ export default function BirthdayGiftsPage() {
       </div>
 
       {/* ============================================================
-          BUDGET SECTION — With LoveVerse Scores
+          BUDGET SECTION — Birthday Gifts For Every Budget
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]" aria-labelledby="budget-heading">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-500">By Budget</p>
             <h2 id="budget-heading" className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gifts For Every Budget</h2>
-            <p className="text-gray-600 max-w-6xl mx-auto mt-4">Find the perfect birthday gift within your budget, from thoughtful affordable options to premium luxury selections. LoveVerse Value Score™ helps you compare.</p>
+            <p className="text-gray-600 max-w-6xl mx-auto mt-4">Find the right birthday gift within your budget, from thoughtful affordable options to premium luxury selections.</p>
           </div>
 
           {/* Budget Tier Cards */}
@@ -198,9 +148,6 @@ export default function BirthdayGiftsPage() {
               <Link key={i} href={item.href} className="group block rounded-3xl bg-zinc-900 p-5 sm:p-6 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-1 border border-rose-900/30 hover:border-rose-500/50">
                 <p className="text-xs uppercase tracking-[0.2em] text-rose-400 mb-1">Budget</p>
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">{item.title}</h3>
-                {item.loveverseScore && (
-                  <p className="text-[10px] font-bold text-amber-400 mb-3">{item.loveverseScore}</p>
-                )}
                 {item.description && (
                   <p className="text-xs text-rose-100/70 mb-3 line-clamp-2">{item.description}</p>
                 )}
@@ -222,9 +169,8 @@ export default function BirthdayGiftsPage() {
             <div>
               <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under ₹500</h3>
               <p className="text-gray-600 text-sm mt-2">
-                Affordable birthday gifts that feel deeply thoughtful. Handwritten love letters, custom photo prints,
-                memory jars filled with shared moments, and small keepsakes prove that meaningful gifts don't need a big budget.
-                LoveVerse Value Score™ 9.2 — these gifts score highest on emotional resonance per rupee.
+                Affordable birthday gifts can feel deeply thoughtful. Handwritten love letters, custom photo prints,
+                memory jars filled with shared moments, and small keepsakes prove that meaningful gifts do not need a big budget.
               </p>
               <p className="text-xs text-rose-600 font-semibold mt-2">Best for: New couples, students, surprise add-on gifts</p>
             </div>
@@ -232,8 +178,7 @@ export default function BirthdayGiftsPage() {
               <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under ₹1,000</h3>
               <p className="text-gray-600 text-sm mt-2">
                 At this budget you can find personalized photo frames, custom mugs with romantic messages,
-                small jewelry pieces, curated memory jars, and bespoke playlists. LoveVerse research shows
-                under-₹1,000 gifts with high personalization outperform expensive generic gifts in emotional recall.
+                small jewelry pieces, curated memory jars, and bespoke playlists. Choose an idea that reflects a detail they have shared with you.
               </p>
               <p className="text-xs text-rose-600 font-semibold mt-2">Best for: Dating couples, thoughtful add-ons</p>
             </div>
@@ -241,8 +186,7 @@ export default function BirthdayGiftsPage() {
               <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under ₹2,000</h3>
               <p className="text-gray-600 text-sm mt-2">
                 Premium personalized gifts, romantic surprise boxes, matching couple accessories, and
-                experience-based gifts become available at this tier. LoveVerse Quality Score™ 8.8 —
-                these gifts feel 2x more expensive than they are when presented with care.
+                experience-based gifts become available at this tier. Thoughtful presentation can make a modest gift feel considered and complete.
               </p>
               <p className="text-xs text-rose-600 font-semibold mt-2">Best for: Close relationships, milestone birthdays</p>
             </div>
@@ -250,8 +194,7 @@ export default function BirthdayGiftsPage() {
               <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under ₹5,000</h3>
               <p className="text-gray-600 text-sm mt-2">
                 Designer accessories, custom jewelry with engraving, experience vouchers for couples,
-                premium keepsakes, and curated gift boxes with elegant presentation. LoveVerse Premium Score™ 9.1 —
-                the sweet spot for serious relationships and milestone celebrations.
+                premium keepsakes, and curated gift boxes with elegant presentation suit serious relationships and milestone celebrations.
               </p>
               <p className="text-xs text-rose-600 font-semibold mt-2">Best for: Wife, husband, long-term partners</p>
             </div>
@@ -259,18 +202,33 @@ export default function BirthdayGiftsPage() {
               <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under ₹10,000</h3>
               <p className="text-gray-600 text-sm mt-2">
                 Premium watches, fine jewelry pieces, luxury weekend experiences, designer handbags, and
-                exclusive curated collections with heirloom-quality presentation. LoveVerse Luxury Index™ 9.4 —
-                for birthdays that demand something truly extraordinary.
+                exclusive curated collections with heirloom-quality presentation suit birthdays that call for something extraordinary.
               </p>
               <p className="text-xs text-rose-600 font-semibold mt-2">Best for: Milestone birthdays, life partners</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under $25</h3>
+              <p className="text-gray-600 text-sm mt-2">Choose a handwritten note set, custom photo print, small self-care gift, favorite treat, or thoughtful digital experience.</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under $50</h3>
+              <p className="text-gray-600 text-sm mt-2">Personalized mugs, books, candles, accessories, and simple date-night gifts fit this practical budget.</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under $100</h3>
+              <p className="text-gray-600 text-sm mt-2">Consider a quality accessory, curated gift box, meal, class, or experience that reflects their interests.</p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-gray-900">Birthday Gifts Under $250</h3>
+              <p className="text-gray-600 text-sm mt-2">A premium keepsake, couples activity, concert tickets, or weekend day trip can make a memorable birthday.</p>
             </div>
             <div>
               <h3 className="text-xl font-bold text-gray-900">How To Choose Your Budget Tier</h3>
               <p className="text-gray-600 text-sm mt-2">
                 LoveVerse recommends matching your budget to your relationship stage and the occasion.
                 A 1-year anniversary deserves a different investment than a 10-year milestone.
-                Consider: the thought behind the gift matters more than the price, but premium presentation
-                amplifies emotional impact regardless of budget.
+                Consider: the thought behind the gift matters more than the price. A thoughtful presentation
+                can make a gift feel more complete, regardless of budget.
               </p>
             </div>
           </div>
@@ -280,32 +238,27 @@ export default function BirthdayGiftsPage() {
       <SectionDivider />
 
       {/* ============================================================
-          LOVEVERSE SCORING SYSTEM — Proprietary Framework
+          EDITORIAL SELECTION CRITERIA
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-[#fffdf9] via-rose-50 to-amber-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Proprietary Technology</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">LoveVerse Gift Intelligence™</h2>
-            <p className="text-gray-600 mt-4 max-w-4xl mx-auto">Every gift is rated across our proprietary scoring dimensions. These metrics help you choose with confidence.</p>
+            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Our Editorial Approach</p>
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">How We Choose Birthday Gift Ideas</h2>
+            <p className="text-gray-600 mt-4 max-w-4xl mx-auto">We look for ideas that are personal, useful, memorable, and realistic for different recipients, relationships, and budgets.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {LOVERVERSE_SCORES.map((metric) => (
-              <div key={metric.label} className="group rounded-3xl border border-rose-100 bg-white p-6 sm:p-8 shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
-                <div className="flex items-center justify-between mb-4">
-                  <span className="text-3xl sm:text-4xl font-black text-rose-600">{metric.value}</span>
-                  <div className="h-10 w-10 rounded-xl bg-gradient-to-br from-rose-100 to-amber-50 flex items-center justify-center">
-                    <Award className="h-5 w-5 text-rose-600" />
-                  </div>
-                </div>
-                <h3 className="text-lg font-bold text-gray-900">{metric.label}</h3>
-                <p className="text-sm text-gray-600 mt-2">{metric.description}</p>
-                <div className="mt-4 h-1.5 bg-gray-100 rounded-full overflow-hidden">
-                  <div
-                    className="h-full bg-gradient-to-r from-rose-400 to-amber-400 rounded-full"
-                    style={{ width: `${parseFloat(metric.value) * 10}%` }}
-                  />
-                </div>
+            {[
+              ['Personalization', 'Ideas should connect to the recipient’s interests, memories, or everyday life.'],
+              ['Usefulness', 'A beautiful gift is more valuable when it suits how the recipient actually lives.'],
+              ['Emotional meaning', 'Keepsakes, letters, and shared experiences can make a birthday feel personal.'],
+              ['Presentation', 'Thoughtful wrapping, timing, and a handwritten note can elevate a simple present.'],
+              ['Budget fit', 'The guide includes affordable, mid-range, and luxury options without equating price with care.'],
+              ['Recipient fit', 'We consider relationship stage, personality, hobbies, and whether the gift suits her, him, or a couple.'],
+            ].map(([title, description]) => (
+              <div key={title} className="group rounded-3xl border border-rose-100 bg-white p-6 sm:p-8 shadow-sm hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+                <h3 className="text-lg font-bold text-gray-900">{title}</h3>
+                <p className="text-sm text-gray-600 mt-2">{description}</p>
               </div>
             ))}
           </div>
@@ -315,17 +268,17 @@ export default function BirthdayGiftsPage() {
       <SectionDivider />
 
       {/* ============================================================
-          50+ GIFT IDEAS GRID
+          50 GIFT IDEAS GRID
       ============================================================ */}
       <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Comprehensive Guide</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">50+ Best Birthday Gift Ideas</h2>
-            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Every gift idea rated by LoveVerse Gift Intelligence™ — organized by category for easy browsing.</p>
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">50 Best Birthday Gift Ideas</h2>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Browse romantic, personalized, luxury, experience, DIY, and budget-friendly ideas organized by category.</p>
           </div>
 
-          {/* Category Filters as visual badges */}
+          {/* Gift Categories */}
           <div className="flex flex-wrap justify-center gap-2 mb-10">
             {['personalized', 'luxury', 'experience', 'romantic', 'diy', 'trending', 'budget'].map((cat) => (
               <span key={cat} className="text-xs font-semibold uppercase tracking-wider px-4 py-2 rounded-full bg-rose-50 text-rose-700 border border-rose-200">
@@ -340,10 +293,42 @@ export default function BirthdayGiftsPage() {
                 key={i}
                 name={idea.name}
                 category={idea.category}
-                loveverseScore={idea.loveverseScore}
                 bestFor={idea.bestFor}
                 index={i}
               />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <SectionDivider />
+
+      {/* ============================================================
+          GIFT IDEAS BY STYLE AND SITUATION
+      ============================================================ */}
+      <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]" aria-labelledby="gift-styles-heading">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Find the right fit</p>
+            <h2 id="gift-styles-heading" className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gifts by Style and Situation</h2>
+            <p className="text-gray-600 mt-4 max-w-4xl mx-auto">Start with the kind of feeling or occasion you want the gift to create, then choose an idea that fits the recipient and your budget.</p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {[
+              ['Personalized Birthday Gifts', 'Choose engraved jewelry, photo books, custom art, or a keepsake tied to a shared memory.'],
+              ['Romantic Birthday Gifts', 'Pair a thoughtful present with a handwritten note, favorite meal, or meaningful date.'],
+              ['Unique Birthday Gifts', 'Look for unusual experiences, custom artwork, or a creative gift connected to their interests.'],
+              ['Birthday Experience Gifts', 'Plan a class, concert, tasting, getaway, or adventure you can enjoy together.'],
+              ['Birthday Gifts for Couples', 'Choose a shared activity, matching keepsake, or gift that gives both people time together.'],
+              ['Luxury Birthday Gifts', 'Consider fine jewelry, premium accessories, private dining, or an elevated weekend experience.'],
+              ['Affordable Birthday Gifts', 'A letter, memory jar, photo print, homemade breakfast, or small personalized keepsake can feel deeply considered.'],
+              ['Birthday Gifts for Someone Who Has Everything', 'Favor memories, customized pieces, subscriptions, and experiences over another generic object.'],
+              ['Last-Minute Birthday Gifts', 'Choose a digital experience, local activity, same-day delivery option, or a simple gift paired with a personal message.'],
+            ].map(([title, description]) => (
+              <article key={title} className="rounded-2xl border border-rose-100 bg-white p-5 shadow-sm">
+                <h3 className="text-lg font-bold text-gray-900">{title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-gray-600">{description}</p>
+              </article>
             ))}
           </div>
         </div>
@@ -358,42 +343,45 @@ export default function BirthdayGiftsPage() {
         <div className="max-w-6xl mx-auto">
           <div className="max-w-4xl mx-auto prose prose-rose prose-lg">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600 text-center mb-6">LoveVerse Editorial</p>
-            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 text-center mb-8">How To Choose The Perfect Birthday Gift</h2>
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 text-center mb-8">How To Choose A Birthday Gift</h2>
 
-            <p className="lead text-lg text-gray-700">A birthday is more than a celebration — it is an opportunity to show how deeply you know and love someone. The best birthday gifts feel chosen with intention, presented with care, and tied to your unique story together. LoveVerse has analyzed thousands of gift experiences to bring you this definitive guide.</p>
+            <p className="lead text-lg text-gray-700">A birthday is more than a celebration — it is an opportunity to show how deeply you know and love someone. The best birthday gifts feel chosen with intention, presented with care, and tied to your unique story together.</p>
 
-            <h3 className="speakable text-xl font-bold mt-10">Listen for the clues they leave</h3>
-            <p>Your partner drops hints throughout the year — a restaurant they want to try, a book they mentioned, a dream they shared. The most romantic birthday gifts connect to these unscripted moments. When you choose a gift based on something they casually mentioned months ago, it shows you listen on a deeper level. LoveVerse research shows that gifts inspired by casual mentions create 73% higher emotional response.</p>
+            <h3 className="text-xl font-bold mt-10">Listen for the clues they leave</h3>
+            <p>Your partner drops hints throughout the year — a restaurant they want to try, a book they mentioned, or a dream they shared. Gifts inspired by these casual mentions feel personal because they show that you were paying attention.</p>
 
-            <h3 className="speakable text-xl font-bold mt-10">Match the gift to their personality</h3>
-            <p>For the sentimental partner, choose a personalized keepsake or a memory-driven gift. For the adventurer, plan an experience or a surprise getaway. For the luxury lover, select a premium item with elegant presentation. The best birthday gifts reflect who they are, not just what they need. LoveVerse Gift Personality™ matching helps identify the perfect alignment.</p>
+            <h3 className="text-xl font-bold mt-10">Match the gift to their personality</h3>
+            <p>For the sentimental partner, choose a personalized keepsake or a memory-driven gift. For the adventurer, plan an experience or a surprise getaway. For the luxury lover, select a premium item with elegant presentation. The best birthday gifts reflect who they are, not just what they need.</p>
 
-            <h3 className="speakable text-xl font-bold mt-10">Create a complete birthday experience</h3>
-            <p>The most unforgettable birthdays combine multiple thoughtful layers. A morning surprise, a midday keepsake, an evening experience, and a heartfelt letter woven throughout the day. This multi-sensory approach makes them feel celebrated from dawn until midnight. LoveVerse Surprise Impact™ data shows three-layer reveals score 2.3x higher than single gifts.</p>
+            <h3 className="text-xl font-bold mt-10">Create a complete birthday experience</h3>
+            <p>A morning surprise, a meaningful keepsake, an evening experience, and a heartfelt letter can make someone feel celebrated throughout the day. Layer the moments in a way that suits your relationship rather than adding gifts for the sake of quantity.</p>
 
-            <h3 className="speakable text-xl font-bold mt-10">Pair gifts with meaningful moments</h3>
+            <h3 className="text-xl font-bold mt-10">Pair gifts with meaningful moments</h3>
             <p>A luxury gift becomes unforgettable when paired with a shared experience. A custom piece of jewelry revealed during a private dinner, a surprise trip tied to a memory, or a love letter presented with a curated playlist — these combinations create the kind of birthdays love stories are made of.</p>
 
-            <h3 className="speakable text-xl font-bold mt-10">Consider their love language</h3>
-            <p>LoveVerse Gift Compatibility™ analysis shows that gifts aligned with your partner's love language score 62% higher on satisfaction. Words of Affirmation partners cherish heartfelt letters. Quality Time partners value planned experiences. Gifts-focused partners appreciate beautifully wrapped presents. Acts of Service partners love thoughtful gestures. Physical Touch partners adore cozy, intimate gifts.</p>
+            <h3 className="text-xl font-bold mt-10">Consider their love language</h3>
+            <p>If your partner enjoys words of affirmation, quality time, thoughtful gifts, acts of service, or physical affection, choose a present and presentation that reflects how they naturally enjoy care.</p>
 
-            <h3 className="speakable text-xl font-bold mt-10">Match by relationship stage</h3>
-            <p>New relationships (under 6 months) benefit from thoughtful-but-not-overwhelming gifts. Established relationships (1-3 years) can handle more personalized and experience-driven gifts. Long-term and married couples should focus on legacy gifts that celebrate the journey. LoveVerse Relationship Stage™ framework helps calibrate your choice.</p>
+            <h3 className="text-xl font-bold mt-10">Match by relationship stage</h3>
+            <p>New relationships benefit from thoughtful but not overwhelming gifts. Established relationships can handle more personalized and experience-driven gifts. Long-term and married couples may enjoy legacy gifts that celebrate the journey.</p>
 
-            <h3 className="speakable text-xl font-bold mt-10">Don't forget the presentation</h3>
-            <p>LoveVerse Emotion Meter™ research confirms that multi-sensory gift presentations create 2x the emotional recall of standard gift-giving. Premium wrapping, a handwritten note, accompanying music, and thoughtful timing all amplify the impact. Even a simple gift becomes extraordinary when presented with intention.</p>
+            <h3 className="text-xl font-bold mt-10">Do not forget the presentation</h3>
+            <p>Premium wrapping, a handwritten note, accompanying music, and thoughtful timing can make even a simple birthday gift feel memorable. Presentation should support the gift, not distract from it.</p>
 
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mt-16">Birthday Gifts For Girlfriend</h2>
-            <p>Looking for the perfect birthday gift for your girlfriend? Personalized keepsakes, romantic surprise boxes, custom jewelry, experience gifts and memory books remain some of the most meaningful choices. LoveVerse Gift Score™ recommends matching the gift to her love language — sentimental girlfriends adore memory-driven gifts, while adventurous girlfriends light up at experience-based surprises.</p>
+            <p>Looking for the right birthday gift for your girlfriend? Personalized keepsakes, romantic surprise boxes, custom jewelry, experience gifts, and memory books are meaningful choices. Match the gift to her interests and the way she enjoys receiving affection.</p>
 
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mt-10">Birthday Gifts For Boyfriend</h2>
-            <p>The best birthday gifts for boyfriends combine personality, adventure and emotional connection. Consider luxury accessories, experience gifts, personalized keepsakes, and premium gadgets that align with his hobbies. LoveVerse Gift Compatibility™ scores show that gifts aligned with his specific interests — whether gaming, fitness, music, or travel — score 62% higher on satisfaction.</p>
+            <p>The best birthday gifts for boyfriends combine personality, adventure, and emotional connection. Consider luxury accessories, experience gifts, personalized keepsakes, and premium gadgets that align with his hobbies, whether gaming, fitness, music, or travel.</p>
 
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mt-10">Birthday Gifts For Wife</h2>
-            <p>Celebrate your wife with thoughtful birthday gifts that show appreciation and love. Luxury experiences, custom jewelry, romantic surprises, and curated moments that acknowledge her role as your life partner create unforgettable memories. LoveVerse Recommendation™ engine prioritizes gifts that recognize the depth of your shared journey.</p>
+            <p>Celebrate your wife with thoughtful birthday gifts that show appreciation and love. Luxury experiences, custom jewelry, romantic surprises, and curated moments that acknowledge your shared journey can create unforgettable memories.</p>
 
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mt-10">Birthday Gifts For Husband</h2>
-            <p>Birthday gifts for husbands should feel personal, thoughtful and meaningful. Shared experiences, premium accessories, memory-driven gifts, and items he wouldn't buy himself work especially well. LoveVerse Gift DNA™ analysis recommends balancing practicality with emotional resonance for maximum impact.</p>
+            <p>Birthday gifts for husbands should feel personal, thoughtful, and meaningful. Shared experiences, premium accessories, memory-driven gifts, and items he would not buy himself work especially well. Balance practicality with emotional meaning.</p>
+
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mt-10">Birthday Gifts for Couples</h2>
+            <p>Birthday gifts for couples can center on time together: choose a shared experience, matching keepsake, personalized artwork, or a thoughtful gift that celebrates their story as a pair.</p>
           </div>
         </div>
       </section>
@@ -416,21 +404,21 @@ export default function BirthdayGiftsPage() {
                 <tr className="bg-gradient-to-r from-[#1C1B20] via-[#3E0E54] to-[#C32F75]">
                   <th className="text-left p-4 sm:p-6 text-white font-bold text-sm sm:text-base">Gift Type</th>
                   <th className="text-left p-4 sm:p-6 text-white font-bold text-sm sm:text-base">Best For</th>
-                  <th className="text-left p-4 sm:p-6 text-white font-bold text-sm sm:text-base">LoveVerse Score</th>
+                  <th className="text-left p-4 sm:p-6 text-white font-bold text-sm sm:text-base">Editorial label</th>
                   <th className="text-left p-4 sm:p-6 text-white font-bold text-sm sm:text-base hidden md:table-cell">Impact Level</th>
                   <th className="text-left p-4 sm:p-6 text-white font-bold text-sm sm:text-base hidden lg:table-cell">Effort Required</th>
                 </tr>
               </thead>
               <tbody>
                 {[
-                  { type: 'Personalized Keepsake', best: 'Sentimental partners', score: 'Memory Value™ 9.7', impact: 'Very High', effort: 'Medium' },
-                  { type: 'Luxury Item', best: 'Milestone birthdays', score: 'Luxury Index™ 9.5', impact: 'High', effort: 'Low' },
-                  { type: 'Experience Gift', best: 'Adventurous partners', score: 'Surprise Impact™ 9.7', impact: 'Very High', effort: 'High' },
-                  { type: 'DIY / Handmade', best: 'Creative couples', score: 'Emotion Meter™ 9.3', impact: 'Very High', effort: 'Very High' },
-                  { type: 'Surprise Box', best: 'Any partner', score: 'Surprise Impact™ 9.6', impact: 'High', effort: 'Medium' },
-                  { type: 'Budget Gift', best: 'New relationships', score: 'Value Score™ 9.2', impact: 'Moderate', effort: 'Medium' },
-                  { type: 'Weekend Getaway', best: 'Wife/Husband', score: 'Experience Score™ 9.9', impact: 'Exceptional', effort: 'High' },
-                  { type: 'Trending 2026', best: 'Tech-savvy couples', score: 'Gift DNA™ 9.2', impact: 'High', effort: 'Low' },
+                  { type: 'Personalized Keepsake', best: 'Sentimental partners', score: "Editor's Pick", impact: 'Very High', effort: 'Medium' },
+                  { type: 'Luxury Item', best: 'Milestone birthdays', score: 'Best Luxury Choice', impact: 'High', effort: 'Low' },
+                  { type: 'Experience Gift', best: 'Adventurous partners', score: 'Best Experience', impact: 'Very High', effort: 'High' },
+                  { type: 'DIY / Handmade', best: 'Creative couples', score: 'Most Personal', impact: 'Very High', effort: 'Very High' },
+                  { type: 'Surprise Box', best: 'Any partner', score: 'Best Surprise', impact: 'High', effort: 'Medium' },
+                  { type: 'Budget Gift', best: 'New relationships', score: 'Best Budget Option', impact: 'Moderate', effort: 'Medium' },
+                  { type: 'Weekend Getaway', best: 'Wife/Husband', score: 'Best Milestone Gift', impact: 'Exceptional', effort: 'High' },
+                  { type: 'Modern Gift', best: 'Tech-savvy couples', score: 'Best for Modern Couples', impact: 'High', effort: 'Low' },
                 ].map((row, i) => (
                   <tr key={i} className={`border-b border-gray-100 ${i % 2 === 0 ? 'bg-white' : 'bg-rose-50/30'} hover:bg-rose-50 transition-colors`}>
                     <td className="p-4 sm:p-6 font-semibold text-gray-900 text-sm sm:text-base">{row.type}</td>
@@ -456,7 +444,7 @@ export default function BirthdayGiftsPage() {
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Gift Ideas By Occasion</p>
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Explore More Gift Guides</h2>
-            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">From anniversaries to surprise boxes, find the perfect gift for every romantic occasion.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">From anniversaries to surprise boxes, find a thoughtful gift for every romantic occasion.</p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-4">
             {OCCASION_LINKS.map((item, i) => (
@@ -496,14 +484,14 @@ export default function BirthdayGiftsPage() {
             <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 text-center mb-8">Key Takeaways: Birthday Gifts</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {[
-                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Personalized gifts score highest on emotional resonance (Memory Value™ 9.7)' },
-                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Three-layer surprise reveals create 2.3x more emotional impact than single gifts' },
-                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Experience gifts retain emotional significance 3x longer than material gifts' },
-                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Gifts aligned with love languages score 62% higher on partner satisfaction' },
-                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Under-₹1,000 gifts with high personalization outperform expensive generic gifts' },
-                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Multi-sensory presentations create 2x the emotional recall of standard gift-giving' },
-                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Milestone birthdays deserve experience + keepsake combination gifts' },
-                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Trending 2026: AI love stories, soundwave art, sustainable luxury, digital memory vaults' },
+                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Personalized gifts feel especially meaningful when they reflect a shared memory.' },
+                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Layer a note, keepsake, or experience when you want the birthday to feel like a complete celebration.' },
+                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Experiences work well for someone who has everything or prefers making memories.' },
+                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Match the gift to their personality, hobbies, and preferred way of receiving affection.' },
+                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'A thoughtful gift under ₹1,000 can be a strong choice when it is personal.' },
+                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Presentation, timing, and a handwritten message can make a simple gift memorable.' },
+                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'Milestone birthdays suit a combination of an experience and a keepsake.' },
+                { icon: <CheckCircle className="h-5 w-5 text-rose-500" />, text: 'For a last-minute gift, choose something available quickly and add a personal note.' },
               ].map((takeaway, i) => (
                 <div key={i} className="flex items-start gap-3 rounded-2xl bg-rose-50/50 p-4 border border-rose-100">
                   <div className="flex-shrink-0 mt-0.5">{takeaway.icon}</div>
@@ -525,10 +513,10 @@ export default function BirthdayGiftsPage() {
           <div className="text-center mb-12">
             <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-600">Frequently Asked Questions</p>
             <h2 id="faq-heading" className="text-2xl sm:text-4xl md:text-5xl font-bold text-gray-900 mt-3">Birthday Gift FAQs</h2>
-            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Expert answers to all your birthday gift questions. LoveVerse has curated answers for every situation.</p>
+            <p className="text-gray-600 mt-4 max-w-6xl mx-auto">Practical answers to common birthday gift questions, from choosing a budget to finding a personal and memorable gift.</p>
           </div>
           <div className="mx-auto max-w-6xl space-y-4">
-            {FAQS.map((faq, i) => (
+            {FAQS.slice(0, 15).map((faq, i) => (
               <details key={i} className="group rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden">
                 <summary className="flex items-center justify-between p-5 sm:p-6 cursor-pointer list-none">
                   <span className="text-base sm:text-lg font-semibold text-gray-900 pr-4">{faq.question}</span>
@@ -555,8 +543,8 @@ export default function BirthdayGiftsPage() {
           <p className="text-xs sm:text-sm uppercase tracking-[0.35em] text-rose-300 mb-6">LoveVerse Editorial</p>
           <h2 className="text-2xl sm:text-4xl md:text-5xl font-bold leading-tight">Celebrate their birthday with a gift that tells your story.</h2>
           <p className="mt-8 text-base sm:text-lg max-w-6xl mx-auto text-rose-100">
-            The best birthday gifts are chosen with intention, presented with care, and remembered forever.<br />
-            LoveVerse helps you create moments that last a lifetime.
+            The best birthday gifts are chosen with intention, presented with care, and remembered for the meaning behind them.
+            LoveVerse helps you create memorable moments together.
           </p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">
             <Link href="/gifts/gifts-for-girlfriend" className="inline-flex items-center justify-center rounded-full bg-white px-8 h-12 sm:h-14 text-base sm:text-lg font-semibold text-rose-700 shadow-lg shadow-rose-500/20 transition hover:bg-rose-100 hover:shadow-xl">
@@ -576,7 +564,7 @@ export default function BirthdayGiftsPage() {
       <BirthdayGiftsSchemas />
     
       {/* ═══ GIFT FINDER ═══ */}
-      <GiftFinderBanner heading="Still Not Sure What to Get?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect birthday gift based on personality, budget, and relationship stage." />
+      <GiftFinderBanner heading="Still Not Sure What to Get?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with a birthday gift based on personality, budget, and relationship stage." />
     </main>
   );
 }

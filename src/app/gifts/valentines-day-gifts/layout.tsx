@@ -1,19 +1,34 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "101 Best Valentine's Day Gifts (2026): Romantic, Luxury & Personalized Ideas",
+  title: "Best Valentine's Day Gifts (2026): Unique & Thoughtful Ideas | LoveVerse",
   description:
-    'Discover 101 curated Valentine\'s Day gifts for every relationship. Expert-recommended romantic, luxury, personalized & experience-based ideas with a complete buying guide.',
-  keywords:
-    'valentines day gifts, best valentines day gifts, romantic valentines gifts, valentines gifts for girlfriend, valentines gifts for boyfriend, valentines gifts for wife, valentines gifts for husband, luxury valentines gifts, personalized valentines gifts, last minute valentines gifts, DIY valentines gifts, unique valentines gifts, valentines day gift guide 2026',
+    'Discover thoughtful Valentine\'s Day gift ideas for 2026, including romantic date-night surprises, meaningful keepsakes, and budget-friendly ideas for the season.',
+  keywords: [
+    "valentine's day gifts",
+    'valentines day gifts',
+    "best valentine's day gifts",
+    "valentine's day gift ideas",
+    'valentines gift ideas',
+    "unique valentine's day gifts",
+    "thoughtful valentine's day gifts",
+    "meaningful valentine's day gifts",
+    "romantic valentine's day gifts",
+    "valentine's gifts for couples",
+    "date night gift ideas",
+    'romantic surprise ideas',
+    "last minute valentine's gifts",
+    "affordable valentine's day gifts",
+    "valentine's day gifts on a budget",
+  ],
   metadataBase: new URL('https://www.myloveverse.com'),
   alternates: {
     canonical: 'https://www.myloveverse.com/gifts/valentines-day-gifts',
   },
   openGraph: {
-    title: "101 Best Valentine's Day Gifts (2026) — Romantic, Luxury & Personalized Ideas | LoveVerse",
+    title: "Best Valentine's Day Gifts (2026): Unique & Thoughtful Ideas | LoveVerse",
     description:
-      'Discover 101 curated Valentine\'s Day gifts for every relationship. Expert-recommended romantic, luxury, personalized & experience-based ideas with a complete buying guide.',
+      'Explore romantic, thoughtful, and affordable Valentine\'s Day gifts for her, him, couples, and every stage of a relationship.',
     type: 'article',
     url: 'https://www.myloveverse.com/gifts/valentines-day-gifts',
     siteName: 'LoveVerse',
@@ -23,15 +38,15 @@ export const metadata: Metadata = {
         url: '/og/gifts.jpg',
         width: 1200,
         height: 630,
-        alt: "Valentine's Day Gifts Guide 2026 — LoveVerse Curated Selection",
+        alt: "Valentine's Day Gifts Guide 2026 — LoveVerse Editorial Selection",
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: "101 Best Valentine's Day Gifts (2026) — Find the Perfect Romantic Gift | LoveVerse",
+    title: "Best Valentine's Day Gifts (2026): Unique & Thoughtful Ideas | LoveVerse",
     description:
-      'Expert-curated Valentine\'s Day gifts for every relationship stage, personality & budget. Luxury, personalized & experience-based ideas with a complete buying guide.',
+      'Thoughtful Valentine\'s Day gifts for her, him, couples, and every relationship stage — curated by LoveVerse.',
     images: ['https://www.myloveverse.com/LoveVerse.png'],
     site: '@loveverse',
   },
@@ -51,7 +66,7 @@ export const metadata: Metadata = {
   classification: 'Valentine\'s Day Gift Guide',
   other: {
     'article:published_time': '2026-01-01T00:00:00+00:00',
-    'article:modified_time': '2026-07-21T00:00:00+00:00',
+    'article:modified_time': '2026-09-15T00:00:00+00:00',
     'article:author': 'LoveVerse Editorial Team',
   },
 };

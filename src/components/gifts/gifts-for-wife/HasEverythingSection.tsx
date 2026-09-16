@@ -1,0 +1,5 @@
+const ideas = [['Choose an experience', 'Give her something she can experience rather than another object.'], ['Personalize something ordinary', 'Turn an everyday item into something connected to your relationship.'], ['Recreate a meaningful memory', 'Plan around your first date, favorite restaurant, important trip, or another shared moment.'], ['Give her your time', 'A completely planned day can be more memorable than another physical gift.']];
+
+export function HasEverythingSection() {
+  return <section className="bg-[#292321] px-4 py-16 text-white sm:px-6 lg:px-8"><div className="mx-auto max-w-6xl"><p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#e8b7a9]">For the impossible-to-shop-for</p><h2 className="mt-3 font-playfair text-4xl sm:text-5xl">What to Get Your Wife If She Has Everything</h2><div className="mt-8 grid gap-5 md:grid-cols-2">{ideas.map(([title, text], index) => <article key={title} className="border border-[#66524d] p-6"><p className="text-sm text-[#e8b7a9]">0{index + 1}</p><h3 className="mt-3 font-playfair text-2xl">{title}</h3><p className="mt-3 leading-7 text-[#d7c8c3]">{text}</p></article>)}</div></div></section>;
+}

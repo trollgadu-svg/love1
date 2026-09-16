@@ -5,15 +5,15 @@ import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
 const pageUrl = 'https://www.myloveverse.com/gifts/personalized-romantic-gifts';
 export const metadata: Metadata = {
-  title:"Luxury Romantic Gifts (2026) - 101 Premium Ideas",
+  title: 'Best Personalized Romantic Gifts: 15 Meaningful Ideas (2026)',
   description:
-    'Discover exquisitely personalized romantic gifts: custom jewelry, love story books, memory keepsakes, and luxury experiences crafted for one extraordinary love — yours.',
+    'Discover 15 personalized romantic gifts for couples, from custom jewelry and coordinates keepsakes to love story books, memory boxes and meaningful experience gifts.',
   keywords:
     'personalized romantic gifts, custom romantic gifts, personalized gifts for couples, custom jewelry, love story book, personalized anniversary gifts, luxury keepsakes, custom love gifts, personalized proposal gifts, custom gifts for girlfriend, custom gifts for boyfriend, personalized gifts for wife, personalized gifts for husband',
   openGraph: {
-    title: 'Personalized Romantic Gifts — Custom Love Story Keepsakes | LoveVerse',
+    title: 'Best Personalized Romantic Gifts: 15 Meaningful Ideas (2026)',
     description:
-      'Discover exquisitely personalized romantic gifts: custom jewelry, love story books, memory keepsakes, and luxury experiences crafted for one extraordinary love.',
+      'Explore 15 personalized romantic gifts that feel made just for them, from fine jewelry and custom artwork to memory boxes and keepsake experiences.',
     url: pageUrl,
     siteName: 'LoveVerse',
     images: [
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Luxury Romantic Gifts (2026) | 101 Premium Ideas | LoveVerse",
+    title: 'Best Personalized Romantic Gifts: 15 Meaningful Ideas (2026)',
     description:
-      'Discover exquisitely personalized romantic gifts: custom jewelry, love story books, memory keepsakes, and luxury experiences crafted for one extraordinary love.',
+      'Explore 15 personalized romantic gifts that feel made just for them, from fine jewelry and custom artwork to memory boxes and keepsake experiences.',
     images: ['https://www.myloveverse.com/images/personalized-gifts-cover.jpg'],
   },
   alternates: {
@@ -56,17 +56,11 @@ const SectionNumber = ({ num }: { num: string }) => (
   </span>
 );
 
-const LVScore = ({ score }: { score: string }) => (
-  <div className="flex h-10 w-10 items-center justify-center rounded-full border border-[#C9A96E]/20 bg-white/80 text-xs font-light text-[#C9A96E] shadow-sm">
-    {score}
-  </div>
-);
-
 const LVExpertTip = ({ children }: { children: React.ReactNode }) => (
   <div className="rounded-2xl border border-[#C9A96E]/10 bg-gradient-to-br from-[#C9A96E]/5 to-[#C9A96E]/[0.02] p-5">
     <span className="flex items-center gap-2 text-[9px] uppercase tracking-[0.25em] text-[#C9A96E]/60">
       <span className="h-1 w-1 rounded-full bg-[#C9A96E]" />
-      LoveVerse Expert Insight
+      Editor's Tip
     </span>
     <p className="mt-2 text-xs leading-relaxed text-[#111111]/60">{children}</p>
   </div>
@@ -86,7 +80,7 @@ export default function PersonalizedRomanticGiftsPage() {
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'Personalized Romantic Gifts — Custom Love Story Keepsakes & Luxury Gifts',
+    headline: 'Best Personalized Romantic Gifts: 15 Meaningful Ideas (2026)',
     description:
       'Discover exquisitely personalized romantic gifts: custom jewelry, love story books, memory keepsakes, and luxury experiences crafted for one extraordinary love.',
     image: 'https://www.myloveverse.com/images/personalized-gifts-cover.jpg',
@@ -98,16 +92,40 @@ export default function PersonalizedRomanticGiftsPage() {
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     datePublished: '2026-06-06',
-    dateModified: '2026-06-06',
+    dateModified: '2026-09-14',
   };
 
   const webPageSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: 'Personalized Romantic Gifts Collection',
+    name: 'Best Personalized Romantic Gifts: 15 Meaningful Ideas (2026)',
     description:
       'LoveVerse curated collection of personalized romantic gifts, custom keepsakes, and luxury experiences designed for extraordinary love stories.',
     url: pageUrl,
+  };
+
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Best Personalized Romantic Gifts: 15 Meaningful Ideas',
+    description: 'A focused list of 15 personalized romantic gift ideas spanning jewelry, keepsakes, books, artwork, memories and experiences.',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Personalized Fine Jewelry' },
+      { '@type': 'ListItem', position: 2, name: 'Custom Love Story Book' },
+      { '@type': 'ListItem', position: 3, name: 'Coordinates Jewelry' },
+      { '@type': 'ListItem', position: 4, name: 'Personalized Couple Portrait' },
+      { '@type': 'ListItem', position: 5, name: 'Memory Box' },
+      { '@type': 'ListItem', position: 6, name: 'Engraved Watch' },
+      { '@type': 'ListItem', position: 7, name: 'Custom Leather Gift' },
+      { '@type': 'ListItem', position: 8, name: 'Personalized Fragrance' },
+      { '@type': 'ListItem', position: 9, name: 'Custom Photo Book' },
+      { '@type': 'ListItem', position: 10, name: 'Personalized Star Map' },
+      { '@type': 'ListItem', position: 11, name: 'Custom Vow Book' },
+      { '@type': 'ListItem', position: 12, name: 'Personalized Travel Keepsake' },
+      { '@type': 'ListItem', position: 13, name: 'Custom Couple Artwork' },
+      { '@type': 'ListItem', position: 14, name: 'Personalized Experience' },
+      { '@type': 'ListItem', position: 15, name: 'Heirloom Keepsake' },
+    ],
   };
 
   const organizationSchema = {
@@ -118,75 +136,41 @@ export default function PersonalizedRomanticGiftsPage() {
     logo: 'https://www.myloveverse.com/logo.png',
   };
 
+  const faqs = [
+    {
+      q: 'What are the most popular personalized romantic gifts?',
+      a: 'Coordinates jewelry, love story books, engraved keepsakes, memory boxes, and personalized experiences. Custom jewelry with engraved dates ranks highly because it combines everyday elegance with emotional meaning.',
+    },
+    {
+      q: 'How do I choose the perfect personalized gift?',
+      a: 'Follow the four-step guide: determine your budget, identify the occasion, consider their love language, and check the timeline. The best gifts reflect an authentic detail from your relationship.',
+    },
+    {
+      q: 'What is a reasonable budget?',
+      a: 'Thoughtful gifts can start under ₹5,000 / $60. Mid-range options (₹5,000–₹20,000 / $60–$250) include personalized keepsakes and quality leather pieces. Luxury gifts often range from ₹20,000+ / $250+, and emotional impact depends more on meaning than price.',
+    },
+    {
+      q: 'How long does customization take?',
+      a: 'Engraved jewelry often takes 1–2 weeks, custom books 2–3 weeks, and bespoke luxury items 4–8 weeks. Always order at least 3 weeks before your occasion and confirm the vendor’s current lead time.',
+    },
+    {
+      q: 'What should I engrave?',
+      a: 'A meaningful date, coordinates, initials, or a short private phrase. Keep it simple: the best engravings are those only you understand.',
+    },
+    {
+      q: 'Can personalized gifts be returned?',
+      a: 'Most are made to order and cannot be returned. Verify your partner’s preferences and double-check all details before ordering.',
+    },
+  ];
+
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: [
-      {
-        '@type': 'Question',
-        name: 'What is the best personalized romantic gift?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'The best personalized romantic gift reflects your unique love story. Custom jewelry engraved with coordinates, a love story book chronicling your journey, or a memory box filled with keepsakes are consistently the most cherished choices because they are made for one person only.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Are personalized gifts more romantic than generic gifts?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Yes. Personalized gifts show thought, effort, and emotional investment. When a gift is customized with a name, date, location, or shared memory, it becomes a meaningful symbol of your relationship rather than just another present.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What should I engrave on a personalized jewelry gift?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Engrave a date that matters — your anniversary, the day you met, or the proposal date. Coordinates of a meaningful location, initials intertwined, or a short private phrase work beautifully. Keep it simple, intimate, and legible.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How far in advance should I order a personalized gift?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Most personalized gifts require 1–3 weeks for customization and delivery. Luxury or bespoke items may need 4–8 weeks. Order early to allow time for engraving, craftsmanship, and elegant packaging.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What is the most meaningful personalized gift for couples?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'A love story book that chronicles your relationship from first meeting to present day is one of the most meaningful gifts. It transforms your shared memories into a tangible keepsake that can be revisited for years to come.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'Can personalized gifts feel luxurious?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Absolutely. Luxury personalized gifts combine premium materials — 18k gold, ethically sourced diamonds, Italian leather — with expert craftsmanship and meaningful details. The finest personalized gifts feel both precious and deeply personal.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'How do I choose a personalized gift for my girlfriend?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Choose something that reflects her style and your relationship. Consider custom jewelry for daily wear, a photo book of your best memories, or a coordinates keepsake that marks a special place. The most thoughtful gifts show you know who she is.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'What is a good personalized anniversary gift for a wife?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'A personalized anniversary gift for your wife should honor your shared history. Custom artwork of a meaningful location, an engraved luxury keepsake box, or a wedding vow book are elegant choices that celebrate the life you have built together.',
-        },
-      },
-    ],
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.q,
+      acceptedAnswer: { '@type': 'Answer', text: faq.a },
+    })),
   };
 
   return (
@@ -245,7 +229,7 @@ export default function PersonalizedRomanticGiftsPage() {
           <div className="mt-8 flex flex-wrap justify-center gap-3 text-[10px] font-light uppercase tracking-[0.25em] text-white/30">
             <span>LoveVerse Editors</span>
             <span aria-hidden className="text-[#C9A96E]/40">✦</span>
-            <span>Updated June 2026</span>
+            <span>Updated September 2026</span>
             <span aria-hidden className="text-[#C9A96E]/40">✦</span>
             <span>8 min read</span>
           </div>
@@ -273,18 +257,18 @@ export default function PersonalizedRomanticGiftsPage() {
           <div className="text-center">
             <SectionNumber num="01" />
             <h2 className="mt-4 text-3xl font-extralight text-white sm:text-4xl lg:text-5xl">
-              Find The Perfect Gift In 3 Steps
+              Start With What Matters Most
             </h2>
             <p className="mx-auto mt-4 max-w-6xl text-sm font-light leading-relaxed text-white/40">
-              Not sure where to start? Use this visual guide to narrow down the right personalized gift for your situation.
+              Use this checklist to narrow your direction before choosing from the full Top 15 list below.
             </p>
           </div>
 
           <div className="mt-16 grid gap-5 sm:grid-cols-3">
             {[
               { step: '01', title: 'Who Is It For?', pills: ['Girlfriend', 'Boyfriend', 'Wife', 'Husband', 'Partner'] },
-              { step: '02', title: 'What Is The Budget?', pills: ['Under $50', '$50\u2013$200', '$200\u2013$1k', '$1k+'] },
-              { step: '03', title: 'The Occasion', pills: ['Anniversary', 'Birthday', 'Valentine\u2019s', 'Proposal', 'Just Because'] },
+              { step: '02', title: 'What Is The Budget?', pills: ['Under ₹5,000 / $60', '₹5,000–₹20,000 / $60–$250', '₹20,000–₹50,000 / $250–$600', '₹50,000+ / $600+'] },
+              { step: '03', title: 'The Occasion', pills: ['Anniversary', 'Birthday', 'Valentine’s', 'Proposal', 'Just Because'] },
             ].map((s) => (
               <div
                 key={s.step}
@@ -306,143 +290,57 @@ export default function PersonalizedRomanticGiftsPage() {
             ))}
           </div>
           <p className="mt-8 text-center text-xs font-light text-white/25">
-            Browse the sections below. Each option helps you identify which gift type best matches your needs.
+            Browse the list below. Each option helps you identify which gift type best matches your needs.
           </p>
         </div>
       </section>
 
-      {/* ===== 02 · DISCOVER (editorial gallery) ===== */}
+      {/* ===== 02 · TOP 15 ===== */}
       <section id="discover" className="bg-white px-6 py-24 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-6xl">
           <div className="text-center">
             <SectionNumber num="02" />
             <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
-              Four Ways To Say <span className="font-serif italic text-[#C9A96E]">I Love You</span>
+              15 Best Personalized Romantic Gifts
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-sm font-light leading-relaxed text-[#111111]/50">
-              Every relationship is different. These four categories cover every story, budget, and occasion.
+            <p className="mx-auto mt-4 max-w-3xl text-sm font-light leading-relaxed text-[#111111]/50">
+              These 15 personalized gift ideas were selected for emotional meaning, usefulness, personalization potential, and suitability across different budgets and relationship milestones.
             </p>
           </div>
 
-          <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-16 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             {[
-              { title: 'Custom Jewelry', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025834/pexels-naresh99-5301351_gm69ow.jpg', href: '#custom-jewelry', desc: 'Engraved initials, coordinates, and hidden messages she can wear every day.', budget: '$50\u2013$5k', vibe: 'Sentimental & Everyday', alt: '' },
-              { title: 'Love Letters', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781074680/pexels-cup-of-couple-6633075_re3ega.jpg', href: '#love-letters', desc: 'Handwritten words preserved in heirloom-quality paper and binding.', budget: '$30\u2013$300', vibe: 'Intimate & Timeless', alt: '' },
-              { title: 'Memory Books', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781808874/resized_thought-catalog-r9RmKAe65to-unsplash_pvpigq.webp', href: '#memory-books', desc: 'Your story bound in archival pages filled with moments only you share.', budget: '$40\u2013$400', vibe: 'Narrative & Deep', alt: '' },
-              { title: 'Luxury Experiences', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781804683/resized_zero-take-t4yzxOtDZgQ-unsplash_psli0g.webp', href: '#luxury-travel', desc: 'Shared moments that become the stories you tell for a lifetime.', budget: '$500\u2013$15k+', vibe: 'Unforgettable & Bold', alt: '' },
+              { num: '01', title: 'Personalized Fine Jewelry', bestFor: 'Anniversary / birthday', india: '₹4,000–₹40,000', usa: '$50–$500', why: 'A wearable keepsake that blends beauty, meaning, and everyday relevance.', idea: 'Engrave initials, a date, or a hidden message inside the piece.' },
+              { num: '02', title: 'Custom Love Story Book', bestFor: 'Anniversary / relationship milestone', india: '₹3,000–₹30,000', usa: '$40–$400', why: 'Turns your timeline into a tactile memory that feels deeply personal.', idea: 'Add photos, notes, and milestones from your first date onward.' },
+              { num: '03', title: 'Coordinates Jewelry', bestFor: 'Proposal / anniversary', india: '₹4,000–₹35,000', usa: '$50–$450', why: 'It anchors the relationship to a place that matters deeply.', idea: 'Use your first meeting, engagement, or wedding coordinates.' },
+              { num: '04', title: 'Personalized Couple Portrait', bestFor: 'Anniversary / gifting moment', india: '₹3,000–₹25,000', usa: '$40–$300', why: 'It creates a beautiful keepsake that matches your relationship style.', idea: 'Paint an illustration of your favorite place or shared memory.' },
+              { num: '05', title: 'Memory Box', bestFor: 'Milestone relationship moments', india: '₹2,500–₹20,000', usa: '$30–$250', why: 'A keepsake box lets you preserve meaningful objects and notes in one place.', idea: 'Include a ticket stub, letter, photo, and a short note with the date.' },
+              { num: '06', title: 'Engraved Watch', bestFor: 'Wedding / milestone birthday', india: '₹10,000–₹80,000', usa: '$120–$1,000', why: 'It feels classic, useful, and long-lasting without being overly loud.', idea: 'Engrave your anniversary date or a brief personal message.' },
+              { num: '07', title: 'Custom Leather Gift', bestFor: 'Daily-use romance', india: '₹2,000–₹18,000', usa: '$30–$220', why: 'Leather pieces age beautifully and become practical reminders of your bond.', idea: 'Initials, a name, or a short line from your love story.' },
+              { num: '08', title: 'Personalized Fragrance', bestFor: 'Birthday / romantic date night', india: '₹3,000–₹25,000', usa: '$40–$300', why: 'It creates a sensory memory tied to your relationship.', idea: 'Build a custom scent or add a monogrammed bottle.' },
+              { num: '09', title: 'Custom Photo Book', bestFor: 'Anniversary / celebration', india: '₹2,500–₹22,000', usa: '$35–$280', why: 'Photo books give your story a narrative arc and feel highly personal.', idea: 'Arrange photos by year, trip, or chapter of your life.' },
+              { num: '10', title: 'Personalized Star Map', bestFor: 'Proposal / first date anniversary', india: '₹2,000–₹18,000', usa: '$30–$220', why: 'It connects your story to a meaningful night sky.', idea: 'Map the exact date, time, and place where you met or got engaged.' },
+              { num: '11', title: 'Custom Vow Book', bestFor: 'Wedding / engagement', india: '₹3,500–₹25,000', usa: '$45–$300', why: 'It turns your promise into something you can revisit over and over.', idea: 'Write your vows, favorite memories, and future promises inside.' },
+              { num: '12', title: 'Personalized Travel Keepsake', bestFor: 'Couples trip / honeymoon', india: '₹5,000–₹60,000', usa: '$60–$700', why: 'It preserves the excitement of shared experiences in a lasting form.', idea: 'Add a destination map, dates, and little narrative details.' },
+              { num: '13', title: 'Custom Couple Artwork', bestFor: 'Home / anniversary', india: '₹4,000–₹35,000', usa: '$50–$450', why: 'It turns a gesture into decor that keeps your story visible.', idea: 'Commission a piece that tells your love story in one frame.' },
+              { num: '14', title: 'Personalized Experience', bestFor: 'Big romantic gesture / milestone', india: '₹10,000–₹1,00,000+', usa: '$120–$1,200+', why: 'A shared experience often outweighs a physical object in emotional value.', idea: 'Pair it with a handwritten letter or a small personalized detail.' },
+              { num: '15', title: 'Heirloom Keepsake', bestFor: 'Wedding / long-term relationship', india: '₹8,000–₹75,000', usa: '$100–$900', why: 'It is designed to become part of your family story, not just a temporary gift.', idea: 'Include initials, a date, a quote, or a meaningful symbol.' },
             ].map((item) => (
-              <Link
-                key={item.title}
-                href={item.href}
-                className="group relative overflow-hidden rounded-[28px] bg-[#0a0a0a]"
-              >
-                <div className="relative h-[380px] w-full overflow-hidden sm:h-[420px]">
-                  <SmartImage
-                    src={item.image}
-                    alt={item.alt || item.title}
-                    fill
-                    className="scale-100 object-cover transition-all duration-700 group-hover:scale-110"
-                    sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/20 to-transparent" />
+              <article key={item.title} className="rounded-[28px] border border-[#111111]/5 bg-[#F8F5EF] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A96E]/30 hover:shadow-md">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-[10px] uppercase tracking-[0.25em] text-[#C9A96E]">{item.num}</span>
+                  <span className="rounded-full bg-white px-2.5 py-1 text-[9px] uppercase tracking-widest text-[#111111]/50">{item.bestFor}</span>
                 </div>
-                <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
-                  <span className="text-[9px] uppercase tracking-[0.25em] text-[#C9A96E]/60">{item.vibe}</span>
-                  <h3 className="mt-2 text-xl font-light text-white sm:text-2xl">{item.title}</h3>
-                  <p className="mt-2 text-sm font-light leading-relaxed text-white/50">{item.desc}</p>
-                  <div className="mt-4 flex items-center justify-between">
-                    <span className="rounded-full border border-white/[0.15] px-3 py-1 text-[9px] uppercase tracking-wider text-white/40">{item.budget}</span>
-                    <span className="text-xs uppercase tracking-widest text-[#C9A96E] opacity-0 transition-all duration-500 group-hover:opacity-100">
-                      Explore &rarr;
-                    </span>
-                  </div>
+                <h3 className="mt-4 text-lg font-light text-[#111111]">{item.title}</h3>
+                <div className="mt-4 grid gap-2 text-[11px] text-[#111111]/55">
+                  <div><span className="font-medium text-[#111111]/70">India:</span> {item.india}</div>
+                  <div><span className="font-medium text-[#111111]/70">USA:</span> {item.usa}</div>
                 </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <Divider />
-
-      {/* ===== 03 · EDITOR'S CHOICE ===== */}
-      <section className="bg-[#F8F5EF] px-6 py-24 sm:px-8 lg:px-12">
-        <div className="mx-auto max-w-6xl">
-          <div className="mb-16 text-center">
-            <SectionNumber num="03" />
-            <h2 className="mt-4 text-3xl font-extralight text-[#111111] sm:text-4xl lg:text-5xl">
-              LoveVerse <span className="font-serif italic text-[#C9A96E]">Editors&rsquo; Choice</span>
-            </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-sm font-light leading-relaxed text-[#111111]/50">
-              Six gifts our team selected for exceptional craftsmanship, emotional depth, and lasting value.
-            </p>
-          </div>
-
-          <div className="grid overflow-hidden rounded-[32px] bg-white shadow-sm lg:grid-cols-2">
-            <div className="relative min-h-[300px] lg:min-h-[500px]">
-              <SmartImage
-                src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/joel-overbeck-fGPGd9PFd3w-unsplash_zooupa.jpg"
-                alt="Custom love story book"
-                fill
-                className="object-cover"
-                sizes="(min-width: 1024px) 50vw, 100vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a]/70 to-transparent" />
-              <div className="absolute bottom-6 left-6 right-6 lg:bottom-10 lg:left-10">
-                <LVBadge text="Editor&rsquo;s Top Pick" />
-                <h3 className="mt-3 text-3xl font-light text-white lg:text-4xl">Custom Love Story Book</h3>
-              </div>
-            </div>
-            <div className="flex flex-col justify-center p-8 lg:p-12">
-              <div className="grid grid-cols-2 gap-5 text-xs">
-                {[
-                  { label: 'Budget', val: '$40\u2013$400' },
-                  { label: 'Difficulty', val: 'Medium' },
-                  { label: 'Lead Time', val: '2\u20133 weeks' },
-                  { label: 'LoveVerse Score', val: '9.8 / 10' },
-                  { label: 'Best For', val: 'Anniversaries, Weddings' },
-                  { label: 'Customization', val: 'Photos, notes, timeline' },
-                ].map((s) => (
-                  <div key={s.label} className="border-b border-[#111111]/5 pb-2">
-                    <span className="block text-[9px] uppercase tracking-wider text-[#C9A96E]/60">{s.label}</span>
-                    <span className="mt-1 block font-light text-[#111111]/80">{s.val}</span>
-                  </div>
-                ))}
-              </div>
-              <p className="mt-6 text-sm leading-relaxed text-[#111111]/60">
-                A custom-bound book chronicling your relationship from first meeting to present day. Each page holds a photograph, a handwritten note, and a detail only you understand.
-              </p>
-              <div className="mt-6 flex items-center gap-4">
-                <Link
-                  href="#memory-books"
-                  className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-[#C9A96E] transition-all hover:gap-3"
-                >
-                  Explore Story Books <span aria-hidden>&rarr;</span>
-                </Link>
-                <LVScore score="9.8" />
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {[
-              { title: 'Best Jewelry', value: 'Coordinates Diamond Necklace', tag: 'The Heirloom', score: '9.4', best: 'Valentine\u2019s / Birthday' },
-              { title: 'Best Surprise', value: 'Hidden Message Pendant', tag: 'The Secret', score: '9.1', best: 'Any Occasion' },
-              { title: 'Most Thoughtful', value: 'Memory Timeline Box', tag: 'The Collection', score: '9.0', best: 'Milestone Years' },
-              { title: 'Best Luxury', value: 'Bespoke Fragrance Set', tag: 'The Experience', score: '8.9', best: 'Proposal / Wedding' },
-              { title: 'Most Personal', value: 'Engraved Leather Journal', tag: 'The Story', score: '8.8', best: 'New Relationship' },
-            ].map((item) => (
-              <article
-                key={item.title}
-                className="group rounded-2xl border border-[#111111]/5 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A96E]/30 hover:shadow-md"
-              >
-                <div className="flex items-start justify-between">
-                  <span className="rounded-full bg-[#C9A96E]/5 px-2.5 py-0.5 text-[9px] uppercase tracking-wider text-[#C9A96E]/80">{item.tag}</span>
-                  <LVScore score={item.score} />
+                <p className="mt-4 text-xs leading-relaxed text-[#111111]/60">{item.why}</p>
+                <div className="mt-4 rounded-2xl border border-[#C9A96E]/10 bg-white/60 p-3">
+                  <p className="text-[10px] uppercase tracking-[0.2em] text-[#C9A96E]/70">Personalization idea</p>
+                  <p className="mt-1 text-xs leading-relaxed text-[#111111]/60">{item.idea}</p>
                 </div>
-                <p className="mt-4 text-[9px] uppercase tracking-[0.2em] text-[#111111]/40">{item.title}</p>
-                <h3 className="mt-1 text-sm font-light text-[#111111]">{item.value}</h3>
-                <p className="mt-3 text-[10px] text-[#111111]/40">Best: {item.best}</p>
               </article>
             ))}
           </div>
@@ -605,7 +503,7 @@ export default function PersonalizedRomanticGiftsPage() {
               price: '$200\u2013$5,000',
               image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025827/pexels-perfect-shutters-1353567885-30250930_t6zh8x.jpg',
               story: 'A premium watch engraved with your anniversary date. Every glance at his wrist reminds him of the moment you chose each other.',
-              pros: ['Worn daily', 'Appreciates in value', 'Lasts decades'],
+              pros: ['Worn daily', 'Can become a long-term keepsake', 'Built for lasting use'],
               cons: ['Higher price point', 'Must know his style'],
               best: 'Husband, long-term partner',
               occasions: 'Anniversary, Milestone Birthday',
@@ -697,7 +595,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
           <div className="grid gap-6 lg:grid-cols-2">
             {[
-              { category: 'Craftsmanship', title: 'Custom Diamond Jewelry', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1785134021/resized_pexels-the-glorious-studio-3584518-29245548_wvnuzu.webp', details: [{ l: 'Materials', v: '18k gold, ethically sourced diamonds' }, { l: 'Price', v: '$500\u2013$10,000' }, { l: 'Timeline', v: '3\u20136 weeks' }, { l: 'Difficulty', v: 'Expert consultation required' }], idea: 'Hidden engraving inside a diamond pendant \u2014 a message only she knows is there.' },
+              { category: 'Craftsmanship', title: 'Custom Diamond Jewelry', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1785134021/resized_pexels-the-glorious-studio-3584518-29245548_wvnuzu.webp', details: [{ l: 'Materials', v: '18k gold and diamonds' }, { l: 'Price', v: '$500\u2013$10,000' }, { l: 'Timeline', v: '3\u20136 weeks' }, { l: 'Difficulty', v: 'Expert consultation required' }], idea: 'Hidden engraving inside a diamond pendant \u2014 a message only she knows is there.' },
               { category: 'Memory', title: 'Love Story Keepsake Books', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1785134022/resized_pexels-rdne-7763913_y7lfr1.webp', details: [{ l: 'Materials', v: 'Archival paper, leather binding' }, { l: 'Price', v: '$40\u2013$400' }, { l: 'Timeline', v: '2\u20133 weeks' }, { l: 'Difficulty', v: 'Medium \u2013 photo gathering' }], idea: 'Include a sealed letter to open on a future anniversary.' },
               { category: 'Experience', title: 'Luxury Travel Surprises', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1785134022/resized_pexels-michael-pointner-134459625-17909710_kclxc9.webp', details: [{ l: 'Includes', v: 'Curated itinerary, VIP access' }, { l: 'Price', v: '$1,000\u2013$15,000+' }, { l: 'Timeline', v: '4\u20138 weeks' }, { l: 'Difficulty', v: 'Complex \u2013 multiple bookings' }], idea: 'Pair the trip with engraved coordinates jewelry as a permanent reminder.' },
               { category: 'Legacy', title: 'Heirloom Memory Boxes', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1785134022/resized_pexels-karola-g2-5842_sasxyx.webp', details: [{ l: 'Materials', v: 'Walnut, leather, velvet lining' }, { l: 'Price', v: '$60\u2013$500' }, { l: 'Timeline', v: '1\u20133 weeks' }, { l: 'Difficulty', v: 'Easy \u2013 choose design and engraving' }], idea: 'Start with your first date memento and add one item each anniversary.' },
@@ -720,7 +618,7 @@ export default function PersonalizedRomanticGiftsPage() {
                   </div>
                   <div className="mt-6 rounded-2xl bg-white/[0.06] p-4">
                     <p className="text-xs leading-relaxed text-white/40">
-                      <span className="font-medium text-[#C9A96E]/70">LoveVerse Pro idea:</span> {item.idea}
+                      <span className="font-medium text-[#C9A96E]/70">Editor's Tip:</span> {item.idea}
                     </p>
                   </div>
                 </div>
@@ -748,10 +646,10 @@ export default function PersonalizedRomanticGiftsPage() {
           <div className="grid gap-6 lg:grid-cols-2">
             <div className="grid gap-4 sm:grid-cols-2">
               {[
-                { step: '01', q: 'What is your budget?', a: 'Under $100: photo books, prints. $100\u2013$500: coordinates jewelry, leather goods. $500+: diamond jewelry, bespoke experiences.' },
-                { step: '02', q: 'What occasion?', a: 'Anniversaries: love story books. Valentine\u2019s: jewelry. Engagement: custom ring box. Housewarming: personalized home decor.' },
+                { step: '01', q: 'What is your budget?', a: 'Under ₹5,000 / $60: photo books, prints. ₹5,000–₹20,000 / $60–$250: coordinates jewelry, leather goods. ₹20,000+ / $250+: diamond jewelry, bespoke experiences.' },
+                { step: '02', q: 'What occasion?', a: 'Anniversaries: love story books. Valentine’s: jewelry. Wedding or engagement: custom vow books, engraved jewelry, couple artwork, or heirloom keepsakes.' },
                 { step: '03', q: 'Their love language?', a: 'Words: letters, books. Quality time: experiences. Gifts: jewelry, keepsakes. Touch: spa. Service: planned surprises.' },
-                { step: '04', q: 'How much time?', a: '1 week: custom prints. 2\u20133 weeks: engraved jewelry, photo books. 4\u20138 weeks: bespoke luxury, commissioned art.' },
+                { step: '04', q: 'How much time?', a: 'Typical lead times vary by vendor: custom prints often take around 1 week; engraved jewelry or photo books often take 1–3 weeks; bespoke luxury pieces may take 4–8 weeks.' },
               ].map((item) => (
                 <div key={item.step} className="rounded-2xl border border-[#111111]/5 bg-white p-6 transition-all hover:border-[#C9A96E]/30 hover:shadow-sm">
                   <span className="text-lg font-light text-[#C9A96E]/40">0{item.step}</span>
@@ -777,12 +675,12 @@ export default function PersonalizedRomanticGiftsPage() {
                   </thead>
                   <tbody className="divide-y divide-[#111111]/5">
                     {[
-                      ['Coordinates Necklace', 'Daily reminder', '$50\u2013$500', '1\u20132 wks'],
-                      ['Love Story Book', 'Anniversary', '$40\u2013$400', '2\u20133 wks'],
-                      ['Memory Box', 'Milestone', '$60\u2013$300', '1\u20133 wks'],
-                      ['Custom Portrait', 'Housewarming', '$80\u2013$600', '2\u20134 wks'],
-                      ['Engraved Watch', 'Major milestone', '$200\u2013$5k', '1\u20133 wks'],
-                      ['Experience / Travel', 'Adventure couple', '$500\u2013$15k+', 'Varies'],
+                      ['Coordinates Necklace', 'Daily reminder', '₹4,000–₹40,000 / $50–$500', '1–3 wks'],
+                      ['Love Story Book', 'Anniversary', '₹3,000–₹30,000 / $40–$400', '2–4 wks'],
+                      ['Memory Box', 'Milestone', '₹2,500–₹20,000 / $30–$250', '1–3 wks'],
+                      ['Custom Portrait', 'Celebration', '₹3,000–₹25,000 / $40–$300', '2–4 wks'],
+                      ['Engraved Watch', 'Major milestone', '₹10,000–₹80,000 / $120–$1,000', '1–3 wks'],
+                      ['Experience / Travel', 'Adventure couple', '₹10,000+ / $120+', 'Varies'],
                     ].map((row) => (
                       <tr key={row[0]} className="transition-colors hover:bg-[#F8F5EF]/50">
                         <td className="px-6 py-3 font-medium text-[#111111]">{row[0]}</td>
@@ -799,10 +697,10 @@ export default function PersonalizedRomanticGiftsPage() {
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { tier: 'Under $50', color: 'bg-green-50', border: 'border-green-200/40', ideas: ['Custom mug', 'Engraved keychain', 'Card set', 'Photo frame'], best: 'New relationships' },
-              { tier: '$50\u2013$200', color: 'bg-blue-50', border: 'border-blue-200/40', ideas: ['Coordinates necklace', 'Leather journal', 'Star map print', 'Cutting board'], best: 'Established relationships' },
-              { tier: '$200\u2013$1k', color: 'bg-purple-50', border: 'border-purple-200/40', ideas: ['Gold coordinates', 'Premium story book', 'Engraved watch', 'Memory box'], best: 'Serious relationships' },
-              { tier: '$1,000+', color: 'bg-[#C9A96E]/5', border: 'border-[#C9A96E]/20', ideas: ['Diamond jewelry', 'Luxury watch', 'Bespoke fragrance', 'Commissioned art'], best: 'Wife / husband, milestones' },
+              { tier: 'Under ₹5,000 / $60', color: 'bg-green-50', border: 'border-green-200/40', ideas: ['Custom mug', 'Engraved keychain', 'Card set', 'Photo frame'], best: 'New relationships' },
+              { tier: '₹5,000–₹20,000 / $60–$250', color: 'bg-blue-50', border: 'border-blue-200/40', ideas: ['Coordinates necklace', 'Leather journal', 'Star map print', 'Cutting board'], best: 'Established relationships' },
+              { tier: '₹20,000–₹50,000 / $250–$600', color: 'bg-purple-50', border: 'border-purple-200/40', ideas: ['Gold coordinates', 'Premium story book', 'Engraved watch', 'Memory box'], best: 'Serious relationships' },
+              { tier: '₹50,000+ / $600+', color: 'bg-[#C9A96E]/5', border: 'border-[#C9A96E]/20', ideas: ['Diamond jewelry', 'Luxury watch', 'Bespoke fragrance', 'Commissioned art'], best: 'Wife / husband, milestones' },
             ].map((item) => (
               <div key={item.tier} className={`rounded-2xl border ${item.border} ${item.color} p-6`}>
                 <h3 className="text-xl font-light text-[#111111]">{item.tier}</h3>
@@ -864,10 +762,10 @@ export default function PersonalizedRomanticGiftsPage() {
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { stage: 'New', period: '0\u20136 mo', vibe: 'Playful & Light', gifts: ['Custom photo frame', 'Engraved keychain', 'Inside joke print'], avoid: 'Expensive jewelry' },
-              { stage: 'Dating', period: '6\u201318 mo', vibe: 'Growing & Meaningful', gifts: ['Coordinates necklace', 'Engraved journal', 'Custom star map'], avoid: 'Wedding items' },
-              { stage: 'Committed', period: '1\u20135 yr', vibe: 'Deep & Personal', gifts: ['Love story book', 'Engraved watch', 'Memory box'], avoid: 'Generic items' },
-              { stage: 'Lifetime', period: '5+ yr', vibe: 'Legacy & Heirloom', gifts: ['Diamond jewelry', 'Bespoke experience', 'Custom artwork'], avoid: 'Impersonal gifts' },
+              { stage: 'New relationship', period: 'Early days', vibe: 'Playful & Light', gifts: ['Custom photo frame', 'Engraved keychain', 'Inside joke print'], avoid: 'Expensive jewelry' },
+              { stage: 'Established relationship', period: 'Growing together', vibe: 'Meaningful & Personal', gifts: ['Coordinates necklace', 'Engraved journal', 'Custom star map'], avoid: 'Wedding items' },
+              { stage: 'Long-term partnership', period: 'Shared life', vibe: 'Deep & Personal', gifts: ['Love story book', 'Engraved watch', 'Memory box'], avoid: 'Generic items' },
+              { stage: 'Engaged / married', period: 'Legacy stage', vibe: 'Heirloom & Intimate', gifts: ['Diamond jewelry', 'Bespoke experience', 'Custom artwork'], avoid: 'Impersonal gifts' },
             ].map((item) => (
               <div key={item.stage} className="rounded-2xl border border-[#111111]/5 bg-[#F8F5EF] p-6 transition-all hover:border-[#C9A96E]/30">
                 <div className="flex items-center justify-between">
@@ -921,7 +819,7 @@ export default function PersonalizedRomanticGiftsPage() {
 
           <div className="mt-8 rounded-2xl border border-[#C9A96E]/10 bg-white/60 p-6 text-center">
             <p className="text-xs leading-relaxed text-[#111111]/50">
-              <strong className="text-[#111111]/80">Editorial independence.</strong> LoveVerse editors evaluate every gift independently. We only recommend products we believe in, regardless of commercial relationships. Our gift guides are updated every quarter to reflect new products, pricing changes, and user feedback.
+              <strong className="text-[#111111]/80">Editorial independence.</strong> LoveVerse editors evaluate every gift independently. We only recommend products we believe in, regardless of commercial relationships. We review and update our gift guides periodically to keep recommendations, pricing guidance, and practical advice useful.
             </p>
           </div>
         </div>
@@ -1006,14 +904,7 @@ export default function PersonalizedRomanticGiftsPage() {
           </div>
 
           <div className="space-y-3">
-            {[
-              { q: 'What are the most popular personalized romantic gifts?', a: 'Coordinates jewelry, love story books, engraved keepsakes, memory boxes, and personalized experiences. Custom jewelry with engraved dates ranks highest because it combines everyday elegance with emotional meaning.' },
-              { q: 'How do I choose the perfect personalized gift?', a: 'Follow the four-step guide: determine your budget, identify the occasion, consider their love language, and check the timeline. The best gifts reflect an authentic detail from your relationship.' },
-              { q: 'What is a reasonable budget?', a: 'Thoughtful gifts start under $50. Mid-range options ($50\u2013$200) include sterling silver and leather goods. Luxury gifts range from $200\u2013$5,000+. Emotional impact depends more on thought than price.' },
-              { q: 'How long does customization take?', a: 'Engraved jewelry: 1\u20132 weeks. Custom books: 2\u20133 weeks. Bespoke luxury items: 4\u20138 weeks. Always order at least 3 weeks before your occasion.' },
-              { q: 'What should I engrave?', a: 'A meaningful date, coordinates, initials, or a short private phrase. Keep it simple &mdash; the best engravings are those only you understand.' },
-              { q: 'Can personalized gifts be returned?', a: 'Most are made to order and cannot be returned. Verify your partner\u2019s preferences and double-check all details before ordering.' },
-            ].map((item) => (
+            {faqs.map((item) => (
               <details key={item.q} className="group rounded-2xl border border-[#111111]/5 transition-all open:border-[#C9A96E]/30 open:shadow-sm">
                 <summary className="flex cursor-pointer items-center justify-between p-5 text-sm font-light text-[#111111] transition-colors hover:text-[#C9A96E] sm:p-6">
                   {item.q}
@@ -1075,7 +966,7 @@ export default function PersonalizedRomanticGiftsPage() {
           <div>
             <p className="text-sm font-medium text-[#111111]">LoveVerse Editorial Team</p>
             <p className="mt-1 text-xs leading-relaxed text-[#111111]/50">
-              At LoveVerse, we curate the world\u2019s most romantic gift collections, personalized keepsakes, and love story inspiration. Every recommendation is evaluated for quality, emotional impact, and value. Our gift guides are updated quarterly to reflect new products, pricing, and reader feedback.
+              At LoveVerse, we curate the world\u2019s most romantic gift collections, personalized keepsakes, and love story inspiration. Every recommendation is evaluated for quality, emotional impact, and value. We review and update our gift guides periodically to keep recommendations, pricing guidance, and practical advice useful.
             </p>
           </div>
         </div>
@@ -1085,6 +976,7 @@ export default function PersonalizedRomanticGiftsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
     

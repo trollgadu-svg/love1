@@ -69,10 +69,9 @@ export interface ComparisonGift {
   name: string;
   budget: string;
   difficulty: 'Easy' | 'Medium' | 'Hard';
-  romance: number;
-  personalization: number;
-  shipping: string;
-  editorsScore: number;
+  format: string;
+  planning: string;
+  occasion: string;
 }
 
 export interface LoveStory {
@@ -1287,14 +1286,14 @@ export const TRUST_STATS: TrustStat[] = [
 ];
 
 export const QUICK_CATEGORIES = [
-  { label: '💍 Proposal', href: '/gifts/proposal-gifts' },
-  { label: '🎂 Birthday', href: '/gifts/birthday-gifts' },
-  { label: '💑 Anniversary', href: '/gifts/anniversary-gifts' },
-  { label: '🌹 Valentine', href: '/gifts/valentines-day-gifts' },
-  { label: '🎄 Christmas', href: '/gifts/christmas-gifts' },
-  { label: '💒 Wedding', href: '/gifts/wedding-gifts' },
-  { label: '😢 Apology', href: '/gifts/apology-gifts' },
-  { label: '✈️ Long Distance', href: '/gifts/long-distance-gifts' },
+  { label: 'Gifts Under ₹500', href: '/gifts/under-500' },
+  { label: 'Gifts Under ₹1,000', href: '/gifts/under-1000' },
+  { label: 'Gifts Under ₹2,000', href: '/gifts/under-2000' },
+  { label: 'Gifts Under ₹5,000', href: '/gifts/under-5000' },
+  { label: 'Personalized Romantic Gifts', href: '/gifts/personalized-romantic-gifts' },
+  { label: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts' },
+  { label: 'Experience Gifts', href: '/gifts/experience-gifts' },
+  { label: 'Valentine\'s Day Gifts', href: '/gifts/valentines-day-gifts' },
 ];
 
 export const HERO_STATS = [
@@ -1362,14 +1361,14 @@ export const LOVE_LANGUAGE_GUIDES: GuideCard[] = [
 ──────────────────────────────────────────────── */
 
 export const COMPARISON_GIFTS: ComparisonGift[] = [
-  { name: 'Custom Star Map', budget: '₹1,500', difficulty: 'Easy', romance: 9.7, personalization: 9.5, shipping: '5-7 days', editorsScore: 9.6 },
-  { name: 'Love Story Book', budget: '₹3,000', difficulty: 'Easy', romance: 9.9, personalization: 9.8, shipping: '10-14 days', editorsScore: 9.8 },
-  { name: 'Weekend Getaway', budget: '₹25,000', difficulty: 'Medium', romance: 9.9, personalization: 8.5, shipping: 'Book now', editorsScore: 9.4 },
-  { name: 'Hot Air Balloon', budget: '₹12,000', difficulty: 'Medium', romance: 9.8, personalization: 7.5, shipping: 'Book now', editorsScore: 9.2 },
-  { name: 'Name Necklace', budget: '₹2,000', difficulty: 'Easy', romance: 9.4, personalization: 9.0, shipping: '5-7 days', editorsScore: 9.3 },
-  { name: 'Open When Letters', budget: '₹500', difficulty: 'Hard', romance: 9.8, personalization: 9.9, shipping: 'DIY', editorsScore: 9.7 },
-  { name: 'Couples Spa', budget: '₹5,000', difficulty: 'Easy', romance: 9.5, personalization: 7.0, shipping: 'Book now', editorsScore: 9.0 },
-  { name: 'Soundwave Art', budget: '₹2,000', difficulty: 'Easy', romance: 9.5, personalization: 9.2, shipping: '5-7 days', editorsScore: 9.4 },
+  { name: 'Custom Star Map', budget: '₹1,500', difficulty: 'Easy', format: 'Keepsake', planning: 'Low', occasion: 'Anniversary' },
+  { name: 'Love Story Book', budget: '₹3,000', difficulty: 'Easy', format: 'Personalized book', planning: 'Low', occasion: 'Milestone' },
+  { name: 'Weekend Getaway', budget: '₹25,000', difficulty: 'Medium', format: 'Experience', planning: 'Medium', occasion: 'Celebration' },
+  { name: 'Hot Air Balloon', budget: '₹12,000', difficulty: 'Medium', format: 'Experience', planning: 'Medium', occasion: 'Proposal' },
+  { name: 'Name Necklace', budget: '₹2,000', difficulty: 'Easy', format: 'Jewelry', planning: 'Low', occasion: 'Birthday' },
+  { name: 'Open When Letters', budget: '₹500', difficulty: 'Hard', format: 'DIY', planning: 'Medium', occasion: 'Just because' },
+  { name: 'Couples Spa', budget: '₹5,000', difficulty: 'Easy', format: 'Experience', planning: 'Low', occasion: 'Relaxation' },
+  { name: 'Soundwave Art', budget: '₹2,000', difficulty: 'Easy', format: 'Custom art', planning: 'Low', occasion: 'Milestone' },
 ];
 
 /* ────────────────────────────────────────────────
@@ -1405,21 +1404,14 @@ export const LOVE_STORIES: LoveStory[] = [
 ──────────────────────────────────────────────── */
 
 export const FAQS: FAQItem[] = [
-  { question: 'How does the LoveVerse Gift Finder work?', answer: 'Answer 5 quick questions about your recipient, occasion, budget, relationship stage, and their personality. Our recommendation engine analyzes 30+ data points to find the perfect gift match. Each gift is scored across multiple dimensions including romance, personalization, and surprise impact.' },
-  { question: 'How accurate are the gift recommendations?', answer: 'Our gift recommendations achieve a 94% satisfaction rate based on user feedback. The LoveVerse Gift Score™ combines expert curation, relationship psychology, and thousands of real couple reviews to ensure highly personalized results.' },
-  { question: 'Can I find gifts for both India and USA?', answer: 'Yes! All gifts show pricing in both INR and USD where applicable. Our database includes gifts available in India, the USA, and internationally. We specifically curate for both markets with local shipping options.' },
-  { question: 'What is the LoveVerse Gift Score?', answer: 'The LoveVerse Gift Score™ is our proprietary rating system that evaluates gifts across 7 dimensions: Romance, Personalization, Surprise Impact, Memory Value, Luxury Index, Gift Compatibility, and Practicality. Each gift receives a composite score out of 10.' },
-  { question: 'How often is the gift database updated?', answer: 'Our gift database is updated monthly with new products, trending items, and seasonal recommendations. All prices and availability are verified regularly. The "Updated 2026" badge indicates current-year relevance.' },
-  { question: 'Can I find budget-friendly gifts?', answer: 'Absolutely! Our database includes gifts from under ₹500 ($12 USD) to premium luxury options. Use the budget filter to instantly see gifts within your range. Our Editors\' Choice picks always include budget-friendly options.' },
-  { question: 'What makes a gift "romantic"?', answer: 'A romantic gift combines personal meaning, emotional resonance, and thoughtfulness. Our Romance Score™ evaluates each gift based on its ability to create emotional connection, show deep understanding, and generate lasting positive memories.' },
-  { question: 'Do you recommend experience gifts or physical gifts?', answer: 'Both! Our database includes physical gifts, experience gifts, and DIY options. Research shows that experiential gifts create stronger emotional bonds, while physical gifts provide lasting reminders. The best gift often combines both elements.' },
-  { question: 'How do I choose based on love language?', answer: 'Select your partner\'s love language in our filter. Words of Affirmation partners love personalized letters and engraved messages. Quality Time partners thrive on experiences. Acts of Service appreciate planned surprises. Receiving Gifts love beautifully presented keepsakes. Physical Touch partners enjoy spa experiences and cozy luxury items.' },
-  { question: 'What if I need a last-minute gift?', answer: 'Filter by "Easy" difficulty for gifts that can be arranged in 1-3 days. Digital gifts like AI love letters, soundwave art, and e-vouchers are available instantly. Many personalized physical gifts ship within 5-7 business days.' },
-  { question: 'Can I gift an experience?', answer: 'Yes! Our Experience category includes weekend getaways, spa days, cooking classes, wine tastings, adventure activities, and more. Experience gifts are scored on the LoveVerse Experience Score™ based on romance potential and memorability.' },
-  { question: 'What gifts work for long-distance relationships?', answer: 'Long-distance gifts should bridge the gap. Top picks include open-when letter sets, synchronized experience vouchers, digital photo frames, subscription boxes, and custom star maps. These gifts create shared moments across any distance.' },
-  { question: 'How are gifts rated and reviewed?', answer: 'Each gift is rated by the LoveVerse editorial team based on quality, presentation, romantic impact, and value. We also aggregate real user feedback. Gifts marked "Editors\' Choice" represent the top 5% of all gifts in our database.' },
-  { question: 'What is the perfect romantic plan?', answer: 'Beyond just a gift, we help you plan the complete romantic experience: a meaningful gift + a heartfelt love letter + a romantic message + a date idea + memory capture tips + timeline suggestions. This multi-layered approach creates 2.3x more emotional impact.' },
-  { question: 'How do I know which personality type fits?', answer: 'Think about what makes your partner happiest. Do they love grand gestures? Choose Romantic. Do they appreciate quality and elegance? Choose Luxury. Do they seek new experiences? Choose Adventure or Traveler. When in doubt, Romantic is the safest choice.' },
+  { question: 'How does the LoveVerse Gift Finder work?', answer: 'Answer 5 quick questions about the recipient, occasion, budget, relationship stage, and preferences. The finder uses those answers to narrow the gift suggestions and help you compare the best-fit options.' },
+  { question: 'Can I find gifts for both India and USA?', answer: 'Yes. Our gift database includes pricing and examples that work for shoppers in India, the USA, and internationally, so you can compare options across formats and budgets.' },
+  { question: 'How do I filter by budget?', answer: 'Use the budget filter to start with a spending range that fits your plan. You can then compare suggested items by format, effort, and occasion fit before choosing.' },
+  { question: 'Do you recommend experience gifts or physical gifts?', answer: 'Both. The finder covers physical gifts, keepsakes, and experience-based ideas so you can choose what suits the person and the occasion best.' },
+  { question: 'How do I choose by personality or love language?', answer: 'Select the qualities that matter most to the person you are shopping for. Personality and love-language filters help narrow the list when you want a more tailored recommendation.' },
+  { question: 'What if I need a gift fast?', answer: 'Start with the easy or low-planning options to see options that can be arranged quickly. The finder also helps you compare how much time or preparation each idea requires.' },
+  { question: 'Can I use this for different occasions?', answer: 'Yes. The finder works for birthdays, anniversaries, proposals, celebrations, just-because moments, and more. It is designed to help you match the gift to the person and scenario.' },
+  { question: 'How current is the gift database?', answer: 'The suggestions and guide links are reviewed and updated for current relevance, with a focus on practical gifting options and current spending ranges.' },
 ];
 
 /* ────────────────────────────────────────────────
@@ -1427,14 +1419,14 @@ export const FAQS: FAQItem[] = [
 ──────────────────────────────────────────────── */
 
 export const RELATED_GUIDES: GuideCard[] = [
-  { title: 'Gift Ideas', description: 'Browse all romantic gift collections', href: '/gifts/gifts-for-girlfriend', icon: 'Gift', color: 'from-pink-500 to-rose-500' },
-  { title: 'Date Ideas', description: 'Plan the perfect romantic date', href: '/date-ideas', icon: 'Heart', color: 'from-rose-500 to-red-500' },
-  { title: 'Proposal Ideas', description: 'Inspiration for the big question', href: '/proposal-ideas', icon: 'Gem', color: 'from-amber-500 to-orange-500' },
-  { title: 'Love Letters', description: 'Write heartfelt messages', href: '/love-letters', icon: 'FileText', color: 'from-pink-400 to-purple-500' },
-  { title: 'Romantic Quotes', description: 'Perfect words for every occasion', href: '/quotes', icon: 'Quote', color: 'from-purple-400 to-indigo-500' },
-  { title: 'Messages', description: 'Sweet texts and messages', href: '/messages', icon: 'MessageCircle', color: 'from-blue-400 to-cyan-500' },
-  { title: 'Romantic Destinations', description: 'Travel ideas for couples', href: '/travel/romantic-destinations', icon: 'Plane', color: 'from-sky-400 to-blue-500' },
-  { title: 'Relationship Advice', description: 'Strengthen your bond', href: '/relationship-advice', icon: 'HeartHandshake', color: 'from-teal-400 to-emerald-500' },
+  { title: 'Gifts Under ₹500', description: 'Budget-friendly gift ideas for everyday occasions', href: '/gifts/under-500', icon: 'Wallet', color: 'from-emerald-500 to-teal-500' },
+  { title: 'Gifts Under ₹1,000', description: 'Affordable and thoughtful suggestions', href: '/gifts/under-1000', icon: 'Coins', color: 'from-teal-500 to-cyan-500' },
+  { title: 'Gifts Under ₹2,000', description: 'A wider range of personal and practical gifts', href: '/gifts/under-2000', icon: 'Gem', color: 'from-cyan-500 to-blue-500' },
+  { title: 'Gifts Under ₹5,000', description: 'Elegant gifting options for mid-range budgets', href: '/gifts/under-5000', icon: 'Sparkles', color: 'from-blue-500 to-indigo-500' },
+  { title: 'Personalized Romantic Gifts', description: 'Sentimental keepsakes and customized ideas', href: '/gifts/personalized-romantic-gifts', icon: 'Gift', color: 'from-pink-500 to-rose-500' },
+  { title: 'Luxury Romantic Gifts', description: 'Premium gifting ideas with a more elevated feel', href: '/gifts/luxury-romantic-gifts', icon: 'Crown', color: 'from-purple-500 to-pink-500' },
+  { title: 'Experience Gifts', description: 'Memorable activities and shared moments', href: '/gifts/experience-gifts', icon: 'Plane', color: 'from-sky-400 to-blue-500' },
+  { title: 'Valentine\'s Day Gifts', description: 'Seasonal ideas for love-focused occasions', href: '/gifts/valentines-day-gifts', icon: 'Heart', color: 'from-red-500 to-pink-500' },
 ];
 
 /* ────────────────────────────────────────────────

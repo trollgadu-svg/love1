@@ -200,7 +200,7 @@ export const dateIdeaPages = [
 
 export const giftPages = [
   "/gifts",
-  "/gifts/experience-gifts-for-couples",
+  "/gifts/experience-gifts",
   "/gifts/gifts-for-girlfriend",
   "/gifts/gifts-for-boyfriend",
   "/gifts/valentines-day-gifts",

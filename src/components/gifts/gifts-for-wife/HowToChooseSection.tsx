@@ -1,24 +1,5 @@
-'use client';
+const steps = ['Start with what she actually enjoys', 'Think about something she mentioned recently', 'Decide whether she prefers things or experiences', 'Match the gift to your budget', 'Add one personal detail'];
 
-import { memo } from 'react';
-import { howToChooseTips } from '@/data/gifts-for-wife/data';
-
-export const HowToChooseSection = memo(function HowToChooseSection() {
-  return (
-    <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
-          How To Choose The Perfect Gift For Your Wife
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {howToChooseTips.map((tip, index) => (
-            <div key={index} className="bg-gradient-to-br from-rose-50 to-pink-50 rounded-lg p-6 shadow-sm border border-rose-200">
-              <h3 className="text-lg font-bold text-gray-900 mb-2">{tip.title}</h3>
-              <p className="text-gray-700">{tip.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-});
+export function HowToChooseSection() {
+  return <section className="bg-white px-4 py-16 sm:px-6 lg:px-8"><div className="mx-auto max-w-4xl"><h2 className="font-playfair text-4xl text-[#292321]">How to Choose the Right Gift for Your Wife</h2><ol className="mt-8 divide-y divide-[#e8d8d2] border-y border-[#e8d8d2]">{steps.map((step, index) => <li key={step} className="flex gap-5 py-5"><span className="font-playfair text-2xl text-[#b9786e]">0{index + 1}</span><span className="pt-1 text-lg text-[#5d514d]">{step}</span></li>)}</ol></div></section>;
+}

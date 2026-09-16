@@ -1,28 +1,5 @@
-'use client';
+const mistakes = ['Buying something because it is expensive rather than because it suits her', 'Choosing a generic gift without a personal detail', 'Giving too many small gifts instead of one thoughtful choice', 'Waiting until the last minute and choosing whatever is available'];
 
-import { memo } from 'react';
-import { AlertCircle } from 'lucide-react';
-import { mistakes } from '@/data/gifts-for-wife/data';
-
-export const MistakesSection = memo(function MistakesSection() {
-  return (
-    <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">
-          Gift Mistakes To Avoid
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {mistakes.map((mistake, index) => (
-            <div key={index} className="p-6 bg-red-50 border border-red-200 rounded-lg">
-              <h3 className="text-lg font-bold text-red-900 mb-2 flex items-center gap-2">
-                <AlertCircle className="w-5 h-5" />
-                {mistake.title}
-              </h3>
-              <p className="text-red-800">{mistake.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-});
+export function MistakesSection() {
+  return <section className="bg-[#f6eee9] px-4 py-16 sm:px-6 lg:px-8"><div className="mx-auto max-w-4xl"><h2 className="font-playfair text-4xl text-[#292321]">Common Gift-Giving Mistakes to Avoid</h2><ul className="mt-8 grid gap-4 sm:grid-cols-2">{mistakes.map((mistake) => <li key={mistake} className="border border-[#e8d8d2] bg-white p-5 text-[#5d514d]"><span className="mr-3 text-[#9b4d58]">×</span>{mistake}</li>)}</ul></div></section>;
+}
