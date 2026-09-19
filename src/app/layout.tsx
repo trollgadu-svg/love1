@@ -4,6 +4,7 @@ import "./globals.css";
 
 import { Toaster } from "react-hot-toast";
 import { SkipLink } from "./skip-link";
+import Script from "next/script";
 
 import {
   Poppins,
@@ -165,6 +166,7 @@ function GlobalSchemas() {
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: "LoveVerse",
+       alternateName: ["LoveVerse", "MyLoveVerse"],
       url: "https://www.myloveverse.com",
       potentialAction: {
         "@type": "SearchAction",
@@ -194,6 +196,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${poppins.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased">
+       <Script
+  async
+  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1455186152565324"
+  crossOrigin="anonymous"
+/>
         <SkipLink />
         <GlobalSchemas />
         <Navbar />
