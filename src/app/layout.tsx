@@ -48,6 +48,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
   other: {
     "Impact-Site-Verification":"7fecbfb3-7d85-4061-9a99-dd1e34d6dddb",
+    // Ad network site-verification tag. Renders as
+    // <meta name="monetag" content="c1fe0e6db7467588ae3c6660fd3d6bff" /> in <head>.
+    // Declared here (root layout) so it is emitted on every route; Next.js merges
+    // parent `other` keys into a child page's own `other` object.
+    monetag: "c1fe0e6db7467588ae3c6660fd3d6bff",
   },
 
   title: {
