@@ -40,26 +40,27 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Compatibility Tests for Couples | Love & Relationship Quizzes | LoveVerse",
+    absolute:
+      "Browse All Compatibility Tests & Quizzes (8 Free Tools) | LoveVerse",
   },
   description:
-    "Take free compatibility tests for couples to explore love, communication, trust, emotional connection, and relationship compatibility with instant results.",
+    "Compare 8 free compatibility tests and quizzes for couples — relationship, marriage, crush, soulmate, zodiac, and more. Pick the right one and get instant results.",
   keywords: [
-    "compatibility tests for couples",
+    "compatibility tests list",
+    "compatibility quizzes for couples",
+    "types of compatibility tests",
+    "which compatibility test to take",
     "relationship compatibility test",
     "couple compatibility test",
     "love compatibility test",
     "compatibility quiz for couples",
-    "relationship compatibility quiz",
-    "romantic compatibility test",
-    "couple compatibility assessment",
     "free relationship compatibility test",
     "online compatibility test",
   ],
   openGraph: {
-    title: "Compatibility Tests for Couples | Love & Relationship Quizzes | LoveVerse",
+    title: "Browse All Compatibility Tests & Quizzes (8 Free Tools) | LoveVerse",
     description:
-      "LoveVerse offers free compatibility tests for couples, covering love, communication, trust, and emotional connection with instant results.",
+      "Compare 8 free compatibility tests and quizzes for couples — relationship, marriage, crush, soulmate, zodiac, and more. Pick the right one and get instant results.",
     url: "https://www.myloveverse.com/love-tools/categories/compatibility-tests",
     siteName: "LoveVerse",
     type: "website",
@@ -68,19 +69,33 @@ export const metadata: Metadata = {
         url: "/og/compatibility-tests.jpg",
         width: 1200,
         height: 630,
-        alt: "LoveVerse Compatibility Tests for Couples — free love and relationship compatibility quizzes",
+        alt: "Browse compatibility tests and quizzes — LoveVerse",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Compatibility Tests for Couples | LoveVerse",
+    title: "Browse All Compatibility Tests & Quizzes (8 Free Tools) | LoveVerse",
     description:
-      "Take free compatibility tests for couples to explore love, communication, trust, and relationship compatibility with instant results.",
+      "Compare 8 free compatibility tests and quizzes for couples and pick the right one for you.",
     images: ["/og/compatibility-tests.jpg"],
   },
   alternates: {
     canonical: "https://www.myloveverse.com/love-tools/categories/compatibility-tests",
+  },
+  // Carried over verbatim from the metadata this block replaced in
+  // layout.tsx. The root layout only sets `index`/`follow`, so dropping the
+  // nested export without this would silently lose `max-image-preview: large`.
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+      "max-snippet": -1,
+    },
   },
 };
 
@@ -90,12 +105,12 @@ const faqItems = [
     answer: "A compatibility test is a structured assessment that measures how well two partners align across key relationship dimensions including values, communication, emotional connection, lifestyle, and future goals. Unlike generic personality tests, these assessments specifically evaluate relationship dynamics to provide personalized insights for couples."
   },
   {
-    question: "How accurate are compatibility tests?",
-    answer: "Compatibility tests provide valuable self-reflection and conversation starters, but they are not definitive predictors of relationship success. LoveVerse tests are designed with relationship experts using validated frameworks. Use them as tools for understanding and growth, not as absolute judgments."
+    question: "How do I know which compatibility test to take?",
+    answer: "Start with the Relationship Compatibility Test if you want a full overview. If you're newly dating, try the Crush Compatibility Test. For couples considering marriage, the Marriage Compatibility Test digs into finances and family values. Browse all 8 tests above to find the one that matches where you are in your relationship."
   },
   {
-    question: "Which compatibility test should I take first?",
-    answer: "Start with the Relationship Compatibility Test for a comprehensive overview of your partnership across all key dimensions. Then explore specialized tests like the Marriage Compatibility Test, Crush Compatibility Test, or Love Language Quiz based on your specific needs."
+    question: "How accurate are compatibility tests?",
+    answer: "Compatibility tests provide valuable self-reflection and conversation starters, but they are not definitive predictors of relationship success. LoveVerse tests are designed with relationship experts using validated frameworks. Use them as tools for understanding and growth, not as absolute judgments."
   },
   {
     question: "Are these compatibility tests really free?",
@@ -276,16 +291,16 @@ export default function CompatibilityTestsPage() {
 
           <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black tracking-[-0.03em] leading-[1.05] mb-4 md:mb-6">
             <span className="bg-gradient-to-r from-white via-white to-violet-200 bg-clip-text text-transparent">
-              Compatibility Tests
+              Browse Compatibility Tests
             </span>
             <br />
             <span className="bg-gradient-to-r from-violet-300 via-purple-300 to-violet-200 bg-clip-text text-transparent">
-              for Couples
+              &amp; Quizzes
             </span>
           </h1>
 
           <p className="speakable-content max-w-3xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-8">
-            Take free <strong className="text-white/80">relationship compatibility tests</strong> that evaluate communication, emotional connection, values, lifestyle, and future goals. <strong className="text-white/80">Free, instant, and expert-designed.</strong>
+            Compare <strong className="text-white/80">8 free compatibility tests and quizzes</strong> and find the right one for your relationship — covering communication, emotional connection, values, and future goals. <strong className="text-white/80">Free, instant, and expert-designed.</strong>
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 md:gap-5 mb-6 md:mb-8">

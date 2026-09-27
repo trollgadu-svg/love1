@@ -995,7 +995,7 @@ export default function RelationshipCompatibilityTestPage() {
             {/* TITLE */}
             <div className="mb-4 sm:mb-10">
               <h1 className="text-[28px] xs:text-[28px] sm:text-[60px] lg:text-[80px] xl:text-[90px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
-                Relationship
+                Relationship{" "}
                 <span className="block bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mt-2">
                   Compatibility Test
                 </span>

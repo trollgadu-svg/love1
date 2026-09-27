@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
-    "Relationship Compatibility Test & Couple Compatibility Quiz (Free)",
+    "Relationship Compatibility Test & Couple Compatibility Quiz (Free) | LoveVerse",
 
   description:"Take our free Relationship Compatibility Test to discover your compatibility score, trust, communication, emotional connection, and long-term relationship potential.",
 
