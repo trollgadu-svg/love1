@@ -216,12 +216,20 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${poppins.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased">
-       <Script
+      <Script
   async
   src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1455186152565324"
   crossOrigin="anonymous"
 />
-        <SkipLink />
+
+<Script
+  src="https://quge5.com/88/tag.min.js"
+  data-zone="287991"
+  strategy="afterInteractive"
+  data-cfasync="false"
+/>
+
+<SkipLink />
         <GlobalSchemas />
         <Navbar />
         <main id="main-content">{children}</main>
