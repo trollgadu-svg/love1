@@ -291,6 +291,16 @@ export default function Footer() {
               Contact
             </Link>
 
+            {/* Reopens the advertising-consent prompt (see components/common/AdConsent.tsx).
+                The data attribute is what that component's delegated listener keys on. */}
+            <button
+              type="button"
+              data-cookie-settings
+              className="text-white/50 text-xs sm:text-sm hover:text-pink-400 transition text-left"
+            >
+              Cookie settings
+            </button>
+
           </div>
 
         </div>

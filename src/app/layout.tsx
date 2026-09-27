@@ -4,7 +4,6 @@ import "./globals.css";
 
 import { Toaster } from "react-hot-toast";
 import { SkipLink } from "./skip-link";
-import Script from "next/script";
 
 import {
   Poppins,
@@ -12,6 +11,8 @@ import {
 } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/landing/Footer";
+import AdScripts from "@/components/common/AdScripts";
+import AdConsent from "@/components/common/AdConsent";
 
 /* PREMIUM FONTS */
 export const viewport: Viewport = {
@@ -216,24 +217,16 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${poppins.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased">
-      <Script
-  async
-  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1455186152565324"
-  crossOrigin="anonymous"
-/>
+        {/* Ad tags render client-side only, and only once consent is granted.
+            Both are gated by src/components/common/AdConsent.tsx. */}
+        <AdScripts />
 
-<Script
-  src="https://quge5.com/88/tag.min.js"
-  data-zone="287991"
-  strategy="afterInteractive"
-  data-cfasync="false"
-/>
-
-<SkipLink />
+        <SkipLink />
         <GlobalSchemas />
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
+        <AdConsent />
         <Toaster position="top-center" />
       </body>
     </html>
