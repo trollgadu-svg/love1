@@ -64,6 +64,11 @@ export const loveLetterCategoryMeta: Record<string, CategoryMeta> = {
         answer:
           "Avoid filler and generic praise. Do not review every flaw or turn the note into an unplanned apology unless that is its purpose. If you are writing after conflict, focus on the behavior you take responsibility for and one concrete change.",
       },
+      {
+        question: "What is a romantic letter to my wife?",
+        answer:
+          "A romantic letter to my wife is a personal note, not a greeting card. It names the qualities you fell for, recalls specific moments you shared, and admits something you have not said out loud. Short and sincere beats long and polished \u2014 a few honest paragraphs she can read alone will mean more than a page of general praise.",
+      },
     ],
   },
   "love-letters-for-husband": {
@@ -303,6 +308,11 @@ export const loveLetterCategoryMeta: Record<string, CategoryMeta> = {
         question: "Should the proposal letter end with the question?",
         answer:
           "Yes \u2014 the question comes last, after the feelings and promises, so it lands as the conclusion. Practice the delivery, stay calm, and let the answer breathe before you celebrate.",
+      },
+      {
+        question: "How do I write a propose letter to my girlfriend?",
+        answer:
+          "Start with a specific memory that shows why you fell for her, be direct about wanting a future together, and keep the tone personal rather than formal \u2014 the best propose letters sound like you, not like a movie script.",
       },
     ],
   },

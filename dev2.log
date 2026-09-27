@@ -1,0 +1,30 @@
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3222
+- Network:       http://192.168.1.9:3222
+✓ Ready in 5.9s
+Creating turbopack project { dir: 'C:\\Users\\saiww\\loveverse-frontend', testMode: true }
+
+○ Compiling /messages/paragraphs-for-girlfriend ...
+✓ Finished writing to filesystem cache in 41s
+ GET /messages/paragraphs-for-girlfriend 200 in 1019ms (next.js: 356ms, application-code: 663ms)
+○ Compiling /messages/love-messages ...
+ GET /messages/love-messages 200 in 21.1s (next.js: 19.3s, application-code: 1845ms)
+○ Compiling /messages/valentine-messages ...
+✓ Finished writing to filesystem cache in 19.9s
+ GET /messages/love-messages 200 in 1229ms (next.js: 105ms, application-code: 1124ms)
+ GET /messages/valentine-messages 200 in 748ms (next.js: 16ms, application-code: 732ms)
+○ Compiling /messages/paragraphs-for-boyfriend ...
+ GET /messages/paragraphs-for-boyfriend 200 in 10.8s (next.js: 9.3s, application-code: 1454ms)
+○ Compiling /messages/paragraphs-for-wife ...
+ GET /messages/paragraphs-for-wife 200 in 15.5s (next.js: 14.2s, application-code: 1335ms)
+○ Compiling /messages ...
+ GET /messages/paragraphs-for-boyfriend 200 in 2.5s (next.js: 307ms, application-code: 2.2s)
+✓ Finished filesystem cache database compaction in 10.3s
+ GET /messages/paragraphs-for-wife 200 in 3.1s (next.js: 93ms, application-code: 3.1s)
+✓ Finished filesystem cache database compaction in 26.4s
+○ Compiling /about ...
+✓ Finished writing to filesystem cache in 24.8s
+✓ Finished filesystem cache database compaction in 12.5s
+ GET /about 200 in 5.4s (next.js: 100ms, application-code: 5.3s)
+✓ Finished filesystem cache database compaction in 22.8s
+ GET /contact 200 in 5.7s (next.js: 69ms, application-code: 5.6s)

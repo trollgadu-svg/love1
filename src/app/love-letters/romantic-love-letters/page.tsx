@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { getSEOTitle } from '@/lib/seo-utils';
+
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 

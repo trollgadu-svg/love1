@@ -724,7 +724,7 @@ export default function LovePercentageCalculatorPage() {
 
                 {/* H1 */}
                 <h1 className="text-[32px] xs:text-[36px] sm:text-[60px] lg:text-[72px] xl:text-[80px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9] mb-4 sm:mb-6">
-                  Love Percentage
+                  Love Percentage{" "}
                   <span className="block bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent mt-1 sm:mt-2">
                     Calculator <span aria-hidden="true">❤️</span>
                   </span>

@@ -64,6 +64,13 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
   const catTitle = category.title;
   const categoryName = catTitle.replace("Love Letters ", "").replace("Love Letters", "").trim();
 
+  // For recipient categories the title resolves to "For Wife" / "For Girlfriend"
+  // etc., which reads correctly in the H1 ("Love Letters For Wife") but produces
+  // broken grammar when spliced mid-sentence, e.g.
+  //   "How to Write the Perfect For Wife Letter".
+  // Strip the leading preposition so guide copy reads "the perfect wife letter".
+  const guideTopic = categoryName.replace(/^For\s+/i, "").trim();
+
   const isForGirlfriend = slug.includes("girlfriend");
   const isForBoyfriend = slug.includes("boyfriend");
   const isForWife = slug.includes("wife");
@@ -145,7 +152,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
 
               <h1 className="text-5xl sm:text-7xl lg:text-[90px] font-bold text-[#1A1A2E] font-playfair leading-[0.92] tracking-[-0.04em] mb-6">
                 Love Letters
-                <br />
+                <br />{" "}
                 <span className="text-[#C9A96E]">
                   {categoryName || "Collection"}
                 </span>
@@ -479,7 +486,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                 <div className="h-px flex-1 bg-[#EFE7DB]" />
               </div>
               <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-2">
-                How to Write the Perfect {categoryName || "Love"} Letter
+                How to Write the Perfect {guideTopic || "Love"} Letter
               </h2>
               <p className="text-gray-400 text-sm mb-10">
                 Simple principles to make your letter unforgettable.

@@ -51,8 +51,23 @@ export const metadata: Metadata = {
   },
 
   title: {
+    // `template: "%s"` is an intentional identity no-op, NOT a real template.
+    //
+    // Most pages in this app already end their own title with "| LoveVerse"
+    // (message + quote collection pages, landing pages, etc.). A previous
+    // "%s | LoveVerse" template stacked on top of those and produced
+    // duplicated brand suffixes such as
+    //   "Paragraphs for Girlfriend | LoveVerse | LoveVerse"
+    // on ~497 prerendered pages, wasting SERP title space.
+    //
+    // Next.js only accepts a *string* template (no conditional/function form),
+    // and the `TemplateString` type requires `template` to be present whenever
+    // `default` is used. Since resolveTitle does `template.replace(/%s/g, title)`,
+    // a template of "%s" resolves to the child title unchanged, which removes
+    // the duplication while keeping `default` as the fallback for any page
+    // that does not define its own title. Branding is owned by each page.
     default: "LoveVerse | Love Surprises, Relationship Advice & Proposal Ideas",
-    template: "%s | LoveVerse",
+    template: "%s",
   },
   description:
     "Discover romantic proposal ideas, love games, relationship tests, date ideas, gifts, quotes, travel inspiration and unforgettable experiences for couples.",

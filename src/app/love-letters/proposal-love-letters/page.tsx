@@ -1,12 +1,9 @@
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 import type { Metadata } from "next";
-import { getSEOTitle } from '@/lib/seo-utils';
-
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"15+ Best Romantic Love Letters – Heartfelt | LoveVerse",
+  title: "15+ Proposal Love Letters – How to Propose With Words | LoveVerse",
 
   description:
     "Explore 15 proposal love letters, romantic proposal messages, heartfelt proposal letter examples, and emotional templates to help you propose with confidence and love.",
@@ -99,7 +96,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "15+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+    title: "15+ Proposal Love Letters – Romantic Words to Pop the Question | LoveVerse",
 
     description:
       "Find romantic proposal love letters, proposal messages, and heartfelt examples to create the perfect proposal.",

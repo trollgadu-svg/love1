@@ -4,7 +4,6 @@ import dynamic from 'next/dynamic';
 import Link from "next/link";
 import Image from "next/image";
 import { SmartImage } from "@/components/ui/SmartImage"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import { loveLetterCategories } from "@/data/loveLetters";
 import {
   Heart,
@@ -50,10 +49,9 @@ const isoDate = today.toISOString().split("T")[0];
 const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const updatedDate = `${months[today.getMonth()]} ${today.getDate()}, ${today.getFullYear()}`;
 
-const optimizedTitle = getSEOTitle(__filename);
 
 export const metadata = {
-  title: optimizedTitle || "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+  title:"100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
   description:
     "Explore 400+ romantic love letters for her and him — sweet, heartfelt, deep, anniversary, long-distance and apology letters, plus free writing guides.",
   keywords: [
@@ -646,17 +644,17 @@ export default function LoveLettersHub() {
               </div>
 
               <h1 className="text-[44px] sm:text-[52px] lg:text-[76px] font-bold text-[#111827] font-playfair leading-[0.95] tracking-[-0.05em] mb-4 lg:mb-6 max-w-[700px]">
-                Love Letters That Say
-                <br />
+                Love Letters
+                <br />{" "}
                 <span className="bg-gradient-to-r from-[#8B1538] via-[#BE185D] to-[#8B1538] bg-clip-text text-transparent">
-                  What Your Heart
+                  The Ultimate Guide
                 </span>
-                <br />
-                Truly Feels
+                <br />{" "}
+                To Writing From The Heart
               </h1>
 
               <p className="text-base sm:text-lg text-gray-500 max-w-xl mx-auto lg:mx-0 leading-relaxed font-poppins mb-4 lg:mb-8 max-w-[480px]">
-                Some feelings deserve more than a text message. Discover beautifully written love letters, anniversary messages, and heartfelt words for every chapter of your love story. The ultimate guide to writing romantic letters that last a lifetime.
+                Some feelings deserve more than a text message &mdash; love letters that say what your heart truly feels. Discover 400+ beautifully written love letters, anniversary messages, and heartfelt words for every chapter of your love story, plus the ultimate guide to writing romantic letters that last a lifetime.
               </p>
 
               <div className="flex flex-wrap justify-center lg:justify-start gap-4">
@@ -1164,6 +1162,164 @@ export default function LoveLettersHub() {
       </section>
 
       {/* ============================================================ */}
+      {/* THE ULTIMATE GUIDE TO LOVE LETTERS — Restructured SEO Content */}
+      {/* ============================================================ */}
+      <section id="guide" className="max-w-6xl mx-auto px-5 pb-20">
+        {/* Table of Contents */}
+        <div className="mb-16">
+          <div className="flex items-center gap-3 mb-6">
+            <span className="text-[10px] font-semibold text-[#D4AF37] uppercase tracking-[0.25em]">Contents</span>
+            <div className="h-px flex-1 bg-[#D4AF37]/20" />
+          </div>
+          <div className="space-y-2">
+            {guideSections.map((section, i) => (
+              <a
+                key={i}
+                href={`#guide-section-${section.id}`}
+                className="block text-sm text-gray-500 hover:text-[#8B1538] transition-colors py-1.5 border-b border-[#D4AF37]/5 last:border-0"
+              >
+                {i + 1}. {section.heading}
+              </a>
+            ))}
+          </div>
+        </div>
+
+        {/* Guide Introduction */}
+        <div className="mb-16 pb-12 border-b border-[#D4AF37]/10">
+          <div className="w-12 h-px bg-[#D4AF37] mb-6" />
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111827] font-playfair leading-[1.05] mb-6">
+            The Ultimate Guide To Love Letters
+          </h2>
+          <p className="text-gray-600 leading-relaxed font-poppins text-base">
+            Welcome to the most comprehensive guide to love letters on the internet. Whether you're writing your first romantic letter or your fiftieth love note, this guide covers everything you need to know — from the rich history of love letters and the psychology behind why they work, to step-by-step instructions, templates, real examples, and expert tips for creating heartfelt messages that will be treasured forever.
+          </p>
+          <p className="text-gray-600 leading-relaxed font-poppins text-base mt-4">
+            LoveVerse has helped millions of people express their deepest feelings through beautifully crafted love letters, romantic messages, and emotional relationship letters. Our collection of 400+ letters spans every emotion, every relationship, and every occasion — making it easier than ever to find the perfect words for the person you love.
+          </p>
+        </div>
+
+        {/* Guide Sections */}
+        {guideSections.map((section, i) => (
+          <div key={i} id={`guide-section-${section.id}`} className="mb-16 pb-12 border-b border-[#D4AF37]/10 last:border-b-0 last:pb-0 last:mb-0">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#111827] font-playfair mb-4">
+              {section.heading}
+            </h2>
+
+            {/* Standard text sections */}
+            {section.type === undefined && (
+              <div>
+                {section.content.split('\n\n').filter(Boolean).map((para, pi) => (
+                  <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-4 last:mb-0">
+                    {para.trim()}
+                  </p>
+                ))}
+              </div>
+            )}
+
+            {/* HowTo step-by-step */}
+            {section.type === "howto" && section.steps && (
+              <div>
+                {section.steps.map((step, si) => (
+                  <div key={si} className="flex gap-4 mb-4 last:mb-6">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#8B1538]/10 flex items-center justify-center">
+                      <span className="text-sm font-bold text-[#8B1538]">{si + 1}</span>
+                    </div>
+                    <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base pt-1">{step}</p>
+                  </div>
+                ))}
+                {section.conclusion && (
+                  <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mt-4 bg-[#FAF7F2] p-5 rounded-2xl border border-[#D4AF37]/10 italic">
+                    {section.conclusion}
+                  </p>
+                )}
+              </div>
+            )}
+
+            {/* Templates section */}
+            {section.type === "templates" && section.templates && (
+              <div>
+                <div className="grid sm:grid-cols-2 gap-4 mb-6">
+                  {section.templates.map((tmpl, ti) => (
+                    <Link
+                      key={ti}
+                      href={tmpl.href}
+                      className="bg-[#FAF7F2] rounded-2xl border border-[#D4AF37]/10 p-5 hover:shadow-md hover:border-[#8B1538]/20 transition-all duration-300 group"
+                    >
+                      <h3 className="text-base font-bold text-[#111827] font-playfair mb-2 group-hover:text-[#8B1538] transition-colors">
+                        {tmpl.title}
+                      </h3>
+                      <p className="text-sm text-gray-500 leading-relaxed">{tmpl.prompt}</p>
+                    </Link>
+                  ))}
+                </div>
+                {section.conclusion && (
+                  <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base bg-[#FAF7F2] p-5 rounded-2xl border border-[#D4AF37]/10 italic">
+                    {section.conclusion}
+                  </p>
+                )}
+              </div>
+            )}
+
+            {/* Examples section */}
+            {section.type === "examples" && section.examples && (
+              <div className="space-y-4">
+                {section.examples.map((ex, ei) => (
+                  <div key={ei} className="bg-white rounded-2xl border border-[#D4AF37]/10 p-5 hover:shadow-md transition-shadow">
+                    <div className="flex items-center justify-between mb-3">
+                      <h3 className="text-sm font-bold text-[#111827]">{ex.label}</h3>
+                      <Link href={ex.href} className="text-[10px] font-semibold text-[#8B1538] uppercase tracking-wider hover:underline">
+                        Browse More &rarr;
+                      </Link>
+                    </div>
+                    <div className="bg-[#FAF7F2] rounded-xl p-4 border border-[#D4AF37]/5">
+                      <Quote className="w-4 h-4 text-[#D4AF37]/20 mb-2" />
+                      <p className="text-sm text-gray-600 leading-relaxed italic">
+                        &ldquo;{ex.text}&rdquo;
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {/* Standard content with paragraphs */}
+            {section.type === undefined && section.content && (
+              <div>
+                {section.content.split('\n\n').filter(Boolean).map((para, pi) => {
+                  // Check if line starts with ** for bold headings
+                  if (para.trim().startsWith('**')) {
+                    const headingMatch = para.trim().match(/^\*\*(.+?)\*\*/);
+                    if (headingMatch) {
+                      const rest = para.trim().slice(headingMatch[0].length);
+                      return (
+                        <div key={pi} className="mb-4">
+                          <h3 className="text-base font-bold text-[#111827] font-playfair mb-2">{headingMatch[1]}</h3>
+                          <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base">{rest}</p>
+                        </div>
+                      );
+                    }
+                  }
+                  // Check if line starts with hyphen for bullet
+                  if (para.trim().startsWith('- ')) {
+                    return (
+                      <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-2 pl-4 border-l-2 border-[#D4AF37]/30">
+                        {para.trim().slice(2)}
+                      </p>
+                    );
+                  }
+                  return (
+                    <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-4 last:mb-0">
+                      {para.trim()}
+                    </p>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        ))}
+      </section>
+
+      {/* ============================================================ */}
       {/* LOVEVERSE SIGNATURE SECTION — The Art Of Letter Writing */}
       {/* ============================================================ */}
       <section className="max-w-[1440px] mx-auto px-5 lg:px-10 pb-24 py-32">
@@ -1518,164 +1674,6 @@ export default function LoveLettersHub() {
               </div>
           </div>
         </div>
-      </section>
-
-      {/* ============================================================ */}
-      {/* THE ULTIMATE GUIDE TO LOVE LETTERS — Restructured SEO Content */}
-      {/* ============================================================ */}
-      <section id="guide" className="max-w-6xl mx-auto px-5 pb-20">
-        {/* Table of Contents */}
-        <div className="mb-16">
-          <div className="flex items-center gap-3 mb-6">
-            <span className="text-[10px] font-semibold text-[#D4AF37] uppercase tracking-[0.25em]">Contents</span>
-            <div className="h-px flex-1 bg-[#D4AF37]/20" />
-          </div>
-          <div className="space-y-2">
-            {guideSections.map((section, i) => (
-              <a
-                key={i}
-                href={`#guide-section-${section.id}`}
-                className="block text-sm text-gray-500 hover:text-[#8B1538] transition-colors py-1.5 border-b border-[#D4AF37]/5 last:border-0"
-              >
-                {i + 1}. {section.heading}
-              </a>
-            ))}
-          </div>
-        </div>
-
-        {/* Guide Introduction */}
-        <div className="mb-16 pb-12 border-b border-[#D4AF37]/10">
-          <div className="w-12 h-px bg-[#D4AF37] mb-6" />
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111827] font-playfair leading-[1.05] mb-6">
-            The Ultimate Guide To Love Letters
-          </h2>
-          <p className="text-gray-600 leading-relaxed font-poppins text-base">
-            Welcome to the most comprehensive guide to love letters on the internet. Whether you're writing your first romantic letter or your fiftieth love note, this guide covers everything you need to know — from the rich history of love letters and the psychology behind why they work, to step-by-step instructions, templates, real examples, and expert tips for creating heartfelt messages that will be treasured forever.
-          </p>
-          <p className="text-gray-600 leading-relaxed font-poppins text-base mt-4">
-            LoveVerse has helped millions of people express their deepest feelings through beautifully crafted love letters, romantic messages, and emotional relationship letters. Our collection of 400+ letters spans every emotion, every relationship, and every occasion — making it easier than ever to find the perfect words for the person you love.
-          </p>
-        </div>
-
-        {/* Guide Sections */}
-        {guideSections.map((section, i) => (
-          <div key={i} id={`guide-section-${section.id}`} className="mb-16 pb-12 border-b border-[#D4AF37]/10 last:border-b-0 last:pb-0 last:mb-0">
-            <h2 className="text-xl sm:text-2xl font-bold text-[#111827] font-playfair mb-4">
-              {section.heading}
-            </h2>
-
-            {/* Standard text sections */}
-            {section.type === undefined && (
-              <div>
-                {section.content.split('\n\n').filter(Boolean).map((para, pi) => (
-                  <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-4 last:mb-0">
-                    {para.trim()}
-                  </p>
-                ))}
-              </div>
-            )}
-
-            {/* HowTo step-by-step */}
-            {section.type === "howto" && section.steps && (
-              <div>
-                {section.steps.map((step, si) => (
-                  <div key={si} className="flex gap-4 mb-4 last:mb-6">
-                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#8B1538]/10 flex items-center justify-center">
-                      <span className="text-sm font-bold text-[#8B1538]">{si + 1}</span>
-                    </div>
-                    <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base pt-1">{step}</p>
-                  </div>
-                ))}
-                {section.conclusion && (
-                  <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mt-4 bg-[#FAF7F2] p-5 rounded-2xl border border-[#D4AF37]/10 italic">
-                    {section.conclusion}
-                  </p>
-                )}
-              </div>
-            )}
-
-            {/* Templates section */}
-            {section.type === "templates" && section.templates && (
-              <div>
-                <div className="grid sm:grid-cols-2 gap-4 mb-6">
-                  {section.templates.map((tmpl, ti) => (
-                    <Link
-                      key={ti}
-                      href={tmpl.href}
-                      className="bg-[#FAF7F2] rounded-2xl border border-[#D4AF37]/10 p-5 hover:shadow-md hover:border-[#8B1538]/20 transition-all duration-300 group"
-                    >
-                      <h3 className="text-base font-bold text-[#111827] font-playfair mb-2 group-hover:text-[#8B1538] transition-colors">
-                        {tmpl.title}
-                      </h3>
-                      <p className="text-sm text-gray-500 leading-relaxed">{tmpl.prompt}</p>
-                    </Link>
-                  ))}
-                </div>
-                {section.conclusion && (
-                  <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base bg-[#FAF7F2] p-5 rounded-2xl border border-[#D4AF37]/10 italic">
-                    {section.conclusion}
-                  </p>
-                )}
-              </div>
-            )}
-
-            {/* Examples section */}
-            {section.type === "examples" && section.examples && (
-              <div className="space-y-4">
-                {section.examples.map((ex, ei) => (
-                  <div key={ei} className="bg-white rounded-2xl border border-[#D4AF37]/10 p-5 hover:shadow-md transition-shadow">
-                    <div className="flex items-center justify-between mb-3">
-                      <h3 className="text-sm font-bold text-[#111827]">{ex.label}</h3>
-                      <Link href={ex.href} className="text-[10px] font-semibold text-[#8B1538] uppercase tracking-wider hover:underline">
-                        Browse More &rarr;
-                      </Link>
-                    </div>
-                    <div className="bg-[#FAF7F2] rounded-xl p-4 border border-[#D4AF37]/5">
-                      <Quote className="w-4 h-4 text-[#D4AF37]/20 mb-2" />
-                      <p className="text-sm text-gray-600 leading-relaxed italic">
-                        &ldquo;{ex.text}&rdquo;
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
-
-            {/* Standard content with paragraphs */}
-            {section.type === undefined && section.content && (
-              <div>
-                {section.content.split('\n\n').filter(Boolean).map((para, pi) => {
-                  // Check if line starts with ** for bold headings
-                  if (para.trim().startsWith('**')) {
-                    const headingMatch = para.trim().match(/^\*\*(.+?)\*\*/);
-                    if (headingMatch) {
-                      const rest = para.trim().slice(headingMatch[0].length);
-                      return (
-                        <div key={pi} className="mb-4">
-                          <h3 className="text-base font-bold text-[#111827] font-playfair mb-2">{headingMatch[1]}</h3>
-                          <p className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base">{rest}</p>
-                        </div>
-                      );
-                    }
-                  }
-                  // Check if line starts with hyphen for bullet
-                  if (para.trim().startsWith('- ')) {
-                    return (
-                      <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-2 pl-4 border-l-2 border-[#D4AF37]/30">
-                        {para.trim().slice(2)}
-                      </p>
-                    );
-                  }
-                  return (
-                    <p key={pi} className="text-gray-600 leading-relaxed font-poppins text-sm sm:text-base mb-4 last:mb-0">
-                      {para.trim()}
-                    </p>
-                  );
-                })}
-              </div>
-            )}
-          </div>
-        ))}
       </section>
 
       {/* ============================================================ */}

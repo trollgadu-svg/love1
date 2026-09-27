@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
-import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
-
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"40+ Love Letters for Wife – Deep & Romantic | LoveVerse",
+  title: "40+ Love Letters for Wife (Deep, Romantic Letter to My Wife) | LoveVerse",
 
   description:
-    "Discover 40 heartfelt love letters for your wife, romantic letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, gratitude, and deepest feelings.",
+    "40+ heartfelt love letters for your wife — deep, romantic letter examples and ready-to-copy templates to say what she means to you, today and always.",
 
   keywords: [
     "love letters for wife",
@@ -67,10 +64,10 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "40+ Love Letters for Wife – Deep Romantic Messages (2026) | LoveVerse",
+      "40+ Love Letters for Wife (Deep, Romantic Letter to My Wife) | LoveVerse",
 
     description:
-      "Read heartfelt love letters for your wife, romantic messages, emotional letter examples, and meaningful templates to express your love and appreciation.",
+      "40+ heartfelt love letters for your wife — deep, romantic letter examples and ready-to-copy templates to say what she means to you, today and always.",
 
     url:
       "https://www.myloveverse.com/love-letters/love-letters-for-wife",
@@ -94,10 +91,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "40+ Best Love Letters for Wife – Deep & Romantic (2026) | LoveVerse",
+    title: "40+ Love Letters for Wife (Deep, Romantic Letter to My Wife) | LoveVerse",
 
     description:
-      "Discover heartfelt love letters for your wife, romantic messages, and emotional templates to express your love beautifully.",
+      "40+ heartfelt love letters for your wife — deep, romantic letter examples and ready-to-copy templates to say what she means to you, today and always.",
 
     images: ["/og/love-letters-for-wife.jpg"],
   },

@@ -171,7 +171,7 @@ const NAV_SECTIONS: NavSection[] = [
     ],
   },
   {
-    label: "Letters",
+    label: "Love Letters",
     href: "/love-letters",
     icon: <BookHeart className="w-[18px] h-[18px]" />,
     subs: [

@@ -116,7 +116,7 @@ export default function Footer() {
                     href="/love-letters"
                     className="text-sm text-white/60 hover:text-pink-400 transition"
                   >
-                    Love Letter
+                    Love Letters
                   </Link>
                   
                   <Link

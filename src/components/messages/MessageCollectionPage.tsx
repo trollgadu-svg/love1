@@ -56,6 +56,8 @@ type MessageCollectionPageProps = {
   geoEntities?: GEOEntity[];
   keywordCluster?: KeywordCluster;
   categoryName?: string;
+  introHeading?: string;
+  introText?: string[];
 };
 
 export function MessageCollectionPage({
@@ -75,6 +77,8 @@ export function MessageCollectionPage({
   geoEntities,
   keywordCluster,
   categoryName,
+  introHeading,
+  introText,
 }: MessageCollectionPageProps) {
   const [copySuccess, setCopySuccess] = useState<string | null>(null);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
@@ -410,6 +414,24 @@ export function MessageCollectionPage({
             ))}
           </section>
 
+          {/* ===== INTRO (first page only) ===== */}
+          {isFirstPage && introText && introText.length > 0 && (
+            <section className="max-w-6xl mx-auto mb-14 sm:mb-16">
+              <div className="rounded-[24px] border border-[#EDE8E2] bg-white p-6 sm:p-8 shadow-sm">
+                {introHeading && (
+                  <h2 className="text-xl sm:text-2xl font-serif font-medium text-[#1B1B1B] tracking-[-0.02em] mb-4">
+                    {introHeading}
+                  </h2>
+                )}
+                <div className="space-y-4 text-[#6B7280] text-sm sm:text-base leading-7 sm:leading-8 font-light">
+                  {introText.map((paragraph, idx) => (
+                    <p key={idx}>{paragraph}</p>
+                  ))}
+                </div>
+              </div>
+            </section>
+          )}
+
           {/* ===== MESSAGE CARDS ===== */}
           <div className="grid gap-4 sm:gap-6 w-full relative z-10">
             {firstMessages.map((msg, index) =>
@@ -546,7 +568,7 @@ export function MessageCollectionPage({
             ) : null}
 
             <div className="space-y-8 mx-auto text-[#6B7280]">
-              {allSeoSections.slice(0, 5).map((section) => (
+              {allSeoSections.slice(0, 12).map((section) => (
                 <div key={section.heading}>
                   <h2 className="text-xl sm:text-2xl font-serif font-medium text-[#1B1B1B] tracking-[-0.02em] mb-3">
                     {section.heading}

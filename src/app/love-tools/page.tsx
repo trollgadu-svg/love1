@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import {
   ArrowRight,
   Heart,
@@ -57,9 +56,8 @@ const catIconMap: Record<string, React.ReactNode> = {
   MoonStar: <MoonStar className="w-5 h-5 sm:w-7 sm:h-7" />,
 };
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
+  title: "Free Love & Relationship Tools – 15+ Calculators & Quizzes | LoveVerse",
   description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
   keywords: [
     "love tools", "relationship tests", "compatibility test for couples",
@@ -71,7 +69,7 @@ export const metadata: Metadata = {
   ],
   
     openGraph: {
-      title: "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
+      title: "Free Love & Relationship Tools – 15+ Calculators & Quizzes | LoveVerse",
       description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
       url: "https://www.myloveverse.com/love-tools",
       type: "website",
@@ -81,7 +79,7 @@ export const metadata: Metadata = {
           url: "/og/love-tools.jpg",
           width: 1200,
           height: 630,
-          alt: "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
+          alt: "Free Love & Relationship Tools – 15+ Calculators & Quizzes | LoveVerse",
         },
       ],
     },
@@ -91,7 +89,7 @@ export const metadata: Metadata = {
 
     twitter: {
       card: "summary_large_image",
-      title: "Love Tools (2026) - Free Relationship Tests, Quizzes & Calculators | LoveVerse",
+      title: "Free Love & Relationship Tools – 15+ Calculators & Quizzes | LoveVerse",
       description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
       images: ["/og/love-tools.jpg"],
     },
@@ -141,7 +139,7 @@ export default function LoveToolsPage() {
             <span className="bg-gradient-to-r from-white via-white to-amber-200 bg-clip-text text-transparent">
               The Ultimate Collection
             </span>
-            <br />
+            <br />{" "}
             <span className="bg-gradient-to-r from-amber-300 via-rose-300 to-amber-200 bg-clip-text text-transparent">
               of Love & Relationship Tools
             </span>
@@ -165,12 +163,6 @@ export default function LoveToolsPage() {
               className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-6 py-3 md:px-8 md:py-4 text-xs md:text-sm font-bold uppercase tracking-[0.15em] text-white/70 backdrop-blur-xl transition-all duration-500 hover:bg-white/10 hover:text-white"
             >
               Browse All Tools
-            </Link>
-            <Link
-              href="/love-tools"
-              className="inline-flex items-center gap-2 rounded-full border border-amber-400 bg-amber-50 px-4 py-2 text-xs md:text-sm font-bold text-amber-700 hover:bg-amber-100 transition"
-            >
-              Classic Tools
             </Link>
           </div>
 
