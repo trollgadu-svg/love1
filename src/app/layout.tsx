@@ -235,6 +235,26 @@ export default function RootLayout({
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
+
+        {/* Adsterra Social Bar.
+            Placed at the end of <body> because Adsterra asks for it "right
+            above the closing </body> tag" — it mounts a fixed-position bar over
+            the page, so it must run after the layout exists.
+
+            `afterInteractive` (rather than `beforeInteractive` as with the
+            popunder) keeps this off the critical rendering path so it cannot
+            delay page paint, and it still runs on every route.
+
+            Unlike the popunder, this tag needs more CSP access than just
+            script/connect: it mounts an IFRAME and injects a STYLESHEET from
+            //cdn.bakestubborn.com. Both are allowlisted in next.config.ts —
+            without frame-src/style-src entries the bar renders invisible or
+            empty. */}
+        <Script
+          src="https://pl31279924.profitableratecpmnetwork.com/55/90/78/55907887d1155ccb6cc0e7551b277b67.js"
+          strategy="afterInteractive"
+        />
+
         <Toaster position="top-center" />
       </body>
     </html>
