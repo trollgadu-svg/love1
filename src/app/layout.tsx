@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 
 import "./globals.css";
 
@@ -11,8 +12,6 @@ import {
 } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/landing/Footer";
-import AdScripts from "@/components/common/AdScripts";
-import AdConsent from "@/components/common/AdConsent";
 
 /* PREMIUM FONTS */
 export const viewport: Viewport = {
@@ -49,11 +48,6 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
   other: {
     "Impact-Site-Verification":"7fecbfb3-7d85-4061-9a99-dd1e34d6dddb",
-    // Ad network site-verification tag. Renders as
-    // <meta name="monetag" content="c1fe0e6db7467588ae3c6660fd3d6bff" /> in <head>.
-    // Declared here (root layout) so it is emitted on every route; Next.js merges
-    // parent `other` keys into a child page's own `other` object.
-    monetag: "c1fe0e6db7467588ae3c6660fd3d6bff",
   },
 
   title: {
@@ -217,16 +211,30 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${poppins.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased">
-        {/* Ad tags render client-side only, and only once consent is granted.
-            Both are gated by src/components/common/AdConsent.tsx. */}
-        <AdScripts />
+        {/* Adsterra popunder.
+            `beforeInteractive` is required here: Next.js always injects
+            beforeInteractive scripts into the document <head> regardless of
+            where they sit in the tree, which is what Adsterra asks for
+            ("paste right before the closing </head> tag"). It is also emitted
+            in the server-rendered HTML, so the tag is present on the very
+            first paint and on every route.
+
+            This is the ONLY popunder tag in the app — Adsterra asks for one
+            popunder per page, and the root layout is shared by every route.
+
+            The origin must stay allowlisted in the Content-Security-Policy
+            in next.config.ts, otherwise the browser blocks the tag and the
+            impression/click beacons. */}
+        <Script
+          src="https://pl31279923.profitableratecpmnetwork.com/b8/70/58/b87058c0e8e856fc27866db1e3222efd.js"
+          strategy="beforeInteractive"
+        />
 
         <SkipLink />
         <GlobalSchemas />
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
-        <AdConsent />
         <Toaster position="top-center" />
       </body>
     </html>

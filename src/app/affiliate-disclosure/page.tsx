@@ -66,7 +66,7 @@ const sections = [
     icon: Scale,
     title: "Sponsored Content & Advertising",
     content:
-      "LoveVerse does not currently publish paid sponsored articles or paid reviews. If we ever do, they will be clearly labelled as sponsored or advertising content and kept separate from editorial recommendations, following standard industry disclosure practices.",
+      "LoveVerse does not currently publish paid sponsored articles or paid reviews. If we ever do, they will be clearly labelled as sponsored or advertising content and kept separate from editorial recommendations, following standard industry disclosure practices. The \"Featured Offer\" link in our site footer is a paid, monetized link and is marked as sponsored for search engines. It is an advertisement placement, not an editorial recommendation, and it does not influence how we research, rank, or review anything on LoveVerse.",
   },
   {
     icon: ShieldCheck,

@@ -52,16 +52,16 @@ const sections = [
   {
     number: "03",
     icon: Cookie,
-    title: "Cookies & Analytics",
+    title: "Cookies",
     content:
-      "LoveVerse uses third-party advertising partners, including Google AdSense and the Monetag ad network, to fund the site at no cost to you. These partners may set cookies or similar technologies to serve and measure ads, including to limit how often you see the same ad. If you are in the EEA, UK, or Switzerland, a consent prompt will ask for your permission before personalised advertising cookies are used, and you can change your choice at any time via the \"Cookie settings\" link in the footer. You can also opt out of personalised ads at https://www.google.com/settings/ads. We may set small functional cookies to remember preferences or tool settings where needed.",
+      "LoveVerse does not use advertising networks, ad partners, or third-party tracking cookies. We set only small functional cookies that are needed to remember your preferences or tool settings \u2014 for example, values you enter into a calculator or quiz on this site. Because no optional or tracking cookies are used, there is no cookie consent prompt on the site.",
   },
   {
     number: "04",
     icon: Server,
     title: "Third-Party Services",
     content:
-      "We may use trusted third-party providers for hosting, analytics, communication services, email delivery, advertising, and other operational functions. These providers may process information according to their own privacy policies and security standards.",
+      "We may use trusted third-party providers for hosting, communication services, email delivery, and other operational functions. These providers may process information according to their own privacy policies and security standards.",
   },
   {
     number: "05",

@@ -31,16 +31,19 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       "img-src 'self' https: data: blob:",
-      // Ad networks (AdSense + quge5/Monetag pop-under) are injected via
-      // next/script in src/app/layout.tsx. They cannot load without being
-      // allowlisted here, so these entries are what make the tags actually run.
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://pagead2.googlesyndication.com https://quge5.com",
+      // Adsterra popunder, injected via next/script in src/app/layout.tsx.
+      // The tag is served from a rotating per-publisher subdomain
+      // (currently pl31279923.*), so match the registrable domain rather than
+      // pinning the exact host. Without this the browser blocks the tag and
+      // the popunder never fires.
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://*.profitableratecpmnetwork.com",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com",
-      // XHR/beacon/pixel egress for ad serving + impression tracking.
-      "connect-src 'self' https://res.cloudinary.com https://pagead2.googlesyndication.com https://googleads.g.doubleclick.net https://quge5.com https://e2ertt.com https://6opo.com https://vaimucuvikuwu.net",
-      // AdSense renders ad creatives inside iframes on ad-served pages.
-      "frame-src 'self' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://quge5.com https://e2ertt.com https://6opo.com https://vaimucuvikuwu.net",
+      // The tag POSTs impression/click beacons back to the same network.
+      // Note: the ad itself is opened via window.open (navigation), which CSP
+      // does not gate, so the lander domains need no entry here.
+      "connect-src 'self' https://res.cloudinary.com https://*.profitableratecpmnetwork.com",
+      "frame-src 'self'",
       "media-src 'self' https:",
       "object-src 'none'",
       "base-uri 'self'",
