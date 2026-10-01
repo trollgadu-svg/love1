@@ -9,23 +9,23 @@ import { iLoveYouQuotes } from "../iLoveYouQuotes";
 const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
-  1: "300+ I Love You Quotes to Express Your Feelings | LoveVerse",
-  2: "Heartfelt I Love You Messages for Special Moments | LoveVerse",
-  3: "Romantic Ways to Say I Love You Quotes | LoveVerse",
-  4: "Emotional I Love You Sayings for True Love | LoveVerse",
-  5: "Beautiful I Love You Captions for Soulmates | LoveVerse",
-  6: "Sweet I Love You Quotes for Your Partner | LoveVerse",
-  7: "Touching I Love You Messages from the Heart | LoveVerse"
+  1: "I Love You Quotes | Romantic Love Quotes, Captions & Messages | LoveVerse",
+  2: "I Love You Messages for Him & Her | Sweet Romantic Quotes | LoveVerse",
+  3: "I Love You Captions & Love You Quotes for Your Partner | LoveVerse",
+  4: "Best I Love You Quotes & Emotional Love Sayings | LoveVerse",
+  5: "Short I Love You Quotes, Captions & Beautiful Love Messages | LoveVerse",
+  6: "Sweet I Love You Quotes for Her & Him | Heartfelt Messages | LoveVerse",
+  7: "Touching I Love You Quotes & Romantic Messages from the Heart | LoveVerse"
 };
 
 const pageDescriptions: Record<number, string> = {
-  1: "Discover heartfelt I love you quotes, romantic love messages, emotional ways to express your feelings, and beautiful captions that say I love you in the most touching way.",
-  2: "Heartfelt I love you messages for special moments that capture the depth of your emotions and help you express your love in the most meaningful way.",
-  3: "Romantic ways to say I love you with quotes that go beyond the ordinary and express your deepest feelings of affection and devotion.",
-  4: "Emotional I love you sayings for true love that convey the powerful emotions of a heart completely devoted to another soul.",
-  5: "Beautiful I love you captions for soulmates featuring passionate expressions of love that resonate with the deepest feelings of your heart.",
-  6: "Sweet I love you quotes for your partner that bring a smile and warm the heart with their sincerity and romantic charm.",
-  7: "Touching I love you messages from the heart that express genuine feelings of love, appreciation, and the joy of having someone special."
+  1: "Discover heartfelt i love you quotes, romantic love messages, and beautiful i love you captions to express your feelings in a genuine and meaningful way.",
+  2: "Find sweet i love you messages for him and her with romantic love quotes and warm words that show exactly how much you care.",
+  3: "Browse i love you captions, love you quotes, and short romantic lines that feel personal, sincere, and perfect for your partner.",
+  4: "Explore emotional i love you quotes and love sayings that capture true love, deep affection, and the strongest feelings in your heart.",
+  5: "Read short i love you quotes, sweet captions, and beautiful messages that say what your heart feels in a simple, heartfelt way.",
+  6: "Share sweet i love you quotes for her and him with romantic lines that make your partner smile and feel deeply loved.",
+  7: "Discover touching i love you quotes and romantic messages that express love, gratitude, and the joy of being with someone special."
 };
 
 export async function generateStaticParams() {
@@ -46,7 +46,23 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return {
     title,
     description,
-    keywords: ["I love you quotes","I love you messages","love quotes","romantic quotes","I love you captions","love sayings","romantic messages","sweet love quotes"],
+    keywords: [
+      "i love you quotes",
+      "i love you caption",
+      "i love you captions",
+      "love you quotes",
+      "love you caption",
+      "i love you messages",
+      "i love you sayings",
+      "romantic quotes",
+      "sweet love quotes",
+      "short i love you quotes",
+      "i love you quotes for him",
+      "i love you quotes for her",
+      "love quotes for him",
+      "love quotes for her",
+      "romantic messages"
+    ],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
     openGraph: {
@@ -107,7 +123,7 @@ export default async function ILoveYouQuotesPage({ params }: { params: Promise<{
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
           title="I Love You Quotes"
-          description="Discover heartfelt I love you quotes, romantic love messages, emotional ways to express your feelings, and beautiful captions that say I love you in the most touching way."
+          description="Discover heartfelt i love you quotes, romantic i love you captions, love you quotes, and beautiful messages that express your feelings in the sweetest way."
           tag="Love Expression Collection"
           quotes={quotes}
           currentPage={currentPage}

@@ -51,9 +51,9 @@ const updatedDate = `${months[today.getMonth()]} ${today.getDate()}, ${today.get
 
 
 export const metadata = {
-  title:"100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+  title:"Love Letters for Her & Him | Romantic, Sweet & Deep Messages | LoveVerse",
   description:
-    "Explore 400+ romantic love letters for her and him — sweet, heartfelt, deep, anniversary, long-distance and apology letters, plus free writing guides.",
+    "Explore romantic love letters for her and him — sweet, deep, long-distance, anniversary, apology, and heartfelt messages with writing tips and templates.",
   keywords: [
     "love letters",
     "romantic letter",
@@ -86,9 +86,9 @@ export const metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Love Letters Guide (2026) - Examples, Templates & Romantic Messages | LoveVerse",
+    title: "Love Letters for Her & Him | Romantic, Sweet & Deep Messages | LoveVerse",
     description:
-      "Discover the complete guide to love letters — from history and psychology to how-to guides, templates, examples, and expert tips. 400+ romantic letters for every occasion. Reviewed by relationship experts.",
+      "Discover romantic love letters for her and him — from heartfelt messages and deep letters to anniversary notes, apology texts, and long-distance love stories.",
     url: "https://www.myloveverse.com/love-letters",
     siteName: "LoveVerse",
     type: "website",
@@ -96,9 +96,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "100+ Best Romantic Love Letters – Heartfelt (2026) | LoveVerse",
+    title: "Love Letters for Her & Him | Romantic, Sweet & Deep Messages | LoveVerse",
     description:
-      "Complete guide to love letters — history, psychology, how-to guides, templates & 400+ examples. Editorially reviewed.",
+      "Explore romantic love letters for her and him with sweet, heartfelt, deep, and long-distance love notes plus writing templates.",
     images: ["https://www.myloveverse.com/og/love-letters.jpg"],
   },
 };

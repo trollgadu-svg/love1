@@ -20,8 +20,53 @@ import { RelationshipHubSection } from "@/modules/home/components/RelationshipHu
 import LuxurySurpriseSection from "@/components/home/LuxurySurpriseSection";
 
 export const metadata = {
+  metadataBase: new URL("https://www.myloveverse.com"),
+  title:
+    "LoveVerse | Proposal Ideas, Date Ideas, Love Letters & Relationship Advice",
+  description:
+    "Discover romantic proposal ideas, relationship advice, love letters, date ideas, gift inspiration, and heartfelt messages for every stage of love.",
+  keywords: [
+    "proposal ideas",
+    "romantic proposal ideas",
+    "relationship advice",
+    "love letters",
+    "romantic date ideas",
+    "date ideas for couples",
+    "gift ideas for couples",
+    "romantic quotes",
+    "love messages",
+    "anniversary ideas",
+    "love stories",
+    "surprise ideas for girlfriend",
+    "surprise ideas for boyfriend",
+  ],
   alternates: {
     canonical: "https://www.myloveverse.com",
+  },
+  openGraph: {
+    title:
+      "LoveVerse | Proposal Ideas, Date Ideas, Love Letters & Relationship Advice",
+    description:
+      "Explore romantic proposal ideas, relationship advice, love letters, date ideas, and memorable surprise inspiration for couples.",
+    url: "https://www.myloveverse.com",
+    siteName: "LoveVerse",
+    type: "website",
+    images: [
+      {
+        url: "/og/loveverse-og.jpg",
+        width: 1200,
+        height: 630,
+        alt: "LoveVerse — proposal ideas, love letters, and relationship advice",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title:
+      "LoveVerse | Proposal Ideas, Date Ideas, Love Letters & Relationship Advice",
+    description:
+      "Explore romantic proposal ideas, date ideas, love letters, and relationship advice for couples.",
+    images: ["/og/loveverse-og.jpg"],
   },
 };
 

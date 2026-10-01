@@ -4,42 +4,29 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
-    "Free Soulmate Initial Predictor | Future Partner Initial Quiz | LoveVerse",
+    "Soulmate Initial Predictor | First Letter of My Soulmate & Initials Compatibility | LoveVerse",
 
   description:
-    "Take our free Soulmate Initial Predictor and discover your future partner's predicted first initial in just 3–5 minutes. Enjoy fun personality insights, romantic archetypes, compatibility themes, and personalized relationship guidance.",
+    "Discover your soulmate's first initial with the free LoveVerse Soulmate Initial Predictor. Explore initials compatibility, romantic destiny insights, and playful soulmate prediction results in seconds.",
 
   keywords: [
     "soulmate initial predictor",
-    "free soulmate initial predictor",
-    "soulmate initial test",
-    "future partner initial quiz",
-    "future partner initial test",
-    "soulmate name predictor",
-    "future love predictor",
-    "soulmate quiz",
+    "first letter of my soulmate",
+    "soulmate initials generator",
+    "soulmate initial generator",
+    "initials compatibility calculator",
+    "free soulmate prediction",
     "who is my soulmate",
-    "future partner quiz",
+    "future partner initial quiz",
+    "soulmate prediction free",
+    "soulmate finder free",
+    "soulmate initial test",
+    "soumate initials compatibility",
     "romantic destiny quiz",
-    "future relationship predictor",
     "love prediction quiz",
-    "relationship prediction",
-    "love destiny quiz",
     "future soulmate test",
-    "initial soulmate finder",
-    "love compatibility quiz",
-    "relationship compatibility",
-    "romantic compatibility",
-    "relationship quiz",
-    "love calculator",
-    "soulmate calculator",
-    "future partner personality",
-    "relationship personality quiz",
-    "online soulmate quiz",
-    "relationship advice",
-    "love tools",
-    "fun relationship quiz",
-    "future love quiz",
+    "soulmate name predictor",
+    "future partner quiz",
   ],
 
   authors: [
@@ -75,10 +62,10 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "Free Soulmate Initial Predictor | LoveVerse",
+      "Soulmate Initial Predictor | First Letter of My Soulmate & Initials Compatibility | LoveVerse",
 
     description:
-      "Discover your future partner's predicted first initial with our fun Soulmate Initial Predictor. Get instant personality insights, romantic archetypes, and compatibility guidance.",
+      "Discover your soulmate's first initial with the free LoveVerse Soulmate Initial Predictor. Explore initials compatibility, romantic destiny insights, and playful soulmate prediction results in seconds.",
 
     url:
       "https://www.myloveverse.com/love-tools/soulmate-initial-predictor",
@@ -102,10 +89,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Free Soulmate Initial Predictor | Future Partner Initial Quiz | LoveVerse",
+    title: "Soulmate Initial Predictor | First Letter of My Soulmate & Initials Compatibility | LoveVerse",
 
     description:
-      "Discover your future partner's predicted first initial with our fun Soulmate Initial Predictor and receive instant personalized relationship insights.",
+      "Discover your soulmate's first initial with the free LoveVerse Soulmate Initial Predictor. Explore initials compatibility, romantic destiny insights, and playful soulmate predictions.",
 
     images: ["/og/soulmate-initial-predictor.jpg"],
   },

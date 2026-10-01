@@ -6,32 +6,35 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"50+ Best Love Letters for Girlfriend - Romantic| LoveVerse",
+  title:"Love Letters for Girlfriend | Romantic Love Letter Examples for Her | LoveVerse",
 
   description:
-    "Discover 50 romantic love letters for your girlfriend, heartfelt letter examples, emotional messages, and ready-to-copy templates to express your love, appreciation, and deepest feelings.",
+    "Discover romantic love letters for girlfriend, heartfelt love letters for her, and beautiful love letter examples to make her feel loved, appreciated, and deeply special.",
 
   keywords: [
     "love letters for girlfriend",
     "love letter for girlfriend",
+    "love letters for her",
+    "love letter for her",
+    "love letter to my girlfriend",
+    "love letter to girlfriend",
+    "love letters to my girlfriend",
+    "love letter for gf",
+    "love letter to her",
     "romantic love letter for girlfriend",
-    "emotional love letter for girlfriend",
     "heart touching love letter for girlfriend",
+    "short love letter for girlfriend",
+    "best love letters for girlfriend",
+    "love letter for my girlfriend",
+    "letter to my girlfriend",
+    "letter to girlfriend",
+    "romantic letters for girlfriend",
     "cute love letter for girlfriend",
-    "long love letter for girlfriend",
     "deep love letter for girlfriend",
     "sweet love letter for girlfriend",
-    "love message for girlfriend",
-    "love paragraph for girlfriend",
-    "romantic message for girlfriend",
-    "letter to my girlfriend",
-    "heartfelt letter for girlfriend",
-    "love letter examples",
-    "love letter template",
     "love note for girlfriend",
-    "relationship letter",
-    "love messages",
-    "romantic letters",
+    "love letter examples",
+    "love letter template"
   ],
 
   authors: [
@@ -67,10 +70,10 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "50+ Love Letters for Girlfriend – Romantic Examples & Templates (2026) | LoveVerse",
+      "Love Letters for Girlfriend | Romantic Love Letters for Her | LoveVerse",
 
     description:
-      "Read romantic love letters for your girlfriend, heartfelt messages, emotional letter examples, and meaningful templates to express your deepest feelings.",
+      "Read romantic love letters for girlfriend, heartfelt love letters for her, and meaningful examples that help you express your love beautifully.",
 
     url:
       "https://www.myloveverse.com/love-letters/love-letters-for-girlfriend",
@@ -94,10 +97,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "50+ Best Love Letters for Girlfriend – Examples (2026) | LoveVerse",
+    title: "Love Letters for Girlfriend | Romantic Love Letters for Her | LoveVerse",
 
     description:
-      "Discover romantic love letters for your girlfriend, heartfelt messages, and emotional templates to express your love beautifully.",
+      "Explore romantic love letters for girlfriend, love letters for her, and heartfelt examples to make your message unforgettable.",
 
     images: ["/og/love-letters-for-girlfriend.jpg"],
   },

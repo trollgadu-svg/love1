@@ -1,10 +1,21 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Zodiac & Astrology Compatibility Calculator | LoveVerse",
+  title: "Zodiac Compatibility Calculator | Free Love Match by Birth Date | LoveVerse",
 
   description:
-    "Free zodiac compatibility calculator by birth date — also works as an astrology compatibility calculator or horoscope compatibility calculator. Compare romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
+    "Check zodiac compatibility by birth date with the free LoveVerse zodiac compatibility calculator. Compare love match, romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
+
+  keywords: [
+    "zodiac compatibility",
+    "astrology compatibility",
+    "birthday compatibility",
+    "love match by birth date",
+    "horoscope compatibility",
+    "zodiac love calculator",
+    "compatibility calculator",
+    "zodiac signs compatibility",
+  ],
 
   alternates: {
     canonical:
@@ -35,9 +46,9 @@ export const metadata: Metadata = {
   category: "Relationships",
 
   openGraph: {
-    title: "Zodiac & Astrology Compatibility Calculator | LoveVerse",
+    title: "Zodiac Compatibility Calculator | Free Love Match by Birth Date | LoveVerse",
     description:
-      "Free zodiac compatibility calculator by birth date — also works as an astrology compatibility calculator or horoscope compatibility calculator. Compare romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
+      "Check zodiac compatibility by birth date with the free LoveVerse zodiac compatibility calculator. Compare love match, romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
     url:
       "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator",
     siteName: "LoveVerse",
@@ -54,9 +65,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Zodiac & Astrology Compatibility Calculator | LoveVerse",
+    title: "Zodiac Compatibility Calculator | Free Love Match by Birth Date | LoveVerse",
     description:
-      "Free zodiac compatibility calculator by birth date — also works as an astrology compatibility calculator or horoscope compatibility calculator. Compare romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
+      "Check zodiac compatibility by birth date with the free LoveVerse zodiac compatibility calculator. Compare love match, romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
     images: ["/og/love-tools.jpg"],
   },
 };

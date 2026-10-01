@@ -1,9 +1,26 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "AI Love Letter Generator – Free Romantic Letter Writer (2026) | LoveVerse",
+  title: "Love Letter Generator | Free AI Love Letter Writer & Love Letter Maker Online | LoveVerse",
   description:
-    "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
+    "Create a free love letter generator result in seconds. Write romantic love letters for your boyfriend, girlfriend, husband, wife, crush, or soulmate with our AI love letter writer and love letter maker online.",
+  keywords: [
+    "love letter generator",
+    "ai love letter generator",
+    "love letter maker online",
+    "love letter writer",
+    "love letter generator free",
+    "love letters generator",
+    "ai generated love letter",
+    "love letter creator",
+    "make a love letter",
+    "write love letter for me",
+    "romantic letter writer",
+    "text love letter",
+    "love letter for boyfriend",
+    "love letter for girlfriend",
+    "love letter writing",
+  ],
   authors: [{ name: "LoveVerse" }],
   category: "Relationships",
   creator: "LoveVerse",
@@ -24,9 +41,9 @@ export const metadata: Metadata = {
     canonical: "https://www.myloveverse.com/love-letter-generator",
   },
   openGraph: {
-    title: "AI Love Letter Generator – Free Romantic Letter for Girlfriend, Boyfriend & More | LoveVerse",
+    title: "Love Letter Generator | Free AI Love Letter Writer & Love Letter Maker Online | LoveVerse",
     description:
-      "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
+      "Generate romantic love letters with our AI love letter generator. Use the free love letter writer and love letter maker online to create heartfelt messages for any special moment.",
     type: "website",
     locale: "en_US",
     url: "https://www.myloveverse.com/love-letter-generator",
@@ -42,9 +59,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Love Letter Generator – Free Romantic Letter Writer (2026) | LoveVerse",
+    title: "Love Letter Generator | Free AI Love Letter Writer & Love Letter Maker Online | LoveVerse",
     description:
-      "Create heartfelt AI love letters for your girlfriend, boyfriend, wife, husband, crush, soulmate or long-distance partner. Free, personalized, romantic, emotional and beautifully written in seconds.",
+      "Try the free AI love letter generator to write romantic, heartfelt love letters for your partner in seconds.",
     images: ["https://www.myloveverse.com/og/love-letter-generator.webp"],
   },
 };

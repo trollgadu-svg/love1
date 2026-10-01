@@ -9,7 +9,7 @@ export const rainyDayDateIdeas = [
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/joel-overbeck-fGPGd9PFd3w-unsplash_zooupa.jpg",
   excerpt:
-    "Discover cozy and romantic rainy day date ideas that turn gloomy weather into the perfect excuse for warmth, intimacy and unforgettable moments together.",
+    "Find rainy day date ideas for couples, from cozy indoor activities to romantic ways to spend a rainy afternoon together.",
 
   romanceScore: 9,
 
@@ -20,10 +20,10 @@ export const rainyDayDateIdeas = [
   bestTime: "Rainy Days",
 
   seoTitle:
-    "Rainy Day Date Ideas | 50 Romantic Rainy Day Date Ideas For Couples | LoveVerse",
+    "Rainy Day Date Ideas for Couples: Cozy Indoor Dates | LoveVerse",
 
   seoDescription:
-    "Discover the ultimate guide to rainy day date ideas featuring cozy indoor activities, romantic at-home experiences, creative rainy day fun and unforgettable ways to stay warm together.",
+    "Looking for rainy day date ideas or what to do on a rainy day with your boyfriend? Find cozy indoor dates, romantic activities, and fun ways to enjoy the rain together.",
 
   storyIntro: `
 Rainy days are nature's invitation to slow down.
@@ -610,6 +610,14 @@ A rainy day date is a gift of time together.
     {
       question: "What are the best rainy day date ideas?",
       answer: "The best rainy day date ideas include movie marathons, baking together, reading by the window, board games and puzzles, candlelit afternoons, dancing in the living room, writing love letters, and enjoying hot drink tastings."
+    },
+    {
+      question: "What can I do with my boyfriend on a rainy day?",
+      answer: "For a rainy day date with your boyfriend, make a favorite meal together, plan a movie marathon, bake something, play a board game, or take a cozy indoor picnic by the window. Choose something you both enjoy and let the rainy weather make it relaxed rather than complicated."
+    },
+    {
+      question: "What are good dates for rainy days?",
+      answer: "Good dates for rainy days include visiting a museum or aquarium, trying a new café, cooking at home, going bowling, or staying in for games and a film. If you go out, bring a raincoat and choose a place where you can enjoy the weather safely."
     },
     {
       question: "How can I make a rainy day romantic?",

@@ -11,19 +11,31 @@ import { jsonLdSchemas } from "@/data/couple-bucket-list/schemas";
    METADATA
    ================================================================ */
 export const metadata: Metadata = {
-  title: "Couple Bucket List Generator – 500+ Romantic Ideas for Couples | LoveVerse",
+  title: "Free Couple Bucket List Generator | Bucket List for Couples & Romantic Date Ideas | LoveVerse",
   description:
-    "Generate your personalized couple bucket list with 500+ romantic, adventurous, and fun ideas. Discover date nights, travel goals, relationship challenges, and memory-making experiences tailored to your love story.",
+    "Create a free bucket list for couples with romantic date ideas, travel goals, relationship challenges, and adventure ideas. Discover personalized couple bucket list ideas for your relationship.",
   keywords: [
-    "couple bucket list", "relationship bucket list", "romantic bucket list ideas",
-    "things to do as a couple", "date night ideas", "couple travel goals",
-    "relationship goals list", "bucket list for couples", "romantic experiences for couples",
-    "couple adventure ideas", "love bucket list", "relationship challenge ideas",
-    "couple memory book ideas", "romantic date ideas", "couple activities",
+    "bucket list for couples",
+    "couple bucket list",
+    "free couple bucket list",
+    "bucket list ideas for couples",
+    "couple bucket list ideas",
+    "romantic bucket list ideas",
+    "date ideas for couples",
+    "things to do as a couple",
+    "couple travel bucket list",
+    "relationship bucket list",
+    "relationship goals list",
+    "romantic date ideas",
+    "couple adventure ideas",
+    "love bucket list",
+    "free bucket list for couples",
+    "couple activities",
+    "romantic experiences for couples",
   ],
   openGraph: {
-    title: "Couple Bucket List Generator – 500+ Romantic Ideas for Couples | LoveVerse",
-    description: "Generate your personalized couple bucket list with 500+ romantic, adventurous, and fun ideas. Tailored to your love story.",
+    title: "Free Couple Bucket List Generator | Bucket List for Couples | LoveVerse",
+    description: "Create a free bucket list for couples with romantic date ideas, couple travel goals, and unforgettable shared adventures.",
     url: "https://www.myloveverse.com/love-tools/couple-bucket-list-generator",
     siteName: "LoveVerse",
     images: [{ url: "/og/loveverse-og.jpg", width: 1200, height: 630, alt: "LoveVerse Couple Bucket List Generator" }],
@@ -32,8 +44,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Couple Bucket List Generator – 500+ Romantic Ideas for Couples | LoveVerse",
-    description: "Generate your personalized couple bucket list with 500+ romantic, adventurous, and fun ideas. Tailored to your love story.",
+    title: "Free Couple Bucket List Generator | Bucket List for Couples | LoveVerse",
+    description: "Create a free bucket list for couples with romantic date ideas, relationship goals, and adventure ideas for your next memory together.",
     images: ["/og/loveverse-og.jpg"],
   },
   robots: { index: true, follow: true },
@@ -121,13 +133,13 @@ export default function CoupleBucketListPage() {
 
           <div className="mb-6 sm:mb-10">
             <h1 className="text-[34px] sm:text-[64px] lg:text-[80px] xl:text-[100px] font-black tracking-[-0.08em] leading-[0.9] font-serif">
-              Couple Bucket
+              Free Couple Bucket
               <span className="block bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent mt-2">
-                List Generator
+                List for Couples
               </span>
             </h1>
             <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-3xl mx-auto font-medium mt-4 sm:mt-6">
-              Create 500+ personalized romantic goals, date ideas, couple adventures, travel destinations, and relationship challenges with our free couple bucket list generator. Build your dream relationship bucket list with tailored suggestions for every love language, budget, and season — from intimate date nights to lifetime travel goals and unforgettable shared memories.
+              Create a free bucket list for couples with romantic date ideas, adventure goals, relationship challenges, and memorable travel plans. Build your personalized couple bucket list with ideas for every season, budget, and shared dream.
             </p>
           </div>
 

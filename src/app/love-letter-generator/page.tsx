@@ -664,11 +664,11 @@ export default function LoveLetterGenerator() {
                 <span className="text-[#C9A96E]/70 font-medium text-xs tracking-[0.3em] uppercase block">Signature Collection</span>
               </div>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 font-playfair leading-tight mb-4">
-                AI Love Letter Generator<br />
-                <span className="bg-gradient-to-r from-amber-600 to-rose-500 bg-clip-text text-transparent">Create a Letter That Sounds Like You</span>
+                Love Letter Generator<br />
+                <span className="bg-gradient-to-r from-amber-600 to-rose-500 bg-clip-text text-transparent">Free AI Love Letter Writer</span>
               </h1>
               <p className="text-base sm:text-lg text-gray-600 leading-relaxed mb-6">
-                Generate personalized romantic letters for your girlfriend, boyfriend, wife, husband, soulmate, crush, or long-distance partner in seconds. Free, private, and beautifully written by AI.
+                Use this free love letter generator to write romantic love letters for your boyfriend, girlfriend, wife, husband, or crush. Our AI love letter writer makes it easy to create heartfelt messages in seconds.
               </p>
               {/* Social Proof - 2x2 Grid on Mobile */}
               <div className="grid grid-cols-2 gap-2 mb-8">

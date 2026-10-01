@@ -36,10 +36,6 @@ export default function DateIdeaDetailHero({ idea }: Props) {
           {idea.title}
         </h1>
 
-        <p className="text-white/70 text-xs sm:text-base md:text-xl max-w-3xl leading-relaxed mb-3 md:mb-4 font-semibold">
-          Discover 50 romantic birthday date ideas for every budget, personality, and relationship stage.
-        </p>
-
         <p className="text-white/50 text-xs sm:text-base md:text-xl max-w-3xl leading-relaxed mb-6 md:mb-10">
           {idea.excerpt}
         </p>

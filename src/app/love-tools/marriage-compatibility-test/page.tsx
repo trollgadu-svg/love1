@@ -438,13 +438,13 @@ export default function MarriageCompatibilityTestPage() {
             {/* H1 */}
             <div className="text-center mb-4 sm:mb-8">
               <h1 className="text-[32px] xs:text-[36px] sm:text-[64px] lg:text-[84px] xl:text-[96px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9]">
-                Marriage
+                Free Marriage
                 <span className="block bg-gradient-to-r from-[#D4AF37] via-[#8B5CF6] to-[#10B981] bg-clip-text text-transparent mt-2">
                   Compatibility Test
                 </span>
               </h1>
               <p className="text-[#94A3B8] text-[13px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-6 px-2 sm:px-0">
-                Evaluate your relationship across communication, trust, finances, family values, emotional connection, lifestyle alignment and future goals.
+                Check your marriage compatibility, relationship readiness, and compatibility test for marriage with a free, instant assessment across trust, values, money, and future goals.
               </p>
             </div>
 

@@ -585,15 +585,14 @@ export default function SoulmateCalculatorPage() {
             {/* TITLE */}
             <div className="mb-6 sm:mb-10">
               <h1 className="text-[32px] sm:text-[40px] lg:text-[70px] xl:text-[90px] font-black tracking-[-0.08em] leading-[0.9]">
-                Soulmate
+                Free Soulmate
                 <span className="block bg-gradient-to-r from-amber-200 via-pink-300 to-fuchsia-300 bg-clip-text text-transparent mt-2">
                   Calculator
                 </span>
               </h1>
               <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-4 sm:mt-6">
-                Calculate your soulmate compatibility,
-                emotional connection, romantic chemistry,
-                and relationship potential instantly.
+                Check your soulmate compatibility, true love score,
+                and relationship chemistry instantly with our free soulmate test.
               </p>
             </div>
 

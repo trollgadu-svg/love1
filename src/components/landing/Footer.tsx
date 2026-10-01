@@ -291,20 +291,6 @@ export default function Footer() {
               Contact
             </Link>
 
-            {/* Adsterra Smartlink (monetized offer link). This is a plain
-                hyperlink — Adsterra supplies a URL to be used with standard
-                anchor tags, NOT a script tag, so it must not go in <head>.
-                `rel="noopener noreferrer"` matches the external-link
-                convention used for the Instagram link above. */}
-            <a
-              href="https://www.profitableratecpmnetwork.com/gfk56kjx3?key=eb59f8ccfe551f7d0406a8bf952faf5e"
-              target="_blank"
-              rel="noopener noreferrer sponsored"
-              className="text-white/50 text-xs sm:text-sm hover:text-pink-400 transition"
-            >
-              Featured Offer
-            </a>
-
           </div>
 
         </div>

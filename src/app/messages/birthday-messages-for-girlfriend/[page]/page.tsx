@@ -5,8 +5,12 @@ import { notFound } from "next/navigation";
 import { MessageCollectionPage } from "@/components/messages/MessageCollectionPage";
 import { birthday_messages_for_girlfriend } from "../birthday-messages-for-girlfriendMessages";
 const PAGE_SIZE = 50;
-const pageTitles: Record<number, string> = {"1":"Birthday Messages for Girlfriend | LoveVerse"};
-const pageDescriptions: Record<number, string> = {"1":"Discover 500+ birthday messages for girlfriend, romantic birthday wishes and sweet texts for her special day."};
+const pageTitles: Record<number, string> = {
+  "1": "Happy Birthday Message to My Girlfriend | Romantic Birthday Wishes | LoveVerse",
+};
+const pageDescriptions: Record<number, string> = {
+  "1": "Find the best happy birthday message to my girlfriend, romantic birthday wishes, sweet birthday text ideas, and heartfelt birthday messages for her special day.",
+};
 export async function generateStaticParams() {
   const totalPages = Math.ceil(birthday_messages_for_girlfriend.length / PAGE_SIZE);
   return Array.from({ length: Math.max(totalPages - 1, 0) }, (_, i) => ({ page: String(i + 2) }));
@@ -19,7 +23,24 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   const title = pageTitles[currentPage] ?? "Birthday Girlfriend Messages Page " + currentPage + " | LoveVerse";
   const desc = pageDescriptions[currentPage] ?? "Browse more birthday girlfriend messages. Page " + currentPage + " of LoveVerse collection.";
   return {
-    title, description: desc, keywords: ["birthday messages for girlfriend","birthday wishes for girlfriend","girlfriend birthday texts","happy birthday girlfriend","birthday love messages for her","birthday SMS for girlfriend","birthday captions for girlfriend","birthday quotes for girlfriend","girlfriend birthday paragraphs","LoveVerse birthday girlfriend"],
+    title,
+    description: desc,
+    keywords: [
+      "birthday messages for girlfriend",
+      "birthday message to my girlfriend",
+      "happy birthday message to my girlfriend",
+      "happy birthday to my girlfriend message",
+      "birthday message for my girlfriend",
+      "birthday messages to my girlfriend",
+      "happy birthday messages for my girlfriend",
+      "romantic birthday message for my girlfriend",
+      "happy birthday wishes for girlfriend",
+      "birthday wishes for girlfriend",
+      "girlfriend birthday texts",
+      "birthday quotes for girlfriend",
+      "birthday love messages for her",
+      "LoveVerse birthday girlfriend",
+    ],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-video-preview": -1, "max-image-preview": "large", "max-snippet": -1 } },
     openGraph: { title, description: desc, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://www.myloveverse.com/og/birthday-messages-for-girlfriend-og.jpg", width: 1200, height: 630, alt: "Birthday Messages for Girlfriend" }], locale: "en_US", type: "article" },
@@ -60,7 +81,24 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/birthday-messages-for-girlfriend-og.jpg", width: 1200, height: 630, caption: "Birthday Messages for Girlfriend - LoveVerse", description: "Discover 500+ birthday messages for girlfriend, romantic birthday wishes and sweet texts for her special day." }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", url: "https://www.myloveverse.com", potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" }, "query-input": "required name=search_term_string" } }) }} />
       <div className="relative overflow-hidden bg-[#FAF8F5]">
-        <MessageCollectionPage title="Birthday Messages for Girlfriend" description="Discover 500+ birthday messages for girlfriend, romantic birthday wishes and sweet texts for her special day." tag="Girlfriend Love" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/birthday-messages-for-girlfriend" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Birthday Girlfriend" />
+        <MessageCollectionPage
+          title="Happy Birthday Message to My Girlfriend"
+          description="Find the best happy birthday message to my girlfriend, romantic birthday wishes, and sweet birthday text ideas for her special day."
+          tag="Girlfriend Love"
+          messages={messages}
+          currentPage={currentPage}
+          totalPages={totalPages}
+          routeBase="/messages/birthday-messages-for-girlfriend"
+          isFirstPage={currentPage === 1}
+          seoSections={seoSections}
+          faqItems={faqItems}
+          internalLinks={internalLinks}
+          peopleAlsoSearch={peopleAlsoSearch}
+          aeoContent={aeoContent}
+          geoEntities={geoEntities}
+          keywordCluster={keywordCluster}
+          categoryName="Birthday Girlfriend"
+        />
       </div>
     </>
   );

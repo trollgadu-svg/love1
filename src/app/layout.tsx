@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 
 import "./globals.css";
 
 import { Toaster } from "react-hot-toast";
 import { SkipLink } from "./skip-link";
+import Script from "next/script";
 
 import {
   Poppins,
@@ -211,50 +211,23 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${poppins.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased">
-        {/* Adsterra popunder.
-            `beforeInteractive` is required here: Next.js always injects
-            beforeInteractive scripts into the document <head> regardless of
-            where they sit in the tree, which is what Adsterra asks for
-            ("paste right before the closing </head> tag"). It is also emitted
-            in the server-rendered HTML, so the tag is present on the very
-            first paint and on every route.
-
-            This is the ONLY popunder tag in the app — Adsterra asks for one
-            popunder per page, and the root layout is shared by every route.
-
-            The origin must stay allowlisted in the Content-Security-Policy
-            in next.config.ts, otherwise the browser blocks the tag and the
-            impression/click beacons. */}
         <Script
-          src="https://pl31279923.profitableratecpmnetwork.com/b8/70/58/b87058c0e8e856fc27866db1e3222efd.js"
-          strategy="beforeInteractive"
+          src="https://www.googletagmanager.com/gtag/js?id=G-EHG2B1TK40"
+          strategy="afterInteractive"
         />
-
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){window.dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-EHG2B1TK40');
+          `}
+        </Script>
         <SkipLink />
         <GlobalSchemas />
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
-
-        {/* Adsterra Social Bar.
-            Placed at the end of <body> because Adsterra asks for it "right
-            above the closing </body> tag" — it mounts a fixed-position bar over
-            the page, so it must run after the layout exists.
-
-            `afterInteractive` (rather than `beforeInteractive` as with the
-            popunder) keeps this off the critical rendering path so it cannot
-            delay page paint, and it still runs on every route.
-
-            Unlike the popunder, this tag needs more CSP access than just
-            script/connect: it mounts an IFRAME and injects a STYLESHEET from
-            //cdn.bakestubborn.com. Both are allowlisted in next.config.ts —
-            without frame-src/style-src entries the bar renders invisible or
-            empty. */}
-        <Script
-          src="https://pl31279924.profitableratecpmnetwork.com/55/90/78/55907887d1155ccb6cc0e7551b277b67.js"
-          strategy="afterInteractive"
-        />
-
         <Toaster position="top-center" />
       </body>
     </html>

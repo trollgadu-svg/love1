@@ -4,40 +4,37 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
-    "Free Soulmate Calculator | Discover Your Soulmate Match | LoveVerse",
+    "Free Soulmate Calculator | Soulmate Test & True Love Compatibility | LoveVerse",
 
   description:
-    "Use our free Soulmate Calculator to discover your soulmate compatibility in just 3–5 minutes. Get instant insights into emotional connection, romantic chemistry, relationship potential, and long-term compatibility.",
+    "Use our free soulmate calculator to check soulmate compatibility, true love potential, and relationship chemistry. Explore your soulmate match, free soulmate test, and compatibility score in seconds.",
 
   keywords: [
     "soulmate calculator",
+    "soul mate calculator",
     "free soulmate calculator",
+    "soulmate calculator free",
     "soulmate test",
+    "free soulmate test",
     "soulmate compatibility calculator",
     "soulmate compatibility test",
-    "find your soulmate",
-    "true soulmate test",
     "soulmate match calculator",
-    "love soulmate calculator",
+    "true love calculator soulmate",
+    "soulmate probability calculator",
+    "soulmate meeting calculator",
+    "find your soulmate",
+    "soulmate finder",
+    "true love calculator",
+    "love calculator soulmate",
     "relationship soulmate calculator",
-    "romantic soulmate quiz",
-    "soulmate quiz",
+    "romantic compatibility",
     "love compatibility calculator",
     "relationship compatibility",
-    "romantic compatibility",
-    "true love calculator",
     "love match calculator",
-    "relationship calculator",
-    "soulmate finder",
+    "relationship chemistry",
+    "couple compatibility",
     "destiny calculator",
     "soulmate prediction",
-    "relationship chemistry",
-    "love connection",
-    "compatibility score",
-    "romantic relationship test",
-    "relationship assessment",
-    "couple compatibility",
-    "love quiz",
     "relationship advice",
     "love tools",
   ],
@@ -78,7 +75,7 @@ export const metadata: Metadata = {
       "Free Soulmate Calculator | LoveVerse",
 
     description:
-      "Discover your soulmate compatibility with our free Soulmate Calculator. Get instant insights into emotional connection, romantic chemistry, and long-term relationship potential.",
+      "Check your soulmate compatibility, true love potential, and relationship chemistry with our free soulmate calculator and soulmate test.",
 
     url:
       "https://www.myloveverse.com/love-tools/soulmate-calculator",
@@ -102,10 +99,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Free Soulmate Calculator | Discover Your Soulmate Match | LoveVerse",
+    title: "Free Soulmate Calculator | Soulmate Test & True Love Compatibility | LoveVerse",
 
     description:
-      "Take our free Soulmate Calculator and discover your compatibility with instant personalized relationship insights.",
+      "Try the LoveVerse soulmate calculator to check soulmate compatibility, true love potential, and relationship chemistry in seconds.",
 
     images: ["/og/soulmate-calculator.jpg"],
   },

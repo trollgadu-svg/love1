@@ -9,17 +9,17 @@ import { romanticLoveQuotes } from "../romanticLoveQuotes";
 const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
-  1: "500+ Romantic Love Quotes for Him & Her | LoveVerse",
-  2: "Deep Romantic Love Quotes About True Love | LoveVerse",
-  3: "Beautiful Romantic Messages for Soulmates | LoveVerse",
-  4: "Emotional Romantic Quotes for Couples | LoveVerse",
+  1: "Romantic Love Quotes | Love & Romance Quotes for Couples | LoveVerse",
+  2: "Romantic Love Quotes for Him & Her | Deep Love Sayings | LoveVerse",
+  3: "Romantic Love Quotes for Couples | Soulmate Love Lines & Captions | LoveVerse",
+  4: "Best Romantic Love Quotes & Love Sayings for Your Partner | LoveVerse",
 };
 
 const pageDescriptions: Record<number, string> = {
-  1: "Discover heartfelt romantic love quotes, soulmate messages, deep relationship captions, forever love sayings, and emotional wishes for couples deeply in love.",
-  2: "Deep romantic love quotes about true love that express the most profound emotions of the heart and celebrate the beautiful connection between two souls in love.",
-  3: "Beautiful romantic messages for soulmates that capture the magic of finding your perfect match and the joy of sharing life with your one true love.",
-  4: "Emotional romantic quotes for couples that celebrate the journey of love, the beauty of commitment, and the timeless power of a loving relationship.",
+  1: "Discover heartfelt romantic love quotes, romantic love quotations, and sweet love and romantic quotes for couples who want to express true love beautifully.",
+  2: "Find deep romantic love quotes, love romantic lines, and passionate messages that celebrate love, soulmates, and emotional connection.",
+  3: "Explore romantic love quotes for couples, romantic relationship love quotes, and beautiful words for lovers who want to say how much they care.",
+  4: "Read romantic love sayings, love quotes romantic, and heartfelt messages that capture passion, devotion, and the beauty of being in love.",
 };
 
 export async function generateStaticParams() {
@@ -40,7 +40,26 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return {
     title,
     description,
-    keywords: ["romantic love quotes","romantic quotes","love quotes","soulmate quotes","deep love quotes","relationship quotes","romantic captions","couple quotes","romantic messages","forever love quotes"],
+    keywords: [
+      "romantic love quotes",
+      "romantic love quotation",
+      "romantic love quotations",
+      "love and romantic quotes",
+      "romantic quotes for love",
+      "love romantic quotes",
+      "love quotes romantic",
+      "romantic quotes love",
+      "love quotes for couples",
+      "romantic love quotes for couples",
+      "couple romantic love quotes",
+      "love quotes for my love",
+      "romantic love sayings",
+      "love romantic lines",
+      "romantic relationship quotes",
+      "romantic relationship love quotes",
+      "sweet sayings for her",
+      "love sayings for husband"
+    ],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
     openGraph: {
@@ -101,7 +120,7 @@ export default async function RomanticLoveQuotesPage({ params }: { params: Promi
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
           title="Romantic Love Quotes"
-          description="Discover heartfelt romantic love quotes, soulmate messages, deep relationship captions, forever love sayings, and emotional wishes for couples deeply in love."
+          description="Discover heartfelt romantic love quotes, love and romantic quotes, romantic love quotations, and beautiful messages for couples deeply in love."
           tag="Romantic Collection"
           quotes={quotes}
           currentPage={currentPage}

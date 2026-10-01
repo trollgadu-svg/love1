@@ -436,10 +436,10 @@ export default function LoveCalculatorPage() {
               </div>
             </div>
             <h1 id="love-calculator-title" className="text-[32px] sm:text-[64px] lg:text-[80px] xl:text-[96px] font-black tracking-[-0.06em] leading-[0.9] mb-2 sm:mb-4">
-              Love<span className="block bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent mt-1 sm:mt-2">Calculator</span>
+              Love<span className="block bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent mt-1 sm:mt-2">Calculator by Name</span>
             </h1>
             <p className="text-white/50 text-[13px] sm:text-[17px] leading-relaxed max-w-3xl mx-auto font-medium px-2">
-              Check your love percentage by entering two names. Discover your compatibility score, love meter reading, and personalized relationship report — all free, no signup, 100% private.
+              Enter two names to check your love percentage, compatibility score, and romantic match. Free love calculator by name with instant results and no signup.
             </p>
           </div>
         </section>

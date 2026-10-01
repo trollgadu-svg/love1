@@ -1,5 +1,4 @@
 ﻿import { dateIdeas } from "@/data/dateIdeas"
-import { getSEOTitle } from '@/lib/seo-utils';
 import { SmartImage } from "@/components/ui/SmartImage";
 import DateIdeasGrid from "@/components/dateIdeas/DateIdeasGrid";
 import Link from "next/link";
@@ -15,10 +14,10 @@ const SeoContent = dynamic(() => import("./SeoContent"), {
   loading: () => null,
 });
 
-const optimizedTitle = getSEOTitle(__filename);
+
 
 export const metadata = {
-  title: optimizedTitle || "150+ Romantic Date Ideas for Couples (2026) | LoveVerse",
+  title:"150+ Romantic Date Ideas for Couples (2026) | LoveVerse",
   description: "Explore 150+ curated date ideas for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
   keywords: ["date ideas", "romantic date ideas", "date night ideas", "luxury date ideas", "valentine date ideas", "anniversary date ideas", "first date ideas", "proposal date ideas", "beach date ideas", "travel date ideas"],
   alternates: { canonical: "https://www.myloveverse.com/date-ideas" },

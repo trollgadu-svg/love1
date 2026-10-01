@@ -4,43 +4,37 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
-    "Relationship Compatibility Test & Couple Compatibility Quiz (Free) | LoveVerse",
+    "Compatibility Test for Couples | Free Relationship Compatibility Test & Partner Quiz | LoveVerse",
 
-  description:"Take our free Relationship Compatibility Test to discover your compatibility score, trust, communication, emotional connection, and long-term relationship potential.",
+  description:
+    "Take our free compatibility test for couples and relationship compatibility test to check your connection, trust, communication, emotional compatibility, and long-term relationship potential.",
 
   keywords: [
+    "compatibility test",
     "relationship compatibility test",
-    "relationship compatibility quiz",
-    "relationship compatibility calculator",
-    "relationship match test",
-    "couple compatibility quiz",
-    "couple compatibility test",
     "compatibility test for couples",
-    "relationship assessment",
-    "relationship health check",
-    "partner compatibility quiz",
+    "couple compatibility test",
     "partner compatibility test",
-    "relationship quiz",
-    "love compatibility test",
-    "love compatibility quiz",
+    "dating compatibility test",
+    "free compatibility test for couples",
+    "couples compatibility test",
+    "compatibility tests",
+    "relationship compatibility quiz",
     "compatibility test online",
-"relationship compatibility checker",
-"couple relationship compatibility",
-"compatibility assessment",
-"relationship compatibility questionnaire",
-    "relationship health assessment",
-    "healthy relationship quiz",
-    "relationship communication test",
-    "relationship trust test",
-    "relationship values test",
-    "emotional connection quiz",
-    "long term compatibility",
-    "marriage compatibility quiz",
-    "dating compatibility quiz",
-    "couple relationship test",
-    "relationship advice",
-    "relationship tools",
-    "free compatibility test",
+    "love compatibility test",
+    "free relationship compatibility test",
+    "compatibility test for couples free",
+    "marriage compatibility test",
+    "partner compatibility quiz",
+    "couple compatibility quiz",
+    "relationship test",
+    "relationship compatibility checker",
+    "compatibility questionnaire for couples",
+    "love compatibility quiz",
+    "compatibility assessment for romantic partners",
+    "free online relationship compatibility test",
+    "relationship assessment",
+    "compatibility test questions for couples"
   ],
 
   authors: [
@@ -76,10 +70,10 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "Free Relationship Compatibility Test | LoveVerse",
+      "Compatibility Test for Couples | Free Relationship Compatibility Test | LoveVerse",
 
     description:
-      "Discover how compatible you and your partner are with our free Relationship Compatibility Test. Get instant insights into trust, communication, emotional connection, and long-term relationship potential.",
+      "Discover your compatibility score with our free compatibility test for couples and relationship compatibility test. Explore trust, communication, emotional connection, and long-term potential.",
 
     url:
       "https://www.myloveverse.com/love-tools/relationship-compatibility-test",
@@ -103,10 +97,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Free Relationship Compatibility Test | Couple Match Quiz | LoveVerse",
+    title: "Compatibility Test for Couples | Free Relationship Compatibility Test | LoveVerse",
 
     description:
-      "Take our free Relationship Compatibility Test and discover your compatibility score with instant personalized relationship insights.",
+      "Take our free compatibility test for couples and relationship compatibility test to get instant insight into your trust, communication, and long-term compatibility.",
 
     images: ["/og/relationship-compatibility-test.jpg"],
   },

@@ -342,10 +342,10 @@ export default function CoupleQuizPage() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebApplication",
-            name: "Couple Quiz Challenge",
+            name: "Free Couple Quiz Game",
             applicationCategory: "EntertainmentApplication",
             operatingSystem: "Web",
-            description: "Take the ultimate Couple Quiz Challenge and discover how well you know your partner. Test communication, romance, memories, future goals, and relationship compatibility.",
+            description: "Play the free couple quiz game and test how well you know your partner. Explore couples test scores, relationship compatibility, and fun answer-by-answer results.",
             url: "https://www.myloveverse.com/love-games/couple-quiz",
           }),
         }}
@@ -424,20 +424,20 @@ export default function CoupleQuizPage() {
               <div className="mb-6 sm:mb-8">
                 <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/[0.04] border border-white/[0.08] backdrop-blur-xl text-fuchsia-300 text-xs sm:text-sm font-black tracking-[0.2em] uppercase">
                   <Sparkles className="w-3 h-3" />
-                  PREMIUM RELATIONSHIP GAME
+                  FREE COUPLE QUIZ GAME
                 </div>
               </div>
 
               {/* TITLE */}
               <div className="mb-6 sm:mb-10">
                 <h1 className="text-[38px] sm:text-[70px] lg:text-[90px] xl:text-[100px] font-black tracking-[-0.08em] leading-[0.9]">
-                  How Well Do You
+                  Free Couple Quiz
                   <span className="block bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent mt-2">
-                    Know Your Partner?
+                    Game for Couples
                   </span>
                 </h1>
                 <p className="text-white/50 text-[15px] sm:text-[18px] leading-relaxed max-w-6xl mx-auto font-medium mt-4 sm:mt-6">
-                  Take the ultimate relationship challenge, compare answers, and discover your couple compatibility score.
+                  Take this free couple quiz game to test how well you know your partner, reveal your couples test score, and compare answers in a fun relationship quiz.
                 </p>
               </div>
 
@@ -484,12 +484,12 @@ export default function CoupleQuizPage() {
                 <div className="relative">
                   <div className="text-center mb-8">
                     <h2 className="text-[28px] sm:text-[40px] leading-tight tracking-[-2px] font-black mb-2">
-                      Start{" "}
+                      Start the{" "}
                       <span className="bg-gradient-to-r from-fuchsia-300 via-pink-300 to-amber-200 bg-clip-text text-transparent">
-                        Challenge
+                        Couple Quiz Game
                       </span>
                     </h2>
-                    <p className="text-white/50 text-sm font-medium">Enter both names to begin the couple quiz</p>
+                    <p className="text-white/50 text-sm font-medium">Enter both names to begin the free couple quiz game</p>
                   </div>
                   <div className="grid sm:grid-cols-2 gap-4 mb-6">
                     <div>

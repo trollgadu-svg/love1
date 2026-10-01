@@ -222,9 +222,9 @@ function getStructuredData() {
         '@type': 'WebPage',
         '@id': pageUrl,
         url: pageUrl,
-        name: 'Best Apology Gifts: 20 Thoughtful Ways to Say Sorry | LoveVerse',
+        name: 'Best Apology Gifts for Her & Girlfriend: Thoughtful Ways to Say Sorry | LoveVerse',
         description:
-          'Find thoughtful apology gifts for a girlfriend, boyfriend, wife or husband. Explore meaningful ways to say sorry after a fight, disagreement or hurt, with practical advice on repair and accountability.',
+          'Find thoughtful apology gifts for her, including a girlfriend, wife, boyfriend, or husband. Explore meaningful ways to say sorry after a fight, with advice on repair and accountability.',
         inLanguage: 'en-US',
         isPartOf: {
           '@type': 'WebSite',
@@ -247,9 +247,9 @@ function getStructuredData() {
       {
         '@type': 'Article',
         '@id': `${pageUrl}#article`,
-        headline: 'Apology Gifts That Help You Say Sorry',
+        headline: 'Best Apology Gifts for Her and Girlfriend',
         description:
-          'A practical editorial guide to apology gifts for girlfriend, boyfriend, wife, and husband. Learn how to choose a thoughtful gift that supports accountability, repair, and trust rebuilding.',
+          'A practical guide to apology gifts for her, a girlfriend, boyfriend, wife, or husband. Learn how to choose a thoughtful gift that supports accountability and repair.',
         image:
           'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg',
         author: {
@@ -307,17 +307,25 @@ function getStructuredData() {
 }
 
 export const metadata: Metadata = {
-  title: 'Best Apology Gifts: 20 Thoughtful Ways to Say Sorry | LoveVerse',
+  title: 'Best Apology Gifts for Her & Girlfriend | Thoughtful Sorry Gifts | LoveVerse',
   description:
-    'Find thoughtful apology gifts for a girlfriend, boyfriend, wife or husband. Explore meaningful ways to say sorry after a fight, disagreement or hurt, from handwritten gestures to reconciliation experiences.',
+    'Find the best apology gifts for her, a girlfriend, boyfriend, wife, or husband. Explore thoughtful sorry gifts for after a fight, including personal gestures that support an honest apology and repair.',
   keywords: [
     'apology gifts',
+    'best apology gifts',
+    'best apology gift for girlfriend',
+    'best apology gifts for her',
+    'apology gifts for her',
+    'gifts to apologize to your girlfriend',
+    'best gift to apologize to girlfriend',
+    'apology gifts for girlfriend',
+    'apology gift for girlfriend',
     'sorry gifts',
+    'sorry gift for boyfriend long distance',
     'gift ideas to say sorry',
     'apology gift ideas',
     'meaningful apology gifts',
     'thoughtful apology gifts',
-    'apology gifts for girlfriend',
     'apology gifts for boyfriend',
     'apology gifts for wife',
     'apology gifts for husband',
@@ -332,9 +340,9 @@ export const metadata: Metadata = {
     'long distance apology gifts',
   ],
   openGraph: {
-    title: 'Apology Gifts That Help You Say Sorry | LoveVerse',
+    title: 'Best Apology Gifts for Her & Girlfriend | LoveVerse',
     description:
-      'Find thoughtful apology gifts for a girlfriend, boyfriend, wife or husband. Explore meaningful ways to say sorry after a fight, disagreement or hurt, from handwritten gestures to reconciliation experiences.',
+      'Find thoughtful apology gifts for her, a girlfriend, boyfriend, wife, or husband, with meaningful sorry gift ideas for after a fight.',
     url: 'https://www.myloveverse.com/gifts/apology-gifts',
     siteName: 'LoveVerse',
     images: [
@@ -350,9 +358,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best Apology Gifts: 20 Thoughtful Ways to Say Sorry | LoveVerse',
+    title: 'Best Apology Gifts for Her & Girlfriend | LoveVerse',
     description:
-      'Explore meaningful apology gifts for a girlfriend, boyfriend, wife or husband, plus practical advice on how to repair the relationship after a fight or disagreement.',
+      'Explore thoughtful apology gifts for her, a girlfriend, boyfriend, wife, or husband, plus practical advice for making a sincere apology.',
     images: ['https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998538/maddi-bazzocco-lk7s8i5NdqE-unsplash_b8w2ee.jpg'],
   },
   alternates: { canonical: 'https://www.myloveverse.com/gifts/apology-gifts' },
@@ -379,10 +387,10 @@ export default function ApologyGiftsPage() {
           <div className="max-w-3xl">
             <p className="mb-5 text-[11px] font-medium uppercase tracking-[0.42em] text-[#e8c987] sm:text-xs">LoveVerse / The Gifting Edit</p>
             <h1 className="font-serif text-4xl font-medium leading-[1.04] tracking-[-0.03em] text-[#fffaf4] sm:text-6xl lg:text-7xl">
-            Apology Gifts That Help You Say Sorry
+            Best Apology Gifts for Her and Girlfriend
             </h1>
             <p className="mt-7 max-w-2xl text-base leading-8 text-[#f5e9db] sm:text-lg">
-            When a simple “I’m sorry” is not enough, a thoughtful gift can help make the apology feel sincere, personal, and rooted in repair.
+            Looking for the best apology gift for your girlfriend or a thoughtful sorry gift for her? Find personal ideas for her, him, and long-distance relationships, paired with advice for making your apology sincere.
             </p>
           </div>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:gap-4">

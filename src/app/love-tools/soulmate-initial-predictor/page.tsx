@@ -409,7 +409,7 @@ export default function SoulmateInitialPredictorPage() {
                 </h1>
 
                 <p className="text-sm sm:text-lg md:text-xl text-white/60 leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium mb-2 sm:mb-3">
-                  Discover the predicted first initial of your future soulmate and unlock a personalized romantic destiny reading.
+                  Find the first letter of your soulmate, explore soulmate initials compatibility, and reveal your romantic destiny with a playful free prediction.
                 </p>
                 <p className="text-xs sm:text-sm text-white/40 leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium mb-6 sm:mb-8">
                   Enter your details and begin a beautifully crafted journey into love, compatibility and future relationship possibilities.

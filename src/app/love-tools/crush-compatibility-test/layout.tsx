@@ -4,30 +4,30 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
-    "Free Crush Compatibility Test | Love Match Quiz & Compatibility Score | LoveVerse",
+    "Free Crush Compatibility Test | Crush Compatibility Quiz & Relationship Match | LoveVerse",
 
   description:
-    "Take our free Crush Compatibility Test and discover your compatibility score in just 3–5 minutes. Get instant insights into chemistry, communication, emotional connection, and relationship compatibility.",
+    "Take the free crush compatibility test to measure crush compatibility, compatibility test for crush, and relationship chemistry. Explore whether your crush is a match in minutes.",
 
   keywords: [
     "crush compatibility test",
+    "compatibility test for crush",
+    "crush compatibility",
     "crush compatibility quiz",
-    "crush quiz",
-    "love compatibility quiz",
-    "love compatibility test",
-    "love match quiz",
     "crush match test",
+    "are you and your crush compatible",
     "are we compatible quiz",
     "compatibility with crush",
     "crush love test",
-    "does my crush like me",
+    "love compatibility test",
     "relationship compatibility quiz",
-    "relationship compatibility test",
     "romantic compatibility",
+    "crush tester",
+    "crush match",
+    "love match quiz",
     "compatibility score",
     "crush calculator",
-    "relationship quiz",
-    "online compatibility test",
+    "does my crush like me",
     "relationship assessment",
     "free compatibility test",
   ],
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
       "Free Crush Compatibility Test | LoveVerse",
 
     description:
-      "Take our free Crush Compatibility Test to explore your chemistry, communication, and relationship compatibility with instant personalized insights.",
+      "Measure crush compatibility, compatibility test for crush, and relationship chemistry with a free compatibility quiz built for your questions and feelings.",
 
     url:
       "https://www.myloveverse.com/love-tools/crush-compatibility-test",
@@ -92,10 +92,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Free Crush Compatibility Test | Love Match Quiz & Compatibility Score | LoveVerse",
+    title: "Free Crush Compatibility Test | Crush Compatibility Quiz & Relationship Match | LoveVerse",
 
     description:
-      "Discover your compatibility with your crush through our free quiz. Get instant relationship insights and personalized results.",
+      "Try the free crush compatibility test to check your crush compatibility and compatibility score with your crush in minutes.",
 
     images: ["/og/crush-compatibility-test.jpg"],
   },

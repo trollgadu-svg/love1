@@ -256,7 +256,7 @@ export function BoyfriendProposalSpeechesPage() {
             75 Proposal Speeches for Boyfriend
           </h1>
           <p className="font-['Playfair_Display'] mt-3 text-[18px] sm:text-[22px] text-[#B76E79] italic">
-            Heartfelt Words To Ask The Man You Love To Build A Forever Together
+            Proposal speech for him: heartfelt words to ask your boyfriend to marry you
           </p>
           <p className="mt-4 text-[14px] leading-[1.7] text-[#4a4a4a]/70">
             Romantic &bull; Sweet &bull; Emotional &bull; Simple &bull; Long Distance &bull; Birthday &bull; Anniversary &bull; Forever

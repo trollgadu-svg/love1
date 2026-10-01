@@ -8,9 +8,19 @@ import { quotesForHusband } from "../quotesForHusband";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Romantic Quotes For Husband | LoveVerse","2":"Heartfelt Love Quotes For Husband | LoveVerse","3":"Wife to Husband Appreciation Quotes | LoveVerse","4":"Deep Emotional Husband Quotes | LoveVerse"};
+const pageTitles: Record<number, string> = {
+  1: "Love Quotes for Husband | Romantic Husband Quotes, Captions & Messages | LoveVerse",
+  2: "Love Quotes for Husband: Sweet Words for Him & Deep Appreciation | LoveVerse",
+  3: "Husband Captions, Romantic Husband Quotes & Love Messages | LoveVerse",
+  4: "Best Husband Quotes & Love Captions for Your Man | LoveVerse"
+};
 
-const pageDescriptions: Record<number, string> = {"1":"Discover heartfelt quotes for husband, love messages for your husband, romantic wife to husband sayings, appreciation quotes, and beautiful words to celebrate your marriage.","2":"Heartfelt love quotes for husband that express deep gratitude, admiration, and the beautiful bond you share with the man who holds your heart.","3":"Wife to husband appreciation quotes that honor his love, his strength, and the beautiful life you have built together as partners and soulmates.","4":"Deep emotional husband quotes celebrating the strength of your marriage, the beauty of growing together, and the forever love you share."};
+const pageDescriptions: Record<number, string> = {
+  1: "Discover heartfelt love quotes for husband, romantic husband quotes, love captions for husband, and sweet words to make him feel loved and appreciated.",
+  2: "Find beautiful love quotes for husband, heartfelt husband quotes, and deep love messages for the man who means the most to you.",
+  3: "Browse husband captions, love quotes for husbands, and romantic husband quotes that celebrate your love, gratitude, and special bond.",
+  4: "Explore emotional husband quotes, romantic husband messages, and love captions for husband that express gratitude, affection, and devotion."
+};
 
 const seoSections = [{"heading":"Romantic Quotes For Husband","text":"Find romantic quotes for husband that celebrate the man you love and the life you share together. These heartfelt messages express deep affection, gratitude, and the beautiful bond that makes your marriage special."},{"heading":"Appreciation Quotes For Husband","text":"Appreciation quotes for husband honor his love, his dedication, and the countless ways he makes your life better. Expressing gratitude strengthens your connection and reminds him how valued he truly is."},{"heading":"Anniversary Messages For Husband","text":"Anniversary messages for husband celebrate your journey together, the memories you've created, and the love that grows deeper with every passing year. These words honor your commitment and your beautiful future."},{"heading":"Deep Love Messages For Husband","text":"Deep love messages for husband reach beyond surface-level romance to touch the soul. They speak to the trust you've built, the challenges you've overcome, and the unbreakable bond you share as life partners."},{"heading":"Thank You Husband Quotes","text":"Thank you husband quotes express gratitude for his unwavering support, his strength during hard times, and the joy he brings to your everyday life. A simple thank you can mean the world to him."},{"heading":"Forever Together Quotes","text":"Forever together quotes celebrate your commitment to a lifetime of love. These expressions of lasting devotion honor your marriage vows and the beautiful future you continue to build hand in hand."}];
 
@@ -35,7 +45,28 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return {
     title,
     description,
-    keywords: ["quotes for husband","love quotes for husband","husband quotes","romantic quotes for husband","wife to husband quotes","appreciation quotes husband","heartfelt husband quotes","emotional husband messages","anniversary quotes for husband","love messages for husband","soulmate husband quotes","marriage quotes for husband"],
+    keywords: [
+      "quotes for husband",
+      "love quotes for husband",
+      "love quotes for husbands",
+      "husband quotes",
+      "husband caption",
+      "love captions for husband",
+      "captions for husband",
+      "romantic quotes for husband",
+      "romantic husband quotes",
+      "best husband quotes",
+      "love messages for husband",
+      "husband love quotes",
+      "quotes for my husband",
+      "love quote for my husband",
+      "wife to husband quotes",
+      "appreciation quotes husband",
+      "sweet quotes for my husband",
+      "beautiful quotes for husband",
+      "romantic caption for husband",
+      "love quotes about your husband"
+    ],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Quotes For Husband by LoveVerse" }], locale: "en_US", type: "article" },
@@ -87,7 +118,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
           title="Quotes For Husband"
-          description="Discover heartfelt quotes for husband, love messages for your husband, romantic wife to husband sayings, appreciation quotes, and beautiful words to celebrate your marriage."
+          description="Discover heartfelt love quotes for husband, romantic husband quotes, love captions for husband, and sweet messages that celebrate your love and appreciation."
           tag="Husband Collection"
           quotes={quotes}
           currentPage={currentPage}

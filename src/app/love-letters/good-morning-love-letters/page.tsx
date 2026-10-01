@@ -6,32 +6,33 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:"20+ Best Good Morning Love Letters – Sweet Ideas | LoveVerse",
+  title:"Good Morning Love Letters For Him & Her | Sweet Morning Love Messages | LoveVerse",
 
   description:
-    "Discover 20 good morning love letters, sweet morning messages, romantic good morning wishes, and heartfelt letter templates for your girlfriend, boyfriend, wife, or husband to brighten every morning.",
+    "Read beautiful good morning love letters for him and her, plus sweet good morning love messages, romantic morning notes, and heartfelt good morning love letters for your partner.",
 
   keywords: [
     "good morning love letters",
     "good morning love letter",
+    "good morning love letters for him",
+    "good morning love letters for her",
+    "good morning love letter for him",
+    "good morning love letter for her",
+    "good morning love letter for boyfriend",
+    "good morning love letter for girlfriend",
     "good morning love messages",
-    "romantic good morning message",
-    "good morning letter for girlfriend",
-    "good morning letter for boyfriend",
-    "good morning letter for wife",
-    "good morning letter for husband",
+    "good morning message for her",
+    "good morning message for him",
+    "good morning text for her",
+    "good morning text for him",
     "sweet morning messages",
-    "heart touching good morning message",
+    "romantic good morning message",
+    "good morning letter to my love",
     "good morning wishes for my love",
-    "romantic morning messages",
-    "good morning text for partner",
     "morning love message",
-    "good morning letter examples",
-    "good morning letter template",
-    "love message to start the day",
-    "beautiful good morning message",
+    "good morning love note",
     "good morning paragraph for my love",
-    "morning love wishes",
+    "beautiful good morning message",
   ],
 
   authors: [
@@ -67,10 +68,10 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "20+ Good Morning Love Letters – Sweet Morning Messages (2026) | LoveVerse",
+      "Good Morning Love Letters For Him & Her | Sweet Morning Love Messages | LoveVerse",
 
     description:
-      "Read romantic good morning love letters, sweet morning messages, and heartfelt letter templates to make your partner smile every morning.",
+      "Send a heartfelt good morning love letter for him or her with sweet romantic words, morning love messages, and personalized notes to brighten their day.",
 
     url:
       "https://www.myloveverse.com/love-letters/good-morning-love-letters",
@@ -94,10 +95,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "20+ Best Good Morning Love Letters – Sweet Ideas (2026) | LoveVerse",
+    title: "Good Morning Love Letters For Him & Her | Sweet Morning Love Messages | LoveVerse",
 
     description:
-      "Discover romantic good morning love letters, sweet morning messages, and heartfelt templates to brighten your loved one's day.",
+      "Explore good morning love letters for him and her with romantic morning messages, sweet notes, and heartfelt text ideas for your partner.",
 
     images: ["/og/good-morning-love-letters.jpg"],
   },

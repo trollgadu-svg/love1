@@ -4,10 +4,10 @@ import ProposalIdeasPage from "@/components/proposal/ProposalIdeasPage";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: "150+ Romantic Proposal Ideas (2026) | LoveVerse",
+  title: "Best Proposal Ideas for Her & Him in 2026 | Romantic Ways to Propose",
 
   description:
-    "Discover 150+ romantic proposal ideas for every couple. Explore beach proposals, rooftop proposals, luxury engagement ideas, surprise proposals, proposal speeches, proposal planning tips, ring ideas, indoor and outdoor proposal setups, and unforgettable ways to propose in 2026.",
+    "Discover romantic proposal ideas for her and him, including beach proposals, rooftop surprises, luxury engagement ideas, proposal speeches, and unforgettable ways to propose in 2026.",
 
   keywords: [
     "proposal ideas",

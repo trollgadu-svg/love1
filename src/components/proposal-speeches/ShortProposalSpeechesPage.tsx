@@ -231,10 +231,10 @@ export function ShortProposalSpeechesPage() {
             The Short Speech Collection
           </p>
           <h1 id="page-heading" className="font-['Playfair_Display'] mt-4 text-[36px] sm:text-[48px] lg:text-[56px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-            100 Short Proposal Speeches
+            Short Proposal Speech Ideas
           </h1>
           <p className="font-['Playfair_Display'] mt-3 text-[18px] sm:text-[22px] text-[#B76E79] italic">
-            Simple, Memorable & Heartfelt Words For The Perfect Proposal
+            Simple, Memorable & Heartfelt Words To Say When Proposing
           </p>
           <p className="mt-4 text-[14px] leading-[1.7] text-[#4a4a4a]/70">
             30 Seconds &bull; 1 Minute &bull; 2 Minutes &bull; Simple &bull; Cute &bull; Romantic &bull; Emotional

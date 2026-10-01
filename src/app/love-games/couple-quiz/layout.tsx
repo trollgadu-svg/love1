@@ -2,18 +2,22 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Couple Quiz Challenge - How Well Do You Know Your Partner? | LoveVerse",
+    "Free Couple Quiz Game | Test How Well You Know Your Partner | LoveVerse",
   description:
-    "Take the ultimate Couple Quiz Challenge and discover how well you know your partner. Test communication, romance, memories, future goals, and relationship compatibility with LoveVerse.",
+    "Play the free couple quiz game and test how well you know your partner. Discover your couples test score, relationship compatibility, and fun results in minutes.",
   keywords: [
+    "couple quiz game",
     "couple quiz",
     "couples quiz",
-    "relationship quiz",
-    "how well do you know your partner",
+    "couples test",
+    "couple test",
+    "dating quiz for couples",
+    "relationship quiz for couples",
+    "how well do you know your partner game",
     "couple challenge",
     "couples game",
-    "couples questions",
-    "relationship challenge",
+    "how well do you know your partner",
+    "relationship quiz",
     "fun questions for couples",
     "couples compatibility quiz",
     "relationship games",
@@ -29,9 +33,9 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Couple Quiz Challenge - How Well Do You Know Your Partner?",
+    title: "Free Couple Quiz Game | How Well Do You Know Your Partner?",
     description:
-      "Take the ultimate relationship challenge, compare answers, and discover your couple compatibility score.",
+      "Take the free couple quiz game, compare answers, and discover your couples test score and relationship compatibility.",
     url: "https://www.myloveverse.com/love-games/couple-quiz",
     siteName: "LoveVerse",
     type: "website",
@@ -46,9 +50,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Couple Quiz Challenge - How Well Do You Know Your Partner? | LoveVerse",
+    title: "Free Couple Quiz Game | Test How Well You Know Your Partner | LoveVerse",
     description:
-      "Take the ultimate relationship challenge and discover your couple compatibility score.",
+      "Play the free couple quiz game and discover how well you know your partner in a fun couples test.",
     images: ["/og/couple-quiz.jpg"],
   },
 };

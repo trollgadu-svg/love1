@@ -8,9 +8,30 @@ import { proposalQuotes } from "../proposalQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Love Proposal Quotes for Couples | LoveVerse","2":"Romantic Marriage Proposal Messages | LoveVerse","3":"Emotional Confession Quotes for Him and Her | LoveVerse","4":"Beautiful Engagement Captions for Couples | LoveVerse"};
+const pageOneDescription =
+  "Find heart touching and short love proposal quotes, romantic marriage proposal lines, and proposal anniversary quotes to express your commitment.";
 
-const pageDescriptions: Record<number, string> = {"1":"Discover beautiful love proposal quotes, romantic marriage proposal messages, emotional confessional sayings, engagement captions, and heartfelt words for the perfect proposal.","2":"Romantic marriage proposal messages that capture the life-changing moment of asking the person you love to be yours forever, filled with hope, joy, and beautiful promises.","3":"Emotional confession quotes for him and her that help you express your deepest feelings and ask the most important question with sincerity, passion, and unforgettable romance.","4":"Beautiful engagement captions for couples celebrating the joyous moment when love reaches a new milestone and two hearts commit to a lifetime of togetherness."};
+const proposalKeywords = [
+  "love proposal quotes",
+  "heart touching love proposal quotes",
+  "short love proposal quotes",
+  "proposal anniversary quotes",
+  "emotional love proposal",
+  "love proposal lines",
+  "marriage proposal quotes",
+  "engagement proposal quotes",
+  "romantic marriage proposal sayings",
+  "proposal messages",
+  "engagement quotes",
+  "proposal captions",
+  "will you marry me quotes",
+  "proposal love messages",
+  "romantic proposal sayings",
+];
+
+const pageTitles: Record<number, string> = {"1":"Love Proposal Quotes: Heart Touching, Short & Romantic | LoveVerse","2":"Romantic Marriage Proposal Messages | LoveVerse","3":"Emotional Confession Quotes for Him and Her | LoveVerse","4":"Beautiful Engagement Captions for Couples | LoveVerse"};
+
+const pageDescriptions: Record<number, string> = {"1":pageOneDescription,"2":"Romantic marriage proposal messages that capture the life-changing moment of asking the person you love to be yours forever, filled with hope, joy, and beautiful promises.","3":"Emotional confession quotes for him and her that help you express your deepest feelings and ask the most important question with sincerity, passion, and unforgettable romance.","4":"Beautiful engagement captions for couples celebrating the joyous moment when love reaches a new milestone and two hearts commit to a lifetime of togetherness."};
 
 const seoSections = [{"heading":"Romantic Proposal Quotes","text":"Romantic proposal quotes capture the life-changing moment when you decide to ask the person you love to be yours forever. These beautiful words express the hope, joy, and commitment of taking the next step together."},{"heading":"Engagement Captions For Social Media","text":"Engagement captions for social media help you share your wonderful news with the world. These celebratory words capture your joy, your love story, and the exciting journey that lies ahead."},{"heading":"Emotional Confession Words","text":"Emotional confession words help you express the depth of your feelings when you're ready to take the next step. They speak to the certainty in your heart and the beautiful future you envision together."},{"heading":"Will You Marry Me Quotes","text":"Will you marry me quotes are timeless expressions of love and commitment. They capture the courage it takes to ask, the hope of a positive answer, and the beautiful life you dream of building together."},{"heading":"How To Pop The Question With Words","text":"Popping the question with the right words can make your proposal unforgettable. Combining heartfelt quotes with your own emotions creates a moment that captures the essence of your unique love story."},{"heading":"Planning The Perfect Proposal Speech","text":"The perfect proposal speech blends personal memories with sincere emotions. These quotes can inspire your own words and help you express the depth of your love on the most important day of your relationship."}];
 
@@ -35,7 +56,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return {
     title,
     description,
-    keywords: ["love proposal quotes","proposal messages","engagement quotes","marriage proposal sayings","romantic confession quotes","proposal captions","engagement captions","proposal romantic words","will you marry me quotes","proposal love messages","engagement love quotes","romantic proposal sayings"],
+    keywords: proposalKeywords,
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Love Proposal Quotes by LoveVerse" }], locale: "en_US", type: "article" },
@@ -67,7 +88,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           name: "500+ Love Proposal Quotes",
-          description: "Discover beautiful love proposal quotes, romantic marriage proposal messages, emotional confessional sayings, engagement captions, and heartfelt words for the perfect proposal.",
+          description: pageOneDescription,
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
@@ -87,7 +108,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
           title="Love Proposal Quotes"
-          description="Discover beautiful love proposal quotes, romantic marriage proposal messages, emotional confessional sayings, engagement captions, and heartfelt words for the perfect proposal."
+          description={pageOneDescription}
           tag="Proposal Romantic Collection"
           quotes={quotes}
           currentPage={currentPage}
@@ -97,7 +118,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
           heroImage="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781442821/resized_travis-grossen--CaJIE1MiA4-unsplash_ttfkgk.webp"
           seoSections={seoSections}
           faqItems={faqItems}
-          pageKeywords={["love proposal quotes","proposal messages","engagement quotes","marriage proposal sayings","romantic confession quotes","proposal captions","engagement captions","proposal romantic words","will you marry me quotes","proposal love messages","engagement love quotes","romantic proposal sayings"]}
+          pageKeywords={proposalKeywords}
         />
 
         {/* RELATED COLLECTIONS */}

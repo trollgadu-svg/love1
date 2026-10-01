@@ -7,6 +7,9 @@ import {
 
 const SITE_URL = "https://www.myloveverse.com";
 const PAGE_URL = `${SITE_URL}/proposal-speeches/proposal-speech-for-boyfriend`;
+const PAGE_TITLE = "Proposal Speech for Him: 75 Examples for Your Boyfriend | LoveVerse";
+const PAGE_DESCRIPTION =
+  "Find a proposal speech for him with 75 examples to help you ask your boyfriend to marry you. Choose romantic, short, emotional, and long-distance speeches.";
 
 const faqItems = [
   {
@@ -73,12 +76,17 @@ const faqItems = [
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "75 Proposal Speeches for Boyfriend (2026) | Romantic, Sweet & Heartfelt Words | LoveVerse",
-  description:
-    "Discover 75 proposal speeches for your boyfriend. Explore romantic, emotional, sweet and heartfelt words to express your love and confidently ask the biggest question of your relationship.",
+  title: PAGE_TITLE,
+  description: PAGE_DESCRIPTION,
   keywords: [
+    "proposal speech for him",
     "proposal speech for boyfriend",
     "proposal speech for my boyfriend",
+    "speech for boyfriend",
+    "engagement speech for him",
+    "marriage proposal message for him",
+    "romantic proposal for him",
+    "what to say to propose a boy",
     "romantic proposal speech for boyfriend",
     "proposal words for boyfriend",
     "proposal speech examples",
@@ -107,9 +115,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "75 Proposal Speeches for Boyfriend (2026) | Romantic, Sweet & Heartfelt Words | LoveVerse",
-    description:
-      "Discover 75 proposal speeches for your boyfriend. Explore romantic, emotional, sweet and heartfelt words to express your love.",
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     url: PAGE_URL,
     siteName: "LoveVerse",
     locale: "en_US",
@@ -125,9 +132,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "75 Proposal Speeches for Boyfriend (2026) | Romantic, Sweet & Heartfelt Words | LoveVerse",
-    description:
-      "Discover 75 proposal speeches for your boyfriend. Explore romantic, emotional, sweet and heartfelt words.",
+    title: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     images: [`${SITE_URL}/og/proposal-speech-for-boyfriend.jpg`],
   },
   other: {
@@ -138,9 +144,8 @@ export const metadata: Metadata = {
 function buildSchema() {
   const articleSchema = {
     "@type": "Article",
-    headline: "75 Proposal Speeches for Boyfriend | Romantic, Sweet & Heartfelt Words",
-    description:
-      "Discover 75 proposal speeches for your boyfriend. Explore romantic, emotional, sweet and heartfelt words to express your love and confidently ask the biggest question of your relationship.",
+    headline: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     author: {
       "@type": "Organization",
       name: "LoveVerse Editorial Team",
@@ -166,9 +171,8 @@ function buildSchema() {
     "@type": "WebPage",
     "@id": PAGE_URL,
     url: PAGE_URL,
-    name: "75 Proposal Speeches for Boyfriend (2026) | Romantic, Sweet & Heartfelt Words | LoveVerse",
-    description:
-      "Discover 75 proposal speeches for your boyfriend. Explore romantic, emotional, sweet and heartfelt words.",
+    name: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
     isPartOf: {
       "@type": "WebSite",
       name: "LoveVerse",
@@ -180,7 +184,7 @@ function buildSchema() {
     },
     mainEntity: {
       "@type": "Article",
-      headline: "75 Proposal Speeches for Boyfriend | Romantic, Sweet & Heartfelt Words",
+      headline: PAGE_TITLE,
     },
     speakable: {
       "@type": "SpeakableSpecification",

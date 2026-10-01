@@ -8,9 +8,19 @@ import { sadQuotes } from "../sadQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Sad Love Quotes for Healing Hearts | LoveVerse","2":"Heartbreak Quotes That Make You Cry | LoveVerse","3":"Deep Emotional Sad Love Messages | LoveVerse","4":"Moving On Quotes After Heartbreak | LoveVerse"};
+const pageTitles: Record<number, string> = {
+  "1": "Sad Love Quotes | Heart Touching Quotes About Love & Heartbreak | LoveVerse",
+  "2": "Heartbreak Quotes That Make You Cry | Sad Love Quotes | LoveVerse",
+  "3": "Deep Sad Love Quotes & Emotional Messages | LoveVerse",
+  "4": "Moving On Quotes After Heartbreak | Sad Love Quotes | LoveVerse",
+};
 
-const pageDescriptions: Record<number, string> = {"1":"Discover sad love quotes, heartbreak quotes, emotional missing someone messages, broken heart sayings, and healing words for moving on from love and loss.","2":"Heartbreak quotes that express the pain of lost love, the ache of separation, and the raw emotions of a broken heart searching for healing and hope.","3":"Deep emotional sad love messages that capture the complexity of heartache, the beauty of memories, and the strength found in letting go and moving forward.","4":"Moving on quotes after heartbreak that offer comfort, perspective, and the gentle reminder that healing takes time and every ending leads to a new beginning."};
+const pageDescriptions: Record<number, string> = {
+  "1": "Explore the best sad love quotes, heart touching sad love quotes, and emotional heartbreak quotes for love, pain, healing, and moving on.",
+  "2": "Read heartbreak quotes that express the pain of lost love, the ache of separation, and the raw emotions of a broken heart searching for healing and hope.",
+  "3": "Discover deep sad love quotes and emotional messages that capture the complexity of heartache, grief, and the courage to keep going.",
+  "4": "Find moving on quotes after heartbreak that offer comfort, perspective, and the gentle reminder that healing takes time and every ending leads to a new beginning.",
+};
 
 const seoSections = [{"heading":"Heartbreak Quotes","text":"Heartbreak quotes give voice to the pain of lost love and the ache of a heart learning to heal. These emotional words validate your feelings and remind you that heartbreak, though painful, is a natural part of love's journey."},{"heading":"Missing Someone Quotes","text":"Missing someone quotes capture the deep longing for a person who was once your everything. Whether it's a recent separation or an old wound, these words honor the love that still lives in your heart."},{"heading":"Emotional Sad Love Messages","text":"Emotional sad love messages express the rawness of heartache with honesty and depth. These heartfelt words help you process grief, find solace, and feel understood during your most vulnerable moments."},{"heading":"Healing Quotes","text":"Healing quotes offer comfort and perspective when your heart is mending. They remind you that pain is temporary, growth comes from struggle, and every broken heart eventually learns to love again."},{"heading":"Broken Heart Quotes","text":"Broken heart quotes articulate the indescribable feeling of love turned to loss. They speak to the emptiness, the memories that linger, and the quiet strength it takes to wake up and try again each day."},{"heading":"Moving On Quotes","text":"Moving on quotes encourage you to release what no longer serves you and embrace the possibility of new love. These powerful words inspire hope, resilience, and the courage to close one chapter and begin another."}];
 
@@ -35,7 +45,20 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return {
     title,
     description,
-    keywords: ["sad love quotes","heartbreak quotes","missing someone quotes","broken heart quotes","emotional sad messages","moving on quotes","healing quotes after breakup","crying love quotes","sad relationship quotes","painful love sayings","emotional heartbreak captions","letting go quotes"],
+    keywords: [
+      "sad love quotes",
+      "heart touching sad love quotes",
+      "sad quotes about love",
+      "sad quotes on love",
+      "heartbreak quotes",
+      "missing someone quotes",
+      "broken heart quotes",
+      "painful love quotes",
+      "sad love status",
+      "sad captions about love",
+      "deep sad love quotes",
+      "moving on quotes",
+    ],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Sad Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
@@ -87,7 +110,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
           title="Sad Love Quotes"
-          description="Discover sad love quotes, heartbreak quotes, emotional missing someone messages, broken heart sayings, and healing words for moving on from love and loss."
+          description="Discover the best sad love quotes, heart touching sad love quotes, and emotional heartbreak quotes for love, pain, healing, and moving on."
           tag="Emotional Collection"
           quotes={quotes}
           currentPage={currentPage}

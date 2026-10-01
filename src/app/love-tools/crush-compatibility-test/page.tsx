@@ -998,15 +998,15 @@ export default function CrushCompatibilityTestPage() {
 
                 {/* H1 */}
                 <h1 className="text-[32px] xs:text-[36px] sm:text-[60px] lg:text-[72px] xl:text-[80px] font-black tracking-[-0.05em] sm:tracking-[-0.08em] leading-[0.9] mb-4 sm:mb-6">
-                  Discover How
+                  Free Crush
                   <span className="block bg-gradient-to-r from-amber-200 via-rose-300 to-fuchsia-300 bg-clip-text text-transparent mt-1 sm:mt-2">
-                    Compatible You Are 💘
+                    Compatibility Test 💘
                   </span>
                 </h1>
 
                 {/* DESCRIPTION */}
                 <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-xl font-medium mb-6 sm:mb-8">
-                  Take this fun 15-question crush compatibility quiz to reveal your romantic chemistry, communication style, emotional connection, and relationship potential with your crush — all in under 5 minutes.
+                  Check your crush compatibility, compatibility test for crush, and romantic chemistry in minutes with this free crush compatibility quiz built around communication, emotional connection, and relationship match.
                 </p>
 
                 {/* TRUST INDICATORS */}

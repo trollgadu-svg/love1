@@ -8,9 +8,19 @@ import { longDistanceLoveQuotes } from "../longDistanceLoveQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Long Distance Love Quotes for Couples | LoveVerse","2":"Missing You Quotes for Distance Relationships | LoveVerse","3":"Heartfelt Distance Love Messages | LoveVerse","4":"Forever Love Across Distance Quotes | LoveVerse"};
+const pageTitles: Record<number, string> = {
+  1: "Long Distance Love Quotes | Romantic Distance Love Captions & Messages | LoveVerse",
+  2: "Long Distance Love Quotes for Him & Her | Missing You Love Messages | LoveVerse",
+  3: "Love Quotes Long Distance | Emotional Couple Quotes & Distance Captions | LoveVerse",
+  4: "Best Long Distance Love Quotes & Distance Relationship Messages | LoveVerse"
+};
 
-const pageDescriptions: Record<number, string> = {"1":"Discover emotional long distance love quotes, missing you messages, distance relationship captions, forever love sayings, and romantic words for couples separated by miles.","2":"Missing you quotes for distance relationships that express the ache of separation and the beautiful promise of reunion that keeps love strong across the miles.","3":"Heartfelt distance love messages that capture the unique bond of couples separated by geography but connected by an unbreakable love that transcends time and space.","4":"Forever love across distance quotes celebrating couples who prove that true love doesn't count miles, it measures moments and cherishes every second together."};
+const pageDescriptions: Record<number, string> = {
+  1: "Discover heartfelt long distance love quotes, distance love captions, and emotional love messages for couples separated by miles but connected by love.",
+  2: "Read romantic long distance love quotes and missing you messages that express hope, devotion, and the strength of love that survives distance.",
+  3: "Find beautiful love quotes long distance, emotional couple quotes, and long distance relationship messages for every moment of missing each other.",
+  4: "Explore long distance love quotes, love captions for couples, and deep messages that keep your bond strong even when miles are apart."
+};
 
 const seoSections = [{"heading":"Missing You Quotes","text":"Missing you quotes express the deep longing for someone who is far away but never far from your heart. These emotional words capture the bittersweet ache of loving someone across the miles."},{"heading":"Long Distance Relationship Quotes","text":"Long distance relationship quotes honor the unique strength required to love someone from afar. They celebrate the patience, trust, and unwavering commitment that make distance relationships truly special."},{"heading":"Love Across Distance","text":"Love across distance proves that true connection transcends physical separation. These beautiful words remind couples that the heart doesn't recognize miles and that real love grows stronger through every challenge."},{"heading":"Emotional Reunion Quotes","text":"Emotional reunion quotes celebrate that magical moment when distance disappears and two hearts come together again. They capture the joy, relief, and overwhelming love of finally being in each other's arms."},{"heading":"Forever Love Messages","text":"Forever love messages for distance couples declare that no amount of miles can diminish true love. They speak to the promise of a future together and the unshakeable bond that keeps hearts connected."},{"heading":"Distance Makes Love Stronger Quotes","text":"Distance makes love stronger quotes reassure couples that separation is temporary but your bond is permanent. These powerful words transform longing into hope and doubt into unwavering faith in your love."}];
 
@@ -35,7 +45,28 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return {
     title,
     description,
-    keywords: ["long distance love quotes","long distance relationship quotes","missing you quotes","distance relationship captions","forever love quotes","love across distance","longing love messages","distance romance quotes","soulmate distance quotes","missing him quotes","emotional distance messages","love knows no distance"],
+    keywords: [
+      "long distance love quotes",
+      "love quotes long distance",
+      "long distance love captions",
+      "love quotes for long distance couples",
+      "long distance relationship quotes",
+      "distance couple quotes",
+      "quotes for long distance couples",
+      "long distance couple quotes",
+      "missing you quotes",
+      "love quote long distance",
+      "emotional couple quotes",
+      "love quotes in distance",
+      "long distance true love quotes",
+      "distance love quotes",
+      "long distance anniversary quotes",
+      "couple quotes long distance",
+      "love quotes for her long distance",
+      "long distance quotes for husband",
+      "love messages for long distance relationship",
+      "long distance relationship captions"
+    ],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
     openGraph: { title, description, url: pageUrl, siteName: "LoveVerse", images: [{ url: "https://images.unsplash.com/photo-1463100099107-aa0980c362e6?w=1200&h=630&fit=crop", width: 1200, height: 630, alt: "Long Distance Love Quotes by LoveVerse" }], locale: "en_US", type: "article" },
@@ -87,7 +118,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
           title="Long Distance Love Quotes"
-          description="Discover emotional long distance love quotes, missing you messages, distance relationship captions, forever love sayings, and romantic words for couples separated by miles."
+          description="Discover heartfelt long distance love quotes, emotional love messages, long distance love captions, and romantic words for couples missing each other across the miles."
           tag="Distance Romantic Collection"
           quotes={quotes}
           currentPage={currentPage}

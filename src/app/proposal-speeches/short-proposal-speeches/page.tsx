@@ -73,21 +73,26 @@ const faqItems = [
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "100 Short Proposal Speeches (2026) | Simple, Romantic & Heartfelt Words | LoveVerse",
+  title: "Short Proposal Speech | Proposal Speech Examples & What to Say When Proposing | LoveVerse",
   description:
-    "Discover 100 short proposal speeches for every romantic moment. Explore one-minute, two-minute, simple, heartfelt and unforgettable proposal speeches that are easy to remember and perfect for every couple.",
+    "Find the best short proposal speech, marriage proposal speech, and proposal speech examples for your moment. Get simple, heartfelt words for how to ask someone to marry you.",
   keywords: [
-    "short proposal speeches",
-    "short proposal speech",
     "proposal speech",
-    "1 minute proposal speech",
-    "2 minute proposal speech",
-    "simple proposal speech",
-    "proposal speech for girlfriend",
+    "short proposal speech",
+    "short proposal speeches",
+    "marriage proposal speech",
+    "short marriage proposal speech",
+    "proposal speech examples",
+    "what to say when proposing",
+    "what to say when you propose",
     "proposal words",
     "proposal message",
-    "marriage proposal speech",
-    "proposal speech examples",
+    "simple proposal speech",
+    "speech for proposal",
+    "good proposal speech",
+    "proposal speech ideas",
+    "what do you say when proposing",
+    "what should i say when i propose",
   ],
   authors: [{ name: "LoveVerse Editorial Team" }],
   creator: "LoveVerse",
@@ -107,9 +112,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "100 Short Proposal Speeches (2026) | Simple, Romantic & Heartfelt Words | LoveVerse",
+    title: "Short Proposal Speech | Proposal Speech Examples & What to Say When Proposing | LoveVerse",
     description:
-      "Discover 100 short proposal speeches for every romantic moment. Explore one-minute, two-minute, simple, heartfelt and unforgettable proposal speeches.",
+      "Explore short proposal speech ideas, proposal speech examples, and heartfelt lines for marriage proposals, simple moments, and meaningful asks.",
     url: PAGE_URL,
     siteName: "LoveVerse",
     locale: "en_US",
@@ -125,9 +130,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "100 Short Proposal Speeches (2026) | Simple, Romantic & Heartfelt Words | LoveVerse",
+    title: "Short Proposal Speech | Proposal Speech Examples & What to Say When Proposing | LoveVerse",
     description:
-      "Discover 100 short proposal speeches for every romantic moment. Easy to remember and perfect for every couple.",
+      "Find a short proposal speech, marriage proposal speech, and quick heartfelt words to say when proposing.",
     images: [`${SITE_URL}/og/short-proposal-speeches.jpg`],
   },
   other: {

@@ -8,8 +8,11 @@ import { deepLoveQuotes } from "../deepLoveQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
+const pageOneDescription =
+  "Find deep love quotes and soul deep love quotes about true connection, lasting devotion, and the depth of love. Share meaningful words with someone you love.";
+
 const pageTitles: Record<number, string> = {
-  1: "200+ Deep Love Quotes for Soulful Hearts | LoveVerse",
+  1: "Deep Love Quotes & Soul Deep Love Quotes | LoveVerse",
   2: "Heartfelt Deep Love Quotes About True Connection | LoveVerse",
   3: "Emotional Deep Love Messages for Soulful Relationships | LoveVerse",
   4: "Meaningful Deep Love Sayings for True Soulmates | LoveVerse",
@@ -18,7 +21,7 @@ const pageTitles: Record<number, string> = {
 };
 
 const pageDescriptions: Record<number, string> = {
-  1: "Discover soul-stirring deep love quotes, heartfelt relationship messages, profound connection sayings, and emotional captions for couples seeking meaningful expressions of love.",
+  1: pageOneDescription,
   2: "Explore heartfelt deep love quotes about true soul connections, emotional intimacy, and the profound bond shared between two souls deeply in love.",
   3: "Emotional deep love messages for soulful relationships that express the most profound feelings of devotion, understanding, and unconditional love.",
   4: "Meaningful deep love sayings for true soulmates featuring thoughtful expressions of lasting affection and the beautiful depth of committed relationships.",
@@ -44,7 +47,21 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return {
     title,
     description,
-    keywords: ["deep love quotes","deep quotes","love quotes","soulmate quotes","deep love messages","relationship quotes","profound love quotes","emotional love quotes"],
+    keywords: [
+      "deep love quotes",
+      "soul deep love quotes",
+      "depth of love quotes",
+      "deepest love quotes",
+      "deep love sayings",
+      "deep love captions",
+      "deep quotes",
+      "love quotes",
+      "soulmate quotes",
+      "deep love messages",
+      "relationship quotes",
+      "profound love quotes",
+      "emotional love quotes",
+    ],
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
     openGraph: {
@@ -86,7 +103,7 @@ export default async function DeepLoveQuotesPage({ params }: { params: Promise<{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           name: "Deep Love Quotes",
-          description: "Discover soul-stirring deep love quotes, heartfelt relationship messages, profound connection sayings, and emotional captions for couples seeking meaningful expressions of love.",
+          description: pageOneDescription,
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
@@ -105,7 +122,7 @@ export default async function DeepLoveQuotesPage({ params }: { params: Promise<{
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
           title="Deep Love Quotes"
-          description="Discover soul-stirring deep love quotes, heartfelt relationship messages, profound connection sayings, and emotional captions for couples seeking meaningful expressions of love."
+          description={pageOneDescription}
           tag="Deep Love Collection"
           quotes={quotes}
           currentPage={currentPage}

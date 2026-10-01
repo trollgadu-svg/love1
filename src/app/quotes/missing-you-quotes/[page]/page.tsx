@@ -8,15 +8,36 @@ import { missingYouQuotes } from "../missingYouQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
+const pageOneDescription =
+  "Find missing you quotes and long-distance miss you quotes for her or your partner. Share heartfelt words for forever love, anniversaries, and time apart.";
+
+const missingYouKeywords = [
+  "missing you quotes",
+  "long distance miss you quotes",
+  "missing you long distance quotes",
+  "missing you long distance relationship quotes",
+  "missing you quotes for her",
+  "loving and missing you quotes",
+  "forever missing you quotes",
+  "missing you on our wedding anniversary quotes",
+  "miss u so much quotes",
+  "I miss you quotes",
+  "missing someone quotes",
+  "miss you messages",
+  "love quotes",
+  "separation quotes",
+  "distance love quotes",
+];
+
 const pageTitles: Record<number, string> = {
-  1: "150+ Missing You Quotes for Long-Distance Love | LoveVerse",
+  1: "Missing You Quotes for Long Distance Love | LoveVerse",
   2: "Heartfelt Missing You Messages for Your Love | LoveVerse",
   3: "Emotional Missing You Captions for Soulmates | LoveVerse",
   4: "Touching Missing You Sayings for True Love | LoveVerse"
 };
 
 const pageDescriptions: Record<number, string> = {
-  1: "Discover heartfelt missing you quotes, emotional long-distance love messages, I miss you captions for soulmates, and touching sayings that express the pain of separation from your loved one.",
+  1: pageOneDescription,
   2: "Heartfelt missing you messages for your love that beautifully express the ache of distance and the strength of a bond that feels separation deeply.",
   3: "Emotional missing you captions for soulmates that capture the bittersweet feeling of loving someone from afar and counting days until you're together again.",
   4: "Touching missing you sayings for true love that turn the pain of separation into a powerful expression of enduring love and commitment."
@@ -40,7 +61,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
   return {
     title,
     description,
-    keywords: ["missing you quotes","I miss you quotes","long distance love quotes","missing someone quotes","miss you messages","love quotes","separation quotes","distance love quotes"],
+    keywords: missingYouKeywords,
     alternates: { canonical: pageUrl },
     robots: { index: true, follow: true },
     openGraph: {
@@ -82,7 +103,7 @@ export default async function MissingYouQuotesPage({ params }: { params: Promise
           "@context": "https://schema.org",
           "@type": "CollectionPage",
           name: "Missing You Quotes",
-          description: "Discover heartfelt missing you quotes, emotional long-distance love messages, I miss you captions for soulmates, and touching sayings that express the pain of separation from your loved one.",
+          description: pageOneDescription,
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },
         }),
@@ -101,7 +122,7 @@ export default async function MissingYouQuotesPage({ params }: { params: Promise
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage
           title="Missing You Quotes"
-          description="Discover heartfelt missing you quotes, emotional long-distance love messages, I miss you captions for soulmates, and touching sayings that express the pain of separation from your loved one."
+          description={pageOneDescription}
           tag="Missing You Collection"
           quotes={quotes}
           currentPage={currentPage}

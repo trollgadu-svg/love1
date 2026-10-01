@@ -30,45 +30,12 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      // The Adsterra Social Bar serves its creative over PLAIN HTTP (observed
-      // fetching http://cdn.bakestubborn.com/.../img/1.jpg), so the exact
-      // origin is listed alongside the https:// wildcard.
-      "img-src 'self' https: data: blob: http://*.bakestubborn.com http://flushpersist.com",
-      // Adsterra (popunder + Social Bar). Both are injected via next/script in
-      // src/app/layout.tsx and cannot load without being allowlisted here, so
-      // these entries are what make the tags actually work.
-      //
-      // The `*.profitableratecpmnetwork.com` wildcard covers the rotating
-      // per-publisher subdomains (pl31279923/pl31279924.*) rather than pinning
-      // one exact host that Adsterra can change. The other two are the
-      // Social Bar's script origin and its iframe/stylesheet CDN
-      // (srcDomain = //cdn.bakestubborn.com). The http:// entries exist only
-      // because that creative is not served over TLS.
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://*.profitableratecpmnetwork.com https://portalfluently.com http://*.bakestubborn.com",
-      "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com http://fonts.googleapis.com https://*.bakestubborn.com http://*.bakestubborn.com",
-      // The Social Bar's creative also pulls the Roboto webfont over plain HTTP
-      // (http://fonts.gstatic.com), so http:// is needed here as well.
+      "img-src 'self' https: data: blob:",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com",
+      "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com http://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com http://fonts.gstatic.com",
-      // XHR/beacon/pixel egress for ad serving + impression tracking.
-      //
-      // `https:` is intentionally broad here. The Adsterra Social Bar fetches
-      // its config (sbar.json) and creative from a RANDOMLY-ROTATED domain on
-      // every request. Six page loads of the same route in testing hit five
-      // different hosts (zoologyfibre.com, realizationnewestfangs.com,
-      // kettledroopingcontinuation.com, spendsdetachment.com,
-      // workdeadlinededicate.com) with no public list of the pool, so a
-      // domain allowlist makes the bar render blank on most page loads.
-      //
-      // The tradeoff: this directive no longer restricts which HTTPS hosts the
-      // page may beacon/fetch to. Combined with the 'unsafe-inline' and
-      // 'unsafe-eval' already present in script-src above, this CSP is a
-      // defence-in-depth measure rather than a hard boundary.
-      //
-      // If the Social Bar is ever removed, restore a strict allowlist here.
-      "connect-src 'self' https: http://*.bakestubborn.com",
-      // Adsterra Social Bar renders its ad creative inside an iframe, and that
-      // creative is served over plain HTTP.
-      "frame-src 'self' https://*.bakestubborn.com http://*.bakestubborn.com",
+      "connect-src 'self' https:",
+      "frame-src 'self'",
       "media-src 'self' https:",
       "object-src 'none'",
       "base-uri 'self'",

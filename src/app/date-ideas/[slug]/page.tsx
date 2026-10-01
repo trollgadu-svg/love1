@@ -77,6 +77,18 @@ export async function generateMetadata({
     "romantic getaways",
   ];
 
+  if (idea.slug === "rainy-day-date-ideas") {
+    keywords.push(
+      "rainy day date ideas",
+      "what to do on a rainy day with boyfriend",
+      "date ideas for rainy days",
+      "good dates for rainy days",
+      "rainy day activities for couples",
+      "rainy day date night ideas",
+      "indoor date ideas for couples"
+    );
+  }
+
   return {
     metadataBase: new URL(BASE_URL),
     title: idea.seoTitle,

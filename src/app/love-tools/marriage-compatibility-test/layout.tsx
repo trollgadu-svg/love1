@@ -4,42 +4,34 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
   title:
-    "Free Marriage Compatibility Test | Marriage Match Quiz | LoveVerse",
+    "Free Marriage Compatibility Test | Check Marriage Compatibility & Relationship Readiness | LoveVerse",
 
   description:
-    "Take our free Marriage Compatibility Test and discover your relationship strengths in just 3–5 minutes. Get instant insights into communication, trust, shared values, emotional connection, and long-term marriage compatibility.",
+    "Take our free marriage compatibility test to check relationship readiness, marriage compatibility, and compatibility test for marriage. Explore communication, trust, finances, values, and long-term compatibility in minutes.",
 
   keywords: [
     "marriage compatibility test",
+    "free marriage compatibility test",
+    "compatibility test for marriage",
+    "marriage compatibility",
     "marriage compatibility quiz",
-    "marriage match quiz",
-    "marriage readiness test",
-    "marriage readiness quiz",
+    "free love compatibility test",
     "relationship compatibility test",
-    "relationship compatibility quiz",
-    "marriage assessment",
-    "marriage relationship test",
+    "couples compatibility test questions",
     "couple compatibility test",
-    "relationship test for couples",
-    "pre marriage quiz",
+    "marriage match test",
+    "marital compatibility test",
+    "compatibility test for couples",
+    "relationship readiness test",
+    "marriage readiness test",
     "premarital compatibility test",
-    "premarital relationship quiz",
-    "marriage compatibility calculator",
-    "relationship assessment",
-    "relationship health check",
-    "relationship communication test",
-    "relationship trust test",
-    "emotional connection quiz",
-    "shared values quiz",
-    "marriage goals quiz",
-    "healthy relationship quiz",
-    "relationship evaluation",
-    "long term compatibility",
-    "relationship advice",
+    "free compatibility test for couples",
     "love compatibility test",
-    "relationship tools",
-    "free marriage test",
-    "online marriage quiz",
+    "couples compatibility questions",
+    "marriage assessment",
+    "relationship advice",
+    "marriage relationship test",
+    "healthy relationship quiz",
   ],
 
   authors: [
@@ -78,7 +70,7 @@ export const metadata: Metadata = {
       "Free Marriage Compatibility Test | LoveVerse",
 
     description:
-      "Discover how compatible you and your partner are for marriage with our free Marriage Compatibility Test. Get instant insights into communication, trust, shared values, and long-term relationship potential.",
+      "Check your marriage compatibility, relationship readiness, and compatibility test for marriage with instant insights into trust, values, money, and future goals.",
 
     url:
       "https://www.myloveverse.com/love-tools/marriage-compatibility-test",
@@ -102,10 +94,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Free Marriage Compatibility Test | Marriage Match Quiz | LoveVerse",
+    title: "Free Marriage Compatibility Test | Check Marriage Compatibility & Relationship Readiness | LoveVerse",
 
     description:
-      "Take our free Marriage Compatibility Test and discover your compatibility for a healthy long-term relationship with instant personalized insights.",
+      "Try the free marriage compatibility test to evaluate marriage compatibility, relationship readiness, and long-term compatibility with your partner.",
 
     images: ["/og/marriage-compatibility-test.jpg"],
   },

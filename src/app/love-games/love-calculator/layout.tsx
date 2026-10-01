@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: "Love Calculator by Name | Free Love Percentage | LoveVerse",
+  title: "Love Calculator by Name | Free Love Percentage & Compatibility | LoveVerse",
 
   description:
-    "Use LoveVerse's free love calculator by name to calculate a love percentage, compatibility score, and romantic match for two names. No signup required.",
+    "Use the free LoveVerse love calculator by name to check your love percentage, compatibility score, and romantic match for two names. No signup required.",
 
   keywords: [
     "love calculator",
@@ -15,6 +15,9 @@ export const metadata: Metadata = {
     "love compatibility calculator",
     "love test",
     "love percentage",
+    "love match by name",
+    "romantic compatibility",
+    "love score calculator",
   ],
 
   authors: [
@@ -48,9 +51,9 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Love Calculator by Name | Free Love Percentage | LoveVerse",
+    title: "Love Calculator by Name | Free Love Percentage & Compatibility | LoveVerse",
     description:
-      "Free love calculator by name. Get a love percentage, compatibility score, and romantic match for two names instantly — no signup.",
+      "Use the free LoveVerse love calculator by name to check your love percentage, compatibility score, and romantic match for two names instantly — no signup required.",
     url: "https://www.myloveverse.com/love-games/love-calculator",
     siteName: "LoveVerse",
     locale: "en_US",
@@ -67,9 +70,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Free Love Calculator by Name | Love Percentage & Compatibility | LoveVerse",
+    title: "Love Calculator by Name | Free Love Percentage & Compatibility | LoveVerse",
     description:
-      "Check your love percentage and compatibility score for any two names — instantly. Free love calculator by name, no signup.",
+      "Check your love percentage and compatibility score for any two names instantly. Free love calculator by name, no signup required.",
     images: ["/og/love-calculator.jpg"],
   },
 };

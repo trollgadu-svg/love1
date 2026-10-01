@@ -9,7 +9,7 @@ export const cuteDateIdeas = [
   image:
 "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781718355/image-1_uewbri.webp",
   excerpt:
-    "Discover adorable cute date ideas filled with sweet moments, playful activities and heartwarming experiences that bring smiles and create precious memories.",
+    "Discover cute date ideas for couples with sweet, playful date night ideas, adorable activities, and romantic plans for every budget and mood.",
 
   romanceScore: 9,
 
@@ -20,19 +20,19 @@ export const cuteDateIdeas = [
   bestTime: "Year Round",
 
   seoTitle:
-    "50 Cute Date Ideas for Couples (2026 Guide)",
+    "Cute Date Ideas for Couples | Sweet Date Night Ideas & Romantic Cute Dates",
 
   seoDescription:
-    "Discover the ultimate guide to cute date ideas featuring sweet and adorable romantic experiences, playful activities, heartwarming moments and charming ways to bond with your partner.",
+    "Discover cute date ideas for couples, including cute date night ideas, adorable indoor and outdoor plans, and sweet romantic dates that feel memorable without being complicated.",
 
   storyIntro: `
 Love is made of small moments.
 
 A shared smile across a crowded room. A gentle touch that says everything. A laugh that echoes in your heart long after the moment passes. Cute dates celebrate these small but beautiful moments — not with grand gestures, but with sweetness, playfulness and genuine connection.
 
-Cute dates remind us that love is fun. It is light. It is the silly dance in the kitchen, the inside joke that never gets old, and the comfortable silence that feels like home. These dates are designed to bring out the childlike joy in your relationship, to remind you why you fell in love, and to create moments so sweet that they become the stories you tell for years.
+Cute dates remind us that love is fun. They are the silly dance in the kitchen, the inside joke that never gets old, and the comfortable silence that feels like home. These dates are designed to bring out the childlike joy in your relationship and turn everyday moments into unforgettable memories.
 
-Because the cutest moments in love are often the simplest.
+If you are searching for cute date ideas, cute date night ideas, or sweet plans to make your relationship feel more romantic, this guide is built for exactly that — simple moments that feel meaningful, playful, and truly special.
 `,
 
   tocSections: [
