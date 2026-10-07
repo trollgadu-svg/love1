@@ -88,14 +88,14 @@ export const boyfriendIdeas = [
 ];
 
 export const faqData = [
-  { q: 'What is the best gift under ₹10,000 ($120)?', a: 'Premium watches, fine jewelry, or exclusive experiences. At this level, focus on investment-grade quality and legacy value.' },
-  { q: 'Are luxury watches good investments under ₹10,000?', a: 'Premium Swiss watches often appreciate in value and can be worn for lifetimes. They\'re both emotional and financial investments.' },
-  { q: 'How to ensure authenticity at ₹10,000?', a: 'Buy from authorized dealers, get certifications, verify serial numbers, and research brands thoroughly. Premium brands have authentication.' },
-  { q: 'Should I choose jewelry or experiences at ₹10,000?', a: 'Both are valuable. Jewelry becomes heirloom; experiences become memories. Consider your partner\'s preferences and lifestyle.' },
-  { q: 'What brands are worth the investment at ₹10,000?', a: 'Luxury watch brands: Rolex, Omega, Cartier. Jewelry: Tiffany, Van Cleef & Arpels, Harry Winston. Research heritage and craftsmanship.' },
-  { q: 'Are custom pieces worth the premium at ₹10,000?', a: 'Absolutely. Bespoke jewelry from master craftsmen is unique, meaningful, and often appreciates in value.' },
-  { q: 'How to present a ₹10,000 ($120) gift?', a: 'Premium gifts deserve premium presentation: luxury packaging, special venue, professional documentation, and heartfelt narrative.' },
-  { q: 'Will luxury gifts depreciate at this level?', a: 'Investment-grade watches and jewelry often hold or appreciate value. Focus on brands with heritage and timeless design.' },
+  { q: 'Which gifts are worth spending up to ₹10,000 on?', a: 'Spend more when the difference is concrete to the recipient: a verifiable material upgrade, commissioned work with an agreed proof, a longer shared experience or a coordinated bundle they will use. A higher price by itself does not guarantee better value.' },
+  { q: 'What should I verify before buying premium jewelry?', a: 'Ask for the exact metal purity, stone details and applicable hallmark or certificate, then check the seller’s invoice, return terms, resizing policy and service coverage. Do not assume a category name proves the material.' },
+  { q: 'Is a high-value experience a good anniversary gift?', a: 'It can be, especially when the activity suits both people. Confirm dates, inclusions, travel costs, taxes, deposits and rescheduling terms, and make sure the recipient can use it before it expires.' },
+  { q: 'How do I commission a personalized premium gift?', a: 'Agree on a written brief, materials, dimensions, proof or sample, revision limit, completion date and final total before work starts. Ask how changes, delays and cancellations are handled.' },
+  { q: 'When is a larger gift bundle better than one premium item?', a: 'A bundle works when its pieces belong together and each will be used—for example, a planned evening with a keepsake or a hobby set. Compare the contents separately and skip duplicate or decorative filler.' },
+  { q: 'How can I present a premium gift thoughtfully?', a: 'Use presentation that protects and suits the item: discreet packaging for jewelry, careful wrapping for a crafted object, or a printed itinerary for an experience. Keep presentation spending inside the overall cap.' },
+  { q: 'Are expensive watches or jewelry investments?', a: 'Do not assume appreciation or resale value. Buy for the recipient’s use and preference; treat any future value as uncertain unless supported by independent, item-specific evidence.' },
+  { q: 'Are the listed prices and availability verified?', a: 'No. The examples are gift-category ideas, not live product listings. Confirm the exact specification, current price, stock and every additional fee directly with the seller.' },
 ];
 
 export const searchLinks = [
@@ -114,6 +114,7 @@ export const internalLinks = [
   { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025497/sticker-it-E_dvFxEX9XU-unsplash_dnjbvm.jpg', excerpt: 'Premium curated gifts for those special milestone moments.' },
   { title: 'Wedding Gifts', href: '/gifts/wedding-gifts', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998534/sheilabox-Ibrpih7rb4M-unsplash_cneh5q.jpg', excerpt: 'Celebrate their new beginning with a timeless gift.' },
   { title: 'Gifts Under ₹5,000', href: '/gifts/under-5000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998542/cornelia-ng-zZLhoEwGCeM-unsplash_odptvd.jpg', excerpt: 'Premium luxury gifts at a more accessible budget.' },
+  { title: 'Gifts Under ₹2,000', href: '/gifts/under-2000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025831/pexels-harold-robles-21433282-13340660_nw8ips.jpg', excerpt: 'Practical and creative choices at a lower spend.' },
 ];
 
 export const heroStats = [

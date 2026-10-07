@@ -41,7 +41,7 @@ const article: Article = {
   ],
   relatedArticles: [
     "green-flags-healthy-relationship",
-    "relationship-communication-tips",
+    "how-to-strengthen-a-relationship",
     "how-to-build-trust-in-a-relationship",
     "how-to-build-emotional-intimacy",
     "healthy-relationship-boundaries",

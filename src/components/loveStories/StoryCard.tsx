@@ -4,7 +4,7 @@ import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage";
 import {
   Clock3,
-  Eye,
+  Heart,
 } from "lucide-react";
 
 export default function StoryCard({
@@ -79,11 +79,11 @@ export default function StoryCard({
 
               <div className="flex items-center gap-2 text-white/70">
 
-                <Eye className="w-4 h-4" />
+                <Heart className="w-4 h-4 fill-current" />
 
                 <span className="text-sm font-bold tracking-[0.08em] uppercase">
 
-                  {story.views}
+                  {story.category}
 
                 </span>
 

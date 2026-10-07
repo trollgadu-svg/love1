@@ -125,11 +125,11 @@ sm:text-sm">
 
               <div className="flex items-center gap-3 px-7 h-[72px] rounded-full bg-white border border-pink-100 shadow-sm">
 
-                <Eye className="w-5 h-5 text-pink-500" />
+                <Heart className="w-5 h-5 text-pink-500 fill-pink-500" />
 
                 <span className="text-[#09122C] font-black tracking-[0.08em] uppercase text-sm">
 
-                  {story.views} Views
+                  {story.category}
 
                 </span>
 

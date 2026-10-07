@@ -59,7 +59,7 @@ const article: Article = {
   relatedArticles: [
     "how-to-know-if-someone-loves-you",
     "how-to-fix-a-relationship",
-    "relationship-communication-tips",
+    "how-to-communicate-better-in-a-relationship",
     "why-relationships-fail",
     "signs-someone-is-losing-interest",
     "relationship-anxiety",

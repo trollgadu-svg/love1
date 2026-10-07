@@ -1,16 +1,13 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
 import { proposalStories } from "../data/proposalStories"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://www.myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889691/resized_pexels-10-star-321296-912473_xqispe.webp";
-
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: optimizedTitle || "Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
-  description: "Read emotional proposal stories, romantic engagement journeys, and unforgettable forever moments from real couples who found the courage to ask the question. Explore marriage proposal ideas, engagement experiences, and beautiful love promises.",
+  title:"Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
+  description: "Read emotional proposal stories, romantic engagement journeys, and unforgettable forever moments about the courage to ask the question. Explore marriage proposal ideas, engagement experiences, and beautiful love promises.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
   publisher: "LoveVerse",
@@ -99,7 +96,7 @@ export default function Page() {
       heroImage={HERO_IMAGE}
       categorySlug="proposal-stories"
       seoContent={{
-        intro: "Proposal stories capture the single most transformative moment in a romantic relationship—the instant when love transforms into a promise. These narratives celebrate the courage, creativity, and emotional honesty required to ask the most important question of a lifetime. From elaborately planned surprises to spontaneous declarations of forever, every <strong>engagement proposal</strong> carries the same emotional weight: the willingness to choose someone for a lifetime. LoveVerse proposal stories offer readers a glimpse into these beautiful moments, providing <strong>proposal inspiration</strong> and reminding us that the courage to love openly is one of the most beautiful human experiences. For more romantic narratives, explore our <a href='/love-stories/romantic-love-stories' class='text-[#B76E79] underline underline-offset-2 hover:opacity-70 transition-opacity'>Romantic Love Stories</a> and <a href='/love-stories/real-love-stories' class='text-[#B76E79] underline underline-offset-2 hover:opacity-70 transition-opacity'>Real Love Stories</a> collections.",
+        intro: "Proposal stories capture the single most transformative moment in a romantic relationship—the instant when love transforms into a promise. These narratives celebrate the courage, creativity, and emotional honesty required to ask the most important question of a lifetime. From elaborately planned surprises to spontaneous declarations of forever, every <strong>engagement proposal</strong> carries the same emotional weight: the willingness to choose someone for a lifetime. LoveVerse proposal stories offer readers a glimpse into these beautiful moments, providing <strong>proposal inspiration</strong> and reminding us that the courage to love openly is one of the most beautiful human experiences. For more romantic narratives, explore our <a href='/love-stories/romantic-love-stories' class='text-[#B76E79] underline underline-offset-2 hover:opacity-70 transition-opacity'>Romantic Love Stories</a> and <a href='/love-stories/real-love-stories' class='text-[#B76E79] underline underline-offset-2 hover:opacity-70 transition-opacity'>Relationship Stories</a> collections.",
         whyReadersLove: "Proposal stories are pure emotional gold. Readers love the anticipation, the romantic setup, and the overwhelming joy of the yes. These stories remind us that true love is worth the risk of asking and that the <strong>best proposal stories</strong> come from the heart. For planning your own special moment, our <a href='/proposal-ideas' class='text-[#B76E79] underline underline-offset-2 hover:opacity-70 transition-opacity'>Proposal Ideas</a> and <a href='/quotes/love-proposal-quotes' class='text-[#B76E79] underline underline-offset-2 hover:opacity-70 transition-opacity'>Proposal Quotes</a> offer additional <strong>proposal inspiration ideas</strong> to help craft the perfect question.",
         sections: [
           { heading: "Romantic Engagement Journeys", paragraphs: ["Every <strong>engagement proposal</strong> begins with a story—a couple, their history, and the moment one person decides it is time. These narratives explore the journey leading to the question: the shared memories, the inside jokes, the challenges overcome together. Readers fall in love with the couple before the ring ever appears, making these some of the <strong>best proposal stories</strong> ever shared.", "The emotional buildup is what makes <strong>engagement proposal ideas</strong> unforgettable. The nervousness, the hope, the carefully chosen words—all of it builds toward a moment that changes everything. LoveVerse captures this journey with beautiful detail, offering readers a <strong>romantic proposal experience</strong> through every story. After reading, explore heartfelt <a href='/quotes/love-proposal-quotes' class='text-[#B76E79] underline underline-offset-2 hover:opacity-70 transition-opacity'>Engagement Wishes</a> and <a href='/quotes/marriage-quotes' class='text-[#B76E79] underline underline-offset-2 hover:opacity-70 transition-opacity'>Wedding Wishes</a> to celebrate the journey ahead."] },
@@ -109,7 +106,7 @@ export default function Page() {
       }}
       faqs={[
         { question: "What makes a proposal story unforgettable?", answer: "The most unforgettable proposals come from the heart. When the moment reflects the couple's unique love story, it becomes truly magical." },
-        { question: "Are these real proposal stories?", answer: "Yes. Every proposal story on LoveVerse is from real couples who experienced these beautiful moments." },
+        { question: "What is the source of these proposal stories?", answer: "LoveVerse stories may be original, editorially written, or inspired by common relationship experiences. We do not present fictional or inspired narratives as verified real-world events." },
         { question: "Can I get proposal ideas from these stories?", answer: "Absolutely. Many readers find creative inspiration for their own proposals from the beautiful stories shared here." },
         { question: "What is the most romantic proposal story?", answer: "Romance is personal. Explore our collection to find the proposal story that resonates with your heart." },
         { question: "How do I plan a romantic proposal?", answer: "Start with your partner's personality. The best proposals feel authentic and reflect your unique relationship journey." },

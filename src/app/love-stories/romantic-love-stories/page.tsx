@@ -1,16 +1,14 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
 import { romanticLoveStories } from "../data/romanticLoveStories"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://www.myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-2997777-6272270_rpcmqk.webp";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: optimizedTitle || "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
-  description: "Read emotional romantic love stories filled with unforgettable memories, passionate moments, and heartfelt relationship journeys that celebrate true romance. Explore passionate love stories, romantic moments, and beautiful relationship experiences.",
+  title:"Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+  description: "Read emotional romantic love stories filled with unforgettable memories, passionate moments, and heartfelt relationship journeys that celebrate connection, vulnerability, and enduring affection. Explore romantic narratives, tender moments, and beautiful relationship experiences.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
   publisher: "LoveVerse",
@@ -27,7 +25,7 @@ export const metadata: Metadata = {
     "passionate love stories",
     "romance journey stories",
     "emotional connection stories",
-    "true romance stories",
+    "romance narratives",
     "romantic couple stories",
     "heart-touching romance",
     "romantic experiences",
@@ -109,15 +107,14 @@ export default function Page() {
         ],
       }}
       faqs={[
-        { question: "What makes a love story romantic?", answer: "A romantic love story is defined by emotional depth, genuine connection, and moments that celebrate the beauty of two people choosing each other." },
-        { question: "Are these stories based on real experiences?", answer: "Yes. Romantic love stories on LoveVerse are inspired by real relationships and genuine emotional experiences." },
-        { question: "Can romantic stories help improve my relationship?", answer: "Many readers find inspiration in romantic stories—new ideas for gestures, deeper appreciation for their partner, and renewed commitment to their own love story." },
-        { question: "What is the most romantic story on LoveVerse?", answer: "Every reader has a favorite. Explore our collection to find the romantic story that speaks to your heart." },
+        { question: "What makes a love story romantic?", answer: "A romantic love story is defined by emotional depth, genuine connection, and the small, meaningful moments that reveal how much two people care for each other." },
+        { question: "Can romantic stories help improve my relationship?", answer: "Many readers find inspiration in romantic stories—new ideas for gestures, deeper appreciation for their partner, and renewed commitment to the relationship they are building." },
+        { question: "What is the most romantic story on LoveVerse?", answer: "Every reader has a favorite. Explore our collection to find the romantic story that speaks to your heart and the kind of connection you value most." },
         { question: "Why do romantic stories matter?", answer: "Romantic stories celebrate the best parts of human connection—love, vulnerability, and the courage to open your heart to another person." },
-        { question: "Can I submit my romantic story?", answer: "Yes. LoveVerse welcomes romantic stories from readers who want to share their beautiful relationship journey." },
+        { question: "Can I submit my romantic story?", answer: "Yes. LoveVerse welcomes romantic stories from readers who want to share meaningful relationship moments and emotional experiences." },
         { question: "What makes a relationship truly romantic?", answer: "True romance is built on emotional intimacy, consistent kindness, and the willingness to show up for each other in both ordinary and extraordinary moments." },
         { question: "How do romantic stories inspire hope?", answer: "They remind readers that deep, meaningful love is possible. Romantic stories celebrate connection, vulnerability, and the beauty of two people choosing each other." },
-        { question: "What themes do romantic love stories explore?", answer: "Romantic stories explore themes of emotional connection, vulnerability, commitment, passion, forgiveness, and the transformative power of being truly seen by another person." },
+        { question: "What themes do romantic love stories explore?", answer: "Romantic stories explore themes of emotional connection, vulnerability, commitment, forgiveness, and the transformative power of being truly seen by another person." },
         { question: "Why do people love reading romantic stories?", answer: "Romantic stories allow readers to experience the beauty of love, connection, and emotional vulnerability. They offer hope, inspiration, and a reminder of love's transformative power." },
       ]}
     />

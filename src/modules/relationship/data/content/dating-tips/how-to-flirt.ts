@@ -310,7 +310,7 @@ const article: Article = {
             id: "situations-transitions",
             title: "After Divorce or a Breakup",
             content:
-              "Returning to flirting after a long relationship ending can feel like learning a new language. Start slow — rebuild social confidence through friendly interactions without romantic pressure. Be honest about where you are: 'I am recently divorced and taking things slowly' is sufficient. Do not compare new people to your ex. The general guideline is to wait until you no longer feel an emotional charge when thinking about your ex. For comprehensive guidance, see our guides on <a href=\"/relationship-advice/breakups/how-to-get-over-a-breakup\">how to get over a breakup</a> and <a href=\"/relationship-advice/trust/rebuilding-trust-after-betrayal\">rebuilding trust after betrayal</a>."
+              "Returning to flirting after a long relationship ending can feel like learning a new language. Start slow — rebuild social confidence through friendly interactions without romantic pressure. Be honest about where you are: 'I am recently divorced and taking things slowly' is sufficient. Do not compare new people to your ex. The general guideline is to wait until you no longer feel an emotional charge when thinking about your ex. For comprehensive guidance, see our guides on <a href=\"/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide\">how to get over a breakup</a> and <a href=\"/relationship-advice/trust/rebuilding-trust-after-betrayal\">rebuilding trust after betrayal</a>."
           },
           {
             id: "situations-social",
@@ -328,7 +328,7 @@ const article: Article = {
             id: "situations-long-distance",
             title: "Long Distance & Other Contexts",
             content:
-              "Long-distance flirting requires more intentionality. Scheduled calls maintain consistency and create security. Surprise messages — an unexpected voice note, a photo of something that reminded you of them — maintain emotional presence between calls. Shared activities like watching the same show or playing an online game build intimacy across distance. For LGBTQ+ flirting, the core principles of consent, clarity, and mutual enjoyment apply equally. When flirting across cultural boundaries, be aware of power dynamics and follow their lead. Explore our guides on <a href=\"/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy\">building emotional intimacy</a> and <a href=\"/relationship-advice/communication/relationship-communication-tips\">relationship communication tips</a>."
+              "Long-distance flirting requires more intentionality. Scheduled calls maintain consistency and create security. Surprise messages — an unexpected voice note, a photo of something that reminded you of them — maintain emotional presence between calls. Shared activities like watching the same show or playing an online game build intimacy across distance. For LGBTQ+ flirting, the core principles of consent, clarity, and mutual enjoyment apply equally. When flirting across cultural boundaries, be aware of power dynamics and follow their lead. Explore our guides on <a href=\"/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy\">building emotional intimacy</a> and <a href=\"/relationship-advice/communication/how-to-strengthen-a-relationship\">how to strengthen your relationship</a>."
           }
         ]
       },

@@ -9202,7 +9202,7 @@ I love you,
 const firstLoveLetterArray: LoveLetter[] = [
   {
     id: "first-1",
-    title: "My First Love Letter To You",
+    title: "Letter 1 — Sweet First Love Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "nervous",
@@ -9228,7 +9228,7 @@ With nervous hope,
   },
   {
     id: "first-2",
-    title: "I Have Been Wanting To Tell You",
+    title: "Letter 2 — Deep First Love Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "sweet",
@@ -9252,49 +9252,43 @@ Hopefully yours,
   },
   {
     id: "first-3",
-    title: "A Letter From The Heart",
-    recipient: "partner",
+    title: "Letter 3 — First Love Letter to Your Girlfriend",
+    recipient: "girlfriend",
     occasion: "first love letter",
     tone: "romantic",
     length: "medium",
-    content: `To My Dearest,
+    content: `My Dearest,
 
-This is my first love letter to you. I hope it is the first of many.
+This is the first letter I have written to tell you just how much being with you means to me.
 
-I want you to know that you have captured my heart. From the moment we met, I knew there was something special about you.
+I love the kindness you show people and the way you make even an ordinary day feel brighter. I still think about [a memory you share], and it reminds me how lucky I feel to know you.
 
-You are kind, thoughtful, and beautiful. You make me want to be a better person.
-
-I hope you will give me a chance to show you how much you mean to me.
+Thank you for being someone I can laugh with, talk to, and trust. I hope this is the first of many little letters reminding you that you are loved.
 
 Yours,
 [Your Name]`,
   },
   {
     id: "first-4",
-    title: "Taking A Chance On Us",
-    recipient: "partner",
+    title: "Letter 4 — First Love Letter to Your Boyfriend",
+    recipient: "boyfriend",
     occasion: "first love letter",
     tone: "nervous",
     length: "long",
-    content: `Dear You,
+    content: `Dear [His Name],
 
-I am taking a chance by writing this letter. A chance that you might feel the same way. A chance that this could be the beginning of something beautiful.
+I have wanted to write you a letter since we started sharing so many little parts of our days. This is my first, and I hope it makes you smile.
 
-I have gotten to know you, and I like what I have seen. You are genuine, kind, and wonderful to be around.
+I admire how genuine and kind you are. I look forward to our conversations, and even ordinary plans feel special when I get to make them with you.
 
-I find myself looking forward to our conversations. I find myself thinking about you when we are apart.
+Thank you for being yourself and for making this relationship feel like a place where I can be honest. I am excited for all the memories still ahead of us.
 
-I do not know what will happen after you read this. But I am glad I finally found the courage to write it.
-
-I hope you give us a chance.
-
-Hopefully,
+With love,
 [Your Name]`,
   },
   {
     id: "first-5",
-    title: "The Beginning Of Something Beautiful",
+    title: "Letter 5 — First Love Letter to a Crush",
     recipient: "partner",
     occasion: "first love letter",
     tone: "romantic",
@@ -9314,7 +9308,7 @@ Yours, at the beginning,
   },
   {
     id: "first-6",
-    title: "Words I Have Been Too Shy To Say",
+    title: "Letter 6 — Shy First Love Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "nervous",
@@ -9336,7 +9330,7 @@ Yours, shyly,
   },
   {
     id: "first-7",
-    title: "I Could Not Keep This To Myself",
+    title: "Letter 7 — First Love Confession Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "sweet",
@@ -9356,7 +9350,7 @@ Yours,
   },
   {
     id: "first-8",
-    title: "A New Chapter Begins",
+    title: "Letter 8 — First Love Letter to a Friend You Like",
     recipient: "partner",
     occasion: "first love letter",
     tone: "romantic",
@@ -9378,7 +9372,7 @@ Yours, starting a new chapter,
   },
   {
     id: "first-9",
-    title: "This Is Me Being Vulnerable",
+    title: "Letter 9 — Vulnerable First Love Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "vulnerable",
@@ -9402,7 +9396,7 @@ Yours, vulnerably,
   },
   {
     id: "first-10",
-    title: "Here Goes Nothing... And Everything",
+    title: "Letter 10 — Nervous First Love Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "nervous",
@@ -9424,7 +9418,7 @@ Yours, hoping,
   },
   {
     id: "first-11",
-    title: "The First Step",
+    title: "Letter 11 — Short First Love Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "sweet",
@@ -9442,7 +9436,7 @@ Hopefully yours,
   },
   {
     id: "first-12",
-    title: "The Letter I Was Too Scared To Write",
+    title: "Letter 12 — First Love Letter Asking for a Chance",
     recipient: "partner",
     occasion: "first love letter",
     tone: "vulnerable",
@@ -9464,7 +9458,7 @@ Yours, finally brave enough,
   },
   {
     id: "first-13",
-    title: "The Beginning",
+    title: "Letter 13 — Simple First Love Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "romantic",
@@ -9482,7 +9476,7 @@ Yours,
   },
   {
     id: "first-14",
-    title: "The Confession",
+    title: "Letter 14 — First Love Letter to Confess Your Feelings",
     recipient: "partner",
     occasion: "first love letter",
     tone: "nervous",
@@ -9504,7 +9498,7 @@ Yours, honestly,
   },
   {
     id: "first-15",
-    title: "The Hope",
+    title: "Letter 15 — Hopeful First Love Letter",
     recipient: "partner",
     occasion: "first love letter",
     tone: "sweet",
@@ -9894,7 +9888,7 @@ export const loveLettersByCategory: Record<string, CategoryData> = {
   "birthday-love-letters": { slug: "birthday-love-letters", title: "Birthday Love Letters", description: "Heartfelt birthday love messages.", h1: "Birthday Love Letters For A Special Celebration", intro: "A birthday is more than just a date.", letters: birthdayLetters, relatedCategories: [{ title: "Anniversary Love Letters", href: "/love-letters/anniversary-love-letters" }], faq: [{ question: "What should I write in a birthday love letter?", answer: "Express your gratitude for their existence." }] },
   "valentines-love-letters": { slug: "valentines-love-letters", title: "Valentine's Love Letters", description: "Passionate Valentine's Day letters.", h1: "Valentines Love Letters For The Day Of Romance", intro: "Valentine's Day is the perfect occasion.", letters: valentinesLetters, relatedCategories: [{ title: "Romantic Love Letters", href: "/love-letters/romantic-love-letters" }], faq: [{ question: "What makes a Valentine's letter special?", answer: "A Valentine's letter should celebrate your love with passion." }] },
   "long-distance-love-letters": { slug: "long-distance-love-letters", title: "Long Distance Love Letters", description: "Heartfelt long distance love letters.", h1: "Long Distance Love Letters For A Love That Knows No Bounds", intro: "Long distance relationships take strength.", letters: longDistanceLetters, relatedCategories: [{ title: "Missing You Letters", href: "/love-letters/missing-you-love-letters" }], faq: [{ question: "How often should I send long distance love letters?", answer: "Send them when you feel inspired!" }] },
-  "first-love-letter": { slug: "first-love-letter", title: "First Love Letter", description: "Your first love letter to someone special.", h1: "First Love Letter To Express Your Feelings", intro: "Writing your first love letter is both terrifying and thrilling.", letters: firstLoveLetterArray, relatedCategories: [{ title: "Proposal Love Letters", href: "/love-letters/proposal-love-letters" }], faq: [{ question: "How do I write my first love letter?", answer: "Be honest and vulnerable." }] },
+  "first-love-letter": { slug: "first-love-letter", title: "First Love Letters", description: "15 first love letter examples for a crush, girlfriend, boyfriend, or someone special, with practical writing advice.", h1: "First Love Letters", intro: "Find thoughtful first love letter examples and simple advice for expressing new feelings with honesty and care.", letters: firstLoveLetterArray, relatedCategories: [], faq: [{ question: "How do I write my first love letter?", answer: "Be honest, include a real detail, and keep the message true to your relationship." }] },
   "proposal-love-letters": { slug: "proposal-love-letters", title: "Proposal Love Letters", description: "Romantic proposal letters.", h1: "Proposal Love Letters For The Big Question", intro: "A marriage proposal is one of the most significant moments.", letters: proposalLetters, relatedCategories: [{ title: "First Love Letter", href: "/love-letters/first-love-letter" }], faq: [{ question: "How do I write a proposal love letter?", answer: "Express the depth of your love." }] },
 };
 

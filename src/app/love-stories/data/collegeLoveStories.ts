@@ -12,9 +12,7 @@ export const collegeLoveStories = [
     excerpt:
       "Some college memories quietly become unforgettable forever.",
 
-    readingTime: "10 min read",
-
-    views: "42K",
+    readingTime: "10 min read",
 
     featured: false,
     imageAlt:
@@ -31,8 +29,6 @@ export const collegeLoveStories = [
       "nostalgic college memories",
       "young love"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by college relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "College Love",
@@ -257,9 +253,7 @@ image:
 excerpt:
 "A simple classroom seat arrangement turned into the most unforgettable love story of my college life.",
 
-readingTime: "11 min read",
-
-views: "48K",
+readingTime: "11 min read",
 
 featured: false,
     imageAlt:
@@ -276,8 +270,6 @@ featured: false,
       "student romance",
       "nostalgic memories"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by college relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "College Love",
@@ -683,9 +675,7 @@ image:
 excerpt:
 "What started as borrowed classroom notes became one of the most meaningful love stories of my college years.",
 
-readingTime: "14 min read",
-
-views: "57K",
+readingTime: "14 min read",
 
 featured: true,
     imageAlt:
@@ -702,8 +692,6 @@ featured: true,
       "student romance",
       "college friendship"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by college relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "College Love",
@@ -1170,9 +1158,7 @@ image:
 excerpt:
 "For four years, a daily train journey became the most beautiful part of my college life.",
 
-readingTime: "15 min read",
-
-views: "61K",
+readingTime: "15 min read",
 
 featured: true,
     imageAlt:
@@ -1189,8 +1175,6 @@ featured: true,
       "nostalgic college memories",
       "student journey"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by college relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "College Love",
@@ -1619,9 +1603,7 @@ image:
 excerpt:
 "A final-year project brought two strangers together and created memories that lasted far beyond graduation.",
 
-readingTime: "16 min read",
-
-views: "69K",
+readingTime: "16 min read",
 
 featured: true,
     imageAlt:
@@ -1638,8 +1620,6 @@ featured: true,
       "student romance",
       "graduation memories"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by college relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "College Love",
@@ -2086,9 +2066,7 @@ image:
 excerpt:
 "For four years, one small table in the college canteen witnessed a friendship, a love story, and memories that never faded.",
 
-readingTime: "17 min read",
-
-views: "73K",
+readingTime: "17 min read",
 
 featured: true,
     imageAlt:
@@ -2105,8 +2083,6 @@ featured: true,
       "nostalgic memories",
       "college friendship"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by college relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "College Love",

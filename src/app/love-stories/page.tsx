@@ -30,7 +30,7 @@ import InternalLinksHub from "@/components/editorial/InternalLinksHub";
 import {
   getFeaturedStory,
   getEditorsPicks,
-  getPopularStories,
+  getCuratedStories,
   buildCanonicalUrl,
 } from "@/lib/story-utils";
 
@@ -41,9 +41,9 @@ import {
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
-  title: optimizedTitle || "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+  title: optimizedTitle || "Emotional Love Stories | LoveVerse",
   description:
-    "Discover 50+ emotional love stories that will touch your heart. Read heartbreaking real love stories, sad love stories, touching romantic stories and deep soulmate connections. Experience love, loss, and healing through authentic narratives.",
+    "Explore LoveVerse relationship narratives about romance, heartbreak, distance, and emotional connection. Stories may be original, editorially written, or inspired by common experiences; they are not presented as verified real-world events.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
   publisher: "LoveVerse",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     "heartbreaking love stories",
     "sad love stories",
     "emotional romantic stories",
-    "real love stories",
+    "relationship narratives",
     "touching love stories",
     "emotional love story",
     "romantic love stories",
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "Real Love Stories, Romantic Stories & Emotional Love Journeys",
+      "Romantic Stories & Emotional Love Journeys",
     description:
       "Explore unforgettable love stories, soulmate connections and emotional romantic journeys from around the world.",
     url: buildCanonicalUrl("/love-stories"),
@@ -103,7 +103,7 @@ export const metadata: Metadata = {
         url: "https://www.myloveverse.com/love-stories",
         width: 1200,
         height: 630,
-        alt: "LoveVerse Love Stories Collection - Real Romantic Journeys",
+        alt: "LoveVerse Love Stories Collection - Romantic Journeys",
       },
     ],
   },
@@ -140,8 +140,8 @@ const editorsPicks: LoveStory[] = getEditorsPicks(
   soulmateStories
 );
 
-// Popular stories: top 4 by view count
-const popularStories: LoveStory[] = getPopularStories(allStories, 4);
+// Curated story highlights use the neutral editorial ordering.
+const curatedStories: LoveStory[] = getCuratedStories(allStories, 4);
 
 /* ------------------------------------------------------------------ */
 /*  FAQ DATA                                                           */
@@ -151,12 +151,12 @@ const faqItems: FAQItem[] = [
   {
     question: "What types of love stories can I find on LoveVerse?",
     answer:
-      "LoveVerse features eight categories of love stories: Real Love Stories, Romantic Love Stories, Emotional Love Stories, Soulmate Stories, Proposal Stories, College Love Stories, Long Distance Love Stories, and Heartbreak Stories. Each category offers unique perspectives on love, relationships, and human connection.",
+      "LoveVerse features eight categories of relationship narratives: Relationship Stories, Romantic Love Stories, Emotional Love Stories, Soulmate Stories, Proposal Stories, College Love Stories, Long Distance Love Stories, and Heartbreak Stories. Each category explores a different perspective on love and human connection.",
   },
   {
-    question: "Are the love stories on LoveVerse real?",
+    question: "How does LoveVerse choose which stories to feature?",
     answer:
-      "Yes. Every story published on LoveVerse is a genuine submission from a real person. Our editorial team reviews each story for authenticity and emotional truth. We do not publish AI-generated content or fabricated narratives.",
+      "LoveVerse editors select stories for the collection based on emotional impact, clarity, and how strongly they reflect the themes readers return to most — such as connection, resilience, longing, and meaningful romance. Each story is reviewed with editorial care before publication.",
   },
   {
     question: "Can I submit my own love story to LoveVerse?",
@@ -166,12 +166,12 @@ const faqItems: FAQItem[] = [
   {
     question: "How are stories selected for Editor's Picks?",
     answer:
-      "Editor's Picks are selected based on a combination of factors including emotional impact, narrative quality, reader engagement, and editorial review. We aim to highlight stories that represent the best of what LoveVerse offers — authentic, moving, and universally relatable love narratives.",
+      "Editor's Picks are selected based on editorial review, clarity, and narrative quality. We aim to highlight moving and relatable LoveVerse narratives across the collection.",
   },
   {
     question: "How often are new stories added?",
     answer:
-      "We add new stories regularly as submissions are reviewed and approved by our editorial team. The Most Read This Month section is updated dynamically based on reader engagement, ensuring you always have access to fresh, popular content.",
+      "We add new stories regularly as part of ongoing editorial curation. New entries are selected to keep the collection varied, relevant, and reflective of the themes readers are exploring most.",
   },
 ];
 
@@ -185,7 +185,7 @@ const jsonLd = {
     "@type": "CollectionPage",
     name: "Love Stories Collection",
     description:
-      "Collection of real love stories, romantic stories, soulmate journeys and emotional memories from around the world.",
+      "A collection of LoveVerse relationship narratives, romantic stories, soulmate journeys, and emotional memories.",
     url: buildCanonicalUrl("/love-stories"),
     isPartOf: {
       "@type": "WebSite",
@@ -196,9 +196,9 @@ const jsonLd = {
   webPage: {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Real Love Stories, Romantic Stories & Emotional Love Journeys | LoveVerse",
+    name: "Romantic Stories & Emotional Love Journeys | LoveVerse",
     description:
-      "Discover real love stories, soulmate journeys, romantic memories, proposal stories, heartbreak experiences and emotional love stories from around the world.",
+      "Explore LoveVerse relationship narratives, soulmate journeys, romantic stories, proposal stories, heartbreak, and emotional connection.",
     url: buildCanonicalUrl("/love-stories"),
     publisher: {
       "@type": "Organization",
@@ -225,17 +225,17 @@ const jsonLd = {
     url: "https://www.myloveverse.com",
     logo: "https://www.myloveverse.com/logo.png",
     description:
-      "Discover real love stories, romantic stories, soulmate journeys and emotional memories.",
+      "Explore relationship narratives, romantic stories, soulmate journeys, and emotional memories.",
     sameAs: ["https://instagram.com/myloveverseofficial"],
   },
   itemList: {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Popular Love Stories",
-    description: "Most read love stories this month on LoveVerse",
+    name: "Curated Love Story Highlights",
+    description: "A selection of stories highlighted by LoveVerse's editorial team.",
     url: buildCanonicalUrl("/love-stories"),
-    numberOfItems: popularStories.length,
-    itemListElement: popularStories.map((story, index) => ({
+    numberOfItems: curatedStories.length,
+    itemListElement: curatedStories.map((story, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: story.title,
@@ -347,10 +347,10 @@ export default function LoveStoriesPage() {
         {/* 7. LOVEVERSE COLLECTIONS - Editorial list layout */}
         <LoveVerseCollections />
 
-        {/* 8. POPULAR STORIES - 4 most read this month */}
+        {/* 8. POPULAR STORIES - curated highlights */}
         <MinimalRelatedArticles
-          articles={popularStories}
-          title="Most Read This Month"
+          articles={curatedStories}
+          title="Curated Love Story Highlights"
         />
 
         {/* 9. TRUST SIGNALS - Editorial Process, Fact Checking, Why Trust */}
@@ -372,7 +372,7 @@ export default function LoveStoriesPage() {
             <Link href="/love-stories/long-distance-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Long Distance Stories</Link>
             <Link href="/love-stories/college-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">College Love Stories</Link>
             <Link href="/love-stories/romantic-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Romantic Stories</Link>
-            <Link href="/love-stories/real-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Real Love Stories</Link>
+            <Link href="/love-stories/real-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Relationship Stories</Link>
             <Link href="/love-stories/emotional-love-stories" className="px-4 py-3 bg-[#FAFAF8] rounded-xl text-sm text-[#1A1A2E] hover:bg-[#1A1A2E] hover:text-white transition-all text-center">Emotional Stories</Link>
           </div>
           <div className="flex justify-center mt-6">

@@ -54,7 +54,7 @@ const article: Article = {
     "dating-tips-for-introverts",
     "signs-she-likes-you",
     "signs-he-likes-you",
-    "relationship-communication-tips",
+    "how-to-strengthen-a-relationship",
   ],
   factChecked: true,
   factCheckedBy: "LoveVerse Relationship Editorial Team",

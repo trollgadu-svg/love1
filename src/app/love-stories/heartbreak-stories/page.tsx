@@ -1,15 +1,13 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
 import { heartbreakStories } from "../data/heartbreakStories"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://www.myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889969/pexels-israyosoy-30938085_xgowap.jpg";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: optimizedTitle || "Heartbreak Stories – Real Breakup Recovery Stories & Emotional Healing | LoveVerse",
+  title:"Heartbreak Stories – Real Breakup Recovery Stories & Emotional Healing | LoveVerse",
   description: "Read real heartbreak stories about breakup recovery, moving on after heartbreak, and emotional healing. Explore authentic breakup experiences, sad love stories, and the quiet strength found after love ends.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
@@ -106,7 +104,7 @@ export default function Page() {
       }}
       faqs={[
         { question: "Can heartbreak stories help me heal?", answer: "Yes. Reading about others who have survived similar pain can provide comfort, perspective, and hope for your own healing journey." },
-        { question: "Are these stories real?", answer: "Yes. Heartbreak stories on LoveVerse are shared by real people who experienced real loss and found the courage to write about it." },
+        { question: "How do heartbreak stories help readers?", answer: "Heartbreak stories can be deeply validating. They help readers feel seen, process loss, and remember that healing is not linear but possible." },
         { question: "Will reading heartbreak stories make me sad?", answer: "They may bring up emotions, but many readers find these stories cathartic and healing rather than simply sad." },
         { question: "How long does it take to heal from heartbreak?", answer: "Healing is different for everyone. These stories show that there is no timeline—only your own unique journey toward peace." },
         { question: "Can heartbreak stories teach me about love?", answer: "Absolutely. Understanding heartbreak helps us understand love more deeply—what we need, what we deserve, and how to build healthier relationships." },

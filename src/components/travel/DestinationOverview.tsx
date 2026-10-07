@@ -2,7 +2,6 @@
 
 import { TravelDestination } from "@/types/travel";
 import {
-  Heart,
   CalendarDays,
   Wallet,
 } from "lucide-react";
@@ -67,42 +66,11 @@ export default function DestinationOverview({
           mt-12
           grid
           grid-cols-1
-          sm:grid-cols-3
+          sm:grid-cols-2
           gap-4
           sm:gap-5
         "
         >
-
-          {/* Romance */}
-
-          <div
-            className="
-            bg-white/70
-            backdrop-blur-xl
-            border
-            border-pink-100
-            rounded-3xl
-            p-6
-            text-center
-          "
-          >
-            <div className="flex justify-center">
-              <Heart
-                className="text-[#ff2f7b]"
-                size={24}
-              />
-            </div>
-
-            <div className="mt-4 text-[11px] uppercase tracking-[0.15em] font-black text-[#ff2f7b]">
-              Romance Score
-            </div>
-
-            <div className="mt-3 text-[clamp(26px,4vw,44px)] font-black text-[#09122C]">
-              {destination.romanceScore}
-              <span className="text-[clamp(14px,2vw,22px)]">/10</span>
-            </div>
-
-          </div>
 
           {/* Best Time */}
 
@@ -186,24 +154,6 @@ export default function DestinationOverview({
           "
           >
             {destination.excerpt}
-          </p>
-
-          <p
-            className="
-            mt-8
-            text-[#5d6475]
-            text-base
-            sm:text-lg
-            leading-[1.8]
-          "
-          >
-            Discover breathtaking scenery,
-            unforgettable experiences,
-            world-class luxury stays,
-            romantic dining,
-            and extraordinary moments
-            designed for couples seeking memories
-            that last a lifetime.
           </p>
 
         </div>

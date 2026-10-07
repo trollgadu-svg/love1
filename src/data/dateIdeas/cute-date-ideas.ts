@@ -13,7 +13,8 @@ export const cuteDateIdeas = [
 
   romanceScore: 9,
 
-  budget: "₹₹500 - ₹₹15,000 ($7 - $200)",
+  budget:
+    "From simple at-home dates to paid experiences; costs vary by activity and location.",
 
   duration: "2-12 Hours",
 

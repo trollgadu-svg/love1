@@ -1,0 +1,5797 @@
+{
+ "inventory": {
+  "totalSitemap": 485,
+  "gscRows": 473,
+  "gscNotInSitemap": 24,
+  "sections": {
+   "static/other": 13,
+   "tools/surprise": 8,
+   "love-stories": 59,
+   "proposal-ideas": 64,
+   "proposal-speeches": 10,
+   "quotes": 25,
+   "love-games": 3,
+   "date-ideas": 64,
+   "gifts": 23,
+   "travel": 49,
+   "compare": 4,
+   "would-you-rather": 8,
+   "attachment-style": 4,
+   "love-tools": 22,
+   "relationship-advice": 72,
+   "love-letters": 20,
+   "messages": 48,
+   "proposal-ideas-bangalore-proposal-ideas": 1,
+   "kolkata-proposal-ideas": 1,
+   "cute-date-ideas": 1,
+   "data-ideas": 1,
+   "long-distance-would-you-rather-questions-for-couples": 1,
+   "proposal-speech": 2,
+   "proposal-speech-examples-theyll-remember-forever": 1,
+   "proposal-speech-for-girlfriend": 1,
+   "proposal-sweets": 1,
+   "pune-proposal-ideas": 1,
+   "real-proposals": 1,
+   "relationship-advice?q=%7Bsearch_term_string%7D": 1
+  },
+  "clusters": {
+   "ls-hub": {
+    "name": "Love story category hubs",
+    "pages": 9
+   },
+   "pi-hub": {
+    "name": "Proposal idea category hubs",
+    "pages": 5
+   },
+   "pi-city": {
+    "name": "Proposal ideas city pages (city + template)",
+    "pages": 20
+   },
+   "pi-scenario": {
+    "name": "Proposal single-scenario pages (object/place + template)",
+    "pages": 38
+   },
+   "ps-cat": {
+    "name": "Proposal speech category listicles",
+    "pages": 9
+   },
+   "quotes-cat": {
+    "name": "Quote category listicles",
+    "pages": 24
+   },
+   "lg": {
+    "name": "Love games",
+    "pages": 2
+   },
+   "ls-story": {
+    "name": "Individual story pages (story + template)",
+    "pages": 49
+   },
+   "di-hub": {
+    "name": "Date idea category hubs",
+    "pages": 23
+   },
+   "di-anniv": {
+    "name": "Anniversary date scenario pages (scenario + template)",
+    "pages": 10
+   },
+   "di-other": {
+    "name": "Date ideas other pages",
+    "pages": 15
+   },
+   "di-city": {
+    "name": "City date pages (city + template)",
+    "pages": 15
+   },
+   "gifts-cat": {
+    "name": "Gift category listicles",
+    "pages": 17
+   },
+   "gifts-price": {
+    "name": "Gift price-tier pages (budget + template)",
+    "pages": 5
+   },
+   "travel-hub": {
+    "name": "Travel hubs",
+    "pages": 7
+   },
+   "tr-honeymoon": {
+    "name": "Honeymoon destination guides (place + template)",
+    "pages": 13
+   },
+   "tr-proposal": {
+    "name": "Proposal destination guides (place + template)",
+    "pages": 13
+   },
+   "tr-romantic": {
+    "name": "Romantic destination guides (place + template)",
+    "pages": 16
+   },
+   "compare": {
+    "name": "Compare pages (X vs Y)",
+    "pages": 4
+   },
+   "wyr": {
+    "name": "Would You Rather variants",
+    "pages": 8
+   },
+   "attach-arch": {
+    "name": "Attachment style archetype pages",
+    "pages": 4
+   },
+   "lt-hub": {
+    "name": "Love tool category hubs",
+    "pages": 4
+   },
+   "lt-tool": {
+    "name": "Love tools / calculators",
+    "pages": 17
+   },
+   "ra-hub": {
+    "name": "Relationship advice category hubs",
+    "pages": 20
+   },
+   "ra-article": {
+    "name": "Relationship advice articles",
+    "pages": 51
+   },
+   "ll-cat": {
+    "name": "Love letter category listicles",
+    "pages": 19
+   },
+   "msg-cat": {
+    "name": "Message category listicles",
+    "pages": 47
+   }
+  }
+ },
+ "groupA": [
+  {
+   "path": "/contact",
+   "impr": null
+  },
+  {
+   "path": "/affiliate-disclosure",
+   "impr": null
+  },
+  {
+   "path": "/faq",
+   "impr": null
+  },
+  {
+   "path": "/privacy-policy",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advisor",
+   "impr": null
+  },
+  {
+   "path": "/anniversary-surprise",
+   "impr": null
+  },
+  {
+   "path": "/proposal-surprise",
+   "impr": null
+  },
+  {
+   "path": "/create-surprise-page",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/submit",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/beach-proposals",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/adventure-proposals",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/destination-proposals",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/fairy-light-balcony-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/photo-gallery-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/surprise-ring-box-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/car-boot-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/cinema-hall-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/drone-proposal-idea",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/proposal-during-vacation",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/road-trip-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/proposal-under-fireworks",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/helicopter-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/mountain-view-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/bookstore-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/starry-night-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/private-island-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/campfire-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/sunflower-field-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/boat-lake-proposal",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/hot-air-balloon-proposal",
+   "impr": null
+  },
+  {
+   "path": "/quotes/funny-anniversary-quotes",
+   "impr": null
+  },
+  {
+   "path": "/quotes/good-morning-love-quotes",
+   "impr": 0
+  },
+  {
+   "path": "/quotes/instagram-anniversary-captions",
+   "impr": null
+  },
+  {
+   "path": "/quotes/instagram-captions",
+   "impr": null
+  },
+  {
+   "path": "/quotes/short-anniversary-captions",
+   "impr": null
+  },
+  {
+   "path": "/quotes/short-love-quotes",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/real-love-stories",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/heartbreak-stories",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/college-love-stories",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/long-distance-love-stories",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-train-station-that-changed-my-life",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-library-note-that-found-me",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-photograph-that-waited-twenty-years",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-wrong-number-that-became-my-forever",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-seat-27a-love-story",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-lost-wallet-that-found-love",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-last-message-she-never-replied-to",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-wedding-invitation-with-her-name",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/i-still-look-for-her-in-crowds",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-last-message-i-never-sent",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-bench-by-the-lake",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-phone-number-i-still-remember",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-letter-i-found-ten-years-later",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-night-we-danced-under-city-lights",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-sunflower-garden-promise",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-bookstore-date-we-never-planned",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-stargazing-night-that-changed-everything",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-lake-house-weekend-that-became-forever",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-ring-hidden-inside-the-book",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-stars-spelled-will-you-marry-me",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-art-gallery-with-one-final-picture",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-girl-who-felt-like-home",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-bench-by-the-river-where-we-found-each-other",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-map-of-places-we-never-planned",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-voice-note-i-never-deleted",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-song-we-kept-finding",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-girl-from-the-last-bench",
+   "impr": 0
+  },
+  {
+   "path": "/love-stories/the-notes-she-never-knew-i-kept",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-canteen-table-by-the-window",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/eight-thousand-kilometers-between-us",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-city-lights-we-watched-through-screens",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-calendar-full-of-countdowns",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-two-coffees-we-drank-alone",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-map-covered-in-pins",
+   "impr": null
+  },
+  {
+   "path": "/love-stories/the-shared-journal-across-oceans",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/first-date-ideas",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/sunset-sailboat-anniversary",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/city-culture-evening-anniversary",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/rooftop-stargazing-anniversary",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/riverfront-sunset-cruise-anniversary",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/long-distance-date-ideas",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/winter-date-ideas",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/cheap-date-ideas",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/summer-date-ideas",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/indoor-date-ideas",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/proposal-date-ideas",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/honeymoon-date-ideas",
+   "impr": null
+  },
+  {
+   "path": "/date-ideas/santorini",
+   "impr": null
+  },
+  {
+   "path": "/gifts/experience-gifts",
+   "impr": null
+  },
+  {
+   "path": "/gifts/under-10000",
+   "impr": null
+  },
+  {
+   "path": "/gifts/personalized-romantic-gifts",
+   "impr": null
+  },
+  {
+   "path": "/gifts/luxury-romantic-gifts",
+   "impr": null
+  },
+  {
+   "path": "/travel",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations",
+   "impr": null
+  },
+  {
+   "path": "/travel/best-proposal-destinations",
+   "impr": null
+  },
+  {
+   "path": "/travel/best-romantic-destinations",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/bali-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/switzerland-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/santorini-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/kashmir-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/kerala-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/dubai-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/thailand-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/paris-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/udaipur-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/goa-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/munnar-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/honeymoon-destinations/manali-honeymoon-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/paris-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/santorini-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/bali-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/kashmir-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/udaipur-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/munnar-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/manali-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/alleppey-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/proposal-destinations/coorg-proposal-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/paris-for-couples",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/santorini-romance-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/venice-for-couples",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/prague-romance-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/mauritius-romance-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/udaipur-romance-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/ooty-romance-guide",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/bora-bora-for-couples",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/top-romantic-lake-como-getaway-for-couples",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/amalfi-coast-for-couples",
+   "impr": null
+  },
+  {
+   "path": "/travel/romantic-destinations/kashmir-for-couples",
+   "impr": null
+  },
+  {
+   "path": "/compare/maldives-vs-bali",
+   "impr": null
+  },
+  {
+   "path": "/compare/paris-vs-santorini",
+   "impr": null
+  },
+  {
+   "path": "/would-you-rather-couples",
+   "impr": null
+  },
+  {
+   "path": "/would-you-rather-couples-funny",
+   "impr": null
+  },
+  {
+   "path": "/would-you-rather-couples-deep",
+   "impr": null
+  },
+  {
+   "path": "/would-you-rather-couples-spicy",
+   "impr": null
+  },
+  {
+   "path": "/would-you-rather-new-couples",
+   "impr": null
+  },
+  {
+   "path": "/attachment-style-test",
+   "impr": null
+  },
+  {
+   "path": "/attachment-style/secure",
+   "impr": null
+  },
+  {
+   "path": "/attachment-style/anxious",
+   "impr": null
+  },
+  {
+   "path": "/attachment-style/fearful-avoidant",
+   "impr": null
+  },
+  {
+   "path": "/love-tools/categories/relationship-health",
+   "impr": null
+  },
+  {
+   "path": "/love-tools/categories/compatibility-calculators",
+   "impr": null
+  },
+  {
+   "path": "/love-tools/red-flag-test",
+   "impr": null
+  },
+  {
+   "path": "/love-tools/love-bombing-test",
+   "impr": null
+  },
+  {
+   "path": "/love-tools/crush-compatibility-test",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/red-flags",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/green-flags",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/communication",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/trust",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/dating-tips",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/long-distance",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/marriage",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/emotional-intimacy",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/self-love",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/attachment-styles",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/conflict-resolution",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/problem-solving",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/relationship-health",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/family-relationships",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/healthy-relationships",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/red-flags/relationship-red-flags",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/green-flags/green-flags-healthy-relationship",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/trust/rebuilding-trust-after-betrayal",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/communication/how-to-communicate-better-in-a-relationship",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/conflict-resolution/how-to-resolve-conflict",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/problem-solving/how-to-fix-a-relationship",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/relationship-health/signs-of-unhealthy-relationship",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/love-and-attraction/how-to-know-if-someone-loves-you",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/dating-tips/signs-he-likes-you",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/dating-tips/signs-she-likes-you",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/breakups/how-to-get-over-a-breakup",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/first-relationships/first-relationship-advice",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/attachment-styles/attachment-styles-in-relationships",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/boundaries/healthy-boundaries-in-relationships",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/self-love/self-love-in-relationships",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/family-relationships/family-relationships-for-couples",
+   "impr": 0
+  },
+  {
+   "path": "/relationship-advice/dating-tips/first-date-questions",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/dating-tips/how-to-flirt",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/dating-tips/signs-someone-is-losing-interest",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/boundaries/healthy-relationship-boundaries",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/communication/why-relationships-fail",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/dating-tips/dating-tips-for-introverts",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/trust/relationship-anxiety",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/communication/how-to-strengthen-a-relationship",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/emotional-intimacy/love-languages",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/red-flags/signs-of-a-toxic-relationship",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide",
+   "impr": 0
+  },
+  {
+   "path": "/relationship-advice/love-and-attraction/how-to-know-if-you-are-in-love",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/trust/how-to-apologize",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/healthy-relationships/is-my-relationship-healthy",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/healthy-relationships/relationship-goals",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/communication/how-to-be-a-better-partner",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/trust/how-to-deal-with-jealousy-in-a-relationship",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/dating-tips/first-date-tips",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
+   "impr": null
+  },
+  {
+   "path": "/relationship-advice/breakups/no-contact-rule",
+   "impr": null
+  },
+  {
+   "path": "/love-letters/love-letters-for-boyfriend",
+   "impr": null
+  },
+  {
+   "path": "/love-letters/love-letters-for-husband",
+   "impr": null
+  },
+  {
+   "path": "/love-letters/good-morning-love-letters",
+   "impr": null
+  },
+  {
+   "path": "/love-letters/birthday-love-letters",
+   "impr": null
+  },
+  {
+   "path": "/messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/love-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/miss-you-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/thinking-of-you-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/sorry-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/apology-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/thank-you-love-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/appreciation-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/wedding-anniversary-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/proposal-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/valentine-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/wedding-wishes",
+   "impr": null
+  },
+  {
+   "path": "/messages/marriage-wishes",
+   "impr": null
+  },
+  {
+   "path": "/messages/relationship-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/flirty-text-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/deep-love-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/i-love-you-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/good-luck-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/get-well-soon-love-messages",
+   "impr": null
+  },
+  {
+   "path": "/messages/morning-texts-for-her",
+   "impr": null
+  },
+  {
+   "path": "/messages/morning-texts-for-him",
+   "impr": null
+  },
+  {
+   "path": "/messages/paragraphs-for-boyfriend",
+   "impr": null
+  },
+  {
+   "path": "/proposal-ideas/beach-picnic-proposal",
+   "impr": 1
+  },
+  {
+   "path": "/quotes/sad-love-quotes",
+   "impr": 1
+  },
+  {
+   "path": "/love-stories/the-photograph-i-could-never-delete",
+   "impr": 1
+  },
+  {
+   "path": "/love-stories/the-song-i-still-skip",
+   "impr": 1
+  },
+  {
+   "path": "/love-stories/the-letter-hidden-in-every-place",
+   "impr": 1
+  },
+  {
+   "path": "/love-stories/the-cinema-screen-that-changed-our-lives",
+   "impr": 1
+  },
+  {
+   "path": "/love-stories/the-lighthouse-at-the-edge-of-the-sea",
+   "impr": 1
+  },
+  {
+   "path": "/date-ideas/vienna",
+   "impr": 1
+  },
+  {
+   "path": "/gifts/gifts-for-boyfriend",
+   "impr": 1
+  },
+  {
+   "path": "/travel/romantic-destinations/kyoto-romance-guide",
+   "impr": 1
+  },
+  {
+   "path": "/travel/romantic-destinations/bali-for-couples",
+   "impr": 1
+  },
+  {
+   "path": "/attachment-style/avoidant",
+   "impr": 1
+  },
+  {
+   "path": "/love-tools/zodiac-compatibility-calculator",
+   "impr": 1
+  },
+  {
+   "path": "/relationship-advice/maintenance",
+   "impr": 1
+  },
+  {
+   "path": "/relationship-advice/marriage/marriage-advice-for-lasting-love",
+   "impr": 1
+  },
+  {
+   "path": "/relationship-advice/communication/relationship-communication-tips",
+   "impr": 1
+  },
+  {
+   "path": "/love-letters/love-letters-for-wife",
+   "impr": 1
+  },
+  {
+   "path": "/love-letters/long-distance-love-letters",
+   "impr": 1
+  },
+  {
+   "path": "/cute-date-ideas",
+   "impr": 1
+  },
+  {
+   "path": "/data-ideas/kolkata",
+   "impr": 1
+  },
+  {
+   "path": "/long-distance-would-you-rather-questions-for-couples",
+   "impr": 1
+  },
+  {
+   "path": "/love-letters/love-letters-for-wife-deep-romantic",
+   "impr": 1
+  },
+  {
+   "path": "/love-tools/爱情测试-zodiac-compatibility-calculator",
+   "impr": 1
+  },
+  {
+   "path": "/messages/early-night-texts-for-her",
+   "impr": 1
+  },
+  {
+   "path": "/proposal-speech",
+   "impr": 1
+  },
+  {
+   "path": "/proposal-speech-examples-theyll-remember-forever",
+   "impr": 1
+  },
+  {
+   "path": "/proposal-speech-for-girlfriend",
+   "impr": 1
+  },
+  {
+   "path": "/proposal-speech/proposal-speech-for-girlfriend",
+   "impr": 1
+  },
+  {
+   "path": "/proposal-speeches/romantic-proposal-speechs",
+   "impr": 1
+  },
+  {
+   "path": "/proposal-sweets/sweet-proposal-speeches",
+   "impr": 1
+  },
+  {
+   "path": "/pune-proposal-ideas",
+   "impr": 1
+  },
+  {
+   "path": "/real-proposals",
+   "impr": 1
+  },
+  {
+   "path": "/messages/night-texts-for-her/2",
+   "impr": 1
+  },
+  {
+   "path": "/relationship-advice?q=%7Bsearch_term_string%7D",
+   "impr": 1
+  },
+  {
+   "path": "/quotes/quotes-for-husband/4",
+   "impr": 1
+  },
+  {
+   "path": "/contact-us-surprise",
+   "impr": 2
+  },
+  {
+   "path": "/love-stories/the-coffee-shop-promise",
+   "impr": 2
+  },
+  {
+   "path": "/love-stories/the-airport-goodbye-that-lasted-forever",
+   "impr": 2
+  },
+  {
+   "path": "/love-stories/the-house-we-planned-but-never-built",
+   "impr": 2
+  },
+  {
+   "path": "/love-stories/the-letter-she-wrote-before-we-met",
+   "impr": 2
+  },
+  {
+   "path": "/date-ideas/art-gallery-workshop-anniversary",
+   "impr": 2
+  },
+  {
+   "path": "/date-ideas/udaipur",
+   "impr": 2
+  },
+  {
+   "path": "/travel/honeymoon-destinations/maldives-honeymoon-guide",
+   "impr": 2
+  },
+  {
+   "path": "/travel/romantic-destinations/andaman-islands-for-couples",
+   "impr": 2
+  },
+  {
+   "path": "/travel/romantic-destinations/maldives-honeymoon-guide",
+   "impr": 2
+  },
+  {
+   "path": "/travel/romantic-destinations/munnar-romance-guide",
+   "impr": 2
+  },
+  {
+   "path": "/would-you-rather-couples-romantic",
+   "impr": 2
+  },
+  {
+   "path": "/relationship-advice/long-distance/long-distance-relationship-advice",
+   "impr": 2
+  },
+  {
+   "path": "/relationship-advice/dating-tips/how-to-talk-to-your-crush",
+   "impr": 2
+  },
+  {
+   "path": "/relationship-advice/love-and-attraction/how-to-know-if-someone-is-your-soulmate",
+   "impr": 2
+  },
+  {
+   "path": "/messages/engagement-messages",
+   "impr": 2
+  },
+  {
+   "path": "/kolkata-proposal-ideas",
+   "impr": 2
+  },
+  {
+   "path": "/messages/deep-love-messages/2",
+   "impr": 2
+  },
+  {
+   "path": "/messages/romantic-messages/3",
+   "impr": 2
+  },
+  {
+   "path": "/birthday-surprise",
+   "impr": 3
+  },
+  {
+   "path": "/love-stories/the-project-partner-i-never-forgot",
+   "impr": 3
+  },
+  {
+   "path": "/date-ideas/mountain-picnic-hike-anniversary",
+   "impr": 3
+  },
+  {
+   "path": "/date-ideas/shimla",
+   "impr": 3
+  },
+  {
+   "path": "/relationship-advice/trust/how-to-build-trust-in-a-relationship",
+   "impr": 3
+  },
+  {
+   "path": "/proposal-ideas/snowfall-proposal",
+   "impr": 4
+  },
+  {
+   "path": "/quotes/anniversary-quotes",
+   "impr": 4
+  },
+  {
+   "path": "/love-stories/the-lighthouse-sunset-love-story",
+   "impr": 4
+  },
+  {
+   "path": "/date-ideas/cozy-home-movie-night-anniversary",
+   "impr": 4
+  },
+  {
+   "path": "/relationship-advice/dating-tips/how-to-plan-a-first-date",
+   "impr": 4
+  },
+  {
+   "path": "/terms-and-conditions",
+   "impr": 5
+  },
+  {
+   "path": "/sitemap",
+   "impr": 5
+  },
+  {
+   "path": "/proposal-ideas/india",
+   "impr": 5
+  },
+  {
+   "path": "/proposal-ideas/ooty-proposal-ideas",
+   "impr": 5
+  },
+  {
+   "path": "/proposal-ideas/marriage-proposal-ideas-at-home",
+   "impr": 5
+  },
+  {
+   "path": "/proposal-speeches/luxury-proposal-speeches",
+   "impr": 5
+  },
+  {
+   "path": "/date-ideas/private-cooking-class-anniversary",
+   "impr": 5
+  },
+  {
+   "path": "/date-ideas/tokyo",
+   "impr": 5
+  },
+  {
+   "path": "/date-ideas/cappadocia",
+   "impr": 5
+  },
+  {
+   "path": "/travel/proposal-destinations/dubai-proposal-guide",
+   "impr": 5
+  },
+  {
+   "path": "/relationship-advice/boundaries",
+   "impr": 5
+  },
+  {
+   "path": "/share-your-story",
+   "impr": 6
+  },
+  {
+   "path": "/gift-finder",
+   "impr": 6
+  },
+  {
+   "path": "/proposal-ideas/memory-lane-proposal",
+   "impr": 6
+  },
+  {
+   "path": "/proposal-ideas/flash-mob-proposal",
+   "impr": 6
+  },
+  {
+   "path": "/love-stories/the-train-to-college-and-her",
+   "impr": 6
+  },
+  {
+   "path": "/date-ideas/luxury-spa-wellness-anniversary",
+   "impr": 6
+  },
+  {
+   "path": "/date-ideas/dubai",
+   "impr": 6
+  },
+  {
+   "path": "/travel/honeymoon-destinations",
+   "impr": 6
+  },
+  {
+   "path": "/compare/goa-vs-maldives",
+   "impr": 6
+  },
+  {
+   "path": "/relationship-advice/breakups",
+   "impr": 6
+  },
+  {
+   "path": "/relationship-advice/first-relationships",
+   "impr": 6
+  },
+  {
+   "path": "/love-stories/some-goodbyes-never-end",
+   "impr": 7
+  },
+  {
+   "path": "/date-ideas/vineyard-wine-tasting-anniversary",
+   "impr": 7
+  },
+  {
+   "path": "/travel/proposal-destinations/goa-proposal-guide",
+   "impr": 7
+  },
+  {
+   "path": "/messages/congratulations-messages",
+   "impr": 7
+  },
+  {
+   "path": "/quotes/soulmate-quotes/2",
+   "impr": 7
+  },
+  {
+   "path": "/disclaimer",
+   "impr": 8
+  },
+  {
+   "path": "/proposal-ideas/simple-proposal-ideas",
+   "impr": 8
+  },
+  {
+   "path": "/proposal-ideas/cafe-surprise-proposal",
+   "impr": 8
+  },
+  {
+   "path": "/date-ideas/ooty",
+   "impr": 8
+  },
+  {
+   "path": "/date-ideas/pune",
+   "impr": 9
+  },
+  {
+   "path": "/date-ideas/swiss-alps",
+   "impr": 9
+  },
+  {
+   "path": "/editorial-policy",
+   "impr": 10
+  },
+  {
+   "path": "/proposal-ideas/airport-surprise-proposal",
+   "impr": 10
+  },
+  {
+   "path": "/proposal-ideas/museum-proposal",
+   "impr": 10
+  },
+  {
+   "path": "/love-stories/the-college-days-that-changed-us",
+   "impr": 10
+  },
+  {
+   "path": "/date-ideas/kyoto",
+   "impr": 10
+  },
+  {
+   "path": "/relationship-advice",
+   "impr": 10
+  },
+  {
+   "path": "/messages/birthday-messages-for-husband",
+   "impr": 12
+  },
+  {
+   "path": "/proposal-ideas/proposal-during-concert",
+   "impr": 14
+  },
+  {
+   "path": "/proposal-ideas/library-proposal",
+   "impr": 14
+  },
+  {
+   "path": "/date-ideas/kerala",
+   "impr": 14
+  },
+  {
+   "path": "/date-ideas/rome",
+   "impr": 14
+  },
+  {
+   "path": "/travel/best-honeymoon-destinations",
+   "impr": 14
+  },
+  {
+   "path": "/date-ideas/jaipur",
+   "impr": 15
+  },
+  {
+   "path": "/date-ideas/prague",
+   "impr": 15
+  },
+  {
+   "path": "/relationship-advice/trust/how-to-build-trust",
+   "impr": 18
+  },
+  {
+   "path": "/date-ideas/manali",
+   "impr": 19
+  },
+  {
+   "path": "/relationship-advice/communication/how-to-save-a-relationship",
+   "impr": 19
+  },
+  {
+   "path": "/proposal-ideas/home-decoration-proposal",
+   "impr": 20
+  },
+  {
+   "path": "/date-ideas/romantic-date-ideas",
+   "impr": 20
+  },
+  {
+   "path": "/gifts/under-1000",
+   "impr": 20
+  },
+  {
+   "path": "/messages/new-year-love-messages",
+   "impr": 20
+  },
+  {
+   "path": "/proposal-ideas/candlelight-dinner-proposal",
+   "impr": 21
+  },
+  {
+   "path": "/would-you-rather-couples-married",
+   "impr": 21
+  },
+  {
+   "path": "/date-ideas/maldives",
+   "impr": 22
+  },
+  {
+   "path": "/date-ideas/venice",
+   "impr": 22
+  },
+  {
+   "path": "/gifts/gifts-for-wife",
+   "impr": 22
+  },
+  {
+   "path": "/travel/proposal-destinations/maldives-proposal-guide",
+   "impr": 23
+  },
+  {
+   "path": "/date-ideas/world",
+   "impr": 27
+  },
+  {
+   "path": "/date-ideas/india",
+   "impr": 28
+  },
+  {
+   "path": "/relationship-advice/communication/how-to-stop-fighting",
+   "impr": 32
+  },
+  {
+   "path": "/gifts/christmas-gifts",
+   "impr": 33
+  },
+  {
+   "path": "/messages/birthday-messages-for-wife",
+   "impr": 33
+  },
+  {
+   "path": "/messages/good-morning-messages",
+   "impr": 35
+  },
+  {
+   "path": "/messages/night-texts-for-him",
+   "impr": 35
+  },
+  {
+   "path": "/love-tools/relationship-readiness-test",
+   "impr": 36
+  },
+  {
+   "path": "/quotes/marriage-quotes",
+   "impr": 37
+  },
+  {
+   "path": "/gifts/wedding-gifts",
+   "impr": 37
+  },
+  {
+   "path": "/proposal-ideas/proposal-ideas-for-girlfriend",
+   "impr": 40
+  },
+  {
+   "path": "/date-ideas/valentine-date-ideas",
+   "impr": 40
+  },
+  {
+   "path": "/love-stories/soulmate-stories",
+   "impr": 41
+  },
+  {
+   "path": "/love-letters/valentines-love-letters",
+   "impr": 44
+  },
+  {
+   "path": "/proposal-ideas/low-budget-proposal-ideas",
+   "impr": 45
+  },
+  {
+   "path": "/proposal-ideas/rain-proposal-idea",
+   "impr": 45
+  },
+  {
+   "path": "/love-stories/proposal-stories",
+   "impr": 45
+  },
+  {
+   "path": "/date-ideas/at-home-date-ideas",
+   "impr": 45
+  },
+  {
+   "path": "/gifts/birthday-gifts",
+   "impr": 45
+  },
+  {
+   "path": "/date-ideas/christmas-date-ideas",
+   "impr": 47
+  },
+  {
+   "path": "/relationship-advice/love-and-attraction",
+   "impr": 47
+  }
+ ],
+ "groupB": [
+  {
+   "path": "/proposal-ideas/beach-picnic-proposal",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/quotes/sad-love-quotes",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-photograph-i-could-never-delete",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-song-i-still-skip",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-letter-hidden-in-every-place",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-cinema-screen-that-changed-our-lives",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-lighthouse-at-the-edge-of-the-sea",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/vienna",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/gifts/gifts-for-boyfriend",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/romantic-destinations/kyoto-romance-guide",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/romantic-destinations/bali-for-couples",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/attachment-style/avoidant",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-tools/zodiac-compatibility-calculator",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/maintenance",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/marriage/marriage-advice-for-lasting-love",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/communication/relationship-communication-tips",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-letters/love-letters-for-wife",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-letters/long-distance-love-letters",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas-bangalore-proposal-ideas",
+   "impr": 1,
+   "clicks": 1
+  },
+  {
+   "path": "/cute-date-ideas",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/data-ideas/kolkata",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/long-distance-would-you-rather-questions-for-couples",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-letters/love-letters-for-wife-deep-romantic",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/love-tools/爱情测试-zodiac-compatibility-calculator",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/early-night-texts-for-her",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-speech",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-speech-examples-theyll-remember-forever",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-speech-for-girlfriend",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-speech/proposal-speech-for-girlfriend",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-speeches/romantic-proposal-speechs",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-sweets/sweet-proposal-speeches",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/pune-proposal-ideas",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/real-proposals",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/night-texts-for-her/2",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice?q=%7Bsearch_term_string%7D",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/quotes/quotes-for-husband/4",
+   "impr": 1,
+   "clicks": 0
+  },
+  {
+   "path": "/contact-us-surprise",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-coffee-shop-promise",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-airport-goodbye-that-lasted-forever",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-house-we-planned-but-never-built",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-letter-she-wrote-before-we-met",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/art-gallery-workshop-anniversary",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/udaipur",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/honeymoon-destinations/maldives-honeymoon-guide",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/romantic-destinations/andaman-islands-for-couples",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/romantic-destinations/maldives-honeymoon-guide",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/romantic-destinations/munnar-romance-guide",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/would-you-rather-couples-romantic",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/long-distance/long-distance-relationship-advice",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/dating-tips/how-to-talk-to-your-crush",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/love-and-attraction/how-to-know-if-someone-is-your-soulmate",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/engagement-messages",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/kolkata-proposal-ideas",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/deep-love-messages/2",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/romantic-messages/3",
+   "impr": 2,
+   "clicks": 0
+  },
+  {
+   "path": "/birthday-surprise",
+   "impr": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-project-partner-i-never-forgot",
+   "impr": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/mountain-picnic-hike-anniversary",
+   "impr": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/shimla",
+   "impr": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/trust/how-to-build-trust-in-a-relationship",
+   "impr": 3,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/snowfall-proposal",
+   "impr": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/quotes/anniversary-quotes",
+   "impr": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-lighthouse-sunset-love-story",
+   "impr": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/cozy-home-movie-night-anniversary",
+   "impr": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/dating-tips/how-to-plan-a-first-date",
+   "impr": 4,
+   "clicks": 0
+  },
+  {
+   "path": "/terms-and-conditions",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/sitemap",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/india",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/ooty-proposal-ideas",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/marriage-proposal-ideas-at-home",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-speeches/luxury-proposal-speeches",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/private-cooking-class-anniversary",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/tokyo",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/cappadocia",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/proposal-destinations/dubai-proposal-guide",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/boundaries",
+   "impr": 5,
+   "clicks": 0
+  },
+  {
+   "path": "/share-your-story",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/gift-finder",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/memory-lane-proposal",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/flash-mob-proposal",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-train-to-college-and-her",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/luxury-spa-wellness-anniversary",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/dubai",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/honeymoon-destinations",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/compare/goa-vs-maldives",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/breakups",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/first-relationships",
+   "impr": 6,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/some-goodbyes-never-end",
+   "impr": 7,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/vineyard-wine-tasting-anniversary",
+   "impr": 7,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/proposal-destinations/goa-proposal-guide",
+   "impr": 7,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/congratulations-messages",
+   "impr": 7,
+   "clicks": 0
+  },
+  {
+   "path": "/quotes/soulmate-quotes/2",
+   "impr": 7,
+   "clicks": 0
+  },
+  {
+   "path": "/disclaimer",
+   "impr": 8,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/simple-proposal-ideas",
+   "impr": 8,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/cafe-surprise-proposal",
+   "impr": 8,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/ooty",
+   "impr": 8,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/pune",
+   "impr": 9,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/swiss-alps",
+   "impr": 9,
+   "clicks": 0
+  },
+  {
+   "path": "/love-tools/flirting-style-quiz",
+   "impr": 9,
+   "clicks": 1
+  },
+  {
+   "path": "/editorial-policy",
+   "impr": 10,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/airport-surprise-proposal",
+   "impr": 10,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/museum-proposal",
+   "impr": 10,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/the-college-days-that-changed-us",
+   "impr": 10,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/kyoto",
+   "impr": 10,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice",
+   "impr": 10,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/visakhapatnam-proposal-ideas",
+   "impr": 11,
+   "clicks": 1
+  },
+  {
+   "path": "/messages/birthday-messages-for-husband",
+   "impr": 12,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/proposal-during-concert",
+   "impr": 14,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/library-proposal",
+   "impr": 14,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/kerala",
+   "impr": 14,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/rome",
+   "impr": 14,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/best-honeymoon-destinations",
+   "impr": 14,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/proposal-destinations/ooty-proposal-guide",
+   "impr": 14,
+   "clicks": 2
+  },
+  {
+   "path": "/messages/good-night-messages",
+   "impr": 14,
+   "clicks": 1
+  },
+  {
+   "path": "/date-ideas/jaipur",
+   "impr": 15,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/prague",
+   "impr": 15,
+   "clicks": 0
+  },
+  {
+   "path": "/company",
+   "impr": 16,
+   "clicks": 1
+  },
+  {
+   "path": "/date-ideas/kolkata",
+   "impr": 16,
+   "clicks": 1
+  },
+  {
+   "path": "/relationship-advice/trust/how-to-build-trust",
+   "impr": 18,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/manali",
+   "impr": 19,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/communication/how-to-save-a-relationship",
+   "impr": 19,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/kochi-proposal-ideas",
+   "impr": 20,
+   "clicks": 1
+  },
+  {
+   "path": "/proposal-ideas/home-decoration-proposal",
+   "impr": 20,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/romantic-date-ideas",
+   "impr": 20,
+   "clicks": 0
+  },
+  {
+   "path": "/gifts/under-1000",
+   "impr": 20,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/new-year-love-messages",
+   "impr": 20,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/manali-proposal-ideas",
+   "impr": 21,
+   "clicks": 5
+  },
+  {
+   "path": "/proposal-ideas/candlelight-dinner-proposal",
+   "impr": 21,
+   "clicks": 0
+  },
+  {
+   "path": "/would-you-rather-couples-married",
+   "impr": 21,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/maldives",
+   "impr": 22,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/venice",
+   "impr": 22,
+   "clicks": 0
+  },
+  {
+   "path": "/gifts/gifts-for-wife",
+   "impr": 22,
+   "clicks": 0
+  },
+  {
+   "path": "/travel/proposal-destinations/maldives-proposal-guide",
+   "impr": 23,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/shimla-proposal-ideas",
+   "impr": 25,
+   "clicks": 1
+  },
+  {
+   "path": "/date-ideas/world",
+   "impr": 27,
+   "clicks": 0
+  },
+  {
+   "path": "/love-tools/couple-bucket-list-generator",
+   "impr": 27,
+   "clicks": 3
+  },
+  {
+   "path": "/date-ideas/india",
+   "impr": 28,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/pondicherry",
+   "impr": 28,
+   "clicks": 2
+  },
+  {
+   "path": "/proposal-ideas/rooftop-candlelight-proposal",
+   "impr": 32,
+   "clicks": 1
+  },
+  {
+   "path": "/date-ideas/paris",
+   "impr": 32,
+   "clicks": 1
+  },
+  {
+   "path": "/relationship-advice/communication/how-to-stop-fighting",
+   "impr": 32,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/mumbai-proposal-ideas",
+   "impr": 33,
+   "clicks": 1
+  },
+  {
+   "path": "/proposal-ideas/aquarium-proposal",
+   "impr": 33,
+   "clicks": 1
+  },
+  {
+   "path": "/gifts/christmas-gifts",
+   "impr": 33,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/birthday-messages-for-wife",
+   "impr": 33,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories",
+   "impr": 34,
+   "clicks": 1
+  },
+  {
+   "path": "/messages/good-morning-messages",
+   "impr": 35,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/night-texts-for-him",
+   "impr": 35,
+   "clicks": 0
+  },
+  {
+   "path": "/love-tools/relationship-readiness-test",
+   "impr": 36,
+   "clicks": 0
+  },
+  {
+   "path": "/quotes/marriage-quotes",
+   "impr": 37,
+   "clicks": 0
+  },
+  {
+   "path": "/gifts/wedding-gifts",
+   "impr": 37,
+   "clicks": 0
+  },
+  {
+   "path": "/love-tools/green-flag-test",
+   "impr": 37,
+   "clicks": 1
+  },
+  {
+   "path": "/proposal-ideas/kolkata-proposal-ideas",
+   "impr": 38,
+   "clicks": 3
+  },
+  {
+   "path": "/proposal-ideas/proposal-ideas-for-girlfriend",
+   "impr": 40,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/valentine-date-ideas",
+   "impr": 40,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/soulmate-stories",
+   "impr": 41,
+   "clicks": 0
+  },
+  {
+   "path": "/love-letters/valentines-love-letters",
+   "impr": 44,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/low-budget-proposal-ideas",
+   "impr": 45,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/rain-proposal-idea",
+   "impr": 45,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/proposal-stories",
+   "impr": 45,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/at-home-date-ideas",
+   "impr": 45,
+   "clicks": 0
+  },
+  {
+   "path": "/gifts/birthday-gifts",
+   "impr": 45,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/christmas-date-ideas",
+   "impr": 47,
+   "clicks": 0
+  },
+  {
+   "path": "/relationship-advice/love-and-attraction",
+   "impr": 47,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/chennai",
+   "impr": 49,
+   "clicks": 2
+  },
+  {
+   "path": "/date-ideas/delhi",
+   "impr": 51,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/goa",
+   "impr": 51,
+   "clicks": 1
+  },
+  {
+   "path": "/messages/birthday-messages-for-boyfriend",
+   "impr": 55,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/night-texts-for-her",
+   "impr": 55,
+   "clicks": 0
+  },
+  {
+   "path": "/love-letters/romantic-love-letters",
+   "impr": 56,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/visakhapatnam",
+   "impr": 57,
+   "clicks": 0
+  },
+  {
+   "path": "/compare/kashmir-vs-manali",
+   "impr": 57,
+   "clicks": 1
+  },
+  {
+   "path": "/proposal-ideas/hyderabad-proposal-ideas",
+   "impr": 60,
+   "clicks": 3
+  },
+  {
+   "path": "/date-ideas/travel-date-ideas",
+   "impr": 63,
+   "clicks": 0
+  },
+  {
+   "path": "/love-stories/romantic-love-stories",
+   "impr": 64,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/goa-proposal-ideas",
+   "impr": 67,
+   "clicks": 4
+  },
+  {
+   "path": "/date-ideas",
+   "impr": 69,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/outdoor-date-ideas",
+   "impr": 69,
+   "clicks": 0
+  },
+  {
+   "path": "/gifts/valentines-day-gifts",
+   "impr": 70,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/luxury-date-ideas",
+   "impr": 73,
+   "clicks": 1
+  },
+  {
+   "path": "/proposal-ideas/chennai-proposal-ideas",
+   "impr": 78,
+   "clicks": 4
+  },
+  {
+   "path": "/gifts/under-500",
+   "impr": 81,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/yacht-proposal",
+   "impr": 82,
+   "clicks": 0
+  },
+  {
+   "path": "/gifts/gifts-for-husband",
+   "impr": 82,
+   "clicks": 0
+  },
+  {
+   "path": "/messages/anniversary-messages",
+   "impr": 82,
+   "clicks": 0
+  },
+  {
+   "path": "/love-games",
+   "impr": 83,
+   "clicks": 5
+  },
+  {
+   "path": "/date-ideas/bangalore",
+   "impr": 90,
+   "clicks": 1
+  },
+  {
+   "path": "/gifts/long-distance-gifts",
+   "impr": 90,
+   "clicks": 1
+  },
+  {
+   "path": "/proposal-ideas/kerala-proposal-ideas",
+   "impr": 92,
+   "clicks": 6
+  },
+  {
+   "path": "/proposal-ideas/beach-sunset-proposal",
+   "impr": 93,
+   "clicks": 3
+  },
+  {
+   "path": "/proposal-speeches/emotional-proposal-speeches",
+   "impr": 95,
+   "clicks": 6
+  },
+  {
+   "path": "/gifts/under-5000",
+   "impr": 95,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/surprise-proposals",
+   "impr": 96,
+   "clicks": 0
+  },
+  {
+   "path": "/gifts/apology-gifts",
+   "impr": 96,
+   "clicks": 3
+  },
+  {
+   "path": "/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved",
+   "impr": 96,
+   "clicks": 1
+  },
+  {
+   "path": "/date-ideas/mumbai",
+   "impr": 99,
+   "clicks": 2
+  },
+  {
+   "path": "/messages/christmas-love-messages",
+   "impr": 99,
+   "clicks": 0
+  },
+  {
+   "path": "/proposal-ideas/garden-proposal-setup",
+   "impr": 101,
+   "clicks": 1
+  },
+  {
+   "path": "/date-ideas/anniversary-date-ideas",
+   "impr": 101,
+   "clicks": 0
+  },
+  {
+   "path": "/love-tools/toxic-relationship-test",
+   "impr": 105,
+   "clicks": 1
+  },
+  {
+   "path": "/messages/soulmate-messages",
+   "impr": 107,
+   "clicks": 3
+  },
+  {
+   "path": "/would-you-rather-couples-long-distance",
+   "impr": 108,
+   "clicks": 6
+  },
+  {
+   "path": "/messages/breakup-messages",
+   "impr": 111,
+   "clicks": 1
+  },
+  {
+   "path": "/love-tools/categories/quizzes",
+   "impr": 112,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/double-date-ideas",
+   "impr": 114,
+   "clicks": 1
+  },
+  {
+   "path": "/proposal-ideas/delhi-proposal-ideas",
+   "impr": 117,
+   "clicks": 8
+  },
+  {
+   "path": "/love-games/couple-quiz",
+   "impr": 121,
+   "clicks": 5
+  },
+  {
+   "path": "/date-ideas/bali",
+   "impr": 124,
+   "clicks": 2
+  },
+  {
+   "path": "/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
+   "impr": 125,
+   "clicks": 0
+  },
+  {
+   "path": "/date-ideas/date-night-ideas",
+   "impr": 128,
+   "clicks": 1
+  },
+  {
+   "path": "/gifts/under-2000",
+   "impr": 138,
+   "clicks": 1
+  },
+  {
+   "path": "/proposal-ideas/birthday-proposal-ideas",
+   "impr": 147,
+   "clicks": 5
+  },
+  {
+   "path": "/proposal-ideas/pune-proposal-ideas",
+   "impr": 148,
+   "clicks": 9
+  },
+  {
+   "path": "/proposal-ideas/jaipur-proposal-ideas",
+   "impr": 154,
+   "clicks": 6
+  },
+  {
+   "path": "/date-ideas/rainy-day-date-ideas",
+   "impr": 178,
+   "clicks": 3
+  },
+  {
+   "path": "/love-letters/first-love-letter",
+   "impr": 183,
+   "clicks": 4
+  },
+  {
+   "path": "/about",
+   "impr": 184,
+   "clicks": 7
+  }
+ ],
+ "groupC": [
+  {
+   "path": "/quotes/friendship-love-quotes",
+   "impr": 831,
+   "ctr": 0,
+   "pos": 22.22
+  },
+  {
+   "path": "/love-tools/love-language-quiz",
+   "impr": 500,
+   "ctr": 0,
+   "pos": 27.97
+  },
+  {
+   "path": "/gifts/gifts-for-girlfriend",
+   "impr": 399,
+   "ctr": 0,
+   "pos": 43.21
+  },
+  {
+   "path": "/gifts",
+   "impr": 363,
+   "ctr": 0,
+   "pos": 42.52
+  },
+  {
+   "path": "/relationship-advice/relationship-health/healthy-relationship-checklist",
+   "impr": 317,
+   "ctr": 0,
+   "pos": 10.42
+  },
+  {
+   "path": "/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy",
+   "impr": 268,
+   "ctr": 0,
+   "pos": 19
+  },
+  {
+   "path": "/messages/romantic-messages",
+   "impr": 268,
+   "ctr": 0,
+   "pos": 7.39
+  },
+  {
+   "path": "/proposal-ideas",
+   "impr": 247,
+   "ctr": 0,
+   "pos": 48.27
+  },
+  {
+   "path": "/quotes/relationship-quotes",
+   "impr": 242,
+   "ctr": 0,
+   "pos": 28.19
+  },
+  {
+   "path": "/proposal-ideas/romantic-proposals",
+   "impr": 221,
+   "ctr": 0,
+   "pos": 42.33
+  }
+ ],
+ "groupD": [
+  {
+   "path": "/love-tools/categories/compatibility-tests",
+   "impr": 2193,
+   "ctr": 0.18,
+   "pos": 35.1
+  },
+  {
+   "path": "/love-tools/relationship-compatibility-test",
+   "impr": 2142,
+   "ctr": 0.09,
+   "pos": 45.75
+  },
+  {
+   "path": "/proposal-ideas/udaipur-proposal-ideas",
+   "impr": 897,
+   "ctr": 0.33,
+   "pos": 10.65
+  },
+  {
+   "path": "/quotes/cute-love-quotes",
+   "impr": 882,
+   "ctr": 0.34,
+   "pos": 19.27
+  },
+  {
+   "path": "/quotes/friendship-love-quotes",
+   "impr": 831,
+   "ctr": 0,
+   "pos": 22.22
+  },
+  {
+   "path": "/love-letters/love-letters-for-girlfriend",
+   "impr": 820,
+   "ctr": 0.37,
+   "pos": 24.84
+  },
+  {
+   "path": "/love-tools/love-language-quiz",
+   "impr": 500,
+   "ctr": 0,
+   "pos": 27.97
+  },
+  {
+   "path": "/date-ideas/cute-date-ideas",
+   "impr": 401,
+   "ctr": 0.25,
+   "pos": 16.88
+  },
+  {
+   "path": "/gifts/gifts-for-girlfriend",
+   "impr": 399,
+   "ctr": 0,
+   "pos": 43.21
+  },
+  {
+   "path": "/gifts",
+   "impr": 363,
+   "ctr": 0,
+   "pos": 42.52
+  },
+  {
+   "path": "/gifts/anniversary-gifts",
+   "impr": 340,
+   "ctr": 0.29,
+   "pos": 10.26
+  },
+  {
+   "path": "/relationship-advice/relationship-health/healthy-relationship-checklist",
+   "impr": 317,
+   "ctr": 0,
+   "pos": 10.42
+  }
+ ],
+ "groupE": [
+  {
+   "path": "/quotes/good-morning-love-quotes",
+   "clicks": 0,
+   "prevClicks": 2,
+   "impr": 0,
+   "prevImpr": 180,
+   "pos": 0,
+   "prevPos": 11.38
+  },
+  {
+   "path": "/proposal-ideas/marriage-proposal-ideas-at-home",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 5,
+   "prevImpr": 170,
+   "pos": 21,
+   "prevPos": 61.08
+  },
+  {
+   "path": "/proposal-ideas/india",
+   "clicks": 0,
+   "prevClicks": 3,
+   "impr": 5,
+   "prevImpr": 103,
+   "pos": 6.8,
+   "prevPos": 10.1
+  },
+  {
+   "path": "/date-ideas/rome",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 14,
+   "prevImpr": 203,
+   "pos": 7.14,
+   "prevPos": 33.18
+  },
+  {
+   "path": "/date-ideas/venice",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 22,
+   "prevImpr": 211,
+   "pos": 14.64,
+   "prevPos": 30.55
+  },
+  {
+   "path": "/date-ideas/prague",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 15,
+   "prevImpr": 114,
+   "pos": 8.8,
+   "prevPos": 21.18
+  },
+  {
+   "path": "/proposal-ideas/proposal-ideas-for-girlfriend",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 40,
+   "prevImpr": 238,
+   "pos": 9.43,
+   "prevPos": 48.68
+  },
+  {
+   "path": "/date-ideas/india",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 28,
+   "prevImpr": 116,
+   "pos": 6.18,
+   "prevPos": 10.59
+  },
+  {
+   "path": "/proposal-ideas/low-budget-proposal-ideas",
+   "clicks": 0,
+   "prevClicks": 4,
+   "impr": 45,
+   "prevImpr": 179,
+   "pos": 11.29,
+   "prevPos": 16.44
+  },
+  {
+   "path": "/date-ideas/paris",
+   "clicks": 1,
+   "prevClicks": 1,
+   "impr": 32,
+   "prevImpr": 116,
+   "pos": 19.75,
+   "prevPos": 37.25
+  },
+  {
+   "path": "/love-letter-generator",
+   "clicks": 5,
+   "prevClicks": 6,
+   "impr": 223,
+   "prevImpr": 513,
+   "pos": 21.98,
+   "prevPos": 41.14
+  },
+  {
+   "path": "/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 125,
+   "prevImpr": 232,
+   "pos": 51.95,
+   "prevPos": 57.14
+  },
+  {
+   "path": "/date-ideas/visakhapatnam",
+   "clicks": 0,
+   "prevClicks": 2,
+   "impr": 57,
+   "prevImpr": 104,
+   "pos": 6.53,
+   "prevPos": 8.89
+  },
+  {
+   "path": "/love-tools",
+   "clicks": 11,
+   "prevClicks": 4,
+   "impr": 1081,
+   "prevImpr": 1969,
+   "pos": 42.79,
+   "prevPos": 33.33
+  },
+  {
+   "path": "/date-ideas/outdoor-date-ideas",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 69,
+   "prevImpr": 115,
+   "pos": 21.36,
+   "prevPos": 40.03
+  },
+  {
+   "path": "/proposal-ideas/birthday-proposal-ideas",
+   "clicks": 5,
+   "prevClicks": 6,
+   "impr": 147,
+   "prevImpr": 240,
+   "pos": 6.78,
+   "prevPos": 10.96
+  },
+  {
+   "path": "/love-tools/categories/compatibility-tests",
+   "clicks": 4,
+   "prevClicks": 5,
+   "impr": 2193,
+   "prevImpr": 3481,
+   "pos": 35.1,
+   "prevPos": 41.01
+  }
+ ],
+ "protected": [
+  {
+   "path": "/love-games/love-calculator",
+   "clicks": 117,
+   "impr": 4029,
+   "ctr": 2.9,
+   "pos": 23.76
+  },
+  {
+   "path": "/messages/paragraphs-for-girlfriend",
+   "clicks": 93,
+   "impr": 6906,
+   "ctr": 1.35,
+   "pos": 10.19
+  },
+  {
+   "path": "/love-letters/good-night-love-letters",
+   "clicks": 91,
+   "impr": 2392,
+   "ctr": 3.8,
+   "pos": 6.28
+  },
+  {
+   "path": "/messages/paragraphs-for-wife",
+   "clicks": 76,
+   "impr": 2166,
+   "ctr": 3.51,
+   "pos": 6.51
+  },
+  {
+   "path": "/love-tools/soulmate-initial-predictor",
+   "clicks": 67,
+   "impr": 480,
+   "ctr": 13.96,
+   "pos": 6.88
+  },
+  {
+   "path": "/love-letters",
+   "clicks": 55,
+   "impr": 2274,
+   "ctr": 2.42,
+   "pos": 10.98
+  },
+  {
+   "path": "/love-letters/proposal-love-letters",
+   "clicks": 42,
+   "impr": 1929,
+   "ctr": 2.18,
+   "pos": 6.57
+  },
+  {
+   "path": "/love-tools/first-kiss-calculator",
+   "clicks": 35,
+   "impr": 400,
+   "ctr": 8.75,
+   "pos": 6.05
+  },
+  {
+   "path": "/love-tools/love-percentage-calculator",
+   "clicks": 33,
+   "impr": 2600,
+   "ctr": 1.27,
+   "pos": 20.02
+  },
+  {
+   "path": "/love-letters/anniversary-love-letters",
+   "clicks": 27,
+   "impr": 826,
+   "ctr": 3.27,
+   "pos": 8.72
+  },
+  {
+   "path": "/messages/cute-text-messages",
+   "clicks": 26,
+   "impr": 967,
+   "ctr": 2.69,
+   "pos": 8.56
+  },
+  {
+   "path": "/love-letters/missing-you-love-letters",
+   "clicks": 25,
+   "impr": 899,
+   "ctr": 2.78,
+   "pos": 8.68
+  },
+  {
+   "path": "/love-letters/long-love-letters",
+   "clicks": 24,
+   "impr": 880,
+   "ctr": 2.73,
+   "pos": 7.58
+  },
+  {
+   "path": "/love-stories/emotional-love-stories",
+   "clicks": 22,
+   "impr": 908,
+   "ctr": 2.42,
+   "pos": 8.27
+  },
+  {
+   "path": "/love-tools/soulmate-calculator",
+   "clicks": 22,
+   "impr": 404,
+   "ctr": 5.45,
+   "pos": 17.1
+  },
+  {
+   "path": "",
+   "clicks": 21,
+   "impr": 464,
+   "ctr": 4.53,
+   "pos": 5.3
+  },
+  {
+   "path": "/proposal-speeches/funny-proposal-speeches",
+   "clicks": 17,
+   "impr": 867,
+   "ctr": 1.96,
+   "pos": 8.68
+  },
+  {
+   "path": "/proposal-speeches/romantic-proposal-speeches",
+   "clicks": 15,
+   "impr": 1156,
+   "ctr": 1.3,
+   "pos": 8.96
+  },
+  {
+   "path": "/love-letters/deep-love-letters",
+   "clicks": 15,
+   "impr": 545,
+   "ctr": 2.75,
+   "pos": 6.67
+  },
+  {
+   "path": "/date-ideas/hyderabad",
+   "clicks": 14,
+   "impr": 814,
+   "ctr": 1.72,
+   "pos": 9.31
+  },
+  {
+   "path": "/proposal-speeches/proposal-speech-for-girlfriend",
+   "clicks": 13,
+   "impr": 984,
+   "ctr": 1.32,
+   "pos": 9.07
+  },
+  {
+   "path": "/quotes/heart-touching-love-quotes",
+   "clicks": 11,
+   "impr": 893,
+   "ctr": 1.23,
+   "pos": 9.76
+  },
+  {
+   "path": "/love-tools",
+   "clicks": 11,
+   "impr": 1081,
+   "ctr": 1.02,
+   "pos": 42.79
+  },
+  {
+   "path": "/love-letters/apology-love-letters",
+   "clicks": 11,
+   "impr": 650,
+   "ctr": 1.69,
+   "pos": 11.08
+  },
+  {
+   "path": "/messages/paragraphs-for-husband",
+   "clicks": 11,
+   "impr": 901,
+   "ctr": 1.22,
+   "pos": 6.84
+  },
+  {
+   "path": "/proposal-speeches/short-proposal-speeches",
+   "clicks": 8,
+   "impr": 764,
+   "ctr": 1.05,
+   "pos": 9.9
+  },
+  {
+   "path": "/love-letters/short-love-letters",
+   "clicks": 8,
+   "impr": 565,
+   "ctr": 1.42,
+   "pos": 8.91
+  },
+  {
+   "path": "/quotes/soulmate-quotes",
+   "clicks": 7,
+   "impr": 674,
+   "ctr": 1.04,
+   "pos": 11.46
+  },
+  {
+   "path": "/messages/emotional-love-messages",
+   "clicks": 7,
+   "impr": 662,
+   "ctr": 1.06,
+   "pos": 9.7
+  },
+  {
+   "path": "/date-ideas/birthday-date-ideas",
+   "clicks": 6,
+   "impr": 1124,
+   "ctr": 0.53,
+   "pos": 9.01
+  },
+  {
+   "path": "/messages/long-distance-messages",
+   "clicks": 5,
+   "impr": 322,
+   "ctr": 1.55,
+   "pos": 9.92
+  },
+  {
+   "path": "/love-tools/categories/compatibility-tests",
+   "clicks": 4,
+   "impr": 2193,
+   "ctr": 0.18,
+   "pos": 35.1
+  },
+  {
+   "path": "/proposal-ideas/udaipur-proposal-ideas",
+   "clicks": 3,
+   "impr": 897,
+   "ctr": 0.33,
+   "pos": 10.65
+  },
+  {
+   "path": "/proposal-speeches/proposal-speech-for-boyfriend",
+   "clicks": 3,
+   "impr": 379,
+   "ctr": 0.79,
+   "pos": 7.31
+  },
+  {
+   "path": "/quotes/missing-you-quotes",
+   "clicks": 3,
+   "impr": 406,
+   "ctr": 0.74,
+   "pos": 9.29
+  },
+  {
+   "path": "/quotes/long-distance-love-quotes",
+   "clicks": 2,
+   "impr": 356,
+   "ctr": 0.56,
+   "pos": 8.73
+  },
+  {
+   "path": "/date-ideas/beach-date-ideas",
+   "clicks": 2,
+   "impr": 316,
+   "ctr": 0.63,
+   "pos": 8.74
+  },
+  {
+   "path": "/love-tools/relationship-compatibility-test",
+   "clicks": 2,
+   "impr": 2142,
+   "ctr": 0.09,
+   "pos": 45.75
+  },
+  {
+   "path": "/gifts/anniversary-gifts",
+   "clicks": 1,
+   "impr": 340,
+   "ctr": 0.29,
+   "pos": 10.26
+  },
+  {
+   "path": "/relationship-advice/relationship-health/healthy-relationship-checklist",
+   "clicks": 0,
+   "impr": 317,
+   "ctr": 0,
+   "pos": 10.42
+  }
+ ],
+ "clusters": {
+  "ls-hub": {
+   "id": "ls-hub",
+   "name": "Love story category hubs",
+   "risk": "medium",
+   "pages": 9,
+   "withGsc": 4,
+   "clicks": 22,
+   "prevClicks": 4,
+   "impr": 1058,
+   "prevImpr": 452,
+   "zeroClick": 8,
+   "paths": [
+    "/love-stories/submit",
+    "/love-stories/real-love-stories",
+    "/love-stories/heartbreak-stories",
+    "/love-stories/emotional-love-stories",
+    "/love-stories/romantic-love-stories",
+    "/love-stories/soulmate-stories",
+    "/love-stories/college-love-stories",
+    "/love-stories/proposal-stories",
+    "/love-stories/long-distance-love-stories"
+   ]
+  },
+  "pi-hub": {
+   "id": "pi-hub",
+   "name": "Proposal idea category hubs",
+   "risk": "medium",
+   "pages": 5,
+   "withGsc": 2,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 317,
+   "prevImpr": 0,
+   "zeroClick": 5,
+   "paths": [
+    "/proposal-ideas/beach-proposals",
+    "/proposal-ideas/adventure-proposals",
+    "/proposal-ideas/destination-proposals",
+    "/proposal-ideas/romantic-proposals",
+    "/proposal-ideas/surprise-proposals"
+   ]
+  },
+  "pi-city": {
+   "id": "pi-city",
+   "name": "Proposal ideas city pages (city + template)",
+   "risk": "critical",
+   "pages": 20,
+   "withGsc": 20,
+   "clicks": 66,
+   "prevClicks": 13,
+   "impr": 2237,
+   "prevImpr": 599,
+   "zeroClick": 4,
+   "paths": [
+    "/proposal-ideas/bangalore-proposal-ideas",
+    "/proposal-ideas/chennai-proposal-ideas",
+    "/proposal-ideas/delhi-proposal-ideas",
+    "/proposal-ideas/goa-proposal-ideas",
+    "/proposal-ideas/hyderabad-proposal-ideas",
+    "/proposal-ideas/india",
+    "/proposal-ideas/jaipur-proposal-ideas",
+    "/proposal-ideas/kochi-proposal-ideas",
+    "/proposal-ideas/kolkata-proposal-ideas",
+    "/proposal-ideas/manali-proposal-ideas",
+    "/proposal-ideas/mumbai-proposal-ideas",
+    "/proposal-ideas/ooty-proposal-ideas",
+    "/proposal-ideas/pune-proposal-ideas",
+    "/proposal-ideas/shimla-proposal-ideas",
+    "/proposal-ideas/udaipur-proposal-ideas",
+    "/proposal-ideas/visakhapatnam-proposal-ideas",
+    "/proposal-ideas/birthday-proposal-ideas",
+    "/proposal-ideas/low-budget-proposal-ideas",
+    "/proposal-ideas/simple-proposal-ideas",
+    "/proposal-ideas/kerala-proposal-ideas"
+   ]
+  },
+  "pi-scenario": {
+   "id": "pi-scenario",
+   "name": "Proposal single-scenario pages (object/place + template)",
+   "risk": "high",
+   "pages": 38,
+   "withGsc": 20,
+   "clicks": 8,
+   "prevClicks": 0,
+   "impr": 745,
+   "prevImpr": 408,
+   "zeroClick": 33,
+   "paths": [
+    "/proposal-ideas/marriage-proposal-ideas-at-home",
+    "/proposal-ideas/proposal-ideas-for-girlfriend",
+    "/proposal-ideas/beach-sunset-proposal",
+    "/proposal-ideas/rooftop-candlelight-proposal",
+    "/proposal-ideas/home-decoration-proposal",
+    "/proposal-ideas/candlelight-dinner-proposal",
+    "/proposal-ideas/garden-proposal-setup",
+    "/proposal-ideas/fairy-light-balcony-proposal",
+    "/proposal-ideas/luxury-hotel-room-proposal",
+    "/proposal-ideas/rain-proposal-idea",
+    "/proposal-ideas/airport-surprise-proposal",
+    "/proposal-ideas/photo-gallery-proposal",
+    "/proposal-ideas/memory-lane-proposal",
+    "/proposal-ideas/surprise-ring-box-proposal",
+    "/proposal-ideas/car-boot-proposal",
+    "/proposal-ideas/cinema-hall-proposal",
+    "/proposal-ideas/drone-proposal-idea",
+    "/proposal-ideas/proposal-during-vacation",
+    "/proposal-ideas/proposal-during-concert",
+    "/proposal-ideas/flash-mob-proposal",
+    "/proposal-ideas/cafe-surprise-proposal",
+    "/proposal-ideas/beach-picnic-proposal",
+    "/proposal-ideas/yacht-proposal",
+    "/proposal-ideas/road-trip-proposal",
+    "/proposal-ideas/proposal-under-fireworks",
+    "/proposal-ideas/helicopter-proposal",
+    "/proposal-ideas/mountain-view-proposal",
+    "/proposal-ideas/snowfall-proposal",
+    "/proposal-ideas/bookstore-proposal",
+    "/proposal-ideas/starry-night-proposal",
+    "/proposal-ideas/museum-proposal",
+    "/proposal-ideas/private-island-proposal",
+    "/proposal-ideas/aquarium-proposal",
+    "/proposal-ideas/campfire-proposal",
+    "/proposal-ideas/sunflower-field-proposal",
+    "/proposal-ideas/boat-lake-proposal",
+    "/proposal-ideas/library-proposal",
+    "/proposal-ideas/hot-air-balloon-proposal"
+   ]
+  },
+  "ps-cat": {
+   "id": "ps-cat",
+   "name": "Proposal speech category listicles",
+   "risk": "medium",
+   "pages": 9,
+   "withGsc": 9,
+   "clicks": 63,
+   "prevClicks": 38,
+   "impr": 4469,
+   "prevImpr": 1877,
+   "zeroClick": 2,
+   "paths": [
+    "/proposal-speeches/romantic-proposal-speeches",
+    "/proposal-speeches/emotional-proposal-speeches",
+    "/proposal-speeches/sweet-proposal-speeches",
+    "/proposal-speeches/luxury-proposal-speeches",
+    "/proposal-speeches/short-proposal-speeches",
+    "/proposal-speeches/funny-proposal-speeches",
+    "/proposal-speeches/proposal-speech-for-girlfriend",
+    "/proposal-speeches/proposal-speech-for-boyfriend",
+    "/proposal-speeches/romantic-proposal-speechs"
+   ]
+  },
+  "quotes-cat": {
+   "id": "quotes-cat",
+   "name": "Quote category listicles",
+   "risk": "high",
+   "pages": 24,
+   "withGsc": 19,
+   "clicks": 46,
+   "prevClicks": 15,
+   "impr": 6363,
+   "prevImpr": 3422,
+   "zeroClick": 13,
+   "paths": [
+    "/quotes/anniversary-quotes",
+    "/quotes/cute-love-quotes",
+    "/quotes/deep-love-quotes",
+    "/quotes/friendship-love-quotes",
+    "/quotes/funny-anniversary-quotes",
+    "/quotes/good-morning-love-quotes",
+    "/quotes/heart-touching-love-quotes",
+    "/quotes/i-love-you-quotes",
+    "/quotes/instagram-anniversary-captions",
+    "/quotes/instagram-captions",
+    "/quotes/long-distance-love-quotes",
+    "/quotes/love-proposal-quotes",
+    "/quotes/marriage-quotes",
+    "/quotes/missing-you-quotes",
+    "/quotes/quotes-for-husband",
+    "/quotes/quotes-for-wife",
+    "/quotes/relationship-quotes",
+    "/quotes/romantic-love-quotes",
+    "/quotes/sad-love-quotes",
+    "/quotes/short-anniversary-captions",
+    "/quotes/short-love-quotes",
+    "/quotes/soulmate-quotes",
+    "/quotes/soulmate-quotes/2",
+    "/quotes/quotes-for-husband/4"
+   ]
+  },
+  "lg": {
+   "id": "lg",
+   "name": "Love games",
+   "risk": "low",
+   "pages": 2,
+   "withGsc": 2,
+   "clicks": 122,
+   "prevClicks": 26,
+   "impr": 4150,
+   "prevImpr": 998,
+   "zeroClick": 0,
+   "paths": [
+    "/love-games/love-calculator",
+    "/love-games/couple-quiz"
+   ]
+  },
+  "ls-story": {
+   "id": "ls-story",
+   "name": "Individual story pages (story + template)",
+   "risk": "high",
+   "pages": 49,
+   "withGsc": 15,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 43,
+   "prevImpr": 7,
+   "zeroClick": 49,
+   "paths": [
+    "/love-stories/the-train-station-that-changed-my-life",
+    "/love-stories/the-library-note-that-found-me",
+    "/love-stories/the-photograph-that-waited-twenty-years",
+    "/love-stories/the-wrong-number-that-became-my-forever",
+    "/love-stories/the-seat-27a-love-story",
+    "/love-stories/the-coffee-shop-promise",
+    "/love-stories/the-lost-wallet-that-found-love",
+    "/love-stories/the-last-message-she-never-replied-to",
+    "/love-stories/the-wedding-invitation-with-her-name",
+    "/love-stories/the-photograph-i-could-never-delete",
+    "/love-stories/the-airport-goodbye-that-lasted-forever",
+    "/love-stories/the-house-we-planned-but-never-built",
+    "/love-stories/the-song-i-still-skip",
+    "/love-stories/i-still-look-for-her-in-crowds",
+    "/love-stories/some-goodbyes-never-end",
+    "/love-stories/the-last-message-i-never-sent",
+    "/love-stories/the-bench-by-the-lake",
+    "/love-stories/the-phone-number-i-still-remember",
+    "/love-stories/the-letter-i-found-ten-years-later",
+    "/love-stories/the-night-we-danced-under-city-lights",
+    "/love-stories/the-sunflower-garden-promise",
+    "/love-stories/the-bookstore-date-we-never-planned",
+    "/love-stories/the-stargazing-night-that-changed-everything",
+    "/love-stories/the-lighthouse-sunset-love-story",
+    "/love-stories/the-lake-house-weekend-that-became-forever",
+    "/love-stories/the-ring-hidden-inside-the-book",
+    "/love-stories/the-stars-spelled-will-you-marry-me",
+    "/love-stories/the-letter-hidden-in-every-place",
+    "/love-stories/the-cinema-screen-that-changed-our-lives",
+    "/love-stories/the-art-gallery-with-one-final-picture",
+    "/love-stories/the-lighthouse-at-the-edge-of-the-sea",
+    "/love-stories/the-girl-who-felt-like-home",
+    "/love-stories/the-letter-she-wrote-before-we-met",
+    "/love-stories/the-bench-by-the-river-where-we-found-each-other",
+    "/love-stories/the-map-of-places-we-never-planned",
+    "/love-stories/the-voice-note-i-never-deleted",
+    "/love-stories/the-song-we-kept-finding",
+    "/love-stories/the-college-days-that-changed-us",
+    "/love-stories/the-girl-from-the-last-bench",
+    "/love-stories/the-notes-she-never-knew-i-kept",
+    "/love-stories/the-train-to-college-and-her",
+    "/love-stories/the-project-partner-i-never-forgot",
+    "/love-stories/the-canteen-table-by-the-window",
+    "/love-stories/eight-thousand-kilometers-between-us",
+    "/love-stories/the-city-lights-we-watched-through-screens",
+    "/love-stories/the-calendar-full-of-countdowns",
+    "/love-stories/the-two-coffees-we-drank-alone",
+    "/love-stories/the-map-covered-in-pins",
+    "/love-stories/the-shared-journal-across-oceans"
+   ]
+  },
+  "di-hub": {
+   "id": "di-hub",
+   "name": "Date idea category hubs",
+   "risk": "medium",
+   "pages": 23,
+   "withGsc": 15,
+   "clicks": 14,
+   "prevClicks": 8,
+   "impr": 2646,
+   "prevImpr": 1502,
+   "zeroClick": 17,
+   "paths": [
+    "/date-ideas/india",
+    "/date-ideas/world",
+    "/date-ideas/first-date-ideas",
+    "/date-ideas/romantic-date-ideas",
+    "/date-ideas/luxury-date-ideas",
+    "/date-ideas/anniversary-date-ideas",
+    "/date-ideas/at-home-date-ideas",
+    "/date-ideas/beach-date-ideas",
+    "/date-ideas/long-distance-date-ideas",
+    "/date-ideas/winter-date-ideas",
+    "/date-ideas/valentine-date-ideas",
+    "/date-ideas/cheap-date-ideas",
+    "/date-ideas/cute-date-ideas",
+    "/date-ideas/summer-date-ideas",
+    "/date-ideas/indoor-date-ideas",
+    "/date-ideas/outdoor-date-ideas",
+    "/date-ideas/double-date-ideas",
+    "/date-ideas/birthday-date-ideas",
+    "/date-ideas/rainy-day-date-ideas",
+    "/date-ideas/christmas-date-ideas",
+    "/date-ideas/proposal-date-ideas",
+    "/date-ideas/travel-date-ideas",
+    "/date-ideas/honeymoon-date-ideas"
+   ]
+  },
+  "di-anniv": {
+   "id": "di-anniv",
+   "name": "Anniversary date scenario pages (scenario + template)",
+   "risk": "high",
+   "pages": 10,
+   "withGsc": 6,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 27,
+   "prevImpr": 0,
+   "zeroClick": 10,
+   "paths": [
+    "/date-ideas/sunset-sailboat-anniversary",
+    "/date-ideas/private-cooking-class-anniversary",
+    "/date-ideas/luxury-spa-wellness-anniversary",
+    "/date-ideas/mountain-picnic-hike-anniversary",
+    "/date-ideas/city-culture-evening-anniversary",
+    "/date-ideas/cozy-home-movie-night-anniversary",
+    "/date-ideas/vineyard-wine-tasting-anniversary",
+    "/date-ideas/rooftop-stargazing-anniversary",
+    "/date-ideas/art-gallery-workshop-anniversary",
+    "/date-ideas/riverfront-sunset-cruise-anniversary"
+   ]
+  },
+  "di-other": {
+   "id": "di-other",
+   "name": "Date ideas other pages",
+   "risk": "medium",
+   "pages": 15,
+   "withGsc": 14,
+   "clicks": 6,
+   "prevClicks": 9,
+   "impr": 421,
+   "prevImpr": 1181,
+   "zeroClick": 11,
+   "paths": [
+    "/date-ideas/date-night-ideas",
+    "/date-ideas/pondicherry",
+    "/date-ideas/dubai",
+    "/date-ideas/maldives",
+    "/date-ideas/venice",
+    "/date-ideas/rome",
+    "/date-ideas/kyoto",
+    "/date-ideas/tokyo",
+    "/date-ideas/prague",
+    "/date-ideas/vienna",
+    "/date-ideas/cappadocia",
+    "/date-ideas/swiss-alps",
+    "/date-ideas/paris",
+    "/date-ideas/bali",
+    "/date-ideas/santorini"
+   ]
+  },
+  "di-city": {
+   "id": "di-city",
+   "name": "City date pages (city + template)",
+   "risk": "critical",
+   "pages": 15,
+   "withGsc": 15,
+   "clicks": 21,
+   "prevClicks": 30,
+   "impr": 1297,
+   "prevImpr": 1256,
+   "zeroClick": 9,
+   "paths": [
+    "/date-ideas/mumbai",
+    "/date-ideas/bangalore",
+    "/date-ideas/hyderabad",
+    "/date-ideas/delhi",
+    "/date-ideas/goa",
+    "/date-ideas/kerala",
+    "/date-ideas/visakhapatnam",
+    "/date-ideas/chennai",
+    "/date-ideas/pune",
+    "/date-ideas/kolkata",
+    "/date-ideas/ooty",
+    "/date-ideas/manali",
+    "/date-ideas/shimla",
+    "/date-ideas/jaipur",
+    "/date-ideas/udaipur"
+   ]
+  },
+  "gifts-cat": {
+   "id": "gifts-cat",
+   "name": "Gift category listicles",
+   "risk": "high",
+   "pages": 17,
+   "withGsc": 14,
+   "clicks": 15,
+   "prevClicks": 2,
+   "impr": 1949,
+   "prevImpr": 882,
+   "zeroClick": 11,
+   "paths": [
+    "/gifts/experience-gifts",
+    "/gifts/gifts-for-girlfriend",
+    "/gifts/gifts-for-boyfriend",
+    "/gifts/valentines-day-gifts",
+    "/gifts/wedding-gifts",
+    "/gifts/gifts-for-wife",
+    "/gifts/gifts-for-husband",
+    "/gifts/proposal-gifts",
+    "/gifts/soulmate-gifts",
+    "/gifts/romantic-surprise-box-ideas",
+    "/gifts/personalized-romantic-gifts",
+    "/gifts/luxury-romantic-gifts",
+    "/gifts/anniversary-gifts",
+    "/gifts/birthday-gifts",
+    "/gifts/christmas-gifts",
+    "/gifts/apology-gifts",
+    "/gifts/long-distance-gifts"
+   ]
+  },
+  "gifts-price": {
+   "id": "gifts-price",
+   "name": "Gift price-tier pages (budget + template)",
+   "risk": "critical",
+   "pages": 5,
+   "withGsc": 4,
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 334,
+   "prevImpr": 0,
+   "zeroClick": 4,
+   "paths": [
+    "/gifts/under-500",
+    "/gifts/under-1000",
+    "/gifts/under-2000",
+    "/gifts/under-5000",
+    "/gifts/under-10000"
+   ]
+  },
+  "travel-hub": {
+   "id": "travel-hub",
+   "name": "Travel hubs",
+   "risk": "low",
+   "pages": 7,
+   "withGsc": 2,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 20,
+   "prevImpr": 1,
+   "zeroClick": 7,
+   "paths": [
+    "/travel",
+    "/travel/honeymoon-destinations",
+    "/travel/proposal-destinations",
+    "/travel/romantic-destinations",
+    "/travel/best-honeymoon-destinations",
+    "/travel/best-proposal-destinations",
+    "/travel/best-romantic-destinations"
+   ]
+  },
+  "tr-honeymoon": {
+   "id": "tr-honeymoon",
+   "name": "Honeymoon destination guides (place + template)",
+   "risk": "high",
+   "pages": 13,
+   "withGsc": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 2,
+   "prevImpr": 1,
+   "zeroClick": 13,
+   "paths": [
+    "/travel/honeymoon-destinations/maldives-honeymoon-guide",
+    "/travel/honeymoon-destinations/bali-honeymoon-guide",
+    "/travel/honeymoon-destinations/switzerland-honeymoon-guide",
+    "/travel/honeymoon-destinations/santorini-honeymoon-guide",
+    "/travel/honeymoon-destinations/kashmir-honeymoon-guide",
+    "/travel/honeymoon-destinations/kerala-honeymoon-guide",
+    "/travel/honeymoon-destinations/dubai-honeymoon-guide",
+    "/travel/honeymoon-destinations/thailand-honeymoon-guide",
+    "/travel/honeymoon-destinations/paris-honeymoon-guide",
+    "/travel/honeymoon-destinations/udaipur-honeymoon-guide",
+    "/travel/honeymoon-destinations/goa-honeymoon-guide",
+    "/travel/honeymoon-destinations/munnar-honeymoon-guide",
+    "/travel/honeymoon-destinations/manali-honeymoon-guide"
+   ]
+  },
+  "tr-proposal": {
+   "id": "tr-proposal",
+   "name": "Proposal destination guides (place + template)",
+   "risk": "high",
+   "pages": 13,
+   "withGsc": 4,
+   "clicks": 2,
+   "prevClicks": 2,
+   "impr": 49,
+   "prevImpr": 56,
+   "zeroClick": 12,
+   "paths": [
+    "/travel/proposal-destinations/paris-proposal-guide",
+    "/travel/proposal-destinations/santorini-proposal-guide",
+    "/travel/proposal-destinations/maldives-proposal-guide",
+    "/travel/proposal-destinations/bali-proposal-guide",
+    "/travel/proposal-destinations/dubai-proposal-guide",
+    "/travel/proposal-destinations/kashmir-proposal-guide",
+    "/travel/proposal-destinations/udaipur-proposal-guide",
+    "/travel/proposal-destinations/goa-proposal-guide",
+    "/travel/proposal-destinations/ooty-proposal-guide",
+    "/travel/proposal-destinations/munnar-proposal-guide",
+    "/travel/proposal-destinations/manali-proposal-guide",
+    "/travel/proposal-destinations/alleppey-proposal-guide",
+    "/travel/proposal-destinations/coorg-proposal-guide"
+   ]
+  },
+  "tr-romantic": {
+   "id": "tr-romantic",
+   "name": "Romantic destination guides (place + template)",
+   "risk": "high",
+   "pages": 16,
+   "withGsc": 5,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 8,
+   "prevImpr": 0,
+   "zeroClick": 16,
+   "paths": [
+    "/travel/romantic-destinations/paris-for-couples",
+    "/travel/romantic-destinations/santorini-romance-guide",
+    "/travel/romantic-destinations/venice-for-couples",
+    "/travel/romantic-destinations/kyoto-romance-guide",
+    "/travel/romantic-destinations/prague-romance-guide",
+    "/travel/romantic-destinations/mauritius-romance-guide",
+    "/travel/romantic-destinations/udaipur-romance-guide",
+    "/travel/romantic-destinations/ooty-romance-guide",
+    "/travel/romantic-destinations/andaman-islands-for-couples",
+    "/travel/romantic-destinations/bora-bora-for-couples",
+    "/travel/romantic-destinations/bali-for-couples",
+    "/travel/romantic-destinations/maldives-honeymoon-guide",
+    "/travel/romantic-destinations/top-romantic-lake-como-getaway-for-couples",
+    "/travel/romantic-destinations/amalfi-coast-for-couples",
+    "/travel/romantic-destinations/kashmir-for-couples",
+    "/travel/romantic-destinations/munnar-romance-guide"
+   ]
+  },
+  "compare": {
+   "id": "compare",
+   "name": "Compare pages (X vs Y)",
+   "risk": "medium",
+   "pages": 4,
+   "withGsc": 2,
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 63,
+   "prevImpr": 0,
+   "zeroClick": 3,
+   "paths": [
+    "/compare/kashmir-vs-manali",
+    "/compare/maldives-vs-bali",
+    "/compare/goa-vs-maldives",
+    "/compare/paris-vs-santorini"
+   ]
+  },
+  "wyr": {
+   "id": "wyr",
+   "name": "Would You Rather variants",
+   "risk": "high",
+   "pages": 8,
+   "withGsc": 3,
+   "clicks": 6,
+   "prevClicks": 0,
+   "impr": 131,
+   "prevImpr": 10,
+   "zeroClick": 7,
+   "paths": [
+    "/would-you-rather-couples",
+    "/would-you-rather-couples-funny",
+    "/would-you-rather-couples-romantic",
+    "/would-you-rather-couples-deep",
+    "/would-you-rather-couples-spicy",
+    "/would-you-rather-couples-long-distance",
+    "/would-you-rather-couples-married",
+    "/would-you-rather-new-couples"
+   ]
+  },
+  "attach-arch": {
+   "id": "attach-arch",
+   "name": "Attachment style archetype pages",
+   "risk": "medium",
+   "pages": 4,
+   "withGsc": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "zeroClick": 4,
+   "paths": [
+    "/attachment-style/secure",
+    "/attachment-style/anxious",
+    "/attachment-style/avoidant",
+    "/attachment-style/fearful-avoidant"
+   ]
+  },
+  "lt-hub": {
+   "id": "lt-hub",
+   "name": "Love tool category hubs",
+   "risk": "medium",
+   "pages": 4,
+   "withGsc": 2,
+   "clicks": 4,
+   "prevClicks": 5,
+   "impr": 2305,
+   "prevImpr": 3581,
+   "zeroClick": 3,
+   "paths": [
+    "/love-tools/categories/compatibility-tests",
+    "/love-tools/categories/relationship-health",
+    "/love-tools/categories/quizzes",
+    "/love-tools/categories/compatibility-calculators"
+   ]
+  },
+  "lt-tool": {
+   "id": "lt-tool",
+   "name": "Love tools / calculators",
+   "risk": "low",
+   "pages": 17,
+   "withGsc": 14,
+   "clicks": 170,
+   "prevClicks": 34,
+   "impr": 7317,
+   "prevImpr": 4630,
+   "zeroClick": 7,
+   "paths": [
+    "/love-tools/red-flag-test",
+    "/love-tools/green-flag-test",
+    "/love-tools/toxic-relationship-test",
+    "/love-tools/love-bombing-test",
+    "/love-tools/relationship-compatibility-test",
+    "/love-tools/zodiac-compatibility-calculator",
+    "/love-tools/soulmate-calculator",
+    "/love-tools/love-language-quiz",
+    "/love-tools/love-percentage-calculator",
+    "/love-tools/crush-compatibility-test",
+    "/love-tools/marriage-compatibility-test",
+    "/love-tools/relationship-readiness-test",
+    "/love-tools/first-kiss-calculator",
+    "/love-tools/flirting-style-quiz",
+    "/love-tools/soulmate-initial-predictor",
+    "/love-tools/couple-bucket-list-generator",
+    "/love-tools/爱情测试-zodiac-compatibility-calculator"
+   ]
+  },
+  "ra-hub": {
+   "id": "ra-hub",
+   "name": "Relationship advice category hubs",
+   "risk": "medium",
+   "pages": 20,
+   "withGsc": 5,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 65,
+   "prevImpr": 0,
+   "zeroClick": 20,
+   "paths": [
+    "/relationship-advice/red-flags",
+    "/relationship-advice/green-flags",
+    "/relationship-advice/communication",
+    "/relationship-advice/trust",
+    "/relationship-advice/dating-tips",
+    "/relationship-advice/breakups",
+    "/relationship-advice/long-distance",
+    "/relationship-advice/marriage",
+    "/relationship-advice/emotional-intimacy",
+    "/relationship-advice/self-love",
+    "/relationship-advice/first-relationships",
+    "/relationship-advice/attachment-styles",
+    "/relationship-advice/boundaries",
+    "/relationship-advice/conflict-resolution",
+    "/relationship-advice/problem-solving",
+    "/relationship-advice/relationship-health",
+    "/relationship-advice/maintenance",
+    "/relationship-advice/love-and-attraction",
+    "/relationship-advice/family-relationships",
+    "/relationship-advice/healthy-relationships"
+   ]
+  },
+  "ra-article": {
+   "id": "ra-article",
+   "name": "Relationship advice articles",
+   "risk": "low",
+   "pages": 51,
+   "withGsc": 16,
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 890,
+   "prevImpr": 520,
+   "zeroClick": 50,
+   "paths": [
+    "/relationship-advice/red-flags/relationship-red-flags",
+    "/relationship-advice/green-flags/green-flags-healthy-relationship",
+    "/relationship-advice/trust/rebuilding-trust-after-betrayal",
+    "/relationship-advice/communication/how-to-communicate-better-in-a-relationship",
+    "/relationship-advice/conflict-resolution/how-to-resolve-conflict",
+    "/relationship-advice/problem-solving/how-to-fix-a-relationship",
+    "/relationship-advice/relationship-health/signs-of-unhealthy-relationship",
+    "/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
+    "/relationship-advice/love-and-attraction/how-to-know-if-someone-loves-you",
+    "/relationship-advice/dating-tips/signs-he-likes-you",
+    "/relationship-advice/dating-tips/signs-she-likes-you",
+    "/relationship-advice/trust/how-to-build-trust-in-a-relationship",
+    "/relationship-advice/long-distance/long-distance-relationship-advice",
+    "/relationship-advice/breakups/how-to-get-over-a-breakup",
+    "/relationship-advice/marriage/marriage-advice-for-lasting-love",
+    "/relationship-advice/first-relationships/first-relationship-advice",
+    "/relationship-advice/attachment-styles/attachment-styles-in-relationships",
+    "/relationship-advice/boundaries/healthy-boundaries-in-relationships",
+    "/relationship-advice/self-love/self-love-in-relationships",
+    "/relationship-advice/family-relationships/family-relationships-for-couples",
+    "/relationship-advice/dating-tips/first-date-questions",
+    "/relationship-advice/dating-tips/how-to-plan-a-first-date",
+    "/relationship-advice/dating-tips/how-to-flirt",
+    "/relationship-advice/dating-tips/how-to-talk-to-your-crush",
+    "/relationship-advice/dating-tips/signs-someone-is-losing-interest",
+    "/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy",
+    "/relationship-advice/boundaries/healthy-relationship-boundaries",
+    "/relationship-advice/communication/why-relationships-fail",
+    "/relationship-advice/communication/relationship-communication-tips",
+    "/relationship-advice/dating-tips/dating-tips-for-introverts",
+    "/relationship-advice/trust/relationship-anxiety",
+    "/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship",
+    "/relationship-advice/communication/how-to-strengthen-a-relationship",
+    "/relationship-advice/emotional-intimacy/love-languages",
+    "/relationship-advice/love-and-attraction/how-to-know-if-someone-is-your-soulmate",
+    "/relationship-advice/relationship-health/healthy-relationship-checklist",
+    "/relationship-advice/red-flags/signs-of-a-toxic-relationship",
+    "/relationship-advice/communication/how-to-save-a-relationship",
+    "/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide",
+    "/relationship-advice/love-and-attraction/how-to-know-if-you-are-in-love",
+    "/relationship-advice/trust/how-to-apologize",
+    "/relationship-advice/communication/how-to-stop-fighting",
+    "/relationship-advice/healthy-relationships/is-my-relationship-healthy",
+    "/relationship-advice/trust/how-to-build-trust",
+    "/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved",
+    "/relationship-advice/healthy-relationships/relationship-goals",
+    "/relationship-advice/communication/how-to-be-a-better-partner",
+    "/relationship-advice/trust/how-to-deal-with-jealousy-in-a-relationship",
+    "/relationship-advice/dating-tips/first-date-tips",
+    "/relationship-advice/dating-tips/what-to-talk-about-on-a-first-date",
+    "/relationship-advice/breakups/no-contact-rule"
+   ]
+  },
+  "ll-cat": {
+   "id": "ll-cat",
+   "name": "Love letter category listicles",
+   "risk": "medium",
+   "pages": 19,
+   "withGsc": 15,
+   "clicks": 250,
+   "prevClicks": 80,
+   "impr": 9792,
+   "prevImpr": 3778,
+   "zeroClick": 9,
+   "paths": [
+    "/love-letters/love-letters-for-girlfriend",
+    "/love-letters/love-letters-for-boyfriend",
+    "/love-letters/love-letters-for-wife",
+    "/love-letters/love-letters-for-husband",
+    "/love-letters/long-love-letters",
+    "/love-letters/short-love-letters",
+    "/love-letters/romantic-love-letters",
+    "/love-letters/deep-love-letters",
+    "/love-letters/good-morning-love-letters",
+    "/love-letters/good-night-love-letters",
+    "/love-letters/missing-you-love-letters",
+    "/love-letters/apology-love-letters",
+    "/love-letters/anniversary-love-letters",
+    "/love-letters/birthday-love-letters",
+    "/love-letters/valentines-love-letters",
+    "/love-letters/long-distance-love-letters",
+    "/love-letters/first-love-letter",
+    "/love-letters/proposal-love-letters",
+    "/love-letters/love-letters-for-wife-deep-romantic"
+   ]
+  },
+  "msg-cat": {
+   "id": "msg-cat",
+   "name": "Message category listicles",
+   "risk": "high",
+   "pages": 47,
+   "withGsc": 26,
+   "clicks": 229,
+   "prevClicks": 59,
+   "impr": 13648,
+   "prevImpr": 3434,
+   "zeroClick": 37,
+   "paths": [
+    "/messages/good-morning-messages",
+    "/messages/good-night-messages",
+    "/messages/love-messages",
+    "/messages/romantic-messages",
+    "/messages/miss-you-messages",
+    "/messages/thinking-of-you-messages",
+    "/messages/sorry-messages",
+    "/messages/apology-messages",
+    "/messages/thank-you-love-messages",
+    "/messages/appreciation-messages",
+    "/messages/long-distance-messages",
+    "/messages/anniversary-messages",
+    "/messages/wedding-anniversary-messages",
+    "/messages/birthday-messages-for-boyfriend",
+    "/messages/birthday-messages-for-girlfriend",
+    "/messages/birthday-messages-for-husband",
+    "/messages/birthday-messages-for-wife",
+    "/messages/proposal-messages",
+    "/messages/engagement-messages",
+    "/messages/valentine-messages",
+    "/messages/wedding-wishes",
+    "/messages/marriage-wishes",
+    "/messages/relationship-messages",
+    "/messages/flirty-text-messages",
+    "/messages/cute-text-messages",
+    "/messages/emotional-love-messages",
+    "/messages/deep-love-messages",
+    "/messages/soulmate-messages",
+    "/messages/i-love-you-messages",
+    "/messages/good-luck-messages",
+    "/messages/breakup-messages",
+    "/messages/get-well-soon-love-messages",
+    "/messages/congratulations-messages",
+    "/messages/christmas-love-messages",
+    "/messages/new-year-love-messages",
+    "/messages/morning-texts-for-her",
+    "/messages/morning-texts-for-him",
+    "/messages/night-texts-for-her",
+    "/messages/night-texts-for-him",
+    "/messages/paragraphs-for-boyfriend",
+    "/messages/paragraphs-for-girlfriend",
+    "/messages/paragraphs-for-husband",
+    "/messages/paragraphs-for-wife",
+    "/messages/deep-love-messages/2",
+    "/messages/romantic-messages/3",
+    "/messages/early-night-texts-for-her",
+    "/messages/night-texts-for-her/2"
+   ]
+  }
+ },
+ "sections": {
+  "static/other": {
+   "section": "static/other",
+   "urls": 13,
+   "clicks": 29,
+   "prevClicks": 19,
+   "impr": 700,
+   "prevImpr": 698,
+   "withGsc": 9,
+   "zeroOrNoData": 4
+  },
+  "tools/surprise": {
+   "section": "tools/surprise",
+   "urls": 8,
+   "clicks": 5,
+   "prevClicks": 6,
+   "impr": 232,
+   "prevImpr": 538,
+   "withGsc": 3,
+   "zeroOrNoData": 5
+  },
+  "love-stories": {
+   "section": "love-stories",
+   "urls": 59,
+   "clicks": 23,
+   "prevClicks": 6,
+   "impr": 1135,
+   "prevImpr": 509,
+   "withGsc": 20,
+   "zeroOrNoData": 39
+  },
+  "proposal-ideas": {
+   "section": "proposal-ideas",
+   "urls": 64,
+   "clicks": 74,
+   "prevClicks": 13,
+   "impr": 3546,
+   "prevImpr": 1236,
+   "withGsc": 43,
+   "zeroOrNoData": 21
+  },
+  "proposal-speeches": {
+   "section": "proposal-speeches",
+   "urls": 10,
+   "clicks": 72,
+   "prevClicks": 39,
+   "impr": 5197,
+   "prevImpr": 2270,
+   "withGsc": 10,
+   "zeroOrNoData": 0
+  },
+  "quotes": {
+   "section": "quotes",
+   "urls": 25,
+   "clicks": 49,
+   "prevClicks": 17,
+   "impr": 6567,
+   "prevImpr": 3450,
+   "withGsc": 20,
+   "zeroOrNoData": 5
+  },
+  "love-games": {
+   "section": "love-games",
+   "urls": 3,
+   "clicks": 127,
+   "prevClicks": 26,
+   "impr": 4233,
+   "prevImpr": 998,
+   "withGsc": 3,
+   "zeroOrNoData": 0
+  },
+  "date-ideas": {
+   "section": "date-ideas",
+   "urls": 64,
+   "clicks": 41,
+   "prevClicks": 50,
+   "impr": 4460,
+   "prevImpr": 4034,
+   "withGsc": 51,
+   "zeroOrNoData": 13
+  },
+  "gifts": {
+   "section": "gifts",
+   "urls": 23,
+   "clicks": 16,
+   "prevClicks": 2,
+   "impr": 2646,
+   "prevImpr": 882,
+   "withGsc": 19,
+   "zeroOrNoData": 4
+  },
+  "travel": {
+   "section": "travel",
+   "urls": 49,
+   "clicks": 2,
+   "prevClicks": 2,
+   "impr": 79,
+   "prevImpr": 58,
+   "withGsc": 12,
+   "zeroOrNoData": 37
+  },
+  "compare": {
+   "section": "compare",
+   "urls": 4,
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 63,
+   "prevImpr": 0,
+   "withGsc": 2,
+   "zeroOrNoData": 2
+  },
+  "would-you-rather": {
+   "section": "would-you-rather",
+   "urls": 8,
+   "clicks": 6,
+   "prevClicks": 0,
+   "impr": 131,
+   "prevImpr": 10,
+   "withGsc": 3,
+   "zeroOrNoData": 5
+  },
+  "attachment-style": {
+   "section": "attachment-style",
+   "urls": 4,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 3
+  },
+  "love-tools": {
+   "section": "love-tools",
+   "urls": 22,
+   "clicks": 185,
+   "prevClicks": 43,
+   "impr": 10703,
+   "prevImpr": 10180,
+   "withGsc": 17,
+   "zeroOrNoData": 5
+  },
+  "relationship-advice": {
+   "section": "relationship-advice",
+   "urls": 72,
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 965,
+   "prevImpr": 520,
+   "withGsc": 22,
+   "zeroOrNoData": 50
+  },
+  "love-letters": {
+   "section": "love-letters",
+   "urls": 20,
+   "clicks": 305,
+   "prevClicks": 100,
+   "impr": 12066,
+   "prevImpr": 4856,
+   "withGsc": 16,
+   "zeroOrNoData": 4
+  },
+  "messages": {
+   "section": "messages",
+   "urls": 48,
+   "clicks": 229,
+   "prevClicks": 59,
+   "impr": 13648,
+   "prevImpr": 3434,
+   "withGsc": 26,
+   "zeroOrNoData": 22
+  },
+  "proposal-ideas-bangalore-proposal-ideas": {
+   "section": "proposal-ideas-bangalore-proposal-ideas",
+   "urls": 1,
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "kolkata-proposal-ideas": {
+   "section": "kolkata-proposal-ideas",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 2,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "cute-date-ideas": {
+   "section": "cute-date-ideas",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "data-ideas": {
+   "section": "data-ideas",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "long-distance-would-you-rather-questions-for-couples": {
+   "section": "long-distance-would-you-rather-questions-for-couples",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "proposal-speech": {
+   "section": "proposal-speech",
+   "urls": 2,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 2,
+   "prevImpr": 0,
+   "withGsc": 2,
+   "zeroOrNoData": 0
+  },
+  "proposal-speech-examples-theyll-remember-forever": {
+   "section": "proposal-speech-examples-theyll-remember-forever",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "proposal-speech-for-girlfriend": {
+   "section": "proposal-speech-for-girlfriend",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "proposal-sweets": {
+   "section": "proposal-sweets",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "pune-proposal-ideas": {
+   "section": "pune-proposal-ideas",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "real-proposals": {
+   "section": "real-proposals",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  },
+  "relationship-advice?q=%7Bsearch_term_string%7D": {
+   "section": "relationship-advice?q=%7Bsearch_term_string%7D",
+   "urls": 1,
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 1,
+   "prevImpr": 0,
+   "withGsc": 1,
+   "zeroOrNoData": 0
+  }
+ },
+ "cannib": [
+  {
+   "primary": "/travel/honeymoon-destinations",
+   "similar": [
+    "/travel/best-honeymoon-destinations"
+   ],
+   "intent": "best honeymoon destinations"
+  },
+  {
+   "primary": "/travel/proposal-destinations",
+   "similar": [
+    "/travel/best-proposal-destinations"
+   ],
+   "intent": "best proposal destinations"
+  },
+  {
+   "primary": "/travel/romantic-destinations",
+   "similar": [
+    "/travel/best-romantic-destinations"
+   ],
+   "intent": "best romantic destinations"
+  },
+  {
+   "primary": "/proposal-ideas",
+   "similar": [
+    "/proposal-ideas/romantic-proposals",
+    "/proposal-ideas/surprise-proposals"
+   ],
+   "intent": "romantic/surprise proposal ideas"
+  },
+  {
+   "primary": "/date-ideas",
+   "similar": [
+    "/date-ideas/romantic-date-ideas",
+    "/date-ideas/cute-date-ideas"
+   ],
+   "intent": "romantic date ideas"
+  },
+  {
+   "primary": "/attachment-style-test",
+   "similar": [
+    "/relationship-advice/attachment-styles/attachment-styles-in-relationships",
+    "/relationship-advice/attachment-styles"
+   ],
+   "intent": "attachment styles / test"
+  },
+  {
+   "primary": "/love-tools/love-percentage-calculator",
+   "similar": [
+    "/love-games/love-calculator"
+   ],
+   "intent": "love percentage calculator"
+  },
+  {
+   "primary": "/messages/love-messages",
+   "similar": [
+    "/messages/romantic-messages",
+    "/messages/emotional-love-messages"
+   ],
+   "intent": "romantic love messages"
+  },
+  {
+   "primary": "/messages/good-morning-messages",
+   "similar": [
+    "/messages/morning-texts-for-her",
+    "/messages/morning-texts-for-him"
+   ],
+   "intent": "good morning texts"
+  },
+  {
+   "primary": "/messages/good-night-messages",
+   "similar": [
+    "/messages/night-texts-for-her",
+    "/messages/night-texts-for-him"
+   ],
+   "intent": "good night texts"
+  },
+  {
+   "primary": "/gifts/under-500",
+   "similar": [
+    "/gifts/under-1000",
+    "/gifts/under-2000",
+    "/gifts/under-5000",
+    "/gifts/under-10000"
+   ],
+   "intent": "gifts under budget"
+  },
+  {
+   "primary": "/would-you-rather-couples",
+   "similar": [
+    "/would-you-rather-couples-funny",
+    "/would-you-rather-couples-romantic",
+    "/would-you-rather-couples-deep",
+    "/would-you-rather-couples-spicy",
+    "/would-you-rather-couples-long-distance",
+    "/would-you-rather-couples-married",
+    "/would-you-rather-new-couples"
+   ],
+   "intent": "would you rather questions for couples"
+  },
+  {
+   "primary": "/love-letters",
+   "similar": [
+    "/love-letters/short-love-letters",
+    "/love-letters/romantic-love-letters"
+   ],
+   "intent": "love letters examples"
+  },
+  {
+   "primary": "/quotes",
+   "similar": [
+    "/quotes/romantic-love-quotes",
+    "/quotes/short-love-quotes"
+   ],
+   "intent": "love quotes"
+  },
+  {
+   "primary": "/love-tools/relationship-compatibility-test",
+   "similar": [
+    "/love-tools/marriage-compatibility-test",
+    "/love-tools/crush-compatibility-test"
+   ],
+   "intent": "compatibility test"
+  },
+  {
+   "primary": "/relationship-advice/dating-tips/first-date-questions",
+   "similar": [
+    "/date-ideas/first-date-ideas"
+   ],
+   "intent": "first date ideas/questions"
+  }
+ ],
+ "top": [
+  {
+   "path": "/gifts/under-10000",
+   "section": "gifts",
+   "cluster": "Gift price-tier pages (budget + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 68,
+   "band": "HIGH PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "highly templated cluster: Gift price-tier pages (budget + template)",
+    "possible cannibalization (similar page)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/low-budget-proposal-ideas",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 4,
+   "impr": 45,
+   "prevImpr": 179,
+   "ctr": 0,
+   "pos": 11.29,
+   "prevPos": 16.44,
+   "score": 67,
+   "band": "HIGH PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (45)",
+    "impressions -75%",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/gifts/under-1000",
+   "section": "gifts",
+   "cluster": "Gift price-tier pages (budget + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 20,
+   "prevImpr": 0,
+   "ctr": 0,
+   "pos": 33.6,
+   "prevPos": 0,
+   "score": 67,
+   "band": "HIGH PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (20)",
+    "highly templated cluster: Gift price-tier pages (budget + template)",
+    "possible cannibalization (similar page)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/india",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 3,
+   "impr": 5,
+   "prevImpr": 103,
+   "ctr": 0,
+   "pos": 6.8,
+   "prevPos": 10.1,
+   "score": 67,
+   "band": "HIGH PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (5)",
+    "impressions -95%",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/gifts/under-5000",
+   "section": "gifts",
+   "cluster": "Gift price-tier pages (budget + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 95,
+   "prevImpr": 0,
+   "ctr": 0,
+   "pos": 44.47,
+   "prevPos": 0,
+   "score": 64,
+   "band": "HIGH PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "low impressions (95)",
+    "highly templated cluster: Gift price-tier pages (budget + template)",
+    "possible cannibalization (similar page)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/visakhapatnam",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 2,
+   "impr": 57,
+   "prevImpr": 104,
+   "ctr": 0,
+   "pos": 6.53,
+   "prevPos": 8.89,
+   "score": 61,
+   "band": "HIGH PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "low impressions (57)",
+    "impressions -45%",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/gifts/under-2000",
+   "section": "gifts",
+   "cluster": "Gift price-tier pages (budget + template)",
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 138,
+   "prevImpr": 0,
+   "ctr": 0.72,
+   "pos": 23.33,
+   "prevPos": 0,
+   "score": 59,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (1)",
+    "low impressions (138)",
+    "highly templated cluster: Gift price-tier pages (budget + template)",
+    "possible cannibalization (similar page)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/gifts/under-500",
+   "section": "gifts",
+   "cluster": "Gift price-tier pages (budget + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 81,
+   "prevImpr": 0,
+   "ctr": 0,
+   "pos": 19.77,
+   "prevPos": 0,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "low impressions (81)",
+    "highly templated cluster: Gift price-tier pages (budget + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/proposal-ideas-for-girlfriend",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 40,
+   "prevImpr": 238,
+   "ctr": 0,
+   "pos": 9.43,
+   "prevPos": 48.68,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (40)",
+    "impressions -83%",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/manali",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 19,
+   "prevImpr": 17,
+   "ctr": 0,
+   "pos": 7.84,
+   "prevPos": 6.47,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (19)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/jaipur",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 4,
+   "impr": 15,
+   "prevImpr": 93,
+   "ctr": 0,
+   "pos": 10.47,
+   "prevPos": 17.51,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (15)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/kerala",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 4,
+   "impr": 14,
+   "prevImpr": 66,
+   "ctr": 0,
+   "pos": 5.93,
+   "prevPos": 10.02,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (14)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/pune",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 9,
+   "prevImpr": 35,
+   "ctr": 0,
+   "pos": 10.33,
+   "prevPos": 18.26,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (9)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/simple-proposal-ideas",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 8,
+   "prevImpr": 77,
+   "ctr": 0,
+   "pos": 8.25,
+   "prevPos": 54.99,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (8)",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/ooty",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 8,
+   "prevImpr": 40,
+   "ctr": 0,
+   "pos": 8.38,
+   "prevPos": 11.07,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (8)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/ooty-proposal-ideas",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 5,
+   "prevImpr": 0,
+   "ctr": 0,
+   "pos": 6.6,
+   "prevPos": 0,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (5)",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/marriage-proposal-ideas-at-home",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 5,
+   "prevImpr": 170,
+   "ctr": 0,
+   "pos": 21,
+   "prevPos": 61.08,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (5)",
+    "impressions -97%",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/shimla",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 3,
+   "prevImpr": 27,
+   "ctr": 0,
+   "pos": 6.33,
+   "prevPos": 28.37,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (3)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/udaipur",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 1,
+   "impr": 2,
+   "prevImpr": 86,
+   "ctr": 0,
+   "pos": 8,
+   "prevPos": 8.41,
+   "score": 57,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (2)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/quotes/good-morning-love-quotes",
+   "section": "quotes",
+   "cluster": "Quote category listicles",
+   "clicks": 0,
+   "prevClicks": 2,
+   "impr": 0,
+   "prevImpr": 180,
+   "ctr": 0,
+   "pos": 0,
+   "prevPos": 11.38,
+   "score": 55,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "0 impressions",
+    "impressions -100%",
+    "templated cluster: Quote category listicles"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/delhi",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 0,
+   "prevClicks": 2,
+   "impr": 51,
+   "prevImpr": 45,
+   "ctr": 0,
+   "pos": 13.29,
+   "prevPos": 16.91,
+   "score": 54,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "low impressions (51)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/quotes/short-love-quotes",
+   "section": "quotes",
+   "cluster": "Quote category listicles",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 53,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Quote category listicles",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/would-you-rather-couples-funny",
+   "section": "would-you-rather",
+   "cluster": "Would You Rather variants",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 53,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Would You Rather variants",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/would-you-rather-couples-deep",
+   "section": "would-you-rather",
+   "cluster": "Would You Rather variants",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 53,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Would You Rather variants",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/would-you-rather-couples-spicy",
+   "section": "would-you-rather",
+   "cluster": "Would You Rather variants",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 53,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Would You Rather variants",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/would-you-rather-new-couples",
+   "section": "would-you-rather",
+   "cluster": "Would You Rather variants",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 53,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Would You Rather variants",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/messages/morning-texts-for-her",
+   "section": "messages",
+   "cluster": "Message category listicles",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 53,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Message category listicles",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/messages/morning-texts-for-him",
+   "section": "messages",
+   "cluster": "Message category listicles",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 53,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Message category listicles",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/chennai",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 2,
+   "prevClicks": 2,
+   "impr": 49,
+   "prevImpr": 79,
+   "ctr": 4.08,
+   "pos": 8.69,
+   "prevPos": 8.97,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (2)",
+    "very low impressions (49)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/messages/night-texts-for-him",
+   "section": "messages",
+   "cluster": "Message category listicles",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 35,
+   "prevImpr": 16,
+   "ctr": 0,
+   "pos": 11.03,
+   "prevPos": 12.88,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (35)",
+    "templated cluster: Message category listicles",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/mumbai-proposal-ideas",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 33,
+   "prevImpr": 0,
+   "ctr": 3.03,
+   "pos": 8.7,
+   "prevPos": 0,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (1)",
+    "very low impressions (33)",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/shimla-proposal-ideas",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 25,
+   "prevImpr": 0,
+   "ctr": 4,
+   "pos": 5.44,
+   "prevPos": 0,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (1)",
+    "very low impressions (25)",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/would-you-rather-couples-married",
+   "section": "would-you-rather",
+   "cluster": "Would You Rather variants",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 21,
+   "prevImpr": 10,
+   "ctr": 0,
+   "pos": 14.9,
+   "prevPos": 21,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (21)",
+    "templated cluster: Would You Rather variants",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/kochi-proposal-ideas",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 20,
+   "prevImpr": 0,
+   "ctr": 5,
+   "pos": 5.75,
+   "prevPos": 0,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (1)",
+    "very low impressions (20)",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/kolkata",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 16,
+   "prevImpr": 73,
+   "ctr": 6.25,
+   "pos": 8.88,
+   "prevPos": 11.25,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (1)",
+    "very low impressions (16)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/visakhapatnam-proposal-ideas",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 11,
+   "prevImpr": 0,
+   "ctr": 9.09,
+   "pos": 6.64,
+   "prevPos": 0,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (1)",
+    "very low impressions (11)",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/would-you-rather-couples-romantic",
+   "section": "would-you-rather",
+   "cluster": "Would You Rather variants",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 2,
+   "prevImpr": 0,
+   "ctr": 0,
+   "pos": 52,
+   "prevPos": 0,
+   "score": 52,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "very low impressions (2)",
+    "templated cluster: Would You Rather variants",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/birthday-proposal-ideas",
+   "section": "proposal-ideas",
+   "cluster": "Proposal ideas city pages (city + template)",
+   "clicks": 5,
+   "prevClicks": 6,
+   "impr": 147,
+   "prevImpr": 240,
+   "ctr": 3.4,
+   "pos": 6.78,
+   "prevPos": 10.96,
+   "score": 51,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "low clicks (5)",
+    "low impressions (147)",
+    "impressions -39%",
+    "highly templated cluster: Proposal ideas city pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/love-stories/the-girl-from-the-last-bench",
+   "section": "love-stories",
+   "cluster": "Individual story pages (story + template)",
+   "clicks": 0,
+   "prevClicks": 0,
+   "impr": 0,
+   "prevImpr": 1,
+   "ctr": 0,
+   "pos": 0,
+   "prevPos": 7,
+   "score": 50,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "0 impressions",
+    "templated cluster: Individual story pages (story + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/mumbai",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 2,
+   "prevClicks": 4,
+   "impr": 99,
+   "prevImpr": 61,
+   "ctr": 2.02,
+   "pos": 11.44,
+   "prevPos": 12.7,
+   "score": 49,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (2)",
+    "low impressions (99)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/bangalore",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 1,
+   "prevClicks": 0,
+   "impr": 90,
+   "prevImpr": 109,
+   "ctr": 1.11,
+   "pos": 13.64,
+   "prevPos": 18.14,
+   "score": 49,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (1)",
+    "low impressions (90)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/messages/night-texts-for-her",
+   "section": "messages",
+   "cluster": "Message category listicles",
+   "clicks": 0,
+   "prevClicks": 1,
+   "impr": 55,
+   "prevImpr": 40,
+   "ctr": 0,
+   "pos": 7.11,
+   "prevPos": 10.88,
+   "score": 49,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "0 clicks",
+    "low impressions (55)",
+    "templated cluster: Message category listicles",
+    "possible cannibalization (similar page)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/date-ideas/goa",
+   "section": "date-ideas",
+   "cluster": "City date pages (city + template)",
+   "clicks": 1,
+   "prevClicks": 1,
+   "impr": 51,
+   "prevImpr": 40,
+   "ctr": 1.96,
+   "pos": 9.88,
+   "prevPos": 14.38,
+   "score": 49,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "very low clicks (1)",
+    "low impressions (51)",
+    "highly templated cluster: City date pages (city + template)",
+    "narrow programmatic variation (keyword + same template)"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/fairy-light-balcony-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/photo-gallery-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/surprise-ring-box-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/car-boot-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/cinema-hall-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/drone-proposal-idea",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/proposal-during-vacation",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/road-trip-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/proposal-under-fireworks",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/helicopter-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/mountain-view-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/bookstore-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/starry-night-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/private-island-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/campfire-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/sunflower-field-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  },
+  {
+   "path": "/proposal-ideas/boat-lake-proposal",
+   "section": "proposal-ideas",
+   "cluster": "Proposal single-scenario pages (object/place + template)",
+   "clicks": null,
+   "prevClicks": null,
+   "impr": null,
+   "prevImpr": null,
+   "ctr": null,
+   "pos": null,
+   "prevPos": null,
+   "score": 48,
+   "band": "MEDIUM PRIORITY",
+   "reasons": [
+    "no GSC row (no recorded impressions in 56d)",
+    "templated cluster: Proposal single-scenario pages (object/place + template)",
+    "single-template page with near-zero visibility"
+   ],
+   "inSitemap": true
+  }
+ ]
+}

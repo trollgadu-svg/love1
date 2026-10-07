@@ -1,209 +1,498 @@
-"use client";
-
-import { motion } from "framer-motion";
-import {
-  Heart,
-  Shield,
-  CheckCircle,
-  ArrowRight,
-  Sparkles,
-  Star,
-  Users,
-  MessageCircle,
-  BookHeart,
-  Zap,
-  Diamond,
-  Crown,
-  Infinity,
-  Sun,
-} from "lucide-react";
 import Link from "next/link";
+import {
+  ACCENTS,
+  Bullets,
+  ClusterBreadcrumbs,
+  ClusterNav,
+  FaqSection,
+  GuideHero,
+  JsonLd,
+  NoteBox,
+  Scenario,
+  Section,
+  TestCta,
+  guideJsonLd,
+  type GuideFaq,
+} from "../guide-shared";
 
-export default function SecureAttachmentPage() {
-  const strengths = [
-    "You trust others easily and build lasting relationships.",
-    "You communicate your needs openly and honestly.",
-    "You handle conflict with emotional regulation and calm.",
-    "You are comfortable with both intimacy and independence.",
-    "You support your partner while maintaining healthy boundaries.",
-    "You can apologize and repair after disagreements.",
-  ];
+const FAQS: GuideFaq[] = [
+  {
+    q: "Can you become secure without a secure partner?",
+    a: "Yes. A consistent partner helps, but it is not a prerequisite. People build earned security through self-awareness, honest communication practice, therapy or coaching, and relationships of all kinds — close friendships count. A partner can accelerate the process, but the work is yours to do.",
+  },
+  {
+    q: "Do secure people get jealous?",
+    a: "Occasionally, yes. Security is not the absence of jealousy; it is proportion and recovery. Secure people notice the flicker, check it against evidence, and either mention it plainly or let it go — instead of monitoring, testing, or punishing.",
+  },
+  {
+    q: "Isn't a secure relationship boring?",
+    a: "Safety and boredom are different things. Some people mistake a nervous-system buzz for compatibility, and steady love can feel quiet at first compared with chaos. What secure partnerships often build is durable passion: desire that survives ordinary weeks, not just intense ones.",
+  },
+  {
+    q: "I test secure but feel anxious in this relationship. What does that mean?",
+    a: "It usually means the relationship is a system, not just a mirror. A partner's inconsistency, ambiguity, or avoidance can make a generally steady person reactive. Treat it as information about the dynamic first — and about you second — rather than proof that your result was wrong.",
+  },
+  {
+    q: "How do secure people handle breakups?",
+    a: "They grieve, lean on their support system, and resist the scorched-earth version of healing. They can usually name what went wrong without rewriting the entire relationship as a fraud — and they take the lesson into the next one rather than rushing to replace it.",
+  },
+  {
+    q: "Are secure people 'easy' to date?",
+    a: "They are usually straightforward, but not permissive. Secure partners tend to state expectations early and leave when a pattern is genuinely unworkable, which can be confronting if you are used to earning affection through drama. Their calm is not the same as low standards.",
+  },
+];
 
-  const relationshipHabits = [
-    "You express affection freely without fear of rejection.",
-    "You seek support from your partner when life gets hard — and offer it in return.",
-    "You balance time together and apart without anxiety or guilt.",
-    "You feel secure even when your partner needs space.",
-    "Your self-worth is not dependent on constant reassurance.",
-  ];
-
-  const growthTips = [
-    "Recognise that not everyone operates from a secure base — be patient with partners who have different attachment styles.",
-    "Use your secure foundation to help your partner feel safe — lead with calm consistency.",
-    "If you find yourself in a relationship with anxious or avoidant patterns, communicate clearly without taking their behaviour personally.",
-    "Continue nurturing your independence — secure attachment thrives on the balance of 'me' and 'we'.",
-    "Model healthy conflict resolution — your ability to stay regulated under pressure is a gift to your relationship.",
-  ];
+export default function SecureAttachmentGuidePage() {
+  const accent = ACCENTS.secure;
+  const schema = guideJsonLd({
+    title: "Secure Attachment Style: What It Looks Like in Real Relationships",
+    description:
+      "A practical guide to secure attachment: characteristics, communication, trust, conflict, dating, long-term relationships, strengths, blind spots, and how to maintain healthy patterns.",
+    path: "/attachment-style/secure",
+    breadcrumb: [
+      { label: "Home", href: "/" },
+      { label: "Attachment Styles", href: "/attachment-style" },
+      { label: "Secure Attachment" },
+    ],
+    faqs: FAQS,
+  });
 
   return (
-    <main className="relative overflow-hidden min-h-screen bg-[#070B14]">
-      {/* Ambient Glows */}
-      <div className="absolute -top-40 -left-40 w-[700px] h-[700px] bg-emerald-600/10 blur-[200px] rounded-full pointer-events-none" />
-      <div className="absolute -top-20 right-0 w-[500px] h-[500px] bg-teal-600/10 blur-[180px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-green-600/5 blur-[160px] rounded-full pointer-events-none" />
-      <div className="absolute top-1/4 right-[12%] w-32 h-32 bg-gradient-to-br from-emerald-400/20 to-teal-400/10 blur-[60px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-1/3 left-[10%] w-24 h-24 bg-gradient-to-br from-teal-400/15 to-green-400/10 blur-[50px] rounded-full pointer-events-none" />
-      <div className="absolute top-[15%] left-[5%] w-1 h-1 bg-emerald-400/30 rounded-full animate-pulse" />
-      <div className="absolute top-[30%] right-[8%] w-1.5 h-1.5 bg-teal-400/30 rounded-full animate-ping" />
-      <div className="absolute bottom-[25%] left-[12%] w-1 h-1 bg-green-400/30 rounded-full animate-pulse" />
+    <div className="relative overflow-hidden bg-[#070B14]">
+      {/* Ambient glows */}
+      <div className="pointer-events-none absolute -top-40 -left-40 h-[700px] w-[700px] rounded-full bg-emerald-600/10 blur-[200px]" />
+      <div className="pointer-events-none absolute -top-20 right-0 h-[500px] w-[500px] rounded-full bg-teal-600/10 blur-[180px]" />
+      <div className="pointer-events-none absolute bottom-0 left-1/2 h-[400px] w-[800px] -translate-x-1/2 rounded-full bg-green-600/5 blur-[160px]" />
+
+      <JsonLd data={schema} />
 
       {/* Hero */}
-      <section className="relative px-4 sm:px-6 lg:px-10 pt-24 sm:pt-32 lg:pt-40 pb-16 sm:pb-28">
-        <div className="max-w-[1700px] mx-auto">
-          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-center max-w-6xl mx-auto">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 backdrop-blur-xl border border-white/10 text-emerald-300 text-xs sm:text-sm font-black uppercase tracking-[0.16em] shadow-sm mb-6 sm:mb-8">
-              <Crown className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-emerald-400" />
-              Attachment Style Result
-            </div>
-            <h1 className="text-[32px] sm:text-[60px] lg:text-[72px] leading-[1.1] sm:leading-tight tracking-[-1px] sm:tracking-[-2px] font-black text-white mb-4 sm:mb-6">
-              Secure
-              <span className="block bg-gradient-to-r from-emerald-400 via-teal-400 to-green-400 bg-clip-text text-transparent mt-1 sm:mt-2">Attachment Style</span>
-            </h1>
-            <p className="text-[14px] sm:text-[18px] leading-relaxed text-white/60 max-w-6xl mx-auto font-medium">
-              You have a secure attachment style — the foundation of healthy, resilient relationships. You are comfortable with intimacy, trust easily, and communicate your needs with clarity and confidence.
+      <section className="relative px-4 pb-12 pt-24 sm:px-6 sm:pt-32 lg:px-10">
+        <div className="mx-auto max-w-6xl">
+          <ClusterBreadcrumbs
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Attachment Styles", href: "/attachment-style" },
+              { label: "Secure Attachment" },
+            ]}
+          />
+          <GuideHero
+            accent={accent}
+            eyebrow="Attachment Style Guide"
+            title="Secure Attachment: What It Looks Like in Real Relationships"
+            lead="Secure attachment is not a personality trophy — it is a set of learnable habits around closeness, honesty, and repair. This guide covers how secure people communicate, trust, argue, and date — and what even secure partners still have to work on."
+          />
+        </div>
+      </section>
+
+      {/* Body */}
+      <section className="relative px-4 pb-16 sm:px-6 lg:px-10">
+        <div className="mx-auto max-w-4xl space-y-12 sm:space-y-16">
+          <Section id="what-it-means" title="What secure attachment actually means">
+            <p>
+              Secure attachment means two expectations tend to hold at once:
+              “I can handle closeness without losing myself,” and “this
+              relationship can probably handle an honest conversation.” People
+              with secure patterns generally believe that needs are welcome
+              information rather than burdens, and that conflict is a problem
+              to solve rather than a referendum on the relationship&apos;s
+              existence.
             </p>
-            <div className="flex flex-wrap justify-center gap-3 sm:gap-5 mt-6 sm:mt-8">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.08em]">
-                <CheckCircle className="w-3 h-3" /> Healthiest Pattern
-              </div>
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/50 text-[10px] sm:text-xs font-black uppercase tracking-[0.08em]">
-                <Users className="w-3 h-3" /> ~50% of Population
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
+            <p>
+              Crucially, secure does not mean unbothered. Secure people feel
+              jealousy, doubt, and hurt too. The difference is in the
+              processing: the feeling arrives, gets weighed against evidence,
+              and is either spoken about directly or set down — instead of
+              becoming a testing campaign, a shutdown, or a week of silent
+              punishment. Security is a recovery habit more than a mood.
+            </p>
+            <p>
+              It is also not a fixed personality type. Patterns exist on a
+              spectrum, they vary by relationship and life stage, and plenty of
+              people build security later in life than they would like. If you
+              are trying to place yourself, the{" "}
+              <Link
+                href="/attachment-style"
+                className="font-semibold text-white underline decoration-white/30 underline-offset-2 hover:text-emerald-300"
+              >
+                attachment styles hub
+              </Link>{" "}
+              explains the full four-style map; this page is the deep dive on
+              one corner of it.
+            </p>
+          </Section>
 
-      {/* Core Strengths */}
-      <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
-        <div className="max-w-[1700px] mx-auto">
-          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-6xl mx-auto">
-            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
-              <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
-              <div className="relative z-[1]">
-                <div className="flex items-center gap-3 mb-6 sm:mb-8">
-                  <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-emerald-500/20 to-teal-500/20 flex items-center justify-center">
-                    <Crown className="w-5 h-5 sm:w-7 sm:h-7 text-emerald-400" />
-                  </div>
-                  <div>
-                    <h2 className="text-[20px] sm:text-[32px] font-black text-white">Your Core Strengths</h2>
-                    <p className="text-white/40 text-xs sm:text-sm">What makes secure attachment powerful</p>
-                  </div>
-                </div>
-                <div className="grid sm:grid-cols-2 gap-3 sm:gap-4">
-                  {strengths.map((s, i) => (
-                    <motion.div key={i} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.08 }} className="flex items-start gap-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-emerald-500/5 to-teal-500/5 border border-emerald-500/10 hover:bg-emerald-500/10 transition-all duration-300">
-                      <CheckCircle className="w-5 h-5 sm:w-6 sm:h-6 text-emerald-400 shrink-0 mt-0.5" strokeWidth={2} />
-                      <span className="text-white/70 text-[13px] sm:text-[15px] font-medium leading-relaxed">{s}</span>
-                    </motion.div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
+          <Section id="characteristics" title="Common characteristics">
+            <Bullets
+              accent={accent}
+              items={[
+                <>
+                  <strong className="text-white">Directness.</strong> Says what
+                  they mean with reasonable timing, rather than hoping you will
+                  infer it.
+                </>,
+                <>
+                  <strong className="text-white">Room for two whole people.</strong>{" "}
+                  Supports a partner&apos;s friends, goals, and solo time
+                  without experiencing it as abandonment.
+                </>,
+                <>
+                  <strong className="text-white">Comfort asking for help.</strong>{" "}
+                  Treats needing someone as normal, not as weakness or a
+                  deposit the partner must repay.
+                </>,
+                <>
+                  <strong className="text-white">Proportion.</strong> Responds
+                  to a late text like a late text, not like a breakup.
+                </>,
+                <>
+                  <strong className="text-white">Repair orientation.</strong>{" "}
+                  Would rather reopen yesterday&apos;s conversation than let
+                  resentment quietly compound.
+                </>,
+                <>
+                  <strong className="text-white">Stable regard.</strong> A bad
+                  week or a clumsy argument does not flip the whole image of
+                  the partner into question.
+                </>,
+              ]}
+            />
+          </Section>
 
-      {/* Relationship Habits */}
-      <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
-        <div className="max-w-[1700px] mx-auto">
-          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-6xl mx-auto">
-            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
-              <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
-              <div className="relative z-[1]">
-                <div className="flex items-center gap-3 mb-6 sm:mb-8">
-                  <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-emerald-500/20 to-teal-500/20 flex items-center justify-center">
-                    <Heart className="w-5 h-5 sm:w-7 sm:h-7 text-emerald-400" />
-                  </div>
-                  <div>
-                    <h2 className="text-[20px] sm:text-[32px] font-black text-white">Relationship Habits</h2>
-                    <p className="text-white/40 text-xs sm:text-sm">How secure attachment shows up in your daily interactions</p>
-                  </div>
-                </div>
-                <div className="space-y-3 sm:space-y-4">
-                  {relationshipHabits.map((h, i) => (
-                    <motion.div key={i} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.08 }} className="flex items-start gap-3 p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/[0.06] hover:bg-white/[0.06] transition-all duration-300">
-                      <div className="w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-emerald-500/20 flex items-center justify-center shrink-0 mt-0.5">
-                        <Sparkles className="w-3 h-3 sm:w-4 sm:h-4 text-emerald-400" />
-                      </div>
-                      <span className="text-white/60 text-[13px] sm:text-[15px] font-medium leading-relaxed">{h}</span>
-                    </motion.div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
+          <Section id="communication" title="Communication patterns">
+            <p>
+              Secure communication tends to be plain and timely. A secure
+              partner says “I felt dismissed when you interrupted me earlier”
+              rather than manufacturing an argument about dishes to smuggle the
+              point in. They ask curious questions — “what did you mean by
+              that?” — before writing a conclusion, and they share impact
+              (“that landed badly for me”) instead of character labels (“you
+              are so selfish”).
+            </p>
+            <p>
+              They also keep bids running both ways. Small check-ins — “how
+              did the presentation go?” — are treated as maintenance, not
+              scoreboard points. When they do not know what they feel, they say
+              that too: “I am grumpy and it is probably not about you.” That
+              sentence defuses more arguments than any technique, because it
+              hands the partner context instead of blame.
+            </p>
+            <p>
+              Underneath the tactics is a working assumption: my partner is on
+              my team until proven otherwise. That assumption makes
+              communication cheaper. You do not need three drafts to text
+              “can we talk tonight?” because the sentence is not a grenade.
+            </p>
+          </Section>
 
-      {/* Growth Tips */}
-      <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
-        <div className="max-w-[1700px] mx-auto">
-          <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="max-w-6xl mx-auto">
-            <div className="relative overflow-hidden rounded-3xl sm:rounded-[42px] bg-gradient-to-b from-white/[0.04] to-white/[0.01] backdrop-blur-2xl border border-white/[0.06] p-6 sm:p-10 lg:p-14 shadow-[0_30px_80px_rgba(0,0,0,0.4)]">
-              <div className="absolute inset-0 rounded-[inherit] p-[1px] pointer-events-none"><div className="absolute inset-0 rounded-[inherit] bg-gradient-to-b from-white/20 via-white/5 to-transparent" /></div>
-              <div className="relative z-[1]">
-                <div className="flex items-center gap-3 mb-6 sm:mb-8">
-                  <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-amber-500/20 to-orange-500/20 flex items-center justify-center">
-                    <Zap className="w-5 h-5 sm:w-7 sm:h-7 text-amber-400" />
-                  </div>
-                  <div>
-                    <h2 className="text-[20px] sm:text-[32px] font-black text-white">Growth Tips</h2>
-                    <p className="text-white/40 text-xs sm:text-sm">How to continue nurturing your secure attachment</p>
-                  </div>
-                </div>
-                <div className="space-y-3 sm:space-y-4">
-                  {growthTips.map((t, i) => (
-                    <motion.div key={i} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.08 }} className="flex items-start gap-3 p-4 sm:p-5 rounded-2xl bg-gradient-to-br from-amber-500/5 to-orange-500/5 border border-amber-500/10 hover:bg-amber-500/10 transition-all duration-300">
-                      <div className="w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-gradient-to-br from-amber-500/20 to-orange-500/20 flex items-center justify-center shrink-0 mt-0.5">
-                        <span className="text-amber-400 font-black text-xs sm:text-sm">{i + 1}</span>
-                      </div>
-                      <span className="text-white/60 text-[13px] sm:text-[15px] font-medium leading-relaxed">{t}</span>
-                    </motion.div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
+          <Section id="regulation" title="Emotional regulation">
+            <p>
+              Regulation is the engine under all of this. When something
+              stings, a secure person generally feels it fully — then has a
+              working pause between the feeling and the reaction. That pause
+              might be a walk, a shower, a journal page, or simply ten slow
+              breaths before replying to the message that annoyed them. The
+              point is not to suppress the feeling; it is to choose the
+              moment and the format.
+            </p>
+            <p>
+              Secure people also let negative feelings exist without making
+              them an emergency. They can be disappointed in a partner on
+              Tuesday without deciding the relationship is doomed by Friday.
+              And they do not outsource regulation entirely — while they
+              happily co-regulate with a partner (“hug me, I had a day”),
+              they do not treat the partner as the only thing standing between
+              them and collapse.
+            </p>
+          </Section>
 
-      {/* CTA */}
-      <section className="relative px-4 sm:px-6 lg:px-10 pb-16 sm:pb-28">
-        <div className="max-w-[1700px] mx-auto">
-          <div className="relative overflow-hidden rounded-3xl sm:rounded-[48px] bg-gradient-to-br from-emerald-600 via-teal-600 to-green-700 p-8 sm:p-16 lg:p-20 text-center shadow-[0_30px_80px_rgba(16,185,129,0.2)]">
-            <div className="absolute -top-20 -right-20 w-60 h-60 sm:w-80 sm:h-80 bg-white/5 blur-[120px] rounded-full" />
-            <div className="absolute -bottom-20 -left-20 w-60 h-60 sm:w-80 sm:h-80 bg-teal-300/10 blur-[120px] rounded-full" />
-            <div className="relative z-10 max-w-6xl mx-auto">
-              <div className="mb-4 sm:mb-6 flex justify-center">
-                <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/10 flex items-center justify-center">
-                  <Infinity className="w-8 h-8 sm:w-10 sm:h-10 text-white" strokeWidth={1.5} />
-                </div>
-              </div>
-              <h2 className="text-[24px] sm:text-[38px] lg:text-[48px] leading-tight tracking-[-1px] sm:tracking-[-1.5px] font-black text-white mb-3 sm:mb-4">Keep Growing Together</h2>
-              <p className="text-white/70 text-[13px] sm:text-[17px] leading-relaxed font-medium mb-6 sm:mb-8 max-w-6xl mx-auto">Explore more relationship insights and tools to build even stronger connections.</p>
-              <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5">
-                <Link href="/love-tools" className="inline-flex items-center gap-2 sm:gap-3 px-6 py-3 sm:px-10 sm:py-4 rounded-full bg-white text-emerald-700 font-black text-[13px] sm:text-[18px] shadow-lg hover:scale-105 transition-all duration-500">
-                  All Love Tools <ArrowRight className="w-3.5 h-3.5 sm:w-5 sm:h-5" strokeWidth={2.5} />
+          <Section id="trust" title="Trust: default-open, still evidence-based">
+            <p>
+              Secure trust starts generous but is not naive. The default is
+              “my partner probably means well,” updated by evidence rather
+              than by mood. Trust grows through small repeated consistency —
+              promises kept, apologies that change behavior, stories that
+              match up — and it can be revised when reality demands it. A
+              secure person can still recognize a liar; they simply do not
+              pre-emptively convict everyone.
+            </p>
+            <p>
+              They also extend trust incrementally instead of demanding a
+              full-dossier handover on date three. Privacy is not treated as
+              betrayal: separate friendships, separate money conversations,
+              and a phone that is not audited are all compatible with a close
+              relationship. And because they do not track transgressions in
+              secret, when they do raise something, the partner knows it
+              actually matters.
+            </p>
+          </Section>
+
+          <Section id="conflict" title="Conflict behavior">
+            <p>
+              In arguments, secure partners stay on one topic. They can
+              disagree about the vacation budget without pulling in last
+              year&apos;s sister-in-law incident, and they avoid the two
+              reliable poison pills: contempt (“you always…”, “you never…”)
+              and character attacks. The complaint stays about behavior and
+              impact, which leaves both people somewhere to stand.
+            </p>
+            <p>
+              They also tolerate the middle of a conflict. They can hear
+              “when you did X, it hurt” without either collapsing into
+              self-loathing or counter-attacking to restore balance. If they
+              get flooded and need a break, they say so with a return time —
+              “I need twenty minutes, then I want to finish this” — instead
+              of disappearing and calling it your problem. And afterwards,
+              they come back. Repair, not perfect calm, is the signature.
+            </p>
+            <NoteBox label="Worth remembering">
+              <p>
+                Secure conflict skills are a floor, not a guarantee. With a
+                genuinely hostile or unsafe partner, “communicating well” is
+                not the fix — safety is the prerequisite. For patterns of
+                contempt and control, see our guides on{" "}
+                <Link
+                  href="/relationship-advice/conflict-resolution/how-to-resolve-conflict"
+                  className="font-semibold text-white underline decoration-white/30 underline-offset-2 hover:text-[#C6A969]"
+                >
+                  resolving conflict
+                </Link>{" "}
+                and{" "}
+                <Link
+                  href="/relationship-advice/red-flags/signs-of-a-toxic-relationship"
+                  className="font-semibold text-white underline decoration-white/30 underline-offset-2 hover:text-[#C6A969]"
+                >
+                  recognizing toxic patterns
                 </Link>
-                <Link href="/love-tools/relationship-compatibility-test" className="inline-flex items-center gap-2 sm:gap-3 px-6 py-3 sm:px-10 sm:py-4 rounded-full border-2 border-white/30 text-white font-black text-[13px] sm:text-[18px] hover:bg-white/10 hover:scale-105 transition-all duration-500">
-                  Compatibility Test <ArrowRight className="w-3.5 h-3.5 sm:w-5 sm:h-5" strokeWidth={2.5} />
-                </Link>
-              </div>
-            </div>
-          </div>
+                .
+              </p>
+            </NoteBox>
+          </Section>
+
+          <Section id="dating" title="Dating behavior">
+            <p>
+              Secure daters pace themselves without playing games. They reply
+              when they can reply, suggest a second date if they want one, and
+              do not manufacture scarcity to seem more valuable. Ambiguity is
+              handled with a direct question rather than a surveillance
+              operation: “I am enjoying this — are you seeing other people?” is
+              asked in week four, not month four.
+            </p>
+            <p>
+              They also do not confuse chemistry with anxiety. A calm,
+              interested person can read as “no spark” to someone whose nervous
+              system is calibrated to chase — secure daters have usually
+              learned that attraction can grow as safety grows, and they give
+              good-but-not-thrilling connections a second look. Equally, they
+              leave early when values clearly mismatch. Because self-worth does
+              not hang on any single outcome, rejection stings without
+              becoming a story about being unlovable.
+            </p>
+          </Section>
+
+          <Section id="long-term" title="In long-term relationships">
+            <p>
+              Over years, secure partnerships tend to rest on friendship:
+              in-jokes, mundane updates, genuine interest in each other&apos;s
+              inner lives. They keep having small conversations — the kind
+              that prevent surprises — so the big conversations stay
+              survivable. Life stress gets faced as a team problem (“how do we
+              handle your dad’s illness?”) rather than a contest over who is
+              more exhausted.
+            </p>
+            <p>
+              Secure couples also protect two whole individuals. Friendships
+              outside the relationship survive, careers get supported, and
+              neither person disappears into the role of “partner.” That
+              autonomy is not a threat to closeness; it is what keeps
+              closeness chosen. When drift happens — and it does — they treat
+              it as a signal to reinvest, not as evidence that the love was
+              fake.
+            </p>
+          </Section>
+
+          <Section id="strengths" title="Strengths you bring to a relationship">
+            <Bullets
+              accent={accent}
+              items={[
+                "Emotional steadiness that lowers the temperature for both people.",
+                "Willingness to name problems early, while they are still small.",
+                "Genuine celebration of a partner's wins without scorekeeping.",
+                "Repair attempts that work because they are offered without sarcasm.",
+                "Space for a partner to be imperfect, struggling, or temporary needier than usual.",
+                "Modeling: your habits teach a partner what to expect from love.",
+              ]}
+            />
+          </Section>
+
+          <Section id="challenges" title="Possible challenges (yes, even for secure people)">
+            <p>
+              The polished version of secure attachment hides a few real weak
+              spots. One is underestimating a partner&apos;s wound: “just tell
+              me what you need” is sensible advice that lands like a brush-off
+              when someone is flooded. Another is the calm-receiver trap —
+              because you appear fine, partners may offload their stress onto
+              you indefinitely and never ask how you are doing.
+            </p>
+            <p>
+              Secure people can also be slow to name genuine mismatch. Their
+              tolerance and benefit of the doubt can become a reason to stay
+              in a relationship that simply is not good enough, long after an
+              anxious person would have made noise. And there is a subtler
+              risk: quietly believing your way of relating is the correct one,
+              which can sound like condescension to a partner still learning
+              theirs. Security with humility — “this works for me, what works
+              for you?” — is the durable version.
+            </p>
+          </Section>
+
+          <Scenario accent={accent} label="In practice — Priya and Sam">
+            <p>
+              Priya gets home at 7:30 expecting Sam for a 7:00 dinner they
+              planned Sunday. His message arrives at 7:10: train delays, home
+              by 8. Her first thought is irritation — legitimate — and her
+              second is a flicker of “is this becoming a pattern?”
+            </p>
+            <p>
+              When Sam walks in, she leads with the fact rather than the
+              verdict: “I was looking forward to tonight, and waiting hungry
+              made me cranky.” He apologizes, explains the week he is having,
+              and they make one concrete agreement — a heads-up when a night
+              slips, even fifteen minutes out. No trial, no lecture about his
+              character, no silent treatment with a scoreboard.
+            </p>
+            <p>
+              The next week, when Priya herself forgets to flag a work overrun,
+              she names it first: “I did the thing we talked about — sorry.”
+              That symmetry is the secure habit in motion. Both people can be
+              clumsy; neither keeps a ledger.
+            </p>
+          </Scenario>
+
+          <Section id="maintain" title="How to maintain healthy patterns">
+            <p>
+              Security is maintained the way fitness is: mostly in ordinary
+              weeks, not crisis weeks. The habits below are unglamorous and
+              they work.
+            </p>
+            <Bullets
+              accent={accent}
+              items={[
+                <>
+                  <strong className="text-white">Keep raising things at 3/10.</strong>{" "}
+                  Do not save complaints until they are 8/10. Small, early
+                  feedback prevents the resentment compounding that even
+                  secure people are not immune to.
+                </>,
+                <>
+                  <strong className="text-white">Schedule connection on purpose.</strong>{" "}
+                  Once calendars fill, “we’ll talk when we have time” quietly
+                  becomes never. A standing weekly dinner or walk survives
+                  busy seasons.
+                </>,
+                <>
+                  <strong className="text-white">Maintain your own life.</strong>{" "}
+                  Friends, hobbies, and solitude keep you a person your
+                  partner can relate to — and keep your mood from depending on
+                  one relationship.
+                </>,
+                <>
+                  <strong className="text-white">Name stress early.</strong>{" "}
+                  “I am overextended this month; it is not about us” prevents a
+                  bad week from being misread as emotional abandonment.
+                </>,
+                <>
+                  <strong className="text-white">Look deeper when an argument repeats.</strong>{" "}
+                  If the same fight returns three times, the surface issue is a
+                  stand-in. Move down a level and ask what need keeps going
+                  unmet.
+                </>,
+              ]}
+            />
+          </Section>
+
+          <Section id="other-styles" title="How secure partners interact with other styles">
+            <p>
+              <strong className="text-pink-300">With an anxious partner:</strong>{" "}
+              consistency does the heavy work. Specific reassurance beats
+              vague comfort — “I will call after my meeting at four, as
+              promised” — and promises are kept because breaking one costs
+              more than it saves. The trap to avoid is treating reassurance
+              requests as manipulation; they are usually bids, not tests.
+              Answer the bid, and gently encourage self-soothing too, so the
+              relationship is not their only regulator.{" "}
+              <Link
+                href="/attachment-style/anxious"
+                className="font-semibold text-white underline decoration-white/30 underline-offset-2 hover:text-pink-300"
+              >
+                Read the anxious attachment guide
+              </Link>
+              .
+            </p>
+            <p>
+              <strong className="text-indigo-300">With an avoidant partner:</strong>{" "}
+              ask for what you need without indicting their character. “I love
+              our weekends; I also need one proper date night a month” lands
+              better than “you are emotionally unavailable.” Respect stated
+              space — especially when it comes with a return time — while being
+              clear that vanishing without warning is not a need, it is a
+              problem to solve together.{" "}
+              <Link
+                href="/attachment-style/avoidant"
+                className="font-semibold text-white underline decoration-white/30 underline-offset-2 hover:text-indigo-300"
+              >
+                Read the avoidant attachment guide
+              </Link>
+              .
+            </p>
+            <p>
+              <strong className="text-violet-300">With a fearful-avoidant partner:</strong>{" "}
+              predictability beats intensity. Say what you will do and do it;
+              do not take the hot-cold swings personally, but do name the
+              pattern when it hurts. A steady response teaches a skittish
+              nervous system what consistent love feels like — without you
+              having to perform like a therapist.{" "}
+              <Link
+                href="/attachment-style/fearful-avoidant"
+                className="font-semibold text-white underline decoration-white/30 underline-offset-2 hover:text-violet-300"
+              >
+                Read the fearful-avoidant attachment guide
+              </Link>
+              .
+            </p>
+            <NoteBox label="Boundary worth keeping">
+              <p>
+                Being the secure one does not make you the project manager of
+                your partner&apos;s healing. You can be kind, patient, and
+                honest — and still require a relationship that meets you
+                halfway. Support is not the same as indefinite emotional
+                labor, and secure people sometimes forget that precisely
+                because they cope so well.
+              </p>
+            </NoteBox>
+          </Section>
+
+          <Section id="tips" title="Practical relationship tips">
+            <Bullets
+              accent={accent}
+              items={[
+                "Lead with the request, not the critique: say what you need before explaining what they did wrong.",
+                "Give one clear answer when asked what is wrong — two sentences beat a twenty-minute inspection.",
+                "After a fight, schedule the follow-up: “can we revisit this tomorrow evening?” turns repair into a habit.",
+                "Offer reassurance specifically — times, plans, follow-through — rather than generic “we’re fine.”",
+                "Check your own blind spot out loud: “I might be under-reacting — tell me if this matters more to you.”",
+                "Keep one standing ritual per week that is just yours as a couple, phones elsewhere.",
+              ]}
+            />
+          </Section>
+
+          <FaqSection faqs={FAQS} />
+
+          <ClusterNav current="secure" />
+
+          <TestCta styleName="secure patterns" />
         </div>
       </section>
-    </main>
+    </div>
   );
 }

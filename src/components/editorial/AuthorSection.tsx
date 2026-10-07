@@ -53,11 +53,11 @@ export default function AuthorSection({ story }: AuthorSectionProps) {
               </h2>
 
               <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.8] font-[Poppins] font-light mt-4">
-                The LoveVerse Editorial Team carefully curates and reviews every love story
-                published on our platform. Each narrative is selected for its emotional
-                authenticity, narrative quality, and ability to inspire meaningful connections
-                among our readers. Our team is committed to celebrating real love in all its
-                beautiful forms.
+                The LoveVerse Editorial Team organizes, reviews, formats, and publishes the
+                stories featured on our platform. We curate narratives for emotional impact and
+                clarity, while being transparent that some stories are original, editorially
+                written, or inspired by widely shared relationship experiences. We do not
+                present fictional or inspired narratives as verified real-world events.
               </p>
 
               <Link

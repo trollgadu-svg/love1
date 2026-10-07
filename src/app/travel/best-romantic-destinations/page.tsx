@@ -70,24 +70,24 @@ export const metadata: Metadata = {
 };
 
 const destinations = [
-  { name: "Paris", score: "10/10", budget: "₹2,55,000 ($3,000) - ₹10,20,000+ ($12,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg", alt: "Paris romantic city destination for couples", href: "/travel/romantic-destinations" },
-  { name: "Maldives", score: "10/10", budget: "₹4,25,000 ($5,000) - ₹21,25,000+ ($25,000+)", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives romantic beach destination for couples", href: "/travel/romantic-destinations/maldives-honeymoon-guide" },
-  { name: "Santorini", score: "10/10", budget: "₹2,98,000 ($3,500) - ₹13,60,000+ ($16,000+)", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", alt: "Santorini romantic island destination for couples", href: "/travel/romantic-destinations" },
+  { name: "Paris", score: "10/10", budget: "₹2,55,000 ($3,000) - ₹10,20,000+ ($12,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780945282/chris-karidis-nnzkZNYWHaU-unsplash_d1lduv.jpg", alt: "Paris romantic city destination for couples", href: "/travel/romantic-destinations/paris-for-couples" },
+  { name: "Maldives", score: "10/10", budget: "₹4,25,000 ($5,000) - ₹21,25,000+ ($25,000+)", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives romantic beach destination for couples", href: "/travel/honeymoon-destinations/maldives-honeymoon-guide" },
+  { name: "Santorini", score: "10/10", budget: "₹2,98,000 ($3,500) - ₹13,60,000+ ($16,000+)", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", alt: "Santorini romantic island destination for couples", href: "/travel/romantic-destinations/santorini-romance-guide" },
   { name: "Bali", score: "9.8/10", budget: "₹1,70,000 ($2,000) - ₹8,50,000+ ($10,000+)", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", alt: "Bali romantic destination for couples", href: "/travel/romantic-destinations/bali-for-couples" },
   { name: "Venice", score: "9.9/10", budget: "₹2,55,000 ($3,000) - ₹11,90,000+ ($14,000+)", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1200", alt: "Venice romantic canal destination for couples", href: "/travel/romantic-destinations/venice-for-couples" },
   { name: "Udaipur", score: "9.4/10", budget: "₹2,12,000 ($2,500) - ₹11,90,000+ ($14,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg", alt: "Udaipur romantic palace destination for couples", href: "/travel/romantic-destinations/udaipur-romance-guide" },
-  { name: "Goa", score: "9.1/10", budget: "₹80,000 ($950) - ₹4,00,000 ($4,750)", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200", alt: "Goa romantic beach destination for couples", href: "/travel/romantic-destinations" },
+  { name: "Goa", score: "9.1/10", budget: "₹80,000 ($950) - ₹4,00,000 ($4,750)", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200", alt: "Goa romantic beach destination for couples", href: "/travel/honeymoon-destinations/goa-honeymoon-guide" },
   { name: "Kashmir", score: "9.2/10", budget: "₹1,20,000 ($1,420) - ₹8,00,000 ($9,500)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941369/isa-72GwiojCwoI-unsplash_mdfrjx.jpg", alt: "Kashmir romantic mountain destination for couples", href: "/travel/romantic-destinations/kashmir-for-couples" },
-  { name: "Munnar", score: "8.9/10", budget: "₹90,000 ($1,065) - ₹6,50,000 ($7,700)", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200", alt: "Munnar romantic hill station destination for couples", href: "/travel/romantic-destinations" },
+  { name: "Munnar", score: "8.9/10", budget: "₹90,000 ($1,065) - ₹6,50,000 ($7,700)", image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200", alt: "Munnar romantic hill station destination for couples", href: "/travel/romantic-destinations/munnar-romance-guide" },
   { name: "Kyoto", score: "9.3/10", budget: "₹2,12,000 ($2,500) - ₹10,20,000+ ($12,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947422/david-edelstein-N4DbvTUDikw-unsplash_vvfckj.jpg", alt: "Kyoto romantic destination for couples", href: "/travel/romantic-destinations/kyoto-romance-guide" },
   { name: "Prague", score: "9.0/10", budget: "₹2,12,000 ($2,500) - ₹9,35,000+ ($11,000+)", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947430/martin-krchnacek-OyoaCpMCR0U-unsplash_dnq6ms.jpg", alt: "Prague romantic destination for couples", href: "/travel/romantic-destinations/prague-romance-guide" },
   { name: "Mauritius", score: "9.5/10", budget: "₹3,40,000 ($4,000) - ₹15,30,000+ ($18,000+)", image: "https://images.unsplash.com/photo-1478145046317-39f10e56b5e9?q=80&w=1200&auto=format&fit=crop", alt: "Mauritius romantic island destination for couples", href: "/travel/romantic-destinations/mauritius-romance-guide" },
 ];
 
 const detailedBreakdown = [
-  { name: "Paris", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1200", alt: "Paris romantic destination", href: "/travel/romantic-destinations", highlight: "Iconic city romance with Seine-side suites and Michelin dining.", description: "Paris offers a romantic escape filled with intimate river cruises, art-filled afternoons and candlelit dinners.", bestFor: "Cultural couples", season: "Spring & autumn" },
-  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives romantic destination", href: "/travel/romantic-destinations/maldives-honeymoon-guide", highlight: "Private overwater villas and sunset beach dinners.", description: "The Maldives delivers unmatched privacy with crystal lagoons and world-class resort romance.", bestFor: "Beach seclusion", season: "November - April" },
-  { name: "Santorini", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", alt: "Santorini romantic destination", href: "/travel/romantic-destinations", highlight: "Sunset cliffs, whitewashed villas and Aegean magic.", description: "Santorini brings dramatic sunset moments and cliffside suites with private plunge pools.", bestFor: "Scenic seaside romance", season: "Late spring & early autumn" },
+  { name: "Paris", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1200", alt: "Paris romantic destination", href: "/travel/romantic-destinations/paris-for-couples", highlight: "Iconic city romance with Seine-side suites and Michelin dining.", description: "Paris offers a romantic escape filled with intimate river cruises, art-filled afternoons and candlelit dinners.", bestFor: "Cultural couples", season: "Spring & autumn" },
+  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200", alt: "Maldives romantic destination", href: "/travel/honeymoon-destinations/maldives-honeymoon-guide", highlight: "Private overwater villas and sunset beach dinners.", description: "The Maldives delivers unmatched privacy with crystal lagoons and world-class resort romance.", bestFor: "Beach seclusion", season: "November - April" },
+  { name: "Santorini", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1200", alt: "Santorini romantic destination", href: "/travel/romantic-destinations/santorini-romance-guide", highlight: "Sunset cliffs, whitewashed villas and Aegean magic.", description: "Santorini brings dramatic sunset moments and cliffside suites with private plunge pools.", bestFor: "Scenic seaside romance", season: "Late spring & early autumn" },
   { name: "Bali", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", alt: "Bali romantic destination", href: "/travel/romantic-destinations/bali-for-couples", highlight: "Beach temples, private villas and wellness retreats.", description: "Bali blends luxury villas, private yoga sessions and cultural ceremonies for a deeply romantic escape.", bestFor: "Balanced adventure & relaxation", season: "May to September" },
   { name: "Venice", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1200", alt: "Venice romantic destination", href: "/travel/romantic-destinations/venice-for-couples", highlight: "Gondola rides, canal-side dining and historic palace stays.", description: "Venice offers iconic canals, intimate restaurants and timeless charm for couples seeking romance.", bestFor: "Canal romance", season: "Spring & fall" },
   { name: "Udaipur", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg", alt: "Udaipur romantic destination", href: "/travel/romantic-destinations/udaipur-romance-guide", highlight: "Palace hotels, heritage dining and sunset boat rides.", description: "Udaipur delivers regal romance with lake palaces, twilight cruises and world-class heritage hospitality.", bestFor: "Royal romance", season: "October - February" },
@@ -119,17 +119,11 @@ const comparisonPages = [
 ];
 
 const featuredDestinations = [
-  { name: "Paris", image: "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1400", href: "/travel/romantic-destinations", tagline: "Timeless city romance" },
-  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1400", href: "/travel/romantic-destinations/maldives-honeymoon-guide", tagline: "Overwater seclusion" },
-  { name: "Santorini", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1400", href: "/travel/romantic-destinations", tagline: "Cliffside sunsets" },
+  { name: "Paris", image: "https://images.unsplash.com/photo-1493558103817-58b2924bce98?q=80&w=1400", href: "/travel/romantic-destinations/paris-for-couples", tagline: "Timeless city romance" },
+  { name: "Maldives", image: "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1400", href: "/travel/honeymoon-destinations/maldives-honeymoon-guide", tagline: "Overwater seclusion" },
+  { name: "Santorini", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1400", href: "/travel/romantic-destinations/santorini-romance-guide", tagline: "Cliffside sunsets" },
   { name: "Bali", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1400", href: "/travel/romantic-destinations/bali-for-couples", tagline: "Tropical wellness" },
   { name: "Venice", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1400", href: "/travel/romantic-destinations/venice-for-couples", tagline: "Canal-side elegance" },
-];
-
-const userStories = [
-  { quote: "Paris in autumn was everything we dreamed of. The lights, the food, the quiet streets — it felt like the city was made just for us.", authors: "Aisha & Sameer", rating: 5 },
-  { quote: "Our Bali trip combined adventure and pure relaxation. The private villa with a pool made it the most romantic getaway we've ever had.", authors: "Priya & Arjun", rating: 5 },
-  { quote: "Venice was magical. Gondola rides at sunset and authentic Italian dinners — we fell in love all over again.", authors: "Neha & Rohan", rating: 5 },
 ];
 
 const filterTags = ["All", "Beach", "Luxury", "Budget", "City", "Island", "Mountain", "Europe", "Asia", "India"];
@@ -151,7 +145,7 @@ const destinationTagMap: Record<string, string[]> = {
 
 const additionalDeepDives = [
   { name: "Udaipur", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg", alt: "Udaipur romantic palace destination", href: "/travel/romantic-destinations/udaipur-romance-guide", description: "Royal lakeside palaces, heritage hotels and sunset cruises make Udaipur a top romantic destination." },
-  { name: "Goa", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200", alt: "Goa romantic beach destination", href: "/travel/romantic-destinations", description: "Lively beaches, private resorts and sunset dining give Goa a relaxed romantic edge." },
+  { name: "Goa", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200", alt: "Goa romantic beach destination", href: "/travel/honeymoon-destinations/goa-honeymoon-guide", description: "Lively beaches, private resorts and sunset dining give Goa a relaxed romantic edge." },
   { name: "Kashmir", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200", alt: "Kashmir romantic mountain destination", href: "/travel/romantic-destinations/kashmir-for-couples", description: "Houseboats, alpine meadows and quiet valley views create a deeply romantic experience." },
   { name: "Kyoto", image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200", alt: "Kyoto romantic cultural destination", href: "/travel/romantic-destinations/kyoto-romance-guide", description: "Temple gardens, tea ceremonies and autumn leaves offer unforgettable couple moments." },
 ];
@@ -270,7 +264,7 @@ export default function BestRomanticDestinationsPage() {
       { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
       { "@type": "ListItem", position: 3, name: "Best Romantic Destinations", item: "https://www.myloveverse.com/travel/best-romantic-destinations" },
     ]},
-    { "@context": "https://schema.org", "@type": "Article", headline: "Best Romantic Destinations For Couples", description: "A complete guide to the world's top romantic destinations for couples.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" }, datePublished: "2026-06-05", dateModified: "2026-06-24" },
+    { "@context": "https://schema.org", "@type": "Article", headline: "Best Romantic Destinations For Couples", description: "A complete guide to the world's top romantic destinations for couples.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" } },
     { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Romantic Destinations", description: "A comprehensive travel guide for the world's most romantic destinations.", url: "https://www.myloveverse.com/travel/best-romantic-destinations" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqEntries.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
     { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://www.myloveverse.com${d.href}`, name: d.name })) },
@@ -330,10 +324,7 @@ export default function BestRomanticDestinationsPage() {
             {/* Stats */}
             <div className="mt-10 md:mt-16 flex flex-wrap justify-center gap-x-8 gap-y-4 md:gap-x-16">
               {[
-                { value: "50+", label: "Destinations Reviewed" },
                 { value: "12", label: "Top Picks" },
-                { value: "100+", label: "Travel Guides" },
-                { value: "Updated", label: "June 2026" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
                   <p className="text-2xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">{stat.value}</p>
@@ -487,30 +478,6 @@ export default function BestRomanticDestinationsPage() {
           </div>
         </section>
 
-        {/* ─────── EEAT: WHY TRUST LOVERVERSE ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-6 md:mb-10">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Why Trust LoveVerse</p>
-            <h2 className="text-2xl md:text-4xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Editorially Reviewed Romantic Travel Research</span>
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
-            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
-              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">50+</p>
-              <p className="mt-2 text-xs md:text-sm text-white/50">Destinations Independently Reviewed</p>
-            </div>
-            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
-              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">100+</p>
-              <p className="mt-2 text-xs md:text-sm text-white/50">Travel Guides Published</p>
-            </div>
-            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
-              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">Updated</p>
-              <p className="mt-2 text-xs md:text-sm text-white/50">Monthly — Fresh Research & Insights</p>
-            </div>
-          </div>
-        </section>
-
         {/* ─────── EEAT CONTENT ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="max-w-6xl">
@@ -520,8 +487,7 @@ export default function BestRomanticDestinationsPage() {
             </h2>
             <div className="text-xs md:text-base text-white/60 leading-relaxed space-y-4 md:space-y-5">
               <p>Finding the best romantic destinations in the world is the first step toward creating memories that will last a lifetime. Whether you dream of a weekend in Paris, a beach escape in the Maldives, or a cultural journey through Kyoto — the perfect romantic getaway is out there, waiting for you.</p>
-              <p>At LoveVerse, we have spent hundreds of hours researching and reviewing romantic destinations, boutique hotels, and hidden couple getaways across every continent. From the turquoise lagoons of Mauritius to the snow-capped Alps of Switzerland, our editorial team has curated this definitive guide for couples seeking romance.</p>
-              <p>This guide goes beyond a simple list. You will find detailed destination breakdowns, month-by-month recommendations, budget guides for every price point, and honest pros and cons. Whether you are planning a $2,000 getaway or a $10,000+ luxury escape, we have tailored recommendations for every type of couple.</p>
+              <p>Use the destination profiles below to compare settings, seasons and couple-focused activities. Check current local conditions and prices before booking, since availability and costs can change.</p>
               <p>Explore our <Link href="/travel/best-honeymoon-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">honeymoon destinations</Link> guide, browse <Link href="/travel/best-proposal-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">proposal destinations</Link>, read real <Link href="/love-stories" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">love stories</Link>, and capture your feelings with our <Link href="/love-letter-generator" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">Love Letter Generator</Link>.</p>
             </div>
           </div>
@@ -615,27 +581,6 @@ export default function BestRomanticDestinationsPage() {
                 <p className="mt-1 text-xs md:text-sm text-white/50">{page.summary}</p>
                 <span className="mt-2 inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-[0.2em] text-amber-400">Read Comparison <ArrowRight className="w-3 h-3" /></span>
               </Link>
-            ))}
-          </div>
-        </section>
-
-        {/* ─────── USER STORIES ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Real Couple Stories</p>
-            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Romantic Getaway Stories From Real Couples</span>
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-5">
-            {userStories.map((story) => (
-              <div key={story.authors} className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-5 md:p-6">
-                <p className="text-xs md:text-sm text-white/60 italic leading-relaxed">"{story.quote}"</p>
-                <div className="mt-4 flex items-center justify-between text-[10px] md:text-xs text-white/40">
-                  <span>— {story.authors}</span>
-                  <span className="text-amber-400">{'★'.repeat(story.rating)}</span>
-                </div>
-              </div>
             ))}
           </div>
         </section>

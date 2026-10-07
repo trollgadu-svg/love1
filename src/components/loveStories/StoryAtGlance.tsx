@@ -39,7 +39,7 @@ export default function StoryAtGlance({
             Story Type
           </div>
           <div className="text-lg sm:text-xl font-semibold text-[#09122C]">
-            Real Love Story
+            Love Story
           </div>
         </div>
 

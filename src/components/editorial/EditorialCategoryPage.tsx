@@ -2,7 +2,7 @@
 
 import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
-import { Clock3, Heart, BookOpen } from "lucide-react";
+import { Clock3, BookOpen } from "lucide-react";
 import { useState, useMemo } from "react";
 
 interface EditorialCategoryPageProps {
@@ -18,7 +18,7 @@ interface EditorialCategoryPageProps {
   };
   faqs: { question: string; answer: string }[];
   featuredStory?: any;
-  popularStories?: any[];
+  curatedStories?: any[];
 }
 
 const allCategories = [
@@ -28,7 +28,7 @@ const allCategories = [
   { name: "Long Distance Stories", slug: "/love-stories/long-distance-love-stories" },
   { name: "College Love Stories", slug: "/love-stories/college-love-stories" },
   { name: "Romantic Stories", slug: "/love-stories/romantic-love-stories" },
-  { name: "Real Love Stories", slug: "/love-stories/real-love-stories" },
+  { name: "Relationship Stories", slug: "/love-stories/real-love-stories" },
   { name: "Emotional Stories", slug: "/love-stories/emotional-love-stories" },
 ];
 
@@ -43,11 +43,11 @@ export default function EditorialCategoryPage({
   seoContent,
   faqs,
   featuredStory,
-  popularStories,
+  curatedStories,
 }: EditorialCategoryPageProps) {
   const [expandedFaq, setExpandedFaq] = useState<number | null>(0);
   const firstStory = featuredStory || stories[0];
-  const popular = popularStories || stories.slice(0, 4);
+  const featuredStories = curatedStories || stories.slice(0, 4);
 
   const canonicalUrl = `${BASE_URL}/love-stories/${categorySlug}`;
   const dateModified = useMemo(() => {
@@ -71,7 +71,8 @@ export default function EditorialCategoryPage({
 
   const categoryCounts = useMemo(() => {
     return allCategories.map(cat => {
-      if (cat.name === "Soulmate Stories") return { ...cat, count: stories.filter((s: any) => s.category?.toLowerCase().includes("soulmate")).length || 62 };
+      if (cat.slug.endsWith("/real-love-stories")) return { ...cat, count: stories.filter((s) => s.category?.toLowerCase().includes("relationship")).length || null };
+      if (cat.name === "Soulmate Stories") return { ...cat, count: stories.filter((s: any) => s.category?.toLowerCase().includes("soulmate")).length || null };
       const matchCount = stories.filter((s: any) => s.category?.toLowerCase().includes(cat.name.toLowerCase().replace(" stories", "").replace(" love", ""))).length;
       if (matchCount > 0) return { ...cat, count: matchCount };
       return { ...cat, count: null };
@@ -272,19 +273,13 @@ export default function EditorialCategoryPage({
               <div className="flex items-center gap-2 text-white/70">
                 <BookOpen className="w-4 h-4" />
                 <span className="text-[12px] sm:text-[13px] font-bold tracking-[0.08em] uppercase font-[Poppins]">
-                  {stories.length}+ {title}
+                  {stories.length} {title}
                 </span>
               </div>
               <div className="flex items-center gap-2 text-white/70">
                 <Clock3 className="w-4 h-4" />
                 <span className="text-[12px] sm:text-[13px] font-bold tracking-[0.08em] uppercase font-[Poppins]">
                   Average Read {avgReadingTime} min
-                </span>
-              </div>
-              <div className="flex items-center gap-2 text-white/70">
-                <Heart className="w-4 h-4" />
-                <span className="text-[12px] sm:text-[13px] font-bold tracking-[0.08em] uppercase font-[Poppins]">
-                  Readers Inspired
                 </span>
               </div>
               <div className="flex items-center gap-2 text-white/70">
@@ -302,7 +297,7 @@ export default function EditorialCategoryPage({
         <section className="bg-[#FFFDF9] py-20 sm:py-28 lg:py-32 px-6 sm:px-12 lg:px-20">
           <div className="max-w-[1400px] mx-auto">
             <span className="text-[#B76E79] text-[11px] sm:text-[13px] font-bold tracking-[0.2em] uppercase font-[Poppins]">
-              Editor's Pick
+              Editor&apos;s Pick
             </span>
             <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-10 sm:gap-12 lg:gap-16 mt-8 items-center">
               <div className="relative h-[300px] sm:h-[400px] lg:h-[480px] overflow-hidden">
@@ -402,16 +397,16 @@ export default function EditorialCategoryPage({
       <section className="bg-[#F6EEE7] py-20 sm:py-28 lg:py-32 px-6 sm:px-12 lg:px-20">
         <div className="max-w-[1400px] mx-auto">
           <span className="text-[#B76E79] text-[11px] sm:text-[13px] font-bold tracking-[0.2em] uppercase font-[Poppins]">
-            Most Read
+            Featured Stories
           </span>
           <h2
             className="text-[#171717] text-[32px] sm:text-[42px] lg:text-[52px] leading-[0.95] tracking-[-0.03em] font-black mt-3"
             style={{ fontFamily: "'Playfair Display', serif" }}
           >
-            Popular {title}
+            More {title}
           </h2>
           <div className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-            {popular.map((story: any, index: number) => (
+            {featuredStories.map((story: any, index: number) => (
               <Link
                 key={index}
                 href={`/love-stories/${story.slug}`}

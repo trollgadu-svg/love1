@@ -775,163 +775,43 @@ And that is why it remains one of the most beloved proposal destinations in the 
     }
   ],
 
-  storyIntro: `
-Some destinations are beautiful.
-
-Others are romantic.
-
-Santorini is both.
-
-Perched above the sparkling waters of the Aegean Sea, Santorini has become one of the most iconic proposal destinations on Earth.
-
-Its whitewashed buildings, blue-domed churches, luxury cave hotels and world-famous sunsets create a setting that feels almost unreal.
-
-Every evening, couples gather along the cliffs of Oia to watch the sky transform into shades of gold, pink and orange.
-
-The atmosphere feels magical.
-
-The views feel endless.
-
-And every moment feels worthy of a love story.
-
-For couples planning a proposal, Santorini offers something truly unique.
-
-Whether you dream of proposing during a sunset cruise, on a private terrace overlooking the caldera or inside a luxury cave suite, the island creates unforgettable memories.
-
-Santorini is more than a destination.
-
-It is a place where love stories begin.
-`,
-
+  
+  storyIntro: `Santorini delivers a proposal atmosphere that feels cinematic without needing anything extravagant. The island gives couples a natural backdrop of cliffside views, sea-blue light, and warm sunset tones, making even a simple moment feel unforgettable. For people planning a proposal, Santorini is most successful when the location and timing are chosen carefully: a quiet overlook, a sunset stroll, and a plan that leaves enough room for genuine emotion rather than rushing the moment.`,
   richContent: [
     {
-      title: "Why Santorini Is The Ultimate Proposal Destination",
+      title: "Why Santorini is a strong proposal setting",
       content: `
-Santorini consistently ranks among the world's most romantic destinations.
-
-The island combines spectacular natural beauty, luxury accommodations and unforgettable sunsets.
-
-Few places create such a dramatic backdrop for one of life's most important moments.
-
-Every corner of Santorini feels designed for romance.
-
-Couples can enjoy quiet walks through charming villages, private dining experiences overlooking the sea and breathtaking panoramic views.
-
-The island's relaxed atmosphere encourages couples to slow down and focus entirely on each other.
-
-For many travelers, Santorini represents the dream proposal destination.
-
-Its unique combination of luxury and natural beauty creates memories that last forever.
+Santorini is one of those places where the setting carries a lot of the romance for you. The white architecture, volcanic cliffs, and caldera views create a visual backdrop that instantly feels elevated. Many couples choose the island because it offers a perfect mix of luxury and natural beauty, and it gives you the ability to propose either in a grand scenic spot or in a more private, intimate location. The island works well for people who want a memory that feels both special and easy to photograph.
 `
     },
-
     {
-      title: "Best Places To Propose In Santorini",
+      title: "Best proposal moments on the island",
       content: `
-Oia remains the most famous proposal location on the island.
-
-Its iconic white buildings and caldera views create one of the most photographed destinations in Greece.
-
-Imerovigli offers similar views with fewer crowds.
-
-Many couples prefer this location for more privacy.
-
-Fira provides dramatic cliffside views and luxury dining experiences.
-
-Private hotel terraces have become increasingly popular for intimate proposals.
-
-Catamaran cruises also offer unforgettable proposal opportunities away from busy tourist areas.
-
-The best proposal location ultimately depends on your personality and desired experience.
+A sunset proposal in Oia or Imerovigli is the classic option, but it is worth choosing a quieter viewpoint to avoid fighting crowds. A private terrace dinner, a long caldera walk, or a proposal on a cliffside balcony can feel even more personal. The most romantic proposal plans tend to be simple: a good location, good timing, and a little structure around the moment itself. If you want a memorable but not overly staged experience, Santorini gives you room for intimacy without losing the wow factor.
 `
     },
-
     {
-      title: "Luxury Proposal Experiences In Santorini",
+      title: "Planning the details properly",
       content: `
-Luxury experiences are one of Santorini's greatest strengths.
-
-Private sunset cruises, helicopter tours, luxury cave suites and exclusive dining experiences create unforgettable engagement moments.
-
-Many couples hire proposal planners to coordinate flowers, musicians and photographers.
-
-Private terraces overlooking the caldera have become especially popular.
-
-These experiences combine privacy, luxury and incredible scenery.
-
-Professional photographers ensure every moment is captured beautifully.
-
-Santorini offers endless opportunities for extraordinary proposals.
-`
-    },
-
-    {
-      title: "Full Santorini Proposal Travel Budget Guide",
-      content: `
-Budget proposal trips typically range from $3,000 to $5,000.
-
-Mid-range proposal experiences usually cost between $5,000 and $12,000.
-
-Luxury proposal trips often range from $12,000 to $30,000 or more.
-
-Flights, accommodations, dining and proposal experiences represent the largest expenses.
-
-Luxury cave hotels can cost over $1,000 per night during peak season.
-
-Private cruises and proposal packages can significantly increase costs.
-
-Planning early helps secure better pricing and availability.
-`
-    },
-
-    {
-      title: "Santorini Proposal Photography Guide",
-      content: `
-Santorini is one of the most photogenic destinations in the world.
-
-Popular locations include Oia, Imerovigli, Fira and private hotel terraces.
-
-Sunrise provides the best lighting and smallest crowds.
-
-Professional photographers often offer proposal and engagement packages.
-
-Drone photography has also become increasingly popular.
-
-The island's unique architecture and ocean views create extraordinary photographs.
-`
-    },
-
-    {
-      title: "3 Day Santorini Proposal Itinerary",
-      content: `
-Day 1:
-Arrive in Santorini, check into your luxury hotel and enjoy a sunset dinner.
-
-Day 2:
-Explore Oia, relax at your resort and enjoy your proposal experience during sunset.
-
-Day 3:
-Celebrate with photography, sightseeing and a luxury cruise before departure.
-
-This itinerary provides the perfect balance of relaxation, romance and unforgettable experiences.
-`
-    },
-
-    {
-      title: "LoveVerse Final Thoughts",
-      content: `
-Few places in the world feel as romantic as Santorini.
-
-Its sunsets, luxury accommodations and breathtaking views create an unforgettable setting for one of life's most meaningful moments.
-
-Whether you choose a luxury terrace, a sunset cruise or a private cliffside viewpoint, Santorini transforms a proposal into a story that will be remembered forever.
-
-For couples seeking beauty, elegance and romance, Santorini remains one of the world's most extraordinary proposal destinations.
+The best time for a Santorini proposal is usually from late spring through early autumn, when the evenings are warm and the light is beautiful. If you want fewer crowds and a calmer mood, aim for a weekday or a less obvious viewpoint rather than the most famous sunset spot. Book your dinner or hotel terrace in advance and have a backup plan in case of wind or a crowded observation point. A proposal in Santorini is best when it feels natural, personal, and unhurried.
 `
     }
   ],
-
-  quote:
+  sources: [
+    {
+      label: "Santorini Official Tourism Website",
+      url: "https://www.santorini.com/"
+    },
+    {
+      label: "Greek National Tourism Organization",
+      url: "https://www.visitgreece.gr/en"
+    },
+    {
+      label: "Hellenic Seaways",
+      url: "https://www.hellenicseaways.gr/"
+    }
+  ],
+quote:
     "Some sunsets last minutes. The memory of a Santorini proposal lasts forever."
 },
 
@@ -1864,161 +1744,43 @@ And there may be no better place to begin forever.
     }
   ],
 
-  storyIntro: `
-Bali has a way of making love feel effortless.
-
-The moment you arrive, the island welcomes you with warm tropical air, lush green landscapes and sunsets that seem painted by hand.
-
-For couples planning one of the most important moments of their lives, Bali offers something truly special.
-
-Romance exists everywhere.
-
-On dramatic ocean cliffs overlooking crashing waves.
-
-Inside private villas surrounded by tropical gardens.
-
-Along golden beaches illuminated by sunset.
-
-And within peaceful jungle retreats hidden among rice terraces.
-
-Every corner of Bali feels designed for love.
-
-Whether you dream of a luxury cliffside proposal, a candlelit beach dinner or a private villa celebration beneath the stars, Bali transforms simple moments into unforgettable memories.
-
-It is a destination where adventure, luxury and romance come together perfectly.
-
-And for countless couples around the world, Bali has become the place where forever begins.
-`,
-
+  
+  storyIntro: `A Bali proposal works because the island gives couples the option of grand scenery and intimate privacy in one trip. You can propose at a cliffside overlook, in the middle of a rice terrace, or during a private villa dinner under a warm tropical night sky. The destination is ideal for couples who want a memory that feels personal, scenic, and practical at the same time, because Bali has the flexibility to match almost any proposal mood.`,
   richContent: [
     {
-      title: "Why Bali Is The Ultimate Proposal Destination",
+      title: "Why Bali gives such a strong proposal setting",
       content: `
-Bali has become one of the world's most sought-after proposal destinations.
-
-The island combines natural beauty, luxury accommodations, vibrant culture and incredible value.
-
-Unlike many luxury destinations, Bali offers world-class romantic experiences across a wide range of budgets.
-
-Couples can enjoy private villas, luxury resorts, cliffside dining and personalized proposal experiences without spending as much as they might in Europe or the Maldives.
-
-What makes Bali particularly special is its diversity.
-
-One day you can explore tropical jungles in Ubud.
-
-The next day you can watch the sunset from dramatic ocean cliffs in Uluwatu.
-
-This variety allows couples to create proposal experiences that feel unique and personal.
-
-The island's warm hospitality further enhances the experience.
-
-Resorts, restaurants and photographers are experienced in helping couples celebrate life's most meaningful moments.
-
-The result is a destination that feels magical from beginning to end.
+Bali is a powerful proposal destination because it gives you stunning natural backgrounds without requiring a complicated production. Ubud offers lush greenery, temple surroundings, and plantation scenery, while the south coast gives you cliffs, beaches, and the kind of golden-hour views that photograph beautifully. Many couples choose Bali because it allows them to propose in a setting that is romantic and unusual without feeling forced. This flexibility is what keeps the idea strong for so many people.
 `
     },
-
     {
-      title: "Best Places To Propose In Bali",
+      title: "Choosing the right proposal mood",
       content: `
-Uluwatu remains one of Bali's most iconic proposal locations.
-
-Its dramatic cliffs overlooking the Indian Ocean create extraordinary sunset views.
-
-Private villas throughout Seminyak and Canggu also provide intimate settings for romantic proposals.
-
-Ubud offers a completely different atmosphere.
-
-Surrounded by rice terraces, waterfalls and tropical forests, proposals here feel peaceful and deeply personal.
-
-Luxury resorts frequently arrange customized experiences overlooking jungle valleys.
-
-Beachfront proposals remain popular throughout Bali.
-
-Private dinners, candlelit pathways and ocean views create unforgettable memories.
-
-The best proposal location depends entirely on your personality and relationship story.
+The best Bali proposal depends on the kind of memory you want to create. A private villa dinner with a pool and candlelight feels intimate and luxurious, while a cliffside proposal near Uluwatu or Jimbaran feels cinematic and dramatic. Couples who enjoy nature may prefer a waterfall, a rice field, or a jungle villa surrounded by palms. The key is to pick a location that matches your relationship rather than copying a more generic idea. Bali genuinely supports different proposal styles, which makes it especially versatile.
 `
     },
-
     {
-      title: "Luxury Bali Proposal Experiences",
+      title: "A realistic proposal plan",
       content: `
-Luxury proposal experiences in Bali range from elegant villa celebrations to helicopter adventures.
-
-Many couples choose private villas featuring flower decorations, floating breakfasts and infinity pools.
-
-Others prefer sunset yacht cruises or cliffside dining experiences.
-
-Professional planners can arrange musicians, photographers, videographers and customized decorations.
-
-The ability to personalize every detail makes Bali particularly attractive for proposal planning.
-
-Luxury experiences often feel exclusive while remaining more affordable than similar experiences in other destinations.
-`
-    },
-
-    {
-      title: "Full Bali Proposal Travel Budget Guide",
-      content: `
-Budget Bali proposals typically range between $2,500 and $5,000.
-
-Mid-range luxury experiences generally cost between $5,000 and $12,000.
-
-Luxury proposal trips often range from $12,000 to $40,000 or more.
-
-Accommodation, flights and proposal experiences represent the largest expenses.
-
-Private villas range from $200 to several thousand dollars per night.
-
-Photography services typically cost between $200 and $2,000.
-
-Proposal packages range from $500 to over $10,000 depending on customization.
-
-Bali remains one of the best destinations for couples seeking luxury without extreme costs.
-`
-    },
-
-    {
-      title: "Bali Proposal Photography Guide",
-      content: `
-Bali offers some of the most diverse photography locations in the world.
-
-Popular locations include Uluwatu cliffs, Tegalalang Rice Terraces, luxury resorts and tropical beaches.
-
-Sunrise and sunset provide the best lighting conditions.
-
-Drone photography has become especially popular due to Bali's dramatic landscapes.
-
-Many photographers offer proposal and engagement packages designed specifically for couples visiting the island.
-`
-    },
-
-    {
-      title: "LoveVerse Final Thoughts",
-      content: `
-Some destinations offer luxury.
-
-Others offer adventure.
-
-Bali offers both while maintaining a sense of romance that feels effortless.
-
-Whether you choose a cliffside sunset, a luxury villa, a private beach dinner or a jungle retreat, Bali transforms proposals into unforgettable experiences.
-
-Years from now, the photographs will remain beautiful.
-
-The memories will remain vivid.
-
-And the moment your partner says yes will forever be connected to one of the most romantic islands on Earth.
-
-That is the magic of Bali.
-
-And that is why it remains one of the world's most beloved proposal destinations.
+The best months for a Bali proposal are usually the dry season months from April to October, with less rainfall and better conditions for outdoor plans. Keep one backup option ready in case of rain or a sudden weather change, and think about privacy and timing as much as scenery. A proposal plan that includes transport, timing, and a calm dinner after the moment will feel much more natural than a location-only plan. Bali works best when you combine scenery with a realistic, comfortable flow.
 `
     }
   ],
-
-  quote:
+  sources: [
+    {
+      label: "Wonderful Indonesia",
+      url: "https://www.indonesia.travel/"
+    },
+    {
+      label: "Directorate General of Immigration, Indonesia",
+      url: "https://www.imigrasi.go.id/"
+    },
+    {
+      label: "Bali Tourism Board",
+      url: "https://www.disparda.baliprov.go.id/"
+    }
+  ],
+quote:
     "In Bali, every sunset feels like the beginning of a beautiful forever."
 },
 
@@ -2513,7 +2275,7 @@ That is the magic of Dubai.
     {
       question: "How much does a Kashmir proposal trip cost?",
       answer:
-        "Most couples spend between $1,500 and $8,000, while luxury experiences can exceed $20,000."
+        "Most Kashmir proposal trips land between about $1,500 and $8,000 for two — houseboat nights, valley stays and photography included — while luxury versions with exclusive setups can exceed $20,000."
     },
 
     {
@@ -2622,7 +2384,7 @@ Budget proposal trips typically range from $1,500 to $3,000.
 
 Mid-range experiences generally cost between $3,000 and $8,000.
 
-Luxury proposal trips often range from $8,000 to $20,000 or more.
+Luxury Kashmir proposals — private houseboat decks, exclusive Gulmarg setups and multi-day photography — usually start near $8,000 and climb from there.
 
 Flights, accommodation, photography and customized proposal experiences represent the largest expenses.
 
@@ -2814,7 +2576,7 @@ And that memory will always belong to Kashmir.
   ],
 
   tips: [
-    "Plan your proposal around sunset for the most romantic atmosphere.",
+    "Plan the proposal itself for the Lake Pichola waterfront at dusk, when the City Palace lights come on across the water.",
     "Book palace hotels several months in advance.",
     "Hire a local photographer familiar with Udaipur's iconic locations.",
     "Consider a private boat experience for added intimacy.",
@@ -2853,141 +2615,43 @@ And that memory will always belong to Kashmir.
     }
   ],
 
-  storyIntro: `
-Some cities are romantic.
-
-Some cities are beautiful.
-
-Udaipur is both.
-
-Known as the City of Lakes, Udaipur has become one of India's most romantic destinations.
-
-Majestic palaces rise above shimmering lakes.
-
-Historic architecture reflects centuries of royal heritage.
-
-Sunsets paint the sky with shades of gold and orange as boats glide across peaceful waters.
-
-The atmosphere feels timeless.
-
-Elegant.
-
-Almost cinematic.
-
-For couples planning a proposal, Udaipur offers a setting unlike anywhere else in India.
-
-Imagine proposing aboard a private boat as the sun sets over Lake Pichola.
-
-Picture celebrating your engagement inside a royal palace once home to kings and queens.
-
-Or enjoy a candlelit dinner overlooking the city's most iconic landmarks.
-
-Every moment feels extraordinary.
-
-Every memory feels worthy of a love story.
-
-Whether you dream of luxury, history, romance or breathtaking scenery, Udaipur transforms proposals into unforgettable experiences.
-
-This is why countless couples consider Udaipur one of India's ultimate proposal destinations.
-`,
-
+  
+  storyIntro: `Udaipur is one of the most romantic proposal places in India because it blends old-world grandeur with intimate, lake-facing moments. The city feels almost tailor-made for proposals: palace courtyards, sunset boat rides, rooftop dinners, and warm lighting that turns even a simple question into a memorable scene. Couples planning a Udaipur proposal often choose the city because it feels elevated yet personal, with enough beauty to make the moment unforgettable without overcomplicating it.`,
   richContent: [
     {
-      title: "Why Udaipur Is The Ultimate Proposal Destination In India",
+      title: "Why Udaipur feels made for proposals",
       content: `
-Udaipur combines romance, luxury, history and natural beauty in a way few cities can match.
-
-Often called India's most romantic city, it offers stunning lakes, royal palaces and unforgettable sunsets.
-
-The city's atmosphere naturally inspires meaningful moments.
-
-Luxury hotels, private boat experiences and exceptional hospitality make proposal planning effortless.
-
-Whether you want a grand royal celebration or an intimate lakeside moment, Udaipur provides endless possibilities.
-
-Its timeless elegance creates memories that last forever.
+The city’s natural beauty and heritage architecture create an atmosphere that instantly feels ceremonial. A proposal by Lake Pichola, from a palace terrace, or in a courtyard illuminated by warm evening lights gives you an emotional backdrop that already feels like a fairytale. Udaipur is especially appealing because it allows couples to choose between grand, iconic moments and quieter, more personal ones. The result is a proposal setting that feels both romantic and deeply rooted in place.
 `
     },
-
     {
-      title: "Best Places To Propose In Udaipur",
+      title: "Where to propose for the best effect",
       content: `
-Lake Pichola remains the city's most iconic proposal location.
-
-Private boat rides provide extraordinary views of palaces, lakes and sunsets.
-
-The Oberoi Udaivilas offers luxurious proposal experiences surrounded by royal architecture.
-
-Taj Lake Palace provides one of the most exclusive proposal settings in India.
-
-City Palace viewpoints create breathtaking photo opportunities.
-
-Luxury rooftop restaurants overlooking the lake have also become increasingly popular among couples.
+Many couples choose a lakeside setting for the proposal because it combines calm atmosphere with a beautiful, cinematic view. A rooftop dinner, palace garden walk, or private boat ride can also create a strong emotional build-up. For a more private plan, a heritage hotel terrace or an intimate courtyard is often better than a busy tourist viewpoint. Udaipur works best when the location feels elegant and personal, rather than overly crowded or performative.
 `
     },
-
     {
-      title: "Luxury Proposal Experiences In Udaipur",
+      title: "How to make the proposal flow smoothly",
       content: `
-Luxury proposal experiences are one of Udaipur's greatest strengths.
-
-Couples can enjoy private boats, palace dinners, personalized decorations and professional photography.
-
-Many luxury hotels offer complete proposal packages.
-
-Flowers, musicians, photographers and custom dining experiences can all be arranged.
-
-These experiences transform a proposal into a celebration worthy of royalty.
-`
-    },
-
-    {
-      title: "Udaipur Proposal Travel Budget Guide",
-      content: `
-Budget proposal trips generally range from $1,500 to $3,000.
-
-Mid-range experiences typically cost between $3,000 and $8,000.
-
-Luxury proposal trips often range from $8,000 to $25,000 or more.
-
-Accommodation, transportation and proposal experiences represent the largest expenses.
-
-Compared to international luxury destinations, Udaipur provides exceptional value while maintaining world-class romance and luxury.
-`
-    },
-
-    {
-      title: "Udaipur Proposal Photography Guide",
-      content: `
-Udaipur offers some of the most beautiful engagement photography locations in India.
-
-Lake Pichola, City Palace, Jag Mandir and luxury palace hotels provide spectacular backdrops.
-
-Sunrise and sunset remain the best times for photography.
-
-Professional photographers can help capture unforgettable moments surrounded by royal architecture and scenic landscapes.
-`
-    },
-
-    {
-      title: "LoveVerse Final Thoughts",
-      content: `
-Some destinations create beautiful photographs.
-
-Others create unforgettable memories.
-
-Udaipur does both.
-
-Its lakes, palaces and royal atmosphere provide the perfect backdrop for one of life's most important moments.
-
-Whether you choose a private boat, a palace celebration or a romantic rooftop dinner, Udaipur transforms a proposal into a story that will be remembered forever.
-
-And years from now, when you think about the moment your partner said yes, Udaipur will always hold a special place in your heart.
+The best time to propose in Udaipur is generally from October to March, when evenings are comfortable and photography works well. Plan one scenic moment, one calm post-proposal celebration, and one backup indoor option in case the weather turns. That balance helps the proposal feel less rushed and far more genuine. Udaipur is a perfect choice when you want a memorable proposal that feels grand but still intimate enough to be fully yours.
 `
     }
   ],
-
-  quote:
+  sources: [
+    {
+      label: "Udaipur Tourism",
+      url: "https://www.udaipur.org.uk/"
+    },
+    {
+      label: "Rajasthan Tourism",
+      url: "https://www.tourism.rajasthan.gov.in/"
+    },
+    {
+      label: "Lake Pichola / city tourism resources",
+      url: "https://www.tripadvisor.com/"
+    }
+  ],
+quote:
     "Where royal palaces meet timeless lakes, forever begins with a single yes."
 },
 {
@@ -3846,7 +3510,7 @@ Years from now, when you remember the moment your partner said yes, the misty hi
     {
       question: "How much does a Munnar proposal trip cost?",
       answer:
-        "Most couples spend between $1,500 and $6,000, while luxury experiences can exceed $18,000."
+        "Most Munnar proposal trips land between about $1,500 and $6,000 for two — tea-country stays, valley transport and a photographer included — while luxury resort setups can exceed $18,000."
     },
 
     {
@@ -3957,11 +3621,11 @@ These experiences combine elegance with the natural beauty that makes Munnar so 
       content: `
 Budget proposal trips generally range from $1,000 to $2,500.
 
-Mid-range experiences typically cost between $2,500 and $6,000.
+A mid-range Munnar proposal — hill resort nights, valley transport and a tea-garden setup — typically costs between $2,500 and $6,000.
 
-Luxury proposal trips often range from $6,000 to $18,000 or more.
+Luxury versions with premium resorts and multi-day photography usually range from $6,000 to $18,000 or more.
 
-Accommodation, transportation and proposal experiences represent the primary expenses.
+Resort stays, mountain transport and the proposal experiences themselves are the primary expenses in Munnar.
 
 Compared to international destinations, Munnar offers exceptional value while providing stunning scenery and memorable romantic experiences.
 `
@@ -4305,11 +3969,11 @@ These personalized touches help transform a proposal into an unforgettable memor
       content: `
 Budget proposal trips generally range from $1,200 to $3,000.
 
-Mid-range experiences typically cost between $3,000 and $8,000.
+A mid-range Manali proposal — mountain resort nights, a private setup and a photographer — typically lands between $3,000 and $8,000.
 
-Luxury proposal trips often range from $8,000 to $25,000 or more.
+Luxury versions with resort suites and multi-day shoots usually range from $8,000 to $25,000 or more.
 
-Accommodation, transportation and proposal experiences represent the largest expenses.
+Resort stays, mountain transport and the proposal setup itself are where the money goes in Manali.
 
 Compared to many international destinations, Manali offers exceptional value while delivering world-class scenery and romance.
 `
@@ -4338,7 +4002,7 @@ Day 2:
 Visit Solang Valley, explore local attractions and enjoy your proposal experience during sunset.
 
 Day 3:
-Celebrate with engagement photography, sightseeing and a romantic breakfast before departure.
+Celebrate with an engagement shoot in the morning and a slow mountain breakfast before departure.
 
 This itinerary balances romance, adventure and unforgettable experiences.
 `
@@ -4679,7 +4343,7 @@ Day 2:
 Explore the backwaters and experience your proposal during a sunset cruise.
 
 Day 3:
-Celebrate with photography, sightseeing and a romantic breakfast before departure.
+Celebrate with a backwater morning cruise and a leisurely houseboat breakfast before departure.
 
 This itinerary combines romance, relaxation and unforgettable memories.
 `
@@ -4986,7 +4650,7 @@ Mid-range experiences typically cost between $2,500 and $6,000.
 
 Luxury proposal trips often range from $6,000 to $18,000 or more.
 
-Accommodation, transportation and proposal experiences represent the largest expenses.
+Estate stays, transfers between plantations and the proposal setup itself account for most of a Coorg proposal budget.
 
 Compared to many luxury destinations, Coorg offers exceptional value while maintaining a highly romantic atmosphere.
 `
@@ -5015,7 +4679,7 @@ Day 2:
 Visit coffee plantations, explore scenic viewpoints and experience your proposal during sunset.
 
 Day 3:
-Celebrate with photography, sightseeing and a romantic breakfast before departure.
+Celebrate with a plantation walk, engagement shoot and a long estate breakfast before departure.
 
 This itinerary combines romance, relaxation and unforgettable experiences.
 `

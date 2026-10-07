@@ -184,7 +184,7 @@ export function buildBreadcrumbSchema(breadcrumbs: BreadcrumbItem[], canonical: 
       name: item.label,
       item: item.href.startsWith("http")
         ? item.href
-        : `https://www.loveverse.com${item.href}`,
+        : `https://www.myloveverse.com${item.href}`,
     })),
   };
 }
@@ -195,8 +195,8 @@ export function buildOrganizationSchema() {
     "@type": "Organization",
     name: "LoveVerse",
     description: "The definitive authority on relationship advice, love guidance, and healthy relationships.",
-    url: "https://www.loveverse.com",
-    logo: "https://www.loveverse.com/logo.png",
+    url: "https://www.myloveverse.com",
+    logo: "https://www.myloveverse.com/logo.png",
     sameAs: [
       "https://twitter.com/loveverse",
       "https://instagram.com/loveverse",
@@ -216,12 +216,12 @@ export function buildWebSiteSchema() {
     "@type": "WebSite",
     name: "LoveVerse",
     description: "Expert relationship advice, love guides, and healthy relationship tips.",
-    url: "https://www.loveverse.com",
+    url: "https://www.myloveverse.com",
     potentialAction: {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://www.loveverse.com/search?q={search_term_string}",
+        urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
       },
       "query-input": "required name=search_term_string",
     },

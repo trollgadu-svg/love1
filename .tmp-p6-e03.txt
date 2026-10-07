@@ -1,0 +1,221 @@
+{
+  slug: "rain-proposal-idea",
+
+  category: "Romantic Proposal",
+
+  title: "Rain Proposal Idea",
+
+  description:
+    "Plan a cinematic rain proposal with covered locations, umbrella styling, waterproofing, ring-box protection, photographer setup, slip safety and monsoon timing.",
+
+  image:
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/greg-rakozy-SSxIGsySh8o-unsplash_jgxm0n.jpg",
+
+  content:
+    "A rain proposal uses weather to create dramatic romance, making every drop, reflection and umbrella part of a story you will tell forever.",
+
+  longStory: `
+A rain proposal feels cinematic because rain does what no decorator can: it softens light, deepens colour and pulls two people physically closer under one umbrella. Wet streets turn into mirrors and the whole evening gains a soundtrack.
+
+The plan hinges on cover. A pavilion, bandstand, covered terrace, gazebos or the canopy outside a cafe gives you the rain in the frame without the rain on the ring box — while transparent umbrellas and warm fairy lights keep the styling intentional rather than improvised.
+
+Waterproofing decides whether the night feels magical or miserable. The ring box stays in a sealed pouch inside a jacket pocket, phones live in ziplock bags, and makeup, hair and a change of shoes are treated as part of the plan, not afterthoughts.
+
+Timing matters most in monsoon season. Aim for a window of steady light rain rather than a storm cell, watch radar until the last hour, and know the exact indoor spot — a window seat facing the rain — where the proposal happens if the sky opens up.
+
+When the question is asked beneath the glow of streetlights and trembling raindrops, nothing about the moment feels staged. The imperfection is the point: your love story got its most honest possible backdrop.
+`,
+  atmosphere:
+    "Cinematic • Emotional • Dramatic • Romantic",
+
+  perfectFor:
+    "Couples who love movie-style romance and monsoon evenings — partners who would trade perfect weather for reflections, close umbrellas and a story with real atmosphere.",
+
+  setupIdeas: [
+    "Transparent umbrella styling",
+    "Night city lighting",
+    "Slow romantic music",
+    "Rain photography shots",
+  ],
+
+  gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/valentina-kondrasyuk-z_xjvBFgjRw-unsplash_o64k3t.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/thomas-grams-yV67Np2NQRg-unsplash_lsxn2v.jpg",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807068/wyxina-tresse-xYHXKviw400-unsplash_gktgri.jpg",
+  ],
+
+  tips: [
+    "Prepare weather backup",
+    "Use waterproof lighting",
+    "Choose light rain timing",
+    "Hire cinematic videographer",
+  ],
+
+  quickFacts: [
+    { label: "BEST FOR", value: "Couples who love moody romance" },
+    { label: "PLANNING TIME", value: "1-2 Weeks" },
+    { label: "BUDGET RANGE", value: "Rs 3,000 - Rs 45,000 ($35 - $540)" },
+    { label: "DIFFICULTY", value: "Weather-dependent" },
+    { label: "PRIVACY LEVEL", value: "Low to medium" },
+    { label: "PHOTO READY", value: "Cinematic reflections" },
+  ],
+
+  prosCons: {
+    pros: [
+      "Rain supplies atmosphere no decorator can buy — reflections, sound and closeness",
+      "Fewer people linger outdoors, so public spots empty out in your favour",
+      "Transparent umbrellas and fairy lights photograph beautifully",
+      "The story becomes unforgettable because the weather collaborated with romance",
+    ],
+    cons: [
+      "Hair, makeup and clothing need a genuine contingency plan",
+      "Wet surfaces create real slip and electronics risks",
+      "Storms can cancel the window entirely with little notice",
+      "Photographers need rain covers and slower, careful setups",
+    ],
+  },
+
+  comparisonRows: [
+    { feature: "Cover", budget: "Umbrella only", mid: "Covered terrace or pavilion", luxury: "Reserved glass pavilion", bestValue: "mid" },
+    { feature: "Styling", budget: "Two umbrellas, LED candles", mid: "Fairy lights plus florals", luxury: "Full canopy styling crew", recommended: "luxury" },
+    { feature: "Photography", budget: "Phone in waterproof sleeve", mid: "Pro with rain cover", luxury: "Photo plus cinematic video" },
+    { feature: "Budget", budget: "Rs 3,000 - Rs 9,000", mid: "Rs 9,000 - Rs 25,000", luxury: "Rs 25,000 - Rs 70,000+" },
+    { feature: "Plan B", budget: "Indoor window seat", mid: "Covered section of venue", luxury: "Indoor venue pre-booked", bestValue: "budget" },
+  ],
+
+  planningGuide: `
+Choose covered ground before you choose anything else. Scout a pavilion, bandstand, covered terrace or canopy entrance where the rain stays in the frame and off the ring box, with a dry path between the car and the setup.
+
+Watch the radar until the last hour. Light steady rain is the goal, not a storm cell — track radar, make a go or no-go call ninety minutes before, and name the exact indoor window seat where the proposal moves if lightning enters the picture.
+
+Waterproof the small things obsessively. Ring box inside a sealed pouch, phones in ziplock bags, tissues in a zip pocket, and a towel stashed in the car so the celebration after the question stays comfortable.
+
+Style for rain, not despite it. Two transparent umbrellas, warm-white fairy lights on battery packs, LED candles instead of real flames, and a photographer briefed to shoot puddle reflections and backlight the falling drops.
+
+Protect the walk itself. Test the surface for slick stone or wet tiles, choose paths with railings, carry the shoes and change at the final stop, and keep the walking route short between points of cover.
+
+Plan hair, makeup and the warm follow-up. Book a touch-up kit, accept that humidity wins some battles, and reserve a window-side table at a nearby cafe so the yes is followed by warmth, chai and dry socks.
+`,
+
+  proposalChecklist: [
+    "Covered location scouted in person",
+    "Go or no-go call scheduled 90 minutes out",
+    "Ring box sealed in a waterproof pouch",
+    "Two transparent umbrellas packed",
+    "LED candles and battery fairy lights ready",
+    "Towel, dry socks and touch-up kit in car",
+    "Photographer briefed with rain covers",
+    "Indoor window backup pre-reserved",
+  ],
+
+  timeline: [
+    "1-2 weeks out: scout cover and reserve the indoor twin",
+    "3 days out: forecast check and gear check",
+    "90 minutes before: go or no-go call",
+    "Setup: lights and cover in place before arrival",
+    "Light rain window: walk in and take position",
+    "The moment: umbrella close, ring out, question",
+    "After the yes: dry off at the reserved window table",
+  ],
+
+  budgetBreakdown: [
+    { label: "Umbrellas & waterproofing", range: "Rs 1,500 - Rs 5,000 ($18 - $60)", details: "Two clear umbrellas, pouches and zip bags. Cheap insurance against a soaked ring box and dead phones." },
+    { label: "Lighting & florals", range: "Rs 3,000 - Rs 12,000 ($35 - $145)", details: "Battery fairy lights, LED candles and a small bouquet. Real flames are refused almost everywhere outdoors in rain." },
+    { label: "Photography with rain cover", range: "Rs 6,000 - Rs 20,000 ($70 - $240)", details: "Wet-weather shoots often carry a small premium; gear protection and slower setups take extra time." },
+    { label: "Indoor celebration & touch-up", range: "Rs 2,000 - Rs 10,000 ($25 - $120)", details: "Window table, hot drinks and a makeup touch-up kit. Hair and makeup hold is the hidden cost of humid air." },
+  ],
+
+  budgetHighlights: {
+    average: "Rs 8,000 - Rs 25,000 (approx. $95 - $300)",
+    saving: "Choose a covered public pavilion instead of a paid venue, and let rain do the lighting design for free.",
+    luxury: "Reserve a glass pavilion or restaurant conservatory so the storm becomes scenery behind floor-to-ceiling windows.",
+  },
+
+  costGuide: `
+Rain proposals reward planning more than spending. The essentials — cover, waterproofing and a warm follow-up — are inexpensive, so the budget concentrates in lighting that survives the weather and a photographer confident enough to shoot in it. If you already own umbrellas and fairy lights, the marginal cost of the setup itself is small.
+
+Mid-range plans add florals under cover and a professional with rain-cover gear; luxury plans rent a glass pavilion or covered restaurant section where the rain becomes backdrop instead of problem. Prices here are approximate and vary by city, season and venue minimums, and monsoon-season photographers sometimes price higher for the extra handling.
+
+Budget for the follow-up too. A window-side table with hot drinks and a dry change of shoes is not a luxury line — it is what keeps the evening pleasant after the cinematic part ends.
+`,
+
+  photographyGuide: `
+Backlight the rain and the drops light up. Position the light source — streetlamp, window or a battery LED panel — behind the falling rain rather than in front of the camera, and ask your photographer to keep flash off during the question so the scene keeps its mood.
+
+Puddle reflections are the free hero shot of this idea. A low angle that catches the couple, the umbrella and their inverted reflection doubles the frame, while close-ups of wet ring-box textures and joined hands under one umbrella carry the intimacy that wide shots miss.
+`,
+  photographyIdeas: [
+    "Umbrella silhouette glowing with fairy lights",
+    "Puddle reflection of the couple and the ring",
+    "First drops landing on the setup",
+    "Window-side embrace after the yes",
+    "Joined hands with rain falling beyond cover",
+  ],
+
+  decorationGuide: `
+Everything electrical stays dry or stays home. Battery fairy lights wound along the covered edge, LED candles on the dry table and florals tucked under the canopy create warmth without a single live wire touching water.
+
+Keep the walking path styled but clear: a lantern line the photographer can use as a practical light, petals only under cover, and fabrics that forgive getting wet. If it cannot survive a splash, it does not belong in the setup.
+`,
+  commonMistakes: [
+    "Ignoring radar and proposing under a storm cell instead of steady rain",
+    "Wearing leather soles on wet stone or tile",
+    "Leaving the ring box in an outer pocket during downpour bursts",
+    "Forgetting the towel, dry socks and touch-up kit for after the yes",
+    "Scheduling into peak monsoon weeks when the window may never open",
+  ],
+
+  comparisonIdeas: [
+    "Rain proposal vs Indoor window proposal",
+    "Rain proposal vs Boat lake proposal",
+    "Rain proposal vs Photo gallery proposal",
+    "Rain proposal vs Beach sunset proposal",
+  ],
+
+  destinationLinks: [
+    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
+    { label: "Low budget proposal ideas", href: "/proposal-ideas/low-budget-proposal-ideas" },
+    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
+    { label: "Boat lake proposal", href: "/proposal-ideas/boat-lake-proposal" },
+    { label: "Rooftop candlelight proposal", href: "/proposal-ideas/rooftop-candlelight-proposal" },
+  ],
+
+  luxuryUpgrades: [
+    "Glass pavilion or conservatory reservation",
+    "Silk umbrellas styled to the colour palette",
+    "Fireplace-side celebration after the yes",
+    "Videographer shooting through the rainfall",
+    "Warm champagne and dessert service under cover",
+  ],
+
+  proposalSpeech: {
+    short: "Everyone waits for perfect weather, but I stopped needing perfect the day I met you. Rain, shine, whatever comes, I want all of it with you. Marry me.",
+    romantic: "The whole world went quiet under this umbrella, just rain and us and the sound of my heart. You are my favourite shelter, my favourite calm, my favourite storm. Will you marry me?",
+    luxury: "I planned this evening down to the last light, but the rain was the one guest I could not control — and it made everything more beautiful, exactly like you do. Standing here under cover with the city glowing through the water, I want to ask you to build a life with me. Will you marry me?",
+    emotional: "They told us rain on the day means a blessed beginning. Whatever you believe, this is the moment I have been waiting for — wet hair, shaking hands and all. You are my person. Marry me.",
+  },
+
+  faqs: [
+    {
+      question: "What should I do if the rain turns into a storm?",
+      answer: "Make a go or no-go call ninety minutes before, using radar rather than the sky out the window. Name the exact indoor spot where the proposal moves — a window seat facing the rain, a covered terrace, a nearby restaurant table — and tell the photographer and helpers about it before anything begins. Lightning means the plan changes location, never that it gets cancelled.",
+    },
+    {
+      question: "How do I keep the ring box dry?",
+      answer: "Put the ring box inside a sealed waterproof pouch, then into an inner zipped pocket. Keep it under an umbrella from the car door onward, and do a dry check immediately before the question. Boxes that sit in outer jacket pockets during downpour bursts are how rings end up needing professional cleaning.",
+    },
+    {
+      question: "Will my hair and makeup survive a rain proposal?",
+      answer: "Plan for humidity rather than against it. Book a touch-up kit with anti-frizz products, waterproof mascara and a compact mirror, keep a towel and dry socks in the car, and treat the post-proposal window-side table as part of the plan. The photos will love the tousled look — comfort afterward is what needs preparing.",
+    },
+    {
+      question: "Which locations work for a rainy proposal?",
+      answer: "Covered structures with open sides give you rain in the frame and not on the ring: gazebos, pavilions, bandstands, covered terraces and canopied entrances. Glass-walled spaces are even better because the storm becomes scenery. Whatever you choose, confirm a dry path between the car and the setup before committing.",
+    },
+    {
+      question: "When is the best time of year for a rain proposal?",
+      answer: "Choose windows with frequent light, predictable rain rather than violent storms. In much of India that means the early monsoon or post-monsoon weeks, while winter fog offers a softer alternative. Avoid peak storm weeks entirely, and never plan around a single day when the whole season gives you options.",
+    },
+  ],
+},
+

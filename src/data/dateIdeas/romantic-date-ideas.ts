@@ -13,7 +13,8 @@ export const romanticDateIdeas = [
 
   romanceScore: 10,
 
-  budget: "₹₹5000 - ₹₹45000 ($100 - $500)",
+  budget:
+    "From low-cost plans to premium experiences; costs depend on the activity and location.",
 
   duration: "2 Hours - Full Day",
 

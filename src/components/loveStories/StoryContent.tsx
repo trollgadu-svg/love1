@@ -7,7 +7,6 @@ import {
   Share2,
   Heart,
   Clock3,
-  Eye,
   Copy,
 } from "lucide-react";
 
@@ -523,11 +522,9 @@ sm:leading-[2] tracking-[0.01em] font-normal" style={{ fontFamily: "'Cormorant G
 
                   <div className="flex items-center gap-4">
 
-                    <Eye className="w-5 h-5 text-pink-500" />
-
                     <span className="text-[#5f6675] text-[15px]">
 
-                      {story.views} Views
+                      {story.category}
 
                     </span>
 

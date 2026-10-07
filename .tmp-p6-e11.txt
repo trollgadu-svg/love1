@@ -1,0 +1,221 @@
+{
+  slug: "mountain-view-proposal",
+
+  category: "Adventure Proposal",
+
+  title: "Mountain View Proposal",
+
+  description:
+    "Plan a mountain view proposal covering trail difficulty, partner fitness, altitude, sunrise and sunset timing, weather windows, warm clothing, permits, photographer planning and safe descent.",
+
+  image:
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
+
+  content:
+    "A mountain view proposal asks the biggest question with the smallest audience — just the two of you, a horizon and a sky that keeps changing.",
+
+  longStory: `
+A mountain view proposal feels peaceful and grand at the same time. The climb strips away notifications and city noise, and what remains at the summit is only weather, light and the person beside you.
+
+Choosing the trail is the first real decision. Match the route honestly to your partner's fitness rather than your ambition — a viewpoint reachable in forty comfortable minutes beats a summit that leaves them exhausted before the question even begins.
+
+Timing turns the setting cinematic. Sunrise proposals mean hiking in with headlamps and being rewarded by gold light on the ridgeline; sunset proposals are easier logistically but demand a disciplined turnaround so nobody descends in the dark by accident.
+
+Altitude and weather are the quiet variables. Above roughly two thousand metres, headaches and breathlessness are real, weather windows close fast, and a clear morning can become a whiteout by afternoon — which is why every good plan names its turnaround time in advance.
+
+When the ring appears with the valley spread out below, nothing about the moment feels staged. The effort it took to stand there becomes part of the answer: some things are worth the climb.
+`,
+  atmosphere:
+    "Adventure • Peaceful • Scenic • Emotional",
+
+  perfectFor:
+    "Couples who love hiking and nature adventures — fit partners who reset in the outdoors and would be moved by a question asked at the end of a trail they earned together.",
+
+  setupIdeas: [
+    "Mountain viewpoint setup",
+    "Sunrise or sunset timing",
+    "Luxury picnic arrangement",
+    "Drone photography",
+  ],
+
+  gallery: [
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1600&auto=format&fit=crop",
+  ],
+
+  tips: [
+    "Choose safe hiking location",
+    "Prepare warm clothing",
+    "Use natural lighting",
+    "Plan weather backup",
+  ],
+
+  quickFacts: [
+    { label: "BEST FOR", value: "Hiking couples & nature lovers" },
+    { label: "PLANNING TIME", value: "2-4 Weeks" },
+    { label: "BUDGET RANGE", value: "₹2,000 - ₹60,000 ($25 - $720)" },
+    { label: "DIFFICULTY", value: "Moderate to hard" },
+    { label: "PRIVACY LEVEL", value: "High on trail" },
+    { label: "PHOTO READY", value: "Golden ridgeline" },
+  ],
+
+  prosCons: {
+    pros: [
+      "The view is the entire decor — nothing needs to be carried up",
+      "Effort builds emotion; the answer feels earned by both of you",
+      "Sunrise slots are naturally private and photograph stunningly",
+      "Scales from a free viewpoint trail to a guided luxury picnic",
+    ],
+    cons: [
+      "Trail difficulty must match your partner's real fitness, not ego",
+      "Weather and altitude can close the window without warning",
+      "Descent logistics get harder the later the day runs",
+      "Carrying decor, food and camera gear means real weight",
+    ],
+  },
+
+  comparisonRows: [
+    { feature: "Timing", budget: "Sunset viewpoint", mid: "Sunrise with headlamp hike", luxury: "Helicopter-assisted arrival", bestValue: "budget" },
+    { feature: "Trail", budget: "Short established path", mid: "Moderate marked trail", luxury: "Guided private route" },
+    { feature: "Photography", budget: "Phone on a timer", mid: "Trail-side photographer", luxury: "Photo, film and drone" },
+    { feature: "Budget", budget: "₹2,000 - ₹8,000", mid: "₹8,000 - ₹30,000", luxury: "₹30,000 - ₹1,00,000+" },
+    { feature: "Descent risk", budget: "Daylight only", mid: "Headlamps carried", luxury: "Vehicle waiting at base", bestValue: "mid" },
+  ],
+
+  planningGuide: `
+Choose the trail by your partner, not by the view. Look honestly at their fitness, ankle history and attitude to heights, pick a route with a clear turnaround point, and remember that a gentle forty-minute viewpoint produces better memories than an exhausting summit.
+
+Check permits, entry fees and timings with the park office. Many viewpoints and Himalayan trails need entry permits, have gate closing hours and occasionally restrict night access — confirm all of it two to three weeks ahead, plus whether tripods or drones need their own clearance.
+
+Set the timing and the turnaround before you set anything else. Sunrise means hiking in with headlamps and a hot flask; sunset means being at the viewpoint an hour early and descending before light fails. Write the turnaround time down and honour it.
+
+Build a weather window, not a weather hope. Check the forecast the evening before and again at dawn, know that mountain weather turns quickly, and name the exact alternative — a cable-car viewpoint, a café terrace, a lower trail — that absorbs the question if the sky closes.
+
+Warm clothing is part of the proposal kit. Layers, gloves that still allow a ring box to open, a wind shell and hand warmers go in the pack regardless of how warm the day started, because ridgelines laugh at valley forecasts.
+
+Position the photographer with the light. Agree where you will stand relative to the sun, arrive early enough for test frames, and let the person with the camera climb ahead — the question happens in minutes and cannot be staged twice.
+`,
+
+  proposalChecklist: [
+    "Trail matched to partner's real fitness",
+    "Permits, fees and gate timings confirmed",
+    "Turnaround time written down and honoured",
+    "Forecast checked evening before and at dawn",
+    "Layers, gloves and hand warmers packed",
+    "Headlamps for sunrise or early descents",
+    "Photographer climbed into position first",
+    "Cable-car or café alternative named",
+  ],
+
+  timeline: [
+    "2-4 weeks out: scout trail, confirm permits",
+    "1 week out: gear check and photographer brief",
+    "Evening before: forecast check, pack layers",
+    "Pre-dawn or golden hour: hike into position",
+    "Arrival: test frames, warm drinks, breathe",
+    "The moment: valley below, ring out, question",
+    "After the yes: summit photos, safe descent",
+  ],
+
+  budgetBreakdown: [
+    { label: "Permits, parking and fuel", range: "₹500 - ₹4,000 ($6 - $50)", details: "Park entry, trail permits, parking and transport. Popular reserves charge per person and close gates early." },
+    { label: "Picnic and warm layers", range: "₹1,500 - ₹8,000 ($18 - $95)", details: "Thermos, snacks, blankets and any gear you must buy. Renting instead of buying expensive kit keeps this low." },
+    { label: "Trail-side photographer", range: "₹5,000 - ₹25,000 ($60 - $300)", details: "Charged per hour with hike-in time added; photographers quote higher for sunrise starts and altitude routes." },
+    { label: "Guided route and luxury picnic", range: "₹20,000 - ₹80,000+ ($240 - $960+)", details: "Licensed guides, styled setups, vehicle support and drone operators. Approximate; region and season drive the spread." },
+  ],
+
+  budgetHighlights: {
+    average: "₹8,000 - ₹30,000 (approx. $95 - $360)",
+    saving: "Public viewpoints with short trails cost almost nothing — spend on the photographer and keep the mountain free.",
+    luxury: "A guided private trail with a styled summit picnic and vehicle support waiting at base camp.",
+  },
+
+  costGuide: `
+The structural advantage of a mountain proposal is that the venue is free. Trails, viewpoints and sunrise light cost nothing beyond permits and transport, which means the budget can flow straight into the two things that cannot be recreated: safe logistics and a photographer who can hike.
+
+Costs climb with altitude and support. Guided routes, drone operators, styled summit picnics and private transport all add real money, and Himalayan permits or cable-car tickets vary by park. Every figure here is approximate — confirm with the park office and local operators.
+
+The one line worth overspending is descent safety. Headlamps, a vehicle at base or a guide who knows the route are cheap compared with the alternative, and no photograph is worth a dark trail.
+`,
+
+  photographyGuide: `
+Shoot into the depth of the landscape, not at it. Position the couple off-centre with the ridgeline running away behind them, keep the horizon in the upper third for ground shots, and reserve one frame with the valley compressed behind the embrace.
+
+Golden hour moves fast at altitude. Arrive early enough for test exposures, bracket once for the bright sky, and take the ring frames while the light still rakes across faces — after the sun drops behind a ridge, usable light disappears in minutes, not hours.
+`,
+  photographyIdeas: [
+    "Silhouette pair on the ridge at sunrise",
+    "Ring held against the layered valleys",
+    "Headlamp trail shot before the viewpoint",
+    "Mid-embrace with clouds below the ridge",
+    "Flask toast after the question",
+  ],
+
+  decorationGuide: `
+Carry nothing that does not earn its weight. A small rug at the viewpoint, a thermos, two cups and one compact floral piece tucked in a side pocket of the pack are plenty — the landscape is the décor, and heavy styling looks absurd on a mountaintop.
+
+If you want a formal touch, let it be one thing: a folded letter, a ribboned flask or a low lantern placed for the final frame. Everything you bring must also come down the mountain with you, so the rule is simple — if it cannot be packed out, it stays home.
+`,
+  commonMistakes: [
+    "Choosing a trail by its photographs instead of your partner's fitness",
+    "Starting a sunset hike without headlamps and a turnaround time",
+    "Ignoring altitude symptoms instead of descending early",
+    "Assuming the forecast at the valley applies at the ridge",
+    "Descending in darkness because the light was too good to leave",
+  ],
+
+  comparisonIdeas: [
+    "Mountain view vs Road trip proposal",
+    "Mountain view vs Hot air balloon proposal",
+    "Mountain view vs Campfire proposal",
+    "Mountain view vs Starry night proposal",
+  ],
+
+  destinationLinks: [
+    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
+    { label: "Destination proposals", href: "/proposal-ideas/destination-proposals" },
+    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
+    { label: "Adventure proposal ideas", href: "/proposal-ideas/adventure-proposals" },
+    { label: "Starry night proposal", href: "/proposal-ideas/starry-night-proposal" },
+  ],
+
+  luxuryUpgrades: [
+    "Guided pre-dawn route with hot flask service",
+    "Styled summit picnic waiting at the viewpoint",
+    "Drone footage of the ridgeline reveal",
+    "Heated vehicle waiting at the trailhead",
+    "Mountain lodge dinner after the descent",
+  ],
+
+  proposalSpeech: {
+    short: "We have climbed for better views before, but nothing has ever felt this high. Stand beside me for every summit left in this life. Marry me.",
+    romantic: "The whole valley is quiet below us and the sky keeps going, which reminds me of how I feel about us — endless and calm and worth every step. Will you marry me up here, where it all feels clear?",
+    luxury: "I planned every step of this climb the way I want to build our life: carefully, generously and always toward the best view. With the whole horizon behind you, I want to ask you to share every one with me. Will you marry me?",
+    emotional: "The mountain made us earn this view, and that feels right, because you have made me earn the best things in my life. I do not need another summit after this one — just you, forever. Marry me.",
+  },
+
+  faqs: [
+    {
+      question: "How do I choose the right trail for my partner's fitness?",
+      answer: "Be honest rather than ambitious. Pick a route you know they can walk comfortably in everyday shoes, ideally with a clear turnaround point and a viewpoint at the end. If you are unsure, hike it yourself first and time it — a gentle trail walked happily beats a summit suffered in silence, and the proposal happens at the viewpoint either way.",
+    },
+    {
+      question: "When is the best time of day for a mountain proposal?",
+      answer: "Sunrise for privacy and the best light, late afternoon for easier logistics. Sunrise requires hiking in with headlamps but delivers an empty ridgeline and golden light; sunset means arriving an hour early and committing to a descent before dark. Whichever you choose, write down a turnaround time and honour it.",
+    },
+    {
+      question: "What about altitude and safety?",
+      answer: "Above roughly two thousand metres, headaches and breathlessness are common and deserve respect — ascend slowly, carry water, and descend immediately if symptoms worsen rather than pushing for the moment. Tell someone your route and expected return, carry a headlamp, and treat weather changes as orders rather than inconveniences.",
+    },
+    {
+      question: "Do mountain proposals need permits?",
+      answer: "Often yes. National parks, reserves and many Himalayan trails require entry permits, charge per-person fees and keep gate closing hours; tripods and drones sometimes need separate clearance. Check with the park office two to three weeks ahead, and confirm whether night access is allowed if you are planning a sunrise hike.",
+    },
+    {
+      question: "What if the weather closes the window?",
+      answer: "Name the alternative before you need it: a cable-car viewpoint, a café terrace with the same valley view, or a lower trail below the cloud line. Mountain weather turns fast, and a couple who calmly reroutes to the backup keeps the emotion intact — one who argues with a closed ridge does not.",
+    },
+  ],
+},
+

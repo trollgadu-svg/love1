@@ -102,6 +102,11 @@ export interface TravelDestination {
     content: string;
   }[];
 
+  sources?: {
+    label: string;
+    url: string;
+  }[];
+
   quote?: string;
 
   proposalIdeas?: {

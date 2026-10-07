@@ -180,7 +180,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
   const placeSchema = data.neighborhoods ? { "@context": "https://schema.org", "@type": "TouristDestination",
     name: `${data.city} Date Ideas`, description: data.seoDescription, url: `https://www.myloveverse.com/date-ideas/${data.slug}`,
     touristType: "Romantic Couples",
-    containsPlace: data.neighborhoods.map((n) => ({ "@type": "Place", name: n, address: { "@type": "PostalAddress", addressLocality: n, addressRegion: "Karnataka", addressCountry: "IN" } })),
+    containsPlace: data.neighborhoods.map((n) => ({ "@type": "Place", name: n })),
   } : null;
 
   return (
@@ -306,7 +306,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
                   <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Budget Friendly</span>
                 </div>
                 <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]"><span className="bg-gradient-to-r from-white via-amber-100 to-amber-200 bg-clip-text text-transparent">Budget Date Ideas In {data.city}</span></h2>
-                <p className="mx-auto mt-3 md:mt-4 max-w-2xl text-xs md:text-base text-white/40">Romantic experiences that don't break the bank.</p>
+                <p className="mx-auto mt-3 md:mt-4 max-w-2xl text-xs md:text-base text-white/40">Romantic experiences that don&apos;t break the bank.</p>
               </div>
               <div className="grid gap-4 md:gap-5 sm:grid-cols-2 lg:grid-cols-3">{data.budgetDateIdeas.map((item, index) => <BudgetMiniCard key={item.title} item={item} index={index} />)}</div>
             </div>
@@ -373,7 +373,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
                   <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">By Stage</span>
                 </div>
                 <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1]"><span className="bg-gradient-to-r from-white via-amber-100 to-amber-200 bg-clip-text text-transparent">Date Ideas By Relationship Stage</span></h2>
-                <p className="mx-auto mt-3 md:mt-4 max-w-2xl text-xs md:text-base text-white/40">Whether it's a first date or a milestone anniversary, find the perfect experience.</p>
+                <p className="mx-auto mt-3 md:mt-4 max-w-2xl text-xs md:text-base text-white/40">Whether it&apos;s a first date or a milestone anniversary, find the perfect experience.</p>
               </div>
               <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
                 {data.relationshipStages.map((item) => (
@@ -520,7 +520,7 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
               <Link href="/travel/romantic-destinations" className="group rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 transition-all duration-500 hover:border-amber-500/20 hover:bg-white/[0.04] hover:-translate-y-1">
                 <span className="text-2xl md:text-3xl">✈️</span>
                 <h3 className="mt-3 md:mt-4 text-base md:text-xl font-bold text-white/80 group-hover:text-amber-400 transition-colors">Romantic Destinations</h3>
-                <p className="mt-2 text-xs md:text-sm text-white/40">Explore the world's most romantic destinations for couples.</p>
+                <p className="mt-2 text-xs md:text-sm text-white/40">Explore the world&apos;s most romantic destinations for couples.</p>
               </Link>
             </div>
           </div>

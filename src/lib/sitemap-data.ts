@@ -89,6 +89,7 @@ const proposalCityPages = [
   "/proposal-ideas/hyderabad-proposal-ideas",
   "/proposal-ideas/india",
   "/proposal-ideas/jaipur-proposal-ideas",
+  "/proposal-ideas/kerala-proposal-ideas",
   "/proposal-ideas/kochi-proposal-ideas",
   "/proposal-ideas/kolkata-proposal-ideas",
   "/proposal-ideas/manali-proposal-ideas",
@@ -124,6 +125,7 @@ export const proposalPages = [
   ...proposalCategoryPages,
   ...proposalCityPages,
   ...proposalThemePages,
+  "/proposal-speeches",
   ...proposalSpeechPages,
   ...proposalSlugs,
 ];
@@ -341,6 +343,7 @@ export const loveLetterPages = [
 
 // ---------- ATTACHMENT STYLE PAGES ----------
 export const attachmentStylePages = [
+  "/attachment-style",
   "/attachment-style-test",
   "/attachment-style/secure",
   "/attachment-style/anxious",

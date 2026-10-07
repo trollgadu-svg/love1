@@ -36,7 +36,6 @@ import {
   extractSampleQuote,
   buildGalleryImages,
   generateLoveLessons,
-  generateStoryFAQs,
   getStoryNavigation,
 } from "@/lib/story-helpers";
 
@@ -203,7 +202,7 @@ export async function generateMetadata({
       "passionate love story",
       "romance story",
       "romantic relationship story",
-      "true romance story",
+      "romantic connection story",
       "romantic couple story",
       "heartfelt romance story",
       "romantic journey story",
@@ -212,16 +211,11 @@ export async function generateMetadata({
     );
   } else {
     categoryKeywords.push(
-      "real love story",
-      "true love story",
-      "authentic relationship story",
-      "real romance story",
-      "genuine love story",
-      "real couple story",
-      "true relationship story",
-      "real life love story",
-      "authentic love story",
-      "real romantic story"
+      "relationship story",
+      "love story",
+      "romance narrative",
+      "emotional connection",
+      "relationship journey"
     );
   }
 
@@ -230,13 +224,13 @@ export async function generateMetadata({
     `${story.category} story`,
     "love story",
     "romantic story",
-    "real relationship story",
+    "relationship story",
     "soulmate story",
     "relationship journey",
     "love stories online",
-    "true romance stories",
+    "romance narratives",
     "emotional connection",
-    "real love experiences",
+    "relationship experiences",
     ...categoryKeywords,
     ...(story.tags ?? []),
   ].filter(Boolean) as string[];
@@ -343,7 +337,7 @@ export default async function StoryPage({
   const sampleQuote: string | null = extractSampleQuote(story);
   const sampleLessons: string[] = generateLoveLessons(story);
   const galleryImages = buildGalleryImages(story, 3);
-  const faqItems: FAQItem[] = generateStoryFAQs(story);
+  const faqItems: FAQItem[] = story.faqs ?? [];
   const navigation = getStoryNavigation(loveStories, story);
   const storyUrl = `${BASE_URL}/love-stories/${story.slug}`;
 
@@ -378,10 +372,12 @@ export default async function StoryPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(relatedStoriesSchema) }}
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      {faqItems.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
@@ -405,7 +401,7 @@ export default async function StoryPage({
       <EditorialHero story={story} />
 
       {/* 2. EDITORIAL NOTE (EEAT) */}
-      <EditorialNote note={story.editorialNote} />
+      <EditorialNote />
 
       {/* 3. STORY INTRODUCTION */}
       {story.storyIntroduction && (
@@ -452,7 +448,7 @@ export default async function StoryPage({
       <AuthorSection story={story} />
 
       {/* 12. FAQ SECTION */}
-      <FAQSection items={faqItems} />
+      {faqItems.length > 0 && <FAQSection items={faqItems} />}
 
       {/* 13. SHARE SECTION */}
       <ShareSection

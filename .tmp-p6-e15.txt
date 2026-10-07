@@ -1,0 +1,223 @@
+{
+  slug: "cinema-hall-proposal",
+
+  category: "Cinema Proposal",
+
+  title: "Cinema Hall Proposal",
+
+  description:
+    "Plan a cinema hall proposal with private screening bookings, video preparation, staff coordination, audio cues, seat choice, privacy options, cost tiers and projector fallbacks.",
+
+  image:
+    "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop",
+
+  content:
+    "A cinema hall proposal puts your love story on the biggest screen your partner will ever watch it on, then asks the question in the dark.",
+
+  longStory: `
+A movie theatre proposal feels cinematic because it turns an ordinary date night into a life-changing surprise. Popcorn, a familiar aisle, seats that squeak — nothing feels unusual until the lights dim for the last time.
+
+The personalised video does the heavy lifting. Photographs, short clips and a final title card played before the trailers or between screenings make the audience understand before your partner does, which is when the whole room holds its breath.
+
+Private screening rooms remove every unknown. Booking the hall outright means you control the video, the audio cue, the moment the house lights come half up and exactly who is sitting where — no strangers, no phones, no interruptions.
+
+Staff are your production crew. The projectionist loads and cues the file, the manager schedules around cleaning and turnover, and everyone knows the sequence so nothing about the reveal depends on improvisation in a projection booth.
+
+And if the video fails — files do fail — the fallback plan is already in your pocket: the same file on a phone, a laptop at the booth and a printed still as the backup title card, so the question never depends on a single USB stick.
+`,
+  atmosphere:
+    "Cinematic • Emotional • Luxury • Private",
+
+  perfectFor:
+    "Couples who love movies and dramatic romance — partners whose idea of a perfect evening is a dark theatre, a great story and one final scene written just for them.",
+
+  setupIdeas: [
+    "Private theatre booking",
+    "Custom proposal video",
+    "Luxury floral entrance",
+    "Cinematic lighting setup",
+  ],
+
+  gallery: [
+    "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520333789090-1afc82db536a?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1600&auto=format&fit=crop",
+  ],
+
+  tips: [
+    "Coordinate with theatre team",
+    "Create emotional video montage",
+    "Choose favorite movie theme",
+    "Capture audience reaction",
+  ],
+
+  quickFacts: [
+    { label: "BEST FOR", value: "Movie-loving couples" },
+    { label: "PLANNING TIME", value: "3-6 Weeks" },
+    { label: "BUDGET RANGE", value: "₹10,000 - ₹2,50,000 ($120 - $3,000)" },
+    { label: "DIFFICULTY", value: "Coordination-heavy" },
+    { label: "PRIVACY LEVEL", value: "Full with private hire" },
+    { label: "PHOTO READY", value: "Screen glow & seats" },
+  ],
+
+  prosCons: {
+    pros: [
+      "A private screening puts your story on a three-storey screen",
+      "Staff handle cues, so you only worry about the speech",
+      "Indoors and air-conditioned — zero weather risk",
+      "The empty hall after the yes is an unbeatable photo set",
+    ],
+    cons: [
+      "Hall rental and AV costs dwarf a normal proposal budget",
+      "Video files fail; without backups the whole reveal collapses",
+      "Scheduling around cleaning and turnover constrains your slot",
+      "Public-show versions leave privacy entirely to strangers",
+    ],
+  },
+
+  comparisonRows: [
+    { feature: "Venue", budget: "Home projector", mid: "Small hall private slot", luxury: "Full cinema buyout", bestValue: "mid" },
+    { feature: "Video", budget: "Edited on a laptop", mid: "Studio-edited montage", luxury: "Professionally filmed opening" },
+    { feature: "Privacy", budget: "Family only", mid: "Invited guests", luxury: "Empty theatre, staff briefed", recommended: "luxury" },
+    { feature: "Budget", budget: "₹10,000 - ₹35,000", mid: "₹35,000 - ₹1,20,000", luxury: "₹1,20,000 - ₹3,00,000+" },
+    { feature: "Failure risk", budget: "Laptop issues", mid: "Projection playback", luxury: "Redundant playback tested", bestValue: "luxury" },
+  ],
+
+  planningGuide: `
+Approach the right venue with a complete plan. Independent cinemas and event halls respond best to a written one-pager: date, run time, guest count, video format, set-up window and the exact cue — the clearer the brief, the more flexible the price.
+
+Book weeks ahead and respect turnover. Private slots live between public screenings, so confirm cleaning buffers, rollback times and who on staff is your single point of contact for the whole evening.
+
+Produce the video like it will play to a full room, because it will. Keep it under three minutes, export in the theatre's required format and resolution, carry it on two USB drives plus a laptop backup, and test it on the actual system before doors open.
+
+Agree the audio cue and the lighting cue in writing. Who fades the house lights, who starts the track, whether the question happens on screen or in the aisle — every handoff gets a name and a rehearsal.
+
+Choose seats before anyone arrives. Middle rows give the best view of the screen and the best angle for the photographer; leave the row behind you clear or fill it with friends who know exactly when to stay silent.
+
+Plan privacy honestly. A fully private hire delivers none, while a public-show version relies on strangers — if you invite guests, brief them on phones, noise and when to clap; if it is just the two of you, confirm the theatre will lock the doors behind you.
+
+Write the failure plan before the day. If the projector refuses the file, the house lights come up, a phone plays the same video through the room speakers and the question happens beside the screen — the show must never be the single point of failure.
+`,
+
+  proposalChecklist: [
+    "Hall booked with written cue sheet",
+    "Video exported in venue's format",
+    "Two USB drives plus laptop backup ready",
+    "Playback tested on the actual system",
+    "Audio and lighting cues named to staff",
+    "Seats chosen and aisle cleared",
+    "Photographer positioned before lights down",
+    "Failure fallback briefed to the manager",
+  ],
+
+  timeline: [
+    "3-6 weeks out: approach venue, agree slot and price",
+    "2 weeks out: edit video, confirm format and cues",
+    "3 days out: backups made, run sheet distributed",
+    "Day of: load file, test playback, walk the cues",
+    "Lights down: video plays to the dark room",
+    "The moment: house lights half up, ring out, question",
+    "After the yes: empty-hall photos among the seats",
+  ],
+
+  budgetBreakdown: [
+    { label: "Home projector version", range: "₹10,000 - ₹35,000 ($120 - $420)", details: "Projector rental or purchase, speakers and popcorn — the living-room staging of the same idea." },
+    { label: "Video production", range: "₹8,000 - ₹60,000 ($95 - $720)", details: "Editing, licensed music and a filmed title sequence. Complexity, revisions and footage handling set the price." },
+    { label: "Private screening slot", range: "₹35,000 - ₹1,50,000 ($420 - $1,800)", details: "Hall hire between public shows, staff hours and cleaning buffers. Independent venues price far below chains." },
+    { label: "Full buyout and styling", range: "₹1,20,000 - ₹3,00,000+ ($1,440 - $3,600+)", details: "Exclusive theatre, entrance florals, ushers and celebration room. Approximate; city and hall size decide the spread." },
+  ],
+
+  budgetHighlights: {
+    average: "₹40,000 - ₹1,50,000 (approx. $480 - $1,800)",
+    saving: "Weekday daytime slots between shows are the cheapest private hours — the screen is identical, the rate is not.",
+    luxury: "Full theatre buyout with filmed opening sequence, styled entrance and ushers escorting your guests to seats.",
+  },
+
+  costGuide: `
+Three lines build this budget: the hall, the video and the people running both. Hall hire varies enormously between an independent venue renting a quiet weekday slot and a multiplex selling a full private screening, so always ask for the off-peak rate first.
+
+Video costs scale with ambition — a phone montage edited at home costs almost nothing, while a filmed opening sequence with licensed music moves into professional territory. Remember to budget for redundancy: second USB, laptop backup and a tested file cost only your time.
+
+Every figure is approximate. If the hall quote fights back, the projector-at-home version keeps the video, the audience and the question intact for a fraction of the price.
+`,
+
+  photographyGuide: `
+Screen light is the flattering constant in this venue: a soft, wide glow that lights faces evenly while the room stays dark. Set positions before the video rolls, because the ring moment happens in the half-lit house and there is no second cue.
+
+Frame from the side aisle for the reveal — your partner's face, the glowing screen and the ring in one line — then move to the front of the house for portraits among the empty seats once the yes is in and the staff raise the house lights.
+`,
+  photographyIdeas: [
+    "Reaction lit by the giant screen",
+    "Ring held with the title card behind",
+    "Aisle embrace mid-house lights",
+    "Couple framed between empty seats",
+    "Title card photo with the whole hall dark",
+  ],
+
+  decorationGuide: `
+Keep the hall mostly untouched. The screen is the set — a small arrangement at the end of your row, a banner revealed after the video ends and a few florals at the entrance create ceremony without fighting a room designed for looking forward.
+
+Do the entrance instead of the auditorium. A styled doorway, a poster of your own story and ushers with torches give arrivals their moment, while anything heavy inside the hall complicates cleaning windows, fire rules and the slot you just paid for.
+`,
+  commonMistakes: [
+    "Handing over one untested USB as the only copy of the video",
+    "Booking the slot without confirming cleaning and turnover times",
+    "Choosing front-row seats with no angle for the photographer",
+    "Inviting guests without briefing them on phones and silence",
+    "Planning no fallback for the projector refusing the file",
+  ],
+
+  comparisonIdeas: [
+    "Cinema hall vs Concert proposal",
+    "Cinema hall vs Photo gallery proposal",
+    "Cinema hall vs Surprise ring box proposal",
+    "Cinema hall vs Rooftop candlelight proposal",
+  ],
+
+  destinationLinks: [
+    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
+    { label: "Surprise proposal ideas", href: "/proposal-ideas/surprise-proposals" },
+    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
+    { label: "Proposal during concert", href: "/proposal-ideas/proposal-during-concert" },
+    { label: "Photo gallery proposal", href: "/proposal-ideas/photo-gallery-proposal" },
+  ],
+
+  luxuryUpgrades: [
+    "Full theatre buyout with styled entrance",
+    "Professionally filmed opening sequence",
+    "Ushers escorting guests to their seats",
+    "Florals at the aisle and screen edge",
+    "Champagne reception in the lobby after",
+  ],
+
+  proposalSpeech: {
+    short: "You have sat through the trailers, the previews and our entire story to get to this scene. In the one frame that matters most: will you marry me?",
+    romantic: "They say the best love stories are the ones you would watch on repeat, and mine is you — every scene, every rewrite, every ending I never wanted. Let me make the sequel with you. Will you marry me?",
+    luxury: "I booked the biggest screen I could find because our story deserves nothing less. With the lights about to come up on the rest of our lives, I want to ask you the question this whole film has been building toward. Will you marry me?",
+    emotional: "Every photo in that montage was a day I did not know was preparing me for you. The credits can roll on everything that came before — the real story starts when you say yes. Marry me.",
+  },
+
+  faqs: [
+    {
+      question: "How early should I coordinate the proposal video?",
+      answer: "Contact the venue three to six weeks out and lock the video format a full two weeks before the date. Private slots live between public screenings, so early contact buys you better pricing and staff attention; the final file needs days for testing, format checks and backup copies rather than a last-minute export the night before.",
+    },
+    {
+      question: "What happens if the video fails to play?",
+      answer: "Redundancy, redundancy, redundancy: two USB drives, a laptop with the same file, and the theatre's own copy on their system after a test run. If the projector still refuses, the house lights come up, a phone plays the same video through the room speakers and the question happens beside the screen — the moment must never depend on one file.",
+    },
+    {
+      question: "Should we book a private screening or use a public show?",
+      answer: "A private hire gives you control of the video, audio, lighting and audience with zero strangers — worth it whenever the budget allows. A public-show version is cheaper but delegates your privacy to whoever bought tickets that night. If privacy matters to your partner, do not compromise on this line.",
+    },
+    {
+      question: "Which seats should we choose?",
+      answer: "Middle rows, slightly off centre: best view of the screen, best angle for the photographer and close enough to the aisle for the reveal. Keep the row behind clear or fill it with friends who know the silence rule, and avoid front row — looking up at a three-storey screen flattens every reaction photo.",
+    },
+    {
+      question: "Can this idea work at home instead of a theatre?",
+      answer: "Absolutely. A projector, a white wall, the same edited video and a room of people who love you captures most of the emotion for a fraction of the cost. Keep the structure identical — tested file, audio cue, lights timed, backup on a phone — and the proposal reads the same at any screen size.",
+    },
+  ],
+},
+

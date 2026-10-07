@@ -13,7 +13,8 @@ export const proposalDateIdeas = [
 
   romanceScore: 10,
 
-  budget: "₹2000-₹10000($30-$1500)",
+  budget:
+    "Costs vary by setting, travel, and any hired services; plan around your priorities.",
 
   duration: "Full Day Celebration",
 

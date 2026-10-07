@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Avoidant Attachment Style Guide (2026) | LoveVerse",
   description:
-    "Discover everything about avoidant attachment style: characteristics, root causes, relationship patterns, and proven strategies to develop secure attachment and emotional intimacy.",
+    "How avoidant attachment shows up in love — independence, emotional distance, commitment concerns — with gradual-vulnerability practices and partner guidance.",
 
   alternates: {
     canonical: "https://www.myloveverse.com/attachment-style/avoidant",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title: "Avoidant Attachment Style Guide | LoveVerse",
-    description: "Comprehensive guide to avoidant attachment style — understand emotional distance, fear of intimacy, and how to build lasting, secure connections.",
+    description: "A practical guide to avoidant attachment: the buffering habits, flooding in conflict, commitment fears, strengths, and how to move toward closeness without losing yourself.",
     url: "https://www.myloveverse.com/attachment-style/avoidant",
     type: "website",
     siteName: "LoveVerse",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Avoidant Attachment Style Guide (2026) | LoveVerse",
-    description: "Comprehensive guide to avoidant attachment style — understand emotional distance, fear of intimacy, and how to build lasting, secure connections.",
+    description: "A practical guide to avoidant attachment: the buffering habits, flooding in conflict, commitment fears, strengths, and how to move toward closeness without losing yourself.",
     images: ["/og/loveverse-og.jpg"],
   },
 };

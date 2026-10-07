@@ -9,6 +9,13 @@ interface Props {
 export default function DestinationStoryIntro({
   destination,
 }: Props) {
+  const paragraphs = destination.storyIntro
+    ?.split(/\n\s*\n/)
+    .map((paragraph) => paragraph.trim())
+    .filter(Boolean);
+
+  if (!paragraphs?.length) return null;
+
   return (
     <section className="relative py-12 sm:py-16 lg:py-24 overflow-hidden">
 
@@ -33,7 +40,7 @@ export default function DestinationStoryIntro({
             text-xs
           "
           >
-            LoveVerse Experience
+            LoveVerse Travel Guide
           </span>
 
         </div>
@@ -51,33 +58,10 @@ export default function DestinationStoryIntro({
               text-[clamp(28px,4.5vw,48px)]
             "
             >
-              Why {destination.title}
-              <span className="block ">
-                Feels So Romantic
-              </span>
+              A Closer Look At {destination.title}
             </h2>
 
         </div>
-
-        {/* Luxury Intro */}
-
-        <div className="mt-12 sm:mt-14 max-w-6xl mx-auto text-center">
-
-          <p
-            className="
-            text-[hsl(323,99%,51%)]
-            text-[clamp(18px,2.5vw,28px)]
-            font-semibold
-            leading-[1.6]
-          "
-          >
-            Some destinations are beautiful.
-            Others become unforgettable.
-          </p>
-
-        </div>
-
-        {/* Editorial Story */}
 
         <div
           className="
@@ -89,59 +73,18 @@ export default function DestinationStoryIntro({
         "
         >
 
-          <p
-            className="
-            text-[#5d6475]
-            text-[clamp(16px,2vw,20px)]
-            leading-[1.7]
-          "
-          >
-            {destination.title} belongs to the second category.
-            This is a place where ordinary moments feel cinematic,
-            where sunsets linger a little longer,
-            and where couples naturally slow down to enjoy every
-            moment together.
-          </p>
-
-          <p
-            className="
-            text-[#5d6475]
-            text-[clamp(16px,2vw,20px)]
-            leading-[1.7]
-          "
-          >
-            Whether you're planning a honeymoon,
-            celebrating an anniversary,
-            preparing the perfect proposal,
-            or simply escaping everyday life,
-            this destination creates the kind of memories
-            that stay with you forever.
-          </p>
-
-          <p
-            className="
-            text-[#5d6475]
-            text-[clamp(16px,2vw,20px)]
-            leading-[1.7]
-          "
-          >
-            Luxury experiences, breathtaking scenery,
-            intimate dinners, hidden viewpoints,
-            and unforgettable adventures combine to create
-            something much more meaningful than a vacation.
-          </p>
-
-          <p
-            className="
-            text-[#5d6475]
-            text-[clamp(16px,2vw,20px)]
-            leading-[1.7]
-          "
-          >
-            Every corner feels designed for romance,
-            every sunset feels like a movie scene,
-            and every day becomes a story worth remembering.
-          </p>
+          {paragraphs.map((paragraph, index) => (
+            <p
+              key={index}
+              className="
+              text-[#5d6475]
+              text-[clamp(16px,2vw,20px)]
+              leading-[1.7]
+            "
+            >
+              {paragraph}
+            </p>
+          ))}
 
         </div>
 

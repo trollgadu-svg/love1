@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { Mail, MessageCircle, Heart, Sparkles, Clock, HelpCircle, BookOpen, Share2, Star, Shield, CheckCircle, Users, Award, Globe, HeadphonesIcon, ExternalLink, ArrowRight } from "lucide-react"
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { Mail, MessageCircle, Heart, Sparkles, Clock, HelpCircle, BookOpen, Share2, Star, Shield, CheckCircle, Users, Award, Globe, ExternalLink, ArrowRight } from "lucide-react"
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
+import { BUSINESS_EMAIL, SUPPORT_EMAIL } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title:"Contact LoveVerse | Customer Support & Romantic Surprise Assistance",
@@ -39,14 +39,14 @@ const contactInfo = [
   {
     icon: Mail,
     label: "General Inquiries",
-    value: "loveverse.support@gmail.com",
-    link: "mailto:loveverse.support@gmail.com",
+    value: SUPPORT_EMAIL,
+    link: `mailto:${SUPPORT_EMAIL}`,
   },
   {
     icon: Star,
     label: "Partnerships",
-    value: "myloveverse.business@gmail.com",
-    link: "mailto:myloveverse.business@gmail.com",
+    value: BUSINESS_EMAIL,
+    link: `mailto:${BUSINESS_EMAIL}`,
   },
   {
     icon: Clock,
@@ -276,11 +276,11 @@ export default function ContactPage() {
                   Prefer writing directly? Click below to send us an email. We aim to respond within 1-2 business days.
                 </p>
                 <a
-                  href="mailto:loveverse.support@gmail.com"
+                  href={`mailto:${SUPPORT_EMAIL}`}
                   className="mt-5 inline-flex items-center gap-3 rounded-full bg-[#09122C] px-8 py-4 text-white font-bold text-sm shadow-lg hover:scale-105 transition-all duration-300"
                 >
                   <Mail className="w-4 h-4" />
-                  loveverse.support@gmail.com
+                  {SUPPORT_EMAIL}
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
@@ -315,8 +315,8 @@ export default function ContactPage() {
               <p className="mt-2 text-[#5F6675] text-sm leading-relaxed">
                 Prefer writing directly? Send us an email and we will respond within 1-2 business days.
               </p>
-              <a href="mailto:loveverse.support@gmail.com" className="mt-4 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors">
-                loveverse.support@gmail.com
+              <a href={`mailto:${SUPPORT_EMAIL}`} className="mt-4 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors">
+                {SUPPORT_EMAIL}
                 <ArrowRight className="w-3.5 h-3.5" />
               </a>
             </div>
@@ -329,8 +329,8 @@ export default function ContactPage() {
               <p className="mt-2 text-[#5F6675] text-sm leading-relaxed">
                 For brands, creators, and collaboration requests.
               </p>
-              <a href="mailto:myloveverse.business@gmail.com" className="mt-4 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors">
-                myloveverse.business@gmail.com
+              <a href={`mailto:${BUSINESS_EMAIL}`} className="mt-4 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors">
+                {BUSINESS_EMAIL}
                 <ArrowRight className="w-3.5 h-3.5" />
               </a>
             </div>

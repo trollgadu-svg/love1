@@ -1,0 +1,221 @@
+{
+  slug: "private-island-proposal",
+
+  category: "Luxury Proposal",
+
+  title: "Private Island Proposal",
+
+  description:
+    "Plan a private island proposal with vendor logistics, permits, boat transfers, tide timing, privacy windows, weather contingencies, luxury cost tiers, photography and villa alternatives.",
+
+  image:
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984916/resized_claudio-poggio-MRVazFxfm50-unsplash_ik1bjr.webp",
+
+  content:
+    "A private island proposal buys the rarest luxury there is: a stretch of shoreline where nobody exists but the two of you.",
+
+  longStory: `
+A private island proposal feels exclusive because it literally is. Once the transfer leaves the mainland behind, the beach, the light and the horizon belong to you for a few hours — no crowds, no photobombers, no negotiation over the best spot.
+
+The logistics carry the price. Resorts, island venues and charter companies handle transfers, staff and permits, but everything must move on one boat schedule — your stylist, the florist, the photographer, the ring and the weather all arrive or fail together.
+
+Tides quietly rule the beach itself. A setup built above the high-water line stays dry, while timing the proposal for a falling or low tide gives you firm sand for walking, framing and the photographer's low angles.
+
+Weather contingency is non-negotiable on open water. Island days can flip quickly, so the contract should name a reserve date or a covered alternative — a villa terrace or indoor pavilion that can absorb the whole plan at short notice.
+
+When the question is asked at the edge of your own private shoreline, the extravagance stops feeling like spending and starts feeling like intent: you crossed water to find a place as singular as the answer you hoped for.
+`,
+  atmosphere:
+    "Exclusive • Luxury • Tropical • Romantic",
+
+  perfectFor:
+    "Couples seeking ultra-luxury romantic experiences — partners who value privacy above spectacle and want a proposal that begins with a boat and ends with a shoreline nobody else is standing on.",
+
+  setupIdeas: [
+    "Private beach dinner",
+    "Luxury floral arch",
+    "Sunset yacht arrival",
+    "Ocean candle decorations",
+  ],
+
+  gallery: [
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984905/resized_ivan-ragozin-o9oQaOGpLz0-unsplash_ujmoqe.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984916/resized_luke-dean-weymark-o_rKNRoNz8s-unsplash_oqni1n.webp",
+    "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984912/resized_derek-thomson-TWoL-QCZubY-unsplash_skkqha.webp",
+  ],
+
+  tips: [
+    "Book private island service",
+    "Choose sunset timing",
+    "Coordinate luxury photography",
+    "Plan premium dinner experience",
+  ],
+
+  quickFacts: [
+    { label: "BEST FOR", value: "Privacy-first luxury couples" },
+    { label: "PLANNING TIME", value: "6-12 Weeks" },
+    { label: "BUDGET RANGE", value: "₹1,50,000 - ₹15,00,000+ ($1,800 - $18,000+)" },
+    { label: "DIFFICULTY", value: "Complex logistics" },
+    { label: "PRIVACY LEVEL", value: "Total" },
+    { label: "PHOTO READY", value: "Exclusive shoreline" },
+  ],
+
+  prosCons: {
+    pros: [
+      "Absolute privacy — the shoreline and horizon are yours alone",
+      "No crowds to manage, time or photobomb the moment",
+      "Every frame looks editorial with minimal styling",
+      "The journey by boat builds anticipation naturally",
+    ],
+    cons: [
+      "Every person, plate and petal must travel by the same boat",
+      "Tides, wind and storms can move or reshape the plan",
+      "Costs escalate faster than on any mainland venue",
+      "Limited vendors and no last-minute pharmacy runs",
+    ],
+  },
+
+  comparisonRows: [
+    { feature: "Access", budget: "Shared resort island", mid: "Private day transfer", luxury: "Full island or villa buyout", bestValue: "mid" },
+    { feature: "Stay", budget: "Day trip", mid: "One-night villa", luxury: "Multi-night exclusive hire", recommended: "luxury" },
+    { feature: "Photography", budget: "Arriving guest", mid: "Island-based pro", luxury: "Photo, film and drone crew" },
+    { feature: "Budget", budget: "₹1,50,000 - ₹3,50,000", mid: "₹3,50,000 - ₹7,00,000", luxury: "₹7,00,000 - ₹15,00,000+" },
+    { feature: "Weather risk", budget: "High", mid: "Medium", luxury: "Lower with reserve date", bestValue: "luxury" },
+  ],
+
+  planningGuide: `
+Choose the island by its operator, not its photographs. Confirm who owns access, what is included in a private booking, how many staff stay on site and what happens when boats stop running — islands have last ferries, and the details decide whether the evening feels effortless or stranded.
+
+Handle permits and transfers in one plan. Some islands require entry permits or guide escorts, all of them need boat transfers with weather limits, and every vendor must be listed on the manifest before the day — florist, stylist, photographer and food all travel as cargo.
+
+Work with the tide, not around it. Check tide charts when booking, place the setup above the high-water line, and time the proposal for a falling or low tide so sand is firm underfoot and the photographer can work low without waves eating the frame.
+
+Agree privacy windows with the venue. A beach that is technically yours can still have staff crossing it, so block out a window where no service happens, brief the team on exactly when silence matters and confirm where they will stand.
+
+Build the weather contingency into the contract. Reserve a date, name a covered alternative — villa terrace, pavilion, indoor dining room — and make the go or no-go call early on transfer morning so nobody is arguing with wind at the jetty.
+
+Move everything early and together. Load the boat the night before, ride the first transfer with your partner under a simple pretext, and keep the ring on your person through every leg of the journey — luggage holds things, pockets hold the question.
+`,
+
+  proposalChecklist: [
+    "Island operator and inclusions verified",
+    "Entry permits and vendor manifest filed",
+    "Tide chart checked for the exact hour",
+    "Boat transfer schedule confirmed both ways",
+    "Weather reserve date in the contract",
+    "Privacy window agreed with venue staff",
+    "Ring kept on person through every leg",
+    "Covered villa alternative named",
+  ],
+
+  timeline: [
+    "6-12 weeks out: shortlist islands, book and contract",
+    "3 weeks out: vendors, permits and manifest",
+    "1 week out: tide chart, menu and cue sheet",
+    "Transfer morning: early boat with everything aboard",
+    "Arrival: privacy window opens, setup finalised",
+    "Golden hour: shoreline walk, question at the tide line",
+    "After the yes: private dinner as the light drops",
+  ],
+
+  budgetBreakdown: [
+    { label: "Island access and boat transfer", range: "₹40,000 - ₹2,00,000 ($480 - $2,400)", details: "Permits, transfer fuel and operator fees. Private versus shared boats and distance from mainland set the price." },
+    { label: "Photography and film crew", range: "₹25,000 - ₹1,20,000 ($300 - $1,440)", details: "Island shoots bill travel time both ways; drone operators may need separate location clearance." },
+    { label: "Styling, florals and dinner", range: "₹50,000 - ₹3,00,000 ($600 - $3,600)", details: "Every petal travels by boat, so logistics sit inside the quote. Menu complexity and staffing drive the rest." },
+    { label: "Villa or full island stay", range: "₹1,50,000 - ₹15,00,000+ ($1,800 - $18,000+)", details: "Nightly buyouts vary wildly by island, season and exclusivity — always request a written package." },
+  ],
+
+  budgetHighlights: {
+    average: "₹3,00,000 - ₹8,00,000 (approx. $3,600 - $9,600)",
+    saving: "A weekday, shoulder-season, one-night private transfer captures most of the privacy for far less than a full buyout.",
+    luxury: "Multi-night exclusive island hire with crew, stylist, film team and a dinner on a shoreline nobody else may walk.",
+  },
+
+  costGuide: `
+Private island proposals sit at the top of the budget table for one structural reason: everything is freighted. Access, staff, food, flowers and people all move by boat on a schedule, and quotes bundle those logistics invisibly — ask what is included line by line.
+
+Tiers vary enormously. A shared-resort island day with a private corner sits at the entry of luxury; private transfers, villa nights and styled dinners climb fast; full island buyouts with crews live in an entirely different category. All figures are approximate and quote-only.
+
+Two lines rarely deserve trimming: weather contingency, which protects the whole investment, and the photographer, because this is a once-only location.
+`,
+
+  photographyGuide: `
+The low sun over water is the entire lighting plan: keep it to your photographer's side or behind the couple for rim-lit silhouettes, and schedule the ring frames for the twenty minutes when the sky turns gold rather than white.
+
+Shoot both distances. Wide frames with the island curve and empty shoreline sell the exclusivity, while tight frames of wet sand, hands and the ring carry the intimacy — the aerial drone shot, if cleared, is the one that ends up framed on a wall.
+`,
+  photographyIdeas: [
+    "Silhouette at the tide line at golden hour",
+    "Ring against turquoise water backdrop",
+    "Barefoot walk along an empty shoreline",
+    "Floral setup with the island curving behind",
+    "Boat-transfer candid approaching the island",
+  ],
+
+  decorationGuide: `
+Design with the wind in mind. A low floral arch weighted at the base, candles in storm-proof lanterns, a rug set above the high-water line and a long table dressed simply will survive a sea breeze; paper, petals and tall fragile pieces will not.
+
+Let the palette borrow from the surroundings — sand, shell, white and one deep accent — so the setup looks like it belongs to the island rather than arriving from a hotel ballroom. Whatever you install must also be removed before you leave; islands have no bins to spare.
+`,
+  commonMistakes: [
+    "Booking the prettiest island without checking who runs the boats",
+    "Planning the setup below the high-water line",
+    "Scattering vendors across multiple transfers on the final boat",
+    "Ignoring tide charts and losing firm sand at the wrong hour",
+    "Leaving the weather reserve date out of the contract",
+  ],
+
+  comparisonIdeas: [
+    "Private island vs Beach sunset proposal",
+    "Private island vs Yacht proposal",
+    "Private island vs Destination proposal abroad",
+    "Private island vs Luxury hotel room proposal",
+  ],
+
+  destinationLinks: [
+    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
+    { label: "Destination proposals", href: "/proposal-ideas/destination-proposals" },
+    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
+    { label: "Yacht proposal", href: "/proposal-ideas/yacht-proposal" },
+    { label: "Beach sunset proposal", href: "/proposal-ideas/beach-sunset-proposal" },
+  ],
+
+  luxuryUpgrades: [
+    "Full island or villa exclusive hire",
+    "Private chef serving on the shoreline",
+    "Film crew with cleared drone aerials",
+    "Floral styling freighted with the vendors",
+    "Fireworks or lantern send-off at nightfall",
+  ],
+
+  proposalSpeech: {
+    short: "There is water on every side and nobody else for miles, which is exactly how I want to spend my life: surrounded by you and cut off from everything that is not us. Marry me.",
+    romantic: "We crossed an ocean of ordinary days to stand on this exact sand, and I would cross ten more without hesitating. You are the only destination I have ever been sure of. Will you marry me?",
+    luxury: "I wanted to give you something rare tonight — your own horizon, your own silence, your own shoreline. The only thing missing is the promise I have been saving for exactly this moment. Will you marry me?",
+    emotional: "In all this water and sky, the one thing I am certain of is you. Whatever weather life brings, you are my land, my anchor, my home. Please say you will build that home with me. Marry me.",
+  },
+
+  faqs: [
+    {
+      question: "How much does a private island proposal cost?",
+      answer: "Budgets start around the low lakhs for a private day transfer with villa stay and climb into serious luxury for full island buyouts with crews. Access, freighted vendors and staffing drive the price, so always request a written package. Weekday, shoulder-season, one-night versions capture most of the privacy for far less.",
+    },
+    {
+      question: "Do I need permits for a private island proposal?",
+      answer: "Sometimes. Some islands require entry permits, guide escorts or environmental clearances, and drone photography usually needs its own approval. Your operator should handle permits as part of the booking — if they cannot name the permits involved, treat that as a warning sign before you pay anything.",
+    },
+    {
+      question: "How does the boat transfer affect the plan?",
+      answer: "Every person and every prop travels by boat on a fixed schedule, so the transfer is the spine of the day. Load the night before, ride an early boat with your partner, confirm the last return sailing, and make sure the florist, photographer and food are all on the manifest for the same crossing you are on.",
+    },
+    {
+      question: "Why do tides matter for a beach proposal?",
+      answer: "Tides decide where dry sand exists and how firm your walking surface is. Build the setup above the high-water line so nothing floods, and time the question for a falling or low tide when the sand is firm and the photographer can work low without waves arriving. Check the tide chart when you book, not on the day.",
+    },
+    {
+      question: "What is a good alternative to a private island?",
+      answer: "A villa with a private beach, a mainland resort that sells exclusive beach dinners or a yacht day with an empty cove stop. All three deliver the privacy and water without freight logistics — choose based on how much your partner values exclusivity versus convenience, and keep the weather reserve date either way.",
+    },
+  ],
+},
+

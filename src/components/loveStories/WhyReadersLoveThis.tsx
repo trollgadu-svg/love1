@@ -14,9 +14,9 @@ export default function WhyReadersLoveThis({
     const reasonMap: Record<string, string[]> = {
       "Real Love": [
         "This story resonates because it captures the raw, unfiltered truth of real relationships—moments of vulnerability, growth, and genuine connection that feel deeply authentic.",
-        "Readers connect with the emotional honesty here. Unlike fictional narratives, real love stories show how ordinary people navigate extraordinary feelings, making every reader feel seen and understood.",
+        "Readers may connect with the emotional honesty here. The narrative explores how people can navigate extraordinary feelings, making readers feel seen and understood.",
         "The journey feels relatable. Whether it's the nervous first conversation, the moments of doubt, or the gradual realization of forever love, this story mirrors experiences many have lived or dream about.",
-        "Real love stories inspire hope. They remind us that genuine connections do happen, that patience pays off, and that the best relationships are built on small, meaningful moments rather than grand gestures alone.",
+        "Relationship stories can inspire hope. They explore genuine connection, patience, and the small, meaningful moments that can build a relationship.",
       ],
       Heartbreak: [
         "This story acknowledges the pain that love can bring, which many readers need to see validated. It's a powerful reminder that heartbreak is a legitimate human experience worthy of our emotional honesty.",
@@ -34,7 +34,7 @@ export default function WhyReadersLoveThis({
         "This story speaks to a universal longing: the desire to believe that there's someone out there made for you, someone who understands you deeply and completely.",
         "Readers love soulmate stories because they celebrate the feeling of coming home to another person. This narrative likely captures that moment of recognition—when two people realize they're meant to be together.",
         "The sense of destiny in this story is captivating. Whether it's synchronicity or pure luck, there's something magical about how two souls found each other exactly when they needed to.",
-        "Soulmate narratives validate the intensity of real love. They show that deep, soulmate-level connections are not just fantasy—they're experiences that real people have every day.",
+        "Soulmate narratives explore the intensity of deep connection as a theme, whether readers understand it through destiny, compatibility, or deliberate choice.",
       ],
       College: [
         "College love stories resonate with readers because they capture a unique life chapter filled with independence, self-discovery, and the excitement of meeting someone during transformative years.",

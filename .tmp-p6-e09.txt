@@ -1,0 +1,221 @@
+{
+  slug: "library-proposal",
+
+  category: "Creative Proposal",
+
+  title: "Library Proposal",
+
+  description:
+    "Plan a library proposal with staff permission, quiet-hour etiquette, favourite-book setups, reading-room choreography, note trails, noise control and bookstore alternatives.",
+
+  image:
+    "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1600&auto=format&fit=crop",
+
+  content:
+    "A library proposal wraps the question in shelves and silence, turning the quietest room you know into the most memorable one.",
+
+  longStory: `
+A library proposal feels elegant because the venue already knows how to hold emotion — centuries of stories sit on the shelves around you, and hushed light makes every word feel considered.
+
+Permission shapes everything. Public libraries and bookstores are usually happy to help with a personal proposal if asked ahead, but rules about setups, flowers and photographers vary widely; university and private reading rooms almost always need written approval and a staff escort.
+
+The favourite-book setup is the heart of the idea: your partner's most-loved novel pulled from the shelf with a note tucked inside, a row of short handwritten cards leading toward the reading room, or a specific book with the question on the first page.
+
+Timing against quiet hours keeps everyone on your side. Arrive near closing or during the calm midweek stretch, keep the note trail discreet, and remember that voices carry in a way they never do outdoors — the speech is whispered, not projected.
+
+When the yes comes, the return desk becomes part of the story: the books go back on time, the notes come home with you, and the library keeps nothing but the memory.
+`,
+  atmosphere:
+    "Elegant • Quiet • Personal • Emotional",
+
+  perfectFor:
+    "Couples who love books, knowledge and meaningful moments — readers, teachers and quiet romantics who would rather whisper a question between shelves than announce it to a room.",
+
+  setupIdeas: [
+    "Custom hidden proposal note",
+    "Romantic reading corner",
+    "Elegant floral setup",
+    "Warm ambient lighting",
+  ],
+
+  gallery: [
+    "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1600&auto=format&fit=crop",
+  ],
+
+  tips: [
+    "Choose quiet library section",
+    "Coordinate with staff",
+    "Keep proposal intimate",
+    "Prepare emotional letter",
+  ],
+
+  quickFacts: [
+    { label: "BEST FOR", value: "Readers & quiet romantics" },
+    { label: "PLANNING TIME", value: "2-3 Weeks" },
+    { label: "BUDGET RANGE", value: "₹1,500 - ₹40,000 ($20 - $480)" },
+    { label: "DIFFICULTY", value: "Permission-dependent" },
+    { label: "PRIVACY LEVEL", value: "High in quiet hours" },
+    { label: "PHOTO READY", value: "Warm library light" },
+  ],
+
+  prosCons: {
+    pros: [
+      "Built-in atmosphere: shelves, warm light and meaningful silence",
+      "The favourite-book setup personalises itself with almost no decor",
+      "Indoors and weatherproof with elegant fallback in any season",
+      "Scales from a public library to a private reading room",
+    ],
+    cons: [
+      "Silence is the house rule — the reaction must stay quiet",
+      "Permissions vary and private rooms often need written approval",
+      "Photographers may be restricted to certain hours or areas",
+      "Public hours can clash with the calmest time of day",
+    ],
+  },
+
+  comparisonRows: [
+    { feature: "Venue", budget: "Public library", mid: "Bookstore after hours", luxury: "Private reading room", bestValue: "budget" },
+    { feature: "Permission", budget: "Ask the librarian", mid: "Store event manager", luxury: "Written venue approval" },
+    { feature: "Photography", budget: "Phone, silent shutter", mid: "Pro briefed on rules", luxury: "Full quiet-hour coverage" },
+    { feature: "Budget", budget: "₹1,500 - ₹7,000", mid: "₹7,000 - ₹22,000", luxury: "₹22,000 - ₹70,000+" },
+    { feature: "Noise risk", budget: "Manage yourselves", mid: "Venue closed to public", luxury: "Fully private", bestValue: "luxury" },
+  ],
+
+  planningGuide: `
+Ask permission with the right person. Public libraries route requests through the branch manager, bookstores through an events contact, and university reading rooms through an administrator — two to three weeks ahead, with a clear description of the setup and any photographer.
+
+Choose your shelf or reading room around quiet hours. Weekday opens, late afternoons and near-closing windows carry the fewest readers, and private reading rooms remove the crowd question entirely.
+
+Build the favourite-book setup around one great book, not thirty. Your partner's most-loved novel with a question tucked inside the first page outperforms a wall of notes — and a short handwritten trail of three or four cards between shelves is plenty.
+
+Brief the photographer on the rules before the day. Silent shutter, no flash, fixed position or permission to move quietly, and a test visit so they know where the light falls and which aisles are off limits.
+
+Place the note trail so it never blocks another reader. Tuck cards inside books on your own shelf line, collect them as you go, and step into side aisles when someone passes — courtesy keeps staff supportive all the way through.
+
+Control the sound of the yes itself. Plan a whispered speech, agree a signal with any friends present, and remember that a library's silence amplifies everything — a quiet, close moment reads as more intimate here than anywhere else.
+`,
+
+  proposalChecklist: [
+    "Permission from the right venue contact",
+    "Quiet-hour window chosen and confirmed",
+    "Favourite book and question card prepared",
+    "Short note trail of three or four cards",
+    "Photographer briefed: silent shutter, no flash",
+    "Speech written for whisper delivery",
+    "Friends briefed on noise discipline",
+    "Books and notes planned for return or removal",
+  ],
+
+  timeline: [
+    "2-3 weeks out: permission and quiet-hour window",
+    "1 week out: write notes, prepare the book",
+    "Day before: photographer scouting visit",
+    "Arrival: enter at the calm window, take positions",
+    "The trail: notes revealed along the shelves",
+    "Reading room: open the book, whisper the question",
+    "After the yes: notes home, books returned on time",
+  ],
+
+  budgetBreakdown: [
+    { label: "Book and handwritten notes", range: "₹500 - ₹3,000 ($6 - $35)", details: "One meaningful edition plus good stationery. Calligraphy and custom bookbinding push this upward." },
+    { label: "Small florals for the reading room", range: "₹1,500 - ₹7,000 ($18 - $85)", details: "A compact bouquet that travels with you. Many venues allow held flowers but not arrangements left on tables." },
+    { label: "Photographer under venue rules", range: "₹5,000 - ₹20,000 ($60 - $240)", details: "Restricted hours and no-flash conditions can add scouting time to the quote." },
+    { label: "Bookstore or dinner venue", range: "₹3,000 - ₹30,000 ($35 - $360)", details: "After-hours bookstore events, private reading-room hire and the celebratory dinner vary enormously by city." },
+  ],
+
+  budgetHighlights: {
+    average: "₹6,000 - ₹22,000 (approx. $70 - $265)",
+    saving: "A public library costs nothing but the book — spend the budget on the photographer and the dinner after.",
+    luxury: "After-hours bookstore access with private reading room and wine service makes the quiet version feel couture.",
+  },
+
+  costGuide: `
+The structural advantage of this idea is that the venue itself is free or nearly free in its public form. A purchased book, good paper and a short note trail carry the setup, so most of the budget flows toward the two things that cannot be recreated: coverage of the whisper-quiet reaction and somewhere lovely to celebrate afterward.
+
+Permissions can change the math. Private reading rooms, after-hours bookstore events and university libraries quote per event, often with staffing included. As always, treat the figures here as approximate and request written quotes before committing.
+
+The hidden cost is restraint: photographers working under silence rules need more time for the same coverage, so a slightly longer booking is usually worth it.
+`,
+
+  photographyGuide: `
+Work with available window light and a silent shutter — the library's own reading lamps give warm pools of light that flatter faces, while flash would both break the rules and flatten the shelves behind you.
+
+Position the photographer at the end of an aisle or inside the reading room doorway so the shelves frame the couple in depth, and save the straight-on portrait between two stacks for the moment after the question when the silence finally breaks.
+`,
+  photographyIdeas: [
+    "Ring resting on the open favourite book",
+    "Note card revealed from between pages",
+    "Whispered question framed by two shelves",
+    "Quiet embrace in the reading room",
+    "Hands exchanging the book by the window",
+  ],
+
+  decorationGuide: `
+Decoration here is almost entirely typographic. Good paper, a beautiful book and one modest bouquet on the reading table carry the setup — venues rarely permit candles, loose petals or anything taped to their furniture, and heavy styling instantly reads as out of place.
+
+If you want warmth, add it through light and fabric you control: a soft shawl over the reading chair and a small lamp or two where the venue allows it. Everything you bring should leave with you, including every note from the trail.
+`,
+  commonMistakes: [
+    "Skipping permission and getting intercepted by staff mid-reaction",
+    "Timing the proposal into a school group or exam-week rush",
+    "Planning a loud cheer when the house rule is silence",
+    "Leaving note cards inside books that must be returned",
+    "Bringing flash equipment into a no-flash building",
+  ],
+
+  comparisonIdeas: [
+    "Library vs Bookstore proposal",
+    "Library vs Museum proposal",
+    "Library vs Photo gallery proposal",
+    "Library vs Candlelight dinner proposal",
+  ],
+
+  destinationLinks: [
+    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
+    { label: "Low budget proposal ideas", href: "/proposal-ideas/low-budget-proposal-ideas" },
+    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
+    { label: "Bookstore proposal", href: "/proposal-ideas/bookstore-proposal" },
+    { label: "Date ideas", href: "/date-ideas" },
+  ],
+
+  luxuryUpgrades: [
+    "After-hours private library access",
+    "First-edition copy of their favourite book",
+    "Calligraphed note trail on cotton paper",
+    "Cellist playing softly in the reading room",
+    "Bookshop dinner reserved for after",
+  ],
+
+  proposalSpeech: {
+    short: "Every love story we have ever read ends with two people choosing each other, and now I get to write ours out loud. Will you marry me?",
+    romantic: "I found the right words in a hundred books and still needed this quiet room to say the simplest ones: you are my favourite story, my favourite chapter, my favourite ending. Marry me.",
+    luxury: "Tonight this room full of thousands of stories belongs to just two of us, and I want to add the only chapter it is missing. Between these shelves, with the whole world whispering around us, I want to ask you to write forever with me. Will you marry me?",
+    emotional: "In all these shelves there is no line truer than this: I cannot imagine a single page of the rest of my life without you in it. Please say you will turn every page with me. Marry me.",
+  },
+
+  faqs: [
+    {
+      question: "How can I propose without disturbing other readers?",
+      answer: "Ask permission first, then choose the calmest window — weekday opens, late afternoons or near closing — and keep voices at whisper level throughout. Brief any friends present, use a silent shutter for photos, and step into side aisles when someone passes. A library proposal works precisely because everyone respects the quiet; breaking it breaks the mood.",
+    },
+    {
+      question: "Which library allows proposals?",
+      answer: "Public libraries usually allow personal proposals if the branch manager approves the setup in advance, bookstores handle requests through event managers, and university or private reading rooms almost always need written approval and an escort. Ask two to three weeks ahead with a clear description of the setup and any photographer.",
+    },
+    {
+      question: "What book setup works best?",
+      answer: "Their single favourite novel with the question on a card inside the first page beats an entire wall of notes. A short trail of three or four handwritten cards leading to the reading room adds narrative without clutter. Bring your own book if the venue's copies must stay on the shelves.",
+    },
+    {
+      question: "Can a photographer work inside a library?",
+      answer: "Often yes, with conditions: silent shutter, no flash, sometimes fixed positions or certain hours. Have them visit beforehand to scout the light and aisles, and put any agreed restrictions in writing with the venue so nobody is negotiating on the day.",
+    },
+    {
+      question: "What is a good alternative if the library says no?",
+      answer: "A bookstore after hours, a cafe lined with bookshelves or a home library styled for the evening. The emotional core — a favourite book, handwritten notes, a whispered question — travels anywhere. Keep the permission, quiet-timing and photography rules the same and the plan transfers without friction.",
+    },
+  ],
+},
+

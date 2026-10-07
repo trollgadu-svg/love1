@@ -138,12 +138,6 @@ const featuredDestinations = [
   { name: "Switzerland", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", href: "/travel/honeymoon-destinations/switzerland-honeymoon-guide", label: "Alpine Dream" },
 ];
 
-const userStories = [
-  { quote: "We spent 7 days in Maldives and every sunset felt like a private scene from our love story.", authors: "Priya & Rahul", rating: 5 },
-  { quote: "October in Paris was unforgettable — the lights, the food, the quiet streets made it feel made for us.", authors: "Aisha & Sameer", rating: 5 },
-  { quote: "Our Goa honeymoon was playful, luxurious and easy, with the sort of beach days we still dream about.", authors: "Nina & Arjun", rating: 5 },
-];
-
 const filterTags = ["All", "Beach", "Luxury", "Budget", "Adventure", "India", "International", "Europe", "Asia"];
 
 const destinationTagMap: Record<string, string[]> = {
@@ -273,7 +267,7 @@ export default function BestHoneymoonDestinationsPage() {
       { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
       { "@type": "ListItem", position: 3, name: "Best Honeymoon Destinations", item: "https://www.myloveverse.com/travel/best-honeymoon-destinations" },
     ]},
-    { "@context": "https://schema.org", "@type": "Article", headline: "Best Honeymoon Destinations In The World 2026", description: "Discover the world's most romantic honeymoon destinations.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" }, datePublished: "2026-06-04", dateModified: "2026-06-24" },
+    { "@context": "https://schema.org", "@type": "Article", headline: "Best Honeymoon Destinations In The World 2026", description: "Discover the world's most romantic honeymoon destinations.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" } },
     { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Honeymoon Destinations", description: "A comprehensive travel guide to the world's most romantic honeymoon destinations.", url: "https://www.myloveverse.com/travel/best-honeymoon-destinations" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqEntries.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
     { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://www.myloveverse.com${d.href}`, name: d.name })) },
@@ -333,10 +327,7 @@ export default function BestHoneymoonDestinationsPage() {
             {/* Stats */}
             <div className="mt-10 md:mt-16 flex flex-wrap justify-center gap-x-8 gap-y-4 md:gap-x-16">
               {[
-                { value: "50+", label: "Destinations Reviewed" },
                 { value: "12", label: "Top Picks" },
-                { value: "100+", label: "Travel Guides" },
-                { value: "Updated", label: "June 2026" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
                   <p className="text-2xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">{stat.value}</p>
@@ -491,30 +482,6 @@ export default function BestHoneymoonDestinationsPage() {
           </div>
         </section>
 
-        {/* ─────── EEAT: WHY TRUST LOVERVERSE ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-6 md:mb-10">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Why Trust LoveVerse</p>
-            <h2 className="text-2xl md:text-4xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Editorially Reviewed Honeymoon Research</span>
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
-            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
-              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">50+</p>
-              <p className="mt-2 text-xs md:text-sm text-white/50">Destinations Independently Reviewed</p>
-            </div>
-            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
-              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">100+</p>
-              <p className="mt-2 text-xs md:text-sm text-white/50">Travel Guides Published</p>
-            </div>
-            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
-              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">Updated</p>
-              <p className="mt-2 text-xs md:text-sm text-white/50">Monthly — Fresh Research & Insights</p>
-            </div>
-          </div>
-        </section>
-
         {/* ─────── EEAT CONTENT ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="max-w-6xl">
@@ -524,8 +491,7 @@ export default function BestHoneymoonDestinationsPage() {
             </h2>
             <div className="text-xs md:text-base text-white/60 leading-relaxed space-y-4 md:space-y-5">
               <p>Finding the best honeymoon destinations in the world is the first step toward creating memories that will last a lifetime. Whether you dream of overwater villas in the Maldives, sunset cliffside dinners in Santorini, or a romantic Parisian escape along the Seine — the perfect honeymoon is out there, waiting for you.</p>
-              <p>At LoveVerse, we have spent hundreds of hours researching and reviewing luxury honeymoon destinations, boutique resorts, and hidden romantic getaways across every continent. From the turquoise lagoons of Bora Bora to the snow-capped Alps of Switzerland, our editorial team has curated this definitive guide.</p>
-              <p>This guide goes beyond a simple list. You will find detailed destination breakdowns, month-by-month recommendations, budget guides for every price point, and honest pros and cons. Whether you are planning a $2,000 getaway or a $10,000+ luxury escape, we have tailored recommendations for every type of couple.</p>
+              <p>Use the destination breakdowns, month-by-month notes, budget ranges and trade-offs to shortlist a trip that fits your plans. Prices are indicative planning ranges rather than live quotes; confirm current fares, accommodation rates and transfer costs with providers before booking.</p>
               <p>Explore our <Link href="/travel/romantic-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">romantic destinations</Link> guide, browse <Link href="/travel/proposal-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">proposal destinations</Link>, read real <Link href="/love-stories" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">love stories</Link>, and capture your feelings with our <Link href="/love-letter-generator" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">Love Letter Generator</Link>.</p>
             </div>
           </div>
@@ -619,27 +585,6 @@ export default function BestHoneymoonDestinationsPage() {
                 <p className="mt-1 text-xs md:text-sm text-white/50">{page.summary}</p>
                 <span className="mt-2 inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-[0.2em] text-amber-400">Read Comparison <ArrowRight className="w-3 h-3" /></span>
               </Link>
-            ))}
-          </div>
-        </section>
-
-        {/* ─────── USER STORIES ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Real Couple Stories</p>
-            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Honeymoon Stories From Real Couples</span>
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-5">
-            {userStories.map((story) => (
-              <div key={story.authors} className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-5 md:p-6">
-                <p className="text-xs md:text-sm text-white/60 italic leading-relaxed">"{story.quote}"</p>
-                <div className="mt-4 flex items-center justify-between text-[10px] md:text-xs text-white/40">
-                  <span>— {story.authors}</span>
-                  <span className="text-amber-400">{'★'.repeat(story.rating)}</span>
-                </div>
-              </div>
             ))}
           </div>
         </section>

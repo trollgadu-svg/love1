@@ -19,6 +19,18 @@ function formatSlugForDisplay(category: string) {
   return category;
 }
 
+function getGridExcerpt(idea: typeof dateIdeas[number]) {
+  if (idea.slug === "sunset-sailboat-anniversary") {
+    return "An anniversary sailboat date gives the couple unhurried time on the water, with the changing sunset as a shared focus for conversation and reflection.";
+  }
+
+  if (idea.slug === "mountain-picnic-hike-anniversary") {
+    return "For an anniversary built around a shared challenge, the hike leads toward a viewpoint before the couple pauses for a picnic and time to reflect.";
+  }
+
+  return idea.excerpt;
+}
+
 function ArrowRightIcon({ className }: { className?: string }) {
   return (
     <svg className={className || "w-2.5 h-2.5 md:w-3.5 md:h-3.5"} fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -156,7 +168,7 @@ export default function DateIdeasGrid() {
                 {/* Bottom Content */}
                 <div className="absolute bottom-0 left-0 right-0 p-4 md:p-8 lg:p-10 z-10">
                   <h3 className="text-lg sm:text-xl md:text-2xl lg:text-4xl font-extrabold tracking-tight leading-[1.1]">{featured.title}</h3>
-                  <p className="mt-1 md:mt-3 max-w-3xl text-[10px] sm:text-xs md:text-sm lg:text-base leading-relaxed text-white/50 line-clamp-1 sm:line-clamp-2">{featured.excerpt}</p>
+                  <p className="mt-1 md:mt-3 max-w-3xl text-[10px] sm:text-xs md:text-sm lg:text-base leading-relaxed text-white/50 line-clamp-1 sm:line-clamp-2">{getGridExcerpt(featured)}</p>
                   <div className="mt-2 md:mt-4 flex flex-wrap items-center gap-2 md:gap-4 text-[8px] md:text-xs uppercase tracking-[0.15em] text-white/40">
                     {featured.duration && (
                       <span className="flex items-center gap-1 md:gap-1.5">
@@ -300,7 +312,7 @@ function DateIdeaCardWide({ idea }: { idea: typeof dateIdeas[0] }) {
       </div>
       <div className="absolute bottom-0 left-0 right-0 p-3 md:p-5 z-10">
         <h4 className="text-xs md:text-lg font-bold leading-tight">{idea.title}</h4>
-        <p className="mt-1 md:mt-1.5 text-[9px] md:text-xs leading-relaxed text-white/40 line-clamp-1">{idea.excerpt}</p>
+        <p className="mt-1 md:mt-1.5 text-[9px] md:text-xs leading-relaxed text-white/40 line-clamp-1">{getGridExcerpt(idea)}</p>
         <div className="mt-1.5 md:mt-2 flex flex-wrap items-center gap-2 md:gap-3 text-[7px] md:text-[9px] uppercase tracking-[0.15em] text-white/30">
           {idea.duration && (
             <span className="flex items-center gap-1">

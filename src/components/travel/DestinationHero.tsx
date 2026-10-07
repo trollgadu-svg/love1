@@ -205,24 +205,6 @@ export default function DestinationHero({
                 text-sm
               "
               >
-                <Heart size={18} />
-
-                Romance Score {destination.romanceScore}/10
-
-              </div>
-
-              <div
-                className="
-                flex items-center gap-2
-                px-4 py-3
-                rounded-full
-                bg-white/10
-                backdrop-blur-xl
-                border border-white/10
-                text-white
-                text-sm
-              "
-              >
                 <CalendarDays size={18} />
 
                 {destination.bestTime}

@@ -12,9 +12,7 @@ export const longDistanceStories = [
     excerpt:
       "Distance tested our love in every possible way.",
 
-    readingTime: "13 min read",
-
-    views: "111K",
+    readingTime: "13 min read",
 
     featured: true,
 
@@ -29,8 +27,7 @@ export const longDistanceStories = [
 
     datePublished: "2025-06-01",
     dateModified: "2026-01-15",
-    tags: ["long distance", "LDR", "love across miles", "patience", "trust", "separation", "reunion"],
-    editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+    tags: ["long distance", "LDR", "love across miles", "patience", "trust", "separation", "reunion"],
     themes: ["Long Distance", "Patience", "Trust", "Sacrifice", "Reunion"],
     emotionalIntensity: 4,
     mood: "Hopeful & Emotional",
@@ -272,9 +269,7 @@ image:
 excerpt:
 "Thousands of kilometers separated us, but every night we still watched the same sky together.",
 
-readingTime: "18 min read",
-
-views: "138K",
+readingTime: "18 min read",
 
 featured: true,
 
@@ -289,8 +284,7 @@ imageAlt:
 
 datePublished: "2025-07-15",
 dateModified: "2026-02-20",
-tags: ["long distance", "LDR", "city lights", "video calls", "lonely nights", "patience", "career sacrifice"],
-editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+tags: ["long distance", "LDR", "city lights", "video calls", "lonely nights", "patience", "career sacrifice"],
 themes: ["Long Distance", "Career Sacrifice", "Video Calls", "Patience", "Reunion"],
 emotionalIntensity: 5,
 mood: "Bittersweet & Emotional",
@@ -661,9 +655,7 @@ image:
 excerpt:
 "For two years, every date on our calendar meant one thing — getting closer to seeing each other again.",
 
-readingTime: "19 min read",
-
-views: "146K",
+readingTime: "19 min read",
 
 featured: true,
 
@@ -678,8 +670,7 @@ imageAlt:
 
 datePublished: "2025-08-20",
 dateModified: "2026-03-05",
-tags: ["long distance", "LDR", "countdown", "calendar", "waiting", "reunion", "patience"],
-editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+tags: ["long distance", "LDR", "countdown", "calendar", "waiting", "reunion", "patience"],
 themes: ["Long Distance", "Waiting", "Patience", "Hope", "Reunion"],
 emotionalIntensity: 4,
 mood: "Hopeful & Emotional",
@@ -1120,9 +1111,7 @@ image:
 excerpt:
 "Every Saturday morning, thousands of kilometers apart, we still made coffee and sat together through a screen.",
 
-readingTime: "20 min read",
-
-views: "152K",
+readingTime: "20 min read",
 
 featured: true,
 
@@ -1137,8 +1126,7 @@ imageAlt:
 
 datePublished: "2025-09-10",
 dateModified: "2026-04-01",
-tags: ["long distance", "LDR", "coffee dates", "virtual dates", "Saturday tradition", "sacrifice", "commitment"],
-editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+tags: ["long distance", "LDR", "coffee dates", "virtual dates", "Saturday tradition", "sacrifice", "commitment"],
 themes: ["Long Distance", "Virtual Dates", "Commitment", "Sacrifice", "Routine"],
 emotionalIntensity: 5,
 mood: "Warm & Emotional",
@@ -1558,9 +1546,7 @@ image:
 excerpt:
 "A world map hanging on our walls became the symbol of every kilometer that separated us and every dream that kept us together.",
 
-readingTime: "21 min read",
-
-views: "163K",
+readingTime: "21 min read",
 
 featured: true,
 
@@ -1575,8 +1561,7 @@ imageAlt:
 
 datePublished: "2025-10-15",
 dateModified: "2026-05-01",
-tags: ["long distance", "LDR", "world map", "pins", "travel dreams", "milestones", "commitment"],
-editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+tags: ["long distance", "LDR", "world map", "pins", "travel dreams", "milestones", "commitment"],
 themes: ["Long Distance", "Travel Dreams", "Milestones", "Commitment", "Hope"],
 emotionalIntensity: 5,
 mood: "Hopeful & Reflective",
@@ -1991,9 +1976,7 @@ image:
 excerpt:
 "When distance separated us, we started writing our days in a shared journal and somehow stayed part of each other's lives.",
 
-readingTime: "21 min read",
-
-views: "169K",
+readingTime: "21 min read",
 
 featured: true,
 
@@ -2008,8 +1991,7 @@ imageAlt:
 
 datePublished: "2025-11-20",
 dateModified: "2026-06-15",
-tags: ["long distance", "LDR", "shared journal", "love letters", "writing", "emotional connection", "oceans apart"],
-editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
+tags: ["long distance", "LDR", "shared journal", "love letters", "writing", "emotional connection", "oceans apart"],
 themes: ["Long Distance", "Writing", "Emotional Connection", "Shared Journal", "Homecoming"],
 emotionalIntensity: 5,
 mood: "Heartwarming & Reflective",

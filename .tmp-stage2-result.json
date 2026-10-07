@@ -1,0 +1,5699 @@
+{
+ "generatedAt": "2026-10-05T09:53:04.324Z",
+ "travel": {
+  "summary": {
+   "cluster": "travel-destinations",
+   "pages": 42,
+   "words": {
+    "min": 478,
+    "max": 3143,
+    "avg": 1095
+   },
+   "headingsAvg": 0,
+   "sectionsAvg": 6.8,
+   "faqAvg": 8.5,
+   "intLinksAvg": 0,
+   "extLinksAvg": 0,
+   "ldjsonAvg": 0,
+   "authorMarked": 1,
+   "similarity": {
+    "avg": 0.005,
+    "max": {
+     "a": "proposal:munnar-proposal-guide",
+     "b": "proposal:coorg-proposal-guide",
+     "v": 0.096
+    },
+    "pairsOver25": [],
+    "pairCount": 861
+   },
+   "avgSimTop": [
+    {
+     "id": "proposal:manali-proposal-guide",
+     "avgSim": 0.012
+    },
+    {
+     "id": "proposal:coorg-proposal-guide",
+     "avgSim": 0.012
+    },
+    {
+     "id": "proposal:munnar-proposal-guide",
+     "avgSim": 0.011
+    },
+    {
+     "id": "proposal:alleppey-proposal-guide",
+     "avgSim": 0.011
+    },
+    {
+     "id": "proposal:ooty-proposal-guide",
+     "avgSim": 0.01
+    },
+    {
+     "id": "proposal:kashmir-proposal-guide",
+     "avgSim": 0.009
+    },
+    {
+     "id": "proposal:udaipur-proposal-guide",
+     "avgSim": 0.009
+    },
+    {
+     "id": "proposal:goa-proposal-guide",
+     "avgSim": 0.009
+    },
+    {
+     "id": "proposal:santorini-proposal-guide",
+     "avgSim": 0.008
+    },
+    {
+     "id": "honeymoon:santorini-honeymoon-guide",
+     "avgSim": 0.007
+    }
+   ],
+   "avgSimBottom": [
+    {
+     "id": "honeymoon:udaipur-honeymoon-guide",
+     "avgSim": 0.002
+    },
+    {
+     "id": "romantic:kyoto-romance-guide",
+     "avgSim": 0.001
+    },
+    {
+     "id": "romantic:prague-romance-guide",
+     "avgSim": 0.001
+    },
+    {
+     "id": "romantic:mauritius-romance-guide",
+     "avgSim": 0.001
+    },
+    {
+     "id": "romantic:top-romantic-lake-como-getaway-for-couples",
+     "avgSim": 0.001
+    }
+   ],
+   "topDupStrings": [
+    {
+     "len": 90,
+     "pages": [
+      "proposal:kashmir-proposal-guide",
+      "proposal:goa-proposal-guide"
+     ],
+     "s": "Most couples spend between $1,500 and $8,000, while luxury experiences can exceed $20,000."
+    },
+    {
+     "len": 90,
+     "pages": [
+      "proposal:munnar-proposal-guide",
+      "proposal:coorg-proposal-guide"
+     ],
+     "s": "Most couples spend between $1,500 and $6,000, while luxury experiences can exceed $18,000."
+    },
+    {
+     "len": 66,
+     "pages": [
+      "proposal:paris-proposal-guide",
+      "proposal:udaipur-proposal-guide"
+     ],
+     "s": "Plan your proposal around sunset for the most romantic atmosphere."
+    },
+    {
+     "len": 62,
+     "pages": [
+      "honeymoon:munnar-honeymoon-guide",
+      "romantic:udaipur-romance-guide"
+     ],
+     "s": "Visit between October and March for the most pleasant weather."
+    }
+   ],
+   "repeatedHeadings": []
+  },
+  "chrome": [
+   {
+    "f": "src/components/travel/DestinationQuote.tsx",
+    "words": 0
+   },
+   {
+    "f": "src/components/travel/DestinationCTA.tsx",
+    "words": 0
+   },
+   {
+    "f": "src/components/travel/RelatedDestinations.tsx",
+    "words": 0
+   },
+   {
+    "f": "src/components/travel/DestinationHero.tsx",
+    "words": 0
+   },
+   {
+    "f": "src/components/travel/DestinationOverview.tsx",
+    "words": 0
+   }
+  ],
+  "pages": [
+   {
+    "id": "honeymoon:maldives-honeymoon-guide",
+    "words": 664,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:bali-honeymoon-guide",
+    "words": 801,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:switzerland-honeymoon-guide",
+    "words": 856,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:santorini-honeymoon-guide",
+    "words": 856,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:kashmir-honeymoon-guide",
+    "words": 934,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:kerala-honeymoon-guide",
+    "words": 905,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:dubai-honeymoon-guide",
+    "words": 968,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:thailand-honeymoon-guide",
+    "words": 946,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:paris-honeymoon-guide",
+    "words": 1140,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:udaipur-honeymoon-guide",
+    "words": 478,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 0,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 0,
+     "faqs": 0,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:goa-honeymoon-guide",
+    "words": 1081,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:munnar-honeymoon-guide",
+    "words": 1065,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "honeymoon:manali-honeymoon-guide",
+    "words": 1063,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:paris-proposal-guide",
+    "words": 2419,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 17,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:santorini-proposal-guide",
+    "words": 1061,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:maldives-proposal-guide",
+    "words": 3143,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 12,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:bali-proposal-guide",
+    "words": 1102,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:dubai-proposal-guide",
+    "words": 1075,
+    "headings": 0,
+    "sections": 6,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:kashmir-proposal-guide",
+    "words": 946,
+    "headings": 0,
+    "sections": 6,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:udaipur-proposal-guide",
+    "words": 942,
+    "headings": 0,
+    "sections": 6,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:goa-proposal-guide",
+    "words": 1191,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:ooty-proposal-guide",
+    "words": 979,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:munnar-proposal-guide",
+    "words": 1070,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:manali-proposal-guide",
+    "words": 1024,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:alleppey-proposal-guide",
+    "words": 1037,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "proposal:coorg-proposal-guide",
+    "words": 1047,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 10,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:paris-for-couples",
+    "words": 1001,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:santorini-romance-guide",
+    "words": 974,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:venice-for-couples",
+    "words": 1001,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:kyoto-romance-guide",
+    "words": 723,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 4,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:prague-romance-guide",
+    "words": 636,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 4,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:mauritius-romance-guide",
+    "words": 599,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 4,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:udaipur-romance-guide",
+    "words": 1025,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:ooty-romance-guide",
+    "words": 998,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:andaman-islands-for-couples",
+    "words": 1273,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:bora-bora-for-couples",
+    "words": 999,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:bali-for-couples",
+    "words": 1361,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:maldives-honeymoon-guide",
+    "words": 1326,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 0,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:top-romantic-lake-como-getaway-for-couples",
+    "words": 1410,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 7,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 1,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:amalfi-coast-for-couples",
+    "words": 1760,
+    "headings": 0,
+    "sections": 7,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 1,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:kashmir-for-couples",
+    "words": 548,
+    "headings": 0,
+    "sections": 6,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 1,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 0,
+     "budgetGuide": 1,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   },
+   {
+    "id": "romantic:munnar-romance-guide",
+    "words": 1568,
+    "headings": 0,
+    "sections": 6,
+    "faqs": 8,
+    "intLinks": 0,
+    "extLinks": 0,
+    "ldjson": 0,
+    "fields": {
+     "highlights": 1,
+     "experiences": 1,
+     "hotels": 1,
+     "tips": 0,
+     "faqs": 1,
+     "richContent": 1,
+     "storyIntro": 1,
+     "gallery": 1,
+     "budgetGuide": 1,
+     "proposalIdeas": 0,
+     "quote": 1,
+     "bestTime": 1,
+     "budget": 1
+    }
+   }
+  ]
+ },
+ "loveStories": {
+  "summary": {
+   "cluster": "love-stories",
+   "pages": 49,
+   "words": {
+    "min": 585,
+    "max": 1332,
+    "avg": 1041
+   },
+   "headingsAvg": 0,
+   "sectionsAvg": 1,
+   "faqAvg": 0.6,
+   "intLinksAvg": 0,
+   "extLinksAvg": 0,
+   "ldjsonAvg": 0,
+   "authorMarked": 1,
+   "similarity": {
+    "avg": 0.007,
+    "max": {
+     "a": "the-letter-hidden-in-every-place",
+     "b": "the-art-gallery-with-one-final-picture",
+     "v": 0.027
+    },
+    "pairsOver25": [],
+    "pairCount": 1176
+   },
+   "avgSimTop": [
+    {
+     "id": "the-last-message-she-never-replied-to",
+     "avgSim": 0.01
+    },
+    {
+     "id": "eight-thousand-kilometers-between-us",
+     "avgSim": 0.01
+    },
+    {
+     "id": "the-ring-hidden-inside-the-book",
+     "avgSim": 0.01
+    },
+    {
+     "id": "the-college-days-that-changed-us",
+     "avgSim": 0.009
+    },
+    {
+     "id": "i-still-look-for-her-in-crowds",
+     "avgSim": 0.009
+    },
+    {
+     "id": "the-last-message-i-never-sent",
+     "avgSim": 0.009
+    },
+    {
+     "id": "the-bench-by-the-lake",
+     "avgSim": 0.009
+    },
+    {
+     "id": "the-phone-number-i-still-remember",
+     "avgSim": 0.009
+    },
+    {
+     "id": "the-wedding-invitation-with-her-name",
+     "avgSim": 0.009
+    },
+    {
+     "id": "the-city-lights-we-watched-through-screens",
+     "avgSim": 0.009
+    }
+   ],
+   "avgSimBottom": [
+    {
+     "id": "some-goodbyes-never-end",
+     "avgSim": 0.001
+    },
+    {
+     "id": "the-airport-goodbye-that-lasted-forever",
+     "avgSim": 0.001
+    },
+    {
+     "id": "the-song-we-kept-finding",
+     "avgSim": 0.001
+    },
+    {
+     "id": "the-house-we-planned-but-never-built",
+     "avgSim": 0
+    },
+    {
+     "id": "the-song-i-still-skip",
+     "avgSim": 0
+    }
+   ],
+   "topDupStrings": [
+    {
+     "len": 205,
+     "pages": [
+      "i-still-look-for-her-in-crowds",
+      "the-last-message-i-never-sent",
+      "the-bench-by-the-lake",
+      "the-phone-number-i-still-remember",
+      "the-letter-i-found-ten-years-later",
+      "the-last-message-she-never-replied-to",
+      "the-wedding-invitation-with-her-name",
+      "the-photograph-i-could-never-delete",
+      "eight-thousand-kilometers-between-us",
+      "the-city-lights-we-watched-through-screens",
+      "the-calendar-full-of-countdowns",
+      "the-two-coffees-we-drank-alone",
+      "the-map-covered-in-pins",
+      "the-shared-journal-across-oceans"
+     ],
+     "s": "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted f"
+    },
+    {
+     "len": 187,
+     "pages": [
+      "the-train-station-that-changed-my-life",
+      "the-library-note-that-found-me",
+      "the-photograph-that-waited-twenty-years",
+      "the-wrong-number-that-became-my-forever",
+      "the-seat-27a-love-story",
+      "the-coffee-shop-promise",
+      "the-lost-wallet-that-found-love"
+     ],
+     "s": "This story is an original LoveVerse narrative inspired by real relationship experiences. Characters and events may be adapted for storytelli"
+    },
+    {
+     "len": 209,
+     "pages": [
+      "the-ring-hidden-inside-the-book",
+      "the-stars-spelled-will-you-marry-me",
+      "the-letter-hidden-in-every-place",
+      "the-cinema-screen-that-changed-our-lives",
+      "the-art-gallery-with-one-final-picture",
+      "the-lighthouse-at-the-edge-of-the-sea"
+     ],
+     "s": "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be "
+    },
+    {
+     "len": 191,
+     "pages": [
+      "the-night-we-danced-under-city-lights",
+      "the-sunflower-garden-promise",
+      "the-bookstore-date-we-never-planned",
+      "the-stargazing-night-that-changed-everything",
+      "the-lighthouse-sunset-love-story",
+      "the-lake-house-weekend-that-became-forever"
+     ],
+     "s": "This story is an original LoveVerse narrative inspired by romantic relationship experiences. Characters and events may be adapted for storyt"
+    },
+    {
+     "len": 190,
+     "pages": [
+      "the-college-days-that-changed-us",
+      "the-girl-from-the-last-bench",
+      "the-notes-she-never-knew-i-kept",
+      "the-train-to-college-and-her",
+      "the-project-partner-i-never-forgot",
+      "the-canteen-table-by-the-window"
+     ],
+     "s": "This story is an original LoveVerse narrative inspired by college relationship experiences. Characters and events may be adapted for storyte"
+    },
+    {
+     "len": 189,
+     "pages": [
+      "the-girl-who-felt-like-home",
+      "the-letter-she-wrote-before-we-met",
+      "the-bench-by-the-river-where-we-found-each-other",
+      "the-map-of-places-we-never-planned",
+      "the-voice-note-i-never-deleted"
+     ],
+     "s": "This story is an original LoveVerse narrative inspired by soulmate connection experiences. Characters and events may be adapted for storytel"
+    },
+    {
+     "len": 64,
+     "pages": [
+      "the-letter-she-wrote-before-we-met",
+      "the-song-we-kept-finding"
+     ],
+     "s": "Emotional Soulmate Story About Destiny And True Love | LoveVerse"
+    }
+   ],
+   "repeatedHeadings": []
+  },
+  "chrome": [
+   {
+    "f": "src/app/love-stories/[slug]/page.tsx",
+    "words": 30
+   }
+  ],
+  "pages": [
+   {
+    "id": "the-college-days-that-changed-us",
+    "words": 585,
+    "headings": 0,
+    "sections": 0,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-girl-from-the-last-bench",
+    "words": 1036,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-notes-she-never-knew-i-kept",
+    "words": 1309,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-train-to-college-and-her",
+    "words": 1300,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-project-partner-i-never-forgot",
+    "words": 1269,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-canteen-table-by-the-window",
+    "words": 1275,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "i-still-look-for-her-in-crowds",
+    "words": 744,
+    "headings": 0,
+    "sections": 0,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "some-goodbyes-never-end",
+    "words": 847,
+    "headings": 0,
+    "sections": 2,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 0,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-last-message-i-never-sent",
+    "words": 978,
+    "headings": 0,
+    "sections": 3,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-bench-by-the-lake",
+    "words": 1074,
+    "headings": 0,
+    "sections": 3,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-phone-number-i-still-remember",
+    "words": 1057,
+    "headings": 0,
+    "sections": 3,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-letter-i-found-ten-years-later",
+    "words": 1124,
+    "headings": 0,
+    "sections": 3,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-last-message-she-never-replied-to",
+    "words": 680,
+    "headings": 0,
+    "sections": 0,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-wedding-invitation-with-her-name",
+    "words": 1004,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-photograph-i-could-never-delete",
+    "words": 1014,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-airport-goodbye-that-lasted-forever",
+    "words": 967,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 0,
+     "favoriteQuote": 0,
+     "engagementQuestion": 0,
+     "readingPlaylist": 0,
+     "themes": 0,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-house-we-planned-but-never-built",
+    "words": 933,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 0,
+     "favoriteQuote": 0,
+     "engagementQuestion": 0,
+     "readingPlaylist": 0,
+     "themes": 0,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-song-i-still-skip",
+    "words": 874,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 0,
+     "favoriteQuote": 0,
+     "engagementQuestion": 0,
+     "readingPlaylist": 0,
+     "themes": 0,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "eight-thousand-kilometers-between-us",
+    "words": 628,
+    "headings": 0,
+    "sections": 0,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-city-lights-we-watched-through-screens",
+    "words": 978,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-calendar-full-of-countdowns",
+    "words": 1087,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-two-coffees-we-drank-alone",
+    "words": 1078,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-map-covered-in-pins",
+    "words": 1010,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-shared-journal-across-oceans",
+    "words": 1042,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-ring-hidden-inside-the-book",
+    "words": 724,
+    "headings": 0,
+    "sections": 0,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-stars-spelled-will-you-marry-me",
+    "words": 933,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-letter-hidden-in-every-place",
+    "words": 982,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-cinema-screen-that-changed-our-lives",
+    "words": 1007,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-art-gallery-with-one-final-picture",
+    "words": 1030,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-lighthouse-at-the-edge-of-the-sea",
+    "words": 1039,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-train-station-that-changed-my-life",
+    "words": 904,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-library-note-that-found-me",
+    "words": 1056,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-photograph-that-waited-twenty-years",
+    "words": 1200,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-wrong-number-that-became-my-forever",
+    "words": 1251,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-seat-27a-love-story",
+    "words": 1285,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-coffee-shop-promise",
+    "words": 1332,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-lost-wallet-that-found-love",
+    "words": 1309,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-night-we-danced-under-city-lights",
+    "words": 625,
+    "headings": 0,
+    "sections": 0,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-sunflower-garden-promise",
+    "words": 1045,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-bookstore-date-we-never-planned",
+    "words": 1116,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-stargazing-night-that-changed-everything",
+    "words": 1136,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-lighthouse-sunset-love-story",
+    "words": 1132,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-lake-house-weekend-that-became-forever",
+    "words": 1138,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-girl-who-felt-like-home",
+    "words": 736,
+    "headings": 0,
+    "sections": 0,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-letter-she-wrote-before-we-met",
+    "words": 1251,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-bench-by-the-river-where-we-found-each-other",
+    "words": 1283,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-map-of-places-we-never-planned",
+    "words": 1253,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-voice-note-i-never-deleted",
+    "words": 1264,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 1,
+     "sections": 1,
+     "editorialNote": 1,
+     "favoriteQuote": 1,
+     "engagementQuestion": 1,
+     "readingPlaylist": 1,
+     "themes": 1,
+     "longStory": 0,
+     "moral": 0
+    }
+   },
+   {
+    "id": "the-song-we-kept-finding",
+    "words": 1090,
+    "headings": 0,
+    "sections": 1,
+    "fields": {
+     "storyIntroduction": 0,
+     "sections": 1,
+     "editorialNote": 0,
+     "favoriteQuote": 0,
+     "engagementQuestion": 0,
+     "readingPlaylist": 0,
+     "themes": 0,
+     "longStory": 0,
+     "moral": 0
+    }
+   }
+  ]
+ },
+ "relationshipAdvice": {
+  "summary": {
+   "cluster": "relationship-advice-articles",
+   "pages": 51,
+   "words": {
+    "min": 205,
+    "max": 20797,
+    "avg": 4146
+   },
+   "headingsAvg": 0,
+   "sectionsAvg": 3,
+   "faqAvg": 30.7,
+   "intLinksAvg": 0,
+   "extLinksAvg": 0,
+   "ldjsonAvg": 0,
+   "authorMarked": 43,
+   "similarity": {
+    "avg": 0.002,
+    "max": {
+     "a": "how-to-strengthen-a-relationship",
+     "b": "relationship-communication-tips",
+     "v": 0.995
+    },
+    "pairsOver25": [
+     {
+      "a": "how-to-strengthen-a-relationship",
+      "b": "relationship-communication-tips",
+      "v": 0.995
+     }
+    ],
+    "pairCount": 1275
+   },
+   "avgSimTop": [
+    {
+     "id": "how-to-strengthen-a-relationship",
+     "avgSim": 0.021
+    },
+    {
+     "id": "relationship-communication-tips",
+     "avgSim": 0.021
+    },
+    {
+     "id": "how-to-be-a-better-partner",
+     "avgSim": 0.002
+    },
+    {
+     "id": "is-my-relationship-healthy",
+     "avgSim": 0.002
+    },
+    {
+     "id": "signs-he-likes-you",
+     "avgSim": 0.002
+    },
+    {
+     "id": "signs-she-likes-you",
+     "avgSim": 0.002
+    },
+    {
+     "id": "how-to-keep-a-relationship-strong",
+     "avgSim": 0.002
+    },
+    {
+     "id": "healthy-relationship-checklist",
+     "avgSim": 0.002
+    },
+    {
+     "id": "how-to-build-trust",
+     "avgSim": 0.002
+    },
+    {
+     "id": "healthy-relationship-boundaries",
+     "avgSim": 0.001
+    }
+   ],
+   "avgSimBottom": [
+    {
+     "id": "family-relationships-for-couples",
+     "avgSim": 0
+    },
+    {
+     "id": "relationship-goals",
+     "avgSim": 0
+    },
+    {
+     "id": "signs-someone-is-losing-interest",
+     "avgSim": 0
+    },
+    {
+     "id": "how-to-deal-with-jealousy-in-a-relationship",
+     "avgSim": 0
+    },
+    {
+     "id": "relationship-anxiety",
+     "avgSim": 0
+    }
+   ],
+   "topDupStrings": [
+    {
+     "len": 1359,
+     "pages": [
+      "how-to-strengthen-a-relationship",
+      "relationship-communication-tips"
+     ],
+     "s": "Even the most loving couples make mistakes. The key is recognising them and correcting course before they cause lasting damage. Common relat"
+    },
+    {
+     "len": 1256,
+     "pages": [
+      "how-to-strengthen-a-relationship",
+      "relationship-communication-tips"
+     ],
+     "s": "Intimacy is often misunderstood as purely physical. In reality, intimacy has many dimensions, and all of them matter for a strong relationsh"
+    },
+    {
+     "len": 1092,
+     "pages": [
+      "how-to-strengthen-a-relationship",
+      "relationship-communication-tips"
+     ],
+     "s": "Communication is not just about talking — it is about being heard and understood. Many couples talk every day but still feel disconnected be"
+    },
+    {
+     "len": 1082,
+     "pages": [
+      "how-to-strengthen-a-relationship",
+      "relationship-communication-tips"
+     ],
+     "s": "Couples who set and work toward shared goals report higher relationship satisfaction and a stronger sense of partnership. Shared goals give "
+    },
+    {
+     "len": 1013,
+     "pages": [
+      "how-to-strengthen-a-relationship",
+      "relationship-communication-tips"
+     ],
+     "s": "Date nights are not a luxury — they are essential maintenance for your relationship. When you stop dating, your relationship shifts from rom"
+    },
+    {
+     "len": 1000,
+     "pages": [
+      "how-to-strengthen-a-relationship",
+      "relationship-communication-tips"
+     ],
+     "s": "Trust is not built through grand declarations. It is built through thousands of small, consistent actions over time. Every time you keep a p"
+    },
+    {
+     "len": 995,
+     "pages": [
+      "how-to-strengthen-a-relationship",
+      "relationship-communication-tips"
+     ],
+     "s": "Respect is the non-negotiable foundation of a strong relationship. You can love someone and still disrespect them — and disrespect erodes lo"
+    },
+    {
+     "len": 930,
+     "pages": [
+      "how-to-strengthen-a-relationship",
+      "relationship-communication-tips"
+     ],
+     "s": "Every relationship goes through seasons. Some seasons are easy — full of laughter, connection, and effortless love. Other seasons are hard —"
+    }
+   ],
+   "repeatedHeadings": []
+  },
+  "chrome": [
+   {
+    "f": "src/modules/relationship/components/ContentRenderer/ContentRenderer.tsx",
+    "words": 0
+   },
+   {
+    "f": "src/modules/relationship/components/ArticleSection/ArticleSection.tsx",
+    "words": 96
+   }
+  ],
+  "pages": [
+   {
+    "id": "healthy-relationship-boundaries",
+    "words": 5946,
+    "headings": 0,
+    "sections": 6,
+    "faqs": 43,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-get-over-a-breakup",
+    "words": 5675,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 52,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "no-contact-rule",
+    "words": 6150,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 41,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-be-a-better-partner",
+    "words": 6912,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 78,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-communicate-better-in-a-relationship",
+    "words": 6332,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 85,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-save-a-relationship",
+    "words": 2849,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 63,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-stop-fighting",
+    "words": 2243,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 56,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-strengthen-a-relationship",
+    "words": 4669,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 33,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "relationship-communication-tips",
+    "words": 4666,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 33,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "why-relationships-fail",
+    "words": 7878,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 55,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-resolve-conflict",
+    "words": 4605,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 63,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "dating-tips-for-introverts",
+    "words": 7701,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 26,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 2,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "first-date-tips",
+    "words": 4494,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 37,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-flirt",
+    "words": 5581,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 28,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 4,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-talk-to-your-crush",
+    "words": 5141,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 43,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 2,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "what-to-talk-about-on-a-first-date",
+    "words": 3901,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 73,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 0,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-build-emotional-intimacy",
+    "words": 5030,
+    "headings": 0,
+    "sections": 5,
+    "faqs": 33,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-make-someone-feel-loved",
+    "words": 4899,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 27,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "love-languages",
+    "words": 6368,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 36,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "first-date-questions",
+    "words": 3780,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 47,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-plan-a-first-date",
+    "words": 3796,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 23,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "long-distance-relationship-advice",
+    "words": 304,
+    "headings": 0,
+    "sections": 0,
+    "faqs": 6,
+    "extLinks": 0,
+    "author": false,
+    "fields": {
+     "quickAnswer": 0,
+     "keyTakeaways": 0,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-get-over-a-breakup",
+    "words": 288,
+    "headings": 0,
+    "sections": 0,
+    "faqs": 5,
+    "extLinks": 0,
+    "author": false,
+    "fields": {
+     "quickAnswer": 0,
+     "keyTakeaways": 0,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "marriage-advice-for-lasting-love",
+    "words": 235,
+    "headings": 0,
+    "sections": 0,
+    "faqs": 6,
+    "extLinks": 0,
+    "author": false,
+    "fields": {
+     "quickAnswer": 0,
+     "keyTakeaways": 0,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "first-relationship-advice",
+    "words": 227,
+    "headings": 0,
+    "sections": 0,
+    "faqs": 6,
+    "extLinks": 0,
+    "author": false,
+    "fields": {
+     "quickAnswer": 0,
+     "keyTakeaways": 0,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "attachment-styles-in-relationships",
+    "words": 205,
+    "headings": 0,
+    "sections": 0,
+    "faqs": 6,
+    "extLinks": 0,
+    "author": false,
+    "fields": {
+     "quickAnswer": 0,
+     "keyTakeaways": 0,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "healthy-boundaries-in-relationships",
+    "words": 248,
+    "headings": 0,
+    "sections": 0,
+    "faqs": 6,
+    "extLinks": 0,
+    "author": false,
+    "fields": {
+     "quickAnswer": 0,
+     "keyTakeaways": 0,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "self-love-in-relationships",
+    "words": 258,
+    "headings": 0,
+    "sections": 0,
+    "faqs": 6,
+    "extLinks": 0,
+    "author": false,
+    "fields": {
+     "quickAnswer": 0,
+     "keyTakeaways": 0,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "family-relationships-for-couples",
+    "words": 256,
+    "headings": 0,
+    "sections": 0,
+    "faqs": 6,
+    "extLinks": 0,
+    "author": false,
+    "fields": {
+     "quickAnswer": 0,
+     "keyTakeaways": 0,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "green-flags-healthy-relationship",
+    "words": 5086,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 19,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "is-my-relationship-healthy",
+    "words": 4286,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 33,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "relationship-goals",
+    "words": 3302,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 20,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-know-if-someone-is-your-soulmate",
+    "words": 3194,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 23,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-know-if-someone-loves-you",
+    "words": 4745,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 27,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-know-if-you-are-in-love",
+    "words": 4874,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 42,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 2,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "signs-he-likes-you",
+    "words": 3566,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 24,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "signs-she-likes-you",
+    "words": 3127,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 19,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "signs-someone-is-losing-interest",
+    "words": 5834,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 15,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-keep-a-relationship-strong",
+    "words": 20797,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 31,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-fix-a-relationship",
+    "words": 3711,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 22,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "relationship-red-flags",
+    "words": 3623,
+    "headings": 0,
+    "sections": 4,
+    "faqs": 22,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "signs-of-a-toxic-relationship",
+    "words": 3258,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 27,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "healthy-relationship-checklist",
+    "words": 3202,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 27,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "signs-of-unhealthy-relationship",
+    "words": 2803,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 19,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-apologize",
+    "words": 4042,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 42,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-build-trust-in-a-relationship",
+    "words": 3958,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 18,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-build-trust",
+    "words": 3772,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 32,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-deal-with-jealousy-in-a-relationship",
+    "words": 3815,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 29,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 1,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "how-to-stop-overthinking-in-a-relationship",
+    "words": 4000,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 17,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "rebuilding-trust-after-betrayal",
+    "words": 2885,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 20,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   },
+   {
+    "id": "relationship-anxiety",
+    "words": 2939,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 18,
+    "extLinks": 0,
+    "author": true,
+    "fields": {
+     "quickAnswer": 1,
+     "keyTakeaways": 1,
+     "sections": 1,
+     "faq": 0,
+     "faqs": 1,
+     "checklist": 1,
+     "doDont": 0,
+     "expertTip": 0,
+     "caseStudy": 0,
+     "statistics": 0,
+     "citations": 0,
+     "sources": 0,
+     "table": 0,
+     "comparison": 0
+    }
+   }
+  ]
+ },
+ "proposalIdeas": {
+  "summary": {
+   "cluster": "proposal-ideas-scenarios",
+   "pages": 36,
+   "words": {
+    "min": 143,
+    "max": 4302,
+    "avg": 799
+   },
+   "headingsAvg": 0,
+   "sectionsAvg": 4.6,
+   "faqAvg": 3.2,
+   "intLinksAvg": 0,
+   "extLinksAvg": 0,
+   "ldjsonAvg": 0,
+   "authorMarked": 0,
+   "similarity": {
+    "avg": 0.003,
+    "max": {
+     "a": "rooftop-candlelight-proposal",
+     "b": "luxury-hotel-room-proposal",
+     "v": 0.042
+    },
+    "pairsOver25": [],
+    "pairCount": 630
+   },
+   "avgSimTop": [
+    {
+     "id": "yacht-proposal",
+     "avgSim": 0.008
+    },
+    {
+     "id": "beach-picnic-proposal",
+     "avgSim": 0.007
+    },
+    {
+     "id": "drone-proposal-idea",
+     "avgSim": 0.006
+    },
+    {
+     "id": "road-trip-proposal",
+     "avgSim": 0.006
+    },
+    {
+     "id": "proposal-under-fireworks",
+     "avgSim": 0.006
+    },
+    {
+     "id": "bookstore-proposal",
+     "avgSim": 0.006
+    },
+    {
+     "id": "sunflower-field-proposal",
+     "avgSim": 0.006
+    },
+    {
+     "id": "proposal-during-concert",
+     "avgSim": 0.005
+    },
+    {
+     "id": "flash-mob-proposal",
+     "avgSim": 0.005
+    },
+    {
+     "id": "museum-proposal",
+     "avgSim": 0.005
+    }
+   ],
+   "avgSimBottom": [
+    {
+     "id": "hot-air-balloon-proposal",
+     "avgSim": 0.001
+    },
+    {
+     "id": "beach-sunset-proposal",
+     "avgSim": 0
+    },
+    {
+     "id": "airport-surprise-proposal",
+     "avgSim": 0
+    },
+    {
+     "id": "memory-lane-proposal",
+     "avgSim": 0
+    },
+    {
+     "id": "car-boot-proposal",
+     "avgSim": 0
+    }
+   ],
+   "topDupStrings": [],
+   "repeatedHeadings": []
+  },
+  "chrome": [
+   {
+    "f": "src/app/proposal-ideas/[slug]/page.tsx",
+    "words": 716,
+    "headings": 27
+   }
+  ],
+  "fieldCoverage": {
+   "longStory": 36,
+   "setupIdeas": 36,
+   "tips": 36,
+   "timeline": 0,
+   "faqExtended": 5,
+   "faqs": 1,
+   "planningGuide": 5,
+   "destinationGuide": 3,
+   "costGuide": 5,
+   "photographyGuide": 5,
+   "decorationGuide": 5,
+   "mistakesToAvoidGuide": 5,
+   "afterProposalGuide": 5,
+   "realLoveStory": 9,
+   "seoContent": 8,
+   "proposalChecklist": 9,
+   "budgetBreakdown": 9,
+   "quickFacts": 0,
+   "locationGuide": 1,
+   "weatherGuide": 1,
+   "ringGuide": 1,
+   "luxuryUpgrades": 9,
+   "commonMistakes": 9
+  },
+  "pages": [
+   {
+    "id": "beach-sunset-proposal",
+    "words": 3461,
+    "headings": 0,
+    "sections": 4,
+    "faqs": 22,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 1,
+     "faqs": 0,
+     "planningGuide": 1,
+     "destinationGuide": 1,
+     "costGuide": 1,
+     "photographyGuide": 1,
+     "decorationGuide": 1,
+     "mistakesToAvoidGuide": 1,
+     "afterProposalGuide": 1,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "rooftop-candlelight-proposal",
+    "words": 3710,
+    "headings": 0,
+    "sections": 11,
+    "faqs": 28,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 1,
+     "faqs": 0,
+     "planningGuide": 1,
+     "destinationGuide": 0,
+     "costGuide": 1,
+     "photographyGuide": 1,
+     "decorationGuide": 1,
+     "mistakesToAvoidGuide": 1,
+     "afterProposalGuide": 1,
+     "realLoveStory": 1,
+     "seoContent": 1,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   },
+   {
+    "id": "home-decoration-proposal",
+    "words": 471,
+    "headings": 0,
+    "sections": 10,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 1,
+     "seoContent": 1,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   },
+   {
+    "id": "candlelight-dinner-proposal",
+    "words": 372,
+    "headings": 0,
+    "sections": 10,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 1,
+     "seoContent": 1,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   },
+   {
+    "id": "garden-proposal-setup",
+    "words": 372,
+    "headings": 0,
+    "sections": 10,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 1,
+     "seoContent": 1,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   },
+   {
+    "id": "fairy-light-balcony-proposal",
+    "words": 341,
+    "headings": 0,
+    "sections": 9,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 1,
+     "seoContent": 1,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   },
+   {
+    "id": "luxury-hotel-room-proposal",
+    "words": 3769,
+    "headings": 0,
+    "sections": 11,
+    "faqs": 27,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 1,
+     "faqs": 0,
+     "planningGuide": 1,
+     "destinationGuide": 0,
+     "costGuide": 1,
+     "photographyGuide": 1,
+     "decorationGuide": 1,
+     "mistakesToAvoidGuide": 1,
+     "afterProposalGuide": 1,
+     "realLoveStory": 1,
+     "seoContent": 1,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   },
+   {
+    "id": "rain-proposal-idea",
+    "words": 160,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "airport-surprise-proposal",
+    "words": 143,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "photo-gallery-proposal",
+    "words": 167,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "memory-lane-proposal",
+    "words": 156,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "surprise-ring-box-proposal",
+    "words": 177,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "car-boot-proposal",
+    "words": 585,
+    "headings": 0,
+    "sections": 10,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 1,
+     "seoContent": 1,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   },
+   {
+    "id": "cinema-hall-proposal",
+    "words": 287,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "drone-proposal-idea",
+    "words": 595,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "proposal-during-vacation",
+    "words": 4302,
+    "headings": 0,
+    "sections": 11,
+    "faqs": 26,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 1,
+     "faqs": 0,
+     "planningGuide": 1,
+     "destinationGuide": 1,
+     "costGuide": 1,
+     "photographyGuide": 1,
+     "decorationGuide": 1,
+     "mistakesToAvoidGuide": 1,
+     "afterProposalGuide": 1,
+     "realLoveStory": 1,
+     "seoContent": 1,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   },
+   {
+    "id": "proposal-during-concert",
+    "words": 548,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "flash-mob-proposal",
+    "words": 555,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "cafe-surprise-proposal",
+    "words": 562,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "beach-picnic-proposal",
+    "words": 532,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "yacht-proposal",
+    "words": 599,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "road-trip-proposal",
+    "words": 600,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "proposal-under-fireworks",
+    "words": 635,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "helicopter-proposal",
+    "words": 223,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "mountain-view-proposal",
+    "words": 228,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "snowfall-proposal",
+    "words": 270,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "bookstore-proposal",
+    "words": 619,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "starry-night-proposal",
+    "words": 242,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "museum-proposal",
+    "words": 541,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "private-island-proposal",
+    "words": 258,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "aquarium-proposal",
+    "words": 214,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "campfire-proposal",
+    "words": 218,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "sunflower-field-proposal",
+    "words": 573,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "boat-lake-proposal",
+    "words": 204,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "library-proposal",
+    "words": 219,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 0,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 0,
+     "faqs": 0,
+     "planningGuide": 0,
+     "destinationGuide": 0,
+     "costGuide": 0,
+     "photographyGuide": 0,
+     "decorationGuide": 0,
+     "mistakesToAvoidGuide": 0,
+     "afterProposalGuide": 0,
+     "realLoveStory": 0,
+     "seoContent": 0,
+     "proposalChecklist": 0,
+     "budgetBreakdown": 0,
+     "quickFacts": 0,
+     "locationGuide": 0,
+     "weatherGuide": 0,
+     "ringGuide": 0,
+     "luxuryUpgrades": 0,
+     "commonMistakes": 0
+    }
+   },
+   {
+    "id": "hot-air-balloon-proposal",
+    "words": 1862,
+    "headings": 0,
+    "sections": 3,
+    "faqs": 11,
+    "fields": {
+     "longStory": 1,
+     "setupIdeas": 1,
+     "tips": 1,
+     "timeline": 0,
+     "faqExtended": 1,
+     "faqs": 1,
+     "planningGuide": 1,
+     "destinationGuide": 1,
+     "costGuide": 1,
+     "photographyGuide": 1,
+     "decorationGuide": 1,
+     "mistakesToAvoidGuide": 1,
+     "afterProposalGuide": 1,
+     "realLoveStory": 1,
+     "seoContent": 0,
+     "proposalChecklist": 1,
+     "budgetBreakdown": 1,
+     "quickFacts": 0,
+     "locationGuide": 1,
+     "weatherGuide": 1,
+     "ringGuide": 1,
+     "luxuryUpgrades": 1,
+     "commonMistakes": 1
+    }
+   }
+  ]
+ },
+ "gifts": {
+  "summary": {
+   "cluster": "gifts-price-tiers",
+   "pages": 5,
+   "words": {
+    "min": 908,
+    "max": 1779,
+    "avg": 1301
+   },
+   "headingsAvg": 23.4,
+   "sectionsAvg": 15.8,
+   "faqAvg": 14.8,
+   "intLinksAvg": 3,
+   "extLinksAvg": 0.8,
+   "ldjsonAvg": 5.8,
+   "authorMarked": 4,
+   "similarity": {
+    "avg": 0.027,
+    "max": {
+     "a": "/gifts/under-5000",
+     "b": "/gifts/under-10000",
+     "v": 0.18
+    },
+    "pairsOver25": [],
+    "pairCount": 10
+   },
+   "avgSimTop": [
+    {
+     "id": "/gifts/under-5000",
+     "avgSim": 0.047
+    },
+    {
+     "id": "/gifts/under-10000",
+     "avgSim": 0.047
+    },
+    {
+     "id": "/gifts/under-1000",
+     "avgSim": 0.017
+    },
+    {
+     "id": "/gifts/under-2000",
+     "avgSim": 0.013
+    },
+    {
+     "id": "/gifts/under-500",
+     "avgSim": 0.01
+    }
+   ],
+   "avgSimBottom": [
+    {
+     "id": "/gifts/under-5000",
+     "avgSim": 0.047
+    },
+    {
+     "id": "/gifts/under-10000",
+     "avgSim": 0.047
+    },
+    {
+     "id": "/gifts/under-1000",
+     "avgSim": 0.017
+    },
+    {
+     "id": "/gifts/under-2000",
+     "avgSim": 0.013
+    },
+    {
+     "id": "/gifts/under-500",
+     "avgSim": 0.01
+    }
+   ],
+   "topDupStrings": [
+    {
+     "len": 251,
+     "pages": [
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+     ],
+     "s": "re truly choosing at this level. A bespoke engagement ring that captures the exact moment you knew they were the one. A master artist commis"
+    },
+    {
+     "len": 128,
+     "pages": [
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+     ],
+     "s": "Create a trail of clues leading to the gift. Each clue references a shared memory. Builds anticipation and emotional connection."
+    },
+    {
+     "len": 115,
+     "pages": [
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+     ],
+     "s": "Pack a bag with essentials and reveal the destination only when you arrive. The gift becomes part of the adventure."
+    },
+    {
+     "len": 112,
+     "pages": [
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+     ],
+     "s": "Multiple layers of premium tissue paper in coordinating colors, finished with a thick satin ribbon and wax seal."
+    },
+    {
+     "len": 109,
+     "pages": [
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+     ],
+     "s": "Set up a dinner with candles, rose petals, and the gift as the centerpiece. The ambiance elevates the moment."
+    },
+    {
+     "len": 105,
+     "pages": [
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+     ],
+     "s": "s hot gadget is this year\\'s drawer filler. Invest in timeless pieces that won\\'t feel dated in 6 months."
+    },
+    {
+     "len": 104,
+     "pages": [
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+     ],
+     "s": "Present photos of your journey together, with the gift as the final reveal. Each photo tells your story."
+    },
+    {
+     "len": 100,
+     "pages": [
+      "/gifts/under-5000",
+      "/gifts/under-10000"
+     ],
+     "s": "LoveVerse helps couples express love through curated gifts, relationship advice, and romantic ideas."
+    }
+   ],
+   "repeatedHeadings": [
+    {
+     "h": "People Also Search For",
+     "n": 3
+    },
+    {
+     "h": "Related Gift Guides",
+     "n": 3
+    },
+    {
+     "h": "Frequently Asked Questions",
+     "n": 2
+    },
+    {
+     "h": "Editor's Choice",
+     "n": 2
+    },
+    {
+     "h": "How We Choose Our Recommendations",
+     "n": 2
+    },
+    {
+     "h": "Reviewed By",
+     "n": 2
+    },
+    {
+     "h": "Last Updated",
+     "n": 2
+    },
+    {
+     "h": "Research Methodology",
+     "n": 2
+    },
+    {
+     "h": "Editorial Standards & Policy",
+     "n": 2
+    },
+    {
+     "h": "Our Editorial Promise",
+     "n": 2
+    },
+    {
+     "h": "Go Luxury When...",
+     "n": 2
+    },
+    {
+     "h": "Go Personalized When...",
+     "n": 2
+    },
+    {
+     "h": "Gifts by Personality Type",
+     "n": 2
+    },
+    {
+     "h": "Premium Presentation & Wrapping Ideas",
+     "n": 2
+    },
+    {
+     "h": "Premium Wrapping Ideas",
+     "n": 2
+    },
+    {
+     "h": "Memorable Reveal Ideas",
+     "n": 2
+    },
+    {
+     "h": "Where to Buy in India 🇮🇳",
+     "n": 2
+    },
+    {
+     "h": "Where to Buy in the USA 🇺🇸",
+     "n": 2
+    }
+   ]
+  },
+  "itemTitles": {
+   "/gifts/under-500": {
+    "count": 45,
+    "sample": [
+     "Cable Organizer Kit",
+     "Mini Desk Calendar",
+     "Reusable Water Bottle",
+     "Compact Travel Pouch",
+     "Magnetic Bookmark Set"
+    ]
+   },
+   "/gifts/under-1000": {
+    "count": 70,
+    "sample": [
+     "Wooden Keepsake Box",
+     "Photo Story Album",
+     "Aromatherapy Diffuser Set",
+     "Minimal Couple Bracelet",
+     "Premium Candle Collection"
+    ]
+   },
+   "/gifts/under-2000": {
+    "count": 60,
+    "sample": [
+     "Compact Tech Organizer",
+     "Multi-Purpose Desk Organizer",
+     "Foldable Laptop Stand",
+     "Reusable Insulated Bottle",
+     "Compact Travel Essentials Pouch"
+    ]
+   },
+   "/gifts/under-5000": {
+    "count": 101,
+    "sample": [
+     "Premium Romantic Gifts Under ₹5,000",
+     "LoveVerse",
+     "Romantic Gifts Under ₹5,000",
+     "Home",
+     "Gifts"
+    ]
+   },
+   "/gifts/under-10000": {
+    "count": 102,
+    "sample": [
+     "Ultimate Luxury Romantic Gifts Under ₹10,000",
+     "LoveVerse",
+     "Ultimate Romantic Gifts Under ₹10,000",
+     "Home",
+     "Gifts"
+    ]
+   }
+  },
+  "overlap": [
+   {
+    "a": "/gifts/under-500",
+    "b": "/gifts/under-1000",
+    "shared": 4,
+    "ofA": 45,
+    "ofB": 70,
+    "examples": [
+     "loveverse",
+     "home",
+     "gifts",
+     "gifts under ₹500"
+    ]
+   },
+   {
+    "a": "/gifts/under-500",
+    "b": "/gifts/under-2000",
+    "shared": 6,
+    "ofA": 45,
+    "ofB": 60,
+    "examples": [
+     "puzzle card game",
+     "reusable food storage set",
+     "home",
+     "gifts",
+     "loveverse",
+     "gifts under ₹500"
+    ]
+   },
+   {
+    "a": "/gifts/under-500",
+    "b": "/gifts/under-5000",
+    "shared": 3,
+    "ofA": 45,
+    "ofB": 101,
+    "examples": [
+     "loveverse",
+     "home",
+     "gifts"
+    ]
+   },
+   {
+    "a": "/gifts/under-500",
+    "b": "/gifts/under-10000",
+    "shared": 3,
+    "ofA": 45,
+    "ofB": 102,
+    "examples": [
+     "loveverse",
+     "home",
+     "gifts"
+    ]
+   },
+   {
+    "a": "/gifts/under-1000",
+    "b": "/gifts/under-2000",
+    "shared": 6,
+    "ofA": 70,
+    "ofB": 60,
+    "examples": [
+     "home",
+     "gifts",
+     "loveverse",
+     "gifts under ₹500",
+     "gifts under ₹1,000",
+     "gifts under ₹5,000"
+    ]
+   },
+   {
+    "a": "/gifts/under-1000",
+    "b": "/gifts/under-5000",
+    "shared": 5,
+    "ofA": 70,
+    "ofB": 101,
+    "examples": [
+     "loveverse",
+     "home",
+     "gifts",
+     "gifts under ₹2,000",
+     "wooden keepsake box"
+    ]
+   },
+   {
+    "a": "/gifts/under-1000",
+    "b": "/gifts/under-10000",
+    "shared": 5,
+    "ofA": 70,
+    "ofB": 102,
+    "examples": [
+     "loveverse",
+     "home",
+     "gifts",
+     "gifts under ₹5,000",
+     "wooden keepsake box"
+    ]
+   },
+   {
+    "a": "/gifts/under-2000",
+    "b": "/gifts/under-5000",
+    "shared": 3,
+    "ofA": 60,
+    "ofB": 101,
+    "examples": [
+     "loveverse",
+     "home",
+     "gifts"
+    ]
+   },
+   {
+    "a": "/gifts/under-2000",
+    "b": "/gifts/under-10000",
+    "shared": 4,
+    "ofA": 60,
+    "ofB": 102,
+    "examples": [
+     "loveverse",
+     "home",
+     "gifts",
+     "gifts under ₹5,000"
+    ]
+   },
+   {
+    "a": "/gifts/under-5000",
+    "b": "/gifts/under-10000",
+    "shared": 36,
+    "ofA": 101,
+    "ofB": 102,
+    "examples": [
+     "loveverse",
+     "home",
+     "gifts",
+     "exclusive travel package",
+     "anniversary",
+     "valentine",
+     "proposal",
+     "wedding"
+    ]
+   }
+  ],
+  "pages": [
+   {
+    "id": "/gifts/under-500",
+    "words": 956,
+    "headings": 15,
+    "hTexts": [
+     "35 Best Gifts Under ₹500",
+     "The best ₹500 gift is useful, personal and easy to enjoy.",
+     "A good place to start",
+     "35 Best Gifts Under ₹500",
+     "Unique, Useful and Creative Gifts Under ₹500",
+     "Gifts Under ₹500",
+     "Gifts Under ₹500 for Couples, Friends and Family",
+     "How to Choose a Gift Under ₹500",
+     "How to make a ₹500 gift feel more thoughtful",
+     "Buying tips in India",
+     "Under $10",
+     "Before you buy",
+     "Questions about gifts under ₹500",
+     "Keep exploring",
+     "A smaller budget can still make room for a very good idea."
+    ],
+    "sections": 11,
+    "faqs": 6,
+    "intLinks": 1,
+    "extLinks": 0,
+    "ldjson": 1
+   },
+   {
+    "id": "/gifts/under-1000",
+    "words": 908,
+    "headings": 17,
+    "hTexts": [
+     "35 Best Gifts Under ₹1,000 in 2026",
+     "How We Chose These 35 Gifts",
+     "Best Gifts Under ₹1,000 ($12)",
+     "Why Gifts Under ₹1,000 ($12) Feel So Good",
+     "Comparison Table",
+     "Best for Shared Moments ($12)",
+     "Best for Everyday Giving ($12)",
+     "25 More Ideas Under ₹1,000 ($12)",
+     "Trending In 2026",
+     "Gifts Under ₹1,000 for Different People",
+     "Where to Buy",
+     "🇮🇳 Buying in India",
+     "🇺🇸 Buying in USA",
+     "People Also Search For",
+     "Thoughtful gifting isn't about the price. It's about how well you choose.",
+     "Frequently Asked Questions",
+     "Related Gift Guides"
+    ],
+    "sections": 15,
+    "faqs": 24,
+    "intLinks": 1,
+    "extLinks": 0,
+    "ldjson": 8
+   },
+   {
+    "id": "/gifts/under-2000",
+    "words": 1271,
+    "headings": 10,
+    "hTexts": [
+     "35 Best Gifts Under ₹2,000 in 2026",
+     "Best Gifts Under ₹2,000",
+     "What can you get for ₹2,000?",
+     "35 Gift Ideas Under ₹2,000",
+     "Popular Gift Categories Under ₹2,000",
+     "Gifts Under ₹2,000 for Different People",
+     "How to Choose a Gift Under ₹2,000",
+     "Frequently Asked Questions About Gifts Under ₹2,000",
+     "More Budget Gift Guides",
+     "A thoughtful gift does not need a luxury label."
+    ],
+    "sections": 10,
+    "faqs": 24,
+    "intLinks": 2,
+    "extLinks": 0,
+    "ldjson": 7
+   },
+   {
+    "id": "/gifts/under-5000",
+    "words": 1589,
+    "headings": 37,
+    "hTexts": [
+     "35 Best Romantic Gifts Under ₹5,000 (2026)",
+     "Editor's Choice",
+     "Premium Designer Watch",
+     "Top 10 Premium Ideas Under ₹5,000 ($60)",
+     "Why ₹5,000 ($60) Is The Sweet Spot of Premium Gifting",
+     "Premium Gift Comparison",
+     "Premium Gifts For Girlfriend ($60)",
+     "Fine Jewelry Collection",
+     "Premium Designer Watch",
+     "Premium Gifts For Boyfriend ($60)",
+     "25+ More Premium Ideas Under ₹5,000 ($60)",
+     "Trending Premium Gifts 2026",
+     "Premium Gifts By Occasion",
+     "People Also Search For",
+     "Frequently Asked Questions",
+     "Related Gift Guides",
+     "At ₹5,000 ($60), every choice creates a legacy.",
+     "How We Choose Our Recommendations",
+     "Reviewed By",
+     "Last Updated",
+     "Research Methodology",
+     "Editorial Standards & Policy",
+     "Our Editorial Promise",
+     "How to Choose a Premium Gift Under ₹5,000 ($60)",
+     "Luxury vs. Personalized: Which Wins at ₹5,000 ($60) ?",
+     "Go Luxury When...",
+     "Go Personalized When...",
+     "Premium Gifts by Relationship Stage",
+     "Gifts by Personality Type",
+     "Premium Gifts to Avoid at ₹5,000 ($60)",
+     "Premium Presentation & Wrapping Ideas",
+     "Premium Wrapping Ideas",
+     "Memorable Reveal Ideas",
+     "Where to Buy Premium Gifts Under ₹5,000 ($60)",
+     "Where to Buy in India 🇮🇳",
+     "Where to Buy in the USA 🇺🇸",
+     "Shopping Tips for Premium Gifts"
+    ],
+    "sections": 22,
+    "faqs": 8,
+    "intLinks": 6,
+    "extLinks": 0,
+    "ldjson": 6
+   },
+   {
+    "id": "/gifts/under-10000",
+    "words": 1779,
+    "headings": 38,
+    "hTexts": [
+     "35 Best Romantic Gifts Under ₹10,000 (2026)",
+     "Editor's Choice",
+     "Luxury Swiss Watch",
+     "Fine Diamond Jewelry",
+     "Ultimate Luxury Getaway",
+     "Top 10 Ultimate Ideas",
+     "Trending Ultimate Gifts 2026",
+     "Ultimate Gifts For Girlfriend",
+     "Fine Diamond Jewelry",
+     "Premium Swiss Watch",
+     "Ultimate Gifts For Boyfriend",
+     "25+ More Ultimate Ideas",
+     "Ultimate Gift Comparison",
+     "Why Gifts Under ₹10,000 ($120) Create Eternal Legacies",
+     "People Also Search For",
+     "Ultimate Gift FAQs",
+     "Related Gift Guides",
+     "At ₹10,000 ($120), love becomes legacy.",
+     "How We Choose Our Recommendations",
+     "Reviewed By",
+     "Last Updated",
+     "Research Methodology",
+     "Editorial Standards & Policy",
+     "Our Editorial Promise",
+     "How to Choose an Ultimate Gift Under ₹10,000 ($120)",
+     "Luxury vs. Personalized: Which Wins at ₹10,000 ($120) ?",
+     "Go Luxury When...",
+     "Go Personalized When...",
+     "Ultimate Gifts by Relationship Stage",
+     "Gifts by Personality Type",
+     "Ultimate Gifts to Avoid at ₹10,000 ($120)",
+     "Premium Presentation & Wrapping Ideas",
+     "Premium Wrapping Ideas",
+     "Memorable Reveal Ideas",
+     "Where to Buy Ultimate Gifts Under ₹10,000 ($120)",
+     "Where to Buy in India 🇮🇳",
+     "Where to Buy in the USA 🇺🇸",
+     "Shopping Tips for Investment-Grade Gifts"
+    ],
+    "sections": 21,
+    "faqs": 12,
+    "intLinks": 5,
+    "extLinks": 4,
+    "ldjson": 7
+   }
+  ]
+ },
+ "attachmentStyle": {
+  "summary": {
+   "cluster": "attachment-style",
+   "pages": 4,
+   "words": {
+    "min": 170,
+    "max": 213,
+    "avg": 199
+   },
+   "headingsAvg": 5,
+   "sectionsAvg": 5,
+   "faqAvg": 0.3,
+   "intLinksAvg": 2,
+   "extLinksAvg": 0,
+   "ldjsonAvg": 0,
+   "authorMarked": 0,
+   "similarity": {
+    "avg": 0.002,
+    "max": {
+     "a": "/attachment-style/anxious",
+     "b": "/attachment-style/fearful-avoidant",
+     "v": 0.005
+    },
+    "pairsOver25": [],
+    "pairCount": 6
+   },
+   "avgSimTop": [
+    {
+     "id": "/attachment-style/fearful-avoidant",
+     "avgSim": 0.003
+    },
+    {
+     "id": "/attachment-style/anxious",
+     "avgSim": 0.002
+    },
+    {
+     "id": "/attachment-style/avoidant",
+     "avgSim": 0.002
+    },
+    {
+     "id": "/attachment-style/secure",
+     "avgSim": 0
+    }
+   ],
+   "avgSimBottom": [
+    {
+     "id": "/attachment-style/fearful-avoidant",
+     "avgSim": 0.003
+    },
+    {
+     "id": "/attachment-style/anxious",
+     "avgSim": 0.002
+    },
+    {
+     "id": "/attachment-style/avoidant",
+     "avgSim": 0.002
+    },
+    {
+     "id": "/attachment-style/secure",
+     "avgSim": 0
+    }
+   ],
+   "topDupStrings": [],
+   "repeatedHeadings": [
+    {
+     "h": "Common Signs",
+     "n": 3
+    },
+    {
+     "h": "Common Triggers",
+     "n": 3
+    },
+    {
+     "h": "Healing Strategies",
+     "n": 3
+    },
+    {
+     "h": "Your Journey to Secure Attachment Starts Here",
+     "n": 2
+    }
+   ]
+  },
+  "pages": [
+   {
+    "id": "/attachment-style/secure",
+    "words": 170,
+    "headings": 5,
+    "hTexts": [
+     "Secure Attachment Style",
+     "Your Core Strengths",
+     "Relationship Habits",
+     "Growth Tips",
+     "Keep Growing Together"
+    ],
+    "sections": 5,
+    "faqs": 0,
+    "intLinks": 2,
+    "extLinks": 0,
+    "ldjson": 0,
+    "author": false
+   },
+   {
+    "id": "/attachment-style/anxious",
+    "words": 208,
+    "headings": 5,
+    "hTexts": [
+     "Anxious Attachment Style",
+     "Common Signs",
+     "Common Triggers",
+     "Healing Strategies",
+     "Your Journey to Secure Attachment Starts Here"
+    ],
+    "sections": 5,
+    "faqs": 1,
+    "intLinks": 2,
+    "extLinks": 0,
+    "ldjson": 0,
+    "author": false
+   },
+   {
+    "id": "/attachment-style/avoidant",
+    "words": 213,
+    "headings": 5,
+    "hTexts": [
+     "Avoidant Attachment Style",
+     "Common Signs",
+     "Common Triggers",
+     "Healing Strategies",
+     "Your Journey to Secure Attachment Starts Here"
+    ],
+    "sections": 5,
+    "faqs": 0,
+    "intLinks": 2,
+    "extLinks": 0,
+    "ldjson": 0,
+    "author": false
+   },
+   {
+    "id": "/attachment-style/fearful-avoidant",
+    "words": 206,
+    "headings": 5,
+    "hTexts": [
+     "Fearful-Avoidant Attachment Style",
+     "Common Signs",
+     "Common Triggers",
+     "Healing Strategies",
+     "Healing Is Possible. You Are Not Broken."
+    ],
+    "sections": 5,
+    "faqs": 0,
+    "intLinks": 2,
+    "extLinks": 0,
+    "ldjson": 0,
+    "author": false
+   }
+  ]
+ }
+}

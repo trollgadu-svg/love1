@@ -84,7 +84,7 @@ const NAV_SECTIONS: NavSection[] = [
       { label: "How to Save a Relationship", href: "/relationship-advice/communication/how-to-save-a-relationship", icon: <Heart className="w-[15px] h-[15px]" /> },
       { label: "How to Stop Fighting", href: "/relationship-advice/communication/how-to-stop-fighting", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },
       { label: "How to Be a Better Partner", href: "/relationship-advice/communication/how-to-be-a-better-partner", icon: <Stars className="w-[15px] h-[15px]" /> },
-      { label: "Communication Tips", href: "/relationship-advice/communication/relationship-communication-tips", icon: <MessageSquare className="w-[15px] h-[15px]" /> },
+      { label: "How to Strengthen Your Relationship", href: "/relationship-advice/communication/how-to-strengthen-a-relationship", icon: <MessageSquare className="w-[15px] h-[15px]" /> },
       // Breakups & Healing
       { label: "— Breakups & Healing —", href: "#", icon: <Heart className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "How to Get Over a Breakup", href: "/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide", icon: <Sunrise className="w-[15px] h-[15px]" /> },

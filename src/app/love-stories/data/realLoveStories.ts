@@ -2,7 +2,7 @@ export const realLoveStories = [
   {
     slug: "the-train-station-that-changed-my-life",
 
-    category: "Real Love",
+    category: "Relationship",
 
     title: "The Train Station That Changed My Life",
 
@@ -12,9 +12,7 @@ export const realLoveStories = [
     excerpt:
       "Sometimes destiny quietly waits on an ordinary evening.",
 
-    readingTime: "11 min read",
-
-    views: "84K",
+    readingTime: "11 min read",
 
     featured: true,
     imageAlt:
@@ -26,13 +24,11 @@ export const realLoveStories = [
       "train station love",
       "destiny story",
       "rainy day romance",
-      "real love story",
+      "love story",
       "fate",
       "unexpected meeting",
       "authentic romance"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by real relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Real Love",
@@ -54,14 +50,14 @@ export const realLoveStories = [
     engagementQuestion: "Have you ever met someone unexpectedly who changed your life? What happened?",
 
     storyIntroduction:
-      "This beautiful real love story proves that destiny often arrives when we least expect it. What starts as a rainy evening at a crowded train station becomes an unforgettable connection between two strangers. If you believe in fate, serendipity, or simply the magic of unexpected meetings, this heartwarming tale of love found in ordinary moments will remind you that sometimes the most important journeys begin with a delayed train. Read on for an emotional real love story that celebrates the beauty of chance encounters and the power of authentic connection.",
+      "This beautiful love story proves that destiny often arrives when we least expect it. What starts as a rainy evening at a crowded train station becomes an unforgettable connection between two strangers. If you believe in fate, serendipity, or simply the magic of unexpected meetings, this heartwarming tale of love found in ordinary moments will remind you that sometimes the most important journeys begin with a delayed train. Read on for an emotional love story that celebrates the beauty of chance encounters and the power of authentic connection.",
 
 
     seoTitle:
-      "Emotional Real Love Story About Destiny | LoveVerse",
+      "Emotional Love Story About Destiny | LoveVerse",
 
     seoDescription:
-      "Read this emotional real love story about destiny, memories and forever love.",
+      "Read this emotional love story about destiny, memories and forever love.",
 
  sections: [
   {
@@ -307,7 +303,7 @@ it's a person.
   {
   slug: "the-library-note-that-found-me",
 
-  category: "Real Love",
+  category: "Relationship",
 
   title: "The Library Note That Found Me",
 
@@ -317,9 +313,7 @@ it's a person.
   excerpt:
     "A forgotten note hidden inside an old book changed two lives forever.",
 
-  readingTime: "14 min read",
-
-  views: "97K",
+  readingTime: "14 min read",
 
   featured: true,
     imageAlt:
@@ -332,12 +326,10 @@ it's a person.
       "love letters",
       "hidden notes",
       "book love story",
-      "real love story",
+      "love story",
       "fate and destiny",
       "slow burn romance"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by real relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Real Love",
@@ -360,14 +352,14 @@ it's a person.
     engagementQuestion: "What is the most unexpected way you have ever connected with someone?",
 
     storyIntroduction:
-      "This enchanting real love story begins with a forgotten note hidden inside an old library book, sparking an anonymous correspondence that changes two lives forever. For anyone who believes in the magic of words and the power of unexpected connections, this heartwarming tale of love discovered between dusty shelves will inspire you. Follow along as two strangers share their deepest thoughts through handwritten letters, slowly building a bond that transcends the pages they write on. If you love stories about fate, friendship, and the gentle unfolding of true love, this narrative will capture your heart.",
+      "This enchanting love story begins with a forgotten note hidden inside an old library book, sparking an anonymous correspondence that changes two lives forever. For anyone who believes in the magic of words and the power of unexpected connections, this heartwarming tale of love discovered between dusty shelves will inspire you. Follow along as two strangers share their deepest thoughts through handwritten letters, slowly building a bond that transcends the pages they write on. If you love stories about fate, friendship, and the gentle unfolding of true love, this narrative will capture your heart.",
 
 
   seoTitle:
-    "Emotional Real Love Story About Fate And Letters | LoveVerse",
+    "Emotional Love Story About Fate And Letters | LoveVerse",
 
   seoDescription:
-    "A heartwarming real love story about unexpected letters, friendship, destiny and forever love.",
+    "A heartwarming love story about unexpected letters, friendship, destiny and forever love.",
 
   sections: [
     {
@@ -715,7 +707,7 @@ And a stranger brave enough to write back.
 {
   slug: "the-photograph-that-waited-twenty-years",
 
-  category: "Real Love",
+  category: "Relationship",
 
   title: "The Photograph That Waited Twenty Years",
 
@@ -725,9 +717,7 @@ And a stranger brave enough to write back.
   excerpt:
     "A forgotten photograph hidden inside an old box reunited two hearts decades later.",
 
-  readingTime: "15 min read",
-
-  views: "112K",
+  readingTime: "15 min read",
 
   featured: true,
     imageAlt:
@@ -739,13 +729,11 @@ And a stranger brave enough to write back.
       "first love reunion",
       "lost love",
       "vintage photograph",
-      "real love story",
+      "love story",
       "second chances",
       "destiny",
       "nostalgic love"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by real relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Real Love",
@@ -768,14 +756,14 @@ And a stranger brave enough to write back.
     engagementQuestion: "If you could go back and tell your first love one thing, what would it be?",
 
     storyIntroduction:
-      "This deeply moving real love story spans twenty years, two lives, and a photograph that never faded from memory. When a chance discovery in a dusty attic reawakens a love story from the past, it proves that some connections are too powerful to be forgotten by time. Perfect for anyone who believes in second chances, this emotional tale of lost love and unexpected reunion will resonate deeply. Follow this incredible journey of a first love interrupted by life, preserved by memory, and finally given the ending it always deserved. A truly unforgettable real love story about patience, destiny, and the courage to try again.",
+      "This deeply moving love story spans twenty years, two lives, and a photograph that never faded from memory. When a chance discovery in a dusty attic reawakens a love story from the past, it proves that some connections are too powerful to be forgotten by time. Perfect for anyone who believes in second chances, this emotional tale of lost love and unexpected reunion will resonate deeply. Follow this incredible journey of a first love interrupted by life, preserved by memory, and finally given the ending it always deserved. A truly unforgettable love story about patience, destiny, and the courage to try again.",
 
 
   seoTitle:
-    "Heartwarming Real Love Story About Reunion And Destiny | LoveVerse",
+    "Heartwarming Love Story About Reunion And Destiny | LoveVerse",
 
   seoDescription:
-    "An emotional real love story about first love, lost memories, destiny, and a beautiful reunion after twenty years.",
+    "An emotional love story about first love, lost memories, destiny, and a beautiful reunion after twenty years.",
 
   sections: [
     {
@@ -1185,7 +1173,7 @@ A photograph that had waited twenty years for the right ending.
 {
   slug: "the-wrong-number-that-became-my-forever",
 
-  category: "Real Love",
+  category: "Relationship",
 
   title: "The Wrong Number That Became My Forever",
 
@@ -1195,9 +1183,7 @@ A photograph that had waited twenty years for the right ending.
   excerpt:
     "A simple text sent to the wrong phone number unexpectedly created the greatest love story of two lives.",
 
-  readingTime: "16 min read",
-
-  views: "138K",
+  readingTime: "16 min read",
 
   featured: true,
     imageAlt:
@@ -1209,13 +1195,11 @@ A photograph that had waited twenty years for the right ending.
       "wrong number love",
       "text message romance",
       "modern love story",
-      "real love story",
+      "love story",
       "unexpected connection",
       "long distance romance",
       "destiny"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by real relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Real Love",
@@ -1237,14 +1221,14 @@ A photograph that had waited twenty years for the right ending.
     engagementQuestion: "Have you ever connected with someone in an unexpected way? What happened?",
 
     storyIntroduction:
-      "This incredible real love story began with a simple mistake—a text message sent to the wrong number. What followed was an unexpected friendship that blossomed across hundreds of miles and countless late-night conversations. For anyone who believes that love can find us in the most unlikely ways, this heartwarming tale of modern romance proves that destiny does not always follow a straight path. From a wrong number to a forever love, this story celebrates the beautiful unpredictability of life and the connections that change everything. If you need proof that magic still exists in the digital age, this real love story will restore your faith.",
+      "This incredible love story began with a simple mistake—a text message sent to the wrong number. What followed was an unexpected friendship that blossomed across hundreds of miles and countless late-night conversations. For anyone who believes that love can find us in the most unlikely ways, this heartwarming tale of modern romance proves that destiny does not always follow a straight path. From a wrong number to a forever love, this story celebrates the beautiful unpredictability of life and the connections that change everything. If you need proof that magic still exists in the digital age, this love story will restore your faith.",
 
 
   seoTitle:
-    "Emotional Real Love Story About A Wrong Number | LoveVerse",
+    "Emotional Love Story About A Wrong Number | LoveVerse",
 
   seoDescription:
-    "Read this heartwarming real love story about a wrong number, unexpected friendship, destiny, and finding forever love in the most unlikely way.",
+    "Read this heartwarming love story about a wrong number, unexpected friendship, destiny, and finding forever love in the most unlikely way.",
 
   sections: [
     {
@@ -1668,7 +1652,7 @@ Because sometimes the greatest love stories begin exactly where nobody was looki
 {
   slug: "the-seat-27a-love-story",
 
-  category: "Real Love",
+  category: "Relationship",
 
   title: "The Stranger In Seat 27A",
 
@@ -1678,9 +1662,7 @@ Because sometimes the greatest love stories begin exactly where nobody was looki
   excerpt:
     "A delayed flight, an unexpected conversation, and a chance encounter that changed two lives forever.",
 
-  readingTime: "18 min read",
-
-  views: "156K",
+  readingTime: "18 min read",
 
   featured: true,
     imageAlt:
@@ -1692,13 +1674,11 @@ Because sometimes the greatest love stories begin exactly where nobody was looki
       "airplane romance",
       "travel love story",
       "stranger on a flight",
-      "real love story",
+      "love story",
       "destination love",
       "chance meeting",
       "journey romance"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by real relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Real Love",
@@ -1720,14 +1700,14 @@ Because sometimes the greatest love stories begin exactly where nobody was looki
     engagementQuestion: "What is the most meaningful conversation you have ever had with a stranger while traveling?",
 
     storyIntroduction:
-      "This breathtaking real love story began on a delayed flight where two strangers found themselves seated beside each other at 30,000 feet. What started as casual conversation during unexpected turbulence transformed into a connection that would span years, cities, and countless adventures. For anyone who loves travel romance or believes that the best stories begin when plans go wrong, this narrative will captivate you. From a middle seat on a crowded plane to a lifetime of memories, this is a real love story about how the most important destinations are sometimes the ones we never planned to visit.",
+      "This breathtaking love story began on a delayed flight where two strangers found themselves seated beside each other at 30,000 feet. What started as casual conversation during unexpected turbulence transformed into a connection that would span years, cities, and countless adventures. For anyone who loves travel romance or believes that the best stories begin when plans go wrong, this narrative will captivate you. From a middle seat on a crowded plane to a lifetime of memories, this is a love story about how the most important destinations are sometimes the ones we never planned to visit.",
 
 
   seoTitle:
-    "Real Love Story About A Stranger On A Flight | LoveVerse",
+    "Love Story About A Stranger On A Flight | LoveVerse",
 
   seoDescription:
-    "An emotional real love story about meeting a stranger on a delayed flight and discovering that some people enter your life exactly when you need them most.",
+    "An emotional love story about meeting a stranger on a delayed flight and discovering that some people enter your life exactly when you need them most.",
 
   sections: [
     {
@@ -2177,7 +2157,7 @@ the stranger sitting beside you in Seat 27A becomes the love story you spend the
 {
   slug: "the-coffee-shop-promise",
 
-  category: "Real Love",
+  category: "Relationship",
 
   title: "The Promise We Made In A Small Coffee Shop",
 
@@ -2187,9 +2167,7 @@ the stranger sitting beside you in Seat 27A becomes the love story you spend the
   excerpt:
     "What started as a five-minute conversation in a quiet coffee shop became a promise that changed two lives forever.",
 
-  readingTime: "19 min read",
-
-  views: "173K",
+  readingTime: "19 min read",
 
   featured: true,
     imageAlt:
@@ -2200,14 +2178,12 @@ the stranger sitting beside you in Seat 27A becomes the love story you spend the
     tags: [
       "coffee shop romance",
       "promise story",
-      "real love story",
+      "love story",
       "healing love",
       "second chances",
       "emotional journey",
       "authentic connection"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by real relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Real Love",
@@ -2230,14 +2206,14 @@ the stranger sitting beside you in Seat 27A becomes the love story you spend the
     engagementQuestion: "What small promise has someone made to you that changed your life?",
 
     storyIntroduction:
-      "This powerful real love story proves that sometimes the most transformative connections begin during our lowest moments. When a stranger in a coffee shop asks a simple question—'Are you okay?'—it sparks a friendship that would heal, inspire, and ultimately change two lives forever. For anyone who has ever felt lost or wondered if things would get better, this emotional story of hope, promise, and rediscovery will resonate deeply. Follow along as two people build something beautiful from the ashes of difficult seasons, proving that real love often arrives when we least expect it and need it most.",
+      "This powerful love story proves that sometimes the most transformative connections begin during our lowest moments. When a stranger in a coffee shop asks a simple question—'Are you okay?'—it sparks a friendship that would heal, inspire, and ultimately change two lives forever. For anyone who has ever felt lost or wondered if things would get better, this emotional story of hope, promise, and rediscovery will resonate deeply. Follow along as two people build something beautiful from the ashes of difficult seasons, proving that real love often arrives when we least expect it and need it most.",
 
 
   seoTitle:
-    "Emotional Real Love Story About A Coffee Shop Promise | LoveVerse",
+    "Emotional Love Story About A Coffee Shop Promise | LoveVerse",
 
   seoDescription:
-    "A touching real love story about fate, second chances, unexpected friendship, and a promise made inside a small coffee shop that lasted forever.",
+    "A touching love story about fate, second chances, unexpected friendship, and a promise made inside a small coffee shop that lasted forever.",
 
   sections: [
     {
@@ -2697,7 +2673,7 @@ One Saturday morning at a time.
 {
   slug: "the-lost-wallet-that-found-love",
 
-  category: "Real Love",
+  category: "Relationship",
 
   title: "The Lost Wallet That Found Love",
 
@@ -2707,9 +2683,7 @@ One Saturday morning at a time.
   excerpt:
     "A lost wallet on a crowded city street led to an unexpected connection, proving that destiny often hides inside ordinary moments.",
 
-  readingTime: "20 min read",
-
-  views: "189K",
+  readingTime: "20 min read",
 
   featured: true,
     imageAlt:
@@ -2721,13 +2695,11 @@ One Saturday morning at a time.
       "lost and found love",
       "city romance",
       "honesty story",
-      "real love story",
+      "love story",
       "chance encounter",
       "everyday romance",
       "destiny"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by real relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Real Love",
@@ -2749,14 +2721,14 @@ One Saturday morning at a time.
     engagementQuestion: "What small act of kindness has led to an unexpected connection in your life?",
 
     storyIntroduction:
-      "This delightful real love story proves that sometimes the worst days lead to the best beginnings. When a stressful day gets even worse with a lost wallet, an unexpected act of honesty from a stranger sets off a chain of events that neither of them could have predicted. For anyone who believes in serendipity or simply loves a heartwarming tale of how small moments can change everything, this story will charm you. From a busy city street to a lifetime together, this real love story celebrates the beautiful truth that sometimes what we lose is exactly what leads us to what we needed most.",
+      "This delightful love story proves that sometimes the worst days lead to the best beginnings. When a stressful day gets even worse with a lost wallet, an unexpected act of honesty from a stranger sets off a chain of events that neither of them could have predicted. For anyone who believes in serendipity or simply loves a heartwarming tale of how small moments can change everything, this story will charm you. From a busy city street to a lifetime together, this love story celebrates the beautiful truth that sometimes what we lose is exactly what leads us to what we needed most.",
 
 
   seoTitle:
-    "Real Love Story About A Lost Wallet And Destiny | LoveVerse",
+    "Love Story About A Lost Wallet And Destiny | LoveVerse",
 
   seoDescription:
-    "An emotional real love story about honesty, fate, second chances, and how a lost wallet unexpectedly brought two strangers together forever.",
+    "An emotional love story about honesty, fate, second chances, and how a lost wallet unexpectedly brought two strangers together forever.",
 
   sections: [
     {

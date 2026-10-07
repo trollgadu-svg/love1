@@ -58,7 +58,7 @@ const article: Article = {
     "how-to-build-trust-in-a-relationship",
     "how-to-communicate-better-in-a-relationship",
     "how-to-build-emotional-intimacy",
-    "relationship-communication-tips",
+    "how-to-strengthen-a-relationship",
     "healthy-relationship-boundaries",
     "how-to-fix-a-relationship"
   ],

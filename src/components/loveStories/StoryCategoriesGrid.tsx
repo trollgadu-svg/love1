@@ -1,6 +1,6 @@
 const storyCategories = [
   {
-    name: "Real Love Stories",
+    name: "Relationship Stories",
     href: "/love-stories/real-love-stories",
     description: "Authentic relationships and genuine moments",
   },

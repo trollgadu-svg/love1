@@ -49,7 +49,7 @@ const article: Article = {
   ],
   relatedArticles: [
     "how-to-get-over-a-breakup-complete-guide",
-    "relationship-communication-tips",
+    "how-to-strengthen-a-relationship",
     "why-relationships-fail",
     "signs-someone-is-losing-interest",
     "relationship-anxiety",

@@ -258,8 +258,8 @@ export default function Under2000Page() {
           <p className="text-xs uppercase tracking-[0.35em] text-purple-600 mb-3 font-medium">Short Answer</p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-8">What can you get for ₹2,000?</h2>
           <div className="space-y-6 text-gray-700 leading-relaxed max-w-4xl mx-auto">
-            <p className="text-xl text-gray-800 font-light leading-relaxed">A ₹2,000 budget gives you plenty of flexibility. You can choose something practical for everyday use, a hobby-related gift, a creative item, a food or drink selection, or a small product that makes someone's routine easier.</p>
-            <p>The best choice depends less on the price and more on the recipient's interests, habits and needs. This budget works especially well for useful gifts, desk accessories, travel essentials, creative kits and small lifestyle upgrades.</p>
+            <p className="text-xl text-gray-800 font-light leading-relaxed">A ₹2,000 budget gives you plenty of flexibility. You can choose something practical for everyday use, a hobby-related gift, a creative item, a food or drink selection, or a small product that makes someone&apos;s routine easier.</p>
+            <p>The best choice depends less on the price and more on the recipient&apos;s interests, habits and needs. This budget works especially well for useful gifts, desk accessories, travel essentials, creative kits and small lifestyle upgrades.</p>
           </div>
         </div>
       </section>

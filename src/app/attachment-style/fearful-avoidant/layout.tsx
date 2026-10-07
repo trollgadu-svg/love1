@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Fearful-Avoidant Attachment Style Guide (2026) | LoveVerse",
   description:
-    "Explore fearful-avoidant (disorganized) attachment style: symptoms, causes, relationship challenges, and effective strategies for healing and developing secure attachments.",
+    "How fearful-avoidant attachment shows up in love — push-pull cycles, trust, conflict — with emotional-regulation tools and strategies for building consistency.",
 
   alternates: {
     canonical: "https://www.myloveverse.com/attachment-style/fearful-avoidant",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title: "Fearful-Avoidant Attachment Style Guide | LoveVerse",
-    description: "In-depth guide to fearful-avoidant attachment — understand the push-pull dynamic, childhood origins, and how to heal disorganized attachment patterns.",
+    description: "A practical guide to fearful-avoidant attachment: the four-stage push-pull cycle, trust tests, conflict, regulation tools, and building consistency — without the shame.",
     url: "https://www.myloveverse.com/attachment-style/fearful-avoidant",
     type: "website",
     siteName: "LoveVerse",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Fearful-Avoidant Attachment Style Guide (2026) | LoveVerse",
-    description: "In-depth guide to fearful-avoidant attachment — understand the push-pull dynamic, childhood origins, and how to heal disorganized attachment patterns.",
+    description: "A practical guide to fearful-avoidant attachment: the four-stage push-pull cycle, trust tests, conflict, regulation tools, and building consistency — without the shame.",
     images: ["/og/loveverse-og.jpg"],
   },
 };

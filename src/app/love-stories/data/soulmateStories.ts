@@ -12,9 +12,7 @@ export const soulmateStories = [
     excerpt:
       "Some people don't arrive loudly. They quietly become part of your soul.",
 
-    readingTime: "14 min read",
-
-    views: "146K",
+    readingTime: "14 min read",
 
     featured: true,
     imageAlt:
@@ -31,8 +29,6 @@ export const soulmateStories = [
       "destiny",
       "soul recognition"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by soulmate connection experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Soulmate",
@@ -299,9 +295,7 @@ it's a soul.
   excerpt:
     "Years before we met, she wrote a letter describing the person she hoped to find someday. Somehow, that letter described me.",
 
-  readingTime: "22 min read",
-
-  views: "271K",
+  readingTime: "22 min read",
 
   featured: true,
     imageAlt:
@@ -318,8 +312,6 @@ it's a soul.
       "soul recognition",
       "unexpected love"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by soulmate connection experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Soulmate",
@@ -784,9 +776,7 @@ it feels like coming home.
   excerpt:
     "Neither of us was looking for love. Yet beside a quiet river, two souls somehow recognized each other.",
 
-  readingTime: "24 min read",
-
-  views: "289K",
+  readingTime: "24 min read",
 
   featured: true,
     imageAlt:
@@ -803,8 +793,6 @@ it feels like coming home.
       "soul recognition",
       "finding peace"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by soulmate connection experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Soulmate",
@@ -1294,9 +1282,7 @@ And sometimes the soul you've been searching for your entire life is already sit
   excerpt:
     "Some people enter your life unexpectedly and somehow make every destination feel like home.",
 
-  readingTime: "25 min read",
-
-  views: "318K",
+  readingTime: "25 min read",
 
   featured: true,
     imageAlt:
@@ -1313,8 +1299,6 @@ And sometimes the soul you've been searching for your entire life is already sit
       "map of memories",
       "soul recognition"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by soulmate connection experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Soulmate",
@@ -1852,9 +1836,7 @@ it feels exactly like coming home.
   excerpt:
     "Out of thousands of messages, one simple voice note became the beginning of a soulmate story neither of us saw coming.",
 
-  readingTime: "26 min read",
-
-  views: "347K",
+  readingTime: "26 min read",
 
   featured: true,
     imageAlt:
@@ -1871,8 +1853,6 @@ it feels exactly like coming home.
       "unexpected love",
       "soul recognition"
     ],
-
-    editorialNote: "This story is an original LoveVerse narrative inspired by soulmate connection experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Soulmate",
@@ -2375,9 +2355,7 @@ that is something I will never lose.
   excerpt:
     "A song neither of us paid attention to at first somehow followed us through the most important moments of our lives.",
 
-  readingTime: "27 min read",
-
-  views: "392K",
+  readingTime: "27 min read",
 
   featured: true,
 

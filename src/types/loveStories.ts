@@ -11,7 +11,8 @@ export interface LoveStory {
   image: string;
   excerpt: string;
   readingTime: string;
-  views: string;
+  views?: string;
+  provenance?: string;
   featured: boolean;
   seoTitle: string;
   seoDescription: string;
@@ -37,6 +38,8 @@ export interface LoveStory {
   emotionalIntensity?: number;
   /** Mood of the story */
   mood?: string;
+  /** Story-specific FAQs, included only when they add genuine value */
+  faqs?: FAQItem[];
   /** Best paired with recommendation */
   bestReadWith?: string;
   /** Reading playlist suggestion */
@@ -47,8 +50,6 @@ export interface LoveStory {
   favoriteQuote?: string;
   /** Engagement question to prompt reader interaction */
   engagementQuestion?: string;
-  /** EEAT editorial note */
-  editorialNote?: string;
   /** Image alt text for the hero image */
   imageAlt?: string;
 }
@@ -93,7 +94,7 @@ export interface FAQItem {
   answer: string;
 }
 
-export type SortStrategy = "views" | "editorial" | "alphabetical" | "random";
+export type SortStrategy = "editorial" | "alphabetical" | "random";
 
 /** Gallery image type used by editorial components */
 export interface GalleryImage {

@@ -1,0 +1,221 @@
+{
+  slug: "starry-night-proposal",
+
+  category: "Night Proposal",
+
+  title: "Starry Night Proposal",
+
+  description:
+    "Plan a starry night proposal with moon phase planning, light pollution escape, blanket setups, star map atmosphere, long-exposure photography, cloud backups and cold weather strategy.",
+
+  image:
+    "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600&auto=format&fit=crop",
+
+  content:
+    "A starry night proposal puts the question under a sky vast enough to make it feel both tiny and eternal at the same time.",
+
+  longStory: `
+A stargazing proposal feels magical because the venue is infinite and free. Once your eyes adjust and the city hum drops away, the sky does what no decorator cannot — it makes people whisper.
+
+Planning actually begins with the moon, not the stars. A bright moon washes out everything fainter, so the richest skies come in the nights around new moon, when the Milky Way shows itself and the darkness feels total.
+
+Location is the second decision. Dark-sky sites sit well outside the city glow, so a blanket, two low chairs, a thermos and a red-light torch are the whole setup — and a star map or phone planetarium app turns the constellations into part of the speech.
+
+Photography gets interesting after dark. Long exposures turn the sky into texture but need a tripod and still subjects, so agree that the ring moment gets fast, high-ISO frames while the tripod handles the wide cosmic shots before and after.
+
+Cold is the only real enemy. Layer up, bring a heavier blanket than seems necessary and keep the speech short — frozen fingers cannot open ring boxes gracefully, and warmth is what lets the moment linger instead of ending early.
+`,
+  atmosphere:
+    "Dreamy • Peaceful • Magical • Romantic",
+
+  perfectFor:
+    "Couples who love calm nighttime experiences — quiet partners who feel closest under open sky and would rather have stars than spotlights for their proposal.",
+
+  setupIdeas: [
+    "Outdoor stargazing setup",
+    "Luxury blankets and pillows",
+    "Lantern lighting decor",
+    "Night sky photography",
+  ],
+
+  gallery: [
+    "https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?q=80&w=1600&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop",
+  ],
+
+  tips: [
+    "Choose clear weather",
+    "Avoid city light pollution",
+    "Bring warm blankets",
+    "Use soft lighting only",
+  ],
+
+  quickFacts: [
+    { label: "BEST FOR", value: "Calm night owls & dreamers" },
+    { label: "PLANNING TIME", value: "1-3 Weeks" },
+    { label: "BUDGET RANGE", value: "₹1,000 - ₹45,000 ($12 - $540)" },
+    { label: "DIFFICULTY", value: "Low" },
+    { label: "PRIVACY LEVEL", value: "Very high off-grid" },
+    { label: "PHOTO READY", value: "Tripod required" },
+  ],
+
+  prosCons: {
+    pros: [
+      "The sky supplies infinite scale for free",
+      "Dark, quiet sites feel genuinely private at any hour",
+      "New-moon planning is a romantic ritual in itself",
+      "Scales from a rooftop blanket to an off-grid glamping night",
+    ],
+    cons: [
+      "Clouds and moonlight can wash out the whole show",
+      "Cold and insects end evenings earlier than expected",
+      "Long-exposure photography needs a tripod and practice",
+      "Dark-sky sites mean driving after midnight on the way home",
+    ],
+  },
+
+  comparisonRows: [
+    { feature: "Location", budget: "Rooftop or backyard", mid: "Dark-sky site outside town", luxury: "Resort with observatory", bestValue: "mid" },
+    { feature: "Setup", budget: "Blanket and thermos", mid: "Chairs, rugs, lanterns", luxury: "Styled outdoor lounge" },
+    { feature: "Photography", budget: "Phone night mode", mid: "Pro with tripod", luxury: "Astro time-lapse plus portraits" },
+    { feature: "Budget", budget: "₹1,000 - ₹5,000", mid: "₹5,000 - ₹20,000", luxury: "₹20,000 - ₹70,000+" },
+    { feature: "Cloud risk", budget: "High", mid: "Medium", luxury: "Low with indoor backup", bestValue: "luxury" },
+  ],
+
+  planningGuide: `
+Check the moon before you check anything else. Plan around new moon for the darkest skies, or accept a brighter crescent if warmth matters more than the Milky Way — moon calendars are free and the difference they make is enormous.
+
+Escape the light pollution deliberately. Drive far enough that city glow disappears from the horizon, confirm the site is legal and safe to sit in after dark, and tell someone your plan — remote dark sites are wonderful precisely because nobody is there.
+
+Time your eyes and your astronomy. Arrive at least thirty minutes before you need the sky, let your eyes dark-adapt, and load a star map app so the constellations become part of the conversation rather than decoration.
+
+Build the setup for warmth first, beauty second. A ground sheet, two thick blankets, low chairs, a thermos of something hot, hand warmers, insect repellent and a red-light torch keep the evening alive long enough for the speech.
+
+Brief the photographer on night technique. Long exposures need a tripod and a still couple, so take the cosmic wides before the question, switch to fast high-ISO frames for the ring moment itself, and practise once at home where the stakes are zero.
+
+Set a cloud backup without telling your partner. If the sky closes, the same blanket moves to a rooftop, a planetarium evening or a window seat facing the stars — the mood survives clouds, and nobody has to pretend the rain was the plan.
+`,
+
+  proposalChecklist: [
+    "Moon phase checked and night selected",
+    "Dark-sky site confirmed legal and safe",
+    "Cloud forecast reviewed day-of",
+    "Ground sheet, blankets and warm layers packed",
+    "Thermos, hand warmers and repellent ready",
+    "Star map app downloaded and charged",
+    "Tripod and night settings tested",
+    "Cloud backup location chosen in silence",
+  ],
+
+  timeline: [
+    "1-3 weeks out: pick the night by moon phase",
+    "2 days out: check forecast and charge gear",
+    "Arrival: lay blankets, thermos open, eyes adapt",
+    "First dark: constellation tour and the speech",
+    "The moment: sky wide, ring out, question",
+    "After the yes: long exposures on the tripod",
+    "Late night: pack down, warm drive home",
+  ],
+
+  budgetBreakdown: [
+    { label: "Blankets, thermos and torches", range: "₹800 - ₹5,000 ($10 - $60)", details: "Ground sheet, warm layers, red-light torch and flasks. Most of it you already own at home." },
+    { label: "Transport to dark skies", range: "₹1,500 - ₹12,000 ($18 - $145)", details: "Fuel, a driver for the night or a night at a nearby stay. Distance from city glow is the real variable." },
+    { label: "Astro-aware photographer", range: "₹6,000 - ₹25,000 ($70 - $300)", details: "Night specialists carry tripods and fast glass, and often charge for a scouting hour around moonrise." },
+    { label: "Styled setup or resort stay", range: "₹8,000 - ₹60,000+ ($95 - $720+)", details: "Outdoor lounge styling, glamping or a resort with an observatory programme. Optional but transformative." },
+  ],
+
+  budgetHighlights: {
+    average: "₹5,000 - ₹25,000 (approx. $60 - $300)",
+    saving: "Drive somewhere dark with two blankets and a flask — the sky itself is the most expensive-looking part and it is free.",
+    luxury: "A dark-sky resort with private observatory session, styled outdoor lounge and an astro photographer for the night.",
+  },
+
+  costGuide: `
+This idea has the widest budget range on the page because its floor is nearly zero. A free dark-sky site, blankets from home and a phone on night mode produce a genuinely beautiful version. Money changes comfort, distance and how professionally the night is documented.
+
+The mid-range spends concentrate on transport to real darkness — which may mean a night's stay — and a photographer who understands long exposure. Luxury tiers add styled lounges, glamping and observatory access at dark-sky resorts.
+
+Figures are approximate and vary by destination and season. The only cost worth protecting is the way home: after hours in the cold, a warm vehicle or nearby room is a safety line, not a luxury.
+`,
+
+  photographyGuide: `
+Treat the night in two passes. The wide, glowing sky frames need a tripod, manual focus on infinity and ten-to-thirty-second exposures taken before the question — once the moment starts, the camera switches to fast, high-ISO handheld frames.
+
+Keep artificial light warm and low. A single lantern or string of warm bulbs gives faces shape without killing night vision or flattening the stars behind them, and every long exposure before the ring moment should happen while your partner is comfortably distracted by the sky.
+`,
+  photographyIdeas: [
+    "Couple silhouette beneath the Milky Way",
+    "Ring glinting against star-filled sky",
+    "Lantern-lit faces on the blanket",
+    "Long-exposure sky with two still figures",
+    "Thermos toast under constellations",
+  ],
+
+  decorationGuide: `
+Style the ground, never the sky. Layered rugs, floor cushions, a low lantern, warm string lights on a short stake and a thermos set on a wooden board make the foreground intentional while the stars stay the backdrop.
+
+Keep everything compact and wind-proof. Nothing tall, nothing pale that reflects a torch beam, and nothing that requires a long setup in the dark — the whole kit should deploy from one bag in five minutes so the night belongs to you, not to assembly.
+`,
+  commonMistakes: [
+    "Planning around a full moon without checking the phase",
+    "Standing under streetlights and wondering where the stars went",
+    "Forgetting cold, insects or the drive home after midnight",
+    "Attempting long exposures handheld and blaming the camera",
+    "Having no cloud backup and ending the evening disappointed",
+  ],
+
+  comparisonIdeas: [
+    "Starry night vs Campfire proposal",
+    "Starry night vs Mountain view proposal",
+    "Starry night vs Rooftop candlelight proposal",
+    "Starry night vs Aquarium proposal",
+  ],
+
+  destinationLinks: [
+    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
+    { label: "Low budget proposal ideas", href: "/proposal-ideas/low-budget-proposal-ideas" },
+    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
+    { label: "Campfire proposal", href: "/proposal-ideas/campfire-proposal" },
+    { label: "Museum proposal", href: "/proposal-ideas/museum-proposal" },
+  ],
+
+  luxuryUpgrades: [
+    "Dark-sky resort with observatory session",
+    "Styled outdoor lounge with floor seating",
+    "Astro photographer shooting the whole night",
+    "Overnight glamping under the Milky Way",
+    "Custom star map of your wedding night sky",
+  ],
+
+  proposalSpeech: {
+    short: "Under all these stars I keep thinking how small we are and how huge this feels. I want to be small with you forever. Marry me.",
+    romantic: "Every one of those stars took light years to reach us, and somehow you reached me in a single evening. Let us take the long way together, always. Will you marry me?",
+    luxury: "I found us the darkest sky in the country so that nothing could compete with the one question I wanted to ask beneath it. With the whole galaxy behind you, will you marry me and give our forever a sky of its own?",
+    emotional: "On clear nights like this I used to feel alone looking up, and now every star just makes me grateful you are standing next to me. You are my favourite person in any universe. Marry me.",
+  },
+
+  faqs: [
+    {
+      question: "Which moon phase should I plan a starry night proposal around?",
+      answer: "Plan around new moon for the darkest, most detailed skies — the nights just before and after a new moon are ideal. A bright moon washes out faint stars and the Milky Way entirely. Moon calendars are free and easy to check, so pick the date first and build everything else around it.",
+    },
+    {
+      question: "Where can I find truly dark skies?",
+      answer: "Drive until the city glow disappears from the horizon — national parks, high plateaus and remote countryside give the best skies, and dark-sky maps online show you the nearest pockets of darkness. Whichever site you choose, confirm it is legal and accessible after dark and tell someone your plan before you go.",
+    },
+    {
+      question: "What if the sky is cloudy on the night?",
+      answer: "Have a cloud backup ready and silent: the same blanket on a rooftop, a planetarium evening, or a window seat with a star map and the speech indoors. Astronomers check forecasts obsessively for exactly this reason, and a plan that survives clouds means nobody has to pretend the overcast sky was the intention.",
+    },
+    {
+      question: "How do I photograph a proposal under the stars?",
+      answer: "The wide sky frames need a tripod, manual focus and long exposures taken before the question; the ring moment itself needs fast, high-ISO handheld frames. Practise the long exposures at home first, keep a warm lantern for faces, and book a photographer who has shot astro work rather than hoping night mode is enough.",
+    },
+    {
+      question: "How do we stay warm during a night proposal?",
+      answer: "Layer before you feel cold: ground sheet, thick blankets, warm clothes, hand warmers, hot drinks in a flask and a wind layer packed. Keep the speech short and the ring box inside a jacket pocket until the last second — warmth is what lets the moment linger instead of ending with numb fingers.",
+    },
+  ],
+},
+

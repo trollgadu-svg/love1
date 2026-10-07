@@ -54,7 +54,7 @@ const article: Article = {
     "how-to-keep-a-relationship-strong",
     "how-to-resolve-conflict",
     "how-to-make-someone-feel-loved",
-    "relationship-communication-tips",
+    "how-to-build-trust-in-a-relationship",
   ],
   factChecked: true,
   factCheckedBy: "LoveVerse Relationship Editorial Team",

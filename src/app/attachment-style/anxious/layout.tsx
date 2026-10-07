@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Anxious Attachment Style Guide (2026) | LoveVerse",
   description:
-    "Learn about anxious attachment style: causes, signs, triggers, and how to build secure relationships. Complete guide with coping strategies and communication tips for anxious partners.",
+    "How anxious attachment shows up in love — reassurance seeking, overthinking, conflict, jealousy — with self-regulation tools, scripts, and partner guidance.",
 
   alternates: {
     canonical: "https://www.myloveverse.com/attachment-style/anxious",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title: "Anxious Attachment Style Guide | LoveVerse",
-    description: "Complete guide to anxious attachment style — understand the causes, recognize the signs, and learn how to build healthier, more secure relationships.",
+    description: "A practical guide to anxious attachment: the reassurance loop, overthinking, jealousy, strengths, and concrete ways to communicate without pushing your partner away.",
     url: "https://www.myloveverse.com/attachment-style/anxious",
     type: "website",
     siteName: "LoveVerse",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Anxious Attachment Style Guide (2026) | LoveVerse",
-    description: "Complete guide to anxious attachment style — understand the causes, recognize the signs, and learn how to build healthier, more secure relationships.",
+    description: "A practical guide to anxious attachment: the reassurance loop, overthinking, jealousy, strengths, and concrete ways to communicate without pushing your partner away.",
     images: ["/og/loveverse-og.jpg"],
   },
 };

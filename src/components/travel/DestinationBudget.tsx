@@ -66,7 +66,7 @@ export default function DestinationBudget({
 
             <h3 className="text-[#ff2f7b] font-black text-[clamp(28px,6vw,44px)] tracking-tight">{destination.budget}</h3>
 
-            <p className="mt-6 text-[#5d6475] text-[clamp(15px,1.9vw,18px)] leading-relaxed max-w-2xl mx-auto">Budget requirements vary depending on travel season, accommodation, dining preferences and experiences. Couples can choose from affordable romantic escapes to once-in-a-lifetime luxury honeymoon journeys.</p>
+            <p className="mt-6 text-[#5d6475] text-[clamp(15px,1.9vw,18px)] leading-relaxed max-w-2xl mx-auto">This is an indicative planning range, not a live quote. Actual costs vary with travel dates, exchange rates, accommodation, dining, transfers and activities; confirm current prices with providers before booking.</p>
 
           </div>
 
@@ -76,7 +76,7 @@ export default function DestinationBudget({
         {/* Luxury Quote */}
 
         <div className="mt-16 max-w-6xl mx-auto text-center">
-          <p className="text-[#09122C] italic text-[clamp(18px,2.2vw,28px)] leading-relaxed font-medium">The most valuable part of any journey is never the price — it's the memories created together.</p>
+          <p className="text-[#09122C] italic text-[clamp(18px,2.2vw,28px)] leading-relaxed font-medium">The most valuable part of any journey is never the price — it&apos;s the memories created together.</p>
         </div>
 
       </div>
