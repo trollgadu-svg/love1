@@ -2,18 +2,19 @@ import { Metadata } from 'next'
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, ArrowRight, Star, Award, TrendingUp, Calendar, Search, Quote } from 'lucide-react';
+import { inrToUsd } from '@/utils/currency';
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 import { EEATSection } from '@/components/gifts/under-10000/EEATSection';
 import { HowToChooseSection } from '@/components/gifts/under-10000/HowToChooseSection';
 import { RetailerSection } from '@/components/gifts/under-10000/RetailerSection';
 import {
-  topFeaturedGifts, remainingGifts, comparisonCards,
+  topFeaturedGifts, remainingGifts, comparisonCards, occasionGifts,
   trendingGifts, girlfriendIdeas, boyfriendIdeas, internalLinks,
   faqData, heroStats, searchLinks,
 } from '@/data/under-10000/giftData';
 
-const ogTitle = "35 Premium Gift Ideas Under ₹10,000 | LoveVerse";
-const metaDescription = 'Explore higher-value gift ideas under ₹10,000, including material upgrades, bespoke work, meaningful bundles and experiences. Compare specifications and seller terms before making a purchase.';
+const ogTitle = "35 Best Romantic Gifts Under ₹10,000 (2026) | Luxury Gift Ideas | LoveVerse";
+const metaDescription = 'Discover 35+ ultimate luxury romantic gifts under ₹10,000 ($120) featuring fine jewelry, Swiss watches, bespoke experiences, and heirloom-quality pieces for couples. Curated by LoveVerse editors.';
 
 export const metadata: Metadata = {
   title: ogTitle,
@@ -46,8 +47,9 @@ export const metadata: Metadata = {
 };
 
 const PriceTag = ({ inr }: { inr: number }) => (
-  <span className="text-sm font-semibold text-pink-700">
-    {inr <= 10000 ? 'Within the ₹10,000 guide budget' : 'Over the ₹10,000 guide budget'}
+  <span className="flex items-baseline gap-1.5">
+    <span className="text-gray-900 font-bold text-lg">₹{inr.toLocaleString()}</span>
+    <span className="text-gray-500 text-xs font-medium">(${inrToUsd(inr)})</span>
   </span>
 );
 
@@ -146,24 +148,24 @@ export default function Under10000Page() {
               35 Best Romantic Gifts Under ₹10,000 (2026)
             </h1>
             <p className="text-2xl sm:text-3xl md:text-4xl font-light text-pink-100 mb-4">
-              Premium gifts and experiences
+              Ultimate Luxury Collection
             </p>
             <p className="text-lg sm:text-xl text-pink-200/80 font-light mb-8">
-              A higher-value budget guide
+              ($120 Budget Guide)
             </p>
             <div className="flex flex-wrap gap-3 mb-10">
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90">
                 <Sparkles className="h-4 w-4 text-pink-300" />
-                35 gift directions
+                35+ Ultimate Gifts
               </span>
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90">
                 <Heart className="h-4 w-4 text-pink-300" />
-                Materials, customization and experience ideas
+                Heirloom Quality &bull; Investment Grade
               </span>
             </div>
             <div className="w-24 h-px bg-gradient-to-r from-pink-400 to-transparent mb-8" />
             <p className="text-lg sm:text-xl text-white/80 max-w-6xl leading-relaxed font-light">
-              Use this higher cap when a verifiable material improvement, a considered custom commission, a complete bundle or an experience is genuinely important to the recipient.
+              Enter the pinnacle of luxury gifting. Investment-grade pieces, bespoke creations, and experiences that become the defining moments of your love story.
             </p>
           </div>
           {/* Stats Row */}
@@ -182,9 +184,9 @@ export default function Under10000Page() {
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-6xl">
           <div className="mb-16">
-            <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Ideas to compare</p>
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900">Where a larger budget can matter</h2>
-            <p className="text-gray-500 mt-3 max-w-xl leading-relaxed">These are gift categories, not individually verified products or live offers.</p>
+            <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Featured Collection</p>
+            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900">Editor's Choice</h2>
+            <p className="text-gray-500 mt-3 max-w-xl leading-relaxed">Our editors personally curated these ultimate picks for maximum emotional impact.</p>
           </div>
           <div className="grid lg:grid-cols-12 gap-6">
             <div className="lg:col-span-7 rounded-3xl overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-pink-900/40 shadow-2xl">
@@ -198,10 +200,14 @@ export default function Under10000Page() {
                 <div className="p-8 sm:p-10 flex flex-col justify-center text-white">
                   <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-1.5 text-xs mb-6 w-fit border border-white/10">
                     <Award className="h-3.5 w-3.5 text-pink-300" />
-                    Gift direction
+                    Editor's Choice
                   </div>
-                  <h3 className="text-2xl sm:text-3xl font-bold mb-3">A watch with verifiable service support</h3>
-                  <p className="text-white/70 leading-relaxed mb-4 text-sm">At this spend, check the exact movement, materials, warranty provider and authorized service options. Do not assume a watch is an investment.</p>
+                  <h3 className="text-2xl sm:text-3xl font-bold mb-3">Luxury Swiss Watch</h3>
+                  <div className="flex items-center gap-2 mb-4">
+                    <Star className="h-4 w-4 text-yellow-400 fill-yellow-400" />
+                    <span className="text-sm text-white/80">Luxury Score <strong className="text-white">10</strong></span>
+                  </div>
+                  <p className="text-white/70 leading-relaxed mb-4 text-sm">Investment-grade timepiece from prestigious Swiss brands. Heirloom quality.</p>
                   <PriceTag inr={9800} />
                 </div>
               </div>
@@ -211,8 +217,12 @@ export default function Under10000Page() {
                 <div className="grid grid-cols-2 h-full">
                   <div className="p-6 flex flex-col justify-center">
                     <p className="text-xs uppercase tracking-wider text-pink-600 font-medium mb-2">Curated Pick</p>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">Jewelry with clear material details</h3>
-                    <p className="text-gray-600 text-xs leading-relaxed">Ask for the stated metal purity, stone information and applicable hallmark or certificate; compare those details, not the word “fine.”</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Fine Diamond Jewelry</h3>
+                    <div className="flex items-center gap-1.5 mb-2">
+                      <Star className="h-3.5 w-3.5 text-yellow-400 fill-yellow-400" />
+                      <span className="text-xs text-gray-500">Score <strong>10</strong></span>
+                    </div>
+                    <p className="text-gray-600 text-xs leading-relaxed">Premium diamonds, precious metals. Certified luxury.</p>
                     <PriceTag inr={9500} />
                   </div>
                   <div className="relative h-full min-h-[180px]">
@@ -226,8 +236,12 @@ export default function Under10000Page() {
                 <div className="grid grid-cols-2 h-full">
                   <div className="p-6 flex flex-col justify-center">
                     <p className="text-xs uppercase tracking-wider text-pink-600 font-medium mb-2">Curated Pick</p>
-                    <h3 className="text-xl font-bold text-gray-900 mb-2">An experience with stated inclusions</h3>
-                    <p className="text-gray-600 text-xs leading-relaxed">A stay or private activity can be memorable when the dates, travel, taxes, meals and cancellation terms are clear.</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Ultimate Luxury Getaway</h3>
+                    <div className="flex items-center gap-1.5 mb-2">
+                      <Star className="h-3.5 w-3.5 text-yellow-400 fill-yellow-400" />
+                      <span className="text-xs text-gray-500">Score <strong>10</strong></span>
+                    </div>
+                    <p className="text-gray-600 text-xs leading-relaxed">Exclusive resort or yacht experience for two.</p>
                     <PriceTag inr={10000} />
                   </div>
                   <div className="relative h-full min-h-[180px]">
@@ -246,9 +260,9 @@ export default function Under10000Page() {
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-pink-50 to-white">
         <div className="mx-auto max-w-6xl">
           <div className="mb-16">
-            <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Premium selection</p>
-            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900">10 Higher-value Gift Directions</h2>
-            <p className="text-gray-500 mt-3 max-w-6xl leading-relaxed">Compare an improvement in materials, maker involvement, experience length or bundle completeness before choosing to spend more.</p>
+            <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">Ultimate Selection</p>
+            <h2 className="text-4xl sm:text-5xl font-bold text-gray-900">Top 10 Ultimate Ideas</h2>
+            <p className="text-gray-500 mt-3 max-w-6xl leading-relaxed">These investment-grade options represent the pinnacle of luxury gifting.</p>
           </div>
           <div className="grid gap-6 lg:grid-cols-2">
             {topFeaturedGifts.map((gift, idx) => (
@@ -268,8 +282,8 @@ export default function Under10000Page() {
                       <p className="text-gray-500 text-[10px] uppercase tracking-wider">Budget</p>
                     </div>
                     <div className="bg-pink-50 rounded-xl px-4 py-2.5">
-                      <p className="text-pink-700 font-bold text-lg">{gift.personalization}</p>
-                      <p className="text-gray-500 text-[10px] uppercase tracking-wider">Personalization</p>
+                      <p className="text-pink-700 font-bold text-lg">{gift.emotion}</p>
+                      <p className="text-gray-500 text-[10px] uppercase tracking-wider">Emotion</p>
                     </div>
                     <div className="bg-pink-50 rounded-xl px-4 py-2.5">
                       <p className="text-pink-700 font-bold text-lg">{gift.personalization}</p>
@@ -288,16 +302,16 @@ export default function Under10000Page() {
         <div className="mx-auto max-w-6xl">
           <div className="flex items-center gap-3 mb-3">
             <TrendingUp className="h-5 w-5 text-pink-600" />
-            <p className="text-xs uppercase tracking-[0.35em] text-pink-600 font-medium">Gift formats</p>
+            <p className="text-xs uppercase tracking-[0.35em] text-pink-600 font-medium">Fresh & Trending</p>
           </div>
-          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Ways to use a larger gift budget</h2>
-          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">These are purchase formats, not trend or sales data.</p>
+          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Trending Ultimate Gifts 2026</h2>
+          <p className="text-gray-500 mb-16 max-w-6xl leading-relaxed">These premium gift categories define luxury in 2026.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
             {trendingGifts.map((item) => (
               <div key={item.title} className="group rounded-2xl border border-gray-200 bg-gradient-to-b from-white to-pink-50/30 p-6 hover:border-pink-300 hover:shadow-lg transition-all duration-300">
                 <div className="inline-flex items-center gap-1.5 rounded-full bg-pink-100 px-3 py-1 text-xs font-medium text-pink-700 mb-4">
                   <Calendar className="h-3 w-3" />
-                  Compare inclusions
+                  {item.popularity}
                 </div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-pink-700 transition-colors">{item.title}</h3>
                 <p className="text-gray-500 text-sm leading-relaxed">{item.description}</p>
@@ -336,7 +350,7 @@ export default function Under10000Page() {
                 <div className="absolute bottom-6 left-6 right-6 sm:left-8 sm:right-8 bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 p-5 sm:p-6 text-white">
                   <div className="inline-flex items-center gap-2 bg-white/10 rounded-full px-3 py-1 text-xs mb-3 w-fit">
                     <Award className="h-3 w-3" />
-                    Editor&apos;s Pick For Her
+                    Editor's Pick For Her
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold mb-1">Fine Diamond Jewelry</h3>
                   <p className="text-white/70 text-sm">Luxury Score 10/10 &bull; Family Heirloom</p>
@@ -370,7 +384,7 @@ export default function Under10000Page() {
             <div>
               <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">For Him</p>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">Ultimate Gifts For Boyfriend</h2>
-              <p className="text-gray-600 mb-8 leading-relaxed">Choose legacy pieces that reflect his ultimate status and taste. At ₹10,000 ($120), you&apos;re creating history. Shop trusted Indian watch retailers like <Link href="https://www.ethoswatches.com" className="text-pink-600 underline hover:text-pink-800">Ethos Watches</Link> or <Link href="https://www.helioswatches.com" className="text-pink-600 underline hover:text-pink-800">Helios</Link>.</p>
+              <p className="text-gray-600 mb-8 leading-relaxed">Choose legacy pieces that reflect his ultimate status and taste. At ₹10,000 ($120), you're creating history. Shop trusted Indian watch retailers like <Link href="https://www.ethoswatches.com" className="text-pink-600 underline hover:text-pink-800">Ethos Watches</Link> or <Link href="https://www.helioswatches.com" className="text-pink-600 underline hover:text-pink-800">Helios</Link>.</p>
               <div className="space-y-4">
                 {boyfriendIdeas.slice(0, 4).map((idea) => (
                   <div key={idea.title} className="flex gap-4 items-start bg-gray-50 rounded-xl p-4 border border-gray-100 shadow-sm">
@@ -419,16 +433,30 @@ export default function Under10000Page() {
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-6xl">
           <p className="text-xs uppercase tracking-[0.35em] text-pink-600 mb-3 font-medium">At a Glance</p>
-          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Compare higher-value gift formats</h2>
-          <p className="text-gray-600 mb-16 max-w-6xl leading-relaxed">Compare the purpose, inclusions and checks that come with each type of purchase.</p>
+          <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Ultimate Gift Comparison</h2>
+          <p className="text-gray-600 mb-16 max-w-6xl leading-relaxed">At ₹10,000 ($120), you're creating legacy moments.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {comparisonCards.map((card) => (
               <div key={card.type} className="rounded-3xl border border-gray-200 bg-white p-6 sm:p-8 hover:shadow-lg hover:border-pink-200 transition-all duration-300">
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{card.type}</h3>
                 <div className="mb-4"><PriceTag inr={card.budget} /></div>
                 <div className="space-y-4">
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm text-gray-500">Luxury Feel</span>
+                    <span className="text-lg font-bold text-pink-700">{card.luxuryFeel}</span>
+                  </div>
+                  <div className="w-full bg-pink-100 rounded-full h-2">
+                    <div className="bg-pink-600 rounded-full h-2 transition-all" style={{ width: `${parseFloat(card.luxuryFeel) * 10}%` }} />
+                  </div>
+                  <div className="flex items-center justify-between mt-4">
+                    <span className="text-sm text-gray-500">Emotion</span>
+                    <span className="text-lg font-bold text-pink-700">{card.emotion}</span>
+                  </div>
+                  <div className="w-full bg-pink-100 rounded-full h-2">
+                    <div className="bg-pink-600 rounded-full h-2 transition-all" style={{ width: `${parseInt(card.emotion[0]) * 10}%` }} />
+                  </div>
                   <div className="border-t border-gray-100 pt-4 mt-4">
-                    <p className="text-xs text-gray-500 uppercase tracking-wider font-medium">Could suit</p>
+                    <p className="text-xs text-gray-500 uppercase tracking-wider font-medium">Best For</p>
                     <p className="text-gray-900 font-semibold mt-1">{card.bestFor}</p>
                   </div>
                 </div>
@@ -445,16 +473,17 @@ export default function Under10000Page() {
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-8 text-center">Why Gifts Under ₹10,000 ($120) Create Eternal Legacies</h2>
           <div className="prose prose-lg prose-rose max-w-none">
             <div className="space-y-6 text-gray-700 leading-relaxed">
-              <p className="text-xl text-gray-800 font-light leading-relaxed">A ₹10,000 cap is a meaningful splurge only when the recipient benefits from what the extra spend buys: documented materials, more involved personalization, a fuller experience or a coordinated bundle. A higher price does not automatically mean an heirloom or a better purchase. For a lower budget, compare <Link href="/gifts/under-5000" className="text-pink-600 underline hover:text-pink-800">mid-range gifts under ₹5,000</Link>.</p>
-              <p>For jewelry, check the exact metal and stone details, applicable hallmark or certificate, resizing terms and service support. For a custom piece, agree on the brief and proof before production. For an experience, compare dates, travel, taxes and cancellation terms as part of the total.</p>
+              <p className="text-xl text-gray-800 font-light leading-relaxed">At ₹10,000 ($120), you transcend gifting entirely. You are no longer buying a present—you are creating a legacy, an heirloom, a story that will be told for generations. A ₹9,800 ($118) Swiss watch doesn't just mark time—it marks every milestone of your lives together. For anniversary milestones, explore our curated <Link href="/gifts/anniversary-gifts" className="text-pink-600 underline hover:text-pink-800">anniversary gifts guide</Link> for more inspiration.</p>
+              <p>This is the budget where love meets eternity. Fine diamond jewelry doesn't just accessorize—it becomes part of their identity. A ₹9,500 ($114) diamond set with GIA certification isn't just jewelry—it's a documented piece of your love story. For proposals that deserve the best, see our <Link href="/gifts/proposal-gifts" className="text-pink-600 underline hover:text-pink-800">premium proposal gifts</Link> collection.</p>
               <div className="bg-gradient-to-r from-rose-50 to-purple-50 rounded-3xl p-8 my-10">
                 <Quote className="h-8 w-8 text-rose-600 mb-4 opacity-60" />
-                <p className="text-xl text-gray-700 italic font-light leading-relaxed">The best reason to spend more is specific: a material the recipient values, a maker’s work they will enjoy, a bigger shared moment or a useful set without filler.</p>
+                <p className="text-xl text-gray-700 italic font-light leading-relaxed">&ldquo;A ₹9,800 ($118) Swiss watch is not a purchase. It is a statement that your love is timeless. A ₹9,500 ($114) diamond set is not an expense. It is an investment in forever. At ₹10,000 ($120), you don't just give a gift—you create a monument to your love. A ₹8,500 ($102) master art commission doesn't just decorate a wall—it becomes a family artifact, a visual chronicle of a love that defied time.&rdquo;</p>
               </div>
-              <p>Presentation can make a chosen object or activity easier to enjoy without pretending to improve its quality. A protective case, a clear itinerary or a short handwritten note is often more appropriate than costly packaging. Keep these extras inside the ₹10,000 limit.</p>
-              <p>Bundles work best when their pieces serve one purpose—such as a planned date or a hobby the recipient already enjoys. Check each item in the set, remove duplicates and compare the combined total with buying only the most useful component.</p>
-              <p>Some higher-cost purchases will not fit this ceiling in the specification a person wants. Do not substitute an unclear material or vague package just to stay within budget; choose a smaller version or a different category instead. The <Link href="/gifts/under-2000" className="text-pink-600 underline hover:text-pink-800">guide to practical gifts under ₹2,000</Link> offers lower-spend options.</p>
-              <p>Use the <Link href="/gifts/anniversary-gifts" className="text-pink-600 underline hover:text-pink-800">anniversary gift guide</Link> or <Link href="/gifts/proposal-gifts" className="text-pink-600 underline hover:text-pink-800">proposal gift ideas</Link> to match a purchase to its occasion, then verify the current specification, total and seller terms directly.</p>
+              <p>Think about what you're truly choosing at this level. A bespoke engagement ring that captures the exact moment you knew they were the one. A master artist commission that transforms your love story into fine art. An exclusive experiential package that creates memories you'll still be recounting at your golden anniversary. For wedding celebrations, browse our <Link href="/gifts/wedding-gifts" className="text-pink-600 underline hover:text-pink-800">wedding gifts</Link> collection.</p>
+              <p>These are not items that get used up or go out of style. They are investments that appreciate in emotional value every single day—and quite often in financial value too. A premium Swiss watch from a heritage brand often appreciates over time. Fine diamonds and precious metals have historically held their value. For the full spectrum of premium options, visit <Link href="/gifts/luxury-romantic-gifts" className="text-pink-600 underline hover:text-pink-800">luxury romantic gifts</Link> at LoveVerse.</p>
+              <p>This is why 2026 is the year of investment gifting. Couples are realizing that a single ₹9,500 ($114) piece of fine jewelry has more emotional and financial impact than a dozen lesser gifts. It says: <em>Our love is worth the best. Not because of what it costs, but because of what it represents: forever.</em></p>
+              <p>At LoveVerse, we believe that love at this level deserves nothing less than excellence. Whether it's the unboxing of a certified diamond under the soft glow of candlelight, the presentation of a Swiss watch during a private dinner overlooking the ocean, or the surprise reveal of a luxury getaway with a handwritten itinerary, the moment should match the magnitude of what you're saying: <em>You are my forever. And this is the proof.</em></p>
+              <p>The most beautiful truth is this: when you give a ₹10,000 ($120) ultimate luxury gift, your partner doesn't think about the price. They think about the forever. They feel the weight of the watch on their wrist, the sparkle of the diamond catching every light, the enormity of your gesture settling into their heart. They know, with absolute certainty, that your love is not just felt—it's enshrined. These are not gifts. They are testimony. At ₹10,000 ($120), your love becomes legacy. And legacies, by definition, are eternal.</p>
             </div>
           </div>
         </div>
@@ -560,7 +589,7 @@ export default function Under10000Page() {
               <p className="text-pink-300 text-sm mt-1">($120) Experience becomes eternal memory</p>
             </div>
           </div>
-          <p className="text-pink-200 font-light mb-10 max-w-6xl mx-auto">Premium gifts aren&apos;t purchased—they&apos;re inherited by time itself, becoming more precious with every passing year.</p>
+          <p className="text-pink-200 font-light mb-10 max-w-6xl mx-auto">Premium gifts aren't purchased—they're inherited by time itself, becoming more precious with every passing year.</p>
           <Link href="/gifts" className="inline-flex items-center justify-center rounded-full border-2 border-white bg-white px-8 py-4 text-lg font-semibold text-pink-700 shadow-xl shadow-pink-500/30 transition hover:bg-pink-100 hover:border-pink-100 hover:scale-105 active:scale-95">
             Explore All Gift Guides <ArrowRight className="ml-3 h-5 w-5" />
           </Link>

@@ -1,97 +1,6 @@
 ﻿"use client";
 
 import { dateIdeas } from "@/data/dateIdeas";
-import type { DateIdea } from "@/types/dateIdea";
-
-const sunsetSailboatReasons: Record<string, string> = {
-  Anniversary:
-    "the changing horizon gives a milestone celebration time for reflection as well as a shared experience.",
-  Romantic:
-    "the open-water view gives the couple a shared focus while leaving room for conversation.",
-  Luxury:
-    "the sailing experience itself makes the evening feel considered, with sunset as its natural centerpiece.",
-  "Beach Date Ideas":
-    "it carries a coastal date beyond the shoreline and onto the water.",
-  Travel:
-    "it makes exploring the destination part of the date rather than just its backdrop.",
-  Proposal:
-    "the fading light offers a natural pause for a personal moment, provided both partners enjoy being on the water.",
-  Honeymoon:
-    "it adds a quiet shared excursion between exploring the destination.",
-  "Valentine's Day":
-    "it gives the celebration a shared setting without making the date depend on a gift.",
-  Summer:
-    "the open-air setting and late light suit a warm-season plan.",
-  Outdoor:
-    "it keeps the date outdoors while the view changes around the couple.",
-  "Date Night":
-    "it turns an evening plan into a shared journey instead of another fixed stop.",
-  Birthday:
-    "it makes the celebration an experience to share rather than just another dinner.",
-  "First Date":
-    "it gives the couple a shared activity to talk about, if both are comfortable on a boat.",
-  "Long Distance":
-    "for couples meeting in person, it makes a reunion feel like time set aside for one another.",
-  "At Home":
-    "as a clear-weather change of scene, it gives the couple a shared view and time to talk.",
-  Indoor:
-    "as a clear-weather alternative to staying in, it gives the couple an activity and a shared view.",
-  "Cheap Date Ideas":
-    "it is only a fit when a suitable local sailing option matches the couple's budget; the draw is the shared view, not a guaranteed low cost.",
-  Cute:
-    "the changing colors and shared view give the outing a playful, memorable focal point.",
-  Winter:
-    "when local conditions allow, it offers a crisp open-air alternative with the sunset as a shared focal point.",
-  "Rainy Day":
-    "as a clear-weather alternative to an indoor plan, it gives the couple a shared view on the water.",
-  "Double Date":
-    "it can suit a double date when the boat and operator accommodate the group, giving everyone a shared sunset to enjoy.",
-  Christmas:
-    "it offers an outdoor alternative to seasonal plans, with the sunset giving the evening a shared focal point.",
-};
-
-const anniversaryHikeDescriptions: Record<string, string> = {
-  "anniversary-date-ideas":
-    "For an anniversary, the shared climb gives the day a sense of progress, while a summit picnic leaves room to reflect together.",
-  "sunset-sailboat-anniversary":
-    "As a land-based alternative to a sunset sail, the hike makes the anniversary about reaching a viewpoint together before slowing down over a picnic.",
-  "private-cooking-class-anniversary":
-    "After celebrating through a meal made together, a mountain picnic offers a different shared ritual: working toward a viewpoint and eating outdoors.",
-  "luxury-spa-wellness-anniversary":
-    "For couples who want activity alongside a restorative celebration, the hike adds a shared physical challenge before a relaxed picnic.",
-  "mountain-picnic-hike-anniversary":
-    "A mountain picnic hike marks an anniversary through shared effort and a quiet meal at the end of the trail.",
-  "city-culture-evening-anniversary":
-    "It offers a landscape-focused alternative to an evening among city culture, with the walk itself creating time to talk.",
-  "cozy-home-movie-night-anniversary":
-    "For couples weighing a night in, the hike provides an active outdoor alternative and a picnic keeps the celebration unhurried.",
-  "vineyard-wine-tasting-anniversary":
-    "It trades a tasting-room setting for a shared walk and picnic, making the anniversary about the journey to the view as well as the meal.",
-  "rooftop-stargazing-anniversary":
-    "The hike makes a daytime counterpart to rooftop stargazing: a shared route and viewpoint rather than a night spent watching the sky.",
-  "art-gallery-workshop-anniversary":
-    "It shifts the anniversary from a creative indoor experience to a shared outdoor challenge, followed by time to enjoy the view together.",
-  "riverfront-sunset-cruise-anniversary":
-    "As an active alternative to a river cruise, the hike lets the couple reach a viewpoint together and pause for a picnic.",
-};
-
-function getRelatedExcerpt(item: DateIdea, currentIdea: DateIdea): string {
-  if (item.slug === "sunset-sailboat-anniversary") {
-    const reason =
-      sunsetSailboatReasons[currentIdea.category] ??
-      "the changing horizon gives the couple a shared focus and space for conversation.";
-    return `The ${currentIdea.title.toLowerCase()} theme can include a sunset sailboat because ${reason}`;
-  }
-
-  if (item.slug === "mountain-picnic-hike-anniversary") {
-    return (
-      anniversaryHikeDescriptions[currentIdea.slug] ??
-      `For ${currentIdea.title.toLowerCase()}, a mountain hike pairs the shared effort of reaching a viewpoint with time to pause over a picnic.`
-    );
-  }
-
-  return item.excerpt;
-}
 
 export default function RelatedDateIdeas({
   currentSlug,
@@ -173,7 +82,7 @@ export default function RelatedDateIdeas({
                   {item.title}
                 </h3>
                 <p className="mt-0.5 text-[10px] text-white/40 leading-4 line-clamp-1">
-                  {getRelatedExcerpt(item, currentIdea)}
+                  {item.excerpt}
                 </p>
                 <div className="mt-1.5 flex items-center gap-2 text-[8px] text-white/30">
                   <span className="text-amber-400">❤️</span>
@@ -219,7 +128,7 @@ export default function RelatedDateIdeas({
               </h3>
 
               <p className="mt-2 text-xs md:text-sm text-white/40 leading-6 line-clamp-2">
-                {getRelatedExcerpt(item, currentIdea)}
+                {item.excerpt}
               </p>
 
               <div className="mt-3 md:mt-4 flex items-center gap-3 text-[10px] md:text-xs text-white/30">

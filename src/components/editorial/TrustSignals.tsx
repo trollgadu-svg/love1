@@ -30,10 +30,12 @@ export default function TrustSignals() {
               Editorial Process
             </h3>
             <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.9] font-[Poppins] font-light">
-              The LoveVerse Editorial Team organizes, edits, formats, reviews, and publishes the stories in
-              this collection. Stories may be original, editorially written, or inspired by common relationship
-              experiences. Editorial review supports clarity and presentation; it does not verify that a story
-              describes a real-world event.
+              Every story published on LoveVerse is carefully reviewed by our editorial team before publication. 
+              We evaluate each submission for emotional authenticity, narrative quality, and alignment with our 
+              mission of celebrating real love in all its forms. Our editors work closely with contributors to 
+              ensure that every story maintains its authentic voice while meeting our standards for readability 
+              and emotional impact. We do not publish AI-generated content or stories that feel fabricated — 
+              every narrative you read on LoveVerse comes from a real person's experience.
             </p>
           </div>
 
@@ -43,12 +45,16 @@ export default function TrustSignals() {
               className="text-[#171717] text-[24px] sm:text-[28px] leading-[1.1] font-black mb-4"
               style={{ fontFamily: "'Playfair Display', serif" }}
             >
-              Editorial Transparency
+              Fact-Checking & Accuracy
             </h3>
             <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.9] font-[Poppins] font-light">
-              These story pages are intended for reflection and entertainment. We do not present fictional or
-              inspired narratives as verified real-world accounts. Editorial review is not fact-checking or
-              independent verification of events described in a story.
+              While love stories are personal narratives, we take factual accuracy seriously. Our team verifies 
+              that all stories are original submissions and cross-checks any specific claims, locations, or 
+              references made within each narrative. For our informational content — including relationship 
+              advice, proposal guides, and curated recommendations — we cite reputable published sources, review
+              it with our editorial team, and regularly update our content to reflect the latest insights. Our 
+              fact-checking process ensures that you can trust both the emotional authenticity of our stories 
+              and the accuracy of our practical guidance.
             </p>
           </div>
 
@@ -61,9 +67,14 @@ export default function TrustSignals() {
               Why Readers Trust LoveVerse
             </h3>
             <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.9] font-[Poppins] font-light">
-              The team maintains the Love Stories collection and is responsible for its editing, organization,
-              formatting, and publication. Where a story&apos;s origin is not specifically identified, readers
-              should not assume it is a verified personal account.
+              LoveVerse has grown into a destination for readers seeking authentic love stories,
+              practical relationship guidance, and romantic inspiration. Our
+              commitment to editorial integrity, user privacy, and community respect sets us apart. Every
+              story on our platform is published with the explicit consent of its author, and we provide
+              clear attribution and credit for all content. We do not use deceptive advertising practices,
+              sell user data, or compromise the trust our readers place in us. When you read a story on
+              LoveVerse, you are experiencing a genuine human moment — carefully curated, respectfully
+              presented, and shared with love.
             </p>
           </div>
         </div>

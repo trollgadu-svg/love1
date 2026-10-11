@@ -38,11 +38,10 @@ function isPaginationPage(slug: string): boolean {
 }
 
 function getProposalDate(proposal: ProposalIdea): { published: string; modified: string } | null {
-  const record = proposal as Record<string, unknown>;
-  if (record.datePublished || record.dateModified) {
+  if ((proposal as any).datePublished || (proposal as any).dateModified) {
     return {
-      published: (record.datePublished as string) ?? "2026-01-15",
-      modified: (record.dateModified as string) ?? "2026-07-11",
+      published: (proposal as any).datePublished ?? "2026-01-15",
+      modified: (proposal as any).dateModified ?? "2026-07-11",
     };
   }
   return null;
@@ -152,7 +151,7 @@ const DEFAULT_TIMELINE = [
   "Planning Week", "Book Location", "Prepare Decorations", "Sunset Arrival", "Proposal Moment", "Celebrate Together",
 ];
 
-const DEFAULT_BUDGET_BREAKDOWN: Array<{ label: string; range: string; details?: string }> = [
+const DEFAULT_BUDGET_BREAKDOWN = [
   { label: "Budget Friendly", range: "$200-$500" },
   { label: "Mid Range", range: "$500-$2000" },
   { label: "Luxury", range: "$2000-$10000+" },
@@ -383,12 +382,6 @@ export default async function ProposalDetailPage({ params }: Props) {
 
   const readingTime = calculateReadingTime(getAllTextContent(proposal));
   const proposalDate = getProposalDate(proposal);
-
-  // Entries that ship bespoke pros/cons opt into the page-specific extended
-  // sections (setup checklist, decoration, mistakes, alternatives, cost
-  // narrative and photography detail). Pages without hand-written content for
-  // those sections keep rendering the shared template exactly as before.
-  const hasPageSpecificGuide = Boolean(proposal.prosCons);
   const canonicalUrl = `${SITE_URL}/proposal-ideas/${proposal.slug}`;
   const rawShareText = `Planning a ${proposal.title} proposal? Get inspired →`;
   const shareText = encodeURIComponent(rawShareText);
@@ -415,8 +408,8 @@ export default async function ProposalDetailPage({ params }: Props) {
     mainEntityOfPage: canonicalUrl,
   };
   if (proposalDate) {
-    articleSchema.datePublished = proposalDate.published;
-    articleSchema.dateModified = proposalDate.modified;
+    (articleSchema as any).datePublished = proposalDate.published;
+    (articleSchema as any).dateModified = proposalDate.modified;
   }
 
   const breadcrumbSchema = {
@@ -441,23 +434,11 @@ export default async function ProposalDetailPage({ params }: Props) {
     ],
   };
 
-  const howToStepParagraphs =
-    hasPageSpecificGuide && proposal.planningGuide
-      ? proposal.planningGuide.split("\n\n").filter((paragraph) => paragraph.trim().length > 0)
-      : null;
-
   const howToSchema = {
     "@type": "HowTo",
     name: `How To Plan A ${proposal.title} Proposal`,
     description: `Step-by-step guide to planning a ${proposal.title} proposal.`,
-    step: howToStepParagraphs
-      ? howToStepParagraphs.map((paragraph, index) => ({
-          "@type": "HowToStep",
-          position: index + 1,
-          name: paragraph.split(".")[0].trim(),
-          text: paragraph,
-        }))
-      : [
+    step: [
       { "@type": "HowToStep", position: 1, name: "Choose Your Location", text: "Select a setting that feels personal and cinematic." },
       { "@type": "HowToStep", position: 2, name: "Book Vendors", text: "Reserve photographer, decorators and venue 2-3 weeks ahead." },
       { "@type": "HowToStep", position: 3, name: "Prepare Your Speech", text: "Write a heartfelt proposal speech that reflects your story." },
@@ -527,7 +508,7 @@ export default async function ProposalDetailPage({ params }: Props) {
     : null;
 
   // Build the @graph array
-  const graphItems: unknown[] = [
+  const graphItems: any[] = [
     articleSchema,
     breadcrumbSchema,
     itemListSchema,
@@ -598,32 +579,19 @@ export default async function ProposalDetailPage({ params }: Props) {
   }));
 
   // ── Pros & Cons ────────────────────────────────────────────────
-  const prosCons = proposal.prosCons ?? DEFAULT_PROS_CONS;
+  const prosCons = DEFAULT_PROS_CONS;
 
   // ── Comparison Table ───────────────────────────────────────────
-  const comparisonRows = proposal.comparisonRows ?? DEFAULT_COMPARISON_ROWS;
+  const comparisonRows = DEFAULT_COMPARISON_ROWS;
 
   // ── Luxury Tips ────────────────────────────────────────────────
   const luxuryTips = proposal.luxuryUpgrades ?? DEFAULT_LUXURY_TIPS;
-
-  const budgetHighlights = proposal.budgetHighlights;
 
   // ── References ────────────────────────────────────────────────
   const references = DEFAULT_REFERENCES;
 
   // ── TOC ────────────────────────────────────────────────────────
-  const tocItems = hasPageSpecificGuide
-    ? DEFAULT_TOC_ITEMS.flatMap((item) => {
-        const additions: Record<string, { id: string; label: string }> = {
-          "planning-guide": { id: "checklist", label: "Checklist" },
-          budget: { id: "mistakes", label: "Mistakes" },
-          "photography-tips": { id: "decoration", label: "Decoration" },
-          faq: { id: "alternatives", label: "Alternatives" },
-        };
-        const addition = additions[item.id];
-        return addition ? [item, addition] : [item];
-      })
-    : DEFAULT_TOC_ITEMS;
+  const tocItems = DEFAULT_TOC_ITEMS;
 
   // ── Internal Links Ecosystem ───────────────────────────────────
   const internalLinks = DEFAULT_INTERNAL_LINKS;
@@ -1063,18 +1031,16 @@ export default async function ProposalDetailPage({ params }: Props) {
                           Step {index + 1}: {step.split(".")[0]}
                         </h3>
                         <p className="text-[14px] leading-[1.8] text-[#4a4a4a]">{step}</p>
-                        {!hasPageSpecificGuide && (
-                          <ul className="mt-3 space-y-1.5">
-                            <li className="flex items-start gap-2 text-[13px] text-[#4a4a4a]">
-                              <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#B76E79]" aria-hidden="true" />
-                              <span>Checklist item for this step</span>
-                            </li>
-                            <li className="flex items-start gap-2 text-[13px] text-[#4a4a4a]">
-                              <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#B76E79]" aria-hidden="true" />
-                              <span>Verify all details before proceeding</span>
-                            </li>
-                          </ul>
-                        )}
+                        <ul className="mt-3 space-y-1.5">
+                          <li className="flex items-start gap-2 text-[13px] text-[#4a4a4a]">
+                            <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#B76E79]" aria-hidden="true" />
+                            <span>Checklist item for this step</span>
+                          </li>
+                          <li className="flex items-start gap-2 text-[13px] text-[#4a4a4a]">
+                            <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#B76E79]" aria-hidden="true" />
+                            <span>Verify all details before proceeding</span>
+                          </li>
+                        </ul>
                       </div>
                     </div>
                   </div>
@@ -1089,26 +1055,6 @@ export default async function ProposalDetailPage({ params }: Props) {
                 for more romantic settings.
               </p>
             </section>
-
-            {/* ===== SETUP CHECKLIST ===== */}
-            {hasPageSpecificGuide && proposal.proposalChecklist && proposal.proposalChecklist.length > 0 && (
-              <section id="checklist" className="mt-20" aria-labelledby="checklist-heading">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                  Setup Checklist
-                </p>
-                <h2 id="checklist-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                  Everything to confirm before the moment
-                </h2>
-                <div className="mt-8 grid gap-3 sm:grid-cols-2">
-                  {proposal.proposalChecklist.map((item, index) => (
-                    <div key={index} className="flex items-start gap-3 rounded-lg border border-[#B76E79]/10 bg-[#FFF9F5] p-4">
-                      <CheckCircle size={16} className="mt-0.5 shrink-0 text-[#B76E79]" aria-hidden="true" />
-                      <span className="text-[14px] leading-[1.6] text-[#4a4a4a]">{item}</span>
-                    </div>
-                  ))}
-                </div>
-              </section>
-            )}
 
             {/* ===== COMPARISON TABLE ===== */}
             <section id="comparison" className="mt-20" aria-labelledby="comparison-heading">
@@ -1149,7 +1095,6 @@ export default async function ProposalDetailPage({ params }: Props) {
                         </td>
                         <td className={`py-4 px-4 text-[#4a4a4a] ${row.recommended === "luxury" ? "bg-[#FFF0F3] font-semibold" : ""}`}>
                           {row.recommended === "luxury" && <span className="mr-1.5 text-[11px]" aria-label="Luxury Pick">✦</span>}
-                          {row.bestValue === "luxury" && <span className="mr-1.5 text-[11px]" aria-label="Best Value">&#128176;</span>}
                           {row.luxury}
                         </td>
                       </tr>
@@ -1168,27 +1113,6 @@ export default async function ProposalDetailPage({ params }: Props) {
                 Photography Tips For {proposal.title}
               </h2>
               <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
-                {hasPageSpecificGuide ? (
-                  <>
-                    {(proposal.photographyGuide ?? "")
-                      .split("\n\n")
-                      .filter((paragraph) => paragraph.trim().length > 0)
-                      .map((paragraph, index) => (
-                        <p key={index}>{paragraph}</p>
-                      ))}
-                    {(proposal.photographyIdeas?.length ?? 0) > 0 && (
-                      <ul className="grid gap-2 sm:grid-cols-2">
-                        {proposal.photographyIdeas!.map((idea, index) => (
-                          <li key={index} className="flex items-start gap-2 text-[15px] leading-[1.7] text-[#4a4a4a]">
-                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#B76E79]" aria-hidden="true" />
-                            {idea}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </>
-                ) : (
-                  <>
                 <p>
                   Capturing a {proposal.title} proposal requires a photographer who understands both the setting and the emotional stakes. Wide shots showcase the scale and beauty of the location — the horizon, the open sky, the surrounding landscape — while close-ups of the ring reveal, the reaction and the embrace afterward make the gallery feel personal.
                 </p>
@@ -1202,30 +1126,8 @@ export default async function ProposalDetailPage({ params }: Props) {
                   </Link>{" "}
                   for photography inspiration from actual couples.
                 </p>
-                  </>
-                )}
               </div>
             </section>
-
-            {/* ===== DECORATION & SETUP ===== */}
-            {hasPageSpecificGuide && proposal.decorationGuide && (
-              <section id="decoration" className="mt-20" aria-labelledby="decoration-heading">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                  Decoration &amp; Setup
-                </p>
-                <h2 id="decoration-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                  Styling the setting
-                </h2>
-                <div className="mt-8 space-y-6 text-[16px] leading-[1.95] text-[#4a4a4a]">
-                  {proposal.decorationGuide
-                    .split("\n\n")
-                    .filter((paragraph) => paragraph.trim().length > 0)
-                    .map((paragraph, index) => (
-                      <p key={index}>{paragraph}</p>
-                    ))}
-                </div>
-              </section>
-            )}
 
             {/* ===== LUXURY TIPS ===== */}
             <section id="luxury-tips" className="mt-20" aria-labelledby="luxury-heading">
@@ -1292,65 +1194,28 @@ export default async function ProposalDetailPage({ params }: Props) {
               </p>
               <div className="mt-10 space-y-4">
                 {budgetBreakdown.map((item) => (
-                  <div key={item.label} className="border-b border-[#171717]/10 py-5">
-                    <div className="flex items-center justify-between">
-                      <span className="text-[14px] font-medium text-[#4a4a4a]">{item.label}</span>
-                      <span className="font-['Playfair_Display'] text-[18px] font-bold text-[#171717]">{item.range}</span>
-                    </div>
-                    {hasPageSpecificGuide && item.details ? (
-                      <p className="mt-1.5 max-w-[600px] text-[13px] leading-[1.6] text-[#4a4a4a]/80">{item.details}</p>
-                    ) : null}
+                  <div key={item.label} className="flex items-center justify-between border-b border-[#171717]/10 py-5">
+                    <span className="text-[14px] font-medium text-[#4a4a4a]">{item.label}</span>
+                    <span className="font-['Playfair_Display'] text-[18px] font-bold text-[#171717]">{item.range}</span>
                   </div>
                 ))}
               </div>
-              {hasPageSpecificGuide && proposal.costGuide && (
-                <div className="mt-8 space-y-5 text-[15px] leading-[1.9] text-[#4a4a4a]">
-                  {proposal.costGuide
-                    .split("\n\n")
-                    .filter((paragraph) => paragraph.trim().length > 0)
-                    .map((paragraph, index) => (
-                      <p key={index}>{paragraph}</p>
-                    ))}
-                </div>
-              )}
               {/* Budget tips */}
               <div className="mt-8 grid gap-4 sm:grid-cols-3">
                 <div className="rounded-lg border border-[#B76E79]/20 bg-[#FFF9F5] p-4">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B76E79]/60">✓ Average Cost</p>
-                  <p className="mt-1 text-[16px] font-bold text-[#171717]">{budgetHighlights?.average ?? "$1,500–$3,000"}</p>
+                  <p className="mt-1 text-[16px] font-bold text-[#171717]">$1,500–$3,000</p>
                 </div>
                 <div className="rounded-lg border border-[#B76E79]/20 bg-[#FFF9F5] p-4">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B76E79]/60">💰 Save Money Tip</p>
-                  <p className="mt-1 text-[13px] leading-[1.5] text-[#4a4a4a]">{budgetHighlights?.saving ?? "Book on weekdays and off-peak seasons for 30–50% savings on venues and photographers."}</p>
+                  <p className="mt-1 text-[13px] leading-[1.5] text-[#4a4a4a]">Book on weekdays and off-peak seasons for 30–50% savings on venues and photographers.</p>
                 </div>
                 <div className="rounded-lg border border-[#B76E79]/20 bg-[#FFF9F5] p-4">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#B76E79]/60">✦ Luxury Upgrade</p>
-                  <p className="mt-1 text-[13px] leading-[1.5] text-[#4a4a4a]">{budgetHighlights?.luxury ?? "Add a private violinist and drone photo coverage for an unforgettable premium experience."}</p>
+                  <p className="mt-1 text-[13px] leading-[1.5] text-[#4a4a4a]">Add a private violinist and drone photo coverage for an unforgettable premium experience.</p>
                 </div>
               </div>
             </section>
-
-            {/* ===== MISTAKES TO AVOID ===== */}
-            {hasPageSpecificGuide && proposal.commonMistakes && proposal.commonMistakes.length > 0 && (
-              <section id="mistakes" className="mt-20" aria-labelledby="mistakes-heading">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                  Mistakes to Avoid
-                </p>
-                <h2 id="mistakes-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                  Small errors that can derail the moment
-                </h2>
-                <div className="mt-8 space-y-4">
-                  {proposal.commonMistakes.map((item, index) => (
-                    <div key={index} className="flex items-start gap-4 border-b border-[#B76E79]/10 pb-4">
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#B76E79]/10 text-[12px] font-bold text-[#B76E79]">
-                        {index + 1}
-                      </span>
-                      <p className="text-[15px] leading-[1.7] text-[#4a4a4a]">{item}</p>
-                    </div>
-                  ))}
-                </div>
-              </section>
-            )}
 
             {/* ===== SPEECH ===== */}
             <section id="speech" className="mt-20" aria-labelledby="speech-heading">
@@ -1447,42 +1312,6 @@ export default async function ProposalDetailPage({ params }: Props) {
                 ))}
               </div>
             </section>
-
-            {/* ===== ALTERNATIVES & RELATED ===== */}
-            {hasPageSpecificGuide &&
-              ((proposal.comparisonIdeas?.length ?? 0) > 0 || (proposal.destinationLinks?.length ?? 0) > 0) && (
-              <section id="alternatives" className="mt-20" aria-labelledby="alternatives-heading">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
-                  Alternatives &amp; Related Ideas
-                </p>
-                <h2 id="alternatives-heading" className="font-['Playfair_Display'] mt-4 text-[28px] sm:text-[36px] font-bold leading-[1.05] tracking-[-0.02em] text-[#171717]">
-                  Other ways to plan this moment
-                </h2>
-                {(proposal.comparisonIdeas?.length ?? 0) > 0 && (
-                  <ul className="mt-8 space-y-3">
-                    {proposal.comparisonIdeas!.map((idea, index) => (
-                      <li key={index} className="flex items-start gap-3 text-[15px] leading-[1.7] text-[#4a4a4a]">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#B76E79]" aria-hidden="true" />
-                        {idea}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                {(proposal.destinationLinks?.length ?? 0) > 0 && (
-                  <div className="mt-8 flex flex-wrap gap-3">
-                    {proposal.destinationLinks!.map((link, index) => (
-                      <Link
-                        key={index}
-                        href={link.href}
-                        className="rounded-full border border-[#B76E79]/25 px-4 py-2 text-[13px] font-medium text-[#B76E79] transition-colors hover:bg-[#B76E79]/10"
-                      >
-                        {link.label}
-                      </Link>
-                    ))}
-                  </div>
-                )}
-              </section>
-            )}
 
             {/* ===== BEST ROMANTIC DESTINATIONS ===== */}
             <ProposalDestinations category={proposal.category} />

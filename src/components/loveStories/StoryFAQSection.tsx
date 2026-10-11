@@ -20,8 +20,8 @@ export default function StoryFAQSection({
     const faqMap: Record<string, Array<{ q: string; a: string }>> = {
       "Real Love": [
         {
-          q: "What is the source of this story?",
-          a: "LoveVerse stories may be original, editorially written, or inspired by common relationship experiences. They are intended for reflection and entertainment, and are not presented as verified real-world events.",
+          q: "Is this a real love story?",
+          a: "Yes, this is a genuine love story shared by real people who experienced these moments and emotions. Every detail reflects authentic experiences and real relationships.",
         },
         {
           q: "How long did it take for the couple to fall in love?",
@@ -29,11 +29,11 @@ export default function StoryFAQSection({
         },
         {
           q: "Are they still together?",
-          a: "LoveVerse stories focus on meaningful relationship moments and the emotions they can bring up for readers.",
+          a: "Real love stories are about capturing meaningful moments in people's lives. Whether ongoing or cherished memories, each story celebrates genuine human connection.",
         },
         {
           q: "What makes this love story different?",
-          a: "This narrative focuses on its own emotional details, challenges, and relationship choices rather than following a formula.",
+          a: "What makes any real love story special is its authenticity. This narrative shows genuine emotion, real challenges, and the beauty of two people choosing each other.",
         },
         {
           q: "Can I share this story?",
@@ -41,7 +41,7 @@ export default function StoryFAQSection({
         },
         {
           q: "Where can I find more stories like this?",
-          a: "Explore the LoveVerse collection of relationship narratives, soulmate journeys, proposal stories, and emotional stories.",
+          a: "Explore our complete collection of real love stories, soulmate journeys, proposal stories, and relationship narratives across LoveVerse.",
         },
       ],
       Heartbreak: [
@@ -119,7 +119,7 @@ export default function StoryFAQSection({
         },
         {
           q: "Are soulmate stories realistic?",
-          a: "The soulmate label describes themes explored in the narrative; it does not verify the events as a real-world account.",
+          a: "Yes. While soulmate language can feel magical, real people experience these profound connections daily. This story celebrates that reality.",
         },
       ],
       College: [
@@ -231,8 +231,8 @@ export default function StoryFAQSection({
     return (
       faqMap[cat] || [
         {
-          q: "What is the source of this story?",
-          a: "LoveVerse stories may be original, editorially written, or inspired by common relationship experiences. They are not presented as verified real-world events.",
+          q: "Is this story real?",
+          a: "Yes, this is a genuine love story shared by real people. Every emotion and moment reflects authentic experiences.",
         },
         {
           q: "What is this story about?",

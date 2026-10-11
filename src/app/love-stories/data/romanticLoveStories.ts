@@ -12,7 +12,9 @@ export const romanticLoveStories = [
     excerpt:
       "Some nights quietly become unforgettable forever.",
 
-    readingTime: "12 min read",
+    readingTime: "12 min read",
+
+    views: "93K",
 
     featured: true,
     imageAlt:
@@ -29,6 +31,8 @@ export const romanticLoveStories = [
       "impromptu dance",
       "romantic moments"
     ],
+
+    editorialNote: "This story is an original LoveVerse narrative inspired by romantic relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Romantic Love",
@@ -261,7 +265,9 @@ And some people quietly become home.
   excerpt:
     "A field of sunflowers, a summer sunset, and a promise neither of us knew would last forever.",
 
-  readingTime: "18 min read",
+  readingTime: "18 min read",
+
+  views: "164K",
 
   featured: true,
     imageAlt:
@@ -278,6 +284,8 @@ And some people quietly become home.
       "promises",
       "countryside love"
     ],
+
+    editorialNote: "This story is an original LoveVerse narrative inspired by romantic relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Romantic Love",
@@ -712,7 +720,9 @@ And every time I see a sunflower, I remember the day forever began blooming in f
   excerpt:
     "A rainy afternoon, a forgotten novel, and an unexpected encounter that turned into the most romantic chapter of our lives.",
 
-  readingTime: "20 min read",
+  readingTime: "20 min read",
+
+  views: "182K",
 
   featured: true,
     imageAlt:
@@ -729,6 +739,8 @@ And every time I see a sunflower, I remember the day forever began blooming in f
       "slow romance",
       "literary love"
     ],
+
+    editorialNote: "This story is an original LoveVerse narrative inspired by romantic relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Romantic Love",
@@ -1163,7 +1175,9 @@ Yet somehow became the most beautiful story of our lives.
   excerpt:
     "A quiet night beneath a sky full of stars became the beginning of a love story neither of us ever expected.",
 
-  readingTime: "21 min read",
+  readingTime: "21 min read",
+
+  views: "201K",
 
   featured: true,
     imageAlt:
@@ -1180,6 +1194,8 @@ Yet somehow became the most beautiful story of our lives.
       "constellation love",
       "unforgettable night"
     ],
+
+    editorialNote: "This story is an original LoveVerse narrative inspired by romantic relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Romantic Love",
@@ -1676,7 +1692,9 @@ The one that came true while lying beside me all along.
   excerpt:
     "A forgotten lighthouse, endless ocean views, and a sunset that quietly became the beginning of forever.",
 
-  readingTime: "22 min read",
+  readingTime: "22 min read",
+
+  views: "218K",
 
   featured: true,
     imageAlt:
@@ -1693,6 +1711,8 @@ The one that came true while lying beside me all along.
       "destination romance",
       "cliffside love"
     ],
+
+    editorialNote: "This story is an original LoveVerse narrative inspired by romantic relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Romantic Love",
@@ -2173,7 +2193,9 @@ And that was the sunset that became forever.
   excerpt:
     "A quiet lakeside escape, endless conversations, and a weekend that quietly turned into the most beautiful chapter of our lives.",
 
-  readingTime: "23 min read",
+  readingTime: "23 min read",
+
+  views: "247K",
 
   featured: true,
     imageAlt:
@@ -2190,6 +2212,8 @@ And that was the sunset that became forever.
       "nature romance",
       "adventure love"
     ],
+
+    editorialNote: "This story is an original LoveVerse narrative inspired by romantic relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 
     themes: [
       "Romantic Love",

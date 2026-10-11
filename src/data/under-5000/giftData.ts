@@ -92,20 +92,19 @@ export const internalLinks = [
   { title: 'Gifts For Boyfriend', href: '/gifts/gifts-for-boyfriend', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025831/pexels-harold-robles-21433282-13340660_nw8ips.jpg', excerpt: 'Premium picks for the special man in your life.' },
   { title: 'Anniversary Gifts', href: '/gifts/anniversary-gifts', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998534/sheilabox-Ibrpih7rb4M-unsplash_cneh5q.jpg', excerpt: 'Celebrate your love with a meaningful anniversary surprise.' },
   { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025497/sticker-it-E_dvFxEX9XU-unsplash_dnjbvm.jpg', excerpt: 'Premium curated gifts for those special milestone moments.' },
-  { title: 'Gifts Under ₹2,000', href: '/gifts/under-2000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998542/cornelia-ng-zZLhoEwGCeM-unsplash_odptvd.jpg', excerpt: 'Useful everyday and hobby gifts at a lower budget.' },
-  { title: 'Gifts Under ₹10,000', href: '/gifts/under-10000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025832/pexels-jill-wellington-1638660-3309877_wkmbve.jpg', excerpt: 'Compare a bigger spend for documented materials, custom work or an extended experience.' },
+  { title: 'Gifts Under ₹2,000', href: '/gifts/under-2000', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1780998542/cornelia-ng-zZLhoEwGCeM-unsplash_odptvd.jpg', excerpt: 'Beautiful romantic gifts at a mid-range budget.' },
   { title: 'Wedding Gifts', href: '/gifts/wedding-gifts', image: 'https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025832/pexels-jill-wellington-1638660-3309877_wkmbve.jpg', excerpt: 'Ultimate luxury gifts for the most special occasions.' },
 ];
 
 export const faqData = [
-  { q: 'What premium personalized gifts fit a ₹5,000 budget?', a: 'A commissioned illustration, a photo book, engraved everyday jewelry or a monogrammed accessory can fit when you check the maker’s actual quote and keep delivery and customization inside the cap. Confirm proofs, spelling and lead time before paying.' },
-  { q: 'Is one better-made gift better than a bundle under ₹5,000?', a: 'Choose one item when a better material or construction will be used often. A small bundle makes more sense when every piece supports one shared theme, such as a planned evening; avoid filler that pushes the total up.' },
-  { q: 'What couples’ experiences can fit this budget?', a: 'Look at local workshops, a meal, a spa service or a day activity for two. Check exactly who the voucher covers, booking windows, travel, taxes and add-ons; prices vary by city and date.' },
-  { q: 'How do I judge quality in a mid-range gift?', a: 'Compare the stated material, dimensions, finish, care instructions and warranty or return terms for the exact item. Do not rely on labels such as “premium” or “luxury” without specifications.' },
-  { q: 'How can I personalize a gift without overspending?', a: 'Use a single meaningful detail—initials, a date, a short message or a selected photograph. Ask whether personalization changes the delivery date or makes the order non-returnable.' },
-  { q: 'Which occasions suit a gift under ₹5,000?', a: 'This range can work for birthdays, anniversaries and shared celebrations when the choice reflects the recipient. For an everyday surprise, a useful upgrade or an activity together can be more fitting than a formal keepsake.' },
-  { q: 'Are prices on this page checked live?', a: 'No. The page gives category-level shopping ideas and does not track current listings, stock or offers. Confirm the live price and all extra charges with the seller before buying.' },
-  { q: 'When should I consider spending up to ₹10,000 instead?', a: 'Move up only if the higher spend buys something the recipient values, such as a documented material, more involved customization, an extended experience or a complete set. See the separate gifts-under-₹10,000 guide to compare that trade-off.' },
+  { q: 'What is the best romantic gift under ₹5,000 ($60)?', a: 'Premium watches, fine jewelry, luxury getaways, or custom art commissions. Focus on investment-grade quality.' },
+  { q: 'What luxury brands should I consider under ₹5,000?', a: 'Mid-to-high tier luxury: Swiss watches, designer jewelry, luxury fashion, and bespoke services.' },
+  { q: 'Are luxury experiences worth the investment at ₹5,000?', a: 'Absolutely. A weekend at a luxury resort creates priceless memories.' },
+  { q: 'Should I go for one premium gift at ₹5,000?', a: 'Yes. One carefully chosen luxury item has more impact than multiple smaller items.' },
+  { q: 'How to ensure quality at this price point?', a: 'Research brands, check authenticity, and buy from authorized dealers.' },
+  { q: 'Best for girlfriend vs. boyfriend at ₹5,000?', a: 'Women prefer jewelry/experiences; men prefer watches/tech. Know their preferences.' },
+  { q: 'Customization vs. brand names at ₹5,000?', a: 'Both work beautifully. Bespoke services feel incredibly special.' },
+  { q: 'Investment pieces that hold value under ₹5,000?', a: 'Watches, fine jewelry, and luxury leather goods often hold value.' },
 ];
 
 export const heroStats = [

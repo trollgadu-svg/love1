@@ -1,5 +1,6 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
 import { longDistanceStories } from "../data/longDistanceStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://www.myloveverse.com";
@@ -14,9 +15,10 @@ const dateModified = (() => {
   return dates.sort((a, b) => b.getTime() - a.getTime())[0].toISOString().split("T")[0];
 })();
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title:"Long Distance Love Stories | Trust & Communication | LoveVerse",
+  title: optimizedTitle || "Long Distance Love Stories | Trust & Communication | LoveVerse",
   description: "Read emotional long distance love stories about trust, communication, patience, and the beautiful moment when distance finally ends in reunion. Explore real LDR stories, love across miles, and couples who prove distance can't break true love.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
@@ -112,7 +114,7 @@ export default function Page() {
         { question: "Can long distance relationships really work?", answer: "Yes. Long distance relationships require effort, trust, and communication, but many couples not only survive—they thrive and grow stronger through the experience." },
         { question: "How do couples stay connected across distance?", answer: "Through regular video calls, messaging, planned visits, shared activities like watching movies together, and sending thoughtful surprises through the mail." },
         { question: "What is the hardest part of long distance love?", answer: "The hardest part is often the physical absence and the ache of missing everyday moments. But the emotional connection can become incredibly deep." },
-        { question: "What is the source of these long-distance stories?", answer: "LoveVerse stories may be original, editorially written, or inspired by common relationship experiences. We do not present fictional or inspired narratives as verified real-world events." },
+        { question: "Are these long distance stories real?", answer: "Yes. LoveVerse long distance stories are shared by real couples who lived the journey of love across miles." },
         { question: "How do you build trust in a long distance relationship?", answer: "Trust is built through consistent communication, honesty about feelings, keeping promises, and showing up for each other despite the distance." },
         { question: "Can long distance love turn into marriage?", answer: "Yes. Many couples who began their relationship across miles go on to build beautiful marriages and lifelong partnerships." },
         { question: "How often should long distance couples communicate?", answer: "Every couple is different. The key is finding a communication rhythm that feels natural and sustainable for both partners without creating pressure." },

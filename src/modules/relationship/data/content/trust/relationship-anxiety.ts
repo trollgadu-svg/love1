@@ -57,7 +57,7 @@ const article: Article = {
     "how-to-stop-overthinking-in-a-relationship",
     "how-to-build-trust-in-a-relationship",
     "how-to-communicate-better-in-a-relationship",
-    "how-to-strengthen-a-relationship",
+    "relationship-communication-tips",
     "how-to-build-emotional-intimacy",
     "healthy-relationship-boundaries",
     "relationship-red-flags",

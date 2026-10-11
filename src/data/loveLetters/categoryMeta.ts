@@ -281,32 +281,17 @@ export const loveLetterCategoryMeta: Record<string, CategoryMeta> = {
   },
   "first-love-letter": {
     intro:
-      "A first love letter is a personal note that puts new or newly understood feelings into words. It might be the first time you tell someone you have a crush on them, the first time you explain how much your partner means to you, or simply the first letter you have written to someone you love. It does not need to sound like a poem or promise a future you cannot know yet. The most memorable first letters are clear, kind, and recognizably yours. A small true detail—a conversation you keep thinking about, the way they make an ordinary day feel lighter, or the moment you realized your feelings had changed—will say more than a string of grand compliments.\n\nUse a first love letter when speaking face to face feels difficult, when you want to make a new relationship feel special, or when you would like to share a confession without putting the other person on the spot. A handwritten note can be a thoughtful surprise after a date or before time apart; a message can work when you are long-distance or prefer to start the conversation gently. If you are writing to a crush, keep the invitation low-pressure and leave room for an honest answer. If you are already together, focus on what you appreciate about your girlfriend or boyfriend and why this first letter matters to you both.\n\nBefore sending it, think about the stage of your relationship and choose words that fit. You can write a few sincere lines for a first confession, a longer note for a meaningful milestone, or a simple message just because you want to be open. There is no perfect date or required length. Write when you have something honest to share, reread the letter to make sure it sounds like you, and avoid asking for an immediate response. The purpose is not to create pressure or guarantee a particular reply; it is to express your feelings thoughtfully and give the other person the freedom to respond in their own time.",
+      "Writing your first love letter is both terrifying and thrilling. There is no way to get it wrong when it comes from honesty \u2014 so the big question is not what to say, but whether you say the true thing.\n\nKeep your first letter short and true. State what you feel, give one example of why, and offer a gentle invitation: another coffee, another conversation, more time. You are not required to be poetic; you are only required to be honest.",
     faq: [
       {
         question: "How do I write my first love letter?",
         answer:
-          "Say what you feel in your own words, include one specific detail that explains why this person matters to you, and close with a gentle invitation or warm sign-off. Keep the message appropriate to how well you know each other.",
+          "Be honest and vulnerable: say what you feel in your own words, name one specific reason this person stands out, and mention what you hope could grow between you. Short and true always beats long and performed.",
       },
       {
         question: "What if I am nervous about sending my first letter?",
         answer:
-          "Draft it without trying to make it perfect, then take a short break and reread it. You are sharing a feeling, not demanding a particular answer. Choose a private, comfortable way to send it and give the recipient time to respond.",
-      },
-      {
-        question: "How long should a first love letter be?",
-        answer:
-          "There is no required length. A few sincere sentences are enough for a first confession; add detail only when it feels natural. Aim for a letter the recipient can understand easily and that still sounds like you.",
-      },
-      {
-        question: "Should I write a first love letter to my crush?",
-        answer:
-          "You can, if you are comfortable expressing your feelings and accepting any response. Keep it respectful and low-pressure: say you enjoy knowing them, share that you are interested, and let them decide whether they would like to spend more time together.",
-      },
-      {
-        question: "What should I write in a first love letter to my girlfriend or boyfriend?",
-        answer:
-          "Tell them why you wanted to write this particular letter, mention a real moment or quality you appreciate, and say what you hope to share next. Personal details make the message feel genuine without needing elaborate language.",
+          "Nervousness is part of the gesture. Sit with the letter overnight, reread it as if the other person will read it, and then send it. You are sharing a feeling, not asking for a score \u2014 the letter has done its job the moment it arrives.",
       },
     ],
   },

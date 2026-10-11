@@ -51,7 +51,7 @@ const article: Article = {
     "how-to-communicate-better-in-a-relationship",
     "healthy-relationship-checklist",
     "green-flags-healthy-relationship",
-    "how-to-strengthen-a-relationship",
+    "relationship-communication-tips",
     "signs-of-a-toxic-relationship",
     "how-to-build-emotional-intimacy",
     "healthy-relationship-boundaries",

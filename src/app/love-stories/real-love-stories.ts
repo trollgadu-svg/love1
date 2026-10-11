@@ -12,7 +12,9 @@ export const loveStories = [
     excerpt:
       "Some people leave footprints on your soul forever.",
 
-    readingTime: "6 min read",
+    readingTime: "6 min read",
+
+    views: "24K",
 
     featured: true,
 
@@ -55,7 +57,9 @@ Maybe it simply becomes a beautiful pain we learn to live with.
     excerpt:
       "Thousands of miles couldn't break what our hearts built.",
 
-    readingTime: "8 min read",
+    readingTime: "8 min read",
+
+    views: "31K",
 
     featured: true,
 
@@ -95,7 +99,9 @@ the airport goodbye finally became a forever welcome.
     excerpt:
       "One question changed two lives forever.",
 
-    readingTime: "5 min read",
+    readingTime: "5 min read",
+
+    views: "19K",
 
     featured: false,
 

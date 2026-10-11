@@ -12,7 +12,9 @@ export const proposalStories = [
     excerpt:
       "One beautiful surprise changed our forever story.",
 
-    readingTime: "10 min read",
+    readingTime: "10 min read",
+
+    views: "76K",
 
     featured: true,
 
@@ -27,7 +29,8 @@ export const proposalStories = [
 
     datePublished: "2025-08-01",
     dateModified: "2026-03-10",
-    tags: ["bookstore proposal", "creative proposal ideas", "romantic proposal story", "engagement surprise", "forever moments", "surprise proposal", "personalized proposal"],
+    tags: ["bookstore proposal", "creative proposal ideas", "romantic proposal story", "engagement surprise", "forever moments", "surprise proposal", "personalized proposal"],
+    editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
     themes: ["Proposal", "Creative Ideas", "Bookstore Love", "Surprise Engagement", "Forever Commitment"],
     emotionalIntensity: 4,
     mood: "Warm, Romantic & Heartfelt",
@@ -285,7 +288,9 @@ image:
 excerpt:
 "On a quiet hillside beneath thousands of stars, one question changed two lives forever.",
 
-readingTime: "15 min read",
+readingTime: "15 min read",
+
+views: "91K",
 
 featured: true,
 
@@ -300,7 +305,8 @@ imageAlt:
 
 datePublished: "2025-09-15",
 dateModified: "2026-04-01",
-tags: ["stargazing proposal", "romantic proposal story", "destination proposal", "surprise engagement", "night sky proposal", "creative proposal ideas", "proposal inspiration"],
+tags: ["stargazing proposal", "romantic proposal story", "destination proposal", "surprise engagement", "night sky proposal", "creative proposal ideas", "proposal inspiration"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 themes: ["Proposal", "Stargazing", "Destination Romance", "Surprise Engagement", "Nighttime Magic"],
 emotionalIntensity: 5,
 mood: "Magical, Awe-Inspiring & Emotional",
@@ -681,7 +687,9 @@ image:
 excerpt:
 "A treasure hunt through years of memories led her to the most important question of her life.",
 
-readingTime: "16 min read",
+readingTime: "16 min read",
+
+views: "97K",
 
 featured: true,
 
@@ -696,7 +704,8 @@ imageAlt:
 
 datePublished: "2025-10-01",
 dateModified: "2026-04-15",
-tags: ["treasure hunt proposal", "love letters", "romantic proposal story", "creative engagement idea", "personalized proposal", "surprise proposal", "proposal planning"],
+tags: ["treasure hunt proposal", "love letters", "romantic proposal story", "creative engagement idea", "personalized proposal", "surprise proposal", "proposal planning"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 themes: ["Proposal", "Love Letters", "Treasure Hunt", "Creative Ideas", "Memory Lane"],
 emotionalIntensity: 5,
 mood: "Nostalgic, Romantic & Deeply Moving",
@@ -1067,7 +1076,9 @@ image:
 excerpt:
 "What she thought was an ordinary movie night became the most unforgettable moment of our lives.",
 
-readingTime: "16 min read",
+readingTime: "16 min read",
+
+views: "102K",
 
 featured: true,
 
@@ -1082,7 +1093,8 @@ imageAlt:
 
 datePublished: "2025-11-01",
 dateModified: "2026-04-20",
-tags: ["cinema proposal", "movie theater proposal", "surprise engagement", "romantic proposal story", "public proposal", "creative proposal ideas", "engagement surprise"],
+tags: ["cinema proposal", "movie theater proposal", "surprise engagement", "romantic proposal story", "public proposal", "creative proposal ideas", "engagement surprise"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 themes: ["Proposal", "Cinema Romance", "Public Surprise", "Movie Night Magic", "Family and Friends"],
 emotionalIntensity: 4,
 mood: "Exciting, Heartwarming & Joyful",
@@ -1451,7 +1463,9 @@ image:
 excerpt:
 "She thought we were visiting an art exhibition. She never expected to become the final masterpiece.",
 
-readingTime: "17 min read",
+readingTime: "17 min read",
+
+views: "108K",
 
 featured: true,
 
@@ -1466,7 +1480,8 @@ imageAlt:
 
 datePublished: "2025-12-01",
 dateModified: "2026-05-01",
-tags: ["art gallery proposal", "creative proposal ideas", "romantic proposal story", "surprise engagement", "personalized proposal", "photography exhibition", "proposal inspiration"],
+tags: ["art gallery proposal", "creative proposal ideas", "romantic proposal story", "surprise engagement", "personalized proposal", "photography exhibition", "proposal inspiration"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 themes: ["Proposal", "Art Gallery", "Photography", "Creative Ideas", "Memory Exhibition"],
 emotionalIntensity: 5,
 mood: "Artistic, Romantic & Deeply Nostalgic",
@@ -1859,7 +1874,9 @@ image:
 excerpt:
 "A quiet lighthouse, a stormy coastline, and one unforgettable question waiting at sunset.",
 
-readingTime: "17 min read",
+readingTime: "17 min read",
+
+views: "113K",
 
 featured: true,
 
@@ -1874,7 +1891,8 @@ imageAlt:
 
 datePublished: "2026-01-15",
 dateModified: "2026-06-01",
-tags: ["lighthouse proposal", "destination proposal", "sunset proposal", "romantic proposal story", "seaside engagement", "creative proposal ideas", "proposal planning"],
+tags: ["lighthouse proposal", "destination proposal", "sunset proposal", "romantic proposal story", "seaside engagement", "creative proposal ideas", "proposal planning"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real proposal emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic romantic moments.",
 themes: ["Proposal", "Lighthouse", "Destination Romance", "Sunset", "Ocean Love"],
 emotionalIntensity: 5,
 mood: "Breathtaking, Serene & Emotionally Powerful",

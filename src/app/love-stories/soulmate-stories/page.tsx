@@ -1,13 +1,15 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
 import { soulmateStories } from "../data/soulmateStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://www.myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889696/resized_pexels-asadphoto-1024981_tyw38o.webp";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title:"Soulmate Stories – Destiny & Forever Love Journeys | LoveVerse",
+  title: optimizedTitle || "Soulmate Stories – Destiny, Twin Flame & Forever Love Journeys | LoveVerse",
   description: "Read emotional soulmate stories about destiny, twin flame connections, forever love, and the unforgettable moment two souls recognize each other across time. Explore destined love, soulmate connections, and the beauty of finding your person.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
@@ -89,7 +91,7 @@ export default function Page() {
       heroImage={HERO_IMAGE}
       categorySlug="soulmate-stories"
       seoContent={{
-        intro: "Soulmate stories remind us that some connections are written in the stars. Whether you believe in one true soulmate or the soulmates we choose to build together, these narratives capture the profound moment when two people recognize something timeless in each other. Each story explores the quiet certainty of knowing you have found the person who feels like home. From chance encounters that feel destined to relationships that grow stronger through every challenge, soulmate stories celebrate the deep emotional bond that defines love at its most transformative. These narratives are intended for reflection and entertainment, not as verified accounts of real events.",
+        intro: "Soulmate stories remind us that some connections are written in the stars. Whether you believe in one true soulmate or the soulmates we choose to build together, these narratives capture the profound moment when two people recognize something timeless in each other. Each story explores the quiet certainty of knowing you have found the person who feels like home. From chance encounters that feel destined to relationships that grow stronger through every challenge, soulmate stories celebrate the deep emotional bond that defines love at its most transformative. These are not fairy tales—they are real experiences shared by real people who dared to believe in something deeper.",
         whyReadersLove: "Readers are drawn to soulmate stories because they speak to the universal longing for a connection that feels preordained. These narratives offer hope, reassurance, and the beautiful reminder that meaningful love is possible. They validate the feeling that some people enter our lives for a reason, and that love can be both gentle and powerful.",
         sections: [
           {

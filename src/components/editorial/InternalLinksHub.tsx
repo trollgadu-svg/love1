@@ -4,7 +4,7 @@ const linkSections = [
   {
     title: "Love Stories",
     links: [
-      { name: "Relationship Stories", href: "/love-stories/real-love-stories" },
+      { name: "Real Love Stories", href: "/love-stories/real-love-stories" },
       { name: "Romantic Love Stories", href: "/love-stories/romantic-love-stories" },
       { name: "Emotional Love Stories", href: "/love-stories/emotional-love-stories" },
       { name: "Soulmate Stories", href: "/love-stories/soulmate-stories" },

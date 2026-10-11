@@ -33,16 +33,6 @@ export type ProposalIdea = {
   commonMistakes?: string[];
   proposalChecklist?: string[];
   budgetBreakdown?: Array<{ label: string; range: string; details?: string }>;
-  budgetHighlights?: { average: string; saving: string; luxury: string };
-  prosCons?: { pros: string[]; cons: string[] };
-  comparisonRows?: Array<{
-    feature: string;
-    budget: string;
-    mid: string;
-    luxury: string;
-    bestValue?: "budget" | "mid" | "luxury";
-    recommended?: "luxury";
-  }>;
   locationGuide?: string[];
   weatherGuide?: string[];
   ringGuide?: string[];
@@ -1826,30 +1816,30 @@ Thank the hotel staff who helped coordinate the proposal. A handwritten note or 
   title: "Rain Proposal Idea",
 
   description:
-    "Plan a cinematic rain proposal with covered locations, umbrella styling, waterproofing, ring-box protection, photographer setup, slip safety and monsoon timing.",
+    "Cinematic rain proposal experience.",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781807073/greg-rakozy-SSxIGsySh8o-unsplash_jgxm0n.jpg",
 
   content:
-    "A rain proposal uses weather to create dramatic romance, making every drop, reflection and umbrella part of a story you will tell forever.",
+    "A rain proposal uses weather to create dramatic romance, making every drop feel like part of your story.",
 
   longStory: `
-A rain proposal feels cinematic because rain does what no decorator can: it softens light, deepens colour and pulls two people physically closer under one umbrella. Wet streets turn into mirrors and the whole evening gains a soundtrack.
+A rain proposal feels cinematic because rain naturally creates emotional atmosphere. The sound of falling rain, glowing reflections on streets and cool evening air make every moment feel like a romantic movie.
 
-The plan hinges on cover. A pavilion, bandstand, covered terrace, gazebos or the canopy outside a cafe gives you the rain in the frame without the rain on the ring box — while transparent umbrellas and warm fairy lights keep the styling intentional rather than improvised.
+Umbrellas, warm lights and soft music create an intimate environment while the rain continues gently around you. Instead of ruining the proposal, the weather becomes part of the beauty itself.
 
-Waterproofing decides whether the night feels magical or miserable. The ring box stays in a sealed pouch inside a jacket pocket, phones live in ziplock bags, and makeup, hair and a change of shoes are treated as part of the plan, not afterthoughts.
+As you walk together beneath the rain, emotions begin building naturally. The moment feels spontaneous, honest and deeply romantic.
 
-Timing matters most in monsoon season. Aim for a window of steady light rain rather than a storm cell, watch radar until the last hour, and know the exact indoor spot — a window seat facing the rain — where the proposal happens if the sky opens up.
+Eventually, you stop beneath glowing lights while rain falls softly around you. Water reflects the surrounding lights beautifully while your voice shakes slightly with emotion.
 
-When the question is asked beneath the glow of streetlights and trembling raindrops, nothing about the moment feels staged. The imperfection is the point: your love story got its most honest possible backdrop.
+The proposal feels imperfect in the most beautiful way possible. That authenticity is exactly what makes it unforgettable.
 `,
   atmosphere:
     "Cinematic • Emotional • Dramatic • Romantic",
 
   perfectFor:
-    "Couples who love movie-style romance and monsoon evenings — partners who would trade perfect weather for reflections, close umbrellas and a story with real atmosphere.",
+    "Couples who love movie-style romance.",
 
   setupIdeas: [
     "Transparent umbrella styling",
@@ -1870,173 +1860,6 @@ When the question is asked beneath the glow of streetlights and trembling raindr
     "Choose light rain timing",
     "Hire cinematic videographer",
   ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Couples who love moody romance" },
-    { label: "PLANNING TIME", value: "1-2 Weeks" },
-    { label: "BUDGET RANGE", value: "₹3,000 - ₹45,000 ($35 - $540)" },
-    { label: "DIFFICULTY", value: "Weather-dependent" },
-    { label: "PRIVACY LEVEL", value: "Low to medium" },
-    { label: "PHOTO READY", value: "Cinematic reflections" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Rain supplies atmosphere no decorator can buy — reflections, sound and closeness",
-      "Fewer people linger outdoors, so public spots empty out in your favour",
-      "Transparent umbrellas and fairy lights photograph beautifully",
-      "The story becomes unforgettable because the weather collaborated with romance",
-    ],
-    cons: [
-      "Hair, makeup and clothing need a genuine contingency plan",
-      "Wet surfaces create real slip and electronics risks",
-      "Storms can cancel the window entirely with little notice",
-      "Photographers need rain covers and slower, careful setups",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Cover", budget: "Umbrella only", mid: "Covered terrace or pavilion", luxury: "Reserved glass pavilion", bestValue: "mid" },
-    { feature: "Styling", budget: "Two umbrellas, LED candles", mid: "Fairy lights plus florals", luxury: "Full canopy styling crew", recommended: "luxury" },
-    { feature: "Photography", budget: "Phone in waterproof sleeve", mid: "Pro with rain cover", luxury: "Photo plus cinematic video" },
-    { feature: "Budget", budget: "₹3,000 - ₹9,000", mid: "₹9,000 - ₹25,000", luxury: "₹25,000 - ₹70,000+" },
-    { feature: "Plan B", budget: "Indoor window seat", mid: "Covered section of venue", luxury: "Indoor venue pre-booked", bestValue: "budget" },
-  ],
-
-  planningGuide: `
-Choose covered ground before you choose anything else. Scout a pavilion, bandstand, covered terrace or canopy entrance where the rain stays in the frame and off the ring box, with a dry path between the car and the setup.
-
-Watch the radar until the last hour. Light steady rain is the goal, not a storm cell — track radar, make a go or no-go call ninety minutes before, and name the exact indoor window seat where the proposal moves if lightning enters the picture.
-
-Waterproof the small things obsessively. Ring box inside a sealed pouch, phones in ziplock bags, tissues in a zip pocket, and a towel stashed in the car so the celebration after the question stays comfortable.
-
-Style for rain, not despite it. Two transparent umbrellas, warm-white fairy lights on battery packs, LED candles instead of real flames, and a photographer briefed to shoot puddle reflections and backlight the falling drops.
-
-Protect the walk itself. Test the surface for slick stone or wet tiles, choose paths with railings, carry the shoes and change at the final stop, and keep the walking route short between points of cover.
-
-Plan hair, makeup and the warm follow-up. Book a touch-up kit, accept that humidity wins some battles, and reserve a window-side table at a nearby cafe so the yes is followed by warmth, chai and dry socks.
-`,
-
-  proposalChecklist: [
-    "Covered location scouted in person",
-    "Go or no-go call scheduled 90 minutes out",
-    "Ring box sealed in a waterproof pouch",
-    "Two transparent umbrellas packed",
-    "LED candles and battery fairy lights ready",
-    "Towel, dry socks and touch-up kit in car",
-    "Photographer briefed with rain covers",
-    "Indoor window backup pre-reserved",
-  ],
-
-  timeline: [
-    "1-2 weeks out: scout cover and reserve the indoor twin",
-    "3 days out: forecast check and gear check",
-    "90 minutes before: go or no-go call",
-    "Setup: lights and cover in place before arrival",
-    "Light rain window: walk in and take position",
-    "The moment: umbrella close, ring out, question",
-    "After the yes: dry off at the reserved window table",
-  ],
-
-  budgetBreakdown: [
-    { label: "Umbrellas & waterproofing", range: "₹1,500 - ₹5,000 ($18 - $60)", details: "Two clear umbrellas, pouches and zip bags. Cheap insurance against a soaked ring box and dead phones." },
-    { label: "Lighting & florals", range: "₹3,000 - ₹12,000 ($35 - $145)", details: "Battery fairy lights, LED candles and a small bouquet. Real flames are refused almost everywhere outdoors in rain." },
-    { label: "Photography with rain cover", range: "₹6,000 - ₹20,000 ($70 - $240)", details: "Wet-weather shoots often carry a small premium; gear protection and slower setups take extra time." },
-    { label: "Indoor celebration & touch-up", range: "₹2,000 - ₹10,000 ($25 - $120)", details: "Window table, hot drinks and a makeup touch-up kit. Hair and makeup hold is the hidden cost of humid air." },
-  ],
-
-  budgetHighlights: {
-    average: "₹8,000 - ₹25,000 (approx. $95 - $300)",
-    saving: "Choose a covered public pavilion instead of a paid venue, and let rain do the lighting design for free.",
-    luxury: "Reserve a glass pavilion or restaurant conservatory so the storm becomes scenery behind floor-to-ceiling windows.",
-  },
-
-  costGuide: `
-Rain proposals reward planning more than spending. The essentials — cover, waterproofing and a warm follow-up — are inexpensive, so the budget concentrates in lighting that survives the weather and a photographer confident enough to shoot in it. If you already own umbrellas and fairy lights, the marginal cost of the setup itself is small.
-
-Mid-range plans add florals under cover and a professional with rain-cover gear; luxury plans rent a glass pavilion or covered restaurant section where the rain becomes backdrop instead of problem. Prices here are approximate and vary by city, season and venue minimums, and monsoon-season photographers sometimes price higher for the extra handling.
-
-Budget for the follow-up too. A window-side table with hot drinks and a dry change of shoes is not a luxury line — it is what keeps the evening pleasant after the cinematic part ends.
-`,
-
-  photographyGuide: `
-Backlight the rain and the drops light up. Position the light source — streetlamp, window or a battery LED panel — behind the falling rain rather than in front of the camera, and ask your photographer to keep flash off during the question so the scene keeps its mood.
-
-Puddle reflections are the free hero shot of this idea. A low angle that catches the couple, the umbrella and their inverted reflection doubles the frame, while close-ups of wet ring-box textures and joined hands under one umbrella carry the intimacy that wide shots miss.
-`,
-  photographyIdeas: [
-    "Umbrella silhouette glowing with fairy lights",
-    "Puddle reflection of the couple and the ring",
-    "First drops landing on the setup",
-    "Window-side embrace after the yes",
-    "Joined hands with rain falling beyond cover",
-  ],
-
-  decorationGuide: `
-Everything electrical stays dry or stays home. Battery fairy lights wound along the covered edge, LED candles on the dry table and florals tucked under the canopy create warmth without a single live wire touching water.
-
-Keep the walking path styled but clear: a lantern line the photographer can use as a practical light, petals only under cover, and fabrics that forgive getting wet. If it cannot survive a splash, it does not belong in the setup.
-`,
-  commonMistakes: [
-    "Ignoring radar and proposing under a storm cell instead of steady rain",
-    "Wearing leather soles on wet stone or tile",
-    "Leaving the ring box in an outer pocket during downpour bursts",
-    "Forgetting the towel, dry socks and touch-up kit for after the yes",
-    "Scheduling into peak monsoon weeks when the window may never open",
-  ],
-
-  comparisonIdeas: [
-    "Rain proposal vs Indoor window proposal",
-    "Rain proposal vs Boat lake proposal",
-    "Rain proposal vs Photo gallery proposal",
-    "Rain proposal vs Beach sunset proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Low budget proposal ideas", href: "/proposal-ideas/low-budget-proposal-ideas" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Boat lake proposal", href: "/proposal-ideas/boat-lake-proposal" },
-    { label: "Rooftop candlelight proposal", href: "/proposal-ideas/rooftop-candlelight-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "Glass pavilion or conservatory reservation",
-    "Silk umbrellas styled to the colour palette",
-    "Fireplace-side celebration after the yes",
-    "Videographer shooting through the rainfall",
-    "Warm champagne and dessert service under cover",
-  ],
-
-  proposalSpeech: {
-    short: "Everyone waits for perfect weather, but I stopped needing perfect the day I met you. Rain, shine, whatever comes, I want all of it with you. Marry me.",
-    romantic: "The whole world went quiet under this umbrella, just rain and us and the sound of my heart. You are my favourite shelter, my favourite calm, my favourite storm. Will you marry me?",
-    luxury: "I planned this evening down to the last light, but the rain was the one guest I could not control — and it made everything more beautiful, exactly like you do. Standing here under cover with the city glowing through the water, I want to ask you to build a life with me. Will you marry me?",
-    emotional: "They told us rain on the day means a blessed beginning. Whatever you believe, this is the moment I have been waiting for — wet hair, shaking hands and all. You are my person. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "What should I do if the rain turns into a storm?",
-      answer: "Make a go or no-go call ninety minutes before, using radar rather than the sky out the window. Name the exact indoor spot where the proposal moves — a window seat facing the rain, a covered terrace, a nearby restaurant table — and tell the photographer and helpers about it before anything begins. Lightning means the plan changes location, never that it gets cancelled.",
-    },
-    {
-      question: "How do I keep the ring box dry?",
-      answer: "Put the ring box inside a sealed waterproof pouch, then into an inner zipped pocket. Keep it under an umbrella from the car door onward, and do a dry check immediately before the question. Boxes that sit in outer jacket pockets during downpour bursts are how rings end up needing professional cleaning.",
-    },
-    {
-      question: "Will my hair and makeup survive a rain proposal?",
-      answer: "Plan for humidity rather than against it. Book a touch-up kit with anti-frizz products, waterproof mascara and a compact mirror, keep a towel and dry socks in the car, and treat the post-proposal window-side table as part of the plan. The photos will love the tousled look — comfort afterward is what needs preparing.",
-    },
-    {
-      question: "Which locations work for a rainy proposal?",
-      answer: "Covered structures with open sides give you rain in the frame and not on the ring: gazebos, pavilions, bandstands, covered terraces and canopied entrances. Glass-walled spaces are even better because the storm becomes scenery. Whatever you choose, confirm a dry path between the car and the setup before committing.",
-    },
-    {
-      question: "When is the best time of year for a rain proposal?",
-      answer: "Choose windows with frequent light, predictable rain rather than violent storms. In much of India that means the early monsoon or post-monsoon weeks, while winter fog offers a softer alternative. Avoid peak storm weeks entirely, and never plan around a single day when the whole season gives you options.",
-    },
-  ],
 },
 
 {
@@ -2047,36 +1870,36 @@ Keep the walking path styled but clear: a lantern line the photographer can use 
   title: "Airport Surprise Proposal",
 
   description:
-    "Plan an emotional airport reunion proposal with arrivals-gate choreography, terminal permissions, discreet photography, ring security and a cafe backup plan.",
+    "Emotional airport reunion proposal.",
 
   image:
     "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1600&auto=format&fit=crop",
 
   content:
-    "An airport proposal turns a welcome-home moment into a forever question, with the arrivals gate as your stage and the first hug after the trip carrying the biggest question of your lives.",
+    "An airport proposal turns a reunion into a beautiful surprise full of emotion, relief and the excitement of being together again.",
 
   longStory: `
-An airport proposal feels emotional because airports already carry built-in feelings — distance, waiting, reunions and love that survived time zones. Proposing at arrivals takes an ordinary welcome back and turns it into the moment your forever officially begins.
+An airport proposal feels emotional because airports already represent distance, waiting, reunions and love surviving through separation.
 
-The choreography is simple and powerful: they clear the gate expecting to see you with flowers. Instead they find a small welcome scene — friends holding a banner behind the barrier, a reserved cafe table by the windows and a photographer blending into the foot traffic with a long lens.
+The surprise begins the moment they walk through the arrival gate expecting an ordinary reunion. Instead, flowers, lights and emotional music immediately transform the atmosphere.
 
-The best setting is landside, in the arrivals hall near a quiet row of benches or the airport cafe with views of the taxi stand. Public halls need no special access, but organized setups, banners or professional shoots often need permission — and airside restricted areas are never an option without escort and security passes.
+Friends and family quietly watch from a distance while hidden photographers capture every emotional reaction. Tears appear almost instantly because the surprise feels completely unexpected.
 
-This idea fits long-distance couples, airline crew partners and travel lovers whose relationship has been lived across boarding gates and countdown calendars. The proposal lands exactly where their story already lives: in the middle of coming home.
+You begin talking about every challenge your relationship survived — the distance, the waiting and the emotional sacrifices made for each other.
 
-When the question is asked, the terminal noise fades into the background. Tears, laughter and a hug that outlasts the curious smiles around you make the airport part of your forever story.
+When the proposal happens, the airport becomes more than just a travel destination. It becomes part of your forever story.
 `,
   atmosphere:
-    "Emotional • Reunion • Travel • Surprise",
+    "Emotional • Surprise • Travel • Heartfelt",
 
   perfectFor:
-    "Long-distance couples, airline crew partners and travel lovers whose relationship has been lived across boarding gates, time zones and welcome-home signs — anyone who wants the reunion hug to carry the question.",
+    "Long-distance couples and travel lovers.",
 
   setupIdeas: [
-    "Friends-held arrivals banner",
-    "Airport cafe window table",
-    "Discreet long-lens photographer",
-    "Luggage-cart memory garland",
+    "Welcome banner setup",
+    "Surprise photographer",
+    "Airport flower surprise",
+    "Travel memory gifts",
   ],
 
   gallery: [
@@ -2086,177 +1909,10 @@ When the question is asked, the terminal noise fades into the background. Tears,
   ],
 
   tips: [
-    "Confirm terminal filming rules first",
-    "Track the flight until wheels-down",
-    "Carry the ring in hand luggage",
-    "Book the airport cafe as backup",
-  ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Reunion & long-distance couples" },
-    { label: "PLANNING TIME", value: "2-4 Weeks" },
-    { label: "BUDGET RANGE", value: "₹4,000 - ₹90,000 ($50 - $1,000)" },
-    { label: "DIFFICULTY", value: "Logistics-heavy" },
-    { label: "PRIVACY LEVEL", value: "Semi-public" },
-    { label: "PHOTO READY", value: "Candid & emotional" },
-  ],
-
-  prosCons: {
-    pros: [
-      "The reunion already carries emotion, so tears and laughter come naturally",
-      "Arrivals halls feel cinematic without a single decoration",
-      "The surprise fits into everyday travel instead of a staged event",
-      "An airport cafe turns the yes into an instant celebration",
-    ],
-    cons: [
-      "Banners, organized setups and pro shoots usually need airport permission",
-      "Flight delays can push back every cue in the plan",
-      "Privacy is limited — crowds and staff are part of the scene",
-      "Luggage adds stress exactly when you want your hands free for the ring",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Setting", budget: "Public arrivals hall", mid: "Reserved cafe corner", luxury: "Airport hotel suite", bestValue: "budget" },
-    { feature: "Permission", budget: "None for a private moment", mid: "Cafe & banner approval", luxury: "Airport media office sign-off" },
-    { feature: "Photography", budget: "Friend's phone", mid: "Discreet pro, 2 hours", luxury: "Photo plus video team", recommended: "luxury" },
-    { feature: "Budget", budget: "₹4,000 - ₹12,000", mid: "₹12,000 - ₹35,000", luxury: "₹35,000 - ₹90,000+" },
-    { feature: "Weather risk", budget: "None indoors", mid: "None indoors", luxury: "None indoors", bestValue: "mid" },
-  ],
-
-  planningGuide: `
-Confirm what the terminal actually allows. Airports treat organized proposals, banners and professional shoots as media activity, so contact the airport media or customer relations office two to four weeks ahead — landside halls are usually fine for a personal moment, while airside restricted areas are strictly off-limits without escort and security passes.
-
-Track the flight and build a delay buffer. Follow the inbound flight until wheels-down, ask a contact onboard to message when they land, and put your team in position ninety minutes before the estimated arrival so an hour of slippage changes nothing.
-
-Choreograph the arrivals gate. Decide where you stand relative to the automatic doors, who takes over the luggage cart, where friends wait behind the barrier and where the photographer blends into foot traffic — then agree one cue word that moves everyone into place.
-
-Set up the welcome scene landside. Keep the banner held by people rather than taped to terminal walls, reserve an airport cafe table with window views, and dress a luggage cart with a small garland — open flames, loose balloons and floor-standing decor are refused by most terminals.
-
-Carry the ring through security yourself. Pack the ring box in hand luggage or an inner jacket pocket, never check the bag, and keep the box flat and secured so it cannot slip open during screening.
-
-Move to the cafe backup the moment you need it. If the arrivals crowd is dense, staff object to the banner or the delay lands you inside a peak landing bank, walk together to the reserved table and ask the question at the window instead — the emotion travels with you.
-`,
-
-  proposalChecklist: [
-    "Airport media office approval obtained",
-    "Inbound flight tracked to wheels-down",
-    "Photographer briefed on terminal rules",
-    "Banner kept within terminal signage rules",
-    "Luggage wrangler friend assigned",
-    "Ring carried in hand luggage only",
-    "Airport cafe table reserved with window view",
-    "Post-proposal dinner booked near the airport",
-  ],
-
-  timeline: [
-    "3-4 weeks out: media office permission & cafe booking",
-    "1 week out: photographer brief & banner ready",
-    "2 days out: confirm flight status and terminal access",
-    "2 hours before: team in position, cues tested",
-    "Wheels-down: track taxi to the arrivals gate",
-    "Gate moment: reunion, banner drop, question",
-    "After the yes: cafe celebration and photo set",
-  ],
-
-  budgetBreakdown: [
-    { label: "DIY welcome (banner, flowers)", range: "₹2,000 - ₹6,000 ($25 - $75)", details: "Printed banner, one bouquet and cafe coffees. Prints and flowers are the only must-buys, and prices vary by city." },
-    { label: "Discreet photographer, 2 hours", range: "₹5,000 - ₹15,000 ($60 - $180)", details: "Often quoted per hour; airport shoots may add travel time. The reaction at the gate is the frame you cannot retake." },
-    { label: "Cafe table & celebration", range: "₹3,000 - ₹10,000 ($35 - $120)", details: "Reserved table, snacks, cake and a round of drinks. Airport pricing runs higher than the same chain downtown." },
-    { label: "Private lounge or suite styling", range: "₹20,000 - ₹60,000+ ($240 - $720+)", details: "Lounge access, airport-hotel day suite, florist and videographer. Approximate; terminal city and season drive the spread." },
-  ],
-
-  budgetHighlights: {
-    average: "₹8,000 - ₹25,000 (approx. $95 - $300)",
-    saving: "Weekday landings and off-peak hours mean easier cafe tables, calmer halls and photographers charging standard rates.",
-    luxury: "Book an airport-hotel day-use suite so the celebration continues in private the moment the answer is yes.",
-  },
-
-  costGuide: `
-The two cost drivers that actually move the number are the photographer and the space you celebrate in. A friend, a held banner and a bouquet keep the moment under five thousand rupees, while a professional covering the gate reaction typically adds the largest single line — most photographers quote by the hour and most will not shortchange a reunion that cannot be rescheduled.
-
-Everything else scales with the tier you choose. Cafe celebrations stay modest, though airport menus price above street level, and lounge or day-suite upgrades are where budgets jump. Treat every figure here as approximate: terminal city, season and vendor reputation change the range, and permission for organized shoots is sometimes free and sometimes fee-based — always confirm before you commit.
-
-The cheapest meaningful upgrade is not decor, it is timing. Off-peak hours mean fewer crowds, easier permissions and a photographer who is not fighting bodies for the gate shot, so a calmer flight choice can save more than it costs.
-`,
-
-  photographyGuide: `
-The frame this proposal exists for is the first sighting through the gate — so position the photographer before wheels-down, on the queue side of the arrivals flow, using a long lens from a column, mezzanine or cafe window rather than anywhere near restricted areas.
-
-Terminal light is mixed and constantly changing. Skip flash during the question itself, shoot against the big runway-facing windows for clean backlight, and let close-ups of the ring against a boarding pass carry the detail work that terminals make so easy.
-`,
-  photographyIdeas: [
-    "First sighting through the arrivals gate",
-    "Banner drop and bouquet reveal",
-    "Ring close-up against the boarding-pass garland",
-    "Baggage-claim embrace",
-    "Cafe window celebration toast",
-  ],
-
-  decorationGuide: `
-Keep every decoration portable. A banner held by friends, a garland clipped to a luggage cart, a bouquet and a few battery tea lights on the reserved cafe table are the full inventory — terminals refuse tape on walls, freestanding structures, loose balloons and open flame as a rule.
-
-Pack an exit for the decor as fast as you packed it in. Once the question is asked, everything comes down and goes into a bag within minutes; terminals tolerate what leaves quickly, and leaving no trace is both policy and basic courtesy for the next arrivals wave.
-`,
-  commonMistakes: [
-    "Skipping the airport media office and getting stopped at the worst moment",
-    "Planning anything airside or in restricted corridors without escort and passes",
-    "Building no buffer for flight delays and taxi queues",
-    "Checking the bag that holds the ring box",
-    "Blocking the gate flow and turning joy into an obstacle course for staff",
-  ],
-
-  comparisonIdeas: [
-    "Airport surprise vs Surprise ring box proposal",
-    "Airport surprise vs Cafe surprise proposal",
-    "Airport surprise vs Road trip proposal",
-    "Airport surprise vs Beach sunset proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Surprise proposal ideas", href: "/proposal-ideas/surprise-proposals" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Cafe surprise proposal", href: "/proposal-ideas/cafe-surprise-proposal" },
-    { label: "Surprise ring box proposal", href: "/proposal-ideas/surprise-ring-box-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "Airport-hotel day suite for after the yes",
-    "Lounge access so the celebration starts immediately",
-    "Videographer covering the walk to arrivals",
-    "Bouquet sourced from the terminal florist",
-    "Window table pre-booked with cake and champagne",
-  ],
-
-  proposalSpeech: {
-    short: "Every trip I took ended the same way, counting the days until I saw you again. Standing here at arrivals, I never want to count again. Marry me, and let every landing be a homecoming.",
-    romantic: "They say home is a person, not a place. For me it has always been you, the face I look for at every gate. Will you marry me and make the rest of our lives one long arrival?",
-    luxury: "This terminal has seen a thousand hellos, but none of them matter like ours. I planned every detail so that today, in the middle of all this motion, our story finally stops and starts forever. Will you marry me?",
-    emotional: "Distance taught us patience, waiting taught us trust, and this moment proves every second was worth it. Before we even pick up the bags, I have one more question I need you to answer.",
-  },
-
-  faqs: [
-    {
-      question: "Can I propose inside an airport without special permission?",
-      answer: "A personal moment in the public landside halls usually needs no permission, but organized setups, banners, drones and professional shoots are treated as media activity and require the airport media office to approve them. Restricted airside areas are never accessible for proposals without escort and security passes. Ask two to four weeks ahead so nothing is left to chance on the day.",
-    },
-    {
-      question: "Where is the best spot to propose at an airport?",
-      answer: "The arrivals gate itself carries the most emotion, ideally beside a quiet row of benches just clear of the automatic doors. An airport cafe table with window views is the strongest secondary option and the best built-in backup, because it keeps the moment landside, seated and out of the main foot traffic while still inside the terminal.",
-    },
-    {
-      question: "What happens if the flight is delayed?",
-      answer: "Track the inbound flight from the morning and keep a friend onboard as a live source of truth. Build ninety minutes of slack into the photographer booking and ask the cafe to hold a flexible table. Delays change the timing, not the plan, as long as every cue depends on wheels-down rather than a fixed clock time.",
-    },
-    {
-      question: "How do I carry the ring through airport security?",
-      answer: "Keep the ring box in hand luggage or an inner jacket pocket and never check the bag that holds it. At screening, place the box flat in a tray so it cannot spring open, and keep it in a zipped compartment afterward. Checked luggage separates from you at exactly the wrong moment, so the ring stays with you from door to door.",
-    },
-    {
-      question: "Can friends and family be part of the arrivals surprise?",
-      answer: "Yes, if the group stays small and briefed. Ask them to wait behind the barrier with a hand-held banner rather than gathering on the walkway, agree one signal with whoever exits first, and remind everyone that terminal rules still apply to them. Four or five people create atmosphere; fifteen create a crowd that staff will move along.",
-    },
+    "Coordinate arrival timing",
+    "Keep ring secure",
+    "Capture candid reactions",
+    "Plan post-proposal dinner",
   ],
 },
 
@@ -2268,30 +1924,30 @@ Pack an exit for the decor as fast as you packed it in. Once the question is ask
   title: "Photo Gallery Proposal",
 
   description:
-    "Plan a photo gallery proposal with print formats, grid layouts, string-light installations, entrance sequencing, glare control and DIY cost tiers.",
+    "Proposal surrounded by beautiful memories.",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022194/resized_debby-hudson-1tCQcTjLoRQ-unsplash_jriycf.webp",
 
   content:
-    "A photo gallery proposal surrounds your partner with the images of your life together, then ends the exhibition with the one picture neither of you has taken yet.",
+    "A photo gallery proposal celebrates your shared history by surrounding the moment with the images that define your love.",
 
   longStory: `
-A photo gallery proposal turns your shared history into an exhibition. Every print on the wall marks a chapter — the first trip, the candid laugh, the quiet ordinary evening that somehow matters more than the anniversaries.
+A photo gallery proposal turns your entire relationship into an emotional visual experience. Every photograph represents a memory, a feeling and a chapter of your story together.
 
-The walkthrough is designed like a museum route. Guests enter through a timeline of early photos, pass through the years in order and arrive at an empty final frame captioned with a question, lit by candles and flowers while the photographer captures the reaction.
+The gallery walls are filled with framed memories — first trips, candid smiles, emotional celebrations and quiet moments captured naturally over time.
 
-Layout choices change the whole experience. A strict grid feels editorial and clean; a meandering string-light installation feels intimate and handmade. Either way, chronology does the storytelling — you never have to explain where you are in the story because the dates on the prints say it for you.
+As you walk together through the gallery, each photo slowly brings back forgotten emotions and memories. The experience feels nostalgic, emotional and deeply personal.
 
-Setting decides the mood too. A balcony at golden hour makes the prints glow, while an indoor living-room gallery survives any weather and lets you control every reflection. Glare is the hidden enemy of glass and glossy frames, so angle panels away from windows or drop the glass entirely.
+At the final section of the gallery, candles and flowers surround the proposal setup itself. The atmosphere feels cinematic because your entire relationship story led naturally toward this moment.
 
-By the final wall, your partner has already walked through the entire relationship once. When the ring appears in front of that empty frame, the proposal does not feel like an interruption — it feels like the next exhibit.
+When the ring appears, emotions become impossible to control. The proposal feels less like a surprise and more like the perfect final chapter of a beautiful story.
 `,
   atmosphere:
     "Emotional • Nostalgic • Personal • Romantic",
 
   perfectFor:
-    "Couples who cherish memories and storytelling — shutterbugs, scrapbookers and sentimental partners who light up at old photos and would love to literally walk through the relationship one more time.",
+    "Couples who cherish memories and storytelling.",
 
   setupIdeas: [
     "Relationship photo wall",
@@ -2312,173 +1968,6 @@ By the final wall, your partner has already walked through the entire relationsh
     "Add emotional notes",
     "Include favorite songs",
   ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Sentimental & photo-loving couples" },
-    { label: "PLANNING TIME", value: "2-3 Weeks" },
-    { label: "BUDGET RANGE", value: "₹2,500 - ₹50,000 ($30 - $600)" },
-    { label: "DIFFICULTY", value: "DIY-friendly" },
-    { label: "PRIVACY LEVEL", value: "Home: private" },
-    { label: "PHOTO READY", value: "Frames everywhere" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Chronology tells the story, so almost no explanation is needed",
-      "Works indoors in any weather on a balcony, wall or rented room",
-      "Prints and string lights scale from a small DIY to a gallery hire",
-      "The empty final frame is a ready-made proposal staging point",
-    ],
-    cons: [
-      "Glare and reflections can ruin photos of glossy or glassed prints",
-      "Printing and hanging take longer than they look on paper",
-      "Crowded layouts overwhelm the walkthrough and the reaction shots",
-      "Outdoor setups need weight-safe hanging and a wind plan",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Format", budget: "Home prints, tape", mid: "Framed prints on panels", luxury: "Printed & installed gallery", bestValue: "budget" },
-    { feature: "Layout", budget: "Simple single wall", mid: "Chronological grid", luxury: "Full room walkthrough", recommended: "luxury" },
-    { feature: "Lighting", budget: "String lights", mid: "Track lights plus strings", luxury: "Gallery lighting hire" },
-    { feature: "Budget", budget: "₹2,500 - ₹8,000", mid: "₹8,000 - ₹25,000", luxury: "₹25,000 - ₹70,000+" },
-    { feature: "Weather risk", budget: "Indoor only", mid: "Covered balcony", luxury: "Indoor venue booked", bestValue: "mid" },
-  ],
-
-  planningGuide: `
-Choose your print format early. Matte photo paper at A4 size reads well on phone cameras and avoids the glare of glossy lab prints, while larger A3 prints carry the hero images at the entrance and the final frame.
-
-Pick a layout that matches your space. A strict grid feels editorial on a feature wall; a meandering string-light route works through a living room or balcony — either way keep spacing even and dates visible so chronology does the narrating.
-
-Build an entrance and an ending. Open with your earliest photo and a small sign that sets the walkthrough in motion, then reserve the last wall for the empty frame captioned with the question, lit and flowered before your partner arrives.
-
-Control reflections before you hang. Angle panels away from windows, remove glass where possible, and test a phone photo of the wall in daylight to catch glare while everything is still movable.
-
-Sequence the evening around the wall. Playlist, timed candles and a photographer positioned to shoot the walk from the side so reactions are captured as each year passes, not just at the end.
-
-Weather-proof the plan. Keep every print indoors or under a covered balcony, use weighted stands instead of tape on exterior walls, and rehearse the walkthrough timing once so the reveal never feels rushed.
-`,
-
-  proposalChecklist: [
-    "Photo library curated in chronological order",
-    "Print format and sizes decided",
-    "Layout measured against the actual wall",
-    "Glare tested with a phone camera in daylight",
-    "Entrance sign and final empty frame printed",
-    "String lights and hanging hardware ready",
-    "Playlist and candle timing rehearsed",
-    "Photographer positioned for the walkthrough",
-  ],
-
-  timeline: [
-    "2-3 weeks out: curate photos and choose format",
-    "1 week out: print, mount and lay out panels",
-    "2 days out: hang, test glare, shoot a test frame",
-    "1 hour before: candles, playlist, photographer set",
-    "Entrance: earliest photo, sign, walkthrough begins",
-    "Final wall: empty frame, lights up, question",
-    "After the yes: couple portrait set among the prints",
-  ],
-
-  budgetBreakdown: [
-    { label: "DIY prints at home", range: "₹800 - ₹3,000 ($10 - $35)", details: "Photo paper and ink for 20-40 prints. Cheapest route and fully editable the night before." },
-    { label: "Lab prints & frames", range: "₹4,000 - ₹15,000 ($48 - $180)", details: "Matte lab prints in simple frames. Frame count and size drive the total more than paper quality." },
-    { label: "Panels, lighting & florals", range: "₹8,000 - ₹30,000 ($95 - $360)", details: "Freestanding panels, track or string lighting and flowers at the final wall. Rental panels sit at the top end." },
-    { label: "Styled gallery installation", range: "₹25,000 - ₹70,000+ ($300 - $840+)", details: "Professional printing, delivery, install and strike. Approximate; room size and print count decide the spread." },
-  ],
-
-  budgetHighlights: {
-    average: "₹8,000 - ₹25,000 (approx. $95 - $300)",
-    saving: "Print at home, skip the glass and spend on one large hero print at the final wall where the question happens.",
-    luxury: "Hire an installer who builds the full walkthrough so the gallery is ready before your partner walks in.",
-  },
-
-  costGuide: `
-Costs scale almost linearly with print count and frame quality, which makes this one of the most controllable proposal budgets available. A home-printed wall can be complete for a few thousand rupees, while a framed grid of thirty prints with proper lighting sits comfortably in the mid-range. The final empty frame is the one print worth oversizing.
-
-Lighting is the upgrade that changes perception more than any other single spend. Even modest prints look gallery-grade under warm, angled light, whereas expensive prints under a single ceiling bulb look like a corridor. Treat glare control as free quality: matte paper, no glass and smart angles cost nothing.
-
-All figures are approximate and shift with print lab, frame sourcing and whether you build or rent the panels. If the gallery lives at home, the venue line disappears entirely.
-`,
-
-  photographyGuide: `
-Shoot down the line of prints rather than square-on. An angled view gives the wall depth, leads the eye toward your partner in the frame and quietly handles glare — square-on shots flatten the gallery and catch every reflective surface.
-
-The reaction shots happen over the shoulder. Position the photographer behind and to the side as the walkthrough begins so each year passes across your partner's face, and save the wide frame of the final wall — couple, empty frame, warm light — for the moment after the question.
-`,
-  photographyIdeas: [
-    "Chronological wall with partner mid-frame",
-    "Entrance first-photo moment",
-    "Empty frame reveal at the end",
-    "String-light bokeh behind the prints",
-    "Hands reaching toward the final photo",
-  ],
-
-  decorationGuide: `
-Treat the wall as one composition. Matching clips or frames, even spacing and a single warm lighting temperature make twenty ordinary prints look curated, while mixed sizes and competing styles read as clutter no matter how good the photos are.
-
-The entrance and the final wall get the props. A small sign at the start sets the walkthrough in motion; the ending gets flowers, battery candles and the empty frame lit slightly brighter than everything before it so the eye knows the story resolves here.
-`,
-  commonMistakes: [
-    "Printing on glossy stock that mirrors every window in the room",
-    "Hanging forty prints when twenty-five would breathe better",
-    "Mixing years out of order and breaking the timeline",
-    "Building the wall while your partner is already in the house",
-    "Taping lightweight panels to exterior walls with no wind plan",
-  ],
-
-  comparisonIdeas: [
-    "Photo gallery vs Memory lane proposal",
-    "Photo gallery vs Surprise ring box proposal",
-    "Photo gallery vs Museum proposal",
-    "Photo gallery vs Library proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Memory lane proposal", href: "/proposal-ideas/memory-lane-proposal" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Date ideas", href: "/date-ideas" },
-    { label: "Love stories", href: "/love-stories" },
-  ],
-
-  luxuryUpgrades: [
-    "Framed prints instead of taped paper",
-    "Gallery lighting with warm spotlights",
-    "Custom timeline banner in calligraphy",
-    "Floral styling at the final wall",
-    "Curator who installs everything beforehand",
-  ],
-
-  proposalSpeech: {
-    short: "You are in almost every photo I have ever loved, and now I want to be in every chapter of yours. In front of all these memories, I have one more to make. Marry me.",
-    romantic: "Every frame on this wall is proof that the best things in my life happened with you in them. I want our next ten thousand photos to be taken together, forever. Will you marry me?",
-    luxury: "I hung our story on these walls the way it deserves to be seen — carefully, beautifully, and leading to this exact moment. Under the last frame, which is still empty, I want to ask you to fill a lifetime of pictures with me. Will you marry me?",
-    emotional: "Walking through these years with you, I felt every laugh and every hard night we survived together. Nothing in this gallery compares to what I feel when you look at me. Please keep looking at me for the rest of our lives. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "How many photos should a proposal gallery have?",
-      answer: "Twenty-five to forty prints for a single-room walkthrough, or around five to eight per stop if the gallery spans several spaces. The goal is a clean chronological arc, not an archive — a curated wall of the moments your partner remembers beats hundreds of frames nobody pauses on. Always print a few spares before finalising.",
-    },
-    {
-      question: "How do I stop the photos reflecting glare?",
-      answer: "Use matte paper, remove the glass from frames where possible, and angle panels away from windows instead of facing them. Before hanging, photograph the finished wall on your phone in daylight — if you can see reflections then, your camera will too, and everything is still movable.",
-    },
-    {
-      question: "Should the gallery be indoors or on a balcony?",
-      answer: "Indoors gives you total control over light, weather and your partner's route through the space, which makes it the safer choice. A balcony at golden hour is spectacular but needs weighted stands, a wind plan and a covered fallback. Either way, decide based on how much of the evening you are willing to leave to the sky.",
-    },
-    {
-      question: "When should the gallery be set up?",
-      answer: "Finish it at least an hour before your partner arrives and shoot a test walkthrough yourself. Building while they are already home destroys the surprise, and any last-minute hanging during the reveal makes the moment feel improvised rather than intentional. Hide the print supplies before they walk in.",
-    },
-    {
-      question: "What goes in the final empty frame?",
-      answer: "Almost nothing — that is the point. A short caption such as 'And then he asked' or today's date on a small card is plenty, with the ring presented in front of it. The emptiness is what makes the frame feel like a waiting chapter, and it gives the photographer a clean composition for the question.",
-    },
-  ],
 },
 
 {
@@ -2489,30 +1978,31 @@ The entrance and the final wall get the props. A small sign at the start sets th
   title: "Memory Lane Proposal",
 
   description:
-    "Plan a memory lane proposal route from first meeting to first date, with photo stations, memory cards, pacing tips, a rain backup and a DIY budget.",
+    "Walk through your relationship memories.",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022183/resized_mick-haupt-K9T7I9CAfWI-unsplash_ki2vfy.webp",
 
   content:
-    "A memory lane proposal walks your partner through the places that made your story, then asks the biggest question at the stop where the future begins.",
+    "A memory lane proposal is a thoughtful walk through your relationship, with every step remembering why you chose each other.",
 
-  longStory: `
-A memory lane proposal turns your relationship history into a physical route. Instead of one decorated venue, the evening is a chain of small revisits — the bench where you first talked, the cafe of your first date, the corner where a hard conversation became a promise.
+ longStory: `
+A memory lane proposal recreates the most meaningful moments from your relationship journey. Every stop along the experience represents a different memory shared together.
 
-Each stop carries a photo station: a printed picture clipped to a string-light line, a memory card with the date and one sentence about why it mattered, or a short handwritten note sealed in an envelope to open at the final location.
+The evening begins at the place where you first met. From there, each location brings back emotional memories — first conversations, first dates and unforgettable milestones.
 
-Pacing is what makes or breaks the route. Three to five stops over ninety minutes feels like a story; seven stops across two hours with traffic in between feels like homework. If the route grows too long, cut the stops that only matter to you and keep the ones your partner would instantly recognize.
+Photographs, flowers and handwritten notes are placed at every destination, creating a romantic storytelling journey that feels deeply personal.
 
-The final location is where the route resolves — a rooftop, a quiet garden or the cafe where you had your first date, set with candles, flowers and a photographer who has been shadowing the walk.
+As the experience continues, emotions become stronger because every memory reminds you how far your relationship has come.
 
-By the last stop, every memory has already done the emotional work. When the ring appears, your partner is not surprised by a stranger's gesture — they are answering a question the whole evening has been building toward.
+The final proposal setup waits at the last destination surrounded by candles, flowers and glowing lights. By the time the proposal happens, tears already fill the moment.
 `,
+
   atmosphere:
     "Emotional • Storytelling • Personal • Heartfelt",
 
   perfectFor:
-    "Couples with a trail of meaningful places — university campuses, first-date streets, neighborhood parks — who would rather relive their history than stand in a single decorated room.",
+    "Couples with meaningful long-term memories.",
 
   setupIdeas: [
     "Relationship timeline pathway",
@@ -2533,173 +2023,6 @@ By the last stop, every memory has already done the emotional work. When the rin
     "Use emotional storytelling",
     "Prepare final surprise reveal",
   ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Couples with meaningful places" },
-    { label: "PLANNING TIME", value: "2-3 Weeks" },
-    { label: "BUDGET RANGE", value: "₹1,500 - ₹30,000 ($20 - $360)" },
-    { label: "DIFFICULTY", value: "Moderate" },
-    { label: "PRIVACY LEVEL", value: "Variable per stop" },
-    { label: "PHOTO READY", value: "Story-rich" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Every stop does the emotional work, so the final question lands harder",
-      "Scales from a free neighbourhood walk to a styled multi-stop evening",
-      "The route itself is the decoration — venues need almost nothing",
-      "Genuinely personal: no other couple can copy your map",
-    ],
-    cons: [
-      "Long routes exhaust partners and kill pacing if over-planned",
-      "Public stops limit privacy and need rain contingencies",
-      "Coordination between stops relies on friends running ahead",
-      "Traffic or closures can break the intended chronology",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Route length", budget: "2-3 local stops", mid: "4-5 curated stops", luxury: "Private car between stops", bestValue: "budget" },
-    { feature: "Styling", budget: "Printed photos & cards", mid: "Cards plus florals", luxury: "Full styling crew follows", recommended: "luxury" },
-    { feature: "Photography", budget: "Friend shadows the walk", mid: "Pro at final stop only", luxury: "Pro documents every stop" },
-    { feature: "Budget", budget: "₹1,500 - ₹6,000", mid: "₹6,000 - ₹18,000", luxury: "₹18,000 - ₹50,000+" },
-    { feature: "Weather risk", budget: "High outdoors", mid: "Mixed stops", luxury: "Car & venue covered", bestValue: "budget" },
-  ],
-
-  planningGuide: `
-Map the story first, the logistics second. List every place that means something — first meeting, first date, first fight made up, first I love you — then choose three to five stops that will instantly read as your history to your partner.
-
-Cut the route until it paces like a story. Three to five stops across ninety minutes feels like chapters; anything longer drags, so drop the stops that only matter to you and keep only the ones your partner would recognize from a single glance.
-
-Place a memory station at each stop. One printed photo, one card with the date and a single sentence about why the moment mattered, and a sealed note to open at the final location — nothing that needs assembling on the sidewalk.
-
-Rehearse the timing with a friend. Drive the route at the same hour on the same weekday, time each leg, and agree who signals whom when a stop is ready so the group never idles awkwardly between places.
-
-Lock the final location early. The last stop carries the proposal, so book it — a rooftop, garden or first-date table — and confirm setup access one hour before arrival with candles, flowers and the photographer in position.
-
-Prepare the rain backup before you need it. Every outdoor stop needs a named indoor twin: the cafe instead of the bench, the covered walkway instead of the plaza, so a downpour reroutes the story instead of ending it.
-`,
-
-  proposalChecklist: [
-    "Route mapped and timed at the same hour",
-    "Three to five stops confirmed as recognisable",
-    "Photo prints and memory cards prepared",
-    "Sealed final note written and packed",
-    "Friend assigned to ready each stop",
-    "Final location booked with setup access",
-    "Photographer positioned at the last stop",
-    "Indoor rain twin chosen for every outdoor stop",
-  ],
-
-  timeline: [
-    "2-3 weeks out: map the story and cut the route",
-    "1 week out: print photos, write cards and notes",
-    "2 days out: rehearse route timing by car",
-    "1 hour before: friend readies stops and final setup",
-    "Start of walk: first station, first memory",
-    "Final stop: sealed note, candles, question",
-    "After the yes: celebration at the last location",
-  ],
-
-  budgetBreakdown: [
-    { label: "Prints, cards & tape", range: "₹800 - ₹3,000 ($10 - $35)", details: "Photo prints, memory cards and envelopes. Varies by print lab and how many stops you style." },
-    { label: "Florals at the final stop", range: "₹2,000 - ₹8,000 ($25 - $95)", details: "Bouquet, loose petals and a small arrangement. The final stop carries most of the decor budget." },
-    { label: "Photography, 2-3 hours", range: "₹5,000 - ₹18,000 ($60 - $215)", details: "Longer coverage follows the walk. Per-hour rates rise for multi-stop routes and same-day edits." },
-    { label: "Car & celebration dinner", range: "₹3,000 - ₹15,000 ($35 - $180)", details: "Fuel or driver, plus the celebratory table. Private cars between stops sit at the top of this range." },
-  ],
-
-  budgetHighlights: {
-    average: "₹6,000 - ₹20,000 (approx. $70 - $240)",
-    saving: "Walk a free neighbourhood route, print at home and spend the budget on the final stop where the question happens.",
-    luxury: "A private car with driver keeps the evening effortless while a styling crew readies each stop ahead of you.",
-  },
-
-  costGuide: `
-This idea is unusually budget-friendly because the locations themselves are free — the route is the venue. Real spending concentrates in three places: printing the memory stations, styling the final stop where the question happens, and covering the walk photographically. Everything else is transport and dinner.
-
-The cheapest versions are genuinely lovely: home-printed photos, handwritten cards and a park bench. Mid-range plans add florals at the final stop and a photographer who shadows the route. Luxury tiers bring a private car, a styling crew that runs ahead, and a reserved venue for the ending. All figures are approximate and shift with city, season and the number of stops.
-
-One honest warning: costs creep upward with every extra stop. Each added station means more prints, more travel and more coordination time, so decide early whether the story needs five stops or three that land harder.
-`,
-
-  photographyGuide: `
-Decide the photography mode before the walk begins. A shadowing photographer captures candid side-shots as you move between stops, while a photographer waiting only at the final stop is cheaper and still catches the reaction — mixing both means one person arrives early while a friend covers the in-between frames.
-
-Time the route with the light. Golden hour flatters every outdoor stop and forces a start time that keeps the whole walk inside warm light, while night routes need handheld primes and careful pre-focus on the memory station before your partner reaches it.
-`,
-  photographyIdeas: [
-    "First-stop photo station reveal",
-    "Walking candid between stops",
-    "Memory card close-up in their hands",
-    "Sealed final note being opened",
-    "Final-stop question by candlelight",
-  ],
-
-  decorationGuide: `
-Each stop needs only one clear focal point: a photo clipped to a line, a card on a stand and a small weighted base so nothing topples in wind. Plastic sleeves protect prints from dew, and matching clips across every stop make the route feel designed instead of scattered.
-
-The final stop carries the real styling budget. Florals, a candle line on battery power, a short sign pointing to the last memory and space for two people to stand — everything upstream should stay light so the ending feels like an upgrade.
-`,
-  commonMistakes: [
-    "Packing seven stops into two hours and exhausting the person you love",
-    "Including places only you find meaningful instead of instantly recognisable ones",
-    "Leaving outdoor stops without a named indoor twin for rain",
-    "Assembling stations while the group waits, which kills pacing",
-    "Letting friends run late between stops so the chronology breaks",
-  ],
-
-  comparisonIdeas: [
-    "Memory lane vs Photo gallery proposal",
-    "Memory lane vs Cafe surprise proposal",
-    "Memory lane vs Beach picnic proposal",
-    "Memory lane vs Surprise ring box proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Photo gallery proposal", href: "/proposal-ideas/photo-gallery-proposal" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Low budget proposal ideas", href: "/proposal-ideas/low-budget-proposal-ideas" },
-    { label: "Date ideas", href: "/date-ideas" },
-  ],
-
-  luxuryUpgrades: [
-    "Vintage car between the final stops",
-    "Florals waiting at the last location",
-    "Calligraphed memory cards instead of printed",
-    "Photographer following the entire route",
-    "Private dining room reserved at the finish",
-  ],
-
-  proposalSpeech: {
-    short: "Every place we have ever stood has been leading here. You made ordinary streets mean something, and now I want every road ahead to lead to you. Marry me.",
-    romantic: "We have already walked through so many chapters together — the first hello, the first date, every hard day that made us stronger. I have one final stop in mind for us, and it lasts forever. Will you marry me?",
-    luxury: "Tonight we revisited every place our story began, and every stop proved the same thing: wherever we are, wherever we go, you are the destination. Let me spend forever curating moments like this with you. Marry me.",
-    emotional: "At every stop today I remembered why I chose you, and why I keep choosing you. The best places in this city are no longer buildings, they are memories of us. Come with me to the last one, and then come with me through life. Will you marry me?",
-  },
-
-  faqs: [
-    {
-      question: "How many stops should a memory lane route include?",
-      answer: "Three to five stops across roughly ninety minutes is the sweet spot. Two stops feel thin, while anything beyond five turns the evening into a commute and drains the emotion you are trying to build. Choose the places your partner would recognize from a single glance, and let the final stop carry the proposal and the styling.",
-    },
-    {
-      question: "What do I put at each memory station?",
-      answer: "One printed photograph, one card with the date and a single sentence about why the moment mattered, and a sealed note reserved for the final stop. Keep each station to a single focal point that can be set up in under a minute, because anything requiring assembly while your partner waits will break the pacing of the walk.",
-    },
-    {
-      question: "What if the route gets too long?",
-      answer: "Cut stops that only hold meaning for you and keep the ones your partner instantly recognises. Merge two nearby places into one, or move a minor stop into a photo album you share later. A shorter route that paces well will always feel more intentional than a comprehensive one that drags.",
-    },
-    {
-      question: "How do I handle rain during the route?",
-      answer: "Give every outdoor stop a named indoor twin decided in advance — the cafe instead of the bench, the covered walkway instead of the plaza. Check the forecast on the morning of the route, and if storms are likely, reorder the stops so the indoor locations come first and the proposal still happens at the best covered venue.",
-    },
-    {
-      question: "Can I plan a memory lane proposal on a small budget?",
-      answer: "Yes, it is one of the most affordable ideas in existence. Print photos at home, write the cards by hand, choose free public places for the early stops and finish at a park bench or your own rooftop. The route itself is the decoration, so the budget only needs to cover the final stop where the question happens.",
-    },
-  ],
 },
 
 {
@@ -2710,30 +2033,32 @@ The final stop carries the real styling budget. Florals, a candle line on batter
   title: "Surprise Ring Box Proposal",
 
   description:
-    "Plan a surprise ring box proposal with creative box concepts, flower and book boxes, puzzle boxes, misdirection tactics, discovery-proof hiding and photography timing.",
+    "Elegant surprise ring reveal proposal.",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782022190/resized_jeongim-kwon-sqWzP97H_bo-unsplash_ks9ske.webp",
 
   content:
-    "A surprise ring box proposal puts the whole question inside one object — a gift, a book or a bouquet that opens into the moment they never saw coming.",
+    "A surprise ring box proposal creates a beautifully quiet reveal when the ring appears exactly when they least expect it.",
 
   longStory: `
-A surprise ring box proposal compresses the entire proposal into a single object. The location can be your own sofa; the power comes from the instant an ordinary gift stops being ordinary.
+A surprise ring box proposal focuses entirely on emotional impact and intimate storytelling. Instead of extravagant locations, the magic comes from anticipation and genuine surprise.
 
-Box concepts each create a different reveal. A flower box opens to petals and a ring cushion. A hollowed favourite book slides open on a line you wrote inside the cover. A puzzle box only unlocks when the last piece clicks, stretching anticipation into trembling laughter.
+The evening feels completely normal at first. Conversations, laughter and simple moments slowly build comfort and emotional connection.
 
-Misdirection is what keeps the surprise alive. The box arrives inside a believable wrapper — a delivery, a birthday gift early, a souvenir from the trip — and lives somewhere unremarkable until the moment you hand it over. Nobody suspects the object they have already ignored twice.
+At the perfect moment, the hidden ring box appears unexpectedly — inside flowers, a gift box or a meaningful object connected to your relationship.
 
-Discovery-proof habits matter: assemble the box when they are out of the room, keep delivery packaging out of sight, and give the box to a co-conspirator only minutes before the reveal. The ring itself stays in a secure inner slot so no shake or tilt gives it away early.
+Shock immediately turns into emotion as the reality of the moment becomes clear. Your voice shakes slightly while explaining how deeply they changed your life.
 
-Photography timing is tight, so the photographer waits in position from the moment the box changes hands. The whole sequence — confusion, recognition, hands covering the mouth, tears — lasts under ten seconds, and it cannot be replayed.
+The proposal feels raw, emotional and beautifully genuine because it happens naturally instead of feeling staged.
+
+The answer arrives through tears, smiles and emotional embraces while the entire world suddenly feels different because your forever has officially begun.
 `,
   atmosphere:
     "Elegant • Surprise • Emotional • Romantic",
 
   perfectFor:
-    "Couples who love simple but emotional surprises — partners who prefer intimacy over audiences and would be most moved by a question hidden inside something personal.",
+    "Couples who love simple but emotional surprises.",
 
   setupIdeas: [
     "Luxury ring presentation",
@@ -2753,173 +2078,6 @@ Photography timing is tight, so the photographer waits in position from the mome
     "Keep proposal speech ready",
     "Use hidden photographer",
     "Focus on emotional delivery",
-  ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Intimate at-home surprises" },
-    { label: "PLANNING TIME", value: "1-2 Weeks" },
-    { label: "BUDGET RANGE", value: "₹1,000 - ₹25,000 ($12 - $300)" },
-    { label: "DIFFICULTY", value: "Low" },
-    { label: "PRIVACY LEVEL", value: "Very high" },
-    { label: "PHOTO READY", value: "Reaction-focused" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Almost no venue cost — the emotion lives inside one small object",
-      "Works anywhere: sofa, dinner table, restaurant, park bench",
-      "Privacy is complete, so the reaction stays unperformed",
-      "The box doubles as a keepsake you will keep forever",
-    ],
-    cons: [
-      "One shot only — a discovered box destroys the entire surprise",
-      "Tiny reveal window means the photographer must be pre-positioned",
-      "Hands can shake while opening small mechanisms on camera",
-      "Less scenic than venue proposals, so the setting matters more",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Box type", budget: "Gift or book box", mid: "Custom flower box", luxury: "Puzzle or keepsake box", bestValue: "mid" },
-    { feature: "Location", budget: "At home", mid: "Restaurant corner", luxury: "Private dining room", recommended: "luxury" },
-    { feature: "Photography", budget: "Hidden phone", mid: "Friend across room", luxury: "Discreet pro, close lens" },
-    { feature: "Budget", budget: "₹1,000 - ₹5,000", mid: "₹5,000 - ₹15,000", luxury: "₹15,000 - ₹45,000+" },
-    { feature: "Discovery risk", budget: "Medium", mid: "Low", luxury: "Very low", bestValue: "luxury" },
-  ],
-
-  planningGuide: `
-Pick the box concept that fits your partner, not the internet. A flower box suits romantics, a hollowed favourite book suits readers, and a puzzle box suits tinkerers — the right mechanism should feel like them.
-
-Assemble the reveal when they are out of the room. Glue, fold and test the mechanism in advance, seat the ring in a foam slot so it cannot rattle, and do a full dry run with your own hands before the real one.
-
-Build misdirection around an ordinary wrapper. Present the box as a delivery, an early birthday gift or a souvenir from the trip, and let it sit unremarkable in the room for a day so curiosity dies before the reveal.
-
-Photograph the ten-second window. Position the photographer before the box changes hands and agree the trigger — the lid lifting — because confusion, recognition and tears pass in under ten seconds and cannot be replayed.
-
-Set the scene around the object, not instead of it. Soft lamps, a favourite record, a table clear of clutter, and the speech already memorized so your voice is steady when the lid opens.
-
-Prepare the moment after. Keep water and tissues within reach, plan where you will celebrate immediately, and test the mechanism twice on the day so a stiff hinge never becomes the story.
-`,
-
-  proposalChecklist: [
-    "Box mechanism tested twice on the day",
-    "Ring seated in a foam slot that cannot rattle",
-    "Wrapper story agreed with any co-conspirators",
-    "Box hidden where it looks unremarkable",
-    "Photographer in position before handover",
-    "Speech memorized and rehearsed quietly",
-    "Scene set: lamps, music, clear table",
-    "Celebration plan ready immediately after",
-  ],
-
-  timeline: [
-    "1-2 weeks out: choose box concept and source it",
-    "3 days out: assemble mechanism, dry-run the reveal",
-    "Day before: place ring, prepare wrapper story",
-    "Minutes before: position photographer and props",
-    "Handover: the ordinary gift changes hands",
-    "The reveal: lid lifts, confusion, tears, question",
-    "After the yes: close the box and celebrate",
-  ],
-
-  budgetBreakdown: [
-    { label: "Simple gift or book box", range: "₹500 - ₹2,500 ($6 - $30)", details: "A hollowed book, decorated gift box or pouch. The mechanism matters more than the price tag." },
-    { label: "Custom flower or photo box", range: "₹3,000 - ₹10,000 ($35 - $120)", details: "Fresh flowers, printed photos and a fitted ring slot. Fresh blooms and same-day assembly push the price up." },
-    { label: "Puzzle or keepsake box", range: "₹5,000 - ₹18,000 ($60 - $215)", details: "Custom woodwork, engraving or a multi-step mechanism. Lead time is the real cost — bespoke takes weeks." },
-    { label: "Styled reveal dinner", range: "₹4,000 - ₹25,000 ($48 - $300)", details: "Restaurant corner to private dining room, plus a discreet photographer. Venue minimums set the floor." },
-  ],
-
-  budgetHighlights: {
-    average: "₹5,000 - ₹15,000 (approx. $60 - $180)",
-    saving: "Skip bespoke woodwork — a beautifully wrapped ordinary box hides the surprise just as completely for a fraction of the price.",
-    luxury: "Commission an engraved keepsake box that opens on a mechanism, then becomes the place you store the ring forever.",
-  },
-
-  costGuide: `
-Nearly all of the budget decision lives in one question: how elaborate is the mechanism. A wrapped gift box costs almost nothing and delivers the identical emotional payoff, while custom flower boxes and engraved puzzle boxes add craft, lead time and price. Neither is more romantic — the surprise is the same ten seconds either way.
-
-The costs worth protecting are the hidden ones: a photographer who is paid to be ready before the lid moves, and a setting comfortable enough to stay in after the yes. Boxes in the middle tier — fitted flower or photo boxes — usually offer the best balance of ceremony and value.
-
-Treat quoted prices as approximate and vary them by city and vendor. Bespoke mechanisms in particular are quoted per piece, and rush fees appear when lead times are compressed.
-`,
-
-  photographyGuide: `
-Focus on the box, not the room. Set the lens close and pre-focus on the lid before it changes hands, because the ten-second sequence — hands, mechanism, recognition, tears — will not wait for a photographer still hunting focus.
-
-Work in ambient light. Flash collapses the intimacy of an at-home reveal, so open the aperture, raise ISO and let lamp light do the work; a friend shooting a backup video from three feet away covers the moment your partner's hands block the main angle.
-`,
-  photographyIdeas: [
-    "Lid-lift moment shot from the side",
-    "Confusion-to-recognition face sequence",
-    "Ring resting against the box petals",
-    "Hands covering the mouth in the first second",
-    "First embrace with the box still open",
-  ],
-
-  decorationGuide: `
-Style the space around the object, never instead of it. Clear the table, warm the lamps, put on a record you both love and keep the frame simple — anything louder than the box competes with the only thing that matters.
-
-Wrapping is part of the misdirection. Ordinary paper, an ordinary occasion and an ordinary spot on the shelf make the box invisible until the moment it is not, and a small dish of petals or a candle nearby is all the extra styling a reveal this private needs.
-`,
-  commonMistakes: [
-    "Hiding the box where your partner actually stores important things",
-    "Letting the ring rattle inside an unsecured box",
-    "Testing the mechanism for the first time during the real reveal",
-    "Burying the box under a pile of gifts that gets unwrapped early",
-    "Handing it over without the photographer already in position",
-  ],
-
-  comparisonIdeas: [
-    "Surprise ring box vs Cafe surprise proposal",
-    "Surprise ring box vs Photo gallery proposal",
-    "Surprise ring box vs Airport surprise proposal",
-    "Surprise ring box vs Marriage proposal at home",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Surprise proposal ideas", href: "/proposal-ideas/surprise-proposals" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Proposal gifts", href: "/gifts/proposal-gifts" },
-    { label: "Marriage proposal ideas at home", href: "/proposal-ideas/marriage-proposal-ideas-at-home" },
-  ],
-
-  luxuryUpgrades: [
-    "Engraved keepsake box with a hidden mechanism",
-    "Private dining room for the reveal",
-    "Florist-built flower box with ring cushion",
-    "Photographer covering the whole dinner",
-    "Champagne waiting the moment the lid lifts",
-  ],
-
-  proposalSpeech: {
-    short: "I know you have been wondering about this box since you saw it. Every second you waited was leading to one question: will you marry me?",
-    romantic: "You have always found beauty in small things — a note, a song, an ordinary evening. So I hid the biggest question I know inside something small, right where you would find it. Will you marry me?",
-    luxury: "Every detail of this evening was chosen to honour what we have built together, and the last detail is inside this box. Open it, and let me give you the answer to every question you have ever had about us. Will you marry me?",
-    emotional: "I almost told you a hundred times before, but tonight I wanted to say it the way you deserve — surrounded by everything that matters to us, with the ring you never saw coming. You are my forever. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "What kind of ring box creates the best surprise?",
-      answer: "The one your partner would never question. A flower box suits romantics, a hollowed favourite book suits readers, a puzzle box suits tinkerers, and a beautifully wrapped ordinary gift suits everyone. Mechanism complexity adds craft and lead time, but the emotional payoff in the ten seconds after the lid lifts is identical.",
-    },
-    {
-      question: "How do I stop the surprise being discovered early?",
-      answer: "Assemble the box when they are out of the room, keep delivery packaging out of sight, and place it somewhere unremarkable rather than somewhere they check. Give it a believable wrapper and occasion so curiosity dies down after the first glance, and never let the box sit visibly gift-wrapped for days beforehand.",
-    },
-    {
-      question: "Where should I hide the ring box at home?",
-      answer: "Use a place your partner genuinely ignores — a hobby shelf, a laundry room cupboard, the car glovebox — rather than a place they organise. Avoid anywhere they store keepsakes or gifts, because that is exactly where curious partners look. Photograph the hiding spot's surroundings so you can confirm nothing moved.",
-    },
-    {
-      question: "How do I photograph a ring box reveal?",
-      answer: "The photographer must be in position before the box changes hands, lens pre-focused on the lid. Agree the trigger, which is the lid lifting, and have a backup phone recording from three feet away. The sequence of confusion, recognition and tears lasts under ten seconds and cannot be replayed for a second take.",
-    },
-    {
-      question: "Can I do a surprise ring box proposal in public?",
-      answer: "Absolutely. A restaurant corner, a park bench or a rooftop at night all work because attention stays on your partner, not the room. Choose a seat away from foot traffic, brief the photographer or a friend before ordering, and keep the box wrapped until the exact moment of handover so the reveal remains private.",
-    },
   ],
 },{
   slug: "car-boot-proposal",
@@ -3035,30 +2193,33 @@ After the yes, they stayed beside the car, laughing and crying under the glow of
   title: "Cinema Hall Proposal",
 
   description:
-    "Plan a cinema hall proposal with private screening bookings, video preparation, staff coordination, audio cues, seat choice, privacy options, cost tiers and projector fallbacks.",
+    "Movie-style romantic proposal experience.",
 
   image:
     "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1600&auto=format&fit=crop",
 
   content:
-    "A cinema hall proposal puts your love story on the biggest screen your partner will ever watch it on, then asks the question in the dark.",
+    "A cinema hall proposal is dramatic and emotional, especially when your story is revealed on the big screen.",
+longStory: `
+A movie theater proposal feels cinematic because it transforms an ordinary date night into a life-changing surprise. The evening begins like any other movie outing — popcorn, laughter and casual conversation while walking into the softly lit theater together. Nothing feels unusual at first, which makes the surprise even more emotional.
 
-  longStory: `
-A movie theatre proposal feels cinematic because it turns an ordinary date night into a life-changing surprise. Popcorn, a familiar aisle, seats that squeak — nothing feels unusual until the lights dim for the last time.
+As the lights dim and the screen begins glowing, excitement slowly builds inside you. Hidden within the movie experience is a personalized video filled with photographs, memories and heartfelt messages created specially for this moment.
 
-The personalised video does the heavy lifting. Photographs, short clips and a final title card played before the trailers or between screenings make the audience understand before your partner does, which is when the whole room holds its breath.
+Suddenly, the screen changes. Familiar photos begin appearing one by one while emotional music fills the theater. Every memory from your relationship flashes across the screen — first dates, vacations, celebrations and quiet candid moments that slowly built your love story together.
 
-Private screening rooms remove every unknown. Booking the hall outright means you control the video, the audio cue, the moment the house lights come half up and exactly who is sitting where — no strangers, no phones, no interruptions.
+Confusion quickly turns into emotion as they realize the video is about the two of you. Tears begin forming while the audience quietly watches the emotional story unfold on the giant screen.
 
-Staff are your production crew. The projectionist loads and cues the file, the manager schedules around cleaning and turnover, and everyone knows the sequence so nothing about the reveal depends on improvisation in a projection booth.
+At the perfect moment, the final message appears asking the biggest question of your life. As the lights slowly brighten, you stand holding the ring while emotions completely take over the room.
 
-And if the video fails — files do fail — the fallback plan is already in your pocket: the same file on a phone, a laptop at the booth and a printed still as the backup title card, so the question never depends on a single USB stick.
+The proposal feels cinematic, unforgettable and deeply personal. Every seat, every light and every moment inside the theater becomes forever connected to the memory of hearing “yes.”
+
+Long after the proposal ends, movie nights will never feel ordinary again because this theater became the place where your forever officially began.
 `,
   atmosphere:
     "Cinematic • Emotional • Luxury • Private",
 
   perfectFor:
-    "Couples who love movies and dramatic romance — partners whose idea of a perfect evening is a dark theatre, a great story and one final scene written just for them.",
+    "Couples who love movies and dramatic romance.",
 
   setupIdeas: [
     "Private theatre booking",
@@ -3078,175 +2239,6 @@ And if the video fails — files do fail — the fallback plan is already in you
     "Create emotional video montage",
     "Choose favorite movie theme",
     "Capture audience reaction",
-  ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Movie-loving couples" },
-    { label: "PLANNING TIME", value: "3-6 Weeks" },
-    { label: "BUDGET RANGE", value: "₹10,000 - ₹2,50,000 ($120 - $3,000)" },
-    { label: "DIFFICULTY", value: "Coordination-heavy" },
-    { label: "PRIVACY LEVEL", value: "Full with private hire" },
-    { label: "PHOTO READY", value: "Screen glow & seats" },
-  ],
-
-  prosCons: {
-    pros: [
-      "A private screening puts your story on a three-storey screen",
-      "Staff handle cues, so you only worry about the speech",
-      "Indoors and air-conditioned — zero weather risk",
-      "The empty hall after the yes is an unbeatable photo set",
-    ],
-    cons: [
-      "Hall rental and AV costs dwarf a normal proposal budget",
-      "Video files fail; without backups the whole reveal collapses",
-      "Scheduling around cleaning and turnover constrains your slot",
-      "Public-show versions leave privacy entirely to strangers",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Venue", budget: "Home projector", mid: "Small hall private slot", luxury: "Full cinema buyout", bestValue: "mid" },
-    { feature: "Video", budget: "Edited on a laptop", mid: "Studio-edited montage", luxury: "Professionally filmed opening" },
-    { feature: "Privacy", budget: "Family only", mid: "Invited guests", luxury: "Empty theatre, staff briefed", recommended: "luxury" },
-    { feature: "Budget", budget: "₹10,000 - ₹35,000", mid: "₹35,000 - ₹1,20,000", luxury: "₹1,20,000 - ₹3,00,000+" },
-    { feature: "Failure risk", budget: "Laptop issues", mid: "Projection playback", luxury: "Redundant playback tested", bestValue: "luxury" },
-  ],
-
-  planningGuide: `
-Approach the right venue with a complete plan. Independent cinemas and event halls respond best to a written one-pager: date, run time, guest count, video format, set-up window and the exact cue — the clearer the brief, the more flexible the price.
-
-Book weeks ahead and respect turnover. Private slots live between public screenings, so confirm cleaning buffers, rollback times and who on staff is your single point of contact for the whole evening.
-
-Produce the video like it will play to a full room, because it will. Keep it under three minutes, export in the theatre's required format and resolution, carry it on two USB drives plus a laptop backup, and test it on the actual system before doors open.
-
-Agree the audio cue and the lighting cue in writing. Who fades the house lights, who starts the track, whether the question happens on screen or in the aisle — every handoff gets a name and a rehearsal.
-
-Choose seats before anyone arrives. Middle rows give the best view of the screen and the best angle for the photographer; leave the row behind you clear or fill it with friends who know exactly when to stay silent.
-
-Plan privacy honestly. A fully private hire delivers none, while a public-show version relies on strangers — if you invite guests, brief them on phones, noise and when to clap; if it is just the two of you, confirm the theatre will lock the doors behind you.
-
-Write the failure plan before the day. If the projector refuses the file, the house lights come up, a phone plays the same video through the room speakers and the question happens beside the screen — the show must never be the single point of failure.
-`,
-
-  proposalChecklist: [
-    "Hall booked with written cue sheet",
-    "Video exported in venue's format",
-    "Two USB drives plus laptop backup ready",
-    "Playback tested on the actual system",
-    "Audio and lighting cues named to staff",
-    "Seats chosen and aisle cleared",
-    "Photographer positioned before lights down",
-    "Failure fallback briefed to the manager",
-  ],
-
-  timeline: [
-    "3-6 weeks out: approach venue, agree slot and price",
-    "2 weeks out: edit video, confirm format and cues",
-    "3 days out: backups made, run sheet distributed",
-    "Day of: load file, test playback, walk the cues",
-    "Lights down: video plays to the dark room",
-    "The moment: house lights half up, ring out, question",
-    "After the yes: empty-hall photos among the seats",
-  ],
-
-  budgetBreakdown: [
-    { label: "Home projector version", range: "₹10,000 - ₹35,000 ($120 - $420)", details: "Projector rental or purchase, speakers and popcorn — the living-room staging of the same idea." },
-    { label: "Video production", range: "₹8,000 - ₹60,000 ($95 - $720)", details: "Editing, licensed music and a filmed title sequence. Complexity, revisions and footage handling set the price." },
-    { label: "Private screening slot", range: "₹35,000 - ₹1,50,000 ($420 - $1,800)", details: "Hall hire between public shows, staff hours and cleaning buffers. Independent venues price far below chains." },
-    { label: "Full buyout and styling", range: "₹1,20,000 - ₹3,00,000+ ($1,440 - $3,600+)", details: "Exclusive theatre, entrance florals, ushers and celebration room. Approximate; city and hall size decide the spread." },
-  ],
-
-  budgetHighlights: {
-    average: "₹40,000 - ₹1,50,000 (approx. $480 - $1,800)",
-    saving: "Weekday daytime slots between shows are the cheapest private hours — the screen is identical, the rate is not.",
-    luxury: "Full theatre buyout with filmed opening sequence, styled entrance and ushers escorting your guests to seats.",
-  },
-
-  costGuide: `
-Three lines build this budget: the hall, the video and the people running both. Hall hire varies enormously between an independent venue renting a quiet weekday slot and a multiplex selling a full private screening, so always ask for the off-peak rate first.
-
-Video costs scale with ambition — a phone montage edited at home costs almost nothing, while a filmed opening sequence with licensed music moves into professional territory. Remember to budget for redundancy: second USB, laptop backup and a tested file cost only your time.
-
-Every figure is approximate. If the hall quote fights back, the projector-at-home version keeps the video, the audience and the question intact for a fraction of the price.
-`,
-
-  photographyGuide: `
-Screen light is the flattering constant in this venue: a soft, wide glow that lights faces evenly while the room stays dark. Set positions before the video rolls, because the ring moment happens in the half-lit house and there is no second cue.
-
-Frame from the side aisle for the reveal — your partner's face, the glowing screen and the ring in one line — then move to the front of the house for portraits among the empty seats once the yes is in and the staff raise the house lights.
-`,
-  photographyIdeas: [
-    "Reaction lit by the giant screen",
-    "Ring held with the title card behind",
-    "Aisle embrace mid-house lights",
-    "Couple framed between empty seats",
-    "Title card photo with the whole hall dark",
-  ],
-
-  decorationGuide: `
-Keep the hall mostly untouched. The screen is the set — a small arrangement at the end of your row, a banner revealed after the video ends and a few florals at the entrance create ceremony without fighting a room designed for looking forward.
-
-Do the entrance instead of the auditorium. A styled doorway, a poster of your own story and ushers with torches give arrivals their moment, while anything heavy inside the hall complicates cleaning windows, fire rules and the slot you just paid for.
-`,
-  commonMistakes: [
-    "Handing over one untested USB as the only copy of the video",
-    "Booking the slot without confirming cleaning and turnover times",
-    "Choosing front-row seats with no angle for the photographer",
-    "Inviting guests without briefing them on phones and silence",
-    "Planning no fallback for the projector refusing the file",
-  ],
-
-  comparisonIdeas: [
-    "Cinema hall vs Concert proposal",
-    "Cinema hall vs Photo gallery proposal",
-    "Cinema hall vs Surprise ring box proposal",
-    "Cinema hall vs Rooftop candlelight proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Surprise proposal ideas", href: "/proposal-ideas/surprise-proposals" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Proposal during concert", href: "/proposal-ideas/proposal-during-concert" },
-    { label: "Photo gallery proposal", href: "/proposal-ideas/photo-gallery-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "Full theatre buyout with styled entrance",
-    "Professionally filmed opening sequence",
-    "Ushers escorting guests to their seats",
-    "Florals at the aisle and screen edge",
-    "Champagne reception in the lobby after",
-  ],
-
-  proposalSpeech: {
-    short: "You have sat through the trailers, the previews and our entire story to get to this scene. In the one frame that matters most: will you marry me?",
-    romantic: "They say the best love stories are the ones you would watch on repeat, and mine is you — every scene, every rewrite, every ending I never wanted. Let me make the sequel with you. Will you marry me?",
-    luxury: "I booked the biggest screen I could find because our story deserves nothing less. With the lights about to come up on the rest of our lives, I want to ask you the question this whole film has been building toward. Will you marry me?",
-    emotional: "Every photo in that montage was a day I did not know was preparing me for you. The credits can roll on everything that came before — the real story starts when you say yes. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "How early should I coordinate the proposal video?",
-      answer: "Contact the venue three to six weeks out and lock the video format a full two weeks before the date. Private slots live between public screenings, so early contact buys you better pricing and staff attention; the final file needs days for testing, format checks and backup copies rather than a last-minute export the night before.",
-    },
-    {
-      question: "What happens if the video fails to play?",
-      answer: "Redundancy, redundancy, redundancy: two USB drives, a laptop with the same file, and the theatre's own copy on their system after a test run. If the projector still refuses, the house lights come up, a phone plays the same video through the room speakers and the question happens beside the screen — the moment must never depend on one file.",
-    },
-    {
-      question: "Should we book a private screening or use a public show?",
-      answer: "A private hire gives you control of the video, audio, lighting and audience with zero strangers — worth it whenever the budget allows. A public-show version is cheaper but delegates your privacy to whoever bought tickets that night. If privacy matters to your partner, do not compromise on this line.",
-    },
-    {
-      question: "Which seats should we choose?",
-      answer: "Middle rows, slightly off centre: best view of the screen, best angle for the photographer and close enough to the aisle for the reveal. Keep the row behind clear or fill it with friends who know the silence rule, and avoid front row — looking up at a three-storey screen flattens every reaction photo.",
-    },
-    {
-      question: "Can this idea work at home instead of a theatre?",
-      answer: "Absolutely. A projector, a white wall, the same edited video and a room of people who love you captures most of the emotion for a fraction of the cost. Keep the structure identical — tested file, audio cue, lights timed, backup on a phone — and the proposal reads the same at any screen size.",
-    },
   ],
 },
 
@@ -4391,30 +3383,36 @@ Long after the fireworks disappear from the sky, every celebration, every glowin
   title: "Helicopter Proposal",
 
   description:
-    "Plan a helicopter proposal with legitimate operator bookings, passenger rules, weather delays, weight limits, ring handling, in-flight communication, photography, paperwork and costs.",
+    "Luxury helicopter proposal inspiration.",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984918/resized_isaac-benhesed-nCm8AOjM_zE-unsplash_lteppz.webp",
 
   content:
-    "A helicopter proposal lifts the question above the skyline, trading a venue for an entire city seen from the only angle that matters.",
+    "A helicopter proposal adds adrenaline and luxury, turning your romantic moment into an elevated adventure.",
 
-  longStory: `
-A helicopter proposal creates an unforgettable luxury experience because it combines genuine awe with total isolation — the city, coastline or mountains stretch beneath you while the cabin stays private.
+longStory: `
+A helicopter proposal creates an unforgettable luxury experience because it combines breathtaking aerial views with emotional storytelling high above the world.
 
-Everything runs through a legitimate operator. Reputable companies brief passengers before boarding, assign seats for balance, confirm passenger weights for the manifest and hand you earplugs and headsets — these are not formalities, and the day's flight plan depends on them.
+The adventure begins before takeoff while excitement quietly builds during the helicopter preparations. As the helicopter rises into the sky, city skylines, beaches and mountains suddenly stretch endlessly beneath you.
 
-Weather decides the schedule honestly. Operators cancel or delay flights for visibility and wind far more often than couples expect, so a proposal attached to a fixed slot needs a policy agreed in advance: fly, or move the question to the ground celebration without disappointment.
+Everything feels cinematic and surreal. The noise of everyday life disappears while clouds and sunset light surround the experience beautifully.
 
-The ring itself needs discipline in the air. It stays zipped in a personal item or inner pocket for the whole flight, never loose in a pocket that could shift mid-air, and only comes out when your feet are back on the ground — or in a pre-agreed moment if the operator allows it.
+You continue flying together while admiring breathtaking scenery from above. Every moment feels peaceful yet emotionally intense because both of you know this is not an ordinary evening.
 
-In truth, the most common plan works like this: fly, land at a scenic point or return to the pad where a small setup waits, and ask the question the moment the rotors go quiet. The noise never had to compete with your voice, and the view was already unforgettable.
+Eventually, the helicopter lands at a private scenic location prepared with candles, flowers and luxury decorations. The environment feels exclusive, intimate and unforgettable.
+
+You begin speaking about the life you dream of building together while the world stretches endlessly around you.
+
+When the ring finally appears, emotions completely take over. The proposal feels luxurious, adventurous and deeply emotional all at once.
+
+The answer arrives through tears, smiles and unforgettable embraces while the helicopter waits nearby beneath the evening sky.
 `,
   atmosphere:
     "Luxury • Adventure • Premium • Cinematic",
 
   perfectFor:
-    "Couples who love exclusive luxury adventures — thrill-seeking partners who would rather see their city from two thousand feet than sit through a formal dinner first.",
+    "Couples who love exclusive luxury adventures.",
 
   setupIdeas: [
     "Skyline helicopter ride",
@@ -4435,173 +3433,6 @@ In truth, the most common plan works like this: fly, land at a scenic point or r
     "Plan scenic route carefully",
     "Capture aerial proposal shots",
   ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Luxury & thrill-seeking couples" },
-    { label: "PLANNING TIME", value: "3-6 Weeks" },
-    { label: "BUDGET RANGE", value: "₹45,000 - ₹4,00,000+ ($550 - $4,800+)" },
-    { label: "DIFFICULTY", value: "High — operator-dependent" },
-    { label: "PRIVACY LEVEL", value: "Cabin: private" },
-    { label: "PHOTO READY", value: "Aerial views" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Aerial views deliver awe no ground venue can compete with",
-      "The cabin is genuinely private once the doors close",
-      "The after-landing setup is fully controllable and photogenic",
-      "Marks the occasion as rare the moment the rotors start",
-    ],
-    cons: [
-      "Weather delays and cancellations are common and non-negotiable",
-      "Weight, seating and paperwork limit who joins and what flies",
-      "In-flight noise makes an airborne speech impractical",
-      "The largest cost line of any proposal on this list",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Flight", budget: "Short scenic loop", mid: "Longer route plus landing", luxury: "Custom route with private pad", bestValue: "mid" },
-    { feature: "Ring moment", budget: "After landing", mid: "After landing, styled setup", luxury: "Pre-agreed in-cabin cue", recommended: "luxury" },
-    { feature: "Photography", budget: "Operator's camera", mid: "Pro waiting at the pad", luxury: "Ground crew plus aerials" },
-    { feature: "Budget", budget: "₹45,000 - ₹90,000", mid: "₹90,000 - ₹2,00,000", luxury: "₹2,00,000 - ₹4,00,000+" },
-    { feature: "Weather risk", budget: "High", mid: "High", luxury: "Lower with flexible slot", bestValue: "luxury" },
-  ],
-
-  planningGuide: `
-Book only through a legitimate sightseeing operator with current certifications, published safety records and clear passenger terms. Compare at least three, read their cancellation policy line by line, and never accept cash-only or unlisted flights — this is the one idea where cutting corners is genuinely dangerous.
-
-Handle paperwork early. Photo ID for the manifest, signed waivers, passenger weight disclosures for balance and any visa or venue forms the operator requires; incomplete paperwork grounds flights just as surely as weather does.
-
-Set a weather policy before you pay. Agree in writing what happens if the slot slips: a rescheduled flight, a ground celebration or a same-day later window — and decide together that the question never depends on a single weather window.
-
-Keep the ring secured through the entire flight. Zip it in a personal item or inner pocket, leave loose objects at the terminal, and follow the operator's instructions on seat position, doors and where bags may be stowed.
-
-Plan the question for after the rotors go quiet. Headsets make conversation awkward and cabin noise swallows voices, so the reliable, romantic version is to land, step to the pre-arranged setup and ask with the aircraft cooling behind you.
-
-Dress for the cabin, not the photo. Sunglasses for glare, layers for air conditioning and secure shoes for boarding; glamorous loose hats and scarves are the items most often lost or abandoned mid-flight.
-`,
-
-  proposalChecklist: [
-    "Operator verified: certifications and reviews checked",
-    "Passenger IDs and waivers ready",
-    "Weights disclosed for the manifest",
-    "Weather policy agreed in writing",
-    "Ring zipped in personal item for the flight",
-    "Post-landing setup reserved and styled",
-    "Photographer waiting at the pad",
-    "Ground celebration booked near the airfield",
-  ],
-
-  timeline: [
-    "3-6 weeks out: compare operators and book the slot",
-    "1 week out: paperwork, weights and weather policy",
-    "Morning of: weather call and confirmation",
-    "At the terminal: ID check, safety briefing, boarding",
-    "In flight: scenic route, ring stays zipped",
-    "Landing: rotors quiet, setup revealed, question",
-    "After the yes: champagne and photos at the pad",
-  ],
-
-  budgetBreakdown: [
-    { label: "Short scenic flight", range: "₹45,000 - ₹90,000 ($550 - $1,080)", details: "Per-person or per-flight pricing for 15-30 minutes. Passenger count changes the total more than almost anything else." },
-    { label: "Extended route or landing", range: "₹90,000 - ₹2,00,000 ($1,080 - $2,400)", details: "Extra flight time, scenic detours and landing fees are billed by the minute in most operators' terms." },
-    { label: "Photography at the pad", range: "₹8,000 - ₹30,000 ($95 - $360)", details: "Ground coverage while rotors cool, plus any airfield access permissions the operator arranges." },
-    { label: "Post-landing styling and celebration", range: "₹15,000 - ₹1,00,000+ ($180 - $1,200+)", details: "Florals, champagne, a car and dinner. Luxury pads with private facilities price at the top of this band." },
-  ],
-
-  budgetHighlights: {
-    average: "₹1,00,000 - ₹2,50,000 (approx. $1,200 - $3,000)",
-    saving: "Weekday flight slots, shorter routes and fewer passengers are the only real levers — everything else is fixed by the operator.",
-    luxury: "A custom route with private landing, styled ground setup and a film crew waiting at the pad.",
-  },
-
-  costGuide: `
-Helicopter proposals live or die on flight time. Operators price per minute or per passenger, so route length, group size and the day of the week are the three variables that move the quote most; a short scenic loop with two passengers is a different universe from a custom route with a landing.
-
-Ground costs — photography, styling, celebration — are ordinary by comparison and worth overspending slightly, because they are what turns a thrilling flight into a photographable proposal. Every figure on this page is approximate and must be confirmed with the operator.
-
-Never negotiate on certification to save money. A legitimate operator with transparent paperwork is the minimum bar for this idea, full stop.
-`,
-
-  photographyGuide: `
-Photography has two phases: aerials from inside the cabin through a clean window with cameras secured, and ground coverage at the pad once rotors stop. Nothing loose goes outside your hands during flight, and sunglasses off for cabin portraits.
-
-The frame that matters lives on the ground. Pre-position the photographer near the landing area with the aircraft in the background, agree the cue for the ring appearing, and take the question in the quiet minute after shutdown when the only sound left is your own.
-`,
-  photographyIdeas: [
-    "Aerial window shot with the city below",
-    "Couple walking away from the landed aircraft",
-    "Ring with rotors blurred in background",
-    "Handheld embrace as the rotors cool",
-    "Champagne toast at the pad's edge",
-  ],
-
-  decorationGuide: `
-Styling happens on the ground, never in the air. A floral arch or simply a large arrangement at the pad, a rug underfoot, champagne on a low table and a car waiting nearby create the reveal the moment you land — no loose decor ever belongs in a cabin.
-
-Match the palette to the aircraft and sky rather than fighting them. Metallics, whites and deep neutrals photograph cleanly against machine grey, while busy patterns and very pale colours wash out under open apron light.
-`,
-  commonMistakes: [
-    "Booking an operator on price alone without checking certifications",
-    "Fixing the proposal to a single weather-dependent slot",
-    "Attempting a speech in flight over headset noise",
-    "Loose items — hat, ring box, scarf — anywhere in the cabin",
-    "Ignoring passenger weight and manifest deadlines",
-  ],
-
-  comparisonIdeas: [
-    "Helicopter vs Hot air balloon proposal",
-    "Helicopter vs Mountain view proposal",
-    "Helicopter vs Private island proposal",
-    "Helicopter vs Yacht proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Destination proposals", href: "/proposal-ideas/destination-proposals" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Hot air balloon proposal", href: "/proposal-ideas/hot-air-balloon-proposal" },
-    { label: "Mountain view proposal", href: "/proposal-ideas/mountain-view-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "Custom flight route over meaningful landmarks",
-    "Private pad with styled ground setup",
-    "Film crew capturing air and ground",
-    "Classic car waiting at the airfield",
-    "Chef's table dinner near the helipad",
-  ],
-
-  proposalSpeech: {
-    short: "We have spent our whole relationship getting higher, further and braver. One more altitude, one more question: will you marry me?",
-    romantic: "Up there the whole city became a map of everywhere we have been, and every place I looked had a memory of you in it. I want to spend the rest of my life adding pins with you. Will you marry me?",
-    luxury: "I planned this flight knowing the view would take your breath away, and I still could not wait for the ground to ask you something even bigger. With the rotors finally quiet, will you marry me and spend forever beside me?",
-    emotional: "From up there, every worry looked small and every year we built together looked enormous. You are the biggest, best thing in my view — past, present and forever. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "How early should I book a helicopter proposal?",
-      answer: "Three to six weeks gives you route choice, weather rescheduling room and better weekday rates. Paperwork — IDs, waivers and passenger weights — is usually due days before the flight, and popular sunset slots in peak season book out well ahead. Never compress the certification checks to save time.",
-    },
-    {
-      question: "What happens if the weather delays the flight?",
-      answer: "Have the policy agreed in writing before paying: a rescheduled slot, a same-day later window or a ground celebration. Operators ground flights for visibility and wind far more than couples expect, and a proposal pinned to one unmovable slot is how disappointment gets built into the plan.",
-    },
-    {
-      question: "Can I ask the question mid-flight?",
-      answer: "Technically sometimes, practically rarely. Headset communication, cabin noise and passenger weight rules all work against a smooth airborne moment, and most operators prefer you follow their instructions exactly while in flight. The reliable version is to land, step to the setup and ask the moment the rotors go quiet.",
-    },
-    {
-      question: "Are there weight or seating restrictions?",
-      answer: "Yes. Helicopters balance on strict weight and balance calculations, so operators collect passenger weights for the manifest and may reassign seats or limit passengers. Disclose accurate weights early — it is routine paperwork, not a judgment, and late surprises genuinely cancel flights.",
-    },
-    {
-      question: "What is a cheaper alternative to a helicopter?",
-      answer: "A hot air balloon, a scenic seaplane loop or a viewpoint proposal on a mountain all deliver elevation and awe at a fraction of the cost — a mountain viewpoint at sunrise can be nearly free. Choose the alternative that matches what your partner actually loves: views, novelty or the thrill of flight itself.",
-    },
-  ],
 },{
   slug: "mountain-view-proposal",
 
@@ -4610,30 +3441,38 @@ Match the palette to the aircraft and sky rather than fighting them. Metallics, 
   title: "Mountain View Proposal",
 
   description:
-    "Plan a mountain view proposal covering trail difficulty, partner fitness, altitude, sunrise and sunset timing, weather windows, warm clothing, permits, photographer planning and safe descent.",
+    "Romantic proposal surrounded by breathtaking mountain views.",
 
   image:
     "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1600&auto=format&fit=crop",
 
   content:
-    "A mountain view proposal asks the biggest question with the smallest audience — just the two of you, a horizon and a sky that keeps changing.",
+    "A mountain view proposal feels peaceful and grand, with nature adding a timeless backdrop to the moment.",
 
-  longStory: `
-A mountain view proposal feels peaceful and grand at the same time. The climb strips away notifications and city noise, and what remains at the summit is only weather, light and the person beside you.
+longStory: `
+A sunrise proposal feels symbolic because it represents the beginning of a completely new chapter together.
 
-Choosing the trail is the first real decision. Match the route honestly to your partner's fitness rather than your ambition — a viewpoint reachable in forty comfortable minutes beats a summit that leaves them exhausted before the question even begins.
+The morning begins before daylight while excitement quietly builds beneath dark skies. Wrapped in blankets and warm clothes, you wait together for the first light of sunrise to appear.
 
-Timing turns the setting cinematic. Sunrise proposals mean hiking in with headlamps and being rewarded by gold light on the ridgeline; sunset proposals are easier logistically but demand a disciplined turnaround so nobody descends in the dark by accident.
+Slowly, the sky transforms into beautiful shades of orange, gold and pink while the world becomes brighter around you.
 
-Altitude and weather are the quiet variables. Above roughly two thousand metres, headaches and breathlessness are real, weather windows close fast, and a clear morning can become a whiteout by afternoon — which is why every good plan names its turnaround time in advance.
+The proposal setup glows softly with candles, flowers and warm lighting while sunrise light creates one of the most cinematic romantic atmospheres imaginable.
 
-When the ring appears with the valley spread out below, nothing about the moment feels staged. The effort it took to stand there becomes part of the answer: some things are worth the climb.
+Everything feels peaceful and emotionally pure. There are no distractions, no crowds and no noise — only the two of you watching a new day begin together.
+
+You begin speaking about the future you dream of building side by side and how every new beginning feels meaningful with them beside you.
+
+As the sun finally rises fully above the horizon, the ring appears in your hand.
+
+The answer arrives through tears, smiles and emotional embraces while sunrise light glows warmly around the entire moment.
+
+The proposal becomes forever connected to the symbolism of new beginnings, hope and everlasting love.
 `,
   atmosphere:
     "Adventure • Peaceful • Scenic • Emotional",
 
   perfectFor:
-    "Couples who love hiking and nature adventures — fit partners who reset in the outdoors and would be moved by a question asked at the end of a trail they earned together.",
+    "Couples who love hiking and nature adventures.",
 
   setupIdeas: [
     "Mountain viewpoint setup",
@@ -4654,173 +3493,6 @@ When the ring appears with the valley spread out below, nothing about the moment
     "Use natural lighting",
     "Plan weather backup",
   ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Hiking couples & nature lovers" },
-    { label: "PLANNING TIME", value: "2-4 Weeks" },
-    { label: "BUDGET RANGE", value: "₹2,000 - ₹60,000 ($25 - $720)" },
-    { label: "DIFFICULTY", value: "Moderate to hard" },
-    { label: "PRIVACY LEVEL", value: "High on trail" },
-    { label: "PHOTO READY", value: "Golden ridgeline" },
-  ],
-
-  prosCons: {
-    pros: [
-      "The view is the entire decor — nothing needs to be carried up",
-      "Effort builds emotion; the answer feels earned by both of you",
-      "Sunrise slots are naturally private and photograph stunningly",
-      "Scales from a free viewpoint trail to a guided luxury picnic",
-    ],
-    cons: [
-      "Trail difficulty must match your partner's real fitness, not ego",
-      "Weather and altitude can close the window without warning",
-      "Descent logistics get harder the later the day runs",
-      "Carrying decor, food and camera gear means real weight",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Timing", budget: "Sunset viewpoint", mid: "Sunrise with headlamp hike", luxury: "Helicopter-assisted arrival", bestValue: "budget" },
-    { feature: "Trail", budget: "Short established path", mid: "Moderate marked trail", luxury: "Guided private route" },
-    { feature: "Photography", budget: "Phone on a timer", mid: "Trail-side photographer", luxury: "Photo, film and drone" },
-    { feature: "Budget", budget: "₹2,000 - ₹8,000", mid: "₹8,000 - ₹30,000", luxury: "₹30,000 - ₹1,00,000+" },
-    { feature: "Descent risk", budget: "Daylight only", mid: "Headlamps carried", luxury: "Vehicle waiting at base", bestValue: "mid" },
-  ],
-
-  planningGuide: `
-Choose the trail by your partner, not by the view. Look honestly at their fitness, ankle history and attitude to heights, pick a route with a clear turnaround point, and remember that a gentle forty-minute viewpoint produces better memories than an exhausting summit.
-
-Check permits, entry fees and timings with the park office. Many viewpoints and Himalayan trails need entry permits, have gate closing hours and occasionally restrict night access — confirm all of it two to three weeks ahead, plus whether tripods or drones need their own clearance.
-
-Set the timing and the turnaround before you set anything else. Sunrise means hiking in with headlamps and a hot flask; sunset means being at the viewpoint an hour early and descending before light fails. Write the turnaround time down and honour it.
-
-Build a weather window, not a weather hope. Check the forecast the evening before and again at dawn, know that mountain weather turns quickly, and name the exact alternative — a cable-car viewpoint, a café terrace, a lower trail — that absorbs the question if the sky closes.
-
-Warm clothing is part of the proposal kit. Layers, gloves that still allow a ring box to open, a wind shell and hand warmers go in the pack regardless of how warm the day started, because ridgelines laugh at valley forecasts.
-
-Position the photographer with the light. Agree where you will stand relative to the sun, arrive early enough for test frames, and let the person with the camera climb ahead — the question happens in minutes and cannot be staged twice.
-`,
-
-  proposalChecklist: [
-    "Trail matched to partner's real fitness",
-    "Permits, fees and gate timings confirmed",
-    "Turnaround time written down and honoured",
-    "Forecast checked evening before and at dawn",
-    "Layers, gloves and hand warmers packed",
-    "Headlamps for sunrise or early descents",
-    "Photographer climbed into position first",
-    "Cable-car or café alternative named",
-  ],
-
-  timeline: [
-    "2-4 weeks out: scout trail, confirm permits",
-    "1 week out: gear check and photographer brief",
-    "Evening before: forecast check, pack layers",
-    "Pre-dawn or golden hour: hike into position",
-    "Arrival: test frames, warm drinks, breathe",
-    "The moment: valley below, ring out, question",
-    "After the yes: summit photos, safe descent",
-  ],
-
-  budgetBreakdown: [
-    { label: "Permits, parking and fuel", range: "₹500 - ₹4,000 ($6 - $50)", details: "Park entry, trail permits, parking and transport. Popular reserves charge per person and close gates early." },
-    { label: "Picnic and warm layers", range: "₹1,500 - ₹8,000 ($18 - $95)", details: "Thermos, snacks, blankets and any gear you must buy. Renting instead of buying expensive kit keeps this low." },
-    { label: "Trail-side photographer", range: "₹5,000 - ₹25,000 ($60 - $300)", details: "Charged per hour with hike-in time added; photographers quote higher for sunrise starts and altitude routes." },
-    { label: "Guided route and luxury picnic", range: "₹20,000 - ₹80,000+ ($240 - $960+)", details: "Licensed guides, styled setups, vehicle support and drone operators. Approximate; region and season drive the spread." },
-  ],
-
-  budgetHighlights: {
-    average: "₹8,000 - ₹30,000 (approx. $95 - $360)",
-    saving: "Public viewpoints with short trails cost almost nothing — spend on the photographer and keep the mountain free.",
-    luxury: "A guided private trail with a styled summit picnic and vehicle support waiting at base camp.",
-  },
-
-  costGuide: `
-The structural advantage of a mountain proposal is that the venue is free. Trails, viewpoints and sunrise light cost nothing beyond permits and transport, which means the budget can flow straight into the two things that cannot be recreated: safe logistics and a photographer who can hike.
-
-Costs climb with altitude and support. Guided routes, drone operators, styled summit picnics and private transport all add real money, and Himalayan permits or cable-car tickets vary by park. Every figure here is approximate — confirm with the park office and local operators.
-
-The one line worth overspending is descent safety. Headlamps, a vehicle at base or a guide who knows the route are cheap compared with the alternative, and no photograph is worth a dark trail.
-`,
-
-  photographyGuide: `
-Shoot into the depth of the landscape, not at it. Position the couple off-centre with the ridgeline running away behind them, keep the horizon in the upper third for ground shots, and reserve one frame with the valley compressed behind the embrace.
-
-Golden hour moves fast at altitude. Arrive early enough for test exposures, bracket once for the bright sky, and take the ring frames while the light still rakes across faces — after the sun drops behind a ridge, usable light disappears in minutes, not hours.
-`,
-  photographyIdeas: [
-    "Silhouette pair on the ridge at sunrise",
-    "Ring held against the layered valleys",
-    "Headlamp trail shot before the viewpoint",
-    "Mid-embrace with clouds below the ridge",
-    "Flask toast after the question",
-  ],
-
-  decorationGuide: `
-Carry nothing that does not earn its weight. A small rug at the viewpoint, a thermos, two cups and one compact floral piece tucked in a side pocket of the pack are plenty — the landscape is the décor, and heavy styling looks absurd on a mountaintop.
-
-If you want a formal touch, let it be one thing: a folded letter, a ribboned flask or a low lantern placed for the final frame. Everything you bring must also come down the mountain with you, so the rule is simple — if it cannot be packed out, it stays home.
-`,
-  commonMistakes: [
-    "Choosing a trail by its photographs instead of your partner's fitness",
-    "Starting a sunset hike without headlamps and a turnaround time",
-    "Ignoring altitude symptoms instead of descending early",
-    "Assuming the forecast at the valley applies at the ridge",
-    "Descending in darkness because the light was too good to leave",
-  ],
-
-  comparisonIdeas: [
-    "Mountain view vs Road trip proposal",
-    "Mountain view vs Hot air balloon proposal",
-    "Mountain view vs Campfire proposal",
-    "Mountain view vs Starry night proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Destination proposals", href: "/proposal-ideas/destination-proposals" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Adventure proposal ideas", href: "/proposal-ideas/adventure-proposals" },
-    { label: "Starry night proposal", href: "/proposal-ideas/starry-night-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "Guided pre-dawn route with hot flask service",
-    "Styled summit picnic waiting at the viewpoint",
-    "Drone footage of the ridgeline reveal",
-    "Heated vehicle waiting at the trailhead",
-    "Mountain lodge dinner after the descent",
-  ],
-
-  proposalSpeech: {
-    short: "We have climbed for better views before, but nothing has ever felt this high. Stand beside me for every summit left in this life. Marry me.",
-    romantic: "The whole valley is quiet below us and the sky keeps going, which reminds me of how I feel about us — endless and calm and worth every step. Will you marry me up here, where it all feels clear?",
-    luxury: "I planned every step of this climb the way I want to build our life: carefully, generously and always toward the best view. With the whole horizon behind you, I want to ask you to share every one with me. Will you marry me?",
-    emotional: "The mountain made us earn this view, and that feels right, because you have made me earn the best things in my life. I do not need another summit after this one — just you, forever. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "How do I choose the right trail for my partner's fitness?",
-      answer: "Be honest rather than ambitious. Pick a route you know they can walk comfortably in everyday shoes, ideally with a clear turnaround point and a viewpoint at the end. If you are unsure, hike it yourself first and time it — a gentle trail walked happily beats a summit suffered in silence, and the proposal happens at the viewpoint either way.",
-    },
-    {
-      question: "When is the best time of day for a mountain proposal?",
-      answer: "Sunrise for privacy and the best light, late afternoon for easier logistics. Sunrise requires hiking in with headlamps but delivers an empty ridgeline and golden light; sunset means arriving an hour early and committing to a descent before dark. Whichever you choose, write down a turnaround time and honour it.",
-    },
-    {
-      question: "What about altitude and safety?",
-      answer: "Above roughly two thousand metres, headaches and breathlessness are common and deserve respect — ascend slowly, carry water, and descend immediately if symptoms worsen rather than pushing for the moment. Tell someone your route and expected return, carry a headlamp, and treat weather changes as orders rather than inconveniences.",
-    },
-    {
-      question: "Do mountain proposals need permits?",
-      answer: "Often yes. National parks, reserves and many Himalayan trails require entry permits, charge per-person fees and keep gate closing hours; tripods and drones sometimes need separate clearance. Check with the park office two to three weeks ahead, and confirm whether night access is allowed if you are planning a sunrise hike.",
-    },
-    {
-      question: "What if the weather closes the window?",
-      answer: "Name the alternative before you need it: a cable-car viewpoint, a café terrace with the same valley view, or a lower trail below the cloud line. Mountain weather turns fast, and a couple who calmly reroutes to the backup keeps the emotion intact — one who argues with a closed ridge does not.",
-    },
-  ],
 },
 
 {
@@ -4831,30 +3503,35 @@ If you want a formal touch, let it be one thing: a folded letter, a ribboned fla
   title: "Snowfall Proposal",
 
   description:
-    "Plan a snowfall proposal with destination timing, warmth planning, waterproof ring boxes, cold-hand ring fitting, winter photography, indoor backups, regional examples and studio alternatives.",
+    "Dreamy winter snowfall proposal experience.",
 
   image:
     "https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=1600&auto=format&fit=crop",
 
   content:
-    "A snowfall proposal wraps the question in falling flakes and warm breath, turning cold air into the coziest moment of your lives.",
+    "A snowfall proposal creates a cozy, fairytale moment where warmth and winter beauty meet.",
+longStory: `
+A snowfall proposal feels magical because winter naturally creates intimacy, warmth and emotional atmosphere. Snow falling softly around you transforms the world into something quiet, cinematic and dreamlike.
 
-  longStory: `
-A snowfall proposal feels magical because snow changes sound as much as sight. Everything muffles, light scatters softly, and two people standing close suddenly become the loudest thing in the frame.
+The evening begins inside a cozy cabin or mountain resort surrounded by glowing fireplaces, candles and warm lighting. Outside, snow slowly covers the landscape while soft music plays quietly in the background.
 
-Destination timing decides everything. Snowfall depends on season and altitude — hill stations from December to February offer the best odds, while resort towns publish snow records that let you plan around history rather than hope.
+As you walk together through the snowy surroundings, everything feels peaceful and suspended in time. Footprints in the snow become part of the memory itself while cold air makes every hand-holding moment feel warmer and more meaningful.
 
-Warmth is the actual production design. Hand warmers, layered thermals under formal wear, a heavy blanket, hot drinks in flasks and a car heater staged nearby all matter more than any decoration, because shivering partners cannot enjoy speeches.
+Eventually, you arrive at a beautifully decorated proposal setup surrounded by lanterns, candles and glowing fairy lights reflecting softly against the snow. The contrast between warm lighting and cool winter air creates an atmosphere that feels straight out of a romantic movie.
 
-The ring box needs its own winter plan. Cold and moisture are hostile to velvet and hinges, so keep the box zipped inside an inner pocket against body heat, pull it out only for the question, and check for condensation before opening.
+You begin speaking slowly about your relationship journey and how every season of life feels more beautiful together. Your breath becomes visible in the cold air while emotions continue building naturally.
 
-Winter light is gorgeous and short. A mid-afternoon proposal gives you usable light for photos and a warm celebration before dark, while photographers work fast in snow — exposing for bright ground without losing faces is a skill you want booked in advance.
+When the ring finally appears, snowflakes continue falling gently around you, creating one of the most cinematic proposal moments imaginable.
+
+The answer arrives through emotional tears, laughter and long warm embraces while snow continues covering the world around you.
+
+Years later, every snowfall will remind you of this exact evening — the night your forever officially began beneath the winter sky.
 `,
   atmosphere:
     "Dreamy • Winter • Magical • Cozy",
 
   perfectFor:
-    "Couples who love winter romance and snowy destinations — partners who choose hot chocolate over sunshine and would be most moved by flakes falling during the question.",
+    "Couples who love winter romance and snowy destinations.",
 
   setupIdeas: [
     "Snow cabin decorations",
@@ -4874,173 +3551,6 @@ Winter light is gorgeous and short. A mid-afternoon proposal gives you usable li
     "Protect ring carefully",
     "Use warm golden lighting",
     "Choose safe snowy location",
-  ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Winter romantics" },
-    { label: "PLANNING TIME", value: "3-6 Weeks" },
-    { label: "BUDGET RANGE", value: "₹5,000 - ₹1,50,000 ($60 - $1,800)" },
-    { label: "DIFFICULTY", value: "Season-dependent" },
-    { label: "PRIVACY LEVEL", value: "Medium to high" },
-    { label: "PHOTO READY", value: "Falling flakes" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Snow muffles sound and light into instant intimacy",
-      "Natural white backdrop needs almost no decoration",
-      "Winter destinations double as the celebration trip",
-      "Falling flakes during the question photograph forever",
-    ],
-    cons: [
-      "Snowfall cannot be scheduled — only courted with timing",
-      "Cold numbs hands, mutes expressions and kills phone batteries",
-      "Wet ring boxes and condensation threaten velvet and hinges",
-      "Roads, flights and mountain passes add travel risk",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Destination", budget: "Local hill station", mid: "Snow-reliable resort town", luxury: "Luxury lodge abroad", bestValue: "mid" },
-    { feature: "Setup", budget: "Balcony and blankets", mid: "Cabin terrace with lights", luxury: "Private garden with crew" },
-    { feature: "Photography", budget: "Phone in waterproof case", mid: "Winter-experienced pro", luxury: "Photo, film and warm breaks" },
-    { feature: "Budget", budget: "₹5,000 - ₹25,000", mid: "₹25,000 - ₹75,000", luxury: "₹75,000 - ₹2,50,000+" },
-    { feature: "Plan B", budget: "Indoor window seat", mid: "Covered terrace", luxury: "Resort interior styled", bestValue: "budget" },
-  ],
-
-  planningGuide: `
-Pick the destination by snow history, not vibes. Research which hill stations actually receive snow in your window — Gulmarg, Manali, Shimla, Mussoorie and Auli all have real snow seasons — and read the last three winters of reports before booking.
-
-Aim your dates at reliability, not just beauty. Mid-January to early February is often the sweetest bet in the Indian Himalaya, shoulder weeks cost less, and a trip with a snow window of several days beats one fragile night.
-
-Plan warmth like production design. Layer thermals under formal wear, pack hand warmers, gloves that still allow a ring box to open, a heavy blanket, a flask of something hot and a car heater staged nearby — decoration matters less than core temperature.
-
-Give the ring box its own winter protocol. Keep it zipped inside an inner pocket against body heat, expose it only for the question, and watch for condensation when moving from cold air to warm rooms — blot, do not rub velvet.
-
-Book a photographer who works in snow. Exposing for bright ground without losing faces is genuinely hard, batteries die fast, and everyone needs rewarming breaks — an experienced winter shooter moves faster and wastes less of the light.
-
-Set a hard indoor backup. If snow turns to sleet or roads close, the same moment happens on a decorated cabin balcony, beside a window full of falling flakes, or in front of a fireplace — the warmth, the speech and the ring are identical.
-`,
-
-  proposalChecklist: [
-    "Destination chosen by verified snow history",
-    "Dates inside the reliable snow window",
-    "Indoor or balcony backup reserved",
-    "Ring box sealed against moisture",
-    "Hand warmers, gloves and layers packed",
-    "Flask and warm drinks prepared",
-    "Winter-experienced photographer booked",
-    "Road and travel status checked",
-  ],
-
-  timeline: [
-    "3-6 weeks out: pick destination and book stay",
-    "1 week out: forecast watch and gear check",
-    "Day before: road status, route and backup confirm",
-    "Morning of: snow forecast and light check",
-    "Mid-afternoon: position at the setup in falling snow",
-    "The moment: warm pocket, ring out, question",
-    "After the yes: warm indoors, photos continue",
-  ],
-
-  budgetBreakdown: [
-    { label: "Travel and stay", range: "₹8,000 - ₹70,000 ($95 - $840)", details: "Transport, hill-station hotels and winter surcharges. Peak January weekends and snowfall days cost the most." },
-    { label: "Warmth and setup", range: "₹2,000 - ₹15,000 ($25 - $180)", details: "Hand warmers, blankets, LED lanterns, flasks and any terrace styling that survives cold and damp." },
-    { label: "Winter photographer", range: "₹7,000 - ₹35,000 ($85 - $420)", details: "Snow exposure is a speciality; cold also shortens sessions, so experienced shooters charge for their speed." },
-    { label: "Cabin, lodge or resort package", range: "₹25,000 - ₹1,50,000+ ($300 - $1,800+)", details: "Private cabin terraces, fireplace dining and holiday-season pricing drive this band." },
-  ],
-
-  budgetHighlights: {
-    average: "₹15,000 - ₹60,000 (approx. $180 - $720)",
-    saving: "Travel midweek in shoulder winter weeks — snow odds stay decent while hotels and photographers drop in price.",
-    luxury: "A private lodge with fireplace terrace, styled setup and a photographer who works Himalayan winters every season.",
-  },
-
-  costGuide: `
-Travel and stay dominate this budget because a snow proposal is nearly always a destination proposal. Hill-station costs swing hard with demand: a snowfall weekend in peak January can double the same room that costs little in November, so flexible dates are worth real money.
-
-The warmth line looks small but decides comfort: hand warmers, proper layers, a flask and a heated car nearby cost very little and change how the entire evening feels. Photography is the line to protect — snow light is unforgiving and sessions are short.
-
-Every figure is approximate. Regional examples like Gulmarg, Manali, Shimla, Mussoorie and Auli each price differently, and studio or fake-snow alternatives exist for couples who want the look without the journey.
-`,
-
-  photographyGuide: `
-Expose for faces, not snow. Automatic meters turn falling snow into grey mush or blow it white and lose skin tones, so an experienced winter photographer will deliberately overexpose slightly and bracket for brightness.
-
-Work in short bursts. Cold drains batteries and expressions alike, so agree on the key frames in advance — first sighting in the flakes, ring close-up against a mitten, steam from two cups — and take warm-up breaks between them without complaint.
-`,
-  photographyIdeas: [
-    "Ring box open with flakes landing around it",
-    "First-sighting moment in falling snow",
-    "Steamy breath mid-embrace on the terrace",
-    "Footprints leading to the setup",
-    "Warm indoors portrait by the fireplace",
-  ],
-
-  decorationGuide: `
-Decorate where it stays dry. LED lanterns, warm fairy lights under the eaves, a blanket-draped bench and thermoses on a tray survive snow far better than fabric, paper or anything with a flame.
-
-Contrast does the styling work: warm gold lights against white ground, one deep-coloured blanket, dark florals held in hand. Keep the ring box inside a jacket until the last second, because damp and velvet are a genuinely bad combination.
-`,
-  commonMistakes: [
-    "Booking a destination based on marketing instead of snow records",
-    "Carrying the ring exposed through snowfall",
-    "Underdressing for a photoshoot that lasts hours in freezing air",
-    "Scheduling at dusk with no warm retreat nearby",
-    "Driving mountain passes without checking road status that morning",
-  ],
-
-  comparisonIdeas: [
-    "Snowfall vs Starry night proposal",
-    "Snowfall vs Cozy indoor proposal",
-    "Snowfall vs Mountain view proposal",
-    "Snowfall vs Destination proposal abroad",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Destination proposals", href: "/proposal-ideas/destination-proposals" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Shimla proposal ideas", href: "/proposal-ideas/shimla-proposal-ideas" },
-    { label: "Manali proposal ideas", href: "/proposal-ideas/manali-proposal-ideas" },
-  ],
-
-  luxuryUpgrades: [
-    "Private lodge with fireplace terrace",
-    "Styled setup with warm florals and lights",
-    "Winter photographer who works in snow",
-    "Heated car waiting at the location",
-    "Champagne breakfast the morning after",
-  ],
-
-  proposalSpeech: {
-    short: "The whole world went quiet and white around us, and suddenly the only thing I can hear is my heart telling you the same thing it has said for years. Marry me.",
-    romantic: "Every snowflake is doing exactly what I want to do — falling for you, gently and completely. Let the first of many winters together start tonight. Will you marry me?",
-    luxury: "I brought us to the one place where everything is pristine, quiet and breathtaking, because that is exactly what I want our life to look like from here on. In the middle of the falling snow, will you marry me?",
-    emotional: "Cold air, warm hands and a question I should have asked the first winter we spent together. You have been my warmth through every hard season, and I never want to face another one alone. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "When and where does it actually snow in India?",
-      answer: "Reliable snowfall runs December to February in Himalayan destinations like Gulmarg, Manali, Shimla, Mussoorie and Auli, with January often the sweetest spot. Check snow records for the last few winters rather than marketing pages — snow depends on altitude and season, and a flexible window of several days beats one fragile night.",
-    },
-    {
-      question: "How do I keep the ring box from getting wet?",
-      answer: "Keep the box zipped inside an inner pocket against your body heat and expose it only for the question. Condensation forms when cold velvet meets warm rooms, so let the box warm gradually and blot — never rub — any moisture. A sealed pouch inside your jacket is the simplest insurance against snow, sleet and melting gloves.",
-    },
-    {
-      question: "What should we wear for photos in the snow?",
-      answer: "Layer thermals under formal wear, choose coats and scarves in deep colours that contrast the white background, and pack gloves that still let a ring box open. Hand warmers, a flask and a warm car nearby matter more than any accessory — if you are comfortable, your expressions look comfortable too.",
-    },
-    {
-      question: "How do photographers shoot in falling snow?",
-      answer: "Expose for faces rather than snow, deliberately overexpose slightly so flakes read white instead of grey, and work in short bursts to protect batteries and fingers. Book someone with winter experience: snow exposure is a genuine speciality, and everyone needs rewarming breaks between the key frames.",
-    },
-    {
-      question: "What if it does not snow during our trip?",
-      answer: "Keep a backup that still delivers the winter feeling: a decorated cabin balcony, a fireplace proposal, or a studio session with professional fake snow for the photos. Resorts in snow towns know the odds well — ask about their snow history, travel midweek for better rates, and let the warm fallback carry the evening if the sky stays clear.",
-    },
   ],
 },
 
@@ -5133,30 +3643,39 @@ Years later, every bookstore visit, every handwritten note and every favorite no
   title: "Starry Night Proposal",
 
   description:
-    "Plan a starry night proposal with moon phase planning, light pollution escape, blanket setups, star map atmosphere, long-exposure photography, cloud backups and cold weather strategy.",
+    "Romantic proposal under the stars.",
 
   image:
     "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600&auto=format&fit=crop",
 
   content:
-    "A starry night proposal puts the question under a sky vast enough to make it feel both tiny and eternal at the same time.",
+    "A starry night proposal feels peaceful and expansive, with the sky above adding a sense of wonder to the moment.",
+longStory: `
+A stargazing proposal feels magical because it transforms the night sky itself into part of your love story.
 
-  longStory: `
-A stargazing proposal feels magical because the venue is infinite and free. Once your eyes adjust and the city hum drops away, the sky does what no decorator cannot — it makes people whisper.
+The evening begins beneath clear skies surrounded by blankets, lanterns, candles and soft romantic music. Far away from city lights, the stars appear brighter and more breathtaking than ever before.
 
-Planning actually begins with the moon, not the stars. A bright moon washes out everything fainter, so the richest skies come in the nights around new moon, when the Milky Way shows itself and the darkness feels total.
+As both of you lie together watching constellations above, conversations become deeper and more emotional. The peaceful silence of the night creates intimacy impossible to recreate elsewhere.
 
-Location is the second decision. Dark-sky sites sit well outside the city glow, so a blanket, two low chairs, a thermos and a red-light torch are the whole setup — and a star map or phone planetarium app turns the constellations into part of the speech.
+Shooting stars, glowing lanterns and cool evening air make the entire experience feel cinematic and timeless.
 
-Photography gets interesting after dark. Long exposures turn the sky into texture but need a tripod and still subjects, so agree that the ring moment gets fast, high-ISO frames while the tripod handles the wide cosmic shots before and after.
+Eventually, you begin speaking honestly about your relationship journey and the future you dream of building together.
 
-Cold is the only real enemy. Layer up, bring a heavier blanket than seems necessary and keep the speech short — frozen fingers cannot open ring boxes gracefully, and warmth is what lets the moment linger instead of ending early.
+The universe above somehow makes the moment feel even more meaningful. Every star feels symbolic of memories, dreams and forever promises.
+
+As emotions continue building naturally, the ring finally appears beneath the glowing night sky.
+
+Tears immediately begin forming while the stars continue shining endlessly above you.
+
+The proposal feels peaceful, emotional and breathtakingly beautiful because it combines love with the infinite beauty of the universe itself.
+
+The answer arrives through emotional embraces while the night sky becomes forever connected to the moment your forever officially began.
 `,
   atmosphere:
     "Dreamy • Peaceful • Magical • Romantic",
 
   perfectFor:
-    "Couples who love calm nighttime experiences — quiet partners who feel closest under open sky and would rather have stars than spotlights for their proposal.",
+    "Couples who love calm nighttime experiences.",
 
   setupIdeas: [
     "Outdoor stargazing setup",
@@ -5176,173 +3695,6 @@ Cold is the only real enemy. Layer up, bring a heavier blanket than seems necess
     "Avoid city light pollution",
     "Bring warm blankets",
     "Use soft lighting only",
-  ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Calm night owls & dreamers" },
-    { label: "PLANNING TIME", value: "1-3 Weeks" },
-    { label: "BUDGET RANGE", value: "₹1,000 - ₹45,000 ($12 - $540)" },
-    { label: "DIFFICULTY", value: "Low" },
-    { label: "PRIVACY LEVEL", value: "Very high off-grid" },
-    { label: "PHOTO READY", value: "Tripod required" },
-  ],
-
-  prosCons: {
-    pros: [
-      "The sky supplies infinite scale for free",
-      "Dark, quiet sites feel genuinely private at any hour",
-      "New-moon planning is a romantic ritual in itself",
-      "Scales from a rooftop blanket to an off-grid glamping night",
-    ],
-    cons: [
-      "Clouds and moonlight can wash out the whole show",
-      "Cold and insects end evenings earlier than expected",
-      "Long-exposure photography needs a tripod and practice",
-      "Dark-sky sites mean driving after midnight on the way home",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Location", budget: "Rooftop or backyard", mid: "Dark-sky site outside town", luxury: "Resort with observatory", bestValue: "mid" },
-    { feature: "Setup", budget: "Blanket and thermos", mid: "Chairs, rugs, lanterns", luxury: "Styled outdoor lounge" },
-    { feature: "Photography", budget: "Phone night mode", mid: "Pro with tripod", luxury: "Astro time-lapse plus portraits" },
-    { feature: "Budget", budget: "₹1,000 - ₹5,000", mid: "₹5,000 - ₹20,000", luxury: "₹20,000 - ₹70,000+" },
-    { feature: "Cloud risk", budget: "High", mid: "Medium", luxury: "Low with indoor backup", bestValue: "luxury" },
-  ],
-
-  planningGuide: `
-Check the moon before you check anything else. Plan around new moon for the darkest skies, or accept a brighter crescent if warmth matters more than the Milky Way — moon calendars are free and the difference they make is enormous.
-
-Escape the light pollution deliberately. Drive far enough that city glow disappears from the horizon, confirm the site is legal and safe to sit in after dark, and tell someone your plan — remote dark sites are wonderful precisely because nobody is there.
-
-Time your eyes and your astronomy. Arrive at least thirty minutes before you need the sky, let your eyes dark-adapt, and load a star map app so the constellations become part of the conversation rather than decoration.
-
-Build the setup for warmth first, beauty second. A ground sheet, two thick blankets, low chairs, a thermos of something hot, hand warmers, insect repellent and a red-light torch keep the evening alive long enough for the speech.
-
-Brief the photographer on night technique. Long exposures need a tripod and a still couple, so take the cosmic wides before the question, switch to fast high-ISO frames for the ring moment itself, and practise once at home where the stakes are zero.
-
-Set a cloud backup without telling your partner. If the sky closes, the same blanket moves to a rooftop, a planetarium evening or a window seat facing the stars — the mood survives clouds, and nobody has to pretend the rain was the plan.
-`,
-
-  proposalChecklist: [
-    "Moon phase checked and night selected",
-    "Dark-sky site confirmed legal and safe",
-    "Cloud forecast reviewed day-of",
-    "Ground sheet, blankets and warm layers packed",
-    "Thermos, hand warmers and repellent ready",
-    "Star map app downloaded and charged",
-    "Tripod and night settings tested",
-    "Cloud backup location chosen in silence",
-  ],
-
-  timeline: [
-    "1-3 weeks out: pick the night by moon phase",
-    "2 days out: check forecast and charge gear",
-    "Arrival: lay blankets, thermos open, eyes adapt",
-    "First dark: constellation tour and the speech",
-    "The moment: sky wide, ring out, question",
-    "After the yes: long exposures on the tripod",
-    "Late night: pack down, warm drive home",
-  ],
-
-  budgetBreakdown: [
-    { label: "Blankets, thermos and torches", range: "₹800 - ₹5,000 ($10 - $60)", details: "Ground sheet, warm layers, red-light torch and flasks. Most of it you already own at home." },
-    { label: "Transport to dark skies", range: "₹1,500 - ₹12,000 ($18 - $145)", details: "Fuel, a driver for the night or a night at a nearby stay. Distance from city glow is the real variable." },
-    { label: "Astro-aware photographer", range: "₹6,000 - ₹25,000 ($70 - $300)", details: "Night specialists carry tripods and fast glass, and often charge for a scouting hour around moonrise." },
-    { label: "Styled setup or resort stay", range: "₹8,000 - ₹60,000+ ($95 - $720+)", details: "Outdoor lounge styling, glamping or a resort with an observatory programme. Optional but transformative." },
-  ],
-
-  budgetHighlights: {
-    average: "₹5,000 - ₹25,000 (approx. $60 - $300)",
-    saving: "Drive somewhere dark with two blankets and a flask — the sky itself is the most expensive-looking part and it is free.",
-    luxury: "A dark-sky resort with private observatory session, styled outdoor lounge and an astro photographer for the night.",
-  },
-
-  costGuide: `
-This idea has the widest budget range on the page because its floor is nearly zero. A free dark-sky site, blankets from home and a phone on night mode produce a genuinely beautiful version. Money changes comfort, distance and how professionally the night is documented.
-
-The mid-range spends concentrate on transport to real darkness — which may mean a night's stay — and a photographer who understands long exposure. Luxury tiers add styled lounges, glamping and observatory access at dark-sky resorts.
-
-Figures are approximate and vary by destination and season. The only cost worth protecting is the way home: after hours in the cold, a warm vehicle or nearby room is a safety line, not a luxury.
-`,
-
-  photographyGuide: `
-Treat the night in two passes. The wide, glowing sky frames need a tripod, manual focus on infinity and ten-to-thirty-second exposures taken before the question — once the moment starts, the camera switches to fast, high-ISO handheld frames.
-
-Keep artificial light warm and low. A single lantern or string of warm bulbs gives faces shape without killing night vision or flattening the stars behind them, and every long exposure before the ring moment should happen while your partner is comfortably distracted by the sky.
-`,
-  photographyIdeas: [
-    "Couple silhouette beneath the Milky Way",
-    "Ring glinting against star-filled sky",
-    "Lantern-lit faces on the blanket",
-    "Long-exposure sky with two still figures",
-    "Thermos toast under constellations",
-  ],
-
-  decorationGuide: `
-Style the ground, never the sky. Layered rugs, floor cushions, a low lantern, warm string lights on a short stake and a thermos set on a wooden board make the foreground intentional while the stars stay the backdrop.
-
-Keep everything compact and wind-proof. Nothing tall, nothing pale that reflects a torch beam, and nothing that requires a long setup in the dark — the whole kit should deploy from one bag in five minutes so the night belongs to you, not to assembly.
-`,
-  commonMistakes: [
-    "Planning around a full moon without checking the phase",
-    "Standing under streetlights and wondering where the stars went",
-    "Forgetting cold, insects or the drive home after midnight",
-    "Attempting long exposures handheld and blaming the camera",
-    "Having no cloud backup and ending the evening disappointed",
-  ],
-
-  comparisonIdeas: [
-    "Starry night vs Campfire proposal",
-    "Starry night vs Mountain view proposal",
-    "Starry night vs Rooftop candlelight proposal",
-    "Starry night vs Aquarium proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Low budget proposal ideas", href: "/proposal-ideas/low-budget-proposal-ideas" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Campfire proposal", href: "/proposal-ideas/campfire-proposal" },
-    { label: "Museum proposal", href: "/proposal-ideas/museum-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "Dark-sky resort with observatory session",
-    "Styled outdoor lounge with floor seating",
-    "Astro photographer shooting the whole night",
-    "Overnight glamping under the Milky Way",
-    "Custom star map of your wedding night sky",
-  ],
-
-  proposalSpeech: {
-    short: "Under all these stars I keep thinking how small we are and how huge this feels. I want to be small with you forever. Marry me.",
-    romantic: "Every one of those stars took light years to reach us, and somehow you reached me in a single evening. Let us take the long way together, always. Will you marry me?",
-    luxury: "I found us the darkest sky in the country so that nothing could compete with the one question I wanted to ask beneath it. With the whole galaxy behind you, will you marry me and give our forever a sky of its own?",
-    emotional: "On clear nights like this I used to feel alone looking up, and now every star just makes me grateful you are standing next to me. You are my favourite person in any universe. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "Which moon phase should I plan a starry night proposal around?",
-      answer: "Plan around new moon for the darkest, most detailed skies — the nights just before and after a new moon are ideal. A bright moon washes out faint stars and the Milky Way entirely. Moon calendars are free and easy to check, so pick the date first and build everything else around it.",
-    },
-    {
-      question: "Where can I find truly dark skies?",
-      answer: "Drive until the city glow disappears from the horizon — national parks, high plateaus and remote countryside give the best skies, and dark-sky maps online show you the nearest pockets of darkness. Whichever site you choose, confirm it is legal and accessible after dark and tell someone your plan before you go.",
-    },
-    {
-      question: "What if the sky is cloudy on the night?",
-      answer: "Have a cloud backup ready and silent: the same blanket on a rooftop, a planetarium evening, or a window seat with a star map and the speech indoors. Astronomers check forecasts obsessively for exactly this reason, and a plan that survives clouds means nobody has to pretend the overcast sky was the intention.",
-    },
-    {
-      question: "How do I photograph a proposal under the stars?",
-      answer: "The wide sky frames need a tripod, manual focus and long exposures taken before the question; the ring moment itself needs fast, high-ISO handheld frames. Practise the long exposures at home first, keep a warm lantern for faces, and book a photographer who has shot astro work rather than hoping night mode is enough.",
-    },
-    {
-      question: "How do we stay warm during a night proposal?",
-      answer: "Layer before you feel cold: ground sheet, thick blankets, warm clothes, hand warmers, hot drinks in a flask and a wind layer packed. Keep the speech short and the ring box inside a jacket pocket until the last second — warmth is what lets the moment linger instead of ending with numb fingers.",
-    },
   ],
 },
 
@@ -5435,30 +3787,36 @@ Long after the proposal ends, every museum visit, every quiet gallery and every 
   title: "Private Island Proposal",
 
   description:
-    "Plan a private island proposal with vendor logistics, permits, boat transfers, tide timing, privacy windows, weather contingencies, luxury cost tiers, photography and villa alternatives.",
+    "Exclusive island proposal experience.",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984916/resized_claudio-poggio-MRVazFxfm50-unsplash_ik1bjr.webp",
 
   content:
-    "A private island proposal buys the rarest luxury there is: a stretch of shoreline where nobody exists but the two of you.",
+    "A private island proposal is exclusive and dreamy, with paradise surrounding your most important moment.",
 
-  longStory: `
-A private island proposal feels exclusive because it literally is. Once the transfer leaves the mainland behind, the beach, the light and the horizon belong to you for a few hours — no crowds, no photobombers, no negotiation over the best spot.
+longStory: `
+A yacht proposal creates an atmosphere of luxury, exclusivity and cinematic romance unlike anything else. Surrounded by open water and endless horizon views, the experience feels elegant yet deeply intimate.
 
-The logistics carry the price. Resorts, island venues and charter companies handle transfers, staff and permits, but everything must move on one boat schedule — your stylist, the florist, the photographer, the ring and the weather all arrive or fail together.
+The evening begins as the yacht slowly moves across calm ocean waters during sunset. Champagne glasses sparkle beneath golden sunlight while soft music and ocean breeze create a peaceful romantic atmosphere.
 
-Tides quietly rule the beach itself. A setup built above the high-water line stays dry, while timing the proposal for a falling or low tide gives you firm sand for walking, framing and the photographer's low angles.
+Luxury floral decorations, candles and elegant seating areas transform the yacht into a floating cinematic proposal setup. Every detail feels sophisticated without losing emotional intimacy.
 
-Weather contingency is non-negotiable on open water. Island days can flip quickly, so the contract should name a reserve date or a covered alternative — a villa terrace or indoor pavilion that can absorb the whole plan at short notice.
+As the sun begins setting across the water, colors of orange, pink and gold reflect beautifully against the ocean. The environment feels calm and almost unreal in its beauty.
 
-When the question is asked at the edge of your own private shoreline, the extravagance stops feeling like spending and starts feeling like intent: you crossed water to find a place as singular as the answer you hoped for.
+You begin speaking about your relationship journey, the adventures already shared together and the future you dream of building side by side. The sound of waves beneath the yacht makes every word feel softer and more emotional.
+
+Eventually, the ring appears while the sunset reaches its most beautiful moment. Water surrounds you endlessly while emotions completely take over the atmosphere.
+
+The proposal feels luxurious, cinematic and deeply personal all at once. The yacht becomes more than just a beautiful setting — it becomes part of your forever story.
+
+Long after the evening ends, every ocean sunset will carry memories of the moment your future officially began together.
 `,
   atmosphere:
     "Exclusive • Luxury • Tropical • Romantic",
 
   perfectFor:
-    "Couples seeking ultra-luxury romantic experiences — partners who value privacy above spectacle and want a proposal that begins with a boat and ends with a shoreline nobody else is standing on.",
+    "Couples seeking ultra-luxury romantic experiences.",
 
   setupIdeas: [
     "Private beach dinner",
@@ -5479,173 +3837,6 @@ When the question is asked at the edge of your own private shoreline, the extrav
     "Coordinate luxury photography",
     "Plan premium dinner experience",
   ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Privacy-first luxury couples" },
-    { label: "PLANNING TIME", value: "6-12 Weeks" },
-    { label: "BUDGET RANGE", value: "₹1,50,000 - ₹15,00,000+ ($1,800 - $18,000+)" },
-    { label: "DIFFICULTY", value: "Complex logistics" },
-    { label: "PRIVACY LEVEL", value: "Total" },
-    { label: "PHOTO READY", value: "Exclusive shoreline" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Absolute privacy — the shoreline and horizon are yours alone",
-      "No crowds to manage, time or photobomb the moment",
-      "Every frame looks editorial with minimal styling",
-      "The journey by boat builds anticipation naturally",
-    ],
-    cons: [
-      "Every person, plate and petal must travel by the same boat",
-      "Tides, wind and storms can move or reshape the plan",
-      "Costs escalate faster than on any mainland venue",
-      "Limited vendors and no last-minute pharmacy runs",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Access", budget: "Shared resort island", mid: "Private day transfer", luxury: "Full island or villa buyout", bestValue: "mid" },
-    { feature: "Stay", budget: "Day trip", mid: "One-night villa", luxury: "Multi-night exclusive hire", recommended: "luxury" },
-    { feature: "Photography", budget: "Arriving guest", mid: "Island-based pro", luxury: "Photo, film and drone crew" },
-    { feature: "Budget", budget: "₹1,50,000 - ₹3,50,000", mid: "₹3,50,000 - ₹7,00,000", luxury: "₹7,00,000 - ₹15,00,000+" },
-    { feature: "Weather risk", budget: "High", mid: "Medium", luxury: "Lower with reserve date", bestValue: "luxury" },
-  ],
-
-  planningGuide: `
-Choose the island by its operator, not its photographs. Confirm who owns access, what is included in a private booking, how many staff stay on site and what happens when boats stop running — islands have last ferries, and the details decide whether the evening feels effortless or stranded.
-
-Handle permits and transfers in one plan. Some islands require entry permits or guide escorts, all of them need boat transfers with weather limits, and every vendor must be listed on the manifest before the day — florist, stylist, photographer and food all travel as cargo.
-
-Work with the tide, not around it. Check tide charts when booking, place the setup above the high-water line, and time the proposal for a falling or low tide so sand is firm underfoot and the photographer can work low without waves eating the frame.
-
-Agree privacy windows with the venue. A beach that is technically yours can still have staff crossing it, so block out a window where no service happens, brief the team on exactly when silence matters and confirm where they will stand.
-
-Build the weather contingency into the contract. Reserve a date, name a covered alternative — villa terrace, pavilion, indoor dining room — and make the go or no-go call early on transfer morning so nobody is arguing with wind at the jetty.
-
-Move everything early and together. Load the boat the night before, ride the first transfer with your partner under a simple pretext, and keep the ring on your person through every leg of the journey — luggage holds things, pockets hold the question.
-`,
-
-  proposalChecklist: [
-    "Island operator and inclusions verified",
-    "Entry permits and vendor manifest filed",
-    "Tide chart checked for the exact hour",
-    "Boat transfer schedule confirmed both ways",
-    "Weather reserve date in the contract",
-    "Privacy window agreed with venue staff",
-    "Ring kept on person through every leg",
-    "Covered villa alternative named",
-  ],
-
-  timeline: [
-    "6-12 weeks out: shortlist islands, book and contract",
-    "3 weeks out: vendors, permits and manifest",
-    "1 week out: tide chart, menu and cue sheet",
-    "Transfer morning: early boat with everything aboard",
-    "Arrival: privacy window opens, setup finalised",
-    "Golden hour: shoreline walk, question at the tide line",
-    "After the yes: private dinner as the light drops",
-  ],
-
-  budgetBreakdown: [
-    { label: "Island access and boat transfer", range: "₹40,000 - ₹2,00,000 ($480 - $2,400)", details: "Permits, transfer fuel and operator fees. Private versus shared boats and distance from mainland set the price." },
-    { label: "Photography and film crew", range: "₹25,000 - ₹1,20,000 ($300 - $1,440)", details: "Island shoots bill travel time both ways; drone operators may need separate location clearance." },
-    { label: "Styling, florals and dinner", range: "₹50,000 - ₹3,00,000 ($600 - $3,600)", details: "Every petal travels by boat, so logistics sit inside the quote. Menu complexity and staffing drive the rest." },
-    { label: "Villa or full island stay", range: "₹1,50,000 - ₹15,00,000+ ($1,800 - $18,000+)", details: "Nightly buyouts vary wildly by island, season and exclusivity — always request a written package." },
-  ],
-
-  budgetHighlights: {
-    average: "₹3,00,000 - ₹8,00,000 (approx. $3,600 - $9,600)",
-    saving: "A weekday, shoulder-season, one-night private transfer captures most of the privacy for far less than a full buyout.",
-    luxury: "Multi-night exclusive island hire with crew, stylist, film team and a dinner on a shoreline nobody else may walk.",
-  },
-
-  costGuide: `
-Private island proposals sit at the top of the budget table for one structural reason: everything is freighted. Access, staff, food, flowers and people all move by boat on a schedule, and quotes bundle those logistics invisibly — ask what is included line by line.
-
-Tiers vary enormously. A shared-resort island day with a private corner sits at the entry of luxury; private transfers, villa nights and styled dinners climb fast; full island buyouts with crews live in an entirely different category. All figures are approximate and quote-only.
-
-Two lines rarely deserve trimming: weather contingency, which protects the whole investment, and the photographer, because this is a once-only location.
-`,
-
-  photographyGuide: `
-The low sun over water is the entire lighting plan: keep it to your photographer's side or behind the couple for rim-lit silhouettes, and schedule the ring frames for the twenty minutes when the sky turns gold rather than white.
-
-Shoot both distances. Wide frames with the island curve and empty shoreline sell the exclusivity, while tight frames of wet sand, hands and the ring carry the intimacy — the aerial drone shot, if cleared, is the one that ends up framed on a wall.
-`,
-  photographyIdeas: [
-    "Silhouette at the tide line at golden hour",
-    "Ring against turquoise water backdrop",
-    "Barefoot walk along an empty shoreline",
-    "Floral setup with the island curving behind",
-    "Boat-transfer candid approaching the island",
-  ],
-
-  decorationGuide: `
-Design with the wind in mind. A low floral arch weighted at the base, candles in storm-proof lanterns, a rug set above the high-water line and a long table dressed simply will survive a sea breeze; paper, petals and tall fragile pieces will not.
-
-Let the palette borrow from the surroundings — sand, shell, white and one deep accent — so the setup looks like it belongs to the island rather than arriving from a hotel ballroom. Whatever you install must also be removed before you leave; islands have no bins to spare.
-`,
-  commonMistakes: [
-    "Booking the prettiest island without checking who runs the boats",
-    "Planning the setup below the high-water line",
-    "Scattering vendors across multiple transfers on the final boat",
-    "Ignoring tide charts and losing firm sand at the wrong hour",
-    "Leaving the weather reserve date out of the contract",
-  ],
-
-  comparisonIdeas: [
-    "Private island vs Beach sunset proposal",
-    "Private island vs Yacht proposal",
-    "Private island vs Destination proposal abroad",
-    "Private island vs Luxury hotel room proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Destination proposals", href: "/proposal-ideas/destination-proposals" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Yacht proposal", href: "/proposal-ideas/yacht-proposal" },
-    { label: "Beach sunset proposal", href: "/proposal-ideas/beach-sunset-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "Full island or villa exclusive hire",
-    "Private chef serving on the shoreline",
-    "Film crew with cleared drone aerials",
-    "Floral styling freighted with the vendors",
-    "Fireworks or lantern send-off at nightfall",
-  ],
-
-  proposalSpeech: {
-    short: "There is water on every side and nobody else for miles, which is exactly how I want to spend my life: surrounded by you and cut off from everything that is not us. Marry me.",
-    romantic: "We crossed an ocean of ordinary days to stand on this exact sand, and I would cross ten more without hesitating. You are the only destination I have ever been sure of. Will you marry me?",
-    luxury: "I wanted to give you something rare tonight — your own horizon, your own silence, your own shoreline. The only thing missing is the promise I have been saving for exactly this moment. Will you marry me?",
-    emotional: "In all this water and sky, the one thing I am certain of is you. Whatever weather life brings, you are my land, my anchor, my home. Please say you will build that home with me. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "How much does a private island proposal cost?",
-      answer: "Budgets start around the low lakhs for a private day transfer with villa stay and climb into serious luxury for full island buyouts with crews. Access, freighted vendors and staffing drive the price, so always request a written package. Weekday, shoulder-season, one-night versions capture most of the privacy for far less.",
-    },
-    {
-      question: "Do I need permits for a private island proposal?",
-      answer: "Sometimes. Some islands require entry permits, guide escorts or environmental clearances, and drone photography usually needs its own approval. Your operator should handle permits as part of the booking — if they cannot name the permits involved, treat that as a warning sign before you pay anything.",
-    },
-    {
-      question: "How does the boat transfer affect the plan?",
-      answer: "Every person and every prop travels by boat on a fixed schedule, so the transfer is the spine of the day. Load the night before, ride an early boat with your partner, confirm the last return sailing, and make sure the florist, photographer and food are all on the manifest for the same crossing you are on.",
-    },
-    {
-      question: "Why do tides matter for a beach proposal?",
-      answer: "Tides decide where dry sand exists and how firm your walking surface is. Build the setup above the high-water line so nothing floods, and time the question for a falling or low tide when the sand is firm and the photographer can work low without waves arriving. Check the tide chart when you book, not on the day.",
-    },
-    {
-      question: "What is a good alternative to a private island?",
-      answer: "A villa with a private beach, a mainland resort that sells exclusive beach dinners or a yacht day with an empty cove stop. All three deliver the privacy and water without freight logistics — choose based on how much your partner values exclusivity versus convenience, and keep the weather reserve date either way.",
-    },
-  ],
 },
 
 {
@@ -5656,30 +3847,36 @@ Let the palette borrow from the surroundings — sand, shell, white and one deep
   title: "Aquarium Proposal",
 
   description:
-    "Plan an aquarium proposal with staff permission, private-area options, crowd timing, feeding sessions, glass photography, lighting control, ticket costs and venue alternatives.",
+    "Unique underwater-themed proposal experience.",
 
   image:
     "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1600&auto=format&fit=crop",
 
   content:
-    "An aquarium proposal surrounds the question with drifting light and quiet marine life, turning a public venue into something that feels private and dreamlike.",
+    "An aquarium proposal adds underwater wonder to romance, with aquatic lights and marine life creating a peaceful mood.",
 
-  longStory: `
-An aquarium proposal feels magical because the venue already provides lighting designers: schools of fish, slow rays and deep blue glow that no decorator can imitate. The tunnel or main viewing panel becomes a natural stage.
+longStory: `
+An aquarium proposal feels magical because it surrounds your love story with glowing underwater beauty and peaceful cinematic atmosphere.
 
-Working with the aquarium is the difference between a proposal and a problem. Staff permission decides where you can stand, whether a small setup is allowed, whether photographers may bring gear and whether a private viewing window or after-hours area is available at all.
+The evening begins inside softly lit aquarium tunnels where colorful marine life moves quietly around you. Blue lighting reflects beautifully across the surroundings creating a dreamy emotional environment.
 
-Timing handles the crowds. Weekday opens and feeding sessions pull visitors toward other galleries, leaving the big panels momentarily quiet — a window of near-privacy in a public building, and the exact window you want for the question.
+As you walk together through underwater glass tunnels, everything feels calm and surreal. Fish, rays and glowing ocean life create a peaceful atmosphere unlike any traditional proposal setting.
 
-Photography through glass has two hard rules: kill the flash and get the lens against the panel. Reflections and glare disappear when the glass is touched directly, and ambient blue light does the rest, though your photographer will want a fast prime rather than a kit zoom.
+The proposal area is decorated with candles, flowers and elegant romantic details while the underwater scenery becomes part of the cinematic experience itself.
 
-The evening usually ends with tickets, dinner and a small setup budget — but what your partner remembers is the surreal second when the ring appears and a manta ray glides past behind it.
+You begin speaking softly about your relationship journey while ocean life glides silently around the tunnel walls behind you.
+
+The environment feels almost dreamlike — quiet, emotional and visually breathtaking. Every word feels more meaningful surrounded by the peaceful beauty of the ocean.
+
+When the ring finally appears, tears immediately fill the moment. The proposal feels unique, intimate and unforgettable.
+
+The answer arrives beneath glowing blue lights while the aquarium itself becomes forever connected to your love story.
 `,
   atmosphere:
     "Dreamy • Unique • Calm • Romantic",
 
   perfectFor:
-    "Couples who love marine beauty and creative experiences — partners who prefer wonder over fanfare and would be moved by a question asked in blue light with fish drifting past.",
+    "Couples who love marine beauty and creative experiences.",
 
   setupIdeas: [
     "Private aquarium dinner",
@@ -5700,173 +3897,6 @@ The evening usually ends with tickets, dinner and a small setup budget — but w
     "Use cinematic videography",
     "Keep decorations elegant",
   ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Couples who love marine wonder" },
-    { label: "PLANNING TIME", value: "2-4 Weeks" },
-    { label: "BUDGET RANGE", value: "₹3,000 - ₹75,000 ($35 - $900)" },
-    { label: "DIFFICULTY", value: "Permission-dependent" },
-    { label: "PRIVACY LEVEL", value: "Timed around crowds" },
-    { label: "PHOTO READY", value: "Blue-lit portraits" },
-  ],
-
-  prosCons: {
-    pros: [
-      "The venue supplies surreal lighting and motion behind every frame",
-      "Indoors and climate-controlled — zero weather risk",
-      "Feeding times and weekday opens create natural quiet windows",
-      "Works in any season and photographs unlike any other proposal",
-    ],
-    cons: [
-      "Public venues need staff permission for setups and photographers",
-      "Crowds can appear within seconds at popular galleries",
-      "Glass reflections and no-flash rules constrain the photography",
-      "Ticket, dinner and possible private-viewing fees add up",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Access", budget: "Public ticket entry", mid: "Off-peak private corner", luxury: "After-hours private tour", bestValue: "mid" },
-    { feature: "Photography", budget: "Phone against glass", mid: "Pro with fast prime", luxury: "Photo and video team", recommended: "luxury" },
-    { feature: "Setup", budget: "No decor, pure venue", mid: "Small floral accent", luxury: "Private dining styling" },
-    { feature: "Budget", budget: "₹3,000 - ₹10,000", mid: "₹10,000 - ₹35,000", luxury: "₹35,000 - ₹1,00,000+" },
-    { feature: "Crowd risk", budget: "High at peak hours", mid: "Low off-peak", luxury: "None after hours", bestValue: "luxury" },
-  ],
-
-  planningGuide: `
-Call the aquarium's events or customer relations office first. Confirm whether proposals are allowed at all, which galleries are acceptable, whether photographers may bring gear, and whether private viewing areas or after-hours sessions exist — every venue answers differently.
-
-Choose your window around crowd flow rather than your own schedule. Weekday opens, feeding sessions and school-off hours move bodies toward other exhibits, and those ten quiet minutes at the main panel are the real venue you are booking.
-
-Ask about feeding and keeper sessions. Beyond crowd control, a scheduled session gives your partner a reason to stand at the exact panel you want, and the movement of the animals behind you makes the frame.
-
-Budget for tickets, dinner and possibly a private-viewing fee. General admission keeps costs modest, while private after-hours access is where aquarium proposals move into luxury territory — approximate every figure and confirm directly.
-
-Brief the photographer on glass rules. No flash, lens touching or nearly touching the panel, camera angled slightly off perpendicular to kill reflections, and settings tested on the empty scene before your partner arrives.
-
-Keep the setup tiny and the dress smart. A small floral accent held in hand beats anything left standing in a public gallery, while deep blues and jewel tones in clothing photograph far better than busy patterns under aquarium light.
-`,
-
-  proposalChecklist: [
-    "Events office permission confirmed in writing",
-    "Quiet-window or feeding session identified",
-    "Photographer briefed on no-flash glass rules",
-    "Tickets and dinner reservations booked",
-    "Small floral accent packed, nothing freestanding",
-    "Clothing chosen for deep-blue lighting",
-    "Backup panel identified if crowds arrive",
-    "Private-area option priced if desired",
-  ],
-
-  timeline: [
-    "2-4 weeks out: permission, private-area pricing",
-    "1 week out: tickets, dinner and photographer brief",
-    "Day before: test reflections on the panel yourself",
-    "Arrival: enter at the chosen quiet window",
-    "The panel: ten quiet minutes, question asked",
-    "Reaction: blue light, no flash, hands and ring",
-    "After the yes: dinner reservation across the city",
-  ],
-
-  budgetBreakdown: [
-    { label: "Tickets and dinner", range: "₹3,000 - ₹12,000 ($35 - $145)", details: "General admission for two plus a good dinner. Combo and evening tickets shift this range by city." },
-    { label: "Photographer, 2 hours", range: "₹6,000 - ₹22,000 ($70 - $265)", details: "Low-light glass work is specialised; some venues charge a separate escort or access fee for professionals." },
-    { label: "Small setup accent", range: "₹1,500 - ₹8,000 ($18 - $95)", details: "A held bouquet or pocket florals. Anything freestanding usually needs extra permission and sometimes cannot be allowed." },
-    { label: "Private viewing or after-hours", range: "₹25,000 - ₹1,00,000+ ($300 - $1,200+)", details: "Venue-dependent and rarely published — request a quote. Exclusivity, staffing and hours all drive the price." },
-  ],
-
-  budgetHighlights: {
-    average: "₹10,000 - ₹35,000 (approx. $120 - $420)",
-    saving: "Book weekday off-peak tickets, skip the decor entirely and let the venue's own light do the styling for free.",
-    luxury: "After-hours private access with a keeper-led tour removes every crowd from the building before you arrive.",
-  },
-
-  costGuide: `
-A public-aquarium version can be surprisingly modest: two tickets, a held bouquet and a photographer make up most of the spend, and the venue's lighting costs nothing. The step-change in budget comes from privacy — private viewing windows, after-hours access and event staffing are quoted per request rather than published.
-
-Dress and dinner sit in the soft middle of the budget and are worth planning together; a deep-blue-friendly outfit and a reservation near the aquarium keep the evening flowing. All figures are approximate and vary by aquarium, city and season.
-
-One cost people forget is time: photographers at these venues often charge for a pre-visit to scout reflections and light, and that hour is usually where the best frames come from.
-`,
-
-  photographyGuide: `
-Set the lens directly against the glass and keep the flash off — those two rules solve ninety per cent of aquarium photography. Reflections vanish when the glass is touched, and ambient blue light already provides the exposure your partner's face needs.
-
-Shoot the sequence at the panel: ring emerging, recognition, then the two of you framed by fish and light. Ask your photographer to capture at least one wide frame with the full panel for scale, because the tight close-ups never quite convey how surreal the room looked.
-`,
-  photographyIdeas: [
-    "Ring revealed against the glowing panel",
-    "Recognition moment in pure blue light",
-    "Wide frame with fish drifting behind you",
-    "Silhouette pair at the tunnel midpoint",
-    "Post-proposal portrait by the touch tank",
-  ],
-
-  decorationGuide: `
-Let the venue be the decoration. Blue light, moving fish and glass tunnels already out-design any props you could carry in, and most galleries restrict what may be placed on floors or railings anyway.
-
-If you bring anything, bring it in hand: a compact bouquet, a small sign held for one frame, or a printed photo card shown beside the panel. Dress in solid deep tones — navy, emerald, burgundy — so clothing reads clearly under heavy blue light instead of disappearing into it.
-`,
-  commonMistakes: [
-    "Proposing at a weekend midday peak with no permission secured",
-    "Using flash and getting stopped at the exact moment",
-    "Standing back from the glass and shooting through reflections",
-    "Booking a pro who has never worked in aquarium light",
-    "Assuming after-hours access exists without requesting a quote",
-  ],
-
-  comparisonIdeas: [
-    "Aquarium vs Museum proposal",
-    "Aquarium vs Planetarium-style starry night",
-    "Aquarium vs Photo gallery proposal",
-    "Aquarium vs Library proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Date ideas", href: "/date-ideas" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Starry night proposal", href: "/proposal-ideas/starry-night-proposal" },
-    { label: "Museum proposal", href: "/proposal-ideas/museum-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "After-hours private aquarium access",
-    "Keeper-guided behind-the-scenes tour",
-    "Private dining beside the main tank",
-    "Videographer capturing the whole route",
-    "Florals styled to the venue's palette",
-  ],
-
-  proposalSpeech: {
-    short: "Somewhere behind us an entire ocean is moving, and all I can see is you. In front of this glass, in this blue light, I want to see the rest of my life. Marry me.",
-    romantic: "You have always made ordinary days feel like deep water — calm, full and impossible to leave. Standing here with fish drifting past us, I want to drift through everything with you. Will you marry me?",
-    luxury: "Tonight this entire building glows for us, and every tank we passed was a scene we walked through on the way to this one. Beneath the biggest window in the room, I want to ask the biggest question of my life. Will you marry me?",
-    emotional: "The world is loud most days, but here with you it went quiet and blue and completely still. You are the calm I didn't know I was looking for. Please be mine, always. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "Do I need permission to propose inside an aquarium?",
-      answer: "For any kind of setup or professional photography, yes — contact the venue's events or customer relations office two to four weeks ahead. Rules vary enormously: some welcome proposals with a small fee, some restrict you to public areas with no props, and some offer private after-hours experiences. What they never appreciate is being surprised alongside your partner.",
-    },
-    {
-      question: "When is the aquarium least crowded?",
-      answer: "Weekday opens right after doors, the stretch around scheduled feeding sessions and the final ninety minutes before closing are the calmest windows. Feeding sessions are especially useful because visitors migrate toward other galleries, briefly emptying the main panels — exactly where you want to be standing.",
-    },
-    {
-      question: "How do I photograph through the glass without reflections?",
-      answer: "Get the lens flush against the panel and switch the flash off — that eliminates most reflections instantly. Angle the camera slightly off perpendicular if a glare patch remains, raise ISO instead of using flash, and test the composition on the empty scene before your partner arrives.",
-    },
-    {
-      question: "What should we wear to an aquarium proposal?",
-      answer: "Solid deep tones photograph best under heavy blue light: navy, emerald, burgundy, charcoal. Busy patterns and very pale colours fight the venue's lighting and disappear in photos. Comfortable shoes matter too, because the walk to the right panel is usually longer than it looks on the map.",
-    },
-    {
-      question: "What is a good alternative to an aquarium?",
-      answer: "Any venue that supplies wonder without weather: a museum gallery, a botanical conservatory or a planetarium-style stargazing evening. Choose based on your partner's actual interests — a book lover will be more moved by a private bookstore than by any tank, and the structural plan of permission, timing and photography carries over unchanged.",
-    },
-  ],
 },
 
 {
@@ -5877,30 +3907,36 @@ If you bring anything, bring it in hand: a compact bouquet, a small sign held fo
   title: "Campfire Proposal",
 
   description:
-    "Plan a safe campfire proposal with fire permissions, wind and lighting control, ring storage rules, s'mores setup, photography, indoor alternatives and a realistic budget.",
+    "Cozy campfire romantic proposal idea.",
 
   image:
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop",
 
   content:
-    "A campfire proposal glows with simplicity — one fire, two people, and a question asked in the warmest light there is.",
+    "A campfire proposal feels warm, cozy and connected, with the flames creating an intimate atmosphere.",
 
-  longStory: `
-A campfire proposal feels deeply intimate because it strips a proposal down to its essentials. There is no aisle, no screen, no crowd — just crackling light, warm air and someone you love sitting close enough to touch.
+longStory: `
+A campfire proposal feels deeply intimate because it combines simplicity, warmth and emotional connection beneath the open night sky.
 
-The setting is honest and easy: an established fire ring at a campsite, a backyard pit or a permitted beach fire area where local rules allow it. Lanterns, a rug, stacked blankets and a thermos complete the scene without competing with the flames.
+The evening begins surrounded by nature while soft campfire light glows warmly against the darkness. Blankets, lanterns and acoustic music create a peaceful romantic atmosphere.
 
-Safety is the part that keeps the evening relaxed. Fires are only lit where they are permitted, in calm wind, with a bucket of water or sand within arm's reach and a full extinguishing planned before anyone sleeps — and the ring box never goes near the ash, heat or pockets that face the flames.
+As you sit together near the fire sharing conversations and memories, the environment feels calm and emotionally safe. Every crackling sound from the fire somehow makes the moment feel even more intimate.
 
-S'mores and hot chocolate turn the setup into an evening rather than a photo op. Let the conversation run for a while, share the first marshmallow, then move into the speech while the fire is at its low, steady glow.
+The stars above create a magical cinematic backdrop while warm light reflects softly across smiling faces and emotional glances.
 
-If fire restrictions rule out flames entirely, the same scene works with a lantern circle, a rooftop candle table or a fireplace indoors — the warmth was never really about the fire.
+Eventually, you begin speaking honestly about your relationship journey and how every difficult moment became easier because you experienced it together.
+
+The fire continues glowing while your voice shakes slightly with emotion. The atmosphere feels raw, authentic and deeply meaningful.
+
+When the ring finally appears, tears immediately begin forming. The proposal feels genuine because it focuses entirely on emotional connection instead of perfection.
+
+The answer arrives while the fire continues glowing warmly beneath the stars, creating a memory that feels timeless and unforgettable.
 `,
   atmosphere:
     "Cozy • Warm • Natural • Emotional",
 
   perfectFor:
-    "Couples who enjoy outdoor adventures and peaceful nights — partners who would rather share a blanket by a low fire than sit across a formal table.",
+    "Couples who enjoy outdoor adventures and peaceful nights.",
 
   setupIdeas: [
     "Campfire seating setup",
@@ -5920,173 +3956,6 @@ If fire restrictions rule out flames entirely, the same scene works with a lante
     "Prepare warm blankets",
     "Use soft warm lighting",
     "Bring hot drinks",
-  ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Quiet souls who love the outdoors" },
-    { label: "PLANNING TIME", value: "1-2 Weeks" },
-    { label: "BUDGET RANGE", value: "₹1,500 - ₹35,000 ($20 - $420)" },
-    { label: "DIFFICULTY", value: "Low to moderate" },
-    { label: "PRIVACY LEVEL", value: "High" },
-    { label: "PHOTO READY", value: "Warm firelight" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Firelight is the most flattering natural light there is",
-      "Almost no decor needed — the setup is blankets, drinks and flames",
-      "Scales from a free backyard pit to a catered glamping evening",
-      "Privacy comes built in; nobody wanders into a campsite by accident",
-    ],
-    cons: [
-      "Fire bans and local restrictions can rule the plan out entirely",
-      "Wind moves sparks and smoke unpredictably around seating",
-      "Night photography needs someone who knows low-light work",
-      "The ring must be stored far from ash, heat and loose pockets",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Location", budget: "Backyard fire pit", mid: "Booked campsite", luxury: "Private lakeside camp", bestValue: "budget" },
-    { feature: "Permissions", budget: "Check local fire bans", mid: "Campsite booking", luxury: "Venue with fire allowance" },
-    { feature: "Photography", budget: "Friend with night mode", mid: "Low-light pro, 2 hours", luxury: "Photo plus film crew" },
-    { feature: "Budget", budget: "₹1,500 - ₹6,000", mid: "₹6,000 - ₹20,000", luxury: "₹20,000 - ₹60,000+" },
-    { feature: "Fire risk", budget: "Permit dependent", mid: "Established pit", luxury: "Staff-managed fire", bestValue: "mid" },
-  ],
-
-  planningGuide: `
-Confirm you are allowed to light a fire before planning anything else. Check current fire bans, local ordinances and site rules — campsites, beaches and parks each have their own season and permit requirements, and during restrictions the plan moves indoors without argument.
-
-Pick an established fire ring or pit, never a fire built on bare ground or under low branches. Keep a bucket of water or sand and a clear circle around the pit, plan full extinguishing before anyone sleeps, and never leave it unattended — this is what keeps a romantic evening genuinely safe.
-
-Wind decides the seating. Test which way smoke travels and seat yourselves upwind of the flames, keep blankets and scarves well back from the fire line, and bring lanterns for light so nobody leans closer to the fire than they should.
-
-Store the ring nowhere near the fire. Keep the box in a zipped bag inside a pack set well away from the pit, check it before and after the fire, and never place it in a jacket pocket facing the flames or anywhere near hot ash.
-
-Build the food around the fire without complicating it. A thermos, s'mores ingredients, corn or other campfire classics and hot chocolate make the evening feel generous; prep everything beforehand so your hands are free when the moment arrives.
-
-Agree the photography in advance. Firelight moves fast and low-light is unforgiving, so brief the photographer on the exact cue, bring a small battery lantern for fill light away from the flames, and take the question while the fire sits at a low steady glow.
-`,
-
-  proposalChecklist: [
-    "Fire bans and local rules checked that morning",
-    "Established fire ring or pit selected",
-    "Water bucket or sand kept at the pit edge",
-    "Ring stored zipped and well away from heat",
-    "Blankets seated upwind of the flames",
-    "Lanterns ready for light away from fire",
-    "S'mores and drinks prepped beforehand",
-    "Full extinguishing plan agreed before night end",
-  ],
-
-  timeline: [
-    "1-2 weeks out: check bans, book the site",
-    "Day before: prep food, pack blankets and lanterns",
-    "Arrival: seat upwind, build the pit safely",
-    "Dusk: fire lit, drinks poured, conversation flows",
-    "Low steady glow: speech and question",
-    "After the yes: s'mores, photos, warm drinks",
-    "Night end: fire fully extinguished, double-checked",
-  ],
-
-  budgetBreakdown: [
-    { label: "Site, permit and firewood", range: "₹800 - ₹5,000 ($10 - $60)", details: "Campsite fees, firewood bundles and any local permit. Backyard versions reduce this line to almost nothing." },
-    { label: "Food and drinks", range: "₹1,500 - ₹8,000 ($18 - $95)", details: "S'mores kit, corn, hot chocolate or a small catered spread. Prepared at home, this stays inexpensive." },
-    { label: "Low-light photographer", range: "₹5,000 - ₹18,000 ($60 - $215)", details: "Night photography is a genuine skill; battery lanterns for fill light are usually included in the kit, not the quote." },
-    { label: "Glamping or private camp setup", range: "₹15,000 - ₹55,000+ ($180 - $660+)", details: "Tent styling, fairy lights and staff. Approximate; location and season swing this range widely." },
-  ],
-
-  budgetHighlights: {
-    average: "₹5,000 - ₹20,000 (approx. $60 - $240)",
-    saving: "A backyard pit with home-prepped food keeps everything under a few thousand rupees — the fire provides the decor.",
-    luxury: "A staff-managed private camp with styled tent and catered supper removes every logistic except the speech.",
-  },
-
-  costGuide: `
-This is one of the cheapest genuinely atmospheric proposals available. The fire itself is nearly free where a pit already exists, food prep at home costs very little, and no venue minimum applies anywhere in the plan. Photography is the only line most couples should refuse to trim.
-
-Costs rise only when you choose managed settings: campsite fees, glamping tents, styling crews and catered camp suppers all move the number upward quickly. Treat quoted figures as approximate and seasonal — hill-station campsite rates in peak winter look nothing like off-season weekdays.
-
-Whatever the budget, put a little of it into warmth: good blankets, proper hot drinks and a warm layer to change into after the yes. Comfort is what people remember once the fire is out.
-`,
-
-  photographyGuide: `
-Let the firelight do the work and expose for faces, not flames. A photographer shooting the fire itself will blow out every highlight around it; exposing for skin keeps the warm glow as a soft background and your expressions as the subject.
-
-Pre-focus on your seated position before the question. Low light strips away autofocus margin, so a marked spot and a tested focus point mean the ring frame is sharp instead of hopeful — and a small battery lantern aimed at a nearby surface adds just enough fill without looking artificial.
-`,
-  photographyIdeas: [
-    "Ring glinting in firelight",
-    "Two silhouettes against the flames",
-    "S'mores moment with warm laughter",
-    "Lantern-lit embrace away from the pit",
-    "Star sky above the fire's glow",
-  ],
-
-  decorationGuide: `
-Decorate the seating circle, not the fire. Layered rugs and blankets, a low table with the thermos and cups, lanterns for light beyond the flames and one string of warm lights on a nearby fence create the frame while the fire stays the centrepiece.
-
-Keep every textile and paper a safe distance from the fire line, and skip floating candles, paper bunting and anything that could drift into the pit. The most beautiful campfire setups look almost undecorated — texture, warmth and darkness do the rest.
-`,
-  commonMistakes: [
-    "Lighting a fire during a declared ban or in restricted areas",
-    "Storing the ring in a pocket facing the flames",
-    "Sitting downwind and spending the evening in smoke",
-    "Leaving extinguishing until morning instead of plan",
-    "Choosing a spot with no easy way to carry warmth and light",
-  ],
-
-  comparisonIdeas: [
-    "Campfire vs Beach picnic proposal",
-    "Campfire vs Starry night proposal",
-    "Campfire vs Marriage proposal at home",
-    "Campfire vs Mountain view proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Low budget proposal ideas", href: "/proposal-ideas/low-budget-proposal-ideas" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Starry night proposal", href: "/proposal-ideas/starry-night-proposal" },
-    { label: "Date ideas", href: "/date-ideas" },
-  ],
-
-  luxuryUpgrades: [
-    "Private lakeside camp with styled tent",
-    "Catered camp supper served at the pit",
-    "Acoustic guitarist for the first hour",
-    "Projector movie under the stars after",
-    "Warm lodge suite waiting nearby",
-  ],
-
-  proposalSpeech: {
-    short: "No screens, no crowd, just this fire and you — which is all I have ever needed. Keep me warm for the rest of my life. Marry me.",
-    romantic: "Every star above us has been keeping our secrets for years, and this fire has heard every word I am about to say. You are my warmth, my light, my favourite place to sit still. Will you marry me?",
-    luxury: "I wanted one evening stripped back to what matters — warmth, good food, quiet sky and you — and I could not imagine spending another night like this without asking. Spend forever beside my fire, beside my side. Marry me.",
-    emotional: "We have sat through cold seasons together and somehow always ended up warmer for it. I do not need anything else in this frame but you and this fire and a promise I get to make tonight. Will you marry me?",
-  },
-
-  faqs: [
-    {
-      question: "Is it safe to propose with a campfire involved?",
-      answer: "Only where fires are permitted and handled sensibly. Check fire bans and local rules first, use an established fire ring, keep water or sand at the edge, seat everyone upwind, and fully extinguish before the night ends. The ring box stays zipped and far from the pit — heat, ash and pockets facing flames are how rings get lost.",
-    },
-    {
-      question: "What if fire restrictions rule out the fire?",
-      answer: "The scene survives without flames. A lantern circle, a rooftop with candles in wind-proof holders, or a fireplace indoors keeps the warmth and intimacy that made the idea work in the first place. Decide the substitute in advance so a restriction notice never feels like a cancellation.",
-    },
-    {
-      question: "Where should I hide the ring during a campfire proposal?",
-      answer: "Anywhere that is not your clothing. Keep it zipped in a bag inside a pack set well away from the pit, and check it before and after the fire. Pockets facing the flames, blankets near the fire line and loose bags on the ground are the three places rings disappear on camping trips.",
-    },
-    {
-      question: "How do I take good photos in firelight?",
-      answer: "Expose for faces rather than flames, pre-focus on your seated position before the question, and add a small battery lantern aimed at a nearby surface for gentle fill. The photographer should expect to raise ISO significantly — firelight is beautiful but far dimmer than it looks on camera screens.",
-    },
-    {
-      question: "What food works best for a campfire proposal?",
-      answer: "Anything prepped at home so your hands stay free: s'mores ingredients, corn, skewers, a thermos of something warm and a small sweet finish. The food's job is to keep the evening relaxed before the speech, not to impress — save the restaurant reservation for after the yes.",
-    },
   ],
 },
 
@@ -6181,30 +4050,34 @@ Long after the proposal ends, every sunflower, every golden sunset and every war
   title: "Boat Lake Proposal",
 
   description:
-    "Plan a boat or lake proposal covering boat types, rental permits, sunset timing, photographer placement, wind and weather, ring-overboard prevention and a land-based backup.",
+    "Romantic boat proposal on peaceful lake.",
 
   image:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781984864/resized_jared-brashier-duNHkmSkW6M-unsplash_g8jktp.webp",
 
   content:
-    "A boat lake proposal puts the question on calm water, where the shore falls away and the two of you become the only people in the frame.",
+    "A boat lake proposal is calm and romantic, with quiet water and a gentle setting that feels beautifully private.",
 
-  longStory: `
-A boat proposal feels timeless because water does what no venue can: it removes the edges of the world. Once the shoreline drifts behind you, conversation slows, voices drop and the moment feels private even on a busy lake.
+longStory: `
+A boat ride proposal feels timeless because water naturally creates calmness, intimacy and romance. The evening begins peacefully while the boat moves slowly across quiet water beneath golden sunset skies.
 
-The boat you choose sets the tone. A rowboat is intimate and photogenic but demands calm water and a strong rower; a pontoon or covered launch gives stability, space for a small setup and shelter if the wind rises; a sailboat adds drama but requires a crew who know the lake.
+Soft music plays in the background while candles and flowers decorate the boat beautifully without overwhelming the natural scenery. Every detail feels elegant and emotional.
 
-Sunset timing compresses everything into one golden window. Arrive on the water an hour before, drift into your position forty minutes out, and take the question on a stable point of the lake with the light hitting faces rather than blinding them.
+As the ride continues, conversations become deeper and more meaningful. Reflections of sunlight dance across the water while cool breeze creates a peaceful romantic atmosphere.
 
-On water, small precautions matter more than usual. The ring box lives in a zipped pocket or tethered pouch, life jackets stay accessible for everyone on board, and the photographer — whether on a second boat, at the shore with a long lens or riding along — knows the exact minute the question happens.
+Eventually, the boat reaches a quiet location where the proposal setup becomes visible beneath glowing lights and flowers.
 
-If boats are simply not your story, the land-based version keeps the magic: a lakeside jetty, a shore picnic at the same sunset hour and the water still doing all the work in the background.
+You begin talking about the journey you shared together and how every challenge somehow became easier because you faced it side by side.
+
+The sound of water surrounding the boat makes the entire moment feel calm and cinematic. When the ring appears, emotions completely take over.
+
+The proposal feels intimate, elegant and unforgettable because it combines emotional storytelling with the timeless beauty of water and sunset skies.
 `,
   atmosphere:
     "Peaceful • Scenic • Romantic • Emotional",
 
   perfectFor:
-    "Couples who love calm escapes and quiet water — partners who would trade a grand venue for a shoreline that disappears behind them and a sunset that belongs to nobody else.",
+    "Couples who love calm romantic escapes.",
 
   setupIdeas: [
     "Private boat ride",
@@ -6225,173 +4098,6 @@ If boats are simply not your story, the land-based version keeps the magic: a la
     "Plan sunset proposal",
     "Capture drone footage",
   ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Couples who love calm water" },
-    { label: "PLANNING TIME", value: "2-3 Weeks" },
-    { label: "BUDGET RANGE", value: "₹6,000 - ₹90,000 ($70 - $1,000)" },
-    { label: "DIFFICULTY", value: "Moderate" },
-    { label: "PRIVACY LEVEL", value: "High on open water" },
-    { label: "PHOTO READY", value: "Sunset reflections" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Open water removes the crowd — privacy comes free once you push off",
-      "Sunset light on water photographs without any styling at all",
-      "The boat itself is the venue, so decor needs are minimal",
-      "Scales from a rented rowboat to a chartered yacht-style launch",
-    ],
-    cons: [
-      "Wind, waves and rain can cancel the window with little notice",
-      "A dropped ring goes straight to the lake bed — prevention is everything",
-      "Life jackets and passenger limits shape what is even possible",
-      "Photography needs a second boat, a long lens or precise shore timing",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Boat type", budget: "Rowboat or kayak", mid: "Covered launch or pontoon", luxury: "Private chartered cruiser", bestValue: "mid" },
-    { feature: "Permits", budget: "Boat launch fee", mid: "Rental agreement", luxury: "Charter handles paperwork", recommended: "luxury" },
-    { feature: "Photography", budget: "Shore with long lens", mid: "Rider on your boat", luxury: "Second boat alongside" },
-    { feature: "Budget", budget: "₹6,000 - ₹15,000", mid: "₹15,000 - ₹45,000", luxury: "₹45,000 - ₹1,20,000+" },
-    { feature: "Weather risk", budget: "High", mid: "Medium", luxury: "Low with covered cabin", bestValue: "mid" },
-  ],
-
-  planningGuide: `
-Match the boat to the water, not to Instagram. Rowboats photograph beautifully but need calm conditions and a willing rower; covered launches and pontoons give stability, shade and space for a small setup; sailboats bring drama but only if the crew agrees to the schedule.
-
-Confirm rentals, insurance and permits before anything else. Ask what the operator requires — passenger counts, life jackets, food and drink rules, setup limits — and whether a photographer may board; some lakes require permits for commercial shoots even from the shore.
-
-Time the sunset like a production. Be on the water an hour early, reach your position forty minutes before sunset, and agree a drift point where the light hits faces sideways instead of straight into eyes.
-
-Brief everyone on ring safety before boarding. The box lives in a zipped pocket or tethered pouch, never on a gunwale or flat surface, and nobody stands for the question unless the boat is stable and everyone is comfortable.
-
-Check the wind and forecast on the morning of, not the day before. Wind and chop change plans faster than rain does, so set a firm go or no-go call and a shore-based backup venue that can absorb the same sunset hour.
-
-Position the photographer before the moment. A second boat, a shore position with a telephoto lens or an onboard photographer with a strap all work — what fails is discovering the shot thirty seconds after the ring appears.
-`,
-
-  proposalChecklist: [
-    "Boat type chosen to match the water",
-    "Rental agreement, insurance and permits confirmed",
-    "Forecast and wind go or no-go call set",
-    "Ring secured in zipped tethered pouch",
-    "Life jackets accessible for everyone",
-    "Sunset position and drift point planned",
-    "Photographer placed on shore or second boat",
-    "Lakeside backup table reserved",
-  ],
-
-  timeline: [
-    "2-3 weeks out: book boat, confirm permits and insurance",
-    "1 week out: brief photographer and agree the drift point",
-    "Morning of: wind, rain and lake-condition check",
-    "1 hour before sunset: push off from the jetty",
-    "40 minutes out: reach position, drinks poured",
-    "The moment: stable boat, ring out, question",
-    "After the yes: shore celebration at the reserved table",
-  ],
-
-  budgetBreakdown: [
-    { label: "Boat rental, 1-2 hours", range: "₹3,000 - ₹15,000 ($35 - $180)", details: "Rowboat to covered launch pricing. Sunset slots and weekend rates run higher, and fuel may be extra on powered boats." },
-    { label: "Photographer, shore or aboard", range: "₹6,000 - ₹25,000 ($70 - $300)", details: "A second boat or long-lens shore position adds travel and setup time to the quote." },
-    { label: "Florals and setup on board", range: "₹2,000 - ₹10,000 ($25 - $120)", details: "A compact arrangement that cannot tip, secure candles or LEDs, and weights for everything loose on open water." },
-    { label: "Shore celebration dinner", range: "₹4,000 - ₹30,000 ($48 - $360)", details: "Lakeside cafe to resort dinner. Venue minimums and sunset-hour reservations set the floor here." },
-  ],
-
-  budgetHighlights: {
-    average: "₹12,000 - ₹40,000 (approx. $145 - $480)",
-    saving: "Weekday afternoon rentals and own-transport to a public boat jetty cut the two biggest lines without touching the romance.",
-    luxury: "A chartered cruiser with captain, styling and a photographer riding along turns the rental into a private production.",
-  },
-
-  costGuide: `
-The rental dominates this budget. Rowboats and small pedal boats sit at the bottom, covered launches and pontoons sit in the middle, and private charters with crew sit at the top — always confirm what the quoted hours include, because fuel, operator fees and sunset surcharges often appear separately.
-
-Photography is the second line worth protecting. A dropped ring or a missed reaction cannot be rescheduled, and shooting from water — whether a second boat or shore telephoto — takes a specialist. Treat every figure here as approximate and ask for written quotes.
-
-The cheapest high-impact choice is timing itself. A weekday sunset slot usually costs less than a weekend evening, the lake is emptier, and the light is identical.
-`,
-
-  photographyGuide: `
-Shoot with the sun low and to the side of the couple. Golden hour on water bounces light upward into faces, so position the boat with the light raking across rather than directly behind — and keep one frame with the shoreline compressed by a long lens for scale.
-
-Most of the strong frames happen before and after the question, not during it. Pre-position for the ring coming out, then let the embrace play naturally; a photographer on board needs a strap, a dry bag and a seat they can shoot from without anyone having to hold still.
-`,
-  photographyIdeas: [
-    "Silhouette of two figures against sunset water",
-    "Ring held up with the lake behind it",
-    "Mid-embrace with the shoreline far away",
-    "Hands intertwined over the boat's edge",
-    "Celebration toast as the light drops",
-  ],
-
-  decorationGuide: `
-Keep the boat styling light and secured. A small weighted arrangement in the footwell, battery candles in wind-proof holders and a soft blanket are plenty — on open water, anything that can tip, blow or sink is a liability rather than décor.
-
-Anchor the look to what the lake already provides. Neutral fabrics, one metallic accent and flowers in a low vessel let the sunset and reflections carry the frame, while heavy themed styling makes a small boat feel cluttered the moment everyone shifts seats.
-`,
-  commonMistakes: [
-    "Choosing a rowboat for choppy water because it photographs well",
-    "Leaving the ring loose on a seat or gunwale",
-    "Booking the sunset slot with no margin before the light dies",
-    "Assuming the photographer can shoot from a second boat without asking",
-    "Skipping the shore backup and losing the day to wind",
-  ],
-
-  comparisonIdeas: [
-    "Boat lake vs Yacht proposal",
-    "Boat lake vs Beach sunset proposal",
-    "Boat lake vs Rain proposal idea",
-    "Boat lake vs Mountain view proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Destination proposals", href: "/proposal-ideas/destination-proposals" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Rain proposal idea", href: "/proposal-ideas/rain-proposal-idea" },
-    { label: "Beach sunset proposal", href: "/proposal-ideas/beach-sunset-proposal" },
-  ],
-
-  luxuryUpgrades: [
-    "Captain-led charter with covered cabin",
-    "Stylist meeting you at the jetty",
-    "Champagne served mid-lake at anchor",
-    "Second boat carrying the photographer",
-    "Lakeside resort dinner after the yes",
-  ],
-
-  proposalSpeech: {
-    short: "Out here there is nothing between us and the horizon, which feels right, because nothing has ever stood between us either. Marry me.",
-    romantic: "The shore keeps drifting further away, and for the first time all day I cannot hear anything except you. You are my calm water and my favourite view. Will you marry me?",
-    luxury: "I chartered this evening the way I want to charter our life: carefully, beautifully and with the best view in the world reserved for us. Under this sunset, I want to ask you to spend forever with me. Will you marry me?",
-    emotional: "We have crossed oceans to be in the same room before, so it feels right that the water brought us here for this question. You are my journey and my destination. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "What should I do if the weather makes the boat unsafe?",
-      answer: "Call it early and without guilt. Wind and chop are the real cancellation triggers, not light rain, so make the decision on the morning of with the operator rather than at the jetty. Move the question to the shore-based backup — a lakeside table or jetty picnic at the same sunset hour — and keep the evening intact instead of pushing onto unsafe water.",
-    },
-    {
-      question: "Do I need a permit to propose on a lake boat?",
-      answer: "Renting a boat through a licensed operator usually covers you with their standard agreement, but private shoots, decorations or shore setups at some lakes need a separate permit. Ask the rental company and the local authority together: photographers sometimes require a permit even when they shoot from a second boat or the shore.",
-    },
-    {
-      question: "How do I stop the ring falling into the water?",
-      answer: "Treat the ring as if the lake is waiting for it. Keep the box zipped inside a pocket or tethered pouch, never on a flat surface, and hand it over only when seated and stable. Some couples keep the box in a small dry bag clipped to their belt for the entire trip — dull, sensible and worth it the one time it matters.",
-    },
-    {
-      question: "Where should the photographer stand?",
-      answer: "Three options work: aboard your boat with a strap and dry bag, on a second boat for wide frames and silhouettes, or on shore with a long lens for privacy. What does not work is trying to organise the shot after the ring appears. Decide the position when you book the boat, not on the day.",
-    },
-    {
-      question: "Can we do this idea without a boat?",
-      answer: "Yes — the land-based version keeps most of the romance. A lakeside jetty, a shore picnic at sunset or a waterfront restaurant gives you the water, the reflections and the golden light with none of the wind risk. If your story is about calm water rather than boats themselves, the shore delivers the same feeling.",
-    },
-  ],
 },
 
 {
@@ -6402,30 +4108,38 @@ Anchor the look to what the lake already provides. Neutral fabrics, one metallic
   title: "Library Proposal",
 
   description:
-    "Plan a library proposal with staff permission, quiet-hour etiquette, favourite-book setups, reading-room choreography, note trails, noise control and bookstore alternatives.",
+    "Elegant romantic proposal inside library.",
 
   image:
     "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=1600&auto=format&fit=crop",
 
   content:
-    "A library proposal wraps the question in shelves and silence, turning the quietest room you know into the most memorable one.",
+    "A library proposal is thoughtful and intimate, with books creating a warm, classic backdrop for the moment.",
 
-  longStory: `
-A library proposal feels elegant because the venue already knows how to hold emotion — centuries of stories sit on the shelves around you, and hushed light makes every word feel considered.
+longStory: `
+A library proposal feels elegant and deeply personal because it transforms quiet intellectual spaces into unforgettable romantic memories.
 
-Permission shapes everything. Public libraries and bookstores are usually happy to help with a personal proposal if asked ahead, but rules about setups, flowers and photographers vary widely; university and private reading rooms almost always need written approval and a staff escort.
+The evening begins among shelves filled with books, soft lighting and peaceful silence. The atmosphere already feels intimate before the proposal even begins.
 
-The favourite-book setup is the heart of the idea: your partner's most-loved novel pulled from the shelf with a note tucked inside, a row of short handwritten cards leading toward the reading room, or a specific book with the question on the first page.
+Hidden among favorite novels and meaningful quotes are handwritten notes, flowers and emotional memories connected to your relationship journey.
 
-Timing against quiet hours keeps everyone on your side. Arrive near closing or during the calm midweek stretch, keep the note trail discreet, and remember that voices carry in a way they never do outdoors — the speech is whispered, not projected.
+As you walk together through the library, every detail slowly reveals another piece of your story. The environment feels thoughtful, calm and emotionally rich.
 
-When the yes comes, the return desk becomes part of the story: the books go back on time, the notes come home with you, and the library keeps nothing but the memory.
+Eventually, you arrive at a beautifully decorated reading area surrounded by candles, flowers and books connected to your relationship memories.
+
+You begin speaking about the chapters of life already shared together and the future chapters you want to continue writing side by side.
+
+The proposal feels timeless because books themselves symbolize stories, growth and forever journeys.
+
+When the ring finally appears, emotions completely take over. The quiet library suddenly becomes the setting for one unforgettable moment.
+
+The answer arrives through tears, smiles and emotional embraces surrounded by the peaceful beauty of endless stories.
 `,
   atmosphere:
     "Elegant • Quiet • Personal • Emotional",
 
   perfectFor:
-    "Couples who love books, knowledge and meaningful moments — readers, teachers and quiet romantics who would rather whisper a question between shelves than announce it to a room.",
+    "Couples who love books, knowledge and meaningful moments.",
 
   setupIdeas: [
     "Custom hidden proposal note",
@@ -6445,173 +4159,6 @@ When the yes comes, the return desk becomes part of the story: the books go back
     "Coordinate with staff",
     "Keep proposal intimate",
     "Prepare emotional letter",
-  ],
-
-  quickFacts: [
-    { label: "BEST FOR", value: "Readers & quiet romantics" },
-    { label: "PLANNING TIME", value: "2-3 Weeks" },
-    { label: "BUDGET RANGE", value: "₹1,500 - ₹40,000 ($20 - $480)" },
-    { label: "DIFFICULTY", value: "Permission-dependent" },
-    { label: "PRIVACY LEVEL", value: "High in quiet hours" },
-    { label: "PHOTO READY", value: "Warm library light" },
-  ],
-
-  prosCons: {
-    pros: [
-      "Built-in atmosphere: shelves, warm light and meaningful silence",
-      "The favourite-book setup personalises itself with almost no decor",
-      "Indoors and weatherproof with elegant fallback in any season",
-      "Scales from a public library to a private reading room",
-    ],
-    cons: [
-      "Silence is the house rule — the reaction must stay quiet",
-      "Permissions vary and private rooms often need written approval",
-      "Photographers may be restricted to certain hours or areas",
-      "Public hours can clash with the calmest time of day",
-    ],
-  },
-
-  comparisonRows: [
-    { feature: "Venue", budget: "Public library", mid: "Bookstore after hours", luxury: "Private reading room", bestValue: "budget" },
-    { feature: "Permission", budget: "Ask the librarian", mid: "Store event manager", luxury: "Written venue approval" },
-    { feature: "Photography", budget: "Phone, silent shutter", mid: "Pro briefed on rules", luxury: "Full quiet-hour coverage" },
-    { feature: "Budget", budget: "₹1,500 - ₹7,000", mid: "₹7,000 - ₹22,000", luxury: "₹22,000 - ₹70,000+" },
-    { feature: "Noise risk", budget: "Manage yourselves", mid: "Venue closed to public", luxury: "Fully private", bestValue: "luxury" },
-  ],
-
-  planningGuide: `
-Ask permission with the right person. Public libraries route requests through the branch manager, bookstores through an events contact, and university reading rooms through an administrator — two to three weeks ahead, with a clear description of the setup and any photographer.
-
-Choose your shelf or reading room around quiet hours. Weekday opens, late afternoons and near-closing windows carry the fewest readers, and private reading rooms remove the crowd question entirely.
-
-Build the favourite-book setup around one great book, not thirty. Your partner's most-loved novel with a question tucked inside the first page outperforms a wall of notes — and a short handwritten trail of three or four cards between shelves is plenty.
-
-Brief the photographer on the rules before the day. Silent shutter, no flash, fixed position or permission to move quietly, and a test visit so they know where the light falls and which aisles are off limits.
-
-Place the note trail so it never blocks another reader. Tuck cards inside books on your own shelf line, collect them as you go, and step into side aisles when someone passes — courtesy keeps staff supportive all the way through.
-
-Control the sound of the yes itself. Plan a whispered speech, agree a signal with any friends present, and remember that a library's silence amplifies everything — a quiet, close moment reads as more intimate here than anywhere else.
-`,
-
-  proposalChecklist: [
-    "Permission from the right venue contact",
-    "Quiet-hour window chosen and confirmed",
-    "Favourite book and question card prepared",
-    "Short note trail of three or four cards",
-    "Photographer briefed: silent shutter, no flash",
-    "Speech written for whisper delivery",
-    "Friends briefed on noise discipline",
-    "Books and notes planned for return or removal",
-  ],
-
-  timeline: [
-    "2-3 weeks out: permission and quiet-hour window",
-    "1 week out: write notes, prepare the book",
-    "Day before: photographer scouting visit",
-    "Arrival: enter at the calm window, take positions",
-    "The trail: notes revealed along the shelves",
-    "Reading room: open the book, whisper the question",
-    "After the yes: notes home, books returned on time",
-  ],
-
-  budgetBreakdown: [
-    { label: "Book and handwritten notes", range: "₹500 - ₹3,000 ($6 - $35)", details: "One meaningful edition plus good stationery. Calligraphy and custom bookbinding push this upward." },
-    { label: "Small florals for the reading room", range: "₹1,500 - ₹7,000 ($18 - $85)", details: "A compact bouquet that travels with you. Many venues allow held flowers but not arrangements left on tables." },
-    { label: "Photographer under venue rules", range: "₹5,000 - ₹20,000 ($60 - $240)", details: "Restricted hours and no-flash conditions can add scouting time to the quote." },
-    { label: "Bookstore or dinner venue", range: "₹3,000 - ₹30,000 ($35 - $360)", details: "After-hours bookstore events, private reading-room hire and the celebratory dinner vary enormously by city." },
-  ],
-
-  budgetHighlights: {
-    average: "₹6,000 - ₹22,000 (approx. $70 - $265)",
-    saving: "A public library costs nothing but the book — spend the budget on the photographer and the dinner after.",
-    luxury: "After-hours bookstore access with private reading room and wine service makes the quiet version feel couture.",
-  },
-
-  costGuide: `
-The structural advantage of this idea is that the venue itself is free or nearly free in its public form. A purchased book, good paper and a short note trail carry the setup, so most of the budget flows toward the two things that cannot be recreated: coverage of the whisper-quiet reaction and somewhere lovely to celebrate afterward.
-
-Permissions can change the math. Private reading rooms, after-hours bookstore events and university libraries quote per event, often with staffing included. As always, treat the figures here as approximate and request written quotes before committing.
-
-The hidden cost is restraint: photographers working under silence rules need more time for the same coverage, so a slightly longer booking is usually worth it.
-`,
-
-  photographyGuide: `
-Work with available window light and a silent shutter — the library's own reading lamps give warm pools of light that flatter faces, while flash would both break the rules and flatten the shelves behind you.
-
-Position the photographer at the end of an aisle or inside the reading room doorway so the shelves frame the couple in depth, and save the straight-on portrait between two stacks for the moment after the question when the silence finally breaks.
-`,
-  photographyIdeas: [
-    "Ring resting on the open favourite book",
-    "Note card revealed from between pages",
-    "Whispered question framed by two shelves",
-    "Quiet embrace in the reading room",
-    "Hands exchanging the book by the window",
-  ],
-
-  decorationGuide: `
-Decoration here is almost entirely typographic. Good paper, a beautiful book and one modest bouquet on the reading table carry the setup — venues rarely permit candles, loose petals or anything taped to their furniture, and heavy styling instantly reads as out of place.
-
-If you want warmth, add it through light and fabric you control: a soft shawl over the reading chair and a small lamp or two where the venue allows it. Everything you bring should leave with you, including every note from the trail.
-`,
-  commonMistakes: [
-    "Skipping permission and getting intercepted by staff mid-reaction",
-    "Timing the proposal into a school group or exam-week rush",
-    "Planning a loud cheer when the house rule is silence",
-    "Leaving note cards inside books that must be returned",
-    "Bringing flash equipment into a no-flash building",
-  ],
-
-  comparisonIdeas: [
-    "Library vs Bookstore proposal",
-    "Library vs Museum proposal",
-    "Library vs Photo gallery proposal",
-    "Library vs Candlelight dinner proposal",
-  ],
-
-  destinationLinks: [
-    { label: "Romantic proposal ideas", href: "/proposal-ideas" },
-    { label: "Low budget proposal ideas", href: "/proposal-ideas/low-budget-proposal-ideas" },
-    { label: "Proposal speeches", href: "/quotes/love-proposal-quotes" },
-    { label: "Bookstore proposal", href: "/proposal-ideas/bookstore-proposal" },
-    { label: "Date ideas", href: "/date-ideas" },
-  ],
-
-  luxuryUpgrades: [
-    "After-hours private library access",
-    "First-edition copy of their favourite book",
-    "Calligraphed note trail on cotton paper",
-    "Cellist playing softly in the reading room",
-    "Bookshop dinner reserved for after",
-  ],
-
-  proposalSpeech: {
-    short: "Every love story we have ever read ends with two people choosing each other, and now I get to write ours out loud. Will you marry me?",
-    romantic: "I found the right words in a hundred books and still needed this quiet room to say the simplest ones: you are my favourite story, my favourite chapter, my favourite ending. Marry me.",
-    luxury: "Tonight this room full of thousands of stories belongs to just two of us, and I want to add the only chapter it is missing. Between these shelves, with the whole world whispering around us, I want to ask you to write forever with me. Will you marry me?",
-    emotional: "In all these shelves there is no line truer than this: I cannot imagine a single page of the rest of my life without you in it. Please say you will turn every page with me. Marry me.",
-  },
-
-  faqs: [
-    {
-      question: "How can I propose without disturbing other readers?",
-      answer: "Ask permission first, then choose the calmest window — weekday opens, late afternoons or near closing — and keep voices at whisper level throughout. Brief any friends present, use a silent shutter for photos, and step into side aisles when someone passes. A library proposal works precisely because everyone respects the quiet; breaking it breaks the mood.",
-    },
-    {
-      question: "Which library allows proposals?",
-      answer: "Public libraries usually allow personal proposals if the branch manager approves the setup in advance, bookstores handle requests through event managers, and university or private reading rooms almost always need written approval and an escort. Ask two to three weeks ahead with a clear description of the setup and any photographer.",
-    },
-    {
-      question: "What book setup works best?",
-      answer: "Their single favourite novel with the question on a card inside the first page beats an entire wall of notes. A short trail of three or four handwritten cards leading to the reading room adds narrative without clutter. Bring your own book if the venue's copies must stay on the shelves.",
-    },
-    {
-      question: "Can a photographer work inside a library?",
-      answer: "Often yes, with conditions: silent shutter, no flash, sometimes fixed positions or certain hours. Have them visit beforehand to scout the light and aisles, and put any agreed restrictions in writing with the venue so nobody is negotiating on the day.",
-    },
-    {
-      question: "What is a good alternative if the library says no?",
-      answer: "A bookstore after hours, a cafe lined with bookshelves or a home library styled for the evening. The emotional core — a favourite book, handwritten notes, a whispered question — travels anywhere. Keep the permission, quiet-timing and photography rules the same and the plan transfers without friction.",
-    },
   ],
 },
 

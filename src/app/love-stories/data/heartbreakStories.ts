@@ -12,7 +12,9 @@ export const heartbreakStories = [
     excerpt:
       "Some conversations end forever without warning.",
 
-    readingTime: "12 min read",
+    readingTime: "12 min read",
+
+    views: "102K",
 
     featured: true,
 
@@ -27,7 +29,8 @@ export const heartbreakStories = [
 
     datePublished: "2025-07-01",
     dateModified: "2026-02-15",
-    tags: ["heartbreak", "lost love", "silence", "goodbye", "painful memories", "emotional healing", "crying story"],
+    tags: ["heartbreak", "lost love", "silence", "goodbye", "painful memories", "emotional healing", "crying story"],
+    editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
     themes: ["Heartbreak", "Lost Love", "Silence", "Painful Memories", "Emotional Healing"],
     emotionalIntensity: 5,
     mood: "Deeply Emotional & Heartbreaking",
@@ -295,7 +298,9 @@ image:
 excerpt:
 "Nothing prepares you for the day the person you once imagined forever with invites you to their wedding.",
 
-readingTime: "18 min read",
+readingTime: "18 min read",
+
+views: "148K",
 
 featured: true,
 
@@ -310,7 +315,8 @@ imageAlt:
 
 datePublished: "2025-09-10",
 dateModified: "2026-04-01",
-tags: ["wedding invitation", "lost love", "missed timing", "heartbreak", "moving on", "ex", "acceptance"],
+tags: ["wedding invitation", "lost love", "missed timing", "heartbreak", "moving on", "ex", "acceptance"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
 themes: ["Lost Love", "Missed Timing", "Acceptance", "Heartbreak", "Moving On"],
 emotionalIntensity: 5,
 mood: "Bittersweet & Emotional",
@@ -707,7 +713,9 @@ image:
 excerpt:
 "Years after we ended, one photograph remained hidden in my gallery, carrying an entire love story inside it.",
 
-readingTime: "19 min read",
+readingTime: "19 min read",
+
+views: "159K",
 
 featured: true,
 
@@ -722,7 +730,8 @@ imageAlt:
 
 datePublished: "2025-10-01",
 dateModified: "2026-05-10",
-tags: ["photograph", "memories", "lost love", "heartbreak", "moving on", "nostalgia", "past relationship"],
+tags: ["photograph", "memories", "lost love", "heartbreak", "moving on", "nostalgia", "past relationship"],
+editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
 themes: ["Lost Love", "Memories", "Nostalgia", "Heartbreak", "Moving On"],
 emotionalIntensity: 5,
 mood: "Nostalgic & Bittersweet",
@@ -1137,7 +1146,9 @@ image:
 excerpt:
 "We promised it was only a temporary goodbye. Neither of us knew it would be our last.",
 
-readingTime: "20 min read",
+readingTime: "20 min read",
+
+views: "171K",
 
 featured: true,
 
@@ -1567,7 +1578,9 @@ image:
 excerpt:
 "We spent years designing a future together. The house remained a dream, but the heartbreak became real.",
 
-readingTime: "21 min read",
+readingTime: "21 min read",
+
+views: "183K",
 
 featured: true,
 
@@ -1983,7 +1996,9 @@ image:
 excerpt:
 "Years have passed, but there is still one song I cannot listen to from beginning to end.",
 
-readingTime: "20 min read",
+readingTime: "20 min read",
+
+views: "176K",
 
 featured: true,
 

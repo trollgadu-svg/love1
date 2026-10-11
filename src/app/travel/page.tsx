@@ -120,7 +120,7 @@ const footerHubLinks = [
     { title: "Proposal Destinations", href: "/travel/proposal-destinations" },
     { title: "Travel Date Ideas", href: "/date-ideas/travel-date-ideas" },
     { title: "Paris Guide", href: "/travel/romantic-destinations/paris-for-couples" },
-    { title: "Maldives Guide", href: "/travel/honeymoon-destinations/maldives-honeymoon-guide" },
+    { title: "Maldives Guide", href: "/travel/romantic-destinations/maldives-honeymoon-guide" },
     { title: "Bali Guide", href: "/travel/romantic-destinations/bali-for-couples" },
     { title: "Santorini Guide", href: "/travel/romantic-destinations/santorini-romance-guide" },
     { title: "Udaipur Romance Guide", href: "/travel/romantic-destinations/udaipur-romance-guide" },
@@ -287,17 +287,10 @@ export default function TravelPage() {
             {/* Stats */}
             <div className="mt-10 md:mt-16 flex flex-wrap justify-center gap-x-8 gap-y-4 md:gap-x-16">
               {[
-                {
-                  value: String(
-                    romanticDestinations.filter(
-                      (destination) => destination.category === "romantic-destination"
-                    ).length +
-                      honeymoonDestinations.length +
-                      proposalDestinations.length
-                  ),
-                  label: "Destination Guides",
-                },
+                { value: `${romanticDestinations.length + honeymoonDestinations.length + proposalDestinations.length}+`, label: "Destinations" },
+                { value: "100+", label: "Travel Guides" },
                 { value: "3", label: "Categories" },
+                { value: "20+", label: "Countries" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
                   <p className="text-2xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">{stat.value}</p>
@@ -617,33 +610,32 @@ export default function TravelPage() {
                   <th className="py-3 md:py-4 pr-3 md:pr-6 font-bold text-white/80">Best For</th>
                   <th className="py-3 md:py-4 pr-3 md:pr-6 font-bold text-white/80">Budget (USD)</th>
                   <th className="py-3 md:py-4 pr-3 md:pr-6 font-bold text-white/80">Budget (INR)</th>
+                  <th className="py-3 md:py-4 font-bold text-white/80">Rating</th>
                 </tr>
               </thead>
               <tbody className="text-white/60">
                 {[
-                  { dest: "Paris", best: "Proposal / Romance", budgetUSD: "$3,000 - $5,000", budgetINR: "₹2.5L - ₹4.2L" },
-                  { dest: "Santorini", best: "Honeymoon / Sunsets", budgetUSD: "$3,500 - $6,000", budgetINR: "₹2.9L - ₹5L" },
-                  { dest: "Maldives", best: "Luxury Honeymoon", budgetUSD: "$5,000 - $10,000", budgetINR: "₹4.2L - ₹8.3L" },
-                  { dest: "Bali", best: "Honeymoon / Spiritual", budgetUSD: "$1,500 - $3,000", budgetINR: "₹1.2L - ₹2.5L" },
-                  { dest: "Venice", best: "Proposal / Culture", budgetUSD: "$2,500 - $4,500", budgetINR: "₹2.1L - ₹3.7L" },
-                  { dest: "Bora Bora", best: "Ultimate Luxury", budgetUSD: "$6,000 - $12,000", budgetINR: "₹5L - ₹10L" },
-                  { dest: "Goa", best: "Budget Romance", budgetUSD: "$500 - $1,500", budgetINR: "₹40K - ₹1.2L" },
-                  { dest: "Switzerland", best: "Alpine Romance", budgetUSD: "$4,500 - $8,000", budgetINR: "₹3.7L - ₹6.6L" },
-                  { dest: "Tuscany", best: "Wine / Countryside", budgetUSD: "$3,000 - $5,500", budgetINR: "₹2.5L - ₹4.6L" },
-                  { dest: "Amalfi Coast", best: "Italian Romance", budgetUSD: "$3,000 - $5,000", budgetINR: "₹2.5L - ₹4.2L" },
+                  { dest: "Paris", best: "Proposal / Romance", budgetUSD: "$3,000 - $5,000", budgetINR: "₹2.5L - ₹4.2L", rating: "★★★★★" },
+                  { dest: "Santorini", best: "Honeymoon / Sunsets", budgetUSD: "$3,500 - $6,000", budgetINR: "₹2.9L - ₹5L", rating: "★★★★★" },
+                  { dest: "Maldives", best: "Luxury Honeymoon", budgetUSD: "$5,000 - $10,000", budgetINR: "₹4.2L - ₹8.3L", rating: "★★★★★" },
+                  { dest: "Bali", best: "Honeymoon / Spiritual", budgetUSD: "$1,500 - $3,000", budgetINR: "₹1.2L - ₹2.5L", rating: "★★★★★" },
+                  { dest: "Venice", best: "Proposal / Culture", budgetUSD: "$2,500 - $4,500", budgetINR: "₹2.1L - ₹3.7L", rating: "★★★★☆" },
+                  { dest: "Bora Bora", best: "Ultimate Luxury", budgetUSD: "$6,000 - $12,000", budgetINR: "₹5L - ₹10L", rating: "★★★★★" },
+                  { dest: "Goa", best: "Budget Romance", budgetUSD: "$500 - $1,500", budgetINR: "₹40K - ₹1.2L", rating: "★★★★☆" },
+                  { dest: "Switzerland", best: "Alpine Romance", budgetUSD: "$4,500 - $8,000", budgetINR: "₹3.7L - ₹6.6L", rating: "★★★★★" },
+                  { dest: "Tuscany", best: "Wine / Countryside", budgetUSD: "$3,000 - $5,500", budgetINR: "₹2.5L - ₹4.6L", rating: "★★★★★" },
+                  { dest: "Amalfi Coast", best: "Italian Romance", budgetUSD: "$3,000 - $5,000", budgetINR: "₹2.5L - ₹4.2L", rating: "★★★★★" },
                 ].map((row, i) => (
                   <tr key={row.dest} className={`border-b border-white/5 ${i % 2 === 0 ? 'bg-white/[0.01]' : ''}`}>
                     <td className="py-2 md:py-3 pr-3 md:pr-6 font-semibold text-white/80">{row.dest}</td>
                     <td className="py-2 md:py-3 pr-3 md:pr-6">{row.best}</td>
                     <td className="py-2 md:py-3 pr-3 md:pr-6 text-amber-400 whitespace-nowrap">{row.budgetUSD}</td>
                     <td className="py-2 md:py-3 pr-3 md:pr-6 text-amber-400 whitespace-nowrap">{row.budgetINR}</td>
+                    <td className="py-2 md:py-3 text-amber-400">{row.rating}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
-            <p className="mt-4 text-xs md:text-sm text-white/50">
-              Budget figures are indicative planning ranges, not live quotes. Actual costs vary by travel dates, departure city, accommodation and activities; confirm current prices with providers.
-            </p>
           </div>
         </section>
 

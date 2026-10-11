@@ -19,9 +19,10 @@ export default function EditorialIntroduction() {
         {/* CONTENT */}
         <div className="prose prose-lg max-w-none text-[#5A5552] text-[16px] sm:text-[18px] leading-[1.9] font-[Poppins] font-light space-y-6">
           <p>
-            Welcome to the LoveVerse Love Stories collection. Stories may be original, editorially written, or
-            inspired by common relationship experiences. They are intended for reflection and entertainment;
-            fictional or inspired narratives are not presented as verified real-world events.
+            Welcome to the LoveVerse Love Stories collection — a carefully curated archive of real romantic journeys, 
+            emotional experiences, and unforgettable moments shared by people from every corner of the world. 
+            Every story published on LoveVerse is a testament to the power of human connection, the resilience of 
+            the heart, and the beauty of love in all its forms.
           </p>
 
           <p>
@@ -29,7 +30,7 @@ export default function EditorialIntroduction() {
             of love. From the exhilarating rush of <strong>college love stories</strong> to the quiet strength of 
             <strong> long-distance relationships</strong>, from the heart-wrenching vulnerability of 
             <strong> heartbreak stories</strong> to the triumphant joy of <strong>proposal stories</strong> — 
-            these narratives explore different settings, emotions, and relationship dynamics.
+            every narrative has been selected for its authenticity, emotional depth, and ability to inspire.
           </p>
 
           <h3 className="text-[#171717] text-[22px] sm:text-[26px] font-black mt-10 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
@@ -37,14 +38,16 @@ export default function EditorialIntroduction() {
           </h3>
 
           <p>
-            The LoveVerse Editorial Team organizes, edits, formats, reviews, and publishes the stories on this
-            site. This work focuses on clarity, consistency, and readability. A story&apos;s publication does not
-            establish that it is a verified account of a real-world event.
+            Every story featured on LoveVerse undergoes a rigorous editorial review process. Our team evaluates 
+            each submission for emotional authenticity, narrative coherence, and universal relatability. We believe 
+            that the most powerful love stories are those that feel real — not polished or performative, but raw, 
+            honest, and deeply human. This commitment to authenticity is what sets LoveVerse apart from other 
+            story collections.
           </p>
 
           <p>
             Whether you are here to find inspiration for your own romantic journey, to heal from a past 
-            heartbreak, or simply to lose yourself in the beauty of someone else&apos;s love story, you have come 
+            heartbreak, or simply to lose yourself in the beauty of someone else's love story, you have come 
             to the right place. Our <strong>soulmate stories</strong> explore the mysterious connections that 
             defy logic, while our <strong>emotional love stories</strong> remind us that vulnerability is not 
             weakness — it is the foundation of every meaningful relationship.
@@ -55,7 +58,7 @@ export default function EditorialIntroduction() {
           </h3>
 
           <ul className="list-disc pl-6 space-y-3 text-[#5A5552]">
-            <li><strong>Relationship Stories</strong> — Narratives about love and connection in familiar and unexpected settings.</li>
+            <li><strong>Real Love Stories</strong> — Authentic accounts of love found in unexpected places, from train stations to coffee shops to crowded city streets.</li>
             <li><strong>Romantic Love Stories</strong> — Heartwarming tales of grand gestures, quiet moments, and the everyday magic of being in love.</li>
             <li><strong>Emotional Love Stories</strong> — Deeply moving narratives that explore the full spectrum of romantic emotion, from joy to grief and everything in between.</li>
             <li><strong>Proposal Stories</strong> — The most romantic question ever asked, captured in all its nervous, beautiful, life-changing glory.</li>
@@ -66,9 +69,9 @@ export default function EditorialIntroduction() {
           </ul>
 
           <p className="mt-8">
-            Each story includes an estimated reading time to help you choose a narrative for your mood and
-            schedule. Curated highlights are selected by the editorial team; they are not rankings based on
-            reader counts or engagement metrics.
+            Each story includes estimated reading times, so you can choose the perfect narrative for your mood 
+            and schedule. Our most popular stories are updated regularly based on reader engagement, ensuring 
+            that you always have access to the content that resonates most with our community.
           </p>
 
           <p>

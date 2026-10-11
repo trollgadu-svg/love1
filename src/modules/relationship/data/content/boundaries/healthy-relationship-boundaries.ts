@@ -535,7 +535,7 @@ Setting boundaries is uncomfortable. It triggers guilt, fear, and sometimes conf
     // ===== RELATED LINKS
     relatedLinks: [
       { id: "rl-1", title: "How to Build Emotional Intimacy", href: "/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy", description: "Deepen your emotional connection while maintaining healthy boundaries" },
-      { id: "rl-2", title: "How to Communicate Better in a Relationship", href: "/relationship-advice/communication/how-to-communicate-better-in-a-relationship", description: "Master the communication skills that make boundary-setting easier" },
+      { id: "rl-2", title: "Relationship Communication Tips", href: "/relationship-advice/communication/relationship-communication-tips", description: "Master the communication skills that make boundary-setting easier" },
       { id: "rl-3", title: "Relationship Red Flags", href: "/relationship-advice/red-flags/relationship-red-flags", description: "Identify warning signs that boundaries are being violated" },
       { id: "rl-4", title: "Green Flags of a Healthy Relationship", href: "/relationship-advice/green-flags/green-flags-healthy-relationship", description: "Recognize the positive signs of boundary-respecting relationships" },
       { id: "rl-5", title: "How to Build Trust in a Relationship", href: "/relationship-advice/trust/how-to-build-trust-in-a-relationship", description: "Trust and boundaries work together" },

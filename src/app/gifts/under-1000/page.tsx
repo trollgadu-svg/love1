@@ -478,7 +478,7 @@ export default function Under1000Page() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Gifts Under ₹1,000 for Different People</h2>
-          <p className="text-gray-500 mb-12 max-w-6xl leading-relaxed">Great budget gifts often work best when they fit the relationship, the routine, and the recipient&apos;s habits.</p>
+          <p className="text-gray-500 mb-12 max-w-6xl leading-relaxed">Great budget gifts often work best when they fit the relationship, the routine, and the recipient’s habits.</p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {occasionGifts.map((occasion) => (
               <Link key={occasion.title} href={occasion.href} className="group rounded-2xl border border-emerald-200 bg-white p-6 hover:border-emerald-400 hover:shadow-md transition-all">
@@ -495,7 +495,7 @@ export default function Under1000Page() {
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-emerald-50/40 border-t border-emerald-100">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Where to Buy</h2>
-          <p className="text-gray-500 mb-12 max-w-6xl leading-relaxed">Whether you&apos;re shopping in India or the USA, here are the best places to find these thoughtful gifts.</p>
+          <p className="text-gray-500 mb-12 max-w-6xl leading-relaxed">Whether you're shopping in India or the USA, here are the best places to find these thoughtful gifts.</p>
           <div className="grid sm:grid-cols-2 gap-8">
             <div className="bg-white rounded-2xl p-6 border border-emerald-200 shadow-sm">
               <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2"><span className="text-2xl" aria-hidden="true">🇮🇳</span> Buying in India</h3>
@@ -569,7 +569,7 @@ export default function Under1000Page() {
         </div>
         <div className="mx-auto max-w-6xl text-center relative z-10">
           <p className="text-xs uppercase tracking-[0.4em] text-emerald-300 mb-6 font-medium">LoveVerse Editorial</p>
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight mb-8">Thoughtful gifting isn&apos;t about the price. It&apos;s about how well you choose.</h2>
+          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight mb-8">Thoughtful gifting isn't about the price. It's about how well you choose.</h2>
           <p className="text-lg sm:text-xl lg:text-2xl leading-relaxed max-w-6xl mx-auto text-emerald-100 font-light">At ₹1,000 ($12), you can afford to be intentional.</p>
           <div className="grid sm:grid-cols-3 gap-4 max-w-4xl mx-auto mt-12 mb-12">
             <div className="rounded-2xl border border-emerald-200/20 bg-white/5 backdrop-blur-sm p-5">

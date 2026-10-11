@@ -190,7 +190,7 @@ sm:mb-12
 ">
                   <span>{story.readingTime}</span>
 
-                  <span>{story.category}</span>
+                  <span>{story.views} Views</span>
 
                 </div>
 

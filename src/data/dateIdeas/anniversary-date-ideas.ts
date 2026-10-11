@@ -427,8 +427,7 @@ That kind of connection is what keeps love strong year after year.
   excerpt:
     "Set sail on a romantic sunset cruise with champagne, soft music and intimate conversation to celebrate your anniversary with a magical evening on the water.",
   romanceScore: 10,
-  budget:
-    "Costs vary by departure location, boat type, and included services; check current local quotes.",
+  budget: "₹2000 - ₹2,0000($70 - $300)",
   duration: "Evening",
   bestTime: "Spring - Autumn",
   seoTitle:

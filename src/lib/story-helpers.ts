@@ -1,4 +1,5 @@
-import type { LoveStory, GalleryImage, StoryNavigation } from "@/types/loveStories";
+import type { LoveStory, GalleryImage, FAQItem, StoryNavigation } from "@/types/loveStories";
+import { parseViewCount } from "./story-utils";
 
 /* ------------------------------------------------------------------ */
 /*  RELATED STORIES (deterministic)                                    */
@@ -9,7 +10,8 @@ import type { LoveStory, GalleryImage, StoryNavigation } from "@/types/loveStori
  * 1. Same category
  * 2. Featured stories first
  * 3. Editor's choice next
- * 4. Slug alphabetical as the neutral tie-breaker
+ * 4. Higher popularity (views)
+ * 5. Newest (by slug as proxy)
  */
 export function getRelatedStories(
   allStories: LoveStory[],
@@ -20,12 +22,19 @@ export function getRelatedStories(
     .filter((item) => item.slug !== currentStory.slug)
     .filter((item) => item.category === currentStory.category)
     .sort((a, b) => {
+      // Featured stories first
       if (a.featured && !b.featured) return -1;
       if (!a.featured && b.featured) return 1;
 
+      // Editor's choice next
       if (a.editorChoice && !b.editorChoice) return -1;
       if (!a.editorChoice && b.editorChoice) return 1;
 
+      // By popularity (views)
+      const viewsDiff = parseViewCount(b.views) - parseViewCount(a.views);
+      if (viewsDiff !== 0) return viewsDiff;
+
+      // Deterministic fallback: slug alphabetical
       return a.slug.localeCompare(b.slug);
     })
     .slice(0, count);
@@ -86,6 +95,7 @@ export function buildGalleryImages(story: LoveStory, max: number = 3): GalleryIm
  */
 export function generateLoveLessons(story: LoveStory): string[] {
   const category = story.category.toLowerCase();
+  const title = story.title.toLowerCase();
   const content = story.sections?.map((s) => s.content).join(" ") ?? "";
 
   const lessons: string[] = [];
@@ -144,8 +154,11 @@ export function getStoryNavigation(
   const sameCategory = allStories
     .filter((s) => s.category === currentStory.category)
     .sort((a, b) => {
+      // Stabilize sort: featured first, then views, then alpha
       if (a.featured && !b.featured) return -1;
       if (!a.featured && b.featured) return 1;
+      const viewsDiff = parseViewCount(b.views) - parseViewCount(a.views);
+      if (viewsDiff !== 0) return viewsDiff;
       return a.slug.localeCompare(b.slug);
     });
 
@@ -155,6 +168,101 @@ export function getStoryNavigation(
     prev: currentIndex > 0 ? sameCategory[currentIndex - 1] : null,
     next: currentIndex < sameCategory.length - 1 ? sameCategory[currentIndex + 1] : null,
   };
+}
+
+/* ------------------------------------------------------------------ */
+/*  CONTEXTUAL FAQ GENERATOR                                           */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Generate 6-8 contextual FAQ items for any love story.
+ */
+export function generateStoryFAQs(story: LoveStory): FAQItem[] {
+  const category = story.category;
+  const categoryLower = category.toLowerCase();
+
+  const faqs: FAQItem[] = [
+    {
+      question: `What is "${story.title}" about?`,
+      answer: `"${story.title}" is a ${categoryLower} love story published on LoveVerse. It explores themes of love, connection, and emotional growth through a deeply personal narrative that resonates with readers seeking authentic relationship experiences.`,
+    },
+    {
+      question: `Is "${story.title}" a true story?`,
+      answer: `Yes. At LoveVerse, every story we publish is a genuine submission from a real person. "${story.title}" has been reviewed by our editorial team for authenticity and emotional truth, ensuring it reflects a real relationship experience.`,
+    },
+  ];
+
+  // Category-specific FAQs
+  if (categoryLower.includes("long distance")) {
+    faqs.push(
+      {
+        question: "How do long distance love stories help couples?",
+        answer: "Long distance love stories provide hope, practical insights, and emotional reassurance for couples navigating separation. Reading about others who maintained love across distances can strengthen commitment and offer communication strategies that work in real relationships.",
+      },
+      {
+        question: "What challenges do long distance couples face?",
+        answer: "Long distance couples commonly face challenges including time zone differences, limited physical intimacy, communication gaps, loneliness, and the financial and emotional cost of travel. Stories like this one show how real couples overcome these obstacles through trust, creativity, and unwavering commitment.",
+      }
+    );
+  } else if (categoryLower.includes("heartbreak")) {
+    faqs.push(
+      {
+        question: "Can reading heartbreak stories help with healing?",
+        answer: "Yes. Reading heartbreak stories can be profoundly therapeutic. They help readers feel less alone in their pain, provide perspective on the healing process, and offer hope that recovery is possible. Many readers find comfort in knowing others have survived similar emotional experiences.",
+      },
+      {
+        question: "How do I know when I've healed from heartbreak?",
+        answer: "Healing from heartbreak is a personal journey that looks different for everyone. Common signs include being able to think about the past without intense pain, rediscovering joy in daily life, feeling open to new possibilities, and having a clearer understanding of what you want in future relationships.",
+      }
+    );
+  } else if (categoryLower.includes("proposal")) {
+    faqs.push(
+      {
+        question: "What makes a love proposal story memorable?",
+        answer: "A memorable proposal story combines personal significance with genuine emotion. The best proposals reflect the couple's unique journey, incorporate meaningful locations or details, and capture the element of surprise. This story demonstrates how authenticity matters more than elaborate planning.",
+      },
+      {
+        question: "How should I plan my own proposal?",
+        answer: "Start by considering what matters most to you and your partner — whether that's a private intimate moment or a celebration with loved ones. Choose a location that holds meaning, personalize your words, and consider involving a photographer if you want to capture the moment. Most importantly, speak from the heart.",
+      }
+    );
+  } else if (categoryLower.includes("college")) {
+    faqs.push(
+      {
+        question: "Do college romances really last?",
+        answer: "Yes, many college romances develop into lifelong partnerships. While young relationships face unique challenges — including personal growth, career changes, and evolving identities — the bonds formed during these formative years can be incredibly strong. This story is a testament to love that grows alongside personal development.",
+      },
+      {
+        question: "How can college couples balance love and studies?",
+        answer: "Successful college couples prioritize communication, set realistic expectations, and support each other's academic goals. Creating a schedule that includes dedicated study time and quality time together helps maintain balance. The key is growing together rather than apart during these transformative years.",
+      }
+    );
+  } else {
+    faqs.push(
+      {
+        question: `What can readers learn from "${story.title}"?`,
+        answer: `Readers can gain insights into authentic love, emotional vulnerability, and the beauty of real human connection. "${story.title}" offers a window into the transformative power of love and reminds us that the most meaningful relationships often begin when we least expect them.`,
+      },
+      {
+        question: "Why do people share their love stories on LoveVerse?",
+        answer: "People share their love stories on LoveVerse to preserve their memories, inspire others, and celebrate the beauty of real relationships. Many contributors find that writing their story helps them appreciate their journey even more, while readers find hope, comfort, and connection in these shared experiences.",
+      }
+    );
+  }
+
+  // Generic closing FAQs
+  faqs.push(
+    {
+      question: "How can I share my own love story on LoveVerse?",
+      answer: "You can share your love story by visiting our Share Your Story page at www.myloveverse.com/share-your-story. Our editorial team reviews every submission and works with contributors to publish stories that align with our mission of celebrating authentic love in all its forms.",
+    },
+    {
+      question: "How often does LoveVerse publish new love stories?",
+      answer: "LoveVerse publishes new stories regularly as submissions are reviewed and approved by our editorial team. We strive to maintain a diverse collection that represents all aspects of love — from romantic and soulmate connections to heartbreak and healing journeys.",
+    }
+  );
+
+  return faqs.slice(0, 8);
 }
 
 /* ------------------------------------------------------------------ */

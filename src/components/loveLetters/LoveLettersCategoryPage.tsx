@@ -38,29 +38,6 @@ const QUOTES = [
   { text: "Every great love story begins with a single word.", author: "LoveVerse" },
 ];
 
-const FIRST_LOVE_SITUATIONS = [
-  { title: "For a crush", desc: "Say you enjoy their company and would like to get to know them better. Keep it warm and leave them room to respond honestly." },
-  { title: "For a girlfriend", desc: "Explain why you wanted to write your first letter to her, then include a small memory or quality you appreciate." },
-  { title: "For a boyfriend", desc: "Be direct and personal. Mention a moment that made you feel close and what you are looking forward to sharing." },
-  { title: "Long-distance first love", desc: "Share a detail from your day, say what you miss, and suggest a time you can talk or see each other next." },
-  { title: "Confessing feelings", desc: "Name your feelings simply, avoid asking for an immediate answer, and make it clear you will respect their response." },
-];
-
-const SHORT_FIRST_LOVE_MESSAGES = [
-  "I have been wanting to tell you that I really like you. I would love to spend more time together.",
-  "You make ordinary days brighter. I am glad we met, and I hope we can keep getting to know each other.",
-  "This is my first letter to you, but I hope it is not the last. You have become someone I think about often.",
-  "I feel a little nervous writing this, but I want to be honest: you are special to me.",
-  "I like who I am when I am with you. If you feel the same, I would love to see where this could go.",
-];
-
-const FIRST_LOVE_PERSONALIZATION_TIPS = [
-  { title: "Use one real detail", desc: "Replace a general compliment with a small moment, quality, or conversation that only you would think to mention." },
-  { title: "Match your relationship", desc: "Use a friendly, low-pressure tone for a crush; choose warmer language if you are already together." },
-  { title: "Keep your own voice", desc: "Read the letter aloud. If a phrase sounds unlike something you would say, rewrite it in your natural words." },
-  { title: "Make the invitation gentle", desc: "If you are confessing feelings, say what you hope for without demanding an answer or promising more than you know." },
-];
-
 export default function LoveLettersCategoryPage({ slug }: Props) {
   const [selectedLetter, setSelectedLetter] = useState<LoveLetter | null>(null);
   const category = getCategoryData(slug);
@@ -86,7 +63,6 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
   const canonicalUrl = `https://www.myloveverse.com/love-letters/${slug}`;
   const catTitle = category.title;
   const categoryName = catTitle.replace("Love Letters ", "").replace("Love Letters", "").trim();
-  const isFirstLoveLetter = slug === "first-love-letter";
 
   // For recipient categories the title resolves to "For Wife" / "For Girlfriend"
   // etc., which reads correctly in the H1 ("Love Letters For Wife") but produces
@@ -116,9 +92,9 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
   }
 
   const tocSections = [
-    { id: "featured-letter", label: isFirstLoveLetter ? "First Example" : "Featured Letter" },
-    { id: "collection", label: isFirstLoveLetter ? "Examples" : "Letter Collection" },
-    { id: "writing-tips", label: isFirstLoveLetter ? "How to Write" : "Writing Guide" },
+    { id: "featured-letter", label: "Featured Letter" },
+    { id: "collection", label: "Letter Collection" },
+    { id: "writing-tips", label: "Writing Guide" },
     { id: "faq", label: "FAQs" },
   ];
 
@@ -175,23 +151,15 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               </div>
 
               <h1 className="text-5xl sm:text-7xl lg:text-[90px] font-bold text-[#1A1A2E] font-playfair leading-[0.92] tracking-[-0.04em] mb-6">
-                {isFirstLoveLetter ? (
-                  <span className="text-[#C9A96E]">First Love Letters</span>
-                ) : (
-                  <>
-                    Love Letters
-                    <br />{" "}
-                    <span className="text-[#C9A96E]">
-                      {categoryName || "Collection"}
-                    </span>
-                  </>
-                )}
+                Love Letters
+                <br />{" "}
+                <span className="text-[#C9A96E]">
+                  {categoryName || "Collection"}
+                </span>
               </h1>
 
               <div className="text-gray-500 font-poppins text-sm sm:text-base leading-relaxed max-w-6xl mx-auto mb-10 space-y-4">
-                {isFirstLoveLetter ? (
-                  <p>Find first love letter examples for a crush, girlfriend, boyfriend, or someone special, along with simple advice for expressing new feelings with care.</p>
-                ) : category.intro
+                {category.intro
                   ? category.intro.split("\n\n").map((paragraph, paragraphIndex) => (
                       <p key={paragraphIndex}>{paragraph}</p>
                     ))
@@ -204,14 +172,14 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                   className="px-8 py-4 bg-[#1A1A2E] text-white rounded-full font-medium text-sm hover:bg-[#2A2A4E] transition-all duration-300 inline-flex items-center gap-2"
                 >
                   <Wand2 className="w-4 h-4" />
-                  {isFirstLoveLetter ? "Draft Your First Love Letter" : "Generate AI Letter"}
+                  Generate AI Letter
                 </Link>
                 <a
                   href="#collection"
                   className="px-8 py-4 border border-[#E5E7EB] text-[#1A1A2E] rounded-full font-medium text-sm hover:border-[#C9A96E] transition-all duration-300 inline-flex items-center gap-2"
                 >
                   <BookOpen className="w-4 h-4" />
-                  {isFirstLoveLetter ? "See the 15 Examples" : "Browse Collection"}
+                  Browse Collection
                   <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
@@ -219,7 +187,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               {/* Trust Signals */}
               <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-6 text-xs text-gray-400">
                 <span className="flex items-center gap-1.5">
-                  <span className="text-emerald-500">✓</span> {category.letters.length} {isFirstLoveLetter ? "First Love Letters" : "Love Letters"}
+                  <span className="text-emerald-500">✓</span> {category.letters.length}+ Love Letters
                 </span>
                 <span className="flex items-center gap-1.5">
                   <span className="text-emerald-500">✓</span> Free to Read
@@ -238,7 +206,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
         {/* ============================================================ */}
         {/* STATS ROW - Premium Trust Signals */}
         {/* ============================================================ */}
-        {!isFirstLoveLetter && <section className="px-5 lg:px-10 pb-16">
+        <section className="px-5 lg:px-10 pb-16">
           <div className="max-w-6xl mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-[#EFE7DB] rounded-[24px] overflow-hidden">
               {[
@@ -259,7 +227,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               ))}
             </div>
           </div>
-        </section>}
+        </section>
 
         {/* ============================================================ */}
         {/* TOC - Sticky Editorial Rail */}
@@ -295,37 +263,24 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Introduction</span>
               <div className="h-px flex-1 bg-[#EFE7DB]" />
             </div>
-            {isFirstLoveLetter ? (
-              <div className="max-w-4xl">
+            <div className="grid lg:grid-cols-2 gap-10">
+              <div>
                 <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-6 leading-tight">
-                  What Is a First Love Letter, and When Should You Send One?
+                  What Makes A Love Letter Unforgettable?
                 </h2>
-                <div className="space-y-4 text-gray-500 leading-relaxed font-poppins text-sm sm:text-base">
-                  {category.intro.split("\n\n").map((paragraph, paragraphIndex) => (
-                    <p key={paragraphIndex}>{paragraph}</p>
-                  ))}
-                </div>
+                <p className="text-gray-500 leading-relaxed font-poppins text-sm sm:text-base">
+                  {catTitle} are heartfelt, carefully crafted messages designed to express deep affection, appreciation, and emotional connection. Unlike a quick text or a casual message, a love letter is a timeless gesture that captures your feelings in a way that can be revisited and treasured forever.
+                </p>
               </div>
-            ) : (
-              <div className="grid lg:grid-cols-2 gap-10">
-                <div>
-                  <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-6 leading-tight">
-                    What Makes A Love Letter Unforgettable?
-                  </h2>
-                  <p className="text-gray-500 leading-relaxed font-poppins text-sm sm:text-base">
-                    {catTitle} are heartfelt, carefully crafted messages designed to express deep affection, appreciation, and emotional connection. Unlike a quick text or a casual message, a love letter is a timeless gesture that captures your feelings in a way that can be revisited and treasured forever.
-                  </p>
-                </div>
-                <div>
-                  <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-6 leading-tight">
-                    When Should You Send One?
-                  </h2>
-                  <p className="text-gray-500 leading-relaxed font-poppins text-sm sm:text-base">
-                    In today&apos;s fast-paced digital world, taking the time to write a thoughtful love letter stands out as one of the most romantic and meaningful things you can do. Whether you&apos;re celebrating a special occasion, apologizing after a disagreement, or simply wanting to remind {recipient} how much they mean to you, these letters provide the perfect words when you need them most.
-                  </p>
-                </div>
+              <div>
+                <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-6 leading-tight">
+                  When Should You Send One?
+                </h2>
+                <p className="text-gray-500 leading-relaxed font-poppins text-sm sm:text-base">
+                  In today&apos;s fast-paced digital world, taking the time to write a thoughtful love letter stands out as one of the most romantic and meaningful things you can do. Whether you&apos;re celebrating a special occasion, apologizing after a disagreement, or simply wanting to remind {recipient} how much they mean to you, these letters provide the perfect words when you need them most.
+                </p>
               </div>
-            )}
+            </div>
           </div>
         </section>
 
@@ -333,7 +288,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
         {/* FEATURED LETTER - Hero Card */}
         {/* ============================================================ */}
         {/* PERFECT FOR — Topical Relevance Section */}
-        {!isFirstLoveLetter && <section className="px-5 lg:px-10 pb-16">
+        <section className="px-5 lg:px-10 pb-16">
           <div className="max-w-6xl mx-auto">
             <div className="flex items-center gap-3 mb-6">
               <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Perfect For</span>
@@ -360,17 +315,17 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               ))}
             </div>
           </div>
-        </section>}
+        </section>
 
         {featuredLetter && (
           <section id="featured-letter" className="px-5 lg:px-10 pb-16">
             <div className="max-w-6xl mx-auto">
               <div className="flex items-center gap-3 mb-6">
-                <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">{isFirstLoveLetter ? "Letter 1" : "Editor's Choice"}</span>
+                <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Editor&apos;s Choice</span>
                 <div className="h-px flex-1 bg-[#EFE7DB]" />
               </div>
               <p className="text-gray-400 text-xs mb-8 tracking-wide">
-                {isFirstLoveLetter ? "A gentle, sweet example for putting new feelings into words." : "Most Loved Letter — our readers’ favorite in this collection."}
+                Most Loved Letter &mdash; our readers&apos; favorite in this collection.
               </p>
             </div>
 
@@ -407,22 +362,15 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               <div className="h-px flex-1 bg-[#EFE7DB]" />
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-2">
-              {isFirstLoveLetter
-                ? `${category.letters.length} First Love Letter Examples`
-                : otherLetters.length > 0 ? `Browse All ${category.title}` : category.title}
+              {otherLetters.length > 0 ? `Browse All ${category.title}` : category.title}
             </h2>
             <p className="text-gray-400 text-sm mb-12">
-              {isFirstLoveLetter
-                ? "Choose an example that fits your feelings, then adapt the details so it sounds like you."
-                : "Browse all letters in this curated collection."}
+              Browse all letters in this curated collection.
             </p>
 
             {/* Reading Filters — decorative chips (no URL params to avoid duplicate content) */}
             <div className="flex flex-wrap gap-2 mb-10 pb-6 border-b border-[#EFE7DB]">
-              {(isFirstLoveLetter
-                ? ["Sweet", "Deep", "For a Crush", "For a Girlfriend", "For a Boyfriend", "Shy", "Confession", "Short"]
-                : ["Romantic", "Cute", "Long", "Short", "Emotional", "Apology", "Anniversary", "Funny"]
-              ).map((filter) => (
+              {["Romantic", "Cute", "Long", "Short", "Emotional", "Apology", "Anniversary", "Funny"].map((filter) => (
                 <span
                   key={filter}
                   className="px-4 py-2 bg-white border border-[#EFE7DB] rounded-full text-xs text-gray-500 cursor-default"
@@ -481,7 +429,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                       )}
 
                       {/* LoveVerse Generator CTA — shown earlier for faster discovery */}
-                      {groupIndex === 0 && !isFirstLoveLetter && (
+                      {groupIndex === 0 && (
                         <div className="my-16 text-center">
                           <div className="max-w-lg mx-auto px-6 py-10 bg-gradient-to-br from-[#D4AF37]/5 to-[#F7E7A1]/10 border border-[#D4AF37]/20 rounded-[32px]">
                             <Wand2 className="w-6 h-6 text-[#C9A96E] mx-auto mb-4" />
@@ -538,34 +486,24 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
                 <div className="h-px flex-1 bg-[#EFE7DB]" />
               </div>
               <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-2">
-                {isFirstLoveLetter ? "How to Write Your First Love Letter" : `How to Write the Perfect ${guideTopic || "Love"} Letter`}
+                How to Write the Perfect {guideTopic || "Love"} Letter
               </h2>
               <p className="text-gray-400 text-sm mb-10">
-                {isFirstLoveLetter
-                  ? "Four simple steps can help you express your feelings honestly and without pressure."
-                  : "Simple principles to make your letter unforgettable."}
+                Simple principles to make your letter unforgettable.
               </p>
             </div>
           </div>
 
           <div className="max-w-6xl mx-auto">
             <div className="grid lg:grid-cols-2 gap-8">
-              {(isFirstLoveLetter
-                ? [
-                    { num: "01", title: "Start with a simple greeting", desc: "Use their name or a greeting that feels natural for your relationship. You do not need a dramatic opening." },
-                    { num: "02", title: "Say what you feel", desc: "Be clear and sincere. If you have a crush, say you like them; if you are together, explain what this first letter means to you." },
-                    { num: "03", title: "Add one personal detail", desc: "Mention a shared moment, a quality you admire, or a small reason you look forward to seeing them." },
-                    { num: "04", title: "Close without pressure", desc: "End warmly and, if it feels right, suggest talking or spending time together. Give them space to respond in their own time." },
-                  ]
-                : [
-                    { num: "01", title: "Be Specific", desc: `Avoid generic phrases. Instead of "I love you," describe the exact moment you knew. Instead of "you're amazing," mention a specific memory. Specificity creates emotional resonance that generic compliments never can.` },
-                    { num: "02", title: "Write Naturally", desc: "Don't try to sound like a poet. Write the way you speak. Your natural voice is far more romantic and authentic than flowery, formal language." },
-                    { num: "03", title: "Mention Memories", desc: `Reference specific moments you've shared with ${recipient} — your first date, a memorable trip, the first time you said "I love you." Shared memories are the foundation of intimate connection.` },
-                    { num: "04", title: "Look Ahead", desc: "Share your hopes for your future together. Whether it's next weekend or years from now, looking forward shows commitment and excitement about your shared journey." },
-                    { num: "05", title: "Keep It Personal", desc: `Include inside jokes, nicknames, and details that only ${recipient} would understand. The more personal the letter, the more powerful its impact will be.` },
-                    { num: "06", title: "Handwrite If Possible", desc: "Your handwriting adds a layer of intimacy and effort that typing cannot replicate. If you can, write the letter by hand on quality paper." },
-                  ]
-              ).map((tip) => (
+              {[
+                { num: "01", title: "Be Specific", desc: `Avoid generic phrases. Instead of "I love you," describe the exact moment you knew. Instead of "you're amazing," mention a specific memory. Specificity creates emotional resonance that generic compliments never can.` },
+                { num: "02", title: "Write Naturally", desc: "Don't try to sound like a poet. Write the way you speak. Your natural voice is far more romantic and authentic than flowery, formal language." },
+                { num: "03", title: "Mention Memories", desc: `Reference specific moments you've shared with ${recipient} — your first date, a memorable trip, the first time you said "I love you." Shared memories are the foundation of intimate connection.` },
+                { num: "04", title: "Look Ahead", desc: "Share your hopes for your future together. Whether it's next weekend or years from now, looking forward shows commitment and excitement about your shared journey." },
+                { num: "05", title: "Keep It Personal", desc: `Include inside jokes, nicknames, and details that only ${recipient} would understand. The more personal the letter, the more powerful its impact will be.` },
+                { num: "06", title: "Handwrite If Possible", desc: "Your handwriting adds a layer of intimacy and effort that typing cannot replicate. If you can, write the letter by hand on quality paper." },
+              ].map((tip) => (
                 <div key={tip.num} className="flex gap-5 p-6 bg-white border border-[#EFE7DB] rounded-[24px] hover:shadow-sm transition-all">
                   <span className="flex items-center justify-center w-10 h-10 rounded-full bg-[#F5F0EB] text-[#1A1A2E] font-bold text-sm font-mono flex-shrink-0">
                     {tip.num}
@@ -580,73 +518,10 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
           </div>
         </section>
 
-        {isFirstLoveLetter && (
-          <>
-            <section className="px-5 lg:px-10 pb-16">
-              <div className="max-w-6xl mx-auto">
-                <div className="flex items-center gap-3 mb-6">
-                  <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">By Situation</span>
-                  <div className="h-px flex-1 bg-[#EFE7DB]" />
-                </div>
-                <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-8">
-                  First Love Letter Ideas by Situation
-                </h2>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-                  {FIRST_LOVE_SITUATIONS.map((situation) => (
-                    <article key={situation.title} className="p-6 bg-white border border-[#EFE7DB] rounded-[24px]">
-                      <h3 className="font-semibold text-[#1A1A2E] font-playfair mb-2">{situation.title}</h3>
-                      <p className="text-sm text-gray-500 leading-relaxed">{situation.desc}</p>
-                    </article>
-                  ))}
-                </div>
-              </div>
-            </section>
-
-            <section className="px-5 lg:px-10 pb-16">
-              <div className="max-w-6xl mx-auto">
-                <div className="flex items-center gap-3 mb-6">
-                  <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Keep It Brief</span>
-                  <div className="h-px flex-1 bg-[#EFE7DB]" />
-                </div>
-                <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-8">
-                  Short First Love Messages
-                </h2>
-                <div className="grid md:grid-cols-2 gap-4">
-                  {SHORT_FIRST_LOVE_MESSAGES.map((message, index) => (
-                    <p key={index} className="p-5 bg-white border border-[#EFE7DB] rounded-2xl text-sm text-gray-600 leading-relaxed">
-                      “{message}”
-                    </p>
-                  ))}
-                </div>
-              </div>
-            </section>
-
-            <section className="px-5 lg:px-10 pb-16">
-              <div className="max-w-6xl mx-auto">
-                <div className="flex items-center gap-3 mb-6">
-                  <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Make It Yours</span>
-                  <div className="h-px flex-1 bg-[#EFE7DB]" />
-                </div>
-                <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-8">
-                  Personalization Tips
-                </h2>
-                <div className="grid md:grid-cols-2 gap-5">
-                  {FIRST_LOVE_PERSONALIZATION_TIPS.map((tip) => (
-                    <article key={tip.title} className="p-6 bg-white border border-[#EFE7DB] rounded-[24px]">
-                      <h3 className="font-semibold text-[#1A1A2E] font-playfair mb-2">{tip.title}</h3>
-                      <p className="text-sm text-gray-500 leading-relaxed">{tip.desc}</p>
-                    </article>
-                  ))}
-                </div>
-              </div>
-            </section>
-          </>
-        )}
-
         {/* ============================================================ */}
         {/* MISTAKES TO AVOID */}
         {/* ============================================================ */}
-        {!isFirstLoveLetter && <section className="px-5 lg:px-10 pb-16">
+        <section className="px-5 lg:px-10 pb-16">
           <div className="max-w-6xl mx-auto">
             <div className="max-w-6xl">
               <div className="flex items-center gap-3 mb-6">
@@ -675,12 +550,12 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               ))}
             </div>
           </div>
-        </section>}
+        </section>
 
         {/* ============================================================ */}
         {/* BROWSE OTHER COLLECTIONS */}
         {/* ============================================================ */}
-        {!isFirstLoveLetter && <section className="px-5 lg:px-10 pb-16">
+        <section className="px-5 lg:px-10 pb-16">
           <div className="max-w-6xl mx-auto">
             <div className="flex items-center gap-3 mb-6">
               <span className="text-xs font-medium text-[#C9A96E] uppercase tracking-wider">Explore</span>
@@ -718,7 +593,7 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               ))}
             </div>
           </div>
-        </section>}
+        </section>
 
         {/* ============================================================ */}
         {/* FAQ */}
@@ -730,12 +605,10 @@ export default function LoveLettersCategoryPage({ slug }: Props) {
               <div className="h-px flex-1 bg-[#EFE7DB]" />
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold text-[#1A1A2E] font-playfair mb-2">
-              {isFirstLoveLetter ? "First Love Letter FAQs" : "Frequently Asked Questions"}
+              Frequently Asked Questions
             </h2>
             <p className="text-gray-400 text-sm mb-10">
-              {isFirstLoveLetter
-                ? "Clear answers to common questions about writing and sending your first letter."
-                : "Everything you need to know about writing the perfect love letter."}
+              Everything you need to know about writing the perfect love letter.
             </p>
           </div>
 

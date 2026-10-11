@@ -185,14 +185,12 @@ const breadcrumbSchema = {
   }}
 />
 
-{(destination.faqs?.length ?? 0) > 0 ? (
-  <script
+<script
   type="application/ld+json"
   dangerouslySetInnerHTML={{
     __html: JSON.stringify(faqSchema),
   }}
-  />
-) : null}
+/>
 
 <script
   type="application/ld+json"

@@ -13,8 +13,7 @@ export const christmasDateIdeas = [
 
   romanceScore: 10,
 
-  budget:
-    "Costs vary by local events and choices; free walks and at-home plans can sit alongside ticketed activities.",
+  budget: "₹1000-₹1000($20-$120)",
 
   duration: "3-8 Hours",
 

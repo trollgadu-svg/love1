@@ -149,43 +149,180 @@ export const romanticDestinations: TravelDestination[] = [
     }
   ],
 
-  
-  storyIntro: `Paris may be the easiest city in the world to romanticize, but its beauty is not only in postcard views. For couples, the real magic is in the way the city slows time: morning coffee in a neighborhood café, a long walk through the Marais, a sunset cruise on the Seine, and a walk home beneath warm streetlights. The best Paris trips are not about checking boxes; they are about creating a rhythm that feels intimate, elegant, and memorable. This guide focuses on the neighborhoods, timing, practicalities, and romantic rituals that make Paris work for couples who want both beauty and substance.`,
+  storyIntro: `
+Paris is more than a destination.
+
+It is a feeling.
+
+For centuries, artists, writers, dreamers and lovers have been drawn to its timeless beauty and romantic atmosphere.
+
+Every street seems designed for long conversations.
+Every café feels like the beginning of a beautiful story.
+Every sunset reflects across the Seine River like a scene from a classic romance film.
+
+Known around the world as the City of Love,
+Paris offers countless opportunities for unforgettable moments.
+
+Whether you're celebrating an anniversary,
+planning a romantic getaway,
+or simply exploring together,
+the city has a unique way of turning ordinary experiences into lifelong memories.
+
+From elegant architecture and charming neighborhoods
+to candlelit dinners and breathtaking views,
+Paris remains one of the most romantic destinations on Earth.
+`,
+
   richContent: [
     {
-      title: "Why Paris works for couples",
+      title: "Why Paris Is Known As The City Of Love",
+
       content: `
-Paris succeeds because it combines iconic scenery with the kind of small pleasures that create a lasting mood. You can spend one afternoon admiring the Eiffel Tower, and still have an equally memorable evening wandering a quiet street in Saint-Germain or watching the golden hour drift over the river from a bakery terrace. Couples come for the landmarks, but they stay for the atmosphere: café culture, museum pauses, river walks, and a sense that even a simple meal can feel special. The city is at its best when you treat it as a lived experience rather than a checklist.
+Few destinations have earned a romantic reputation as strong as Paris.
+
+The city's atmosphere combines beauty,
+history,
+art and culture in a way that naturally inspires romance.
+
+Walking hand in hand along the Seine,
+discovering hidden cafés,
+or watching the Eiffel Tower sparkle at night creates moments that feel almost cinematic.
+
+Paris encourages couples to slow down,
+appreciate simple pleasures
+and enjoy meaningful time together.
+
+This unique atmosphere has made the city a symbol of romance for generations.
 `
     },
+
     {
-      title: "The neighborhoods that shape the romance",
+      title: "Exploring The Eiffel Tower Together",
+
       content: `
-The neighborhoods matter almost as much as the monuments. Montmartre feels cinematic, with cobbled lanes, hidden staircases, and a more artistic energy. Le Marais brings a bohemian kind of romance, with boutique shops and late dinners. Saint-Germain is ideal for couples who love bookshops, wine bars, and a more polished café scene. For a classic Parisian mood, the left bank and river-facing streets are ideal because they pair old architecture with long, slow evenings. Choosing the right base can turn a good trip into a deeply romantic one.
+No visit to Paris feels complete without experiencing the Eiffel Tower.
+
+Whether viewed from the Trocadéro,
+beneath its towering structure
+or from a nearby café,
+the landmark creates unforgettable memories.
+
+Many couples choose to visit during sunset when the city begins to glow.
+
+As darkness falls,
+the tower lights up and sparkles across the Paris skyline,
+creating one of the most romantic scenes in the world.
+
+For many visitors,
+this moment becomes the highlight of their Paris journey.
 `
     },
+
     {
-      title: "A Paris trip that feels effortless",
+      title: "The Romance Of The Seine River",
+
       content: `
-Most couples do best with a slower plan: two or three major sights, one sunset cruise, one long lunch, and one evening when you leave the map behind and simply wander. Spring and early autumn are the sweet spots for weather and crowds, while winter can be magical if you want fewer queues and a more intimate city feel. Book restaurants, museum tickets, and Eiffel Tower experiences ahead of time, but leave plenty of unscheduled time. Paris is one of the world’s great romantic cities because it invites couples to linger, not rush.
+The Seine River flows through the heart of Paris and offers countless romantic experiences.
+
+Couples can stroll along its historic banks,
+cross beautiful bridges
+or enjoy luxury dinner cruises.
+
+A river cruise provides a unique perspective of the city's landmarks,
+including Notre-Dame,
+the Louvre and the Eiffel Tower.
+
+As the city lights reflect on the water,
+the experience becomes truly magical.
+
+The Seine remains one of the most romantic places in all of Europe.
+`
+    },
+
+    {
+      title: "Montmartre: Paris' Most Romantic Neighborhood",
+
+      content: `
+Montmartre captures the artistic soul of Paris.
+
+Its winding streets,
+historic cafés,
+street artists and charming architecture create a unique atmosphere.
+
+Couples can explore hidden corners,
+visit the Sacré-Cœur Basilica
+and enjoy panoramic views of the city.
+
+The neighborhood feels timeless,
+offering a glimpse into the Paris that inspired generations of artists and writers.
+
+Many visitors consider Montmartre the most romantic district in the city.
+`
+    },
+
+    {
+      title: "Luxury Hotels And Romantic Dining",
+
+      content: `
+Paris is home to some of the world's finest hotels and restaurants.
+
+Luxury properties such as The Ritz Paris,
+Le Bristol and Shangri-La Paris offer exceptional service and unforgettable experiences.
+
+Dining is equally important to the Paris experience.
+
+From intimate bistros to Michelin-starred restaurants,
+the city provides endless opportunities for romantic meals.
+
+A candlelit dinner overlooking the Eiffel Tower remains one of Paris' most iconic experiences.
+`
+    },
+
+    {
+      title: "Best Romantic Activities In Paris",
+
+      content: `
+Beyond its famous landmarks,
+Paris offers countless romantic experiences.
+
+Couples can enjoy picnics in Luxembourg Gardens,
+explore art museums,
+visit charming bookshops
+or simply spend hours wandering through beautiful neighborhoods.
+
+Sunrise walks,
+sunset cruises,
+private photography sessions
+and luxury shopping experiences all contribute to the city's appeal.
+
+The beauty of Paris lies in the fact that romance can be found almost everywhere.
+`
+    },
+
+    {
+      title: "LoveVerse Final Thoughts",
+
+      content: `
+Paris continues to inspire love stories from every corner of the world.
+
+Its combination of timeless beauty,
+elegant architecture,
+world-class cuisine
+and unforgettable atmosphere creates a destination unlike any other.
+
+Whether you're admiring the Eiffel Tower,
+sharing a quiet moment beside the Seine
+or discovering hidden cafés together,
+Paris has a remarkable ability to make every experience feel special.
+
+For couples seeking romance,
+beauty and unforgettable memories,
+few destinations can rival the magic of Paris.
 `
     }
   ],
-  sources: [
-    {
-      label: "Paris Convention and Visitor Bureau",
-      url: "https://www.parisinfo.com/"
-    },
-    {
-      label: "Visit France",
-      url: "https://www.france.fr/en"
-    },
-    {
-      label: "RATP / Paris public transport",
-      url: "https://www.ratp.fr/en"
-    }
-  ],
-quote:
+
+  quote:
     "Paris doesn't simply welcome lovers. It teaches them how beautiful love can be."
 },
 
@@ -336,43 +473,174 @@ quote:
     }
   ],
 
-  
-  storyIntro: `Santorini is more than a sunset island. It is a romantic landscape built around whitewashed villages, volcanic cliffs, blue-domed churches, and the slow rhythm of evenings that begin with a long walk and end with a glass of wine above the caldera. For couples, the island works best when you lean into its mood: a cliffside suite with a view, a beach club afternoon, a sunset walk through Oia, and enough time to enjoy the island without turning every day into a transfer. Santorini is a place for mood, not just photos.`,
+  storyIntro: `
+Some destinations are beautiful.
+
+Others feel almost impossible to believe.
+
+Santorini belongs to the second category.
+
+Rising dramatically above the sparkling waters of the Aegean Sea,
+this iconic Greek island has become one of the most romantic destinations on Earth.
+
+Whitewashed homes cling to volcanic cliffs,
+blue-domed churches overlook endless ocean views,
+and every evening the sky transforms into a masterpiece of color.
+
+For couples,
+Santorini offers something truly special.
+
+It is a destination where every sunset feels personal,
+every dinner feels memorable
+and every view feels designed for romance.
+
+Whether you're celebrating an anniversary,
+planning a proposal
+or simply escaping together,
+Santorini creates unforgettable moments at every turn.
+`,
+
   richContent: [
     {
-      title: "Why Santorini feels intensely romantic",
+      title: "Why Santorini Is One Of The Most Romantic Destinations In The World",
+
       content: `
-Santorini’s romance comes from the way it layers beauty into every part of the day. The caldera looks cinematic from morning light to dusk, but the real magic is in the slower details: a terrace breakfast overlooking the sea, a quiet afternoon in a small village, and a sunset dinner where the entire island glows gold and pink. The white-and-blue palette, cliffside architecture, and winding lanes create an atmosphere that feels almost designed for couples, especially those who want a honeymoon mood without the need to over-plan.
+Few destinations have achieved the romantic reputation of Santorini.
+
+Its combination of dramatic landscapes,
+luxury accommodations,
+iconic architecture
+and breathtaking sunsets creates an atmosphere unlike anywhere else.
+
+The island's volcanic history has shaped stunning cliffs and panoramic viewpoints that attract couples from around the globe.
+
+Every corner of Santorini feels designed to inspire romance.
+
+Whether you're sharing a quiet breakfast overlooking the sea or watching the sunset together,
+the island naturally creates memorable experiences.
 `
     },
+
     {
-      title: "Where couples get the most from the island",
+      title: "The Legendary Sunsets Of Santorini",
+
       content: `
-Most couples do best when they split time between a scenic base and a quieter area. Oia and Imerovigli are best for iconic views, sunset walks, and luxury stays, while Fira gives you more convenience for restaurants and transport. If you want a more relaxed, sandy version of Santorini, the east coast and beaches near Perivolos or Kamari feel less intense and more laid-back. The island is compact enough to move between these vibes, but it is still worth choosing one or two anchors rather than trying to do it all in one trip.
+The sunsets of Santorini are among the most famous in the world.
+
+Each evening,
+the sky slowly changes through shades of gold,
+orange,
+pink and purple before the sun disappears into the horizon.
+
+Visitors gather throughout the island to witness this remarkable spectacle,
+but nowhere is more famous than Oia.
+
+Watching the sunset together becomes one of the most cherished memories for many couples.
+
+It is a simple yet unforgettable experience that perfectly captures the island's romantic atmosphere.
 `
     },
+
     {
-      title: "A romantic Santorini rhythm",
+      title: "Exploring Oia And Imerovigli",
+
       content: `
-A strong Santorini trip usually includes one sunrise or sunset viewpoint, one boat outing or catamaran cruise, one beach day, and one dinner reservation that matters. May, June, September, and early October are the sweet spots for better weather without the peak-season frenzy. Whether you are celebrating an anniversary or simply escaping together, Santorini works best when your days leave room for long lunches, slow swims, and a little unplanned wandering between the villages.
+Oia and Imerovigli are considered the most romantic villages on Santorini.
+
+Their narrow pathways,
+beautiful viewpoints,
+luxury hotels and charming cafés create a dreamlike environment.
+
+Couples can spend hours wandering through the streets,
+discovering hidden terraces and enjoying spectacular views across the caldera.
+
+Every corner offers incredible photography opportunities and memorable moments.
+
+The beauty of these villages has helped make Santorini one of the most photographed destinations in the world.
+`
+    },
+
+    {
+      title: "Luxury Hotels And Cliffside Suites",
+
+      content: `
+Santorini's luxury accommodations are among its greatest attractions.
+
+Many hotels are built directly into the island's cliffs,
+offering private terraces,
+infinity pools and uninterrupted ocean views.
+
+These unique properties provide exceptional privacy and luxury.
+
+Waking up above the Aegean Sea and watching the sunrise from your private terrace creates memories that remain long after the trip ends.
+
+For many couples,
+their hotel becomes one of the highlights of the entire Santorini experience.
+`
+    },
+
+    {
+      title: "Romantic Experiences Beyond The Sunsets",
+
+      content: `
+While Santorini is famous for its sunsets,
+the island offers many other unforgettable experiences.
+
+Private sailing cruises allow couples to explore the caldera from the water.
+
+Wine tasting experiences introduce visitors to the island's unique volcanic vineyards.
+
+Beach visits,
+luxury spa treatments,
+fine dining experiences
+and scenic walks all contribute to Santorini's romantic appeal.
+
+The island encourages couples to slow down,
+relax and enjoy meaningful moments together.
+`
+    },
+
+    {
+      title: "Planning The Perfect Santorini Escape",
+
+      content: `
+Careful planning can make a Santorini trip even more memorable.
+
+Booking accommodations early is highly recommended,
+especially during the busy summer months.
+
+Couples often choose to stay in Oia or Imerovigli because of their stunning views and romantic atmosphere.
+
+Traveling during late spring or early autumn can provide excellent weather while avoiding peak-season crowds.
+
+These small decisions can greatly enhance the overall experience.
+`
+    },
+
+    {
+      title: "LoveVerse Final Thoughts",
+
+      content: `
+Santorini represents everything couples dream about when imagining a romantic escape.
+
+Its sunsets,
+luxury hotels,
+beautiful villages
+and breathtaking scenery create an atmosphere unlike anywhere else.
+
+Whether you're celebrating a milestone,
+planning a proposal
+or simply spending time together,
+the island transforms ordinary moments into extraordinary memories.
+
+For couples seeking beauty,
+romance and unforgettable experiences,
+Santorini remains one of the most magical destinations in the world.
 `
     }
   ],
-  sources: [
-    {
-      label: "Santorini Official Tourism Website",
-      url: "https://www.santorini.com/"
-    },
-    {
-      label: "Greek National Tourism Organization",
-      url: "https://www.visitgreece.gr/en"
-    },
-    {
-      label: "Hellenic Seaways / ferry schedules",
-      url: "https://www.hellenicseaways.gr/"
-    }
-  ],
-quote:
+
+  quote:
     "In Santorini, every sunset feels like the world pausing for a moment of love."
 },
 
@@ -805,186 +1073,129 @@ Venice continues to be one of the finest destinations on Earth.
   ],
 
   tips: [
-    "Visit Fushimi Inari and the Arashiyama bamboo grove before eight to have them almost to yourselves.",
-    "Build a two or three day buffer around the cherry blossom window instead of betting on an exact date.",
-    "Buy an ICOCA card on arrival and use flat-fare buses to reach the eastern hills without transfers.",
-    "Reserve one ryokan night with kaiseki dinner, and confirm dinner times when you book.",
-    "Keep one afternoon free per day; Kyoto's best hours often happen in unplanned café stops.",
-    "Carry cash for small temples, market stalls and tea houses, though cards work at hotels and larger shops.",
-    "Respect photography rules and private-lane notices in Gion, and let geiko and maiko pass unhurried.",
-    "Pack layers: valley mornings are cool in spring and autumn, and winter evenings turn genuinely cold.",
+    "Visit during cherry blossom season for Kyoto's most magical romantic settings.",
+    "Book a private tea ceremony in advance for an intimate cultural experience.",
+    "Stay near Gion or the Kamo River for easy evening walks after dinner.",
+    "Explore temple gardens early in the morning to avoid crowds.",
+    "Dress comfortably for walking through historic districts and temple grounds."
   ],
 
   faqs: [
     {
-      question: "When is the best time to see cherry blossoms in Kyoto?",
-      answer: "Blossoms typically open in late March and peak around the turn of April, though dates shift yearly and full bloom lasts about a week. Build in flexible days and aim for early mornings at the busiest spots.",
+      question: "Is Kyoto romantic for couples?",
+      answer:
+        "Yes. Kyoto offers tranquil temples, historic neighborhoods and beautiful gardens perfect for romantic travel."
     },
     {
-      question: "How many days do couples need in Kyoto?",
-      answer: "Three days covers Higashiyama, Arashiyama and Fushimi Inari properly; four or five days adds northern temples, a tea ceremony and the slow days that make the trip feel romantic rather than rushed.",
-    },
-    {
-      question: "How do I avoid crowds at Fushimi Inari?",
-      answer: "Visit at dawn or after dusk; the shrine is open around the clock and free to enter. Midday is the busiest window, while the trail empties quickly after the first twenty minutes of climbing.",
-    },
-    {
-      question: "Where should couples stay in Kyoto?",
-      answer: "Gion and Higashiyama for atmosphere and evening walks, downtown Kawaramachi for restaurants, Kyoto Station for transport, or split a machiya townhouse with one ryokan night for both experiences.",
-    },
-    {
-      question: "How much does a Kyoto trip cost for two?",
-      answer: "A comfortable mid-range day for two runs about ¥30,000 to ¥60,000 including meals, transport and entries. Budget travellers can spend less with noodle lunches and free shrine grounds; ryokan and kaiseki nights push luxury budgets much higher.",
-    },
-    {
-      question: "Is a ryokan stay worth it in Kyoto?",
-      answer: "Yes, for one night. Tatami rooms, a kaiseki dinner and futons laid while you eat capture the city's hospitality, though Kyoto is not an onsen town, so look for a property with a private cypress bath.",
-    },
-    {
-      question: "What is the best season for a Kyoto honeymoon?",
-      answer: "Late March to early April for blossom and mid-to-late November for foliage are the headline windows, with shoulder months quieter and milder. Winter brings clear skies, light-ups and the fewest crowds.",
-    },
+      question: "When is the best time to visit Kyoto?",
+      answer:
+        "Spring and autumn are the most romantic seasons because of cherry blossoms and autumn foliage."
+    }
   ],
 
-  sources: [
-    {
-      label: "Kyoto City Official Travel Guide",
-      url: "https://kyoto.travel/en/",
-    },
-    {
-      label: "Japan National Tourism Organization",
-      url: "https://www.japan.travel/en/destinations/kansai/kyoto/",
-    },
-  ],
-  storyIntro: `Kyoto is the Japanese city couples remember longest, not because it shouts, but because it rewards slowing down.
-Wooden machiya lanes, moss gardens raked before opening and lantern-lit alleys in Gion give the days a gentle rhythm: an early temple, a long tea, an unhurried walk beneath maple or cherry.
-The city is built in layers, imperial grid in the centre, mountain ridges on three sides, river lanes in between, so every neighbourhood gives a couple a different version of Kyoto.
-Seasons matter here more than almost anywhere: blossom turns the canals pink for a week in spring, autumn sets the temple roofs on fire with colour, and the quiet months between give travellers the city locals see.
-This guide covers the practical side too, when the blossoms actually open, how to beat the Fushimi Inari crowds, where to stay, what a realistic yen budget looks like and how to travel respectfully in a city that hosts the whole world.
+  storyIntro: `
+Kyoto feels like a storybook city for couples.
+
+Its quiet temple gardens,
+lantern-lit streets,
+and traditional tea houses create an intimate atmosphere unlike anywhere else.
+
+Visitors can slow down,
+share quiet moments in historic shrines,
+and explore the city’s timeless beauty together.
+
+The city’s seasons are part of the romance.
+Spring brings cherry blossoms, and autumn paints the temples in warm red and gold.
+
+Evenings in Kyoto are hushed and gentle,
+with the glow of lanterns, the scent of incense,
+and the sound of footsteps on quiet paths.
+
+Every visit feels like a private journey into a softer side of Japan,
+where history, nature and culture come together for unforgettable couple moments.
 `,
 
   richContent: [
     {
-      title: "Why Kyoto Feels Designed For Couples",
-      content: `Kyoto's romance comes from restraint. Eighteen centuries as Japan's imperial capital left a dense inheritance of temples, gardens, tea houses and preserved districts, all within a compact valley that a couple can cross on foot, bus or bicycle in half an hour.
-The city encourages shared rituals rather than checklist tourism: kneeling together for matcha, tossing a coin at a shrine, sitting on a veranda watching rain drip from a bamboo gutter, or sharing a kaiseki dinner served course by course.
-Scale matters too. Famous sites are large, but they are also woven into ordinary neighbourhoods, so a morning at a thousand-year-old shrine can end with lunch at a family noodle shop two streets away.
-After dark, Kyoto softens: lanterns along Shirakawa canal, the echo of geta on stone lanes and quiet bars counter each moment the daytime crowds took. Couples who plan lightly find a city that feels almost private.`,
+      title: "Why Kyoto Feels Designed For Romance",
+
+      content: `
+Kyoto blends history,
+architecture,
+and natural beauty in a way that feels quietly romantic.
+
+Couples can walk through ancient temples,
+explore peaceful gardens,
+and experience traditional rituals that create lasting memories.
+
+The city encourages thoughtful travel,
+slow moments,
+and emotional connection.
+`
     },
     {
-      title: "Cherry Blossom Timing In Kyoto",
-      content: `Kyoto's cherry blossoms typically open in late March and peak around the turn of April, though the exact dates shift by several days each year with temperature, and full bloom rarely lasts more than a week.
-The classic spots spread across the city: Maruyama Park's weeping cherry, the canal banks along the Kamo River, the Philosopher's Path between Ginkaku-ji and Nanzen-ji, and Nijo Castle's moat trees reflected at night.
-Practical timing beats perfect forecasts. Couples who build a two or three day buffer around the blossom window can catch bloom wherever it lands, while those locked to exact dates risk wind and rain stripping the trees overnight.
-Mornings are the honest answer to the crowds. Arrive at any famous viewing spot before eight, and you will often share it with joggers rather than tour groups; weekday evenings at illuminated sites feel calmer than weekends.
-If your dates miss bloom entirely, late-season varieties flower into April, and the weeping cherries at Maruyama typically hold on a little longer than the rest of the city.`,
+      title: "The Beauty Of Kyoto's Temples And Gardens",
+
+      content: `
+The temples of Kyoto are more than places to visit.
+They are settings for reflection,
+serenity,
+and intimate moments shared together.
+
+Gardens are carefully designed,
+balancing water,
+stone,
+and greenery in ways that feel both grand and gentle.
+
+Walking through these spaces with someone you love feels like moving through a living painting.
+`
     },
     {
-      title: "Autumn Foliage Season",
-      content: `Autumn colour usually arrives in mid-to-late November, starting in the highlands and moving down into the valley, with Tofuku-ji's bridge over a sea of maple leaves as the image most couples come for.
-Eikando's evening illuminations, Arashiyama's riverside maples and the grounds of Nanzen-ji all turn gold and crimson, and the light at sunset through the leaves does for photographers what blossom does in spring.
-Weekends in late November are intensely crowded at headline spots, so couples do better visiting famous gardens at opening, then trading the queues for quieter temple gardens in the northern hills.
-The foliage season overlaps comfortably with comfortable temperatures, clear skies and excellent walking weather, which makes autumn arguably the most reliable couple's season of the year.
-Book accommodation early: Kyoto's ryokan and boutique machiya lodgings fill months ahead for the foliage weeks, exactly as they do in blossom season.`,
+      title: "Traditional Tea Houses, Ryokans, And Quiet Rituals",
+
+      content: `
+A private tea ceremony can feel like a meaningful ritual for two.
+The quiet preparation of matcha,
+slow sips,
+and the attention to detail all create a very personal experience.
+
+Staying in a ryokan offers couples a peaceful retreat.
+Tatami rooms,
+private baths,
+and views of serene gardens create a memorable evening.
+
+These traditional experiences are at the heart of Kyoto's romantic charm.
+`
     },
     {
-      title: "A 3-To-5-Day Kyoto Itinerary For Couples",
-      content: `Day one belongs to Higashiyama. Start early at Kiyomizu-dera while the slopes are still empty, descend through Sannen-zaka and Ninen-zaka's preserved lanes, pause for matcha in a machiya café, and end the afternoon at Yasaka Pagoda, where the classic view down the wooden street earns its reputation. Evening: lantern-lit Gion, then dinner near Pontochō.
-Day two is Arashiyama. Take the train out at opening, walk the bamboo grove before tour groups, cross Togetsukyo Bridge, hire bicycles along the river, and climb to Okochi Sanso garden for views over the valley with a tea included. Lunch: yudofu near the temple. Evening back downtown for kaiseki or a quiet bar in Pontocho.
-Day three covers southern Kyoto: Fushimi Inari at dawn (see the timing section below), then Nishiki Market for street food, and a slow afternoon in the covered shopping arcades before a riverside dinner.
-Day four adds depth: the Golden Pavilion in early morning, Ryoan-ji's rock garden, then the Philosopher's Path if the season deserves it, ending with a beer garden or a boat ride on the Kamo River.
-A fifth day is for the repeat visit everyone wants: the tea ceremony you skipped, the shrine at dusk, or the neighbourhood café you walked past twice. Couples sticking to three days should cut day four, never the slow afternoons.`,
+      title: "A Couple's Kyoto Itinerary",
+
+      content: `
+Start with a morning walk through Arashiyama's bamboo groves,
+then visit a nearby temple before enjoying lunch in a charming neighborhood.
+
+Spend the afternoon exploring the historic streets of Gion,
+watching the light shift across old wooden buildings
+and allowing the city to reveal its hidden corners.
+
+Finish with a quiet dinner in a sake house or a riverside restaurant
+and a slow evening stroll beneath lantern-lit trees.
+`
     },
     {
-      title: "Fushimi Inari Timing: Beating The Crowds",
-      content: `Fushimi Inari Taisha, the mountain of ten thousand vermillion gates, is open around the clock and free to enter, which is exactly why timing defines the experience.
-At dawn, the lower gates glow with soft light, shrine attendants sweep the paths and you can walk twenty minutes uphill without meeting a soul. Late evening, when the lanterns take over, is the other quiet window and a genuinely romantic alternative for couples who photograph well in low light.
-Midday is a different place: dense queues at the first gate, phones everywhere, and a slow shuffle instead of a climb.
-The full loop to the summit takes roughly two to three hours return on a marked trail, with smaller sub-shrines and forest viewpoints along the way. Most visitors turn back at the first ridge, so the path genuinely empties after twenty minutes of climbing.
-Wear proper shoes, carry water in summer, and remember this is a working shrine: keep to the side for processions, don't touch the fox statues' offerings and save the loud photographs for the trail.`,
-    },
-    {
-      title: "Traditional Neighbourhoods For Evening Walks",
-      content: `Kyoto's preserved districts are where couples spend their best hours, usually after the tickets are put away.
-Gion's lanes around Hanamikoji and Shinbashi-dori keep their wooden facades and paper lanterns intact; walk slowly, respect the private notice boards, and let the occasional maiko crossing the street be a glimpse rather than a photo chase.
-Pontochō, the narrow alley running parallel to the Kamo River, packs restaurants, small bars and river terraces into two hundred metres, and it is at its loveliest in summer when wooden platforms hang over the water.
-Shirakawa canal, with its willows, stone bridges and goldfish ponds, is quieter than Gion and perfect at dusk, while the Ninen-zaka and Sannen-zaka slopes south of Kiyomizu keep an old-kyoto atmosphere even when the shops close.
-In northern Higashiyama, the lanes around Nanzen-ji and the Philosopher's Path offer temple walls, café doors and almost no crowds after five. Couples who base themselves within walking distance of one of these districts get a different city every evening.`,
-    },
-    {
-      title: "Tea Experiences Worth Booking",
-      content: `A formal tea ceremony is the most Kyoto of shared activities: a machiya tea room, a host whisking matcha, a seasonal sweet on the tray and forty-five minutes in which phones stay pocketed and conversation stays soft.
-Couples can choose tourist-friendly sessions in Gion and near the stations, which run in English and require no experience, or more serious workshops connected to the Urasenke and Omotesenke traditions, where you learn to whisk, turn the bowl and follow the etiquette yourself.
-Book ceremonies for late morning or mid-afternoon, when temple traffic eats the rest of your day anyway, and consider adding kimono rental if you want the photographs, though Kyoto's lanes are just as pleasant in ordinary clothes.
-Beyond ceremony, the city's café culture does the same job quietly: kissaten coffee houses from the nineteen-fifties, matcha desserts in Higashiyama and sake tastings in the evenings around Fushimi, where the brewery district still smells of rice in spring.`,
-    },
-    {
-      title: "Ryokan And Onsen Considerations",
-      content: `Staying one night in a ryokan gives a Kyoto trip its texture: tatami underfoot, futons laid while you eat, a kaiseki dinner of small seasonal courses and breakfast of grilled fish and rice, all served in your room.
-Check the practical details before booking. Ryokan check-in is usually mid-afternoon with checkout around ten in the morning, dinner times are fixed, and rooms are smaller than hotel rooms by design, so couples treat the property as the evening's destination rather than a place to sleep.
-Kyoto is a city, not an onsen town: hot-spring baths inside the city are rare, and most ryokan offer private cypress bathrooms instead. Properties advertising kashikiri, a bookable private bath, give couples the bathing experience without sharing it.
-If soaking is the priority, some temples and modern facilities in the wider Kansai region run day-use baths, and mountain onsen towns such as Kurama sit within an hour of the city.
-Bath etiquette is simple and worth reading once: wash thoroughly at the stools before entering, keep towels out of the water, tie long hair, and note that tattoo policies vary between properties.`,
-    },
-    {
-      title: "Where Couples Should Stay",
-      content: `Gion and southern Higashiyama suit first-time couples best: machiya lodgings, temple steps at the door and evenings that need no transport, in exchange for narrow lanes and higher rates.
-Downtown Kyoto, around Kawaramachi and Pontochō, trades postcard quiet for convenience, with restaurants, covered arcades and buses all within a few minutes' walk, and it suits couples who eat out every night.
-Kyoto Station's surrounds are practical rather than pretty: business hotels, shinkansen access and late-night options, useful on arrival and departure days or for day trips to Nara and Osaka.
-Northern Higashiyama and the areas around Nanzen-ji and the Imperial Palace run quieter and greener, with small hotels and ryokan that feel residential, and they reward couples who walk.
-For the classic stay, split a trip between a machiya townhouse for two nights and a ryokan with kaiseki dinner for the third: you get both Kyoto's street life and its hospitality in one booking.`,
-    },
-    {
-      title: "Yen Budget Guidance For Couples",
-      content: `Kyoto rewards couples who mix free with splurge. Shrine grounds, canal walks, market grazings and neighbourhood wandering cost nothing, while temple entries, kaiseki dinners and ryokan nights are where the budget lives.
-Many major temples charge around four hundred to six hundred yen to enter, Fushimi Inari and the shrine precincts are free, and a handful of special gardens or night illuminations cost a little more, so daily temple spending usually stays under two thousand yen for two.
-Meals scale easily: lunch sets and noodle shops run one thousand to two thousand yen per person, a good izakaya dinner three thousand to six thousand, and a full kaiseki dinner ten thousand to twenty-five thousand at a serious house.
-A ryokan with dinner and breakfast typically costs twenty-five thousand to eighty thousand yen a night for two, while business hotels and machiya apartments start around ten thousand.
-Transport stays modest: flat-fare city buses cost a couple of hundred yen per ride, subway fares are similar, and an ICOCA card works across buses, subways and trains without ticket queues.
-A realistic mid-range day for two, temple entries, meals, transport and a tea or activity, lands around thirty thousand to sixty thousand yen; budget travellers can halve it, luxury couples will double it on kaiseki and taxis.`,
-    },
-    {
-      title: "Getting Around Kyoto",
-      content: `Kyoto's grid makes navigation easy: numbered streets north to south, named avenues east to west, and the river running down the middle.
-The bus network reaches nearly every temple and runs on flat fares, though routes one and one hundred from Kyoto Station cover the eastern temple strip efficiently; buses fill badly between ten and four, so walking or short taxis beat waiting in peak hours.
-The subway has two clean lines that cross at Karasuma and Shijo, trains and JR lines handle Arashiyama, Fushimi and Nara, and the shinkansen brings you into Kyoto Station from Tokyo in about two hours and fifteen minutes or from Osaka in fifteen minutes.
-Taxis are inexpensive for two after dinner, with metered fares that usually undercut a rideshare split across three people; the old city's compact core often means walking is faster anyway.
-Buy an ICOCA or Suica card on arrival and tap through everything, and consider bicycles for the flat centre, where dedicated lanes make riding pleasant between the river and the palace.`,
-    },
-    {
-      title: "Respectful Travel For Couples",
-      content: `Kyoto hosts millions of visitors a year, and the city's manners are part of what keeps it beautiful, so a little effort marks you as a welcome guest.
-At shrines and temples, follow the signage about photography, remove shoes where indicated and never enter marked private areas; some halls, tombs and tea rooms prohibit pictures entirely, and a guard's request is not a negotiation.
-In Gion, treat the lanes as somebody's workplace. Geiko and maiko are professionals heading to appointments, and Kyoto has rules against chasing, blocking or photographing them in private streets, so enjoy a chance encounter from a respectful distance.
-Keep voices low on buses and trains, do not eat while walking through preserved lanes, and step aside for shopkeepers and residents on narrow paths.
-At ryokan baths and public onsen, wash first, keep towels out of the water and mind tattoo policies before booking.
-Finally, keep public affection gentle, queue where queues exist and carry your rubbish to the next bin, since street bins are rare. None of this is difficult; it is simply the difference between seeing Kyoto and being received by it.`,
-    },
-    {
-      title: "Couple Photography Spots",
-      content: `Fushimi Inari at dawn gives the trip's defining portrait: a corridor of vermillion gates with no one else in it, best photographed deep on the path rather than at the first gate everyone stops at.
-Arashiyama's bamboo grove at opening light, the view from Yasaka Pagoda down the Sannen-zaka slope and the willows over Shirakawa canal each deliver one signature frame per district, and all four fit into two mornings if you start early.
-Seasonal options rotate: blossom frames along the Kamo Canal in spring, maple reflections at Tofuku-ji and Eikando in late November, and Kiyomizu-dera's illuminated night approaches during the special evening openings.
-For kimono portraits, the wooden streets around Gion and the lanes behind Chion-in work best, and a short local photographer session at dawn avoids both crowds and tripod rules at stricter temples.
-Always check whether tripods, drones or flash are permitted, since temple gardens increasingly restrict all three, and keep batteries warm in winter mornings.`,
-    },
-    {
-      title: "Common Mistakes Couples Make In Kyoto",
-      content: `The classic mistake is arriving at Fushimi Inari or the bamboo grove at ten in the morning, when both turn into queues; the difference between seven a.m. and ten a.m. is the difference between two different destinations.
-Trying to cover northern and southern Kyoto in two days produces a train-and-bus montage with no memory attached. Three days minimum, five if you want the slow parts.
-Underestimating walking is next: Kyoto sights are spread across kilometres of flat streets, and couples in unsupportive shoes spend the evening complaining rather than exploring.
-Booking ryokan and machiya late is expensive in blossom and foliage weeks, when the best rooms disappear months ahead and rates climb sharply.
-Many temples close their gates in the late afternoon, so starting the day late means paying full price for half a site; plan the big-ticket temples for morning hours.
-Souvenir shopping before lunch crowds, skipping the easy half-day trips to Nara or Osaka from Kyoto Station and trusting unlicensed taxis outside station halls are smaller errors that add up.
-Finally, don't try to see every temple on every list: Kyoto rewards couples who choose five places properly over twenty places briefly.`,
-    },
-    {
-      title: "Related LoveVerse Guides",
-      content: `Take the romance further with LoveVerse's travel library.
-Our [romantic destinations hub](/travel/romantic-destinations) pairs Kyoto with other city escapes like [Prague](/travel/romantic-destinations/prague-romance-guide), [Paris](/travel/romantic-destinations/paris-for-couples) and [Venice](/travel/romantic-destinations/venice-for-couples), while the [travel hub](/travel) collects every LoveVerse guide in one place.
-Couples mixing Japan into a bigger celebration can check the [honeymoon destinations](/travel/honeymoon-destinations) collection, and those planning a question abroad should read [proposal ideas](/proposal-ideas) and [best proposal destinations](/travel/best-proposal-destinations) before departure.
-After Kyoto, keep the ritual alive at home with [romantic date ideas](/date-ideas/romantic-date-ideas) and [anniversary date ideas](/date-ideas/anniversary-date-ideas).`,
-    },
+      title: "LoveVerse Final Thoughts",
+
+      content: `
+Kyoto is a destination that feels both timeless and deeply personal.
+Its beauty is not only in the landmarks,
+but in the quiet moments between them.
+
+For couples who appreciate elegance,
+culture,
+and slow discovery,
+Kyoto offers a romance that lingers long after the journey ends.
+`
+    }
   ],
 
   quote:
@@ -1098,190 +1309,115 @@ After Kyoto, keep the ritual alive at home with [romantic date ideas](/date-idea
   ],
 
   tips: [
-    "Cross Charles Bridge before seven in the morning or after nine at night to have it nearly to yourselves.",
-    "Enter Prague Castle at opening and buy the official timed ticket for the route you actually want.",
-    "Use a 24-hour or 72-hour transport ticket; it covers trams, metro, buses and the Petřín funicular.",
-    "Withdraw cash from bank ATMs and avoid street exchange desks advertising zero commission.",
-    "Book one rooftop or riverside dinner in advance, especially during the Christmas market weeks.",
-    "Wear shoes with grip: cobbles, hills and bridge stones are beautiful and unforgiving in rain.",
-    "Ride tram 22 once for the postcard approach to the castle, then walk the quieter lanes down.",
-    "Reserve December and February trips early for markets, and expect short winter daylight hours.",
+    "Visit Prague in late spring or early autumn for the most comfortable weather.",
+    "Take a sunset walk across Charles Bridge for unforgettable city views.",
+    "Reserve a riverside dinner to enjoy Prague's illuminated bridges and skyline.",
+    "Explore the Old Town by foot to uncover hidden courtyards and cafés.",
+    "Take a private tram or carriage ride through the historic city center."
   ],
 
   faqs: [
     {
       question: "Is Prague romantic for couples?",
-      answer: "Yes. Prague's historic architecture, cobbled streets, river views and candlelit cellars make it one of Europe's most romantic cities, and it delivers the mood at a gentler price than Paris or London.",
+      answer:
+        "Yes. Prague's historic architecture, charming streets and river views make it one of Europe's most romantic cities."
     },
     {
       question: "How many days should couples spend in Prague?",
-      answer: "Three days covers Old Town, the castle, Charles Bridge and Petřín comfortably. Four or five days add Vyšehrad, a Karlštejn day trip and the slow café mornings that make the trip feel special.",
-    },
-    {
-      question: "When is the best time to visit Prague?",
-      answer: "Late November to January brings the famous Christmas markets, April to June offers mild weather and blossoms, and September to October has thinner crowds and soft light. Summer is warm and busy; February is quiet and cheapest.",
-    },
-    {
-      question: "What is the best time of day for Charles Bridge?",
-      answer: "Dawn, before seven, for near-empty statues and side light, or after nine in the evening for lamps and reflections. Midday is the busiest window and best used simply to cross.",
-    },
-    {
-      question: "How much does Prague cost for two per day?",
-      answer: "Outside the room, a comfortable day for two runs about 3,000 to 6,000 CZK covering meals, drinks, transport and entries. Pub lunches, cheap transit and free viewpoints keep budgets friendly; hotels and market-season rates are the variables.",
-    },
-    {
-      question: "How does Prague public transport work?",
-      answer: "One ticket covers metro, trams and buses with transfers inside its time limit. Validate paper tickets on first use, expect random inspections, and use a 24- or 72-hour ticket to include the Petřín funicular.",
-    },
-    {
-      question: "Where should couples stay in Prague?",
-      answer: "Old Town for walkability, Malá Strana for quiet charm below the castle, or Vinohrady and Nové Město for local cafés at better value. For a first visit, stay within ten minutes' walk of Old Town Square.",
-    },
+      answer:
+        "Most couples spend 3 to 5 days exploring Prague's historic areas and romantic attractions."
+    }
   ],
 
-  sources: [
-    {
-      label: "Prague City Tourism (Prague.eu)",
-      url: "https://prague.eu/en/",
-    },
-    {
-      label: "Prague Integrated Transport (PID) official fares",
-      url: "https://pid.cz/en/tickets-and-fare/",
-    },
-  ],
-  storyIntro: `Prague photographs like a film set because, in many ways, it still is one: cobbled lanes, baroque towers, a river stitched together with bridges and gas lamps that someone still lights by hand each evening.
-For couples, the city's gift is walkability. Old Town, the castle district and the riverside sit within a few kilometres of each other, so a day moves naturally from a morning square to a bridge at dusk without a single planning argument.
-The pleasures are old-fashioned ones: a café with marble tables and waiters in jackets, a bowl of goulash and a glass of pilsner in a beer hall, a tram rattling up to a hilltop viewpoint as the city turns gold below.
-Prague also keeps its romance in the shoulders of the calendar. Christmas markets, spring blossom along the river and empty bridges at sunrise each hand couples a different version of the same city.
-This guide covers the timings, routes, budgets and neighbourhoods that turn a pretty weekend into a genuinely well-made trip.`,
+  storyIntro: `
+Prague feels as though it was lifted from a fairy tale.
+
+The city is filled with cobbled lanes,
+baroque buildings,
+and softly glowing lanterns along the river.
+
+Every turn offers a romantic view,
+and every café invites long conversations.
+
+The air is warm with candlelight,
+and the reflections on the Vltava feel like a story waiting to be told.
+
+From historic bridges to castle courtyards,
+Prague creates an unforgettable atmosphere for couples.
+`,
 
   richContent: [
     {
-      title: "Why Prague Works So Well For Couples",
-      content: `Prague's core is compact and complete. The old town, Malá Strana below the castle and both riverbanks are connected by short walks and a cheap tram network, which means couples spend their time looking at the city rather than navigating it.
-The architecture does free romantic work: gothic towers, baroque churches, art nouveau facades and a castle complex that has stood over the river for a millennium. Around every second corner the street seems to open onto another postcard.
-Prices still behave kindly compared with Paris or Rome. A proper dinner for two, museum entries and a river cruise cost a fraction of western European capitals, which leaves budget for the details couples remember, a rooftop drink, a private tram tour or a suite overlooking the Vltava.
-And the city runs late in the best way: riverside bars, jazz cellars, lit bridges and markets keep evenings going after dinner, so romance here is not restricted to daylight hours.`,
+      title: "Prague's Timeless Romantic Atmosphere",
+
+      content: `
+Prague has a timeless quality that feels perfect for romance.
+
+Its streets are quiet in the early morning,
+and the city's historic architecture reflects in the still water of the Vltava.
+
+Couples can enjoy elegant dinners,
+cozy cafés,
+and peaceful evening walks.
+
+The city’s charm creates memories that feel both magical and intimate.
+`
     },
     {
-      title: "Charles Bridge Timing: How To Have It Almost To Yourselves",
-      content: `Charles Bridge belongs to whoever arrives first. Before seven in the morning, the statues catch side light, street musicians have not set up, and the thirty-minute walk from Old Town to Malá Strana feels like a private tour.
-The opposite pole, late evening after nine, works nearly as well: day crowds vanish, the bridge lamps reflect on the Vltava and the castle silhouette closes the view toward the west.
-Midday is the version most visitors get, and it is a queue. Statues, selfie sticks and tour groups compress the pavement into a slow shuffle, so treat noon as a crossing rather than a visit.
-The bridge connects two halves of a perfect loop: start in Old Town, cross to Malá Strana, climb to the castle before the gates fill, and return along the river at dusk.
-Practical notes: the bridge is pedestrian-only and cobbled, so leave the heeled shoes for dinner; vendors selling souvenirs pack the centre; and both ends hide better cafés than the bridge itself. For photographs, shoot from the Mánes bridge a hundred metres north or from Kampa island for the classic postcard angle.`,
+      title: "Walking Prague's Storybook Streets",
+
+      content: `
+The Old Town of Prague is made for exploring by foot.
+Every narrow street reveals colorful facades,
+historic towers,
+and hidden courtyards.
+
+A quiet walk through the city feels like a journey through time.
+The energy is romantic without being rushed,
+which makes each moment feel special.
+`
     },
     {
-      title: "Old Town And Wenceslas Square",
-      content: `Old Town Square is the city's living room, framed by pastel façades, twin church spires and the astronomical clock that still draws a crowd every full hour. The clock's show is charming rather than spectacular, so watch it once from the square, then climb the old town hall tower for the rooftop view instead of standing crushed at street level.
-Radiating from the square, streets like Celetná and Karlova lead toward the river through arcades, shops and small courtyards, ideal terrain for couples who like wandering without a plan.
-Wenceslas Square, five minutes south, is the boulevard for shopping and history, with art nouveau department stores, cafés and the national museum at the top.
-Between them, quiet escapes wait: the Franciscan garden behind the municipal house offers hedges and benches a few steps from the noise, while Havelské tržiště, the market lane by the square, sells fruit, flowers and crafts most mornings.
-Evenings here belong to cellar bars, jazz clubs and late-night trdelník stands, and everything is within walking distance of the river.`,
+      title: "Castle Views, Bridges, And River Nights",
+
+      content: `
+Prague Castle watches over the city from above,
+and the views from its terraces are unforgettable.
+
+Charles Bridge is a place for lovers to linger,
+especially at sunrise or sunset.
+The river, the statues,
+and the glow of the city lights create a memorable evening.
+`
     },
     {
-      title: "The Prague Castle Area Without The Queue",
-      content: `Prague Castle is a working complex rather than a single building, and the order you visit it in decides whether the day feels inspiring or exhausting.
-Enter at opening time, or in the late afternoon when morning tour buses have left, and start with St. Vitus Cathedral: the stained glass, the golden gate and the climb up the great tower reward the effort before anything else queues.
-The Old Royal Palace and its Vladislav Hall follow, then Golden Lane, the row of tiny painted houses that once housed the castle's craftsmen and later its famous residents. The royal garden on the south side stays calmer than the main courtyards all day.
-Buy tickets through the official castle website, choose a route that matches what you actually want to see rather than the full circuit by default, and arrive with the timed entry printed or on your phone.
-Below the castle, the descent through Malá Strana is the romantic half: Baroque churches, garden walls, shuttered windows and the street musicians of Nerudova street, all ten minutes from the tram stop at the top.
-The hourly guard ceremony at the main gate is brief but worth catching if you are already in the square at noon.`,
+      title: "Dining, Culture, And Hidden Romance",
+
+      content: `
+Prague is as romantic in its cafés as it is in its grand landmarks.
+Couples can enjoy intimate meals, delightful pastries,
+and warm local hospitality.
+
+The city also offers concerts,
+classic music venues,
+and cultural experiences that create a deeper sense of connection.
+`
     },
     {
-      title: "Vltava Experiences For Two",
-      content: `The river is Prague's best cheap date. Walk the embankments at dusk from the National Theatre up toward the castle, with illuminated bridges on one side and the old town towers on the other.
-For something more structured, choose a one- to two-hour sightseeing cruise rather than a full-night dinner boat: the shorter trips pass every landmark without locking you into banquet food, and sunset departures give the best light.
-Kampa island, tucked against the river below the Charles Bridge, adds willow shade, the quiet Čertovka channel known as Prague's Venice, and café terraces that face the water.
-Náplavka, the long embankment south of the centre, hosts a Saturday farmers' market in warmer months and otherwise works as a place to sit on the wall with a drink and watch the boats.
-Couples wanting an evening version can book a jazz boat or a small paddle boat for the hour before dark, when the castle and bridges light up together.`,
-    },
-    {
-      title: "The Petřín Area",
-      content: `Petřín hill, rising on the Malá Strana bank, is Prague's lung and its best sunset walk. The funicular climbs from Újezd in a few minutes and, importantly, 24-hour and 72-hour public transport tickets include the ride while short 30- and 90-minute tickets do not.
-At the top, the Petřín lookout tower, a small iron structure inspired by the Eiffel Tower, gives a three-hundred-and-sixty-degree view over the sea of red roofs toward the castle and the east.
-Below it, the hillside holds a rose garden that peaks in late spring and early summer, orchards, maze gardens and the hunger wall path along the ridge, all of which make for an easy hour of walking without entrance fees.
-Couples can climb from Malá Strana instead, twenty minutes of stairs through the trees, ride the funicular down and finish with a beer garden or a tram back across the river.
-On clear evenings, Petřín delivers Prague's classic panorama: castle spires left, town hall tower right, river threading between them as the lights come on.`,
-    },
-    {
-      title: "Cafés, Beer Halls And Where To Eat",
-      content: `Prague's café culture predates the republic and still runs on marble tables, strong coffee and unhurried waiters. Café Louvre, open since nineteen-twelve and once a haunt of Einstein, serves proper breakfasts and cakes a step from Wenceslas Square, while Café Savoy under the opera house keeps neo-renaissance ceilings and a morning queue worth joining.
-For couples, the ritual matters more than the address: one long breakfast, one afternoon slice of cake, one evening beer. The city's beer halls, from classic cellars to modern tank pubs, pour pilsner at prices that still surprise visitors, and ordering a half-litre beside a bowl of goulash or svíčková sauce remains the local definition of dinner.
-Trdelník turning on open flames on every tourist street is fun to watch but counts as street theatre rather than deep tradition, and the better sweets live in the old cafés.
-Reserve dinner for riverside terraces in summer and warm cellars in winter, book one special meal such as a rooftop restaurant overlooking the castle, and leave room for the market halls and deli counters where locals actually shop.`,
-    },
-    {
-      title: "A 3-Day Prague Itinerary",
-      content: `Day one is the classic centre. Start at Old Town Square as the streets fill, watch the astronomical clock from a sensible distance, climb the town hall tower for the rooftops, then wander through Celetná to the river and cross Charles Bridge in the mid-morning light. Spend the afternoon in Malá Strana's lanes and Kampa island, and book dinner with a castle view for the evening.
-Day two belongs above the river: enter Prague Castle at opening, see St. Vitus and the Golden Lane, descend through Nerudova street for lunch, then ride the funicular up Petřín for the afternoon. Watch sunset from the lookout tower and come down for a jazz cellar or a riverside bar.
-Day three slows down. Morning coffee in a grand café, the New Town sights or a museum if it rains, a long lunch at a beer hall, then the Náplavka embankment for the Saturday market or a late stroll, ending with a short river cruise in the golden hour.
-Couples with a fourth day add Vyšehrad's fortress walls and river views, the literary café quarter, or a half-day trip to Karlštejn castle through the Bohemian countryside.`,
-    },
-    {
-      title: "Seasonal Differences: When Prague Romances Best",
-      content: `Late November to early January hands Prague its most famous mood: Christmas markets glow on Old Town Square and Wenceslas Square with mulled wine, roast chestnuts and wooden stalls, ice rinks open, and the whole centre smells of cinnamon. Rates and crowds peak with them, so book rooms early and expect cold fingers.
-Spring, April to June, brings mild days, blossoms along the river and long evenings on café terraces, with Easter markets adding colour to the squares in April.
-Summer is warm to hot, twenty-five to thirty degrees, with the longest days and the biggest crowds; early mornings and late evenings are again the answer, and the river becomes the city's air-conditioning.
-September and October are the locals' favourite: soft light, thinner queues, wine harvest menus and the film festival atmosphere returning to the cinemas. Winter outside the holidays, January and February, is cold and quiet with the cheapest rooms, and the city's interiors, museums, cafés and cellars carry the romance perfectly.`,
-    },
-    {
-      title: "Where Couples Should Stay",
-      content: `Old Town puts you inside the postcard: everything walkable, restaurants until late, and prices that reflect it. Noise from squares and nightlife is the trade, so ask for a courtyard room when you book.
-Malá Strana below the castle is the quieter romantic answer, with cobbled lanes, embassy gardens and a five-minute walk to the Charles Bridge, at slightly gentler rates than the old town.
-Across the river, Nové Město and Vinohrady bring local cafés, wine bars and tram lines into the centre at better value, which suits couples who want neighbourhood evenings between sightseeing days.
-Žižkov, east of the centre, keeps budgets honest with hills, tower views and fast trams, while the district around the main station suits early departures more than romance.
-First-time couples should base themselves within ten minutes on foot of the Old Town Square: the saving from staying farther out rarely beats the evening walks you gain.`,
-    },
-    {
-      title: "CZK Budget Guidance For Couples",
-      content: `Prague still prices kindly by western European standards, and the crown makes budgeting simple once you know the numbers.
-Meals set the daily rhythm: a pub lunch runs about one hundred fifty to three hundred crowns per person, a proper dinner four hundred to nine hundred, and a splurge dinner with wine and views one thousand two hundred upwards.
-Drinks follow the same curve, with a half-litre of draught pilsner from roughly fifty crowns in a neighbourhood pub upwards in the centre, and coffee around sixty to ninety.
-Transport is genuinely cheap: a paper thirty-minute ticket costs thirty-nine crowns, a twenty-four-hour ticket one hundred fifty and a seventy-two-hour ticket three hundred fifty, with the Petřín funicular included on the longer tickets and a single funicular ride otherwise one hundred crowns.
-Hotel rates split into clear bands: comfortable three-star rooms from about one thousand eight hundred to three thousand five hundred crowns, four-star rooms four thousand to eight thousand, and boutique or five-star rooms eight thousand upwards, higher still during the Christmas markets.
-Add museum and castle entries, mostly a few hundred crowns each, and a realistic mid-range day for two lands around three thousand to six thousand crowns outside the room.`,
-    },
-    {
-      title: "Getting Around Prague",
-      content: `Prague's metro, trams and buses run as one network on shared tickets, so one fare covers transfers between them within its time limit.
-Buy tickets at metro station machines, newsagents or through the official app, and validate paper tickets at the yellow stamping machines on first entry; inspectors check randomly and riding without a validated ticket costs a fine several times the fare.
-Tram twenty-two is the scenic line couples remember, climbing from the river through Malá Strana to the castle district in one ride, and the wider network runs late into the night.
-The airport sits about thirty kilometres northwest, reached by the airport express bus to the centre or bus one hundred nineteen to the metro's green line, both straightforward with luggage.
-Taxis and ride-hailing apps work for late nights, though the centre's short distances make walking the better option almost every evening. Comfortable shoes matter more than any ticket here: the hills, cobbles and bridges add up to a lot of beautiful steps.`,
-    },
-    {
-      title: "Romantic Experiences For Couples",
-      content: `The moves that couples remember in Prague are simple ones done at the right hour: Charles Bridge at dawn, Petřín at sunset, and a slow dinner while the castle lights come on across the water.
-For a celebration, book a table at a rooftop restaurant above the old town or a wine bar in a vaulted cellar, where the setting costs less than comparable views in Paris or London.
-Music adds depth: Prague's jazz cellars run nightly sets in intimate rooms, and the concert halls program classical programmes in baroque churches where the acoustics match the ceilings.
-Active couples can rent a paddle boat beneath the bridges, cycle the river island paths in summer, or take a horse-drawn carriage through the old town, though the walk proves just as romantic without the queue.
-Finally, plan one market morning: the farmers' market at Náplavka in season or the Christmas markets in winter give the trip its local texture, along with roast chestnuts and warm wine in paper cups.`,
-    },
-    {
-      title: "Best Photography Spots For Couples",
-      content: `Charles Bridge at first light remains the essential frame: statues against a pink sky with the castle behind, shot from either end or from the waterline below Kampa.
-For the classic city panorama, climb to Letná park above the river, where a bend in the Vltava stacks the bridges into the composition every photographer comes home with.
-Vyšehrad's walls and the river path below them give a quieter sunset view toward the Vyšehrad bridge, and the Mala Strana side of the Charles Bridge frames rooftops with the cathedral floating above.
-Old Town rewards vertical shots: the town hall tower's rooftops, the laneway pointed at the astronomical clock and tram windows rattling past art nouveau façades.
-Winter adds night markets and frost on statues; spring adds blossom over the river embankments. Whatever the season, the light is best in the first and last two hours of the day, which conveniently coincide with the emptiest streets.`,
-    },
-    {
-      title: "Common Mistakes Couples Make In Prague",
-      content: `Money is the first trap. Street exchange desks advertising zero commission routinely give terrible rates, so withdraw from bank ATMs or use offices with clear posted rates, and never let a taxi driver pick the route without the meter on.
-The second mistake is crossing Charles Bridge at midday and assuming that is Prague. Arrive at dawn, at night, or not at all in peak hours; the difference is dramatic.
-Over-scheduling the castle is next: buying the most expensive ticket and rushing the circuit leaves you exhausted before lunch. Choose your rooms, not the full route.
-Skipping ticket validation on trams, standing on the wrong side of the metro escalator behind slower crowds, and underestimating the walk between the old town and the castle all cost time, while ignoring the hills leaves couples with sore feet by day two.
-Booking restaurants without reservations during Christmas market season, expecting late-night shops on Sundays, and treating trdelník as a local speciality round out the classic errors.
-Finally, don't day-trip away your only sunny afternoon: Prague's best hours often happen on the bridge you almost skipped.`,
-    },
-    {
-      title: "Related LoveVerse Guides",
-      content: `Keep exploring with LoveVerse's destination library.
-Our [romantic destinations hub](/travel/romantic-destinations) lines Prague up with kindred cities like [Paris](/travel/romantic-destinations/paris-for-couples), [Venice](/travel/romantic-destinations/venice-for-couples) and [Kyoto](/travel/romantic-destinations/kyoto-romance-guide), and the [travel hub](/travel) collects every LoveVerse guide in one place.
-Couples extending the trip into a celebration can browse [honeymoon destinations](/travel/honeymoon-destinations), [proposal ideas](/proposal-ideas) and [best proposal destinations](/travel/best-proposal-destinations), and Prague's squares also make a natural setting for the questions those pages answer.
-Afterwards, keep the city's mood going with [romantic date ideas](/date-ideas/romantic-date-ideas) and [anniversary date ideas](/date-ideas/anniversary-date-ideas) at home.`,
-    },
+      title: "LoveVerse Final Thoughts",
+
+      content: `
+Prague is a destination where romance and history feel inseparable.
+Its atmosphere is rich,
+its views are unforgettable,
+and its quiet moments feel precious.
+
+For couples seeking a romantic European escape,
+Prague offers beauty,
+charm,
+and memories that last long after the journey ends.
+`
+    }
   ],
 
   quote:
@@ -1395,194 +1531,116 @@ Afterwards, keep the city's mood going with [romantic date ideas](/date-ideas/ro
   ],
 
   tips: [
-    "Choose your coast first: west and north for calm swimming, east for big resort service, south for scenery.",
-    "Book the catamaran day early and keep a spare day in the schedule in case the sea turns.",
-    "Visit the seven coloured earths and Chamarel viewpoints in morning or late-afternoon light.",
-    "Swim only at flagged beaches and carry reef shoes for entries over coral fragments.",
-    "Agree taxi fares before departure, and confirm the driving permit rules before renting a car.",
-    "Bring reef-safe sunscreen and a light cover-up; the sun burns hard even on breezy, cloudy days.",
-    "Reserve honeymoon inclusions and sunset rooms in advance, especially for May to October dates.",
-    "Eat off-resort at least once: dholl puri, fresh fruit and street food are part of the island.",
+    "Choose a resort with private beach access for the most romantic experience.",
+    "Book a sunset catamaran cruise for a memorable island evening.",
+    "Plan one day for beach relaxation and one for a water adventure.",
+    "Visit the southern coast for calm lagoons and scenic viewpoints.",
+    "Reserve spa treatments ahead of your stay during peak season."
   ],
 
   faqs: [
     {
       question: "Is Mauritius romantic for couples?",
-      answer: "Yes. Mauritius is known for its private beaches, luxury resorts, lagoon sunsets and island romance, with enough inland scenery and food culture to keep a full week interesting.",
+      answer:
+        "Yes. Mauritius is known for its private beaches, luxury resorts and island romance."
     },
     {
       question: "When is the best time to visit Mauritius?",
-      answer: "May through October offers the driest, most comfortable weather with steady trade winds, while summer from November to April is warmer with short showers and better rates outside the holidays. Water is swimmable year-round.",
-    },
-    {
-      question: "How many days do couples need in Mauritius?",
-      answer: "Five to seven days suits a honeymoon: two beach days, a catamaran excursion, a south-west tour and a slow final day. Four days works only if you stay in one region and skip inland trips.",
-    },
-    {
-      question: "Where should couples stay in Mauritius?",
-      answer: "The north and west suit beach life with restaurants nearby, the east suits all-inclusive resort weeks, and the south around Le Morne delivers the most dramatic scenery. Pick the coast, then the resort.",
-    },
-    {
-      question: "How much does a Mauritius trip cost?",
-      answer: "Seven days for two typically run about $1,500-2,500 on guesthouses, $3,000-5,000 at mid-range resorts and $8,000-plus at five-star properties with flights, depending on season and meal plan.",
-    },
-    {
-      question: "Do Indian passport holders need a visa for Mauritius?",
-      answer: "Indian passport holders can generally obtain a visa on arrival for tourism, but entry rules change, so confirm current requirements on the official Ministry of Tourism site and ensure your passport is valid well beyond your travel dates.",
-    },
-    {
-      question: "Is a catamaran trip worth it?",
-      answer: "A full-day catamaran to the northern islets or Île aux Cerfs is the trip's signature excursion: snorkelling in clear lagoons, lunch on deck and a golden-hour return. Book shared trips for value or a private boat for honeymoons.",
-    },
+      answer:
+        "May through December offers warm weather, calm seas and ideal beach conditions."
+    }
   ],
 
-  sources: [
-    {
-      label: "Ministry of Tourism, Government of Mauritius",
-      url: "https://tourism.govmu.org/SitePages/Index.aspx",
-    },
-    {
-      label: "Mauritius Tourism Promotion Authority (Mauritius Welcomes You)",
-      url: "https://www.mymauritius.travel/en-uk/",
-    },
-  ],
-  storyIntro: `Mauritius is the rare island that keeps giving after the postcard moment.
-Behind the lagoon so clear it looks edited sits a second Mauritius of volcanic peaks, rum distilleries, tea plantations, waterfalls and markets that smell of grilled corn and spice, which means couples never run out of a second act.
-The formula is quietly perfect for romance: short distances, long beaches, resorts that take service seriously and a sun that sets over the water on most evenings of the year.
-Whether you want a week of doing nothing on the west coast, island-hopping by catamaran or splitting beach days with drives through the south, the island bends easily around a couple's pace.
-This guide covers the coast-by-coast choice, when to visit, realistic budgets, a five to seven day itinerary, honeymoon and proposal planning, and the practical details that keep a holiday smooth.`,
+  storyIntro: `
+Mauritius is an island escape built for romance.
+
+With soft beaches,
+crystal-clear lagoons,
+and luxury resorts,
+it creates a peaceful setting for unforgettable couple moments.
+
+The sunsets here feel especially magical,
+casting warm light across the water and the sand.
+
+From water adventures to sunset dinners,
+Mauritius blends relaxation with island elegance.
+
+It is the kind of place where every day feels like a celebration of love.
+`,
 
   richContent: [
     {
-      title: "Why Mauritius Works So Well For Couples",
-      content: `Mauritius pairs a natural lagoon with genuine variety. A near-continuous coral reef shelters the coast, so swimming is calm almost everywhere, while the interior rises into forests and peaks that make an afternoon inland as rewarding as a morning on the sand.
-Distance is on your side: the whole island is about fifty-five kilometres across, so a couple can breakfast on the north coast, walk a crater garden in the centre and watch sunset from the south-west without a travel day.
-The service culture runs deep. Tourism has been the island's craft for generations, and it shows in smooth resort logistics, confident drivers and restaurants that treat a beach dinner as routine rather than an exception.
-For honeymoons specifically, Mauritius offers an easier rhythm than more remote islands: real food variety, excursions that do not require a connecting flight, and the option to mix a five-star base with a self-catering villa for part of the trip.`,
+      title: "The Appeal Of Mauritius For Couples",
+
+      content: `
+Mauritius offers a rare combination of luxury,
+natural beauty,
+and intimate island charm.
+
+Couples can enjoy quiet beaches,
+private dining,
+and warm sea breezes.
+
+The island is ideal for travelers who want both relaxation and a touch of adventure.
+`
     },
     {
-      title: "Choosing Your Coast: North, East, South Or West",
-      content: `The compass decides your holiday's personality, so choose the coast deliberately.
-The north, around Grand Baie, Péreybère and Cap Malheureux, is lively and sociable: sunset bars, boat departures to the northern islets, good restaurants within walking distance and the shortest transfers from the airport side of the island.
-The east holds the grandest resort strip, with Belle Mare's long pale beach and the windward stretch around Trou d'Eau Douce and Poste de Flacq. Water here runs a shade deeper and breezier, which suits watersports and large full-service hotels.
-The west, Flic en Flac and Tamarina, sits in the lee of the trade winds through the cool season and delivers the classic calm lagoon, long evening swims and some of the island's easiest swimming.
-The south-west and south, Le Morne, Blue Bay and the Chamarel hills, trade strip development for drama: a UNESCO-listed mountain, black-rock coastlines, the seven coloured earths and the island's most scenic drives, with fewer restaurants but stronger atmosphere.
-First-timers wanting beach plus buzz should pick north or west; couples wanting quiet should look south or the sheltered pockets of the east.`,
+      title: "Private Beaches, Lagoons, And Sunset Magic",
+
+      content: `
+The beaches of Mauritius are among the most beautiful in the world.
+Soft sand,
+clear water,
+and secluded coves create settings that feel made for romance.
+
+A sunset walk along the shore is one of the island’s most memorable experiences.
+The colors of the sky and sea create a warm, peaceful atmosphere.
+`
     },
     {
-      title: "Best Time To Visit (Month By Month)",
-      content: `May through October is the comfortable season: lower humidity, drier days, temperatures around twenty to twenty-six degrees and steady trade winds that keep the beaches pleasant even at midday. This is the window most couples choose, and it also avoids the summer cyclone watch.
-November to April is summer, warmer and more humid with short tropical downpours, but also lush, lively and often better value outside the December and New Year peak. Cyclones are monitored closely and rarely affect the island directly, though storms can delay flights, so flexible plans matter in these months.
-December and January bring the biggest crowds and highest rates around the holidays; book flights and rooms together early if your trip lands there.
-February to April stays warm with occasional rain and quieter resorts after the holidays, while June to August brings the coolest, most reliable beach weather of the year, with the west and south-west lagoons sitting most comfortably out of the wind.
-Water temperature stays swimmable all year, so the real choice is between guaranteed dry days and lower prices.`,
+      title: "Water Adventures And Island Relaxation",
+
+      content: `
+Mauritius is as much about the water as it is about the beach.
+Snorkeling,
+catamaran cruises,
+and calm lagoon explorations bring couples close to the island’s natural beauty.
+
+At the same time,
+there are plenty of opportunities for quiet relaxation,
+spa treatments,
+and slow afternoons by the pool.
+`
     },
     {
-      title: "Beaches And Lagoons Worth Knowing",
-      content: `Every coast in Mauritius speaks the same basic language, a pale beach, a turquoise lagoon and a reef line breaking the ocean beyond, but the character changes from bay to bay.
-Mont Choisy and Péreybère in the north offer long arcs of sand with easy facilities, while Grand Baie's sheltered curve suits couples who want a swim followed by lunch without moving the car.
-Flic en Flac on the west coast stretches for kilometres, facing some of the best sunsets on the island, and Tamarina nearby adds a wilder, surfier edge.
-In the south-east, Blue Bay's marine park is the snorkelling address, with shallow clear water and coral heads close to shore, and Le Morne's beach frames the island's most photographed mountain.
-Beaches are public across Mauritius, though access sometimes threads between resort properties, and lifeguard-patrolled stretches are the ones to choose for swimming; reef entries deserve reef shoes, since coral fragments cut feet more often than fins.
-For a quieter find, the small coves between Souillac and Petite Rivière hold locals, food stalls and almost nobody else.`,
+      title: "Luxury Resorts And Romantic Dining",
+
+      content: `
+Many of Mauritius’s finest resorts feel like private retreats.
+They offer elegant rooms,
+personal service,
+and beautiful settings right on the water.
+
+Dining in Mauritius can be a celebration in itself,
+with beachfront dinners,
+fine seafood,
+and warm island hospitality.
+`
     },
     {
-      title: "Catamaran Cruises And Island Excursions",
-      content: `The catamaran day trip is Mauritius's signature excursion and the reason many couples remember the holiday at all.
-From the north, cruises run to Gabriel Island and Flat Island, dropping anchor in shallows so clear the boat appears to float on air, with snorkelling stops, grilled lunch on deck and a slow return at golden hour.
-From the east, the classic route crosses to Île aux Cerfs, a postcard lagoon island with beach loungers, watersports and a lagoon made for floating without a care, usually combined with a river crossing and a barbecue lunch.
-Sunset cruises, half-day private charters and deep-sea fishing trips depart from the same harbours, and private charters can be worth the premium for honeymoons, since you choose the music, the stop and the pace.
-Prices follow the format: shared full-day trips commonly run around sixty to one hundred twenty dollars per person including lunch, while private boats price by group and season.
-Book through your hotel or a licensed operator, confirm what snorkelling gear and drinks include, and keep one day between your cruise and your flight in case the sea turns.`,
-    },
-    {
-      title: "Couples Activities Beyond The Beach",
-      content: `Mauritius earns its reputation as more than a beach when you point the car inland.
-The south-west cluster does most of that work: the seven coloured earths of Chamarel, a viewing platform over ochre, violet and rust dunes; a two-tiered waterfall nearby; and a rum distillery where a tasting explains how the island's sugarcane history ends in a glass.
-Black River Gorges National Park adds hiking trails through remaining native forest with viewpoints over the western plains, and pairs well with a lunch of dholl puri and chutney from a roadside stall.
-In the north, the Pamplemousses botanical garden's giant water lilies and spice paths make a calm morning, while Casela nature park in the west offers zip lines, quad bikes and close wildlife encounters for couples who want adrenaline.
-On the water, kitesurfing at Le Morne, snorkelling at Blue Bay, kayaks at dawn and a slow tea-tasting at Bois Chéri in the highlands fill active days, and most resorts can arrange golf, tennis and spa afternoons between outings.`,
-    },
-    {
-      title: "Where Couples Should Stay",
-      content: `Mauritius's accommodation map is best read by coast rather than by star rating.
-The north and north-west suit couples who want beach life with restaurants, boat trips and evening energy within reach, from the resort strips of Pointe aux Canonniers to Grand Baie's harbour buzz.
-The east's all-inclusive giants, around Belle Mare and Trou d'Eau Douce, trade proximity to towns for full-service calm: long private beaches, several restaurants on site and excursion desks that handle everything.
-The west, led by Flic en Flac, offers strong value on a beautiful lagoon with sunset-facing rooms and enough outside dining to avoid resort fatigue.
-The south, particularly around Le Morne, delivers the scenery premium: mountain backdrops, wide empty beaches and a handful of characterful resorts that feel a world from the north's crowds.
-Beyond hotels, Mauritius handles villas and self-catering apartments well, especially along the north-west and south coasts, which suits longer trips and couples who like local food runs.
-For honeymoons, request a beachfront suite or a villa with a private pool, ask which rooms get sunset exposure, and read recent reviews for any property whose lagoon requires a long walk at low tide.`,
-    },
-    {
-      title: "A Realistic Mauritius Budget",
-      content: `Mauritius spans three honest tiers, and knowing which one you are booking prevents the most common island surprise.
-Budget couples can build a week around guesthouses and self-catering apartments at roughly one hundred to one hundred eighty dollars a night, eating at local restaurants and using buses or a rental car, landing near fifteen hundred to twenty-five hundred dollars for two including flights from India.
-Mid-range weeks, four-star hotels with breakfast or half-board, run around two hundred to four hundred dollars a night for a double, and a seven-day trip with flights, transfers and a catamaran day typically totals three thousand to five thousand dollars for two.
-Five-star resorts start around five hundred dollars a night and climb with villas, meal plans and spa time, easily pushing seven-day honeymoons past eight thousand dollars during peak weeks.
-Daily costs outside the room stay friendly: local restaurant meals around eight to twenty dollars a person, resort dinners fifty to one hundred twenty, car rental roughly thirty-five to sixty a day, and shared catamaran trips sixty to one hundred twenty per person.
-Add airport transfer, excursion days and service charges to any quote, and remember the rupee stretches further at local markets and street stalls than at resort counters.`,
-    },
-    {
-      title: "Getting There And Planning Flights",
-      content: `Mauritius is served by Sir Seewoosagur Ramgoolam International Airport on the south-east coast, about an hour's drive from most resort areas, with pre-booked hotel transfers arranged through your property.
-Direct flights connect Mumbai with Mauritius in around six hours on many dates, making the island one of the few Indian Ocean honeymoons reachable without a long connection, while travellers from Europe find direct services from London and Paris and everyone else routes through Dubai, Doha or Nairobi.
-Check seasonal schedules early for December, February and school holidays, since popular nonstops fill first and prices move sharply.
-On the island, driving is on the left, roads are generally good and distances are short, though visitors should confirm whether their licence plus an international driving permit is required before renting.
-Taxis rarely use meters, so agree the fare before the wheels move, and resort-arranged cars cost more than rentals for the same distance. Buses connect major towns cheaply for the patient, while most couples settle on a rental car for two or three excursion days.`,
-    },
-    {
-      title: "A 5-To-7-Day Mauritius Itinerary",
-      content: `Day one is arrival and decompression: land, transfer to your coast, settle in and walk the beach until sunset. Book nothing ambitious, since flight delays and check-in times decide the evening.
-Day two covers the north: the Pamplemousses botanical garden in the cool of the morning, the church and viewpoint at Cap Malheureux with Coin de Mire island offshore, and a Grand Baie harbour dinner.
-Day three is the signature excursion, a full-day catamaran to the northern islets or, if you base in the east, across to Île aux Cerfs, with snorkelling, lunch on board and a golden-hour return.
-Day four heads south-west: the seven coloured earths of Chamarel, the rum distillery tasting, the two-tiered waterfall and a sunset viewpoint over the western plains, with lunch at a hillside restaurant.
-Day five belongs to Le Morne and the lagoon: a beach morning under the mountain, an optional kitesurf lesson or spa afternoon, and a long dinner on the sand if your resort arranges one.
-Day six splits between water and town: snorkelling at Blue Bay, the market at Curepipe or Port Louis's central market for spice and fabric, and your last sunset from Flic en Flac or the hotel jetty.
-Day seven is a slow morning swim and the transfer home, timed a full two hours after leaving the resort. Five-day trips should cut the northern market day, never the catamaran.`,
-    },
-    {
-      title: "Honeymoon Planning In Mauritius",
-      content: `Mauritius handles honeymoons with practised ease, but the details still need confirming before you fly.
-Most upscale resorts offer honeymoon inclusions, room decoration, sparkling wine, a private dinner or a spa credit, usually requiring a marriage certificate from within the last three to six months; send yours when you book rather than at check-in.
-Timing shapes the experience: May to October gives the most reliable beach weather, while December and January bring heat, holidays and premium rates. Couples with flexible dates should compare shoulder weeks, when the same villa costs meaningfully less.
-Choose the stay deliberately: all-inclusive suits remote or large resorts where you will eat every meal on site, while half-board plus a rental car fits couples who plan to explore.
-Ask for sunset-facing rooms, confirm the lagoon's condition at low tide, and pre-book the catamaran day and one special dinner, since the best excursions fill during honeymoon season.
-Finally, build a weather afternoon into the plan: spa, market or rum tasting keeps the day romantic when a shower passes through.`,
-    },
-    {
-      title: "Proposal Opportunities",
-      content: `Mauritius gives couples the props for a proposal without requiring a production crew.
-A private catamaran at golden hour is the boldest option: arrange a quiet moment on the return leg with the crew briefed in advance, and keep the ring in a sealed pocket where the crew can see it during the safety check.
-Le Morne's beach at sunset pairs the proposal with the island's most dramatic mountain, and resorts along the west coast organise photographers and champagne tables on the sand with a week's notice.
-Inland, the viewing platform at the seven coloured earths or a cleared viewpoint in the Black River hills offers a proposal in landscape rather than beach mode, best attempted early morning or late afternoon when tour groups thin.
-Practical details matter: agree the photographer's hiding place, check the tide chart for beach dinners, and hold a covered terrace as backup since summer showers arrive quickly.
-On public beaches, keep the celebration discreet and respectful of local families, and let your resort's concierge handle flowers, cake and timing so your only job is the question.`,
-    },
-    {
-      title: "Best Photography Spots For Couples",
-      content: `Le Morne Brant mountain reflected in a still lagoon is the island's defining image, and the beach at its base delivers it in the first light of morning.
-The seven coloured earths photograph best from the official viewing platform when the light is low, when the ochre and violet bands deepen instead of washing out at noon.
-Up north, the red-roofed church at Cap Malheureux with Coin de Mire island behind it is the classic postcard, and Grand Baie's harbour fills with fishing boats and sunset sails.
-The lagoon at Île aux Cerfs and the shallow coral gardens of Blue Bay give the underwater shots, while the Chamarel waterfall and the viewpoints over Black River Gorges cover the green interior.
-In the markets of Port Louis, fruit pyramids, spice sacks and pimento strings make vivid close-ups, and evening portraits along any west-coast beach at sunset need no setting at all.
-Ask before photographing vendors and residents, and carry a dry bag for the catamaran days.`,
-    },
-    {
-      title: "Practical Tips And Common Mistakes",
-      content: `Swim only at flagged, patrolled beaches: the reef makes most lagoons calm, but currents strengthen at channels and after heavy rain, and the island's lifeguards know which bays to avoid each day.
-Money runs simply: the Mauritian rupee rules outside resorts, cards work widely in towns and hotels, and street stalls, markets and small taxis want cash. Agree taxi fares before departure, since meters are the exception.
-Driving means adjusting to the left with patience, carrying your licence and checking the international permit question before you sign a rental, and allowing slower local traffic on coastal roads.
-Common mistakes cluster around the calendar: Sunday and public holidays close many shops and offices, the December peak books out months ahead, and the midday sun burns hard even under cloud, so reef-safe sunscreen and a rash guard beat a ruined beach day.
-Eating only at your resort is the quietest mistake of all; dholl puri, roti and chutney from a roadside stall cost a dollar and taste like the island.
-Finally, don't overpack the itinerary. Mauritius's rhythm rewards a second beach afternoon far more than a fourth attraction, and couples who plan light tend to leave happiest.`,
-    },
-    {
-      title: "Related LoveVerse Guides",
-      content: `Finish the planning with LoveVerse's travel library.
-Our [romantic destinations hub](/travel/romantic-destinations) places Mauritius beside other island escapes like the [Maldives](/travel/honeymoon-destinations/maldives-honeymoon-guide), [Bora Bora](/travel/romantic-destinations/bora-bora-for-couples) and [Santorini](/travel/romantic-destinations/santorini-romance-guide), while the [travel hub](/travel) collects every guide in one place.
-Couples comparing honeymoon budgets should read the [honeymoon destinations](/travel/honeymoon-destinations) collection and the [Maldives versus Bali comparison](/compare/maldives-vs-bali), and those planning to propose can borrow from [proposal ideas](/proposal-ideas) and [best proposal destinations](/travel/best-proposal-destinations).
-Keep the island feeling alive afterwards with [romantic date ideas](/date-ideas/romantic-date-ideas) and [anniversary date ideas](/date-ideas/anniversary-date-ideas).`,
-    },
+      title: "LoveVerse Final Thoughts",
+
+      content: `
+Mauritius is the kind of destination that makes a couple’s escape feel effortless and indulgent.
+Its beauty is both dramatic and serene,
+and its experiences are designed to create lasting memories.
+
+For lovers of beach romance,
+island luxury,
+and intimate travel,
+Mauritius is a destination that feels deeply romantic.
+`
+    }
   ],
 
   quote:
@@ -1703,7 +1761,7 @@ Keep the island feeling alive afterwards with [romantic date ideas](/date-ideas/
   ],
 
   tips: [
-    "Aim for October to March, when lake evenings are cool enough for rooftop dinners and unhurried boat rides.",
+    "Visit between October and March for the most pleasant weather.",
     "Book lake-view hotels several months in advance.",
     "Reserve sunset boat rides early during peak season.",
     "Plan at least one luxury dining experience overlooking Lake Pichola.",
@@ -1736,43 +1794,190 @@ Keep the island feeling alive afterwards with [romantic date ideas](/date-ideas/
     }
   ],
 
-  
-  storyIntro: `Udaipur earns its reputation as one of India’s most romantic cities because it understands atmosphere. On a good day, the city feels like a painted postcard: lake reflections, marble palaces, lantern-lit courtyards, and sunset boat rides that make the whole evening feel cinematic. For couples, Udaipur is less about a checklist and more about mood — romantic dinners by the lake, slow strolls through old streets, and heritage stays that turn the trip into an experience rather than a hurried tour.`,
+  storyIntro: `
+Some cities impress you with their beauty.
+
+Others capture your heart completely.
+
+Udaipur belongs to the second category.
+
+Often called the City of Lakes and the Venice of the East,
+Udaipur is one of the most romantic destinations in India.
+
+The moment you arrive,
+you are surrounded by shimmering lakes,
+magnificent palaces,
+historic streets and an atmosphere that feels timeless.
+
+As the sun sets across Lake Pichola,
+the city glows in shades of gold and amber.
+
+Palaces reflect on the water,
+boats drift peacefully across the lake,
+and every corner feels designed for romance.
+
+Whether you're planning a romantic getaway,
+celebrating an anniversary
+or simply escaping everyday life together,
+Udaipur creates memories that stay with you forever.
+
+It is a destination where every sunset feels magical
+and every moment feels touched by royalty.
+`,
+
   richContent: [
     {
-      title: "Why Udaipur works for couples",
+      title: "Why Udaipur Is India's Most Romantic City",
+
       content: `
-The city’s romance comes from the way it blends heritage, water, and soft evening light. Lake Pichola gives the city its emotional centre, while the City Palace and surrounding havelis create an old-world backdrop that feels intimate and grand at the same time. Couples can start the day with a slow breakfast, spend the afternoon in a palace courtyard, and then end the evening on a boat ride while the lights of the city slowly reflect across the water. Udaipur is especially good for couples who want a destination that feels luxurious without being overwhelming.
+Among all romantic destinations in India,
+few places enjoy the reputation of Udaipur.
+
+The city combines natural beauty,
+royal history,
+luxury hospitality and peaceful lakefront scenery in a way that feels almost magical.
+
+Unlike busy metropolitan cities,
+Udaipur moves at a slower pace.
+
+Couples can spend their days enjoying lakeside walks,
+exploring historic palaces
+and watching unforgettable sunsets together.
+
+The combination of romance and heritage makes the city truly unique.
+
+For many travelers,
+Udaipur becomes one of the most memorable destinations they ever visit.
 `
     },
+
     {
-      title: "The romantic experiences that matter most",
+      title: "The Beauty Of Lake Pichola",
+
       content: `
-The best Udaipur experiences are simple but memorable: a sunset boat ride on Lake Pichola, a rooftop dinner in the old city, a stroll through the lanes near Jagdish Temple, or a heritage hotel stay that lets you feel the city’s royal character. Couples who stay near the lake usually get more from the trip because they can enjoy evening walks and lake views without wasting hours in transit. For a more quiet and intimate mood, choose a property with a terrace or private balcony rather than one focused only on being in the middle of the city.
+Lake Pichola is the soul of Udaipur.
+
+Surrounded by historic palaces,
+luxury hotels and scenic viewpoints,
+the lake creates the city's most iconic landscapes.
+
+A sunset boat ride across the water is one of the most romantic experiences in India.
+
+As the city lights begin to reflect across the lake,
+the atmosphere becomes unforgettable.
+
+Couples often describe these moments as the highlight of their entire trip.
+
+The lake transforms ordinary evenings into extraordinary memories.
 `
     },
+
     {
-      title: "Timing and planning for the best mood",
+      title: "Exploring The Royal City Palace",
+
       content: `
-The best time to visit Udaipur is generally from October to March, when the weather is cooler and evenings are comfortable for lake walks and outdoor dining. Monsoon brings a different kind of romance, with clouded skies and dramatic views, but it can also be wet and muddy if your plan is mostly sightseeing. A well-paced trip of three to four nights is enough to enjoy the city properly, while a longer stay gives you time for day trips and more relaxed nights. Udaipur rewards couples who plan fewer things and stay longer in the places they love.
+The City Palace stands as one of Rajasthan's greatest architectural achievements.
+
+Perched above Lake Pichola,
+the palace offers breathtaking views and centuries of royal history.
+
+Walking through its courtyards,
+balconies and grand halls feels like stepping into another era.
+
+Couples can explore beautiful architecture,
+historic artifacts
+and panoramic viewpoints overlooking the city.
+
+The palace perfectly captures the elegance and grandeur that define Udaipur.
+`
+    },
+
+    {
+      title: "Luxury Heritage Hotels And Royal Experiences",
+
+      content: `
+Few destinations offer luxury experiences as unique as Udaipur.
+
+Many of the city's finest hotels were once royal palaces.
+
+Today they provide world-class hospitality while preserving centuries of history.
+
+Properties such as Taj Lake Palace and The Oberoi Udaivilas consistently rank among the world's finest hotels.
+
+Staying in these properties allows couples to experience royal lifestyles while enjoying modern luxury.
+
+Every detail contributes to an unforgettable romantic escape.
+`
+    },
+
+    {
+      title: "Romantic Experiences Every Couple Should Try",
+
+      content: `
+Udaipur offers countless experiences designed for couples.
+
+Sunset cruises,
+private palace dinners,
+heritage walks,
+rooftop dining
+and luxury spa experiences are among the most popular activities.
+
+Couples can also explore nearby countryside,
+visit historic temples
+and enjoy traditional Rajasthani cultural performances.
+
+The city provides the perfect balance between relaxation and exploration.
+
+Every day offers opportunities to create meaningful memories together.
+`
+    },
+
+    {
+      title: "Food, Culture And Local Charm",
+
+      content: `
+Beyond its famous landmarks,
+Udaipur offers rich cultural experiences.
+
+Traditional Rajasthani cuisine,
+local markets,
+artisan workshops
+and cultural performances provide insight into the city's heritage.
+
+Couples can spend hours exploring narrow streets filled with colorful architecture and local charm.
+
+The city's warm hospitality helps visitors feel welcome from the moment they arrive.
+
+These authentic experiences often become some of the most memorable parts of the journey.
+`
+    },
+
+    {
+      title: "LoveVerse Final Thoughts",
+
+      content: `
+Udaipur is more than a destination.
+
+It is an experience filled with beauty,
+history,
+romance and unforgettable moments.
+
+From the peaceful waters of Lake Pichola
+to the grandeur of its royal palaces,
+every corner of the city tells a story.
+
+Whether you're watching the sunset from a lakeside terrace,
+sharing a boat ride across the water
+or exploring centuries of history together,
+Udaipur creates memories that last a lifetime.
+
+For couples seeking romance in India,
+few places can rival the timeless magic of Udaipur.
 `
     }
   ],
-  sources: [
-    {
-      label: "Udaipur Tourism",
-      url: "https://www.udaipur.org.uk/"
-    },
-    {
-      label: "Rajasthan Tourism",
-      url: "https://www.tourism.rajasthan.gov.in/"
-    },
-    {
-      label: "Lake Pichola / local lake information",
-      url: "https://www.tripadvisor.com/"
-    }
-  ],
-quote:
+
+  quote:
     "Some cities are visited. Udaipur is felt, remembered and loved forever."
 },
 
@@ -1923,43 +2128,181 @@ quote:
     }
   ],
 
-  
-  storyIntro: `Ooty has a gentler kind of romance than the dramatic beach or mountain destinations. It is the kind that comes from cool air, tea gardens, misty roads, and long conversations over coffee while the hills change colour around you. For couples, the appeal is in the slow pace: a ride on the toy train, a stroll through the botanical gardens, an evening drive through the Nilgiris, and a stay in a heritage property where the landscape does most of the talking.`,
+  storyIntro: `
+High above the plains of Tamil Nadu,
+surrounded by rolling hills,
+mist-covered valleys and endless tea gardens,
+lies one of India's most romantic destinations.
+
+Ooty has been capturing hearts for generations.
+
+Known as the Queen of Hill Stations,
+this charming mountain town offers a refreshing escape from busy city life.
+
+The cool mountain air,
+peaceful landscapes and slower pace of life create an atmosphere perfectly suited for romance.
+
+Whether you're walking hand in hand through tea plantations,
+enjoying a boat ride across Ooty Lake,
+or watching clouds drift across the Nilgiri Hills,
+every moment feels calm and unforgettable.
+
+Ooty is not about grand attractions.
+
+It is about quiet moments,
+beautiful scenery
+and meaningful experiences shared together.
+
+For couples seeking romance, relaxation and natural beauty,
+few destinations in South India compare.
+`,
+
   richContent: [
     {
-      title: "Why Ooty feels intimate",
+      title: "Why Ooty Is One Of India's Most Romantic Hill Stations",
+
       content: `
-Ooty’s romance comes from its calmness. The town feels less like a place to rush and more like a place to settle into. Tea estates, pine trees, and mountain roads create a soft, scenic setting that suits couples looking for a quiet escape. The weather is a major draw too: cool mornings, cloud-covered peaks, and mild evenings make it ideal for walks, slow breakfasts, and cozy dinners. It is the kind of destination that works beautifully for anniversaries, short breaks, or relaxed couple trips without too much sightseeing pressure.
+Ooty has long been one of India's favorite destinations for couples.
+
+Its pleasant climate,
+lush landscapes
+and peaceful atmosphere make it ideal for romantic getaways.
+
+Unlike crowded cities,
+Ooty encourages visitors to slow down and enjoy simple pleasures.
+
+Couples can spend hours exploring gardens,
+walking through tea estates
+or simply admiring mountain views.
+
+The natural beauty of the Nilgiri Hills creates a setting where romance feels effortless.
+
+Many couples return to Ooty again and again because of the unique sense of peace it provides.
 `
     },
+
     {
-      title: "The best couple experiences in Ooty",
+      title: "The Beauty Of Ooty Lake",
+
       content: `
-A toy train ride through the hills is one of the most atmospheric experiences in the region, especially if you want a scenic and slightly nostalgic mood. Botanical Garden and Government Rose Garden are easy places to explore together, while viewpoints like Doddabetta and Emerald Lake give you the classic Ooty panoramas. If you want a more romantic day, combine a short walk through a tea estate with a quiet meal at a hillside restaurant and a sunset drive back into town. Ooty may feel gentle, but it is full of moments that linger in memory.
+Ooty Lake remains one of the town's most beloved attractions.
+
+Surrounded by tall trees and scenic hills,
+the lake offers a peaceful environment perfect for couples.
+
+A romantic boat ride across the calm waters allows visitors to enjoy beautiful views while escaping the noise of everyday life.
+
+The surrounding area also offers walking paths,
+small cafés and relaxing places to spend quality time together.
+
+Sunset hours are particularly beautiful as the changing light reflects across the lake.
 `
     },
+
     {
-      title: "Planning an Ooty getaway well",
+      title: "Exploring Tea Gardens And Mountain Landscapes",
+
       content: `
-The best months for a romantic Ooty trip are generally from October to June, when the weather is crisp and comfortable rather than wet. Plan for a slower rhythm: two or three scenic outings, one local food stop, and one evening reservation in a property with a good view. Couples who stay in the upper hill areas or around a tea estate tend to enjoy the atmosphere more than those based too close to the busiest tourist clusters. Ooty is most romantic when you let the landscape set the pace.
+The tea plantations surrounding Ooty are among the most beautiful landscapes in South India.
+
+Rolling green hills stretch toward the horizon,
+creating incredible scenery in every direction.
+
+Couples can explore tea estates,
+visit tea factories
+and enjoy fresh local tea while overlooking the mountains.
+
+These landscapes provide some of the best photography opportunities in the region.
+
+The peaceful atmosphere of the plantations perfectly complements a romantic escape.
+`
+    },
+
+    {
+      title: "The Famous Nilgiri Mountain Railway",
+
+      content: `
+The Nilgiri Mountain Railway is one of India's most iconic train journeys.
+
+Recognized as a UNESCO World Heritage attraction,
+the route travels through forests,
+bridges,
+tunnels and breathtaking mountain scenery.
+
+For couples,
+the journey offers an unforgettable way to experience the beauty of the Nilgiri Hills.
+
+The slow pace allows travelers to fully appreciate the surrounding landscapes.
+
+Many visitors consider the toy train ride one of the highlights of their Ooty trip.
+`
+    },
+
+    {
+      title: "Romantic Places Around Ooty",
+
+      content: `
+Beyond the town itself,
+Ooty offers numerous romantic destinations.
+
+Doddabetta Peak provides panoramic views of the surrounding mountains.
+
+Botanical Gardens offer peaceful walking paths and colorful landscapes.
+
+Emerald Lake and Avalanche Lake provide quieter alternatives for couples seeking privacy and natural beauty.
+
+Each location offers unique scenery and memorable experiences.
+
+Exploring these destinations together helps create lasting memories.
+`
+    },
+
+    {
+      title: "Luxury Stays And Cozy Mountain Retreats",
+
+      content: `
+Ooty offers a wide range of accommodations for couples.
+
+Luxury resorts provide spectacular valley views,
+spa experiences and romantic dining opportunities.
+
+Historic colonial properties add charm and character to a stay.
+
+Many hotels feature fireplaces,
+private balconies and peaceful surroundings that enhance the romantic atmosphere.
+
+Whether you choose luxury or simplicity,
+the mountain setting makes every stay feel special.
+`
+    },
+
+    {
+      title: "LoveVerse Final Thoughts",
+
+      content: `
+Ooty remains one of India's most timeless romantic destinations.
+
+Its cool climate,
+beautiful landscapes,
+tea gardens and peaceful atmosphere create an experience unlike any other hill station.
+
+Whether you're riding the toy train,
+watching the sunrise over the Nilgiri Hills
+or sharing quiet moments beside Ooty Lake,
+every experience feels meaningful.
+
+For couples seeking beauty,
+relaxation and unforgettable memories,
+Ooty continues to be one of the finest romantic escapes in India.
+
+Some destinations impress you.
+
+Ooty gently steals your heart.
 `
     }
   ],
-  sources: [
-    {
-      label: "Tamil Nadu Tourism",
-      url: "https://www.tamilnadutourism.tn.gov.in/"
-    },
-    {
-      label: "Nilgiris district tourism",
-      url: "https://nilgiris.tn.gov.in/"
-    },
-    {
-      label: "Indian Railways – Nilgiri Mountain Railway",
-      url: "https://indianrailways.gov.in/"
-    }
-  ],
-quote:
+
+  quote:
     "Among the misty hills of Ooty, love feels quieter, deeper and closer to nature."
 },
 
@@ -3126,6 +3469,410 @@ remembered and loved forever.
     "In Bali, every sunset feels like a celebration of love, and every sunrise feels like the beginning of a beautiful new chapter together."
 },
 {
+  slug: "maldives-honeymoon-guide",
+
+  title: "Maldives Honeymoon Guide",
+
+  country: "Maldives",
+
+  image:
+    "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600&auto=format&fit=crop",
+
+  excerpt:
+    "Discover luxury overwater villas, turquoise lagoons, private islands, breathtaking sunsets and unforgettable romantic experiences in the world's ultimate honeymoon destination.",
+
+  category: "romantic-destination",
+
+  featured: true,
+
+  romanceScore: 10,
+
+  bestTime: "November - April",
+
+  budget: "₹4,50,000 - ₹18,00,000+ / $5,500 - $22,000+",
+
+  seoTitle:
+    "Maldives Honeymoon Guide | Ultimate Romantic Maldives Travel Guide | LoveVerse",
+
+  seoDescription:
+    "Discover the ultimate Maldives honeymoon guide featuring overwater villas, luxury resorts, private island experiences, romantic dining and unforgettable couple adventures.",
+
+  gallery: [
+    "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1600",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600",
+    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600",
+    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1600",
+    "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?q=80&w=1600",
+    "https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1600"
+  ],
+
+  highlights: [
+    {
+      title: "Overwater Villas",
+      description:
+        "Stay above crystal-clear lagoons in luxurious villas offering privacy, ocean views and direct water access."
+    },
+
+    {
+      title: "Private Island Resorts",
+      description:
+        "Experience world-class luxury on exclusive tropical islands designed for romance."
+    },
+
+    {
+      title: "Turquoise Lagoons",
+      description:
+        "Discover some of the clearest and most beautiful waters anywhere on Earth."
+    },
+
+    {
+      title: "Unforgettable Sunsets",
+      description:
+        "Watch the Indian Ocean glow with shades of gold, pink and orange every evening."
+    }
+  ],
+
+  experiences: [
+    {
+      title: "Overwater Villa Stay",
+      description:
+        "Wake up above the ocean and enjoy private luxury unlike anywhere else in the world."
+    },
+
+    {
+      title: "Private Sunset Cruise",
+      description:
+        "Sail across turquoise waters while enjoying breathtaking island sunsets."
+    },
+
+    {
+      title: "Underwater Restaurant Dining",
+      description:
+        "Share an unforgettable meal surrounded by colorful marine life."
+    },
+
+    {
+      title: "Couples Spa Experience",
+      description:
+        "Relax together with luxury wellness treatments overlooking the ocean."
+    }
+  ],
+
+  hotels: [
+    {
+      name: "Soneva Jani",
+      description:
+        "One of the world's most luxurious resorts featuring iconic overwater villas and extraordinary experiences.",
+      priceRange: "$$$$$"
+    },
+
+    {
+      name: "The St. Regis Maldives Vommuli Resort",
+      description:
+        "Ultra-luxury island escape offering privacy, exceptional service and stunning ocean views.",
+      priceRange: "$$$$$"
+    },
+
+    {
+      name: "Conrad Maldives Rangali Island",
+      description:
+        "Famous for luxury villas and one of the world's most iconic underwater restaurants.",
+      priceRange: "$$$$$"
+    }
+  ],
+
+  tips: [
+    "Visit between November and April for the best weather.",
+    "Book overwater villas several months in advance.",
+    "Plan a private sunset cruise during your stay.",
+    "Include at least one underwater dining experience.",
+    "Stay a minimum of five nights for the full Maldives experience."
+  ],
+
+  faqs: [
+    {
+      question: "Is Maldives good for couples?",
+      answer:
+        "The Maldives is considered one of the most romantic destinations in the world thanks to its luxury resorts, private islands and breathtaking ocean scenery."
+    },
+
+    {
+      question: "How many days should couples spend in Maldives?",
+      answer:
+        "Most couples spend between 5 and 8 days enjoying luxury resorts, beaches and island experiences."
+    },
+
+    {
+      question: "Why is Maldives famous for honeymoons?",
+      answer:
+        "The Maldives offers exceptional privacy, luxury overwater villas, private beaches and unforgettable romantic experiences."
+    },
+
+    {
+      question: "What is the best season to visit Maldives?",
+      answer:
+        "November through April provides ideal weather, sunshine and calm ocean conditions."
+    }
+  ],
+
+  storyIntro: `
+Some destinations feel luxurious.
+
+Others feel like dreams.
+
+The Maldives belongs to the second category.
+
+Scattered across the sparkling waters of the Indian Ocean,
+this tropical paradise has become the ultimate symbol of romance and luxury.
+
+Every island feels private.
+
+Every beach feels untouched.
+
+Every sunset feels unforgettable.
+
+For couples,
+the Maldives offers an experience unlike anywhere else on Earth.
+
+Imagine waking up in an overwater villa above crystal-clear turquoise waters.
+
+Imagine watching tropical fish swim beneath your private deck.
+
+Imagine ending the day with a sunset that paints the sky in shades of gold,
+pink and orange.
+
+The Maldives is more than a destination.
+
+It is a collection of extraordinary moments designed for love,
+connection and unforgettable memories.
+
+Whether you're planning a honeymoon,
+celebrating an anniversary
+or simply escaping the world together,
+few places can rival the beauty and romance of the Maldives.
+`,
+
+  richContent: [
+    {
+      title: "Why The Maldives Is The World's Ultimate Honeymoon Destination",
+
+      content: `
+For decades,
+the Maldives has been considered the gold standard for romantic travel.
+
+Couples from around the world choose the islands for honeymoons,
+anniversary celebrations and luxury escapes.
+
+The reason is simple.
+
+Few destinations offer the same combination of privacy,
+natural beauty and world-class luxury.
+
+Each resort occupies its own private island,
+creating an atmosphere of exclusivity and tranquility.
+
+The result is a destination where couples can focus entirely on each other.
+
+Every detail,
+from beachfront dinners to private villas,
+is designed to create unforgettable romantic experiences.
+
+This unique combination has made the Maldives one of the most desired travel destinations on Earth.
+`
+    },
+
+    {
+      title: "The Magic Of Overwater Villas",
+
+      content: `
+The Maldives is famous for its overwater villas.
+
+These iconic accommodations have become one of the most recognizable symbols of luxury travel.
+
+Built directly above crystal-clear lagoons,
+they offer uninterrupted ocean views,
+private decks and direct access to the water.
+
+Many villas feature infinity pools,
+glass floors and private butler service.
+
+Couples can wake up to sunrise over the ocean,
+swim directly from their villa
+and spend evenings watching the stars above the Indian Ocean.
+
+The experience feels private,
+peaceful and completely unforgettable.
+
+For many travelers,
+staying in an overwater villa is the highlight of their entire journey.
+`
+    },
+
+    {
+      title: "Turquoise Lagoons And Endless Ocean Beauty",
+
+      content: `
+The natural beauty of the Maldives is unlike anywhere else in the world.
+
+The islands are surrounded by some of the clearest waters on Earth.
+
+Shades of turquoise,
+blue and emerald stretch endlessly toward the horizon.
+
+The beaches feature powder-soft white sand that contrasts beautifully with the surrounding ocean.
+
+Whether viewed from a villa,
+a boat or the shoreline,
+the scenery feels almost unreal.
+
+The calm waters create perfect conditions for swimming,
+snorkeling and relaxing.
+
+Every direction reveals breathtaking views that seem designed specifically for romance.
+`
+    },
+
+    {
+      title: "Private Island Luxury And Unmatched Exclusivity",
+
+      content: `
+One of the most unique aspects of the Maldives is its private island resort concept.
+
+Unlike traditional destinations,
+many resorts occupy entire islands.
+
+This creates an atmosphere of privacy rarely found elsewhere.
+
+Couples can enjoy secluded beaches,
+private dining experiences and personalized service.
+
+The feeling of having an entire tropical island dedicated to relaxation and romance is truly extraordinary.
+
+Luxury here is not just about beautiful accommodations.
+
+It is about space,
+peace and the freedom to enjoy meaningful moments together.
+`
+    },
+
+    {
+      title: "Romantic Experiences Every Couple Should Try",
+
+      content: `
+The Maldives offers countless romantic experiences.
+
+Private sunset cruises remain among the most popular activities.
+
+Watching dolphins leap through the water as the sun sets creates unforgettable memories.
+
+Couples can also enjoy private sandbank picnics,
+underwater dining experiences,
+couples spa treatments and luxury yacht excursions.
+
+Many resorts offer personalized experiences designed specifically for romance.
+
+These activities transform a beautiful vacation into a truly extraordinary journey.
+
+Every experience feels carefully crafted to celebrate love.
+`
+    },
+
+    {
+      title: "The Underwater World Of The Maldives",
+
+      content: `
+Beneath the surface,
+the Maldives reveals another extraordinary world.
+
+The islands are home to vibrant coral reefs,
+tropical fish,
+sea turtles,
+manta rays and whale sharks.
+
+Snorkeling and diving provide opportunities to experience some of the world's most spectacular marine ecosystems.
+
+Even couples with little diving experience can enjoy guided excursions and underwater adventures.
+
+The connection between luxury above the water and natural beauty below creates a destination unlike any other.
+
+Exploring the ocean together often becomes one of the most memorable parts of a Maldives honeymoon.
+`
+    },
+
+    {
+      title: "Luxury Dining And Sunset Romance",
+
+      content: `
+Dining in the Maldives is an experience in itself.
+
+Many resorts offer private beach dinners beneath the stars.
+
+Others feature world-famous underwater restaurants where guests dine surrounded by marine life.
+
+Fresh seafood,
+international cuisine and exceptional service combine to create unforgettable evenings.
+
+Sunset dining remains particularly popular among couples.
+
+As the sky transforms into brilliant colors and waves gently reach the shore,
+every meal feels special.
+
+These moments become cherished memories long after the journey ends.
+`
+    },
+
+    {
+      title: "Best Time To Visit The Maldives",
+
+      content: `
+The Maldives enjoys warm temperatures throughout the year.
+
+However,
+the dry season between November and April is generally considered the best time to visit.
+
+During these months,
+travelers can expect sunshine,
+calm seas and ideal conditions for beach activities.
+
+The clear weather also creates spectacular sunsets and excellent opportunities for snorkeling and diving.
+
+While the islands remain beautiful year-round,
+the dry season provides the most reliable conditions for a perfect romantic escape.
+`
+    },
+
+    {
+      title: "LoveVerse Final Thoughts",
+
+      content: `
+The Maldives is more than a destination.
+
+It is one of the most extraordinary romantic experiences available anywhere in the world.
+
+Its overwater villas,
+private islands,
+crystal-clear lagoons and luxury resorts create a setting that feels almost impossible to imagine until you experience it yourself.
+
+Whether you're watching the sunset from your villa,
+sharing a candlelit dinner on the beach
+or exploring vibrant coral reefs together,
+every moment feels unforgettable.
+
+For couples seeking the ultimate honeymoon,
+luxury escape or romantic adventure,
+the Maldives remains unmatched.
+
+Some places are beautiful.
+
+The Maldives feels like paradise itself.
+`
+    }
+  ],
+
+  quote:
+    "In the Maldives, the ocean becomes your horizon, the sunset becomes your soundtrack, and every moment feels written for two hearts in love."
+},
+{
   slug: "top-romantic-lake-como-getaway-for-couples",
 
   title: "Top Lake Como For Couples",
@@ -4088,182 +4835,121 @@ hotels: [
   },
 
   tips: [
-    "Visit during spring for blooming gardens, tulip season and pleasant walking weather.",
-    "Book a Dal Lake houseboat for at least one night, ideally on arrival or departure day.",
-    "Buy gondola tickets on the official portal as early as your dates allow, especially for snow season.",
-    "Carry warm layers even in summer, since lake evenings and high meadows stay cool.",
-    "Plan at least five to seven days to cover Srinagar, Gulmarg and Pahalgam without rushing.",
-    "Keep one buffer day for weather; mountain roads and flights occasionally slow down.",
-    "Use registered taxi union vehicles for valley circuits so day-trip rates stay predictable.",
-    "Carry some cash for pony rides, entry points and market stalls beyond Srinagar's centre.",
+    "Visit during spring for blooming gardens and pleasant weather.",
+    "Choose a Dal Lake houseboat for at least one night.",
+    "Book Gulmarg hotels well in advance during winter.",
+    "Carry warm clothes even during summer evenings.",
+    "Plan at least 5 to 7 days to explore Srinagar, Gulmarg and Pahalgam."
   ],
 
   richContent: [
-    {
-      title: "Why Kashmir Feels Made For Couples",
-      content: `Kashmir's romance comes from scale and stillness at the same time. Snow peaks, chinar-lined gardens and a lake city sit close together, so a single trip can move from a shikara at dawn to a snowfield at thirteen thousand feet without feeling rushed.
-Srinagar gives couples easy days: Mughal gardens terraced above Dal Lake, old lanes of the old town, kahwa in a houseboat kitchen and sunsets that turn the water copper. Outside the city, Gulmarg's meadow and Pahalgam's river valley offer completely different landscapes within a two to three hour drive.
-The region also has a long tradition of hosting travellers, which shows in houseboat service, warm kashmiri hospitality and family-run hotels that feel personal rather than corporate.
-For honeymooners, that combination of scenery, food and unhurried hospitality is why Kashmir keeps appearing at the top of India's most romantic lists.`,
-    },
-    {
-      title: "Best Time To Visit Kashmir (Month By Month)",
-      content: `March and April belong to spring. The tulip garden above Dal Lake opens for a few weeks with the valley's famous tulip festival, fruit trees blossom around Srinagar and days turn pleasant around fifteen to twenty degrees.
-May and June bring full green season: valleys are emerald, trout season opens on the Lidder, and Srinagar's summer days sit around twenty-five degrees with cool evenings, making this the most comfortable window for sightseeing.
-July and August are warm and occasionally wet, with heavy rain triggering road delays on mountain routes; gardens stay beautiful and rates soften, but keep day trips flexible.
-September and October are autumn, when the chinar leaves turn gold and red across the Mughal gardens and Srinagar feels quietly cinematic, with clear air and thinning crowds.
-November through February is real winter: snow covers Gulmarg completely, temperatures drop below freezing, and the skiing season runs while Srinagar itself stays open with cold, clear days. Every season works, but the right one depends on whether you want blossoms, greenery, foliage or snow.`,
-    },
-    {
-      title: "Snow Season Versus Summer: Choosing Your Kashmir",
-      content: `The honest answer is that snow Kashmir and summer Kashmir feel like two different destinations, and couples should pick one rather than trying to catch both.
-Snow lovers should come between December and February. Gulmarg's gondola climbs into deep snowfields, the meadow becomes a ski resort, and even a short visit includes snowball fights, sledges and hot cocoa breaks with mountain views. Days are short and cold, roads can close after freshfalls, and hotels in Gulmarg fill for holidays, so book early.
-Summer lovers should aim for May to August, when wildflowers cover Gulmarg's meadow, pony rides replace ski lifts, and valley day trips to Pahalgam and Sonamarg run without weather worries. This is the easier season for couples who dislike cold or long drives in snow.
-Shoulder months suit photographers best: late March for tulips, October for chinar colour, and late November for the first snow with fewer visitors than peak winter.`,
-    },
-    {
-      title: "How Many Days You Need In Kashmir",
-      content: `Five to seven days is the right length for a couple travelling from another part of India.
-A five-day trip covers Srinagar properly with two nights on a houseboat, one full day in Gulmarg and one in Pahalgam, leaving a slow morning for the gardens.
-Six or seven days adds breathing room, a Sonamarg day trip or an extra night in one valley, and protects the schedule against a closed road or a flight delay.
-Three-day trips exist but only skim the surface: you will spend them driving rather than experiencing anything.
-For honeymooners, six nights with mixed accommodation, two nights on Dal Lake, two in Gulmarg and two in Pahalgam, gives the trip a natural rhythm of lake, mountain and valley.`,
-    },
-    {
-      title: "A 6-Day Kashmir Itinerary For Couples",
-      content: `Day one: land in Srinagar, transfer to your houseboat or hotel on Dal Lake and take an evening shikara past Char Chinar as the light fades. Keep the afternoon free; jet lag and traffic around the airport make ambitious plans pointless.
-Day two: visit the Mughal gardens in sequence, Shalimar Bagh, Nishat Bagh and Chashme Shahi, stepping down their terraces toward the lake, then spend late afternoon in the old town lanes or at a riverside café. Book a Kashmiri wazwan dinner for the evening.
-Day three: drive to Gulmarg, roughly two and a half hours, and check in before exploring the meadow on foot. If your gondola slot is in the morning, keep the afternoon for a walk or a short pony ride toward Strangmarg.
-Day four: ride the gondola to Apharwat, spend the morning in snow or wildflowers depending on season, then descend for a relaxed afternoon. Overnight in Gulmarg or return to Srinagar if you prefer town convenience.
-Day five: transfer to Pahalgam, around three hours via Anantnag, stop at the saffron fields near Pampore in season, and settle beside the Lidder River with a short evening walk.
-Day six: hire a local taxi union vehicle for Betaab Valley, Aru and Chandanwari, the classic Pahalgam circuit, then head back toward Srinagar in the late afternoon for a final shikara ride before departure.
-Couples with a seventh day add Sonamarg and the Thajiwas glacier pony ride, or simply repeat their favourite moment, which is usually the part of the trip you did not schedule.`,
-    },
-    {
-      title: "Dal Lake, Shikaras And Houseboats",
-      content: `Staying on a houseboat is Kashmir's signature experience, and it helps to understand how it works before booking. Houseboats on Dal Lake and neighbouring Nigeen Lake are moored, not moving, so you sleep in a fixed wooden cabin with carved interiors, usually including all meals, and reach the shore by a waiting shikara.
-Tariff levels vary enormously: budget boats are cosy and simple, mid-range boats add heating, en-suite bathrooms and home-cooked wazwan, and luxury boats offer suites, generators and butler service. Always confirm what is included, how hot water and heating work, and whether meals are taken on board.
-Shikara rides themselves are quotable by the ride or by the hour, with decorated boats costing more, and a sunset circuit past the floating gardens is the version worth paying for.
-Couples who prefer hotels can still take shikaras from the public jetty, but one night on the water, ideally the first or last of the trip, remains the memory most people keep from Kashmir.`,
-    },
-    {
-      title: "Gulmarg And The Gondola Ride",
-      content: `Gulmarg sits about fifty kilometres from Srinagar and climbs quickly from valley farmland into alpine meadow, so the drive itself is part of the show. The village is compact: hotels cluster around the main meadow, and everything from skiing to pony rides starts within walking distance.
-The gondola is the headline attraction and runs in two phases. Phase one lifts you from the base to Kongdoori station, and phase two continues toward Apharwat Peak, high enough for reliable snow into spring and wide views over the surrounding ranges.
-Tickets are issued through the government's official online booking portal and often sell out for morning slots in peak snow season, so book as far ahead as your dates allow and carry the same ID you used for booking. Both phases are priced separately, and weather can pause operations without notice, so treat any specific day as a plan, not a promise.
-In winter, Gulmarg becomes one of Asia's accessible ski destinations, with instructors and equipment for beginners. In summer the same slopes turn into walking terrain with wildflowers, and couples who only want a viewpoint can simply ride phase one and picnic at Kongdoori.`,
-    },
-    {
-      title: "Pahalgam, Aru And The Valley Day Trips",
-      content: `Pahalgam, the valley of shepherds, changes the trip's texture from alpine drama to riverside calm. The Lidder runs clear and cold through town, pine forests climb the slopes, and the air stays fresh even in high summer.
-The standard sightseeing circuit uses local taxi union vehicles and covers Betaab Valley, named after the film shot among its meadows, Aru Valley with its wide green bowls and pony trails, and Chandanwari, the snow line where short pony rides head toward the glacier edge. Each stop is timed with an entry fee paid at a checkpoint, and drivers wait at each viewpoint, so couples can linger without negotiating every leg.
-Trout dinners, riverbank walks and simple picnic lunches beside the Lidder fill the rest of the day. In winter, most of this circuit closes under snow and Pahalgam becomes a quiet base instead, while summer and early autumn keep every valley open.
-Sonamarg, farther northeast from Srinagar, works the same way for a glacier day trip and pairs naturally with a flexible itinerary.`,
-    },
-    {
-      title: "Where Couples Should Stay",
-      content: `In Srinagar, choose between three settings: a houseboat on Dal Lake for the signature experience, a hotel near the Mughal gardens for quiet and views, or a property in the city centre near Lal Chowk for restaurants and shopping within walking distance. First-timers usually split a houseboat night with two hotel nights rather than doing the whole trip on water.
-In Gulmarg, hotels sit around the meadow itself, and the difference between properties is mostly heating, snow access and view; check how far the gondola base is in fresh snow before assuming a walk.
-In Pahalgam, riverside resorts along the Lidder give couples a private stretch of the valley, while staying closer to the main bazaar puts cafés and taxis at your door.
-For a premium base, mountain resorts such as the Khyber in Gulmarg carry their own reputation, and houseboat luxury boats should be judged by recent reviews, generator backup and heating quality rather than star labels alone.`,
-    },
-    {
-      title: "A Realistic Kashmir Budget For Couples",
-      content: `Kashmir rewards mid-range planning: the scenery is free, and the money decisions are mainly transport, stay category and gondola days.
-A comfortable mid-range couple typically spends about eight thousand to fifteen thousand rupees per day covering hotel or houseboat, meals, local taxis and entry points, while budget travellers can work near four thousand to seven thousand per day with simpler rooms and shared cabs.
-Luxury stays, private vehicles and premium houseboats run twenty thousand to fifty thousand per day, and honeymoon-grade packages with private transfers and special dinners build up from around sixty thousand rupees for the trip's premium elements.
-Flights from Delhi to Srinagar commonly cost a few thousand rupees per person each way when booked early, with morning flights often cheaper and more punctual than evening ones.
-Gulmarg gondola tickets, pony rides and valley entry points are individually modest but add up over a week, so keep a small cash buffer; cards work in hotels and larger shops, while taxis, pony wallahs and market stalls expect cash.`,
-    },
-    {
-      title: "Getting There And Getting Around",
-      content: `Srinagar's international airport connects with Delhi in about an hour and a half of flying, plus direct services from Mumbai and other metros on most days, and pre-paid taxi counters outside the terminal handle the run into town.
-Travellers arriving by train usually reach Jammu Tawi and continue by road, a journey of eight to ten hours that many break with an overnight stop, or they fly the final leg from Jammu.
-Once you are in Kashmir, private taxis are the backbone of trip logistics. Srinagar to Gulmarg takes about two and a half hours, Srinagar to Pahalgam about three, and local taxi union rates for valley circuits are posted at fixed points, so day trips are predictable rather than a daily negotiation.
-Inside Srinagar, app cabs and shikaras cover most movement, though the old city lanes are best on foot.
-Road conditions are the one variable worth respecting: mountain roads can slow after rain or fresh snow, winter visitors should confirm chains and experienced drivers, and everyone benefits from building one buffer day into a six-day plan.`,
-    },
-    {
-      title: "Romantic Experiences And Couple Activities",
-      content: `A private shikara ride at golden hour, with a kettle of kahwa warming on the boat, is the image most couples carry home from Kashmir, and it is worth arranging through your houseboat rather than haggling at the jetty.
-The Mughal gardens make an easy couples' morning: terraced lawns, fountains and chinar shade above the water, with benches built for exactly this kind of slow hour together.
-In Gulmarg, couples share a first-snow experience on the gondola, take beginner ski lessons side by side in winter, or walk the summer meadow with picnic snacks from the bazaar.
-Pahalgam adds riverbank dinners, trout and slow walks, while the food itself deserves attention: wazwan feasts, hot noon chai, walnut and saffron sweets, and kahwa poured endlessly in houseboat kitchens.
-For a celebratory night, book a candlelight dinner through a Srinagar hotel or your houseboat, and time it for the evening the shikara lights come on across Dal Lake.`,
-    },
-    {
-      title: "Practical Travel Considerations",
-      content: `Kashmir is a mainstream tourist region with a long visiting season, and the standard circuit of Srinagar, Gulmarg, Pahalgam and Sonamarg does not require special permits for Indian or most foreign visitors. Requirements can change, so check current government travel advice and your airline's guidance in the weeks before you fly, but plan the trip itself as you would any mountain holiday.
-Pack layers rather than one heavy coat: winter days move from freezing mornings to bright afternoons, and summer evenings by the lake still need a jacket. Comfortable shoes matter more than formal wear, sunscreen stays useful at altitude even in winter, and a small cash reserve covers taxis and pony rides.
-Mobile coverage works in Srinagar and the main tourist towns but thins in the valleys, so download offline maps and save your hotel's location before you leave town. ATMs cluster in Srinagar and district centres rather than valley villages, and pre-booking your houseboat transfer avoids confusion at the jetty.
-Finally, keep one weather day flexible: snow, rain and landslides are part of mountain travel, and couples who expect it treat delays as an extra tea break instead of a ruined plan.`,
-    },
-    {
-      title: "Best Photography Spots For Couples",
-      content: `Dal Lake at first light, when shikaras still drift through mist and the floating gardens are being tended, is the shot every couple wants and the reason to wake early at least once.
-The Mughal gardens give clean compositions all morning: Nishat's descending terraces with the lake behind them, Shalimar's chinar avenues and Chashme Shahi's small fountains, plus wide shots of Dal from the Char Chinar island by boat.
-In Gulmarg, the gondola's aerial views over forested ridges and snowfields photograph well through clean windows if you shoot against the sky side, and the meadow itself frames portraits with pine backdrops in summer or white fields in winter.
-Pahalgam's Lidder riverbanks and Betaab Valley meadows stay forgiving for portraits in any light, while Sonamarg's glacier approach offers the trip's most dramatic mountain scale.
-In Srinagar's old town, walnut-wood carvers, spice stalls and kahwa sellers make warm street frames; ask before photographing people, especially in markets and near shrines.`,
-    },
-    {
-      title: "Common Mistakes Couples Make In Kashmir",
-      content: `The biggest scheduling mistake is treating Gulmarg as a day trip from Srinagar. It works on paper, but you will spend six hours driving and miss the light that makes the meadow special; one night in Gulmarg fixes the trip.
-Couples also under-estimate how much the houseboat experience depends on the boat: a cheap boat with weak heating and noisy generators will colour your whole Srinagar stay, so judge boats by recent reviews and included meals rather than photos alone.
-Booking gondola tickets late is another classic error. Official portal slots for mornings sell out in snow season, and couples who leave it to arrival day often end up with afternoon haze instead of clear peaks.
-Trying to cover Sonamarg, Pahalgam, Gulmarg and the gardens in three days produces exactly the rushed trip that makes people say they only saw the car window.
-Pack for winter properly even on a summer trip: evenings by the lake are cold, and slippery paths near the gardens and ghats reward proper shoes.
-Finally, carry enough cash for valley days; cards and wallets are fine in Srinagar hotels, but pony wallahs, entry points and roadside dhabas want notes.`,
-    },
-    {
-      title: "Related LoveVerse Guides",
-      content: `Use LoveVerse to build the rest of the journey around Kashmir.
-Our [romantic destinations hub](/travel/romantic-destinations) places Kashmir alongside other mountain and lake escapes, while the [Kashmir honeymoon guide](/travel/honeymoon-destinations/kashmir-honeymoon-guide) covers the same valley through a newlywed lens with different lodging priorities.
-The [Kashmir versus Manali comparison](/compare/kashmir-vs-manali) helps couples choosing between two classic Indian mountain trips, and the [travel hub](/travel) collects every LoveVerse destination guide in one place.
-For the question everyone eventually asks, our [proposal ideas](/proposal-ideas) and [best proposal destinations](/travel/best-proposal-destinations) pages are worth a read before you pack the ring, and [romantic date ideas](/date-ideas/romantic-date-ideas) keep the mood alive once you are home.`,
-    },
-  ],
+  {
+    title: "Why Kashmir Is One Of India's Most Romantic Destinations",
+    content: ""
+  },
+
+  {
+    title: "The Magic Of Dal Lake",
+    content: ""
+  },
+
+  {
+    title: "Living In A Traditional Houseboat",
+    content: ""
+  },
+
+  {
+    title: "The Beauty Of Srinagar",
+    content: ""
+  },
+
+  {
+    title: "The Romance Of Kashmiri Gardens",
+    content: ""
+  },
+
+  {
+    title: "Gulmarg: India's Winter Wonderland",
+    content: ""
+  },
+
+  {
+    title: "Gondola Rides Above The Himalayas",
+    content: ""
+  },
+
+  {
+    title: "The Beauty Of Pahalgam",
+    content: ""
+  },
+
+  {
+    title: "Sonamarg And Endless Mountain Landscapes",
+    content: ""
+  },
+
+  {
+    title: "Luxury Resorts And Romantic Stays",
+    content: ""
+  },
+
+  {
+    title: "Food, Culture And Kashmiri Hospitality",
+    content: ""
+  },
+
+  {
+    title: "Why Kashmir Is Perfect For Anniversaries",
+    content: ""
+  },
+
+  {
+    title: "Best Romantic Experiences For Couples",
+    content: ""
+  },
+
+  {
+    title: "Why Couples Fall In Love With Kashmir",
+    content: ""
+  },
+
+  {
+    title: "Best Time To Visit Kashmir",
+    content: ""
+  },
+
+  {
+    title: "LoveVerse Final Thoughts",
+    content: ""
+  }
+],
 
   faqs: [
-    {
-      question: "Is Kashmir good for couples?",
-      answer: "Yes. Kashmir is widely regarded as one of India's most romantic destinations thanks to its lakes, mountains, houseboats and breathtaking natural beauty.",
-    },
-    {
-      question: "How many days are ideal for Kashmir?",
-      answer: "Most couples spend between 5 and 7 days exploring Srinagar, Gulmarg and Pahalgam. Five days covers the highlights; six or seven adds Sonamarg or a slow day.",
-    },
-    {
-      question: "Which place is most romantic in Kashmir?",
-      answer: "Dal Lake, Gulmarg and Pahalgam are considered the most romantic spots: a shikara ride on the lake, the gondola meadow in snow or flowers, and riverside evenings in Pahalgam.",
-    },
-    {
-      question: "What is the best season to visit Kashmir?",
-      answer: "Spring and summer offer lush landscapes and tulip season, autumn brings golden chinar leaves, and winter provides deep snow and skiing in Gulmarg. Choose by the experience you want.",
-    },
-    {
-      question: "How does the Gulmarg gondola work?",
-      answer: "The gondola runs in two phases, to Kongdoori and on toward Apharwat Peak, with separate tickets issued through the government's official online portal. Morning slots sell out in peak snow season, so book ahead and carry your ID.",
-    },
-    {
-      question: "Should couples stay on a houseboat or in a hotel?",
-      answer: "Do both if you can. One night on a moored Dal Lake houseboat gives the signature experience, while hotels in town and the valleys are warmer, quieter and easier for early starts.",
-    },
-    {
-      question: "Do I need a permit to visit Kashmir?",
-      answer: "The standard Srinagar, Gulmarg, Pahalgam and Sonamarg circuit does not require special permits for Indian or most foreign visitors, but requirements can change, so check current government travel advice before you book.",
-    },
+  {
+    question: "Is Kashmir good for couples?",
+    answer:
+    "Yes. Kashmir is widely regarded as one of India's most romantic destinations thanks to its lakes, mountains, houseboats and breathtaking natural beauty."
+  },
+
+{
+  question: "How many days are ideal for Kashmir?",
+  answer:
+    "Most couples spend between 5 and 7 days exploring Srinagar, Gulmarg and Pahalgam."
+},
+
+{
+  question: "Which place is most romantic in Kashmir?",
+  answer:
+    "Dal Lake, Gulmarg and Pahalgam are considered the most romantic destinations in Kashmir."
+},
+
+  {
+    question: "What is the best season to visit Kashmir?",
+    answer:
+      "Spring and summer offer lush landscapes while winter provides magical snowfall experiences."
+  }
   ],
-  sources: [
-    {
-      label: "Department of Tourism, Jammu & Kashmir",
-      url: "https://jandktourism.jk.gov.in/",
-    },
-    {
-      label: "J&K Tourism Development Corporation",
-      url: "https://jktdc.co.in/",
-    },
-  ],
+
   storyIntro: `
 Some destinations are beautiful.
 

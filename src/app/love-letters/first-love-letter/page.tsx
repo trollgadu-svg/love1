@@ -1,28 +1,37 @@
 import type { Metadata } from "next";
+import { getSEOTitle } from '@/lib/seo-utils';
 import LoveLettersCategoryPage from "@/components/loveLetters/LoveLettersCategoryPage";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title: "First Love Letters: 15+ Examples & How to Write One | LoveVerse",
+  title:"15+ Best First Love Letters – Express Your Feelings | LoveVerse",
 
   description:
-    "Explore 15 first love letter examples for a crush, girlfriend, boyfriend, or someone special, plus a simple four-step guide and short messages to make your first confession personal.",
+    "Discover 15 first love letter examples, heartfelt templates, and romantic messages to express your feelings for the first time. Find ready-to-use letters for your girlfriend, boyfriend, crush, or someone special.",
 
   keywords: [
     "first love letter",
     "first love letters",
     "first love letter examples",
-    "first love letter to a girlfriend",
-    "first love letter to a boyfriend",
-    "first love letter to a crush",
-    "sweet first love letter",
-    "deep first love letter",
-    "short first love letter",
-    "first love confession letter",
+    "first love letter in english",
+    "first love letter to girlfriend",
+    "first love letter to boyfriend",
+    "first love letter to crush",
+    "first romantic letter",
+    "love letter for first love",
+    "love letter first time",
+    "first proposal letter",
+    "love confession letter",
+    "romantic first message",
+    "heart touching first love letter",
+    "first love message",
+    "love letter template",
+    "beginner love letter",
+    "romantic letter examples",
     "how to write a first love letter",
-    "first love letter ideas",
-    "first love letter messages",
+    "love confession message",
   ],
 
   authors: [
@@ -58,10 +67,10 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "First Love Letters: 15+ Examples and Writing Tips | LoveVerse",
+      "15+ First Love Letter Examples – How to Express Your Feelings (2026) | LoveVerse",
 
     description:
-      "Find first love letter examples for a crush, girlfriend, or boyfriend, with short messages and practical tips for expressing your feelings.",
+      "Read heartfelt first love letter examples, romantic confession letters, and ready-to-copy templates to express your feelings with confidence.",
 
     url:
       "https://www.myloveverse.com/love-letters/first-love-letter",
@@ -85,10 +94,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "First Love Letters: 15+ Examples and Writing Tips | LoveVerse",
+    title: "15+ Best First Love Letters – Express Your Feelings (2026) | LoveVerse",
 
     description:
-      "Read first love letter examples for a crush, girlfriend, or boyfriend, and learn how to make your first message feel personal.",
+      "Discover first love letter examples, romantic confession messages, and heartfelt templates to express your feelings for the first time.",
 
     images: ["/og/first-love-letter.jpg"],
   },

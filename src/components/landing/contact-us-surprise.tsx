@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import {
@@ -9,34 +9,46 @@ import {
   Sparkles,
   Check,
   Lock,
+  Music,
   Camera,
   Star,
   Shield,
   Globe,
   Clock,
+  Share2,
   Smartphone,
   Palette,
   Pen,
   BookHeart,
   Infinity as InfinityIcon,
   Eye,
+  EyeOff,
   Feather,
   Diamond,
   Gift,
+  Image as ImageIcon,
+  Video,
+  ShieldCheck,
   Mail,
   Compass,
+  Quote,
+  Users,
+  Search,
   Gem,
+  BarChart3,
+  MapPin,
+  ExternalLink,
   Play,
   Headphones,
   Layout,
   QrCode,
   Timer,
   MessageCircle,
+  User,
 } from "lucide-react";
 import { Playfair_Display, Cormorant_Garamond } from "next/font/google";
 import { FaInstagram } from "react-icons/fa";
 import { SmartImage } from "@/components/ui/SmartImage";
-import { SUPPORT_EMAIL } from "@/lib/contact";
 
 const playfair = Playfair_Display({ subsets: ["latin"] });
 const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"] });
@@ -44,16 +56,20 @@ const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["300", "400"
 // ─── Floating Hearts Component ──────────────────────────────────────────────
 
 function FloatingHearts() {
-  const [hearts] = useState<Array<{id: number; x: number; delay: number; duration: number; size: number; opacity: number}>>(() =>
-    Array.from({ length: 20 }, (_, i) => ({
-      id: i,
-      x: Math.random() * 100,
-      delay: Math.random() * 5,
-      duration: 4 + Math.random() * 6,
-      size: 8 + Math.random() * 16,
-      opacity: 0.15 + Math.random() * 0.25,
-    }))
-  );
+  const [hearts, setHearts] = useState<Array<{id: number; x: number; delay: number; duration: number; size: number; opacity: number}>>([]);
+
+  useEffect(() => {
+    setHearts(
+      Array.from({ length: 20 }, (_, i) => ({
+        id: i,
+        x: Math.random() * 100,
+        delay: Math.random() * 5,
+        duration: 4 + Math.random() * 6,
+        size: 8 + Math.random() * 16,
+        opacity: 0.15 + Math.random() * 0.25,
+      }))
+    );
+  }, []);
 
   return (
     <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -84,16 +100,20 @@ function FloatingHearts() {
 // ─── Sparkle Particles ──────────────────────────────────────────────────────
 
 function SparkleParticles() {
-  const [sparkles] = useState<Array<{id: number; x: number; y: number; delay: number; duration: number; size: number}>>(() =>
-    Array.from({ length: 30 }, (_, i) => ({
-      id: i,
-      x: Math.random() * 100,
-      y: Math.random() * 100,
-      delay: Math.random() * 3,
-      duration: 2 + Math.random() * 3,
-      size: 2 + Math.random() * 4,
-    }))
-  );
+  const [sparkles, setSparkles] = useState<Array<{id: number; x: number; y: number; delay: number; duration: number; size: number}>>([]);
+
+  useEffect(() => {
+    setSparkles(
+      Array.from({ length: 30 }, (_, i) => ({
+        id: i,
+        x: Math.random() * 100,
+        y: Math.random() * 100,
+        delay: Math.random() * 3,
+        duration: 2 + Math.random() * 3,
+        size: 2 + Math.random() * 4,
+      }))
+    );
+  }, []);
 
   return (
     <div className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -636,7 +656,7 @@ export default function ContactSurprisePage() {
                     <BookHeart className="w-7 h-7 text-pink-400" />
                   </div>
                   <blockquote className={`${playfair.className} text-white text-[22px] sm:text-[28px] lg:text-[32px] leading-[1.3] tracking-[-0.02em] italic`}>
-                    “Every great love story deserves to be preserved — not just in memory, but in a form that can be revisited, felt, and shared across time.”
+                    "Every great love story deserves to be preserved — not just in memory, but in a form that can be revisited, felt, and shared across time."
                   </blockquote>
                   <div className="pt-2">
                     <p className="text-white/50 text-sm font-light tracking-wider uppercase">— The LoveVerse Manifesto</p>
@@ -731,7 +751,7 @@ export default function ContactSurprisePage() {
                 </div>
                 <h3 className={`${playfair.className} text-white text-[24px] sm:text-[28px] leading-[1.1] tracking-[-0.02em] mb-3`}>Love</h3>
                 <p className="text-white/50 text-sm leading-relaxed mb-4">
-                  Proposals, love letters, anniversary tributes, romantic surprises. The moments that make your partner’s heart skip a beat.
+                  Proposals, love letters, anniversary tributes, romantic surprises. The moments that make your partner's heart skip a beat.
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {["Proposals", "Anniversaries", "Love Letters", "Romantic Surprises"].map((tag) => (
@@ -996,7 +1016,7 @@ export default function ContactSurprisePage() {
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-pink-500/20 bg-gradient-to-r from-pink-500/5 to-rose-500/5 backdrop-blur-sm text-pink-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.25em] mb-6 shadow-sm">
               <Gift className="w-3.5 h-3.5" />
-              What’s Included
+              What's Included
             </div>
             <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               Everything You Need
@@ -1008,7 +1028,7 @@ export default function ContactSurprisePage() {
           </motion.div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 max-w-[1100px] mx-auto">
-            {whatIsIncluded.map((item) => (
+            {whatIsIncluded.map((item, index) => (
               <MiniInterfacePreview key={item.label} {...item} />
             ))}
           </div>
@@ -1115,7 +1135,7 @@ export default function ContactSurprisePage() {
             className="mt-10 sm:mt-14 text-center"
           >
             <p className={`${cormorant.className} text-gray-500 text-[17px] sm:text-[20px] italic font-light`}>
-              “The most intimate stories can stay between you two. The most inspiring ones can change the world.”
+              "The most intimate stories can stay between you two. The most inspiring ones can change the world."
             </p>
           </motion.div>
         </div>
@@ -1142,7 +1162,7 @@ export default function ContactSurprisePage() {
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Built to Last.</span>
             </h2>
             <p className="mt-4 text-white/40 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
-              Here’s why people trust us with their most precious stories.
+              Here's why people trust us with their most precious stories.
             </p>
           </motion.div>
 
@@ -1386,7 +1406,7 @@ export default function ContactSurprisePage() {
                 transition={{ duration: 0.6, delay: 0.7 }}
                 className="mt-10 sm:mt-14 text-white/20 text-xs sm:text-sm max-w-[500px] mx-auto leading-relaxed"
               >
-                One conversation is all it takes. Message us today and let’s create something beautiful together.
+                One conversation is all it takes. Message us today and let's create something beautiful together.
               </motion.p>
             </div>
           </motion.div>
@@ -1418,7 +1438,7 @@ export default function ContactSurprisePage() {
               <ul className="space-y-3">
                 <li><Link href="/contact" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Contact Us</Link></li>
                 <li><a href="https://www.instagram.com/myloveverseofficial/" target="_blank" rel="noreferrer" className="text-gray-500 text-sm hover:text-pink-400 transition-colors flex items-center gap-2"><FaInstagram className="w-3.5 h-3.5" /> Instagram</a></li>
-                <li><a href={`mailto:${SUPPORT_EMAIL}`} className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Email Us</a></li>
+                <li><a href="mailto:loveverse.support@gmail.com" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Email Us</a></li>
               </ul>
             </div>
 

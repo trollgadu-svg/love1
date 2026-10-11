@@ -6,6 +6,7 @@ import { SmartImage } from "@/components/ui/SmartImage";
 import { TravelDestination } from "@/types/travel";
 import {
   ArrowRight,
+  Heart,
   MapPin,
 } from "lucide-react";
 
@@ -88,6 +89,36 @@ export default function TravelCard({
             "
             >
               {destination.country}
+            </div>
+
+          </div>
+
+          {/* Romance Score */}
+
+          <div className="absolute bottom-6 right-6">
+
+            <div
+              className="
+              flex
+              items-center
+              gap-2
+              px-4
+              py-2
+              rounded-full
+              bg-black/30
+              backdrop-blur-xl
+              text-white
+              font-black
+              text-sm
+            "
+            >
+              <Heart
+                size={14}
+                fill="white"
+              />
+
+              {destination.romanceScore}/10
+
             </div>
 
           </div>

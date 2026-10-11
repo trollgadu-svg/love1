@@ -775,7 +775,7 @@ const WhatIsAttachmentTheory = memo(function WhatIsAttachmentTheory() {
               Origins of Attachment Theory
             </h3>
             <p className="text-base sm:text-lg leading-relaxed">Attachment theory was pioneered by British psychologist John Bowlby in the mid-20th century, who proposed that the bonds formed between infants and their primary caregivers have a profound impact on social, emotional, and cognitive development throughout life. Bowlby suggested that children are biologically predisposed to form attachments as a survival mechanism — staying close to a caregiver ensures protection, food, and safety.</p>
-            <p className="mt-5 text-base sm:text-lg leading-relaxed">Later, psychologist Mary Ainsworth expanded on Bowlby&apos;s work through her famous &ldquo;Strange Situation&rdquo; experiment, which identified distinct patterns of attachment in children: secure, anxious-ambivalent, and avoidant. A fourth category — disorganized attachment (later called fearful-avoidant) — was added by researchers Main and Solomon. These foundational categories form the basis of adult attachment styles we recognize today.</p>
+            <p className="mt-5 text-base sm:text-lg leading-relaxed">Later, psychologist Mary Ainsworth expanded on Bowlby's work through her famous &ldquo;Strange Situation&rdquo; experiment, which identified distinct patterns of attachment in children: secure, anxious-ambivalent, and avoidant. A fourth category — disorganized attachment (later called fearful-avoidant) — was added by researchers Main and Solomon. These foundational categories form the basis of adult attachment styles we recognize today.</p>
           </motion.div>
 
           <motion.div
@@ -826,7 +826,7 @@ const WhatIsAttachmentTheory = memo(function WhatIsAttachmentTheory() {
               Why Attachment Matters
             </h3>
             <p className="text-base sm:text-lg leading-relaxed">Understanding your attachment style is one of the most powerful tools for personal and relationship growth. It sheds light on why you react the way you do in relationships, why certain patterns keep repeating, and how to break free from cycles that no longer serve you. Attachment science offers a compassionate, non-judgmental framework for understanding yourself and your partner.</p>
-            <p className="mt-5 text-base sm:text-lg leading-relaxed">Whether you&apos;re single, dating, or in a long-term partnership, knowing your attachment style can transform how you navigate love, conflict, and connection. It&apos;s not about labeling or limiting yourself — it&apos;s about gaining awareness that opens the door to healing, growth, and more fulfilling relationships.</p>
+            <p className="mt-5 text-base sm:text-lg leading-relaxed">Whether you're single, dating, or in a long-term partnership, knowing your attachment style can transform how you navigate love, conflict, and connection. It's not about labeling or limiting yourself — it's about gaining awareness that opens the door to healing, growth, and more fulfilling relationships.</p>
           </motion.div>
         </div>
       </div>
@@ -1186,7 +1186,7 @@ const RelatedArticlesSection = memo(function RelatedArticlesSection() {
     { href: "/relationship-advice/trust/how-to-build-trust-in-a-relationship", label: "How to Build Trust in a Relationship", category: "Trust" },
     { href: "/relationship-advice/trust/relationship-anxiety", label: "Understanding Relationship Anxiety", category: "Anxiety" },
     { href: "/relationship-advice/dating-tips/how-to-talk-to-your-crush", label: "How to Talk to Your Crush", category: "Dating Advice" },
-    { href: "/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide", label: "How to Get Over a Breakup", category: "Breakups" },
+    { href: "/relationship-advice/breakups/how-to-get-over-a-breakup", label: "How to Get Over a Breakup", category: "Breakups" },
     { href: "/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy", label: "How to Build Emotional Intimacy", category: "Intimacy" },
     { href: "/relationship-advice/conflict-resolution/how-to-resolve-conflict", label: "How to Resolve Conflict in Relationships", category: "Conflict" },
     { href: "/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship", label: "How to Stop Overthinking in Relationships", category: "Trust" },
@@ -1749,7 +1749,7 @@ export default function AttachmentStyleTestPage() {
                   Your <span className="text-[#C6A969]">Results</span>
                 </motion.h2>
                 <p className="text-base sm:text-lg text-[#64748B]">
-                  Here&apos;s how you scored across the four attachment styles
+                  Here's how you scored across the four attachment styles
                 </p>
               </div>
 
@@ -1836,12 +1836,8 @@ export default function AttachmentStyleTestPage() {
                           {ATTACHMENT_INFO[result].label}
                         </span>
                       </h3>
-                      <p className="mb-4 max-w-md mx-auto text-base sm:text-lg text-[#64748B] leading-relaxed">
+                      <p className="mb-6 max-w-md mx-auto text-base sm:text-lg text-[#64748B] leading-relaxed">
                         {ATTACHMENT_INFO[result].description}
-                      </p>
-                      <p className="mx-auto max-w-md text-xs sm:text-sm text-[#94A3B8]">
-                        For self-reflection only — this result is informational
-                        and is not a diagnosis or psychological assessment.
                       </p>
                     </div>
 
@@ -1881,30 +1877,30 @@ export default function AttachmentStyleTestPage() {
                       <div className="space-y-4 text-sm sm:text-base text-[#64748B] leading-relaxed">
                         {result === "secure" && (
                           <>
-                            <p><strong className="text-[#334155]">For dating:</strong> Your secure foundation is attractive. Don&apos;t settle for partners who can&apos;t meet you at your level of emotional availability.</p>
+                            <p><strong className="text-[#334155]">For dating:</strong> Your secure foundation is attractive. Don't settle for partners who can't meet you at your level of emotional availability.</p>
                             <p><strong className="text-[#334155]">For partnerships:</strong> Use your security to create a safe space where your partner can grow. Your calm presence is healing.</p>
                             <p><strong className="text-[#334155]">Communication:</strong> Continue being direct and open. Help your partner feel safe enough to express their needs too.</p>
                           </>
                         )}
                         {result === "anxious" && (
                           <>
-                            <p><strong className="text-[#334155]">For dating:</strong> Notice when you&apos;re over-functioning to keep someone&apos;s interest. Let relationships unfold naturally.</p>
-                            <p><strong className="text-[#334155]">For partnerships:</strong> Practice self-soothing before seeking reassurance. Your partner&apos;s need for space isn&apos;t about you.</p>
+                            <p><strong className="text-[#334155]">For dating:</strong> Notice when you're over-functioning to keep someone's interest. Let relationships unfold naturally.</p>
+                            <p><strong className="text-[#334155]">For partnerships:</strong> Practice self-soothing before seeking reassurance. Your partner's need for space isn't about you.</p>
                             <p><strong className="text-[#334155]">Communication:</strong> Use &ldquo;I feel&rdquo; statements instead of protest behaviors. Ask for what you need directly.</p>
                           </>
                         )}
                         {result === "avoidant" && (
                           <>
-                            <p><strong className="text-[#334155]">For dating:</strong> Notice when you&apos;re pulling away because things feel &ldquo;too close.&rdquo; Stay a little longer in discomfort.</p>
-                            <p><strong className="text-[#334155]">For partnerships:</strong> Small daily acts of vulnerability build intimacy over time. You don&apos;t have to share everything at once.</p>
+                            <p><strong className="text-[#334155]">For dating:</strong> Notice when you're pulling away because things feel &ldquo;too close.&rdquo; Stay a little longer in discomfort.</p>
+                            <p><strong className="text-[#334155]">For partnerships:</strong> Small daily acts of vulnerability build intimacy over time. You don't have to share everything at once.</p>
                             <p><strong className="text-[#334155]">Communication:</strong> Let your partner know when you need space—frame it as self-care, not rejection.</p>
                           </>
                         )}
                         {result === "fearful-avoidant" && (
                           <>
                             <p><strong className="text-[#334155]">For dating:</strong> Go slow. Consistency from a safe partner can help you build trust. Notice when fear drives your decisions.</p>
-                            <p><strong className="text-[#334155]">For partnerships:</strong> Communicate your mixed feelings without shame. &ldquo;I want closeness AND I&apos;m scared&rdquo; is honest and relatable.</p>
-                            <p><strong className="text-[#334155]">Communication:</strong> Name your pattern to your partner. When they understand the push-pull isn&apos;t about them, it creates space for healing.</p>
+                            <p><strong className="text-[#334155]">For partnerships:</strong> Communicate your mixed feelings without shame. &ldquo;I want closeness AND I'm scared&rdquo; is honest and relatable.</p>
+                            <p><strong className="text-[#334155]">Communication:</strong> Name your pattern to your partner. When they understand the push-pull isn't about them, it creates space for healing.</p>
                           </>
                         )}
                       </div>
@@ -1920,29 +1916,6 @@ export default function AttachmentStyleTestPage() {
                         {result === "anxious" && "You may feel drawn to avoidant partners because the chase feels familiar. Consider dating securely attached individuals who can offer the consistent reassurance you need without playing hot-and-cold."}
                         {result === "avoidant" && "You may feel drawn to anxious partners who pursue you, but this often creates a push-pull dynamic. Consider dating securely attached individuals who respect your independence while offering steady warmth."}
                         {result === "fearful-avoidant" && "You may oscillate between intense chemistry and withdrawal. Seek partners who are patient, consistent, and emotionally safe. Avoid relationships that feel like a roller coaster—they activate your attachment fears."}
-                      </p>
-                    </div>
-
-                    {/* Attachment style guide links */}
-                    <div className="bg-white/90 backdrop-blur-sm border border-[rgba(255,221,180,0.45)] rounded-[20px] p-6 sm:p-8 mb-6 sm:mb-8">
-                      <h4 className="text-[#0F172A] font-semibold text-base sm:text-lg mb-2 flex items-center gap-2">
-                        <BookOpen className="w-5 h-5 text-[#C6A969]" /> Read the attachment style guides
-                      </h4>
-                      <p className="text-sm text-[#64748B] mb-4">
-                        Each guide explains one pattern in depth — how it shows
-                        up in dating, conflict, and long-term relationships,
-                        with practical steps and partner guidance.
-                      </p>
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                        <Link href="/attachment-style/secure" className="text-sm px-4 py-2.5 rounded-xl bg-[#FFF9F6] border border-[rgba(255,221,180,0.45)] text-[#334155] hover:text-[#C6A969] hover:border-[rgba(198,169,105,0.3)] transition-all font-medium">Secure Attachment Guide</Link>
-                        <Link href="/attachment-style/anxious" className="text-sm px-4 py-2.5 rounded-xl bg-[#FFF9F6] border border-[rgba(255,221,180,0.45)] text-[#334155] hover:text-[#C6A969] hover:border-[rgba(198,169,105,0.3)] transition-all font-medium">Anxious Attachment Guide</Link>
-                        <Link href="/attachment-style/avoidant" className="text-sm px-4 py-2.5 rounded-xl bg-[#FFF9F6] border border-[rgba(255,221,180,0.45)] text-[#334155] hover:text-[#C6A969] hover:border-[rgba(198,169,105,0.3)] transition-all font-medium">Avoidant Attachment Guide</Link>
-                        <Link href="/attachment-style/fearful-avoidant" className="text-sm px-4 py-2.5 rounded-xl bg-[#FFF9F6] border border-[rgba(255,221,180,0.45)] text-[#334155] hover:text-[#C6A969] hover:border-[rgba(198,169,105,0.3)] transition-all font-medium">Fearful-Avoidant Attachment Guide</Link>
-                      </div>
-                      <p className="mt-4 text-sm">
-                        <Link href="/attachment-style" className="font-semibold text-[#C6A969] hover:underline">
-                          Compare all four styles on the attachment styles hub →
-                        </Link>
                       </p>
                     </div>
 

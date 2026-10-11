@@ -47,7 +47,7 @@ const destinations = [
     name: "Maldives",
     country: "Maldives",
     editorial: "Crystal-clear waters, overwater villas, and private island dining create the ultimate luxury romantic escape.",
-    href: "/travel/honeymoon-destinations/maldives-honeymoon-guide",
+    href: "/travel/romantic-destinations/maldives-honeymoon-guide",
     image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947431/rumman-amin-6iSZzFMKQbs-unsplash_mxhebc.jpg",
     gradient: "from-cyan-900/60 to-black/60",
   },

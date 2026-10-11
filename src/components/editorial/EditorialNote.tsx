@@ -5,7 +5,7 @@ interface EditorialNoteProps {
 }
 
 const DEFAULT_NOTE =
-  "LoveVerse stories may be original, editorially written, or inspired by common relationship experiences. They are intended for reflection and entertainment, and we do not present fictional or inspired narratives as verified real-world events unless a story clearly states otherwise.";
+  "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.";
 
 export default function EditorialNote({ note }: EditorialNoteProps) {
   const displayNote = note || DEFAULT_NOTE;

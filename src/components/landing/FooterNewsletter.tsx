@@ -2,15 +2,12 @@
 
 import { useState } from "react";
 import { ArrowRight } from "lucide-react";
-import { SUPPORT_EMAIL, buildMailtoLink } from "@/lib/contact";
 
 export default function FooterNewsletter() {
   const [email, setEmail] = useState("");
-  const mailtoHref = buildMailtoLink(
-    SUPPORT_EMAIL,
-    "LoveVerse Inquiry",
-    email ? `My email: ${email}` : undefined,
-  );
+  const mailtoHref = email
+    ? `mailto:loveverse.support@gmail.com?subject=LoveVerse%20Inquiry&body=My%20email:%20${encodeURIComponent(email)}`
+    : `mailto:loveverse.support@gmail.com?subject=LoveVerse%20Inquiry`;
 
   return (
     <div className="mt-4 flex items-center gap-2 overflow-hidden rounded-full border border-white/10 bg-white/5 backdrop-blur-xl max-w-[320px] w-full mx-auto lg:mx-0 p-1.5">

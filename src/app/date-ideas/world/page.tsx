@@ -719,7 +719,7 @@ const relatedGuides = [
   { name: "Relationship Advice", href: "/relationship-advice" },
   { name: "Anniversary Gifts", href: "/gifts/anniversary-gifts" },
   { name: "Luxury Romantic Gifts", href: "/gifts/luxury-romantic-gifts" },
-  { name: "Experience Gifts for Couples", href: "/gifts/experience-gifts" },
+  { name: "Experience Gifts for Couples", href: "/gifts/experience-gifts-for-couples" },
   { name: "Honeymoon Destinations", href: "/travel/honeymoon-destinations" },
 ];
 

@@ -472,7 +472,7 @@ export default function SeoContent() {
               { href: "/proposal-ideas", icon: Gem, title: "Proposal Ideas", desc: "Unforgettable ways to propose" },
               { href: "/date-ideas/india", icon: Landmark, title: "Date Ideas in India", desc: "Romantic dates across Indian cities" },
               { href: "/date-ideas/world", icon: Globe2, title: "Date Ideas Worldwide", desc: "International romantic experiences" },
-              { href: "/gifts/experience-gifts", icon: Gift, title: "Experience Gifts", desc: "Give the gift of an experience" },
+              { href: "/gifts/experience-gifts-for-couples", icon: Gift, title: "Experience Gifts", desc: "Give the gift of an experience" },
             ].map((item) => {
               const Icon = item.icon;
               return (

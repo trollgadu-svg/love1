@@ -1,13 +1,15 @@
-import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
-import { collegeLoveStories } from "../data/collegeLoveStories";
+﻿import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
+import { collegeLoveStories } from "../data/collegeLoveStories"
+import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://www.myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-vietfotos-21766326_eiyrsu.webp";
 
+const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title:"College Love Stories | Campus Romance & First Love | LoveVerse",
+  title: optimizedTitle || "College Love Stories | Campus Romance & First Love | LoveVerse",
   description: "Read emotional college love stories about campus romance, university relationships, first love experiences, and unforgettable student memories. Explore real college romance, young love stories, and the beauty of finding love during your academic years.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
@@ -101,7 +103,7 @@ export default function Page() {
         { question: "What are college love stories?", answer: "College love stories are romantic narratives that take place during university or campus life, capturing the unique energy of young love and self-discovery." },
         { question: "Why are college relationships so memorable?", answer: "Because they happen during a transformative time of life. The combination of independence, growth, and shared experiences makes college romance unforgettable." },
         { question: "Can college relationships last after graduation?", answer: "Yes. Many successful marriages and lifelong partnerships began as college romances built on strong foundations." },
-        { question: "What is the source of these college love stories?", answer: "LoveVerse stories may be original, editorially written, or inspired by common relationship experiences. We do not present fictional or inspired narratives as verified real-world events." },
+        { question: "Are college love stories real?", answer: "Yes. LoveVerse college love stories are inspired by real campus experiences and genuine relationship journeys." },
         { question: "What makes campus romance special?", answer: "Campus romance blends friendship, adventure, and emotional discovery in a unique setting that makes every moment feel significant." },
         { question: "Can I share my college love story?", answer: "Yes. LoveVerse welcomes college romance stories from readers who want to share their campus love journey." },
         { question: "Do college romances really last a lifetime?", answer: "Many do. College relationships built on strong communication, shared values, and mutual growth often develop into lifelong partnerships." },

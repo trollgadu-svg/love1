@@ -233,7 +233,6 @@ const nextConfig: NextConfig = {
       
       // Old travel route formats
       { source: '/travel/maldives-honeymoon-guide', destination: '/travel/honeymoon-destinations/maldives-honeymoon-guide', permanent: true },
-      { source: '/travel/romantic-destinations/maldives-honeymoon-guide', destination: '/travel/honeymoon-destinations/maldives-honeymoon-guide', permanent: true },
       { source: '/travel/santorini-romantic-guide', destination: '/travel/romantic-destinations/santorini-romance-guide', permanent: true },
       { source: '/travel/bali-romantic-guide', destination: '/travel/romantic-destinations/bali-for-couples', permanent: true },
       { source: '/travel/paris-for-couples', destination: '/travel/romantic-destinations/paris-for-couples', permanent: true },
@@ -267,14 +266,6 @@ const nextConfig: NextConfig = {
       { source: '/gifts/romantic-gifts', destination: '/gifts', permanent: true },
       { source: '/gifts/experience-gifts-for-couples', destination: '/gifts/experience-gifts', permanent: true },
       
-      // Phase 4 — Relationship content consolidations (exact/near duplicates & thin stubs)
-      { source: '/relationship-advice/communication/relationship-communication-tips', destination: '/relationship-advice/communication/how-to-strengthen-a-relationship', permanent: true },
-      { source: '/relationship-advice/breakups/how-to-get-over-a-breakup', destination: '/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide', permanent: true },
-      { source: '/relationship-advice/boundaries/healthy-boundaries-in-relationships', destination: '/relationship-advice/boundaries/healthy-relationship-boundaries', permanent: true },
-
-      // Phase 5 — Attachment-style cluster consolidation (thin stub → hub)
-      { source: '/relationship-advice/attachment-styles/attachment-styles-in-relationships', destination: '/attachment-style', permanent: true },
-
       // Other page redirects
       { source: '/wedding-planning', destination: '/gifts/wedding-gifts', permanent: true },
       { source: '/bedtime-stories', destination: '/love-stories', permanent: true },

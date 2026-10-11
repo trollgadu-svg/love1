@@ -15,7 +15,9 @@ export const emotionalStories = [
     excerpt:
       "Some people leave memories behind that never truly disappear.",
 
-    readingTime: "13 min read",
+    readingTime: "13 min read",
+
+    views: "118K",
 
     featured: true,
 
@@ -40,7 +42,9 @@ export const emotionalStories = [
 
     favoriteQuote: "Some people become memories. But some memories quietly become part of who we are forever.",
 
-    engagementQuestion: "Have you ever found yourself looking for someone in crowds long after they've gone? Share your story with us.",
+    engagementQuestion: "Have you ever found yourself looking for someone in crowds long after they've gone? Share your story with us.",
+
+    editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
 
     sections: [
       {
@@ -212,7 +216,9 @@ But some memories quietly become part of who we are forever.
   excerpt:
     "Sometimes life separates two people who never stopped loving each other.",
 
-  readingTime: "15 min read",
+  readingTime: "15 min read",
+
+  views: "126K",
 
   featured: true,
 
@@ -506,7 +512,9 @@ image:
 excerpt:
 "Some words stay trapped in our hearts long after the person they were meant for is gone.",
 
-readingTime: "16 min read",
+readingTime: "16 min read",
+
+views: "134K",
 
 featured: true,
 
@@ -521,7 +529,8 @@ seoDescription:
 
   datePublished: "2025-09-20",
   dateModified: "2026-04-15",
-  tags: ["regret", "missed chances", "unsent message", "lost love", "emotional regret", "what could have been", "unspoken words"],
+  tags: ["regret", "missed chances", "unsent message", "lost love", "emotional regret", "what could have been", "unspoken words"],
+  editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
   themes: ["Regret", "Lost Love", "Missed Chances", "Unspoken Words", "Emotional Healing"],
   emotionalIntensity: 5,
   mood: "Reflective & Deeply Emotional",
@@ -906,7 +915,9 @@ But some words stay with us forever.
   excerpt:
     "Years later, the bench remained exactly where we left it, but everything else had changed.",
 
-  readingTime: "17 min read",
+  readingTime: "17 min read",
+
+  views: "142K",
 
   featured: true,
 
@@ -921,7 +932,8 @@ But some words stay with us forever.
 
   datePublished: "2025-08-15",
   dateModified: "2026-03-10",
-  tags: ["first love", "growing apart", "nostalgic love story", "memories", "returning to the past", "emotional healing", "bench"],
+  tags: ["first love", "growing apart", "nostalgic love story", "memories", "returning to the past", "emotional healing", "bench"],
+  editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
   themes: ["First Love", "Growing Apart", "Nostalgia", "Memories", "Emotional Healing"],
   emotionalIntensity: 4,
   mood: "Nostalgic & Bittersweet",
@@ -1288,7 +1300,9 @@ image:
 excerpt:
 "Years have passed, yet some numbers remain permanently written in the heart.",
 
-readingTime: "18 min read",
+readingTime: "18 min read",
+
+views: "156K",
 
 featured: true,
 
@@ -1303,7 +1317,8 @@ seoDescription:
 
   datePublished: "2025-10-05",
   dateModified: "2026-05-20",
-  tags: ["first love", "lost connection", "phone number", "memories", "wrong number", "destiny", "what if"],
+  tags: ["first love", "lost connection", "phone number", "memories", "wrong number", "destiny", "what if"],
+  editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
   themes: ["First Love", "Lost Connection", "Destiny", "Memories", "What If"],
   emotionalIntensity: 5,
   mood: "Nostalgic & Emotional",
@@ -1715,7 +1730,9 @@ image:
 excerpt:
 "A forgotten letter hidden inside an old book brought back an entire chapter of love I thought time had erased.",
 
-readingTime: "19 min read",
+readingTime: "19 min read",
+
+views: "167K",
 
 featured: true,
 
@@ -1730,7 +1747,8 @@ seoDescription:
 
   datePublished: "2025-11-01",
   dateModified: "2026-06-01",
-  tags: ["letter", "first love", "lost memories", "college love", "old book", "reminiscing", "love letter", "second chances", "time capsule"],
+  tags: ["letter", "first love", "lost memories", "college love", "old book", "reminiscing", "love letter", "second chances", "time capsule"],
+  editorialNote: "This story is an original LoveVerse narrative inspired by real emotions and relationship experiences. Characters and events may be adapted for storytelling while reflecting authentic relationship dynamics.",
   themes: ["First Love", "Lost Memories", "College Romance", "Time Capsule", "Forgiveness"],
   emotionalIntensity: 5,
   mood: "Nostalgic & Heartwarming",

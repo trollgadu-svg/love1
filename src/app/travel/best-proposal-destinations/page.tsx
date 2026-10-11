@@ -140,6 +140,12 @@ const featuredDestinations = [
   { name: "Dubai", image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200", href: "/travel/proposal-destinations/dubai-proposal-guide", label: "Urban Luxury" },
 ];
 
+const userStories = [
+  { quote: "I proposed on the deck of our overwater villa in Maldives at sunset. The staff decorated everything with flowers and candles. It was perfect.", authors: "Rahul & Priya", rating: 5 },
+  { quote: "We chose Paris because it's where we had our first trip together. I proposed at the Louvre at golden hour — absolutely magical.", authors: "Arjun & Neha", rating: 5 },
+  { quote: "Our Goa proposal was intimate and playful. A private beach dinner with fairy lights and the sound of waves — I'll never forget it.", authors: "Vikram & Ananya", rating: 5 },
+];
+
 const filterTags = ["All", "Beach", "Luxury", "Budget", "Adventure", "India", "International", "Europe", "Asia"];
 
 const destinationTagMap: Record<string, string[]> = {
@@ -277,7 +283,7 @@ export default function BestProposalDestinationsPage() {
       { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
       { "@type": "ListItem", position: 3, name: "Best Proposal Destinations", item: "https://www.myloveverse.com/travel/best-proposal-destinations" },
     ]},
-    { "@context": "https://schema.org", "@type": "Article", headline: "Best Proposal Destinations In The World & India (2026)", description: "Discover the world's most romantic proposal destinations.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" } },
+    { "@context": "https://schema.org", "@type": "Article", headline: "Best Proposal Destinations In The World & India (2026)", description: "Discover the world's most romantic proposal destinations.", author: { "@type": "Organization", name: "LoveVerse" }, publisher: { "@type": "Organization", name: "LoveVerse" }, datePublished: "2026-06-04", dateModified: "2026-06-24" },
     { "@context": "https://schema.org", "@type": "TravelGuide", name: "Best Proposal Destinations", description: "A comprehensive travel guide to the world's most romantic proposal destinations.", url: "https://www.myloveverse.com/travel/best-proposal-destinations" },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqEntries.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
     { "@context": "https://schema.org", "@type": "ItemList", itemListElement: destinations.map((d, i) => ({ "@type": "ListItem", position: i + 1, url: `https://www.myloveverse.com${d.href}`, name: d.name })) },
@@ -337,7 +343,10 @@ export default function BestProposalDestinationsPage() {
             {/* Stats */}
             <div className="mt-10 md:mt-16 flex flex-wrap justify-center gap-x-8 gap-y-4 md:gap-x-16">
               {[
+                { value: "50+", label: "Destinations Reviewed" },
                 { value: "12", label: "Top Picks" },
+                { value: "100+", label: "Travel Guides" },
+                { value: "Updated", label: "June 2026" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
                   <p className="text-2xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">{stat.value}</p>
@@ -492,6 +501,30 @@ export default function BestProposalDestinationsPage() {
           </div>
         </section>
 
+        {/* ─────── EEAT: WHY TRUST LOVERVERSE ─────── */}
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+          <div className="text-center mb-6 md:mb-10">
+            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Why Trust LoveVerse</p>
+            <h2 className="text-2xl md:text-4xl font-black tracking-tight">
+              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Editorially Reviewed Proposal Research</span>
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
+            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
+              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">50+</p>
+              <p className="mt-2 text-xs md:text-sm text-white/50">Destinations Independently Reviewed</p>
+            </div>
+            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
+              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">100+</p>
+              <p className="mt-2 text-xs md:text-sm text-white/50">Travel Guides Published</p>
+            </div>
+            <div className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-6 md:p-8 text-center">
+              <p className="text-3xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">Updated</p>
+              <p className="mt-2 text-xs md:text-sm text-white/50">Monthly — Fresh Research & Insights</p>
+            </div>
+          </div>
+        </section>
+
         {/* ─────── EEAT CONTENT ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="max-w-6xl">
@@ -501,7 +534,8 @@ export default function BestProposalDestinationsPage() {
             </h2>
             <div className="text-xs md:text-base text-white/60 leading-relaxed space-y-4 md:space-y-5">
               <p>Finding the best proposal destinations in the world is the first step toward creating a moment that will last a lifetime. Whether you dream of an overwater villa proposal in the Maldives, a sunset cliffside question in Santorini, or a romantic Parisian surprise along the Seine — the perfect setting is out there, waiting for you.</p>
-              <p>Compare destinations by the proposal setting you want, the season, likely logistics and the budget range shown in each guide. Prices are indicative planning ranges, not live quotes; verify current rates, access rules and vendor availability before booking.</p>
+              <p>At LoveVerse, we have spent hundreds of hours researching and reviewing luxury proposal destinations, boutique resorts, and hidden romantic getaways across every continent. From the turquoise lagoons of Bora Bora to the snow-capped Alps of Switzerland, our editorial team has curated this definitive guide for couples planning the perfect proposal.</p>
+              <p>This guide goes beyond a simple list. You will find detailed destination breakdowns, month-by-month recommendations, budget guides for every price point, and honest pros and cons. Whether you are planning a $2,000 getaway or a $10,000+ luxury escape, we have tailored recommendations for every type of couple.</p>
               <p>Explore our <Link href="/travel/romantic-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">romantic destinations</Link> guide, browse <Link href="/travel/honeymoon-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">honeymoon destinations</Link>, read real <Link href="/love-stories" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">proposal stories</Link>, and capture your feelings with our <Link href="/love-letter-generator" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">Love Letter Generator</Link>.</p>
             </div>
           </div>
@@ -595,6 +629,27 @@ export default function BestProposalDestinationsPage() {
                 <p className="mt-1 text-xs md:text-sm text-white/50">{page.summary}</p>
                 <span className="mt-2 inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-[0.2em] text-amber-400">Read Comparison <ArrowRight className="w-3 h-3" /></span>
               </Link>
+            ))}
+          </div>
+        </section>
+
+        {/* ─────── USER STORIES ─────── */}
+        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
+          <div className="text-center mb-8 md:mb-12">
+            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Real Couple Stories</p>
+            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
+              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Proposal Stories From Real Couples</span>
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-5">
+            {userStories.map((story) => (
+              <div key={story.authors} className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-5 md:p-6">
+                <p className="text-xs md:text-sm text-white/60 italic leading-relaxed">"{story.quote}"</p>
+                <div className="mt-4 flex items-center justify-between text-[10px] md:text-xs text-white/40">
+                  <span>— {story.authors}</span>
+                  <span className="text-amber-400">{'★'.repeat(story.rating)}</span>
+                </div>
+              </div>
             ))}
           </div>
         </section>

@@ -78,7 +78,7 @@ export default function DateIdeaOverview({ idea }: Props) {
                 if (mapped) {
                   return <>{mapped.inr}<br/><span className="text-sm font-medium text-amber-400/60">({mapped.usd})</span></>;
                 }
-                return <span className="text-sm font-medium text-white/70">{idea.budget}</span>;
+                return idea.budget;
               })()}
             </span>
           </div>
