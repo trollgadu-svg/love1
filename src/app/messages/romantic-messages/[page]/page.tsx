@@ -7,7 +7,7 @@ import { romantic_messages } from "../romantic-messagesMessages";
 
 const PAGE_SIZE = 50;
 const pageTitles: Record<number, string> = {"1":"Romantic Messages | LoveVerse"};
-const pageDescriptions: Record<number, string> = {"1":"Discover 500+ romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship."};
+const pageDescriptions: Record<number, string> = {"1":"Discover 150 romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship."};
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(romantic_messages.length / PAGE_SIZE);
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function MessagesCategoryPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
   const start = (currentPage - 1) * PAGE_SIZE;
   const end = start + PAGE_SIZE;
   const messages = romantic_messages.slice(start, end);
@@ -61,13 +61,13 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   return (
     <>
       {/* WebPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Romantic Messages", description: "Discover 500+ romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Romantic Messages", description: "Discover 150 romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
       {/* Organization Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png", description: "Premium relationship messages, love quotes and romantic content for couples.", sameAs: [] }) }} />
       {/* Speakable Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Romantic Messages", speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", ".speakable"] }, url: pageUrl }) }} />
       {/* CollectionPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Romantic Messages", description: "Discover 500+ romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Romantic Messages", description: "Discover 500+ romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship." } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Romantic Messages", description: "Discover 150 romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Romantic Messages", description: "Discover 150 romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship." } }) }} />
       {/* Breadcrumb Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://www.myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "Romantic Messages", item: pageUrl } ] }) }} />
       {/* FAQ Schema */}
@@ -77,11 +77,10 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
       {/* DefinedTermSet Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "DefinedTermSet", name: "Romantic Keywords", description: "Semantic keyword cluster for romantic messages", hasDefinedTerm: ["romantic messages","passionate love texts","romance notes","heartfelt romantic texts","deep love messages","sexy love texts","romantic texts for him","romantic texts for her","love messages for partner","romantic SMS","romantic love notes","passionate messages","seductive texts","romantic paragraphs","romantic long texts","love letters romantic","romantic text messages","romantic quotes","romantic wishes","romantic good morning texts","romantic good night texts","romantic love poems","expressing love texts","romantic relationship messages","passionate romance texts","heart melting messages","romantic words","romantic sayings","romantic captions","romantic Instagram captions","romantic WhatsApp status","romantic messages for boyfriend","romantic messages for girlfriend","romantic messages for husband","romantic messages for wife","LoveVerse romantic messages","romantic love collection","romantic evening texts","romantic surprise texts"].map((kw) => ({ "@type": "DefinedTerm", name: kw, inDefinedTermSet: "Romantic Keywords" })) }) }} />
       {/* ImageObject Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/romantic-messages-og.jpg", width: 1200, height: 630, caption: "Romantic Messages - LoveVerse", description: "Discover 500+ romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship." }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/romantic-messages-og.jpg", width: 1200, height: 630, caption: "Romantic Messages - LoveVerse", description: "Discover 150 romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship." }) }} />
       {/* SearchAction Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", url: "https://www.myloveverse.com", potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" }, "query-input": "required name=search_term_string" } }) }} />
       <div className="relative overflow-hidden bg-[#FAF8F5]">
-        <MessageCollectionPage title="Romantic Messages" description="Discover 500+ romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship." tag="Romance Collection" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/romantic-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Romantic" />
+        <MessageCollectionPage title="Romantic Messages" description="Discover 150 romantic messages, passionate love texts and heartfelt romance notes to ignite the spark in your relationship." tag="Romance Collection" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/romantic-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Romantic" />
       </div>
     </>
   );

@@ -242,13 +242,13 @@ export const proposalQuotes = [
   "You are my greatest source of happiness.",
 
   "My heart feels lucky to have found you.",
-  "You make every day feel like a blessing.",
+
   "I want to build a world filled with love and you.",
   "You are the calm behind my strongest storms.",
   "My favorite place will always be beside you.",
   "You make every chapter of life more meaningful.",
   "I want to wake up grateful for you every day.",
-  "You are the reason my heart feels alive.",
+
   "My soul feels understood by yours.",
   "You make every moment brighter.",
 
@@ -309,21 +309,21 @@ export const proposalQuotes = [
 
   "My future became more beautiful the day I met you.",
   "You make every heartbeat feel meaningful.",
-  "I want forever to sound like your laughter.",
+
   "You are my favorite person to imagine the future with.",
   "My soul feels lighter because of your love.",
   "You make every memory more precious.",
   "I want to spend forever creating beautiful moments together.",
   "You are the person my heart never stops choosing.",
-  "My life feels complete when you're part of it.",
-  "You make every dream feel possible.",
+
+
 
   "I want every road ahead to lead us together.",
   "You are the brightest part of my future.",
   "My heart found its safest place in your love.",
   "You make every season of life worth celebrating.",
   "I want to spend forever learning new reasons to love you.",
-  "You are my favorite blessing every day.",
+
   "My soul feels connected to yours beyond words.",
   "You make every second feel extraordinary.",
   "I want forever to be filled with your presence.",
@@ -334,7 +334,7 @@ export const proposalQuotes = [
   "I want every tomorrow to begin with thoughts of you.",
   "You are the reason my heart smiles so easily.",
   "My future looks brighter with you in it.",
-  "You make every chapter of life more meaningful.",
+
   "I want to spend forever cheering for your happiness.",
   "You are my favorite reason to believe in beautiful things.",
   "My soul found a forever friend in you.",
@@ -342,7 +342,7 @@ export const proposalQuotes = [
 
   "I want our story to be my favorite story forever.",
   "You are the person behind my happiest dreams.",
-  "My heart belongs wherever you are.",
+
   "You make every day feel like a gift.",
   "I want forever to include your hand in mine.",
   "You are the love my heart always hoped for.",
@@ -389,16 +389,16 @@ export const proposalQuotes = [
   "My soul found peace in your love.",
   "You make every moment feel timeless.",
   "I want forever to be written with your name beside mine.",
-  "You are the beginning of my favorite future.",
+
   "My heart keeps finding new ways to love you.",
-  "You make every dream worth chasing.",
+
   "I want to spend forever building happiness together.",
   "You are my forever favorite choice.",
 
   "You are the forever my heart has always imagined.",
   "I want every future memory to have you in it.",
   "My heart found its greatest happiness in your love.",
-  "You make every ordinary day feel extraordinary.",
+
   "I want a lifetime of shared smiles with you.",
   "You are the person my heart feels safest with.",
   "My future feels brighter every time I think of you.",
@@ -424,7 +424,7 @@ export const proposalQuotes = [
   "I want forever to be filled with your laughter.",
   "You are the person my heart wants beside it always.",
   "My future became my favorite dream because of you.",
-  "You make every second feel meaningful.",
+
   "I want every milestone in life to be shared with you.",
   "You are my favorite reason to believe in forever.",
 
@@ -436,37 +436,37 @@ export const proposalQuotes = [
   "You make every future plan feel exciting.",
   "I want every chapter ahead to include your hand in mine.",
   "You are the person who makes my world feel right.",
-  "My heart sees endless possibilities with you.",
+
   "You make forever feel like an adventure worth taking.",
 
   "I want to grow old sharing stories with you.",
   "You are the person my heart trusts most.",
   "My future looks beautiful because you are part of it.",
   "You make every sunrise feel full of hope.",
-  "I want forever to be filled with your kindness.",
+
   "You are my favorite part of every tomorrow.",
   "My soul found its forever companion in you.",
   "You make every memory feel more valuable.",
   "I want every dream I achieve to include you.",
-  "You are the reason my heart smiles so easily.",
+
 
   "My future became brighter the day you entered my life.",
-  "You make every day feel like a blessing.",
+
   "I want a lifetime of happiness built with you.",
   "You are the person who makes love feel simple.",
-  "My heart belongs wherever you are.",
+
   "You make every ordinary second extraordinary.",
   "I want forever to be written with us in every chapter.",
   "You are my favorite reason to look ahead.",
-  "My soul found peace in your love.",
-  "You make every moment feel timeless.",
+
+
 
   "I want every year ahead to bring us closer.",
   "You are the person who makes my dreams feel real.",
   "My future feels endless and beautiful with you.",
   "You make every challenge worth overcoming together.",
-  "I want forever to be filled with your presence.",
-  "You are the best thing my heart ever discovered.",
+
+
   "My soul found its happiest place in you.",
   "You make every tomorrow feel exciting.",
   "I want every day to be another reason to choose you.",
@@ -488,7 +488,7 @@ export const proposalQuotes = [
   "My future shines because of your love.",
   "You make every chapter feel like my favorite chapter.",
   "I want forever to be filled with your smile.",
-  "You are the reason my heart feels complete.",
+
   "My soul found a love worth keeping forever.",
   "You make every ordinary day feel magical.",
   "I want every tomorrow to carry a piece of us.",
@@ -499,7 +499,7 @@ export const proposalQuotes = [
   "I want forever to be our greatest story.",
   "You are my favorite dream that came true.",
   "My soul found its forever home in your heart.",
-  "You make every day feel full of possibility.",
+
   "I want to spend forever loving every version of you.",
   "You are the person behind my happiest future.",
   "My heart found everything it was searching for in you.",

@@ -8,7 +8,7 @@ import { cuteLoveQuotes } from "../cuteLoveQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Cute Love Quotes for Couples | LoveVerse","2":"Sweet Romantic Sayings for Him and Her | LoveVerse","3":"Adorable Love Messages for Your Boyfriend | LoveVerse","4":"Cute Relationship Quotes for New Couples | LoveVerse"};
+const pageTitles: Record<number, string> = {"1":"450 Cute Love Quotes for Couples | LoveVerse","2":"Sweet Romantic Sayings for Him and Her | LoveVerse","3":"Adorable Love Messages for Your Boyfriend | LoveVerse","4":"Cute Relationship Quotes for New Couples | LoveVerse"};
 
 const pageDescriptions: Record<number, string> = {"1":"Explore adorable cute love quotes, sweet couple messages, romantic relationship captions, and beautiful words written for couples deeply in love.","2":"Sweet romantic sayings for him and her that capture the joy of young love, the excitement of new relationships, and the beautiful feeling of finding your person.","3":"Adorable love messages for your boyfriend or girlfriend that express your affectionate feelings, playful romance, and the sweet moments that make your relationship special.","4":"Cute relationship quotes for new couples that celebrate the butterflies, the first milestones, and the beautiful beginning of a love story filled with promise and joy."};
 
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -66,7 +66,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Cute Love Quotes",
+          name: "450 Cute Love Quotes",
           description: "Explore adorable cute love quotes, sweet couple messages, romantic relationship captions, and beautiful words written for couples deeply in love.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

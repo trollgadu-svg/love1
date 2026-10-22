@@ -7,7 +7,7 @@ import { apology_messages } from "../apology-messagesMessages";
 
 const PAGE_SIZE = 50;
 const pageTitles: Record<number, string> = {"1":"Apology Messages | LoveVerse"};
-const pageDescriptions: Record<number, string> = {"1":"Discover 500+ apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships."};
+const pageDescriptions: Record<number, string> = {"1":"Discover 150 apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships."};
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(apology_messages.length / PAGE_SIZE);
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function MessagesCategoryPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
   const start = (currentPage - 1) * PAGE_SIZE;
   const end = start + PAGE_SIZE;
   const messages = apology_messages.slice(start, end);
@@ -61,13 +61,13 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   return (
     <>
       {/* WebPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Apology Messages", description: "Discover 500+ apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Apology Messages", description: "Discover 150 apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
       {/* Organization Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png", description: "Premium relationship messages, love quotes and romantic content for couples.", sameAs: [] }) }} />
       {/* Speakable Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Apology Messages", speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", ".speakable"] }, url: pageUrl }) }} />
       {/* CollectionPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Apology Messages", description: "Discover 500+ apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Apology Messages", description: "Discover 500+ apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships." } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Apology Messages", description: "Discover 150 apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Apology Messages", description: "Discover 150 apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships." } }) }} />
       {/* Breadcrumb Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://www.myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "Apology Messages", item: pageUrl } ] }) }} />
       {/* FAQ Schema */}
@@ -77,11 +77,10 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
       {/* DefinedTermSet Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "DefinedTermSet", name: "Apology Keywords", description: "Semantic keyword cluster for apology messages", hasDefinedTerm: ["apology messages","sorry messages","forgive me texts","relationship apology messages","trust rebuilding messages","i am sorry texts","apology text for partner","heartfelt apology","sincere sorry note","forgiveness messages","regret messages","making amends texts","healing relationship messages","apology quotes","sorry for hurting you","apology letter","apology status","relationship repair texts","trust rebuilding texts","apology for boyfriend","apology for girlfriend","apology for husband","apology for wife","love apology messages","emotional apology texts","sincere apology words","forgive me messages","making things right texts","second chance messages","regret quotes","I messed up messages","healing heart texts","apology Instagram caption","sorry SMS","LoveVerse apology messages","relationship healing texts","rebuilding trust messages","sorry love notes","apology paragraph","meaningful apology texts"].map((kw) => ({ "@type": "DefinedTerm", name: kw, inDefinedTermSet: "Apology Keywords" })) }) }} />
       {/* ImageObject Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/apology-messages-og.jpg", width: 1200, height: 630, caption: "Apology Messages - LoveVerse", description: "Discover 500+ apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships." }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/apology-messages-og.jpg", width: 1200, height: 630, caption: "Apology Messages - LoveVerse", description: "Discover 150 apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships." }) }} />
       {/* SearchAction Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", url: "https://www.myloveverse.com", potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" }, "query-input": "required name=search_term_string" } }) }} />
       <div className="relative overflow-hidden bg-[#FAF8F5]">
-        <MessageCollectionPage title="Apology Messages" description="Discover 500+ apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships." tag="Forgiveness" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/apology-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Apology" />
+        <MessageCollectionPage title="Apology Messages" description="Discover 150 apology messages, sorry texts and forgiveness messages to rebuild trust and strengthen relationships." tag="Forgiveness" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/apology-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Apology" />
       </div>
     </>
   );

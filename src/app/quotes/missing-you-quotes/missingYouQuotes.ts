@@ -146,7 +146,7 @@ export const missingYouQuotes = [
   "You are the missing piece of my soul when you are far away.",
   "I miss you more than there are blessings in a grateful life.",
   "Being without you makes me appreciate every moment we have together.",
-  "I miss you in ways that make my heart feel your absence deeply.",
+
   "You are the light that guides me through the days without you.",
   "I miss you more than there are moments of joy in a happy life.",
   "Distance may keep us apart, but our love will always find a way back.",

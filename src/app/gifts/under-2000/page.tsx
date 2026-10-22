@@ -1,4 +1,6 @@
-﻿import { Metadata } from 'next';
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
+import { Metadata } from 'next';
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, ArrowRight, CheckCircle } from 'lucide-react';
 import { inrToUsd } from '@/utils/currency';
@@ -412,6 +414,6 @@ export default function Under2000Page() {
       </section>
 
       <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and find gift ideas under ₹2,000 based on your recipient, budget preference, interests and gift type." />
-    </main>
+    <GiftDecisionNotes category="under-2000" /></main>
   );
 }

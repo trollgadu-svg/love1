@@ -1,3 +1,4 @@
+import SurprisePlanningBrief from "@/components/surprise/SurprisePlanningBrief";
 import type { Metadata } from "next";
 import ProposalHero from "@/modules/proposal/components/ProposalHero";
 import MomentStages from "@/modules/proposal/components/MomentStages";
@@ -26,6 +27,7 @@ export default function ProposalSurprisePage() {
       <Schema />
       <main className="overflow-x-clip bg-[#0B0710] text-[#f4efe6]">
         <ProposalHero />
+        <SurprisePlanningBrief occasion="proposal" />
         <MomentStages />
         <ExperienceSelector />
         <ProposalTypeSelector />

@@ -1,0 +1,9 @@
+{
+  "exitCode": 0,
+  "nextVersion": "16.2.6",
+  "staticPagesGenerated": 649,
+  "compilation": "passed",
+  "typescript": "passed",
+  "scope": "Production build of main category enhancements. Subsequent removal of unsupported travel testimonials/ratings was lint-checked and compiled/tested using next dev; no second production build is claimed.",
+  "finalTravelFollowupCases": 8
+}

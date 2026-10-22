@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
+import SurpriseDirectory from "@/components/surprise/SurpriseDirectory";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import {
   ArrowRight,
@@ -155,38 +156,6 @@ function AnimatedBlob({ className }: { className?: string }) {
 }
 
 // ─── Counter Animation ──────────────────────────────────────────────────────
-
-function AnimatedCounter({ end, suffix = "", duration = 2 }: { end: number; suffix?: string; duration?: number }) {
-  const [count, setCount] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const [hasAnimated, setHasAnimated] = useState(false);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting && !hasAnimated) {
-          setHasAnimated(true);
-          const startTime = Date.now();
-          const animate = () => {
-            const elapsed = (Date.now() - startTime) / 1000;
-            const progress = Math.min(elapsed / duration, 1);
-            const eased = 1 - Math.pow(1 - progress, 3);
-            setCount(Math.floor(eased * end));
-            if (progress < 1) requestAnimationFrame(animate);
-          };
-          requestAnimationFrame(animate);
-        }
-      },
-      { threshold: 0.3 }
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [end, duration, hasAnimated]);
-
-  return <span ref={ref}>{count.toLocaleString()}{suffix}</span>;
-}
-
-// ─── Cursor Spotlight ───────────────────────────────────────────────────────
 
 function CursorSpotlight() {
   const [pos, setPos] = useState({ x: 0, y: 0 });
@@ -408,7 +377,7 @@ export default function ContactSurprisePage() {
   }, []);
 
   const whatIsIncluded = [
-    { icon: <Lock className="w-6 h-6" />, label: "Password Login", desc: "Private access for your loved one", gradient: "bg-gradient-to-br from-violet-600/80 to-purple-700/80" },
+    { icon: <Lock className="w-6 h-6" />, label: "Access Settings", desc: "Discuss available privacy controls", gradient: "bg-gradient-to-br from-violet-600/80 to-purple-700/80" },
     { icon: <Headphones className="w-6 h-6" />, label: "Music Player", desc: "A song that means something", gradient: "bg-gradient-to-br from-pink-600/80 to-rose-700/80" },
     { icon: <Camera className="w-6 h-6" />, label: "Photo Gallery", desc: "Up to 25 hi-res images", gradient: "bg-gradient-to-br from-emerald-600/80 to-teal-700/80" },
     { icon: <Play className="w-6 h-6" />, label: "Video Player", desc: "Up to 3 video moments", gradient: "bg-gradient-to-br from-blue-600/80 to-indigo-700/80" },
@@ -423,8 +392,8 @@ export default function ContactSurprisePage() {
   const benefits = [
     {
       icon: <Feather className="w-6 h-6" />,
-      title: "Handcrafted, Not Automated",
-      desc: "Every page is personally designed by our creative team — no templates, no AI-generated filler. Your story gets the attention it deserves.",
+      title: "Personalize The Experience",
+      desc: "Choose an experience and discuss the personal changes you want before agreeing the scope.",
       size: "large",
     },
     {
@@ -435,19 +404,19 @@ export default function ContactSurprisePage() {
     },
     {
       icon: <Clock className="w-6 h-6" />,
-      title: "Lifetime Access",
-      desc: "Your page never expires. No subscription fees, no hidden charges. Pay once, and it's yours — forever.",
+      title: "Clear Hosting Terms",
+      desc: "Confirm the hosting period, renewal costs if any, and removal options before ordering.",
       size: "small",
     },
     {
       icon: <Shield className="w-6 h-6" />,
-      title: "Complete Privacy Control",
-      desc: "Password-protect it, keep it private, or share it publicly. Your story, your rules.",
+      title: "Discuss Access Settings",
+      desc: "Ask which access and indexing controls are available for your chosen page.",
       size: "small",
     },
     {
       icon: <Heart className="w-6 h-6" />,
-      title: "Emotional Impact Guaranteed",
+      title: "Personal Details That Matter",
       desc: "Every element is chosen to make your loved one feel truly seen.",
       size: "small",
     },
@@ -464,8 +433,8 @@ export default function ContactSurprisePage() {
       type: "Private",
       icon: <Lock className="w-8 h-8" />,
       title: "Just For You Two",
-      desc: "An intimate digital space that only you and your loved one can access. Password-protected and invisible to the world.",
-      features: ["Password-protected access", "Hidden from search engines", "No public listing", "Direct link sharing only"],
+      desc: "Discuss a limited-sharing page and confirm the actual access controls before sending sensitive content. Anyone with an unprotected link may be able to open it.",
+      features: ["Confirm access controls", "Agree indexing preferences", "Choose who receives the link", "Ask about removal"],
       highlight: "Most Romantic Choice",
       bgClass: "from-amber-900/80 via-amber-950/60 to-black",
       accentClass: "from-amber-500 to-yellow-500",
@@ -475,8 +444,8 @@ export default function ContactSurprisePage() {
       type: "Public",
       icon: <Globe className="w-8 h-8" />,
       title: "Share With The World",
-      desc: "A beautiful public page that can be discovered by anyone. Your story becomes part of LoveVerse's collection.",
-      features: ["Discoverable by others", "Featured in collections", "Social media ready", "Inspires other couples"],
+      desc: "If you want a public page, agree what may be published and whose permission is needed. Public sharing should be an explicit choice.",
+      features: ["Discuss public sharing", "Approve names and photos", "Check media permissions", "Confirm removal options"],
       highlight: "Most Inspiring Choice",
       bgClass: "from-pink-600 to-rose-700",
       accentClass: "from-pink-500 to-rose-500",
@@ -489,7 +458,7 @@ export default function ContactSurprisePage() {
     { step: "02", title: "Share Your Story", desc: "Send your photos, videos, messages, and any special requests.", icon: <Heart className="w-5 h-5" /> },
     { step: "03", title: "We Design", desc: "Our creative team transforms your memories into a stunning, personalized LoveVerse page.", icon: <Palette className="w-5 h-5" /> },
     { step: "04", title: "You Review", desc: "We share a preview. You can request changes until it's perfect.", icon: <Eye className="w-5 h-5" /> },
-    { step: "05", title: "Surprise & Publish", desc: "We publish it forever — then you reveal it to your loved one.", icon: <Sparkles className="w-5 h-5" /> },
+    { step: "05", title: "Surprise & Publish", desc: "Review the finished page, confirm the sharing settings, then choose your reveal.", icon: <Sparkles className="w-5 h-5" /> },
   ];
 
   const showcaseItems = [
@@ -556,13 +525,9 @@ export default function ContactSurprisePage() {
                   transition={{ duration: 0.8, delay: 0.2 }}
                   className={`${playfair.className} text-[clamp(2.5rem,9vw,6.5rem)] leading-[0.9] tracking-[-0.04em] text-white`}
                 >
-                  Where Your
-                  <br />
-                  <span className="bg-gradient-to-r from-pink-400 via-rose-400 to-purple-400 bg-clip-text text-transparent">
-                    Love Story Lives
-                  </span>
-                  <br />
-                  Forever
+                  Personalized
+                  <span className="block bg-gradient-to-r from-pink-400 via-rose-400 to-purple-400 bg-clip-text text-transparent">Surprise Websites</span>
+                  For Your Loved One
                 </motion.h1>
 
                 <motion.p
@@ -571,7 +536,7 @@ export default function ContactSurprisePage() {
                   transition={{ duration: 0.8, delay: 0.4 }}
                   className={`${cormorant.className} max-w-[1200px] text-[18px] sm:text-[24px] lg:text-[28px] leading-[1.6] text-gray-400 italic font-light`}
                 >
-                  We transform your most cherished moments into stunning, permanent digital pages — beautifully designed, deeply personal, and published for eternity.
+                  Explore birthday, anniversary and proposal pages built around your photos, memories and words. Confirm design, delivery and hosting details with the team.
                 </motion.p>
 
                 <motion.div
@@ -588,7 +553,7 @@ export default function ContactSurprisePage() {
                     <ArrowRight className="w-4 h-4 ml-2 transition-transform duration-300 group-hover:translate-x-1" />
                   </Link>
                   <Link
-                    href="#how-it-works"
+                    href="#surprise-options"
                     className="group inline-flex h-[56px] sm:h-[64px] items-center justify-center rounded-full border-2 border-white/10 bg-white/5 backdrop-blur-sm px-10 text-base font-semibold text-white transition-all duration-300 hover:bg-white/10 hover:border-white/20"
                   >
                     <span>Discover More</span>
@@ -603,17 +568,8 @@ export default function ContactSurprisePage() {
                   className="mt-12 sm:mt-16 flex flex-wrap gap-6 sm:gap-10 justify-center lg:justify-start"
                 >
                   <div className="text-center lg:text-left">
-                    <p className="text-3xl sm:text-[42px] font-black text-white tracking-[-0.03em]"><AnimatedCounter end={1000} suffix="+" duration={2} /></p>
-                    <p className="text-gray-500 text-xs sm:text-sm font-medium mt-1">Pages Created</p>
-                  </div>
-                  <div className="text-center lg:text-left">
-                    <p className="text-3xl sm:text-[42px] font-black text-white tracking-[-0.03em]"><AnimatedCounter end={50} suffix="+" duration={2} /></p>
-                    <p className="text-gray-500 text-xs sm:text-sm font-medium mt-1">Templates</p>
-                  </div>
-                  <div className="text-center lg:text-left">
-                    <p className="text-3xl sm:text-[42px] font-black text-white tracking-[-0.03em]">Global</p>
-                    <p className="text-gray-500 text-xs sm:text-sm font-medium mt-1">Couples Served</p>
-                  </div>
+                    <p className="text-2xl font-bold text-white">Your occasion</p><p className="mt-2 text-sm text-gray-300">Birthday, anniversary or proposal</p>
+                  </div><div className="text-center lg:text-left"><p className="text-2xl font-bold text-white">Your memories</p><p className="mt-2 text-sm text-gray-300">Photos, captions and personal words</p></div>
                 </motion.div>
               </div>
 
@@ -634,6 +590,8 @@ export default function ContactSurprisePage() {
           <svg className="w-6 h-6 text-white/30" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" /></svg>
         </motion.div>
       </section>
+
+      <SurpriseDirectory />
 
       {/* ════════════════════════════════════════════════════════════════════
           WHY LOVERSE EXISTS
@@ -676,7 +634,7 @@ export default function ContactSurprisePage() {
               </h2>
               <div className="space-y-5 text-gray-400 text-[15px] sm:text-[18px] leading-[1.8]">
                 <p>
-                  In a world where moments vanish into scrolling feeds and crowded camera rolls, LoveVerse was created to give your most precious memories a permanent home.
+                  In a world where moments vanish into scrolling feeds and crowded camera rolls, LoveVerse was created to give your most precious memories a place in a personal story.
                 </p>
                 <p>
                   A photo captures a second. A video captures a minute. But a LoveVerse page captures the <strong className="text-white">full emotional landscape</strong> of your story — the words, the images, the music, the feeling of being there again.
@@ -861,7 +819,7 @@ export default function ContactSurprisePage() {
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">In Action</span>
             </h2>
             <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
-              Every page is a beautifully designed, permanent destination. Here are real examples of what we create.
+              Every page is a beautifully designed, personal destination. Here are real examples of what we create.
             </p>
           </motion.div>
 
@@ -894,7 +852,7 @@ export default function ContactSurprisePage() {
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Work of Art</span>
             </h2>
             <p className="mt-4 text-gray-400 text-[15px] sm:text-[18px] max-w-[1100px] mx-auto leading-relaxed">
-              Your message, photos, and videos pass through our creative studio and emerge as something beautiful, permanent, and deeply personal.
+              Your message, photos, and videos pass through our creative studio and emerge as a personal digital presentation.
             </p>
           </motion.div>
 
@@ -1355,7 +1313,7 @@ export default function ContactSurprisePage() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className={`${cormorant.className} max-w-[650px] mx-auto mt-6 sm:mt-8 text-white/50 text-[18px] sm:text-[24px] leading-[1.6] italic font-light`}
               >
-                Not every love story makes it to the movies. But yours can make it to a page — a beautiful, permanent page that your loved one will treasure forever.
+                Not every love story makes it to the movies. But yours can make it to a page — a personal page built around the memories you choose.
               </motion.p>
 
               {/* Premium statement */}
@@ -1428,7 +1386,7 @@ export default function ContactSurprisePage() {
                 <span className={`${playfair.className} text-white text-xl font-bold`}>LoveVerse</span>
               </div>
               <p className="text-gray-500 text-sm leading-relaxed max-w-xs">
-                We transform your most cherished moments into stunning, permanent digital pages — beautifully designed, deeply personal, and published for a lifetime.
+                Explore birthday, anniversary and proposal pages built around your photos, memories and words. Confirm design, delivery and hosting details with the team.
               </p>
             </div>
 

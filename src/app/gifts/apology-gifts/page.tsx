@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
@@ -869,6 +871,6 @@ export default function ApologyGiftsPage() {
         heading="Still not sure?"
         description="Answer a few quick questions and we will suggest an apology gift based on the situation, relationship, and budget."
       />
-    </main>
+    <GiftDecisionNotes category="apology-gifts" /></main>
   );
 }

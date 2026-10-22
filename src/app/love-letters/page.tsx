@@ -512,14 +512,7 @@ export default function LoveLettersHub() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     url: "https://www.myloveverse.com",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
-      },
-      "query-input": "required name=search_term_string",
-    },
+
   };
 
   const faqSchema = {

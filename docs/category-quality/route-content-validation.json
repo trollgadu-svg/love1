@@ -1,0 +1,1542 @@
+[
+  {
+    "route": "/travel/honeymoon-destinations/maldives-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/maldives-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/switzerland-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/switzerland-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/bali-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/bali-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/santorini-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/santorini-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/kashmir-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/kashmir-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/dubai-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/dubai-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/thailand-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/thailand-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/kerala-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/kerala-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/paris-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/paris-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/udaipur-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/udaipur-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/goa-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/goa-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/manali-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/manali-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/honeymoon-destinations/munnar-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/munnar-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/paris-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/paris-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/bali-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/bali-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/maldives-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/maldives-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/santorini-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/santorini-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/dubai-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/dubai-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/kashmir-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/kashmir-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/udaipur-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/udaipur-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/goa-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/goa-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/ooty-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/ooty-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/munnar-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/munnar-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/manali-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/manali-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/alleppey-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/alleppey-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/proposal-destinations/coorg-proposal-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/proposal-destinations/coorg-proposal-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/paris-for-couples",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/paris-for-couples",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/kyoto-romance-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/kyoto-romance-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/santorini-romance-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/santorini-romance-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/venice-for-couples",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/venice-for-couples",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/prague-romance-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/prague-romance-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/mauritius-romance-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/mauritius-romance-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/udaipur-romance-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/udaipur-romance-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/ooty-romance-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/ooty-romance-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/andaman-islands-for-couples",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/andaman-islands-for-couples",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/bora-bora-for-couples",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/bora-bora-for-couples",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/bali-for-couples",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/bali-for-couples",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/maldives-honeymoon-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/maldives-honeymoon-guide",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/top-romantic-lake-como-getaway-for-couples",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/top-romantic-lake-como-getaway-for-couples",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/amalfi-coast-for-couples",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/amalfi-coast-for-couples",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/kashmir-for-couples",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/kashmir-for-couples",
+    "pass": true
+  },
+  {
+    "route": "/travel/romantic-destinations/munnar-romance-guide",
+    "expect": "Choosing a base for",
+    "absent": [
+      "every moment can feel more romantic than the one before it",
+      "This long-form guide is meant to support every destination",
+      "Romance Score"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/travel/romantic-destinations/munnar-romance-guide",
+    "pass": true
+  },
+  {
+    "route": "/gifts/apology-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/apology-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/anniversary-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/anniversary-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/experience-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/experience-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/birthday-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/birthday-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/gifts-for-boyfriend",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/gifts-for-boyfriend",
+    "pass": true
+  },
+  {
+    "route": "/gifts/christmas-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/christmas-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/gifts-for-girlfriend",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/gifts-for-girlfriend",
+    "pass": true
+  },
+  {
+    "route": "/gifts/gifts-for-wife",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/gifts-for-wife",
+    "pass": true
+  },
+  {
+    "route": "/gifts/gifts-for-husband",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/gifts-for-husband",
+    "pass": true
+  },
+  {
+    "route": "/gifts/long-distance-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/long-distance-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/luxury-romantic-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/luxury-romantic-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/personalized-romantic-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/personalized-romantic-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/proposal-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/proposal-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/romantic-surprise-box-ideas",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/romantic-surprise-box-ideas",
+    "pass": true
+  },
+  {
+    "route": "/gifts/soulmate-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/soulmate-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/under-500",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/under-500",
+    "pass": true
+  },
+  {
+    "route": "/gifts/under-1000",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/under-1000",
+    "pass": true
+  },
+  {
+    "route": "/gifts/under-10000",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/under-10000",
+    "pass": true
+  },
+  {
+    "route": "/gifts/under-2000",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/under-2000",
+    "pass": true
+  },
+  {
+    "route": "/gifts/valentines-day-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/valentines-day-gifts",
+    "pass": true
+  },
+  {
+    "route": "/gifts/under-5000",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/under-5000",
+    "pass": true
+  },
+  {
+    "route": "/gifts/wedding-gifts",
+    "expect": "Before you order",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/gifts/wedding-gifts",
+    "pass": true
+  },
+  {
+    "route": "/attachment-style/secure",
+    "expect": "A communication example to practise",
+    "absent": [
+      "% of Population"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/attachment-style/secure",
+    "pass": true
+  },
+  {
+    "route": "/attachment-style/anxious",
+    "expect": "A communication example to practise",
+    "absent": [
+      "% of Population"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/attachment-style/anxious",
+    "pass": true
+  },
+  {
+    "route": "/attachment-style/fearful-avoidant",
+    "expect": "A communication example to practise",
+    "absent": [
+      "% of Population"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/attachment-style/fearful-avoidant",
+    "pass": true
+  },
+  {
+    "route": "/attachment-style/avoidant",
+    "expect": "A communication example to practise",
+    "absent": [
+      "% of Population"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/attachment-style/avoidant",
+    "pass": true
+  },
+  {
+    "route": "/compare/maldives-vs-bali",
+    "expect": "Make the decision with your actual itinerary",
+    "absent": [
+      "10/10",
+      "60-70%",
+      "Our expert comparison"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/compare/maldives-vs-bali",
+    "pass": true
+  },
+  {
+    "route": "/compare/goa-vs-maldives",
+    "expect": "Make the decision with your actual itinerary",
+    "absent": [
+      "10/10",
+      "60-70%",
+      "Our expert comparison"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/compare/goa-vs-maldives",
+    "pass": true
+  },
+  {
+    "route": "/compare/paris-vs-santorini",
+    "expect": "Make the decision with your actual itinerary",
+    "absent": [
+      "10/10",
+      "60-70%",
+      "Our expert comparison"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/compare/paris-vs-santorini",
+    "pass": true
+  },
+  {
+    "route": "/compare/kashmir-vs-manali",
+    "expect": "Make the decision with your actual itinerary",
+    "absent": [
+      "10/10",
+      "60-70%",
+      "Our expert comparison"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/compare/kashmir-vs-manali",
+    "pass": true
+  },
+  {
+    "route": "/messages/anniversary-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/anniversary-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/apology-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/apology-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/appreciation-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/appreciation-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/birthday-messages-for-boyfriend",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/birthday-messages-for-boyfriend",
+    "pass": true
+  },
+  {
+    "route": "/messages/birthday-messages-for-girlfriend",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/birthday-messages-for-girlfriend",
+    "pass": true
+  },
+  {
+    "route": "/messages/birthday-messages-for-husband",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/birthday-messages-for-husband",
+    "pass": true
+  },
+  {
+    "route": "/messages/birthday-messages-for-wife",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/birthday-messages-for-wife",
+    "pass": true
+  },
+  {
+    "route": "/messages/breakup-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/breakup-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/christmas-love-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/christmas-love-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/congratulations-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/congratulations-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/cute-text-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/cute-text-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/deep-love-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/deep-love-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/emotional-love-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/emotional-love-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/engagement-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/engagement-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/flirty-text-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/flirty-text-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/get-well-soon-love-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/get-well-soon-love-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/good-luck-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/good-luck-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/good-morning-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/good-morning-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/good-night-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/good-night-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/i-love-you-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/i-love-you-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/long-distance-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/long-distance-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/love-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/love-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/marriage-wishes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/marriage-wishes",
+    "pass": true
+  },
+  {
+    "route": "/messages/miss-you-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/miss-you-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/morning-texts-for-her",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/morning-texts-for-her",
+    "pass": true
+  },
+  {
+    "route": "/messages/morning-texts-for-him",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/morning-texts-for-him",
+    "pass": true
+  },
+  {
+    "route": "/messages/new-year-love-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/new-year-love-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/night-texts-for-her",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/night-texts-for-her",
+    "pass": true
+  },
+  {
+    "route": "/messages/night-texts-for-him",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/night-texts-for-him",
+    "pass": true
+  },
+  {
+    "route": "/messages/paragraphs-for-boyfriend",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/paragraphs-for-boyfriend",
+    "pass": true
+  },
+  {
+    "route": "/messages/paragraphs-for-girlfriend",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/paragraphs-for-girlfriend",
+    "pass": true
+  },
+  {
+    "route": "/messages/paragraphs-for-husband",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/paragraphs-for-husband",
+    "pass": true
+  },
+  {
+    "route": "/messages/paragraphs-for-wife",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/paragraphs-for-wife",
+    "pass": true
+  },
+  {
+    "route": "/messages/proposal-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/proposal-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/relationship-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/relationship-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/romantic-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/romantic-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/sorry-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/sorry-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/soulmate-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/soulmate-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/thank-you-love-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/thank-you-love-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/thinking-of-you-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/thinking-of-you-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/wedding-anniversary-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/wedding-anniversary-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/valentine-messages",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/valentine-messages",
+    "pass": true
+  },
+  {
+    "route": "/messages/wedding-wishes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/messages/wedding-wishes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/anniversary-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/anniversary-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/cute-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/cute-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/deep-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/deep-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/friendship-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/friendship-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/funny-anniversary-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/funny-anniversary-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/good-morning-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/good-morning-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/heart-touching-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/heart-touching-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/i-love-you-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/i-love-you-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/instagram-anniversary-captions",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/instagram-anniversary-captions",
+    "pass": true
+  },
+  {
+    "route": "/quotes/instagram-captions",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/instagram-captions",
+    "pass": true
+  },
+  {
+    "route": "/quotes/long-distance-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/long-distance-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/love-proposal-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/love-proposal-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/marriage-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/marriage-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/missing-you-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/missing-you-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/quotes-for-husband",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/quotes-for-husband",
+    "pass": true
+  },
+  {
+    "route": "/quotes/quotes-for-wife",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/quotes-for-wife",
+    "pass": true
+  },
+  {
+    "route": "/quotes/relationship-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/relationship-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/romantic-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/romantic-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/short-anniversary-captions",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/short-anniversary-captions",
+    "pass": true
+  },
+  {
+    "route": "/quotes/sad-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/sad-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/short-love-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/short-love-quotes",
+    "pass": true
+  },
+  {
+    "route": "/quotes/soulmate-quotes",
+    "expect": "Example to adapt",
+    "absent": [
+      ">AI Summary<",
+      ">Voice Search Answer<",
+      ">Featured Snippet<"
+    ],
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/quotes/soulmate-quotes",
+    "pass": true
+  },
+  {
+    "route": "/company",
+    "expect": "How LoveVerse works",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/company",
+    "pass": true
+  },
+  {
+    "route": "/love-stories/submit",
+    "expect": "Send a love story inquiry",
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/love-stories/submit",
+    "pass": true
+  }
+]

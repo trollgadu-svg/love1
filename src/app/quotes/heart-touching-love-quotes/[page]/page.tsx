@@ -8,7 +8,7 @@ import { heartTouchingLoveQuotes } from "../heartTouchingLoveQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Heart Touching Love Quotes for Couples | LoveVerse","2":"Deep Emotional Love Quotes That Make You Cry | LoveVerse","3":"Soulful Relationship Sayings for True Love | LoveVerse","4":"Unforgettable Love Messages for Your Soulmate | LoveVerse"};
+const pageTitles: Record<number, string> = {"1":"452 Heart Touching Love Quotes for Couples | LoveVerse","2":"Deep Emotional Love Quotes That Make You Cry | LoveVerse","3":"Soulful Relationship Sayings for True Love | LoveVerse","4":"Unforgettable Love Messages for Your Soulmate | LoveVerse"};
 
 const pageDescriptions: Record<number, string> = {"1":"Discover emotional heart touching love quotes, deep romantic feelings, unforgettable relationship words, soulful messages, and beautiful captions for couples deeply in love.","2":"Deep emotional love quotes that make you cry with their beauty and truth. These soul-stirring words capture the profound depth of loving someone with your whole heart.","3":"Soulful relationship sayings for true love that express the spiritual connection between two souls destined to find each other and share a love that transcends ordinary romance.","4":"Unforgettable love messages for your soulmate that speak to the core of your bond—the trust, the vulnerability, and the beautiful surrender of giving your heart completely."};
 
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -66,7 +66,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Heart Touching Love Quotes",
+          name: "452 Heart Touching Love Quotes",
           description: "Discover emotional heart touching love quotes, deep romantic feelings, unforgettable relationship words, soulful messages, and beautiful captions for couples deeply in love.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

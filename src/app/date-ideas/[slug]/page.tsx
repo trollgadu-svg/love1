@@ -1,3 +1,4 @@
+import DatePracticalPlan from "@/components/dateIdeas/DatePracticalPlan";
 import { notFound } from "next/navigation";
 import type { Metadata, Viewport } from "next";
 import { dateIdeas } from "@/data/dateIdeas";
@@ -212,6 +213,7 @@ export default async function DateIdeaPage({
 
       {/* HERO - LCP Image loaded with high priority */}
       <DateIdeaDetailHero idea={idea} />
+      <DatePracticalPlan slug={idea.slug} />
 
       {/* TRUST INDICATORS */}
       <DateIdeaTrustIndicators />

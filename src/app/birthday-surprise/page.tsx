@@ -1,3 +1,4 @@
+import SurprisePlanningBrief from "@/components/surprise/SurprisePlanningBrief";
 import type { Metadata } from "next";
 import Hero from "@/components/birthday-surprise/Hero";
 import Story from "@/components/birthday-surprise/Story";
@@ -8,16 +9,14 @@ import Preview from "@/components/birthday-surprise/Preview";
 import HowItWorks from "@/components/birthday-surprise/HowItWorks";
 import Showcase from "@/components/birthday-surprise/Showcase";
 import Trust from "@/components/birthday-surprise/Trust";
-import Testimonials from "@/components/birthday-surprise/Testimonials";
 import FAQ from "@/components/birthday-surprise/FAQ";
 import CTA from "@/components/birthday-surprise/CTA";
 
 const BASE_URL = "https://www.myloveverse.com";
 
 export const metadata: Metadata = {
-  title: "Digital Birthday Surprise Website | Create a Personalized Online Birthday Surprise",
-  description:
-    "Create an unforgettable digital birthday surprise website for your boyfriend, girlfriend, husband, wife, or best friend. Personalized online birthday surprise with countdown, photo gallery, love letter, music, video, and confetti. Premium birthday surprise website built with love.",
+  title: "Birthday Surprise Website | Personalized Digital Gift | LoveVerse",
+  description: "Create a personalized birthday surprise website with photos, messages and a digital reveal. Explore demos and discuss design, delivery and sharing with LoveVerse.",
   keywords: [
     "digital birthday surprise",
     "online birthday surprise",
@@ -255,8 +254,7 @@ const webPageSchema = {
   "@type": "WebPage",
   name: "Digital Birthday Surprise Website | LoveVerse",
   url: `${BASE_URL}/birthday-surprise`,
-  description:
-    "Create an unforgettable digital birthday surprise website for your loved one. Personalized online birthday surprise with countdown, gallery, love letter, music, and confetti.",
+  description: "Create a personalized birthday surprise website with photos, messages and a digital reveal. Explore demos and discuss design, delivery and sharing with LoveVerse.",
   inLanguage: "en",
   isPartOf: {
     "@type": "WebSite",
@@ -287,6 +285,7 @@ export default function BirthdaySurprisePage() {
       <JsonLdScript data={webPageSchema} />
       <main className="overflow-x-clip bg-[#0B0710] text-white">
         <Hero />
+        <SurprisePlanningBrief occasion="birthday" />
         <Story />
         <Demo />
         <Features />
@@ -295,7 +294,6 @@ export default function BirthdaySurprisePage() {
         <HowItWorks />
         <Showcase />
         <Trust />
-        <Testimonials />
         <FAQ />
         <CTA />
       </main>

@@ -234,7 +234,7 @@ export const marriageQuotes = [
 
   "Marriage is a partnership built on trust.",
   "You are the reason forever feels beautiful.",
-  "Marriage is celebrating life together every day.",
+
   "You make every moment worth cherishing.",
   "Marriage is the journey of growing old together.",
   "You are my favorite source of happiness.",
@@ -281,7 +281,7 @@ export const marriageQuotes = [
   "Marriage is creating something beautiful together.",
   "You make every memory feel priceless.",
   "Marriage is standing side by side through life.",
-  "You are my forever happiness.",
+
   "Marriage is where love finds its greatest purpose.",
   "You make every day feel worth celebrating.",
   "Marriage is the gift of always having each other.",
@@ -304,7 +304,7 @@ export const marriageQuotes = [
   "You are the person who makes my world feel complete.",
   "Marriage is finding joy in growing old together.",
   "You make every moment feel worth cherishing.",
-  "Marriage is sharing one dream through two hearts.",
+
   "You are my forever favorite companion.",
   "Marriage is building trust that stands the test of time.",
   "You make every chapter of life unforgettable.",
@@ -316,8 +316,8 @@ export const marriageQuotes = [
   "Marriage is creating a life full of meaningful moments.",
   "You are my greatest comfort and joy.",
   "Marriage is standing together no matter what comes.",
-  "You make every day brighter than the last.",
-  "Marriage is the art of growing together gracefully.",
+
+
   "You are my forever safe harbor.",
 
   "Marriage is building a future with someone you trust completely.",
@@ -326,7 +326,7 @@ export const marriageQuotes = [
   "You are the heart of every beautiful plan I have.",
   "Marriage is finding peace in shared dreams.",
   "You make every season feel full of possibility.",
-  "Marriage is loving each other through every change.",
+
   "You are my favorite reason to believe in lasting love.",
   "Marriage is turning ordinary days into treasured memories.",
   "You make every tomorrow worth anticipating.",
@@ -338,27 +338,27 @@ export const marriageQuotes = [
   "Marriage is creating a bond that grows deeper every year.",
   "You are my favorite person to share life with.",
   "Marriage is where two hearts create one story.",
-  "You make every dream feel closer.",
+
   "Marriage is finding strength in unconditional support.",
-  "You are my forever source of happiness.",
+
 
   "Marriage is celebrating life's victories together.",
   "You make every challenge feel easier to overcome.",
   "Marriage is building a life rooted in trust and care.",
-  "You are my favorite part of every journey.",
+
   "Marriage is where love becomes home.",
-  "You make every ordinary day extraordinary.",
+
   "Marriage is sharing laughter that lasts a lifetime.",
   "You are my greatest blessing and best friend.",
   "Marriage is creating happiness through togetherness.",
-  "You make every year more meaningful.",
+
 
   "Marriage is loving someone more with each passing day.",
-  "You are the reason forever feels beautiful.",
+
   "Marriage is where patience, trust, and love meet.",
   "You make every moment more memorable.",
-  "Marriage is building a future hand in hand.",
-  "You are my favorite forever commitment.",
+
+
   "Marriage is finding joy in every season together.",
   "You make every memory shine brighter.",
   "Marriage is creating a life worth celebrating.",
@@ -371,20 +371,20 @@ export const marriageQuotes = [
   "Marriage is where two lives become one beautiful journey.",
   "You make every challenge worth facing together.",
   "Marriage is growing stronger through every experience.",
-  "You are the reason my heart feels at home.",
+
   "Marriage is finding beauty in everyday moments.",
   "You make every future feel exciting.",
 
   "Marriage is sharing one life filled with endless possibilities.",
-  "You are my favorite lifelong adventure.",
+
   "Marriage is where commitment turns into lasting happiness.",
   "You make every dream feel achievable.",
   "Marriage is creating memories that grow more valuable with time.",
-  "You are my forever partner in everything.",
+
   "Marriage is finding your person and choosing them daily.",
   "You make every year better than the one before.",
   "Marriage is the foundation of a beautiful forever.",
-  "You are my favorite reason to smile.",
+
 
   "Marriage is building a life filled with love and purpose.",
   "You make every ordinary moment feel extraordinary.",
@@ -409,7 +409,7 @@ export const marriageQuotes = [
   "You are my forever source of comfort and joy.",
 
   "Marriage is creating a home wherever you are together.",
-  "You make every challenge feel easier to overcome.",
+
   "Marriage is finding happiness in shared moments.",
   "You are my favorite reason to look forward to tomorrow.",
   "Marriage is a journey guided by love and commitment.",
@@ -434,23 +434,23 @@ export const marriageQuotes = [
   "You make every ordinary memory extraordinary.",
   "Marriage is loving each other through every challenge.",
   "You are my forever favorite person.",
-  "Marriage is building a future hand in hand.",
-  "You make every day worth remembering.",
+
+
   "Marriage is creating a story filled with love and purpose.",
   "You are my safest place and greatest adventure.",
   "Marriage is where two hearts learn to grow together.",
   "You make every tomorrow feel exciting.",
 
-  "Marriage is sharing one beautiful life together.",
+
   "You are my favorite companion through every chapter.",
   "Marriage is creating joy through shared experiences.",
-  "You make every challenge easier to face.",
+
   "Marriage is a commitment renewed every day.",
   "You are my forever reason to smile.",
   "Marriage is building memories that last a lifetime.",
   "You make every year feel more rewarding.",
   "Marriage is finding strength in unconditional love.",
-  "You are the person my heart always chooses.",
+
 
   "Marriage is where forever becomes a daily reality.",
   "You make every moment feel like a gift.",
@@ -458,32 +458,32 @@ export const marriageQuotes = [
   "You are my favorite person to dream with.",
   "Marriage is sharing every success and setback together.",
   "You make every journey more meaningful.",
-  "Marriage is turning ordinary days into treasured memories.",
-  "You are my forever source of happiness.",
+
+
   "Marriage is growing stronger through every season.",
   "You make every future plan brighter.",
 
   "Marriage is finding beauty in everyday life together.",
   "You are the best thing about every tomorrow.",
   "Marriage is where love finds its truest form.",
-  "You make every day feel complete.",
+
   "Marriage is creating a forever worth celebrating.",
   "You are my greatest gift and deepest joy.",
   "Marriage is sharing one heart's journey together.",
   "You make every ordinary second unforgettable.",
   "Marriage is building a life centered around love.",
-  "You are my favorite blessing every day.",
+
 
   "Marriage is where companionship becomes a treasure.",
-  "You make every chapter of life more beautiful.",
+
   "Marriage is finding your forever in someone else's smile.",
-  "You are my favorite person to come home to.",
+
   "Marriage is creating happiness through shared dreams.",
   "You make every moment shine brighter.",
   "Marriage is standing side by side through everything.",
   "You are my forever peace and comfort.",
   "Marriage is a promise strengthened by time and trust.",
-  "You make every memory feel priceless.",
+
 
   "Marriage is where hearts stay connected no matter what.",
   "You are my favorite reason to be grateful.",
@@ -491,10 +491,10 @@ export const marriageQuotes = [
   "You make every season feel magical.",
   "Marriage is creating a future full of possibility.",
   "You are my forever partner in every adventure.",
-  "Marriage is finding joy in simply being together.",
-  "You make every year better than the last.",
+
+
   "Marriage is where love becomes life's foundation.",
-  "You are my favorite forever commitment.",
+
 
   "Marriage is building a lifetime of beautiful moments.",
   "You make every day feel like a celebration.",

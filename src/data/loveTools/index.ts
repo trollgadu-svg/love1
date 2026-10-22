@@ -592,7 +592,7 @@ export const faqData = [
   },
   {
     question: "How accurate are online relationship tests?",
-    answer: "Online relationship tests provide valuable insights and self-reflection opportunities, but they should not replace professional counseling or therapy. LoveVerse's tools are designed with relationship experts and use validated frameworks to offer meaningful guidance. Use them as conversation starters and self-awareness tools, not as definitive diagnoses.",
+    answer: "Online relationship tests provide valuable insights and self-reflection opportunities, but they should not replace professional counseling or therapy. LoveVerse's tools offer general prompts for reflection; the scores are not clinical assessments or validated predictions. Use them as conversation starters and self-awareness tools, not as definitive diagnoses.",
   },
   {
     question: "Are these love tools free to use?",

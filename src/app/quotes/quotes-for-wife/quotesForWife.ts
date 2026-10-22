@@ -144,7 +144,7 @@ export const quotesForWife = [
   "I love you infinity and beyond.",
   "You are my best friend and soulmate.",
   "Your integrity makes me proud to be your husband.",
-  "I love the way you care for our home.",
+
   "You are my sunshine after every rain.",
   "Your love lifts me higher.",
   "I love the way you celebrate my successes.",
@@ -219,14 +219,14 @@ export const quotesForWife = [
   "I love the way you teach me new things.",
   "You are my best friend wrapped in a wife.",
   "Your presence is the best gift I ever received.",
-  "I love the way you make our house a home.",
+
   "You are my forever dance partner.",
   "Your love is my guiding star.",
   "I love the way you show affection naturally.",
   "You are the woman I want to spend eternity with.",
   "Your dedication to our marriage inspires me deeply.",
   "I love the way you make me a better person.",
-  "You are my happily ever after.",
+
   "Your love is my favorite chapter in the book of life.",
   "I love the way you protect my heart.",
   "You are my strength when I feel weak.",
@@ -390,7 +390,7 @@ export const quotesForWife = [
   "I love the way you make me feel like your priority.",
   "You are my happily ever after in every lifetime.",
   "Your love is my favorite prayer answered.",
-  "I love the way you lead our family with grace.",
+
   "You are my forever favorite person to love.",
   "Your presence is my happy place.",
   "I love the way you make ordinary days extraordinary.",
@@ -400,7 +400,7 @@ export const quotesForWife = [
   "You are my forever partner in every sense.",
   "Your hugs are the safest place in the world.",
   "I love the way you make me feel so wanted.",
-  "You are my favorite person in every universe.",
+
   "Your love is the anchor that holds me steady.",
   "I love the way you always know how to cheer me up.",
   "You are my greatest love and my sweetest blessing.",
@@ -507,7 +507,7 @@ export const quotesForWife = [
   "I love the way you protect my heart with such care.",
   "You are my forever favorite story to tell.",
   "Your strength is my comfort in difficult times.",
-  "I love the way you celebrate our love every day.",
+
   "You are my partner in every beautiful moment.",
   "Your love is the best part of my every day.",
   "I love the way you make me feel so cherished and loved.",
@@ -558,14 +558,14 @@ export const quotesForWife = [
   "I love the way you cherish every moment with me.",
   "You are my partner, my lover, my forever friend.",
   "Your love makes my heart feel so full.",
-  "I love the way you protect our love fiercely.",
+
   "You are my forever person in this lifetime and beyond.",
   "Your presence is my greatest gift from above.",
   "I love the way you always find ways to make me happy.",
   "You are my best decision and my sweetest blessing.",
-  "Your love is my favorite reason to believe in forever.",
-  "I love the way you make me feel like your world.",
-  "You are my happily ever after, written in the stars.",
+
+
+
   "Your commitment gives me the courage to face anything.",
   "I love the way you fill our days with love and laughter.",
   "You are my forever favorite person to love endlessly.",
@@ -574,7 +574,7 @@ export const quotesForWife = [
   "You are my greatest love story that keeps getting better.",
   "Your presence makes every moment more meaningful.",
   "I love the way you make me feel so completely yours.",
-  "You are my forever partner in all of life's adventures.",
+
   "Your love is my safe space in this big world.",
   "I love the way you respect our love with such honor.",
   "You are my best friend and my soulmate, all in one.",
@@ -589,10 +589,10 @@ export const quotesForWife = [
   "You are my partner in every beautiful dream we share.",
   "Your commitment to us is my greatest treasure.",
   "I love the way you make our marriage a beautiful journey.",
-  "You are my forever favorite person to come home to.",
+
   "Your love makes every day feel like a beautiful gift.",
   "I love the way you make me feel so deeply loved.",
-  "You are my happily ever after, every single day.",
+
   "Your presence fills my heart with gratitude.",
   "I love the way you cherish our bond so deeply.",
   "You are my best friend, my lover, my forever wife.",
@@ -602,7 +602,7 @@ export const quotesForWife = [
   "Your wisdom guides our family with gentle strength.",
   "I love the way you make our home a place of peace.",
   "You are my greatest blessing and my truest love.",
-  "Your presence is my favorite kind of happiness.",
+
   "I love the way you make every moment feel precious.",
   "You are my forever partner in this beautiful life.",
   "Your love is my heart's most cherished gift.",
@@ -615,12 +615,12 @@ export const quotesForWife = [
   "I love the way you protect our love with such passion.",
   "You are my greatest joy and my safest place.",
   "Your love is my favorite reason to smile every day.",
-  "I love the way you make me feel like your everything.",
+
   "You are my happily ever after, forever and always.",
   "Your wisdom makes our family stronger every day.",
   "I love the way you cherish our time together deeply.",
   "You are my partner, my friend, my heart's true home.",
-  "Your love is the foundation of my happiness.",
+
   "I love the way you always choose love over everything.",
   "You are my forever and always, without end.",
   "Your presence is my favorite gift from destiny.",
@@ -636,11 +636,11 @@ export const quotesForWife = [
   "I love the way you never stop fighting for our happiness.",
   "You are my forever and always, my heart's true home.",
   "Your love is my favorite prayer answered in you.",
-  "I love the way you make me feel like your priority always.",
+
   "You are my happily ever after in every possible way.",
   "Your wisdom is the light that guides our family gently.",
   "I love the way you cherish our bond every single day.",
-  "You are my partner in every adventure life brings.",
+
   "Your love is the anchor that keeps my heart steady.",
   "I love the way you always stay true to us.",
   "You are my forever and always, my greatest love.",
@@ -654,7 +654,7 @@ export const quotesForWife = [
   "I love the way you fill our days with so much happiness.",
   "You are my best friend and my soulmate forever.",
   "Your presence is my favorite kind of safe space.",
-  "I love the way you make me feel so completely loved.",
+
   "You are my forever and always, through every season.",
   "Your wisdom makes our home a place of beautiful love.",
   "I love the way you cherish our memories together.",
@@ -664,21 +664,21 @@ export const quotesForWife = [
   "You are my happily ever after, written in destiny.",
   "Your presence makes my world feel complete.",
   "I love the way you make our love feel so sacred.",
-  "You are my greatest blessing and my deepest love.",
+
   "Your love is my favorite reason to believe in miracles.",
-  "I love the way you hold my hand through everything.",
+
   "You are my forever partner in this beautiful journey called life.",
   "Your commitment to us inspires me every single day.",
   "I love the way you fill our home with warmth and love.",
   "You are my best friend and my greatest love forever.",
-  "Your presence is my favorite kind of happiness.",
-  "I love the way you make me feel like your everything.",
+
+
   "You are my forever and always, my one true soulmate.",
   "Your wisdom guides our family with so much grace.",
   "I love the way you cherish every moment we share.",
   "You are my partner in all of life's beautiful moments.",
   "Your love is the foundation of my strength and joy.",
-  "I love the way you always stay by my side.",
+
   "You are my happily ever after, today and every day.",
   "Your presence fills my life with endless blessings.",
   "I love the way you make our love feel so eternal.",
@@ -689,7 +689,7 @@ export const quotesForWife = [
   "Your commitment to our marriage is my greatest gift.",
   "I love the way you fill my heart with so much love.",
   "You are my best friend and my soulmate wrapped in one.",
-  "Your presence is my favorite comfort in every storm.",
+
   "I love the way you make me feel so safe and loved.",
   "You are my forever and always, through everything.",
   "Your wisdom makes our family bond even stronger.",
@@ -697,50 +697,49 @@ export const quotesForWife = [
   "You are my partner, my love, my best friend forever.",
   "Your love is my favorite prayer come to life.",
   "I love the way you always make me feel chosen.",
-  "You are my happily ever after in every lifetime.",
+
   "Your presence makes every moment worth celebrating.",
   "I love the way you make our love story so special.",
   "You are my greatest blessing and my eternal love.",
-  "Your love is my anchor through every high and low.",
+
   "I love the way you hold our family together with love.",
   "You are my forever partner in all things beautiful.",
   "Your commitment gives me strength every single day.",
   "I love the way you fill our days with endless joy.",
   "You are my best friend and my greatest love story.",
-  "Your presence is my favorite kind of peace.",
+
   "I love the way you make me feel so deeply cherished.",
-  "You are my forever and always, my one true love.",
+
   "Your wisdom guides our home with such gentle care.",
-  "I love the way you cherish our bond so deeply.",
+
   "You are my partner in every beautiful adventure.",
   "Your love is my greatest treasure and my safest place.",
   "I love the way you always put our love first.",
-  "You are my happily ever after, written in the stars.",
+
   "Your presence fills my life with so much meaning.",
-  "I love the way you make our love feel so timeless.",
+
   "You are my greatest blessing and my sweetest love.",
   "Your love makes every challenge worth overcoming.",
   "I love the way you protect my heart with so much care.",
-  "You are my forever partner in this beautiful life.",
-  "Your commitment to us is my greatest peace.",
+
+
   "I love the way you fill our home with so much joy.",
-  "You are my best friend and my soulmate forever.",
+
   "Your presence is my favorite kind of love.",
-  "I love the way you make me feel like your world.",
-  "You are my forever and always, through every season.",
-  "Your wisdom makes our family stronger every day.",
-  "I love the way you cherish our memories together.",
-  "You are my partner, my best friend, my forever home.",
-  "Your love is the foundation of my happiness.",
+
+
+
+
+
+
   "I love the way you always choose us over everything.",
-  "You are my happily ever after in every lifetime.",
-  "Your presence makes my world complete.",
-  "I love the way you make our love feel so sacred.",
-  "You are my greatest blessing and my deepest love.",
-  "Your love is my favorite reason to smile.",
-  "I love the way you hold my hand through everything.",
-  "You are my forever partner in this beautiful journey.",
-  "Your commitment to us inspires me every single day.",
-  "I love the way you fill our home with warmth.",
-  "You are my best friend and my greatest love forever."
+
+
+
+
+
+
+
+
+
 ];

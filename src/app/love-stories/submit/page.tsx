@@ -1,35 +1,16 @@
-export { default } from "../../share-your-story/page";
-
+import Link from "next/link";
 import type { Metadata } from "next";
-import { getSEOTitle } from '@/lib/seo-utils';
-
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
-  description: "Share your love story with LoveVerse and inspire others with your romantic journey.",
-  alternates: {
-    canonical: "https://www.myloveverse.com/love-stories/submit",
-  },
-
-    openGraph: {
-      title: "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
-      description: "Share your love story with LoveVerse and inspire others with your romantic journey.",
-      url: "https://www.myloveverse.com/love-stories/submit",
-      type: "website",
-      siteName: "LoveVerse",
-      images: [
-        {
-          url: "/og/love-stories.jpg",
-          width: 1200,
-          height: 630,
-          alt: "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: "Share Your Love Story | LoveVerse – Premium Experiences | LoveVerse",
-      description: "Share your love story with LoveVerse and inspire others with your romantic journey.",
-      images: ["/og/love-stories.jpg"],
-    },
-  };
+  title: "Submit a Love Story Inquiry | Guidelines & Permissions | LoveVerse",
+  description: "Prepare an editorial love story inquiry: what to include, privacy and media permissions, and how to contact LoveVerse before sharing sensitive material.",
+  alternates: { canonical: "https://www.myloveverse.com/love-stories/submit" },
+};
+export default function SubmitStoryPage() {
+  return <main className="min-h-screen bg-[#fff8fb] px-5 py-20 text-slate-800"><article className="mx-auto max-w-3xl space-y-8">
+    <header><h1 className="text-4xl font-bold text-slate-950">Send a love story inquiry</h1><p className="mt-5 leading-8">Have a personal experience you would like LoveVerse to consider for an editorial story? Start with a short inquiry through our contact page. This page explains what to prepare; it does not upload or publish a story automatically.</p></header>
+    <section><h2 className="text-2xl font-semibold mb-3">Start with the experience and what it taught you</h2><p className="leading-8">Describe the beginning, a turning point, and what changed. Specific moments are more useful than a list of romantic claims: perhaps a conversation that repaired a misunderstanding, a practical way you handled distance, or a decision you now see differently. Explain which parts you experienced yourself and distinguish recollection from exact quotations.</p><p className="mt-3 leading-8">Include a working title, a short summary, whether names need changing, and a reply address. You can ask whether the subject is suitable before sending a full draft. Do not invent events or present someone else&apos;s story as your own.</p></section>
+    <section><h2 className="text-2xl font-semibold mb-3">Check permission before sharing</h2><ul className="list-disc pl-6 space-y-3 leading-7"><li>Ask the other identifiable adults involved whether they agree to a public story and how they may be named.</li><li>Only offer photographs or writing you own or have permission to share. Owning a photograph of someone does not settle their privacy preferences.</li><li>Leave out private addresses, phone numbers, identification documents, intimate material and identifying details about children.</li><li>Do not send screenshots of private messages as the first inquiry. Explain their relevance without exposing the conversation.</li></ul></section>
+    <section><h2 className="text-2xl font-semibold mb-3">What to clarify with the team</h2><p className="leading-8">Ask about suitability, editing, attribution, photographs and where a story might appear. Agree on the publication version and any permission terms before proceeding. Sending an inquiry is not a publication guarantee, a promise of payment or confirmation that a particular deadline can be met. Request changes or raise a privacy concern through the same contact route, identifying the relevant page if it is already public.</p></section>
+    <section className="rounded-2xl border border-rose-100 bg-white p-6"><h2 className="text-2xl font-semibold mb-3">Ready to ask?</h2><p className="leading-8">Use the subject &ldquo;Editorial story inquiry&rdquo; and send the short summary first.</p><Link href="/contact" className="mt-5 inline-flex min-h-11 items-center rounded-full bg-rose-700 px-6 py-3 font-semibold text-white">Open contact details</Link><p className="mt-5 leading-7">If you want a designed anniversary or surprise page instead of editorial publication, visit <Link href="/share-your-story" className="underline text-rose-700">custom story pages</Link>. These are different requests.</p></section>
+  </article></main>;
+}

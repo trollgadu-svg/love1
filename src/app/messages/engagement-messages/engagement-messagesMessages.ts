@@ -93,7 +93,7 @@ export const engagement_messages = [
   "May every dream you share become a reality together.",
   "Your engagement is a beautiful reminder that love is worth waiting for.",
   "The journey to forever begins with moments just like this.",
-  "May your hearts always beat with the same love you feel today.",
+
   "Congratulations on finding your perfect partner for life's greatest adventure.",
   "May your love continue to inspire everyone fortunate enough to know you both.",
   "The happiest endings often begin with a simple yes.",

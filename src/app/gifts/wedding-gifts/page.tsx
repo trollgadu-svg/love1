@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
@@ -186,7 +188,7 @@ export default function WeddingGiftsPage() {
       </section>
       <RelatedWeddingGuides relatedGuides={relatedGuides} />
       <WeddingGiftFinalCTA />
-    </main>
+    <GiftDecisionNotes category="wedding-gifts" /></main>
   );
 }
 

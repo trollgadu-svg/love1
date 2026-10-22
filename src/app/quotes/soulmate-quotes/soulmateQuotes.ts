@@ -54,7 +54,7 @@ export const soulmateQuotes = [
   "You are the soulmate my heart has been waiting for my entire life.",
   "Our souls are tied together by an unbreakable bond of love.",
   "You are my soulmate, my best friend, and my forever love.",
-  "My soul recognized your soul as its perfect match.",
+
   "We are soulmates, destined to be together forever.",
   "You are the soulmate who makes my life complete.",
   "Our souls dance together in perfect harmony.",
@@ -82,17 +82,17 @@ export const soulmateQuotes = [
   "My soul found its perfect match in you.",
   "We are soulmates, connected by a love that transcends time.",
   "You are the soulmate I was always meant to love.",
-  "Our souls have been searching for each other across lifetimes.",
+
   "You are my soulmate, my destiny, and my forever love.",
   "My soul feels at home whenever I am with you.",
   "We are soulmates, bound together by an eternal bond of love.",
-  "You are the soulmate who makes my life complete.",
+
   "Our souls dance together in a beautiful rhythm of love.",
   "You are my soulmate, my other half, and my forever person.",
-  "My soul recognized your soul as its perfect match.",
+
   "We are soulmates, connected by a love that never fades.",
   "You are the soulmate my heart has always been searching for.",
-  "Our souls have been connected since the beginning of time.",
+
   "You are my soulmate, my forever, and my greatest blessing.",
   "My soul feels whole whenever I am with you.",
   "We are soulmates, destined to love each other through eternity.",
@@ -100,35 +100,35 @@ export const soulmateQuotes = [
   "Our souls are intertwined in a beautiful, endless love.",
   "You are my soulmate, my perfect match, and my forever love.",
   "My soul found its forever home the moment I found you.",
-  "We are soulmates, connected by a love that transcends everything.",
-  "You are the soulmate I was always meant to be with.",
+
+
   "Our souls have been searching for each other across all time.",
   "You are my soulmate, my destiny, and my greatest love.",
   "My soul recognized yours immediately as my other half.",
   "We are soulmates, bound together by an unbreakable bond of love.",
-  "You are the soulmate who makes my world complete.",
+
   "Our souls are connected in ways words could never describe.",
-  "You are my soulmate, my forever, and my always.",
+
   "My soul feels complete whenever I am in your presence.",
   "We are soulmates, destined to find each other in every lifetime.",
-  "You are the soulmate my heart has always dreamed of.",
+
   "Our souls dance together in perfect harmony and love.",
   "You are my soulmate, my partner, and my greatest blessing.",
   "My soul found its perfect match when I found you.",
   "We are soulmates, connected by a love that never ends.",
   "You are the soulmate who completes my entire being.",
   "Our souls have been intertwined since the beginning of time.",
-  "You are my soulmate, my forever, and my everything.",
+
   "My soul feels at home whenever I am in your arms.",
   "We are soulmates, bound together by an eternal love.",
   "You are the soulmate my heart has always been waiting for.",
   "Our souls recognized each other the moment we met.",
   "You are my soulmate, my destiny, and my greatest love story.",
   "My soul found its forever home in your heart.",
-  "We are soulmates, connected by a love that transcends everything.",
-  "You are the soulmate I was always meant to love.",
+
+
   "Our souls have been connected across all of time and space.",
-  "You are my soulmate, my perfect match, and my forever love.",
+
   "My soul feels whole and complete whenever I am with you.",
   "We are soulmates, destined to love each other through all eternity.",
   "You are the soulmate who completes my heart in every way.",
@@ -136,12 +136,12 @@ export const soulmateQuotes = [
   "You are my soulmate, my other half, and my greatest blessing.",
   "My soul recognized your soul as its true home.",
   "We are soulmates, bound together by a love that never fades.",
-  "You are the soulmate my heart has always known.",
+
   "Our souls found each other in this vast universe of love.",
   "You are my soulmate, my forever, and my always love.",
   "My soul feels complete and at peace whenever I am with you.",
-  "We are soulmates, connected by a love that transcends time.",
-  "You are the soulmate I was always meant to find.",
+
+
   "Our souls have been intertwined since the very beginning of love.",
   "You are my soulmate, my destiny, and my greatest joy.",
   "My soul found its perfect match in your beautiful soul.",
@@ -149,52 +149,51 @@ export const soulmateQuotes = [
   "You are the soulmate who makes my life complete and meaningful.",
   "Our souls dance together in perfect harmony and endless love.",
   "You are my soulmate, my forever, and my everything in life.",
-  "My soul feels at home whenever I am with you.",
+
   "We are soulmates, destined to love each other for eternity.",
-  "You are the soulmate my heart has always been searching for.",
+
   "Our souls recognized each other instantly as perfect matches.",
-  "You are my soulmate, my partner, and my greatest love.",
+
   "My soul found its forever home the moment I met you.",
-  "We are soulmates, connected by a love that knows no end.",
-  "You are the soulmate who completes my heart and soul.",
+
+
   "Our souls have been intertwined across all lifetimes.",
-  "You are my soulmate, my forever, and my greatest blessing.",
-  "My soul feels complete whenever I am in your presence.",
-  "We are soulmates, bound together by an eternal bond of love.",
-  "You are the soulmate my heart has always dreamed of.",
+
+
+
+
   "Our souls found each other against all odds and distances.",
   "You are my soulmate, my destiny, and my perfect match.",
   "My soul recognized your soul as its other half.",
   "We are soulmates, connected by a love that never dies.",
-  "You are the soulmate who makes my world complete.",
+
   "Our souls are intertwined in a beautiful, endless love story.",
-  "You are my soulmate, my forever, and my always.",
+
   "My soul feels whole and happy whenever I am with you.",
   "We are soulmates, destined to find each other in every life.",
-  "You are the soulmate my heart has always been waiting for.",
+
   "Our souls have been searching for each other since the beginning.",
   "You are my soulmate, my partner, and my greatest joy.",
   "My soul found its perfect home in your loving heart.",
-  "We are soulmates, bound together by a love that never fades.",
-  "You are the soulmate who completes my entire being.",
+
+
   "Our souls dance together in a beautiful rhythm of eternal love.",
-  "You are my soulmate, my forever, and my greatest blessing.",
+
   "My soul feels at peace whenever I am in your loving arms.",
   "We are soulmates, connected by a love that transcends all.",
   "You are the soulmate I was always meant to love forever.",
-  "Our souls have been connected across all of time and space.",
-  "You are my soulmate, my destiny, and my forever love.",
+
+
   "My soul recognized yours the moment our eyes met.",
   "We are soulmates, bound together by an unbreakable love.",
-  "You are the soulmate who makes my life complete.",
+
   "Our souls are intertwined in a beautiful dance of forever love.",
   "You are my soulmate, my other half, and my everything.",
-  "My soul found its forever home the moment I found you.",
+
   "We are soulmates, destined to love each other through all time.",
-  "You are the soulmate my heart has always been searching for.",
+
   "Our souls recognized each other as perfect matches instantly.",
   "You are my soulmate, my partner, and my greatest love story.",
-  "My soul feels complete whenever I am with you.",
-  "We are soulmates, connected by a love that knows no bounds.",
-  "You are the soulmate who completes my heart and soul."
+
+  "We are soulmates, connected by a love that knows no bounds."
 ];

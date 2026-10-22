@@ -67,7 +67,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -87,7 +87,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Love Proposal Quotes",
+          name: "437 Love Proposal Quotes",
           description: pageOneDescription,
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

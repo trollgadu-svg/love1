@@ -123,7 +123,7 @@ export const good_luck_messages = [
   "You're capable of achieving more than you can imagine.",
   "Every successful person once stood exactly where you are now.",
   "I hope today rewards every late night, every sacrifice, and every ounce of hard work.",
-  "Don't let fear speak louder than your dreams.",
+
   "Success begins the moment you decide to believe in yourself.",
   "You have everything you need to accomplish incredible things.",
   "May this opportunity open doors you never thought possible.",

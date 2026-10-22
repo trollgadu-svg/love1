@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { Mail, MessageCircle, Heart, Sparkles, Clock, HelpCircle, BookOpen, Share2, Star, Shield, CheckCircle, Users, Award, Globe, HeadphonesIcon, ExternalLink, ArrowRight } from "lucide-react"
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { Mail, MessageCircle, Heart, Sparkles, Clock, HelpCircle, BookOpen, Share2, Star, Shield, CheckCircle, Users, Award, Globe, ExternalLink, ArrowRight } from "lucide-react"
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
@@ -60,7 +59,7 @@ const trustIndicators = [
   {
     icon: Shield,
     title: "Privacy First",
-    description: "We only use the details you share to respond to your message. We do not sell or share your personal information with third parties.",
+    description: "Email details are used to handle your inquiry. Email and hosting providers may process information to deliver those services. See our Privacy Policy before sharing personal details.",
   },
   {
     icon: CheckCircle,
@@ -70,7 +69,7 @@ const trustIndicators = [
   {
     icon: Users,
     title: "Reader-First Support",
-    description: "We read every message ourselves — questions, corrections, feedback, and love stories — and answer them honestly.",
+    description: "Send questions, corrections, or feedback to our support email. Include the page URL so we can understand the issue.",
   },
   {
     icon: Award,
@@ -90,7 +89,7 @@ const faqs = [
   },
   {
     question: "Can I submit my own love story?",
-    answer: "Yes. We welcome heartfelt stories and memorable relationship experiences from our readers.",
+    answer: "Start with the guidelines at /love-stories/submit and email a short summary. Obtain permission from people whose stories or photos you want to share. Publication is not guaranteed.",
   },
   {
     question: "Do you accept partnership requests?",
@@ -98,11 +97,11 @@ const faqs = [
   },
   {
     question: "Can I share LoveVerse content on social media?",
-    answer: "Yes. You're welcome to share our content with proper credit and attribution.",
+    answer: "You can share links to our pages and adapt our example messages for personal use. For republication of articles, stories, photos, or attributed quotations, check the rights and request any required permission. Credit alone does not grant permission.",
   },
   {
     question: "Is LoveVerse free to use?",
-    answer: "Yes. Our romantic ideas, stories, and inspiration are freely accessible to all visitors.",
+    answer: "Our editorial guides and interactive tools are free to access. Optional custom surprise pages are a separate service; confirm the scope and any price before ordering.",
   },
   {
     question: "Can I request a custom proposal idea?",
@@ -110,13 +109,13 @@ const faqs = [
   },
   {
     question: "How can I report an issue on the website?",
-    answer: "Simply use the contact form above and provide as much detail as possible.",
+    answer: "Email loveverse.support@gmail.com with the page URL, what seems incorrect or broken, and your device or browser if relevant. For factual corrections, include a supporting source. Do not send passwords, payment details, or private photos.",
   },
 ];
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-[#FAF8F7]">
+    <div className="min-h-screen bg-[#FAF8F7]">
 
       {/* ===== HERO ===== */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F7] via-white to-[#FAF8F7] py-16 sm:py-24 lg:py-32">
@@ -146,7 +145,7 @@ export default function ContactPage() {
             </p>
 
             <div className="mt-10 flex flex-wrap justify-center gap-3 sm:gap-4">
-              {["Free Support", "Editorially Reviewed", "Reader-First", "Privacy Aware"].map((badge, i) => (
+              {["Free Support", "Corrections Welcome", "Reader-First", "Privacy Aware"].map((badge, i) => (
                 <div key={i} className="inline-flex items-center gap-2 rounded-full bg-white/80 border border-[#F0E6E9] px-4 py-2 shadow-sm">
                   <CheckCircle className="w-3.5 h-3.5 text-[#D16D8A]" />
                   <span className="text-[10px] sm:text-xs font-bold text-[#09122C]">{badge}</span>
@@ -171,7 +170,7 @@ export default function ContactPage() {
                       <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-[#D16D8A] group-hover:text-white transition-colors duration-300" />
                     </div>
                     <h3 className="mt-3 text-xs sm:text-sm font-black text-[#09122C]">{item.title}</h3>
-                    <p className="mt-1 text-[11px] sm:text-xs text-[#8a8f9b] leading-relaxed">{item.description}</p>
+                    <p className="mt-1 text-[11px] sm:text-xs text-[#5F6675] leading-relaxed">{item.description}</p>
                   </div>
                 );
               })}
@@ -215,7 +214,7 @@ export default function ContactPage() {
                         <Icon className="w-6 h-6 text-white" />
                       </div>
                       <div className="min-w-0 flex-1">
-                        <p className="text-[10px] sm:text-xs font-bold tracking-[0.15em] uppercase text-[#8a8f9b]">
+                        <p className="text-[10px] sm:text-xs font-bold tracking-[0.15em] uppercase text-[#5F6675]">
                           {info.label}
                         </p>
                         {info.link ? (
@@ -261,7 +260,7 @@ export default function ContactPage() {
                 </div>
                 <div className="mt-6 pt-5 border-t border-white/20 text-center">
                   <p className="text-white/80 text-xs sm:text-sm">
-                    Send us an email and we will get back to you within 1-2 business days.
+                    Send us an email. We aim to reply within 1-2 business days; this is an estimate, not a guaranteed response time.
                   </p>
                 </div>
               </div>
@@ -277,12 +276,21 @@ export default function ContactPage() {
                 </p>
                 <a
                   href="mailto:loveverse.support@gmail.com"
-                  className="mt-5 inline-flex items-center gap-3 rounded-full bg-[#09122C] px-8 py-4 text-white font-bold text-sm shadow-lg hover:scale-105 transition-all duration-300"
+                  className="mt-5 inline-flex max-w-full items-center justify-center gap-2 rounded-full bg-[#09122C] px-4 sm:px-8 py-4 text-white font-bold text-sm shadow-lg hover:bg-[#192544] transition-colors"
                 >
                   <Mail className="w-4 h-4" />
-                  loveverse.support@gmail.com
+                  <span className="min-w-0 break-all">loveverse.support@gmail.com</span>
                   <ArrowRight className="w-4 h-4" />
                 </a>
+                <p className="mt-4 text-sm leading-6 text-[#5F6675]">
+                  The link opens your email app. You can also copy the address into your email service.
+                  Please send only the details needed for your question.
+                </p>
+                <div className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-3 text-sm font-semibold text-[#8A3C55]">
+                  <Link className="underline underline-offset-4" href="/privacy-policy">Privacy Policy</Link>
+                  <Link className="underline underline-offset-4" href="/love-stories/submit">Story guidelines</Link>
+                  <Link className="underline underline-offset-4" href="/contact-us-surprise">Custom surprise inquiries</Link>
+                </div>
               </div>
             </div>
           </div>
@@ -452,6 +460,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-    </main>
+    </div>
   );
 }

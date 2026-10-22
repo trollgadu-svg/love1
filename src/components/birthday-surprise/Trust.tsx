@@ -13,33 +13,33 @@ import {
 const trustItems = [
   {
     icon: ShieldCheck,
-    title: "Secure Payment",
-    description: "Bank-grade encryption for every transaction.",
+    title: "Confirm Payment Terms",
+    description: "Ask for the total price, payment process and cancellation terms.",
   },
   {
     icon: Headphones,
-    title: "24x7 Support",
-    description: "Real humans, ready to help, any time.",
+    title: "Contact The Team",
+    description: "Use the contact details and confirm expected response times.",
   },
   {
     icon: Heart,
-    title: "Loved by Customers",
-    description: "Thousands of unforgettable surprises delivered.",
+    title: "Your Personal Content",
+    description: "Choose photos and messages you have permission to share.",
   },
   {
     icon: Zap,
-    title: "Fast Delivery",
-    description: "Your surprise is live the moment you finish.",
+    title: "Agree The Deadline",
+    description: "Confirm preview, revisions and delivery before your occasion.",
   },
   {
     icon: Gem,
-    title: "Premium Quality",
-    description: "Design that feels luxurious, not templated.",
+    title: "Preview The Design",
+    description: "Try the demo and confirm the changes included in your request.",
   },
   {
     icon: Lock,
-    title: "Private & Secure",
-    description: "Your memories stay between you and your love.",
+    title: "Confirm Access Settings",
+    description: "A forwarded link may be accessible to others; check the controls.",
   },
 ];
 
@@ -62,7 +62,7 @@ export default function Trust() {
           className="mx-auto max-w-3xl text-center"
         >
           <p className="editorial-subheading mb-4 text-pink-400">
-            Trusted by Couples
+            Before You Order
           </p>
           <h2 className="font-playfair text-3xl font-bold text-white sm:text-5xl">
             You're in Good Hands

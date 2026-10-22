@@ -1,4 +1,6 @@
-﻿import type { Metadata } from 'next';
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle, Gift, Heart, MapPin, Quote, Sparkles, Star, Wallet } from 'lucide-react';
 
@@ -638,6 +640,6 @@ export default function SoulmateGiftsPage() {
         }}
       />
 
-    </main>
+    <GiftDecisionNotes category="soulmate-gifts" /></main>
   );
 }

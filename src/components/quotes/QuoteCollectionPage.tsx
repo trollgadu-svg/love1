@@ -2,6 +2,7 @@
 
 import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
+import CollectionWritingGuide from "@/components/editorial/CollectionWritingGuide";
 import { useState } from "react";
 import { Quote, Share2, CheckCircle2, Heart, Sparkles, BookMarked, Users, Infinity, AlertCircle } from "lucide-react";
 
@@ -363,6 +364,8 @@ export function QuoteCollectionPage({
               </Link>
             ))}
           </section>
+
+          {isFirstPage && <CollectionWritingGuide route={routeBase} kind="quote" />}
 
           {/* ===== QUOTE CARDS ===== */}
           <div className="grid gap-4 sm:gap-6 w-full relative z-10">

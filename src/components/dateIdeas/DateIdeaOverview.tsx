@@ -1,7 +1,7 @@
 "use client";
 
 import { DateIdea } from "@/types/dateIdea";
-import { Heart, CalendarDays, Wallet } from "lucide-react";
+import { CalendarDays, Wallet } from "lucide-react";
 
 interface Props {
   idea: DateIdea;
@@ -32,22 +32,7 @@ export default function DateIdeaOverview({ idea }: Props) {
         </div>
 
         {/* Luxury Stats */}
-        <div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
-          {/* Romance */}
-          <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-6 sm:p-8 text-center transition-all duration-500 hover:border-amber-500/20 hover:bg-white/[0.04] hover:-translate-y-1">
-            <div className="flex justify-center mb-4">
-              <div className="w-12 h-12 rounded-full bg-amber-500/10 flex items-center justify-center">
-                <Heart className="w-6 h-6 text-amber-400" />
-              </div>
-            </div>
-            <span className="block text-white/40 uppercase text-[10px] md:text-xs font-semibold tracking-[0.15em]">
-              Romance Score
-            </span>
-            <span className="block text-white/90 font-black text-3xl sm:text-4xl mt-2">
-              {idea.romanceScore}/10
-            </span>
-          </div>
-
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
           {/* Budget */}
           <div className="rounded-2xl md:rounded-3xl border border-white/5 bg-white/[0.02] p-6 sm:p-8 text-center transition-all duration-500 hover:border-amber-500/20 hover:bg-white/[0.04] hover:-translate-y-1">
             <div className="flex justify-center mb-4">

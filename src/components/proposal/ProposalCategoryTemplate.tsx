@@ -1,3 +1,4 @@
+import ProposalReadiness from "./ProposalReadiness";
 import Link from "next/link";
 import { proposalIdeas } from "@/data/proposalIdeas";
 import ProposalCard from "@/components/proposal/ProposalCard";
@@ -420,6 +421,8 @@ export default function ProposalCategoryTemplate({ category }: ProposalCategoryT
               </div>
             )}
           </section>
+
+          <ProposalReadiness category={category.id} />
 
           {/* Planning Tips */}
           <PlanningTipsSection tips={category.planningTips} icon={Lightbulb} />

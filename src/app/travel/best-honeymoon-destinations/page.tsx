@@ -1,3 +1,5 @@
+
+import TravelPlanningChooser from "@/components/travel/TravelPlanningChooser";
 const pageUrl = "https://www.myloveverse.com/travel/best-honeymoon-destinations";
 
 import Link from "next/link";
@@ -17,7 +19,7 @@ import StoryBlocksCarousel from "@/components/travel/StoryBlocksCarousel";
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
-  description: "Discover the world's most romantic honeymoon destinations for couples. Expert guide to Maldives, Paris, Bali, Santorini, Switzerland and more — with budget tips, season guides and comparison tools.",
+  description: "Discover the world's most romantic honeymoon destinations for couples. Planning guide to Maldives, Paris, Bali, Santorini, Switzerland and more — with budget tips, season guides and comparison tools.",
   keywords: [
     "best honeymoon destinations",
     "luxury honeymoon destinations",
@@ -35,17 +37,17 @@ export const metadata: Metadata = {
   alternates: { canonical: pageUrl },
   openGraph: {
     title: "Best Honeymoon Destinations In The World 2026",
-    description: "Discover the world's most romantic honeymoon destinations for couples — from Maldives to Paris, expert travel guides and comparison tools.",
+    description: "Discover the world's most romantic honeymoon destinations for couples — from Maldives to Paris, destination planning guides and comparison tools.",
     url: "https://www.myloveverse.com/travel/best-honeymoon-destinations",
     siteName: "LoveVerse",
     type: "website",
-    images: [{ url: "https://www.myloveverse.com/images/travel/honeymoon-destinations-cover.jpg", width: 1200, height: 630, alt: "Best Honeymoon Destinations" }],
+    images: [{ url: "https://www.myloveverse.com/og/best-honeymoon-destinations.jpg", width: 1200, height: 630, alt: "Best Honeymoon Destinations" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
-    description: "Expert guide to the world's most romantic honeymoon destinations for couples.",
-    images: ["https://www.myloveverse.com/images/travel/honeymoon-destinations-cover.jpg"],
+    description: "Planning guide to the world's most romantic honeymoon destinations for couples.",
+    images: ["https://www.myloveverse.com/og/best-honeymoon-destinations.jpg"],
   },
   robots: { index: true, follow: true },
   authors: [{ name: "LoveVerse Travel Team" }],
@@ -138,12 +140,6 @@ const featuredDestinations = [
   { name: "Switzerland", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200", href: "/travel/honeymoon-destinations/switzerland-honeymoon-guide", label: "Alpine Dream" },
 ];
 
-const userStories = [
-  { quote: "We spent 7 days in Maldives and every sunset felt like a private scene from our love story.", authors: "Priya & Rahul", rating: 5 },
-  { quote: "October in Paris was unforgettable — the lights, the food, the quiet streets made it feel made for us.", authors: "Aisha & Sameer", rating: 5 },
-  { quote: "Our Goa honeymoon was playful, luxurious and easy, with the sort of beach days we still dream about.", authors: "Nina & Arjun", rating: 5 },
-];
-
 const filterTags = ["All", "Beach", "Luxury", "Budget", "Adventure", "India", "International", "Europe", "Asia"];
 
 const destinationTagMap: Record<string, string[]> = {
@@ -180,14 +176,14 @@ const prosCons = [
 ];
 
 const storyBlocks = [
-  { id: "maldives", label: "01", name: "Maldives", headline: "The Ultimate Overwater Villa Fantasy", text: "The Maldives defines honeymoon luxury with crystal lagoons, private deck dinners and villas that float above turquoise water.", highlights: ["Overwater suites with private pools", "Sunset cruises and marine adventures", "Butler service and candlelit dinners"], budget: "\u20B93,40,000 ($4,000) - \u20B921,25,000+ ($25,000+)", months: "November - April", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400", quote: "The sunsets here feel unreal. Every evening was a private show just for us.", quoteAuthor: "Priya & Rahul" },
-  { id: "paris", label: "02", name: "Paris", headline: "City Romance For Stylish Couples", text: "Paris is the perfect honeymoon city for intimate museum days, Michelin meals and moonlit Seine walks.", highlights: ["Chic boutique hotels in Le Marais", "Gourmet dinners and wine bars", "Iconic streets and riverboat nights"], budget: "\u20B92,55,000 ($3,000) - \u20B912,75,000+ ($15,000+)", months: "April - June / September - October", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1400", quote: "Paris in autumn feels like the city was designed for lovers.", quoteAuthor: "Aisha & Sameer" },
-  { id: "santorini", label: "03", name: "Santorini", headline: "Sunset Rituals On The Caldera", text: "Santorini blends dramatic cliffside views with boutique hotels and endless golden-hour moments.", highlights: ["Caldera-view suites and pools", "Private catamaran cruises", "Volcanic wine tasting"], budget: "\u20B92,98,000 ($3,500) - \u20B915,30,000+ ($18,000+)", months: "May - June / September", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1400", quote: "Watching the sunset from our cliffside pool was the most romantic moment.", quoteAuthor: "Emma & James" },
-  { id: "switzerland", label: "04", name: "Switzerland", headline: "Alpine Romance In Luxury Chalets", text: "Switzerland is for couples who want crisp mountain air, stunning lakes and elegant chalet escapes.", highlights: ["Luxury mountain lodges", "Scenic rail journeys", "Spa and snow-side dinners"], budget: "\u20B94,25,000 ($5,000) - \u20B917,00,000+ ($20,000+)", months: "June - September / December - March", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1400", quote: "The Swiss Alps made us feel like we were in a romance film.", quoteAuthor: "Sarah & David" },
-  { id: "bora-bora", label: "05", name: "Bora Bora", headline: "Lagoon Seclusion and Overwater Romance", text: "Bora Bora is the dream of private bungalows, quiet lagoons and personalised resort experiences.", highlights: ["Overwater villas with private decks", "Lagoon snorkeling and private sails", "Intimate in-villa dining"], budget: "\u20B96,80,000 ($8,000) - \u20B934,00,000+ ($40,000+)", months: "May - October", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400", quote: "Waking up to the lagoon beneath our bungalow was pure magic.", quoteAuthor: "Michael & Lisa" },
-  { id: "bali", label: "06", name: "Bali", headline: "Tropical Wellness and Cultural Discovery", text: "Bali blends affordable luxury with spiritual wellness, private villas and a lively arts scene.", highlights: ["Private pool villas", "Rice-terrace walks and temples", "Wellness rituals and spa days"], budget: "\u20B91,70,000 ($2,000) - \u20B98,50,000+ ($10,000+)", months: "April - October", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg", quote: "Bali gave us the perfect mix of adventure and relaxation.", quoteAuthor: "Ananya & Vikram" },
-  { id: "goa", label: "07", name: "Goa", headline: "Coastal Charm and Laidback Luxury", text: "Goa mixes lively beach culture with quiet boutique resorts.", highlights: ["Beachfront resorts and shacks", "Portuguese history and cuisine", "Sunset cruises"], budget: "\u20B980,000 ($950) - \u20B98,00,000 ($9,500)", months: "November - February", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1400", quote: "Goa's beach shacks and sunset vibes made our honeymoon effortlessly romantic.", quoteAuthor: "Nina & Arjun" },
-  { id: "kashmir", label: "08", name: "Kashmir", headline: "Valley Houseboats and Alpine Meadows", text: "Kashmir offers lakeside houseboats, saffron-scented evenings and dramatic mountain scenery.", highlights: ["Shikara rides on Dal Lake", "Meadow walks and mountain vistas", "Heritage stays with local cuisine"], budget: "\u20B91,50,000 ($1,775) - \u20B98,00,000 ($9,500)", months: "April - October", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941369/isa-72GwiojCwoI-unsplash_mdfrjx.jpg", quote: "Our houseboat stay in Kashmir felt like a dream.", quoteAuthor: "Rohan & Meera" },
+  { id: "maldives", label: "01", name: "Maldives", headline: "The Ultimate Overwater Villa Fantasy", text: "The Maldives defines honeymoon luxury with crystal lagoons, private deck dinners and villas that float above turquoise water.", highlights: ["Overwater suites with private pools", "Sunset cruises and marine adventures", "Butler service and candlelit dinners"], budget: "\u20B93,40,000 ($4,000) - \u20B921,25,000+ ($25,000+)", months: "November - April", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400" },
+  { id: "paris", label: "02", name: "Paris", headline: "City Romance For Stylish Couples", text: "Paris is the perfect honeymoon city for intimate museum days, Michelin meals and moonlit Seine walks.", highlights: ["Chic boutique hotels in Le Marais", "Gourmet dinners and wine bars", "Iconic streets and riverboat nights"], budget: "\u20B92,55,000 ($3,000) - \u20B912,75,000+ ($15,000+)", months: "April - June / September - October", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1400" },
+  { id: "santorini", label: "03", name: "Santorini", headline: "Sunset Rituals On The Caldera", text: "Santorini blends dramatic cliffside views with boutique hotels and endless golden-hour moments.", highlights: ["Caldera-view suites and pools", "Private catamaran cruises", "Volcanic wine tasting"], budget: "\u20B92,98,000 ($3,500) - \u20B915,30,000+ ($18,000+)", months: "May - June / September", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1400" },
+  { id: "switzerland", label: "04", name: "Switzerland", headline: "Alpine Romance In Luxury Chalets", text: "Switzerland is for couples who want crisp mountain air, stunning lakes and elegant chalet escapes.", highlights: ["Luxury mountain lodges", "Scenic rail journeys", "Spa and snow-side dinners"], budget: "\u20B94,25,000 ($5,000) - \u20B917,00,000+ ($20,000+)", months: "June - September / December - March", image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1400" },
+  { id: "bora-bora", label: "05", name: "Bora Bora", headline: "Lagoon Seclusion and Overwater Romance", text: "Bora Bora is the dream of private bungalows, quiet lagoons and personalised resort experiences.", highlights: ["Overwater villas with private decks", "Lagoon snorkeling and private sails", "Intimate in-villa dining"], budget: "\u20B96,80,000 ($8,000) - \u20B934,00,000+ ($40,000+)", months: "May - October", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400" },
+  { id: "bali", label: "06", name: "Bali", headline: "Tropical Wellness and Cultural Discovery", text: "Bali blends affordable luxury with spiritual wellness, private villas and a lively arts scene.", highlights: ["Private pool villas", "Rice-terrace walks and temples", "Wellness rituals and spa days"], budget: "\u20B91,70,000 ($2,000) - \u20B98,50,000+ ($10,000+)", months: "April - October", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg" },
+  { id: "goa", label: "07", name: "Goa", headline: "Coastal Charm and Laidback Luxury", text: "Goa mixes lively beach culture with quiet boutique resorts.", highlights: ["Beachfront resorts and shacks", "Portuguese history and cuisine", "Sunset cruises"], budget: "\u20B980,000 ($950) - \u20B98,00,000 ($9,500)", months: "November - February", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1400" },
+  { id: "kashmir", label: "08", name: "Kashmir", headline: "Valley Houseboats and Alpine Meadows", text: "Kashmir offers lakeside houseboats, saffron-scented evenings and dramatic mountain scenery.", highlights: ["Shikara rides on Dal Lake", "Meadow walks and mountain vistas", "Heritage stays with local cuisine"], budget: "\u20B91,50,000 ($1,775) - \u20B98,00,000 ($9,500)", months: "April - October", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941369/isa-72GwiojCwoI-unsplash_mdfrjx.jpg" },
 ];
 
 const budgetSections = [
@@ -358,7 +354,7 @@ export default function BestHoneymoonDestinationsPage() {
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
               <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Premium Honeymoon Destinations</span>
             </h2>
-            <p className="mt-3 md:mt-4 max-w-3xl mx-auto text-xs md:text-sm text-white/40">Cinematic destination stories edited for couples who want luxury, romance, and unforgettable memories.</p>
+            <p className="mt-3 md:mt-4 max-w-3xl mx-auto text-xs md:text-sm text-white/40">Destination ideas with highlights, indicative budgets and seasonal planning notes.</p>
           </div>
           <StoryBlocksCarousel stories={storyBlocks} />
         </section>
@@ -624,25 +620,7 @@ export default function BestHoneymoonDestinationsPage() {
         </section>
 
         {/* ─────── USER STORIES ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Real Couple Stories</p>
-            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Honeymoon Stories From Real Couples</span>
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-5">
-            {userStories.map((story) => (
-              <div key={story.authors} className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-5 md:p-6">
-                <p className="text-xs md:text-sm text-white/60 italic leading-relaxed">"{story.quote}"</p>
-                <div className="mt-4 flex items-center justify-between text-[10px] md:text-xs text-white/40">
-                  <span>— {story.authors}</span>
-                  <span className="text-amber-400">{'★'.repeat(story.rating)}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+
 
         {/* ─────── INTERACTIVE FILTER ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
@@ -773,7 +751,7 @@ export default function BestHoneymoonDestinationsPage() {
           </div>
         </section>
 
-      </main>
+      <TravelPlanningChooser intent="honeymoon" /></main>
     </>
   );
 }

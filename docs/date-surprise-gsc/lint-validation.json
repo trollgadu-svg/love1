@@ -1,0 +1,146 @@
+{
+  "files": 23,
+  "baselineErrors": 17,
+  "currentErrors": 16,
+  "introduced": [],
+  "results": [
+    {
+      "file": "src/app/contact-us-surprise/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/landing/contact-us-surprise.tsx",
+      "baselineErrors": 10,
+      "currentErrors": 10,
+      "introduced": []
+    },
+    {
+      "file": "src/app/date-ideas/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/date-ideas/[slug]/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/data/dateIdeas/birthday-date-ideas.ts",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/dateIdeas/DateIdeaDetailHero.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/dateIdeas/DateIdeaCard.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/dateIdeas/DateIdeaOverview.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/dateIdeas/DateIdeaTrustIndicators.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/dateIdeas/DateIdeasLocationPage.tsx",
+      "baselineErrors": 3,
+      "currentErrors": 3,
+      "introduced": []
+    },
+    {
+      "file": "src/components/dateIdeas/DateIdeaBudgetGuide.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/birthday-surprise/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/anniversary-surprise/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/proposal-surprise/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/birthday-surprise/Trust.tsx",
+      "baselineErrors": 3,
+      "currentErrors": 3,
+      "introduced": []
+    },
+    {
+      "file": "src/modules/proposal/components/Trust.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/modules/proposal/metadata.ts",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/lib/sitemap-data.ts",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "next.config.ts",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/dateIdeas/DateIdeasGrid.tsx",
+      "baselineErrors": 1,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/dateIdeas/DatePracticalPlan.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/surprise/SurpriseDirectory.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/surprise/SurprisePlanningBrief.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    }
+  ]
+}

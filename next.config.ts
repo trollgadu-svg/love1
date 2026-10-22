@@ -31,7 +31,7 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       "img-src 'self' https: data: blob:",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://www.googletagmanager.com",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com http://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com http://fonts.gstatic.com",
       "connect-src 'self' https:",
@@ -216,6 +216,37 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
+      // Equivalent legacy paths verified against the full October GSC coverage export.
+      { source: "/travel/bali-honeymoon-guide", destination: "/travel/honeymoon-destinations/bali-honeymoon-guide", permanent: true },
+      { source: "/travel/venice-for-couples", destination: "/travel/romantic-destinations/venice-for-couples", permanent: true },
+      { source: "/travel/santorini-romance-guide", destination: "/travel/romantic-destinations/santorini-romance-guide", permanent: true },
+      { source: "/travel/romantic-destinations/munnar-for-couples", destination: "/travel/romantic-destinations/munnar-romance-guide", permanent: true },
+      { source: "/travel/goa-proposal-guide", destination: "/travel/proposal-destinations/goa-proposal-guide", permanent: true },
+      { source: "/proposal-ideas/beach-proposal-ideas", destination: "/proposal-ideas/beach-proposals", permanent: true },
+      { source: "/proposal-ideas/marriage-proposal-ideas", destination: "/proposal-ideas", permanent: true },
+      { source: "/proposal-ideas/home-proposals", destination: "/proposal-ideas/marriage-proposal-ideas-at-home", permanent: true },
+      { source: "/proposal-ideas/budget-friendly-proposals", destination: "/proposal-ideas/low-budget-proposal-ideas", permanent: true },
+      { source: "/quotes/romantic", destination: "/quotes/romantic-love-quotes", permanent: true },
+      { source: "/faqs", destination: "/faq", permanent: true },
+
+      // Exact-repeat curation removes these final pages; preserve their nearest collection destination.
+      { source: '/quotes/quotes-for-wife/7', destination: '/quotes/quotes-for-wife/6', permanent: true },
+      { source: '/quotes/short-anniversary-captions/5', destination: '/quotes/short-anniversary-captions/4', permanent: true },
+
+      // Equivalent legacy URLs reported in the October 2026 GSC export.
+      { source: '/terms', destination: '/terms-and-conditions', permanent: true },
+      { source: '/date-night-ideas', destination: '/date-ideas/date-night-ideas', permanent: true },
+      { source: '/love-tools/kiss-calculator', destination: '/love-tools/first-kiss-calculator', permanent: true },
+      { source: '/about/editorial-team', destination: '/authors/loveverse-editorial-team', permanent: true },
+      { source: '/gifts/gifts-for-girlfriend-Dating', destination: '/gifts/gifts-for-girlfriend', permanent: true },
+      { source: '/gifts/proposal-gifts-Engagement', destination: '/gifts/proposal-gifts', permanent: true },
+      { source: '/gifts/anniversary-gifts-Anniversary', destination: '/gifts/anniversary-gifts', permanent: true },
+      { source: '/gifts/gifts-for-wife-Marriage', destination: '/gifts/gifts-for-wife', permanent: true },
+      { source: '/gifts/luxury-romantic-gifts-Luxury', destination: '/gifts/luxury-romantic-gifts', permanent: true },
+      { source: '/gifts/gifts-for-birthday', destination: '/gifts/birthday-gifts', permanent: true },
+      { source: '/gifts/gifts-for-proposal', destination: '/gifts/proposal-gifts', permanent: true },
+      { source: '/gifts/gifts-for-luxury', destination: '/gifts/luxury-romantic-gifts', permanent: true },
+
       { source: '/love-quotes', destination: '/quotes/romantic-love-quotes', permanent: true },
       { source: '/proposal-quotes', destination: '/quotes/love-proposal-quotes', permanent: true },
       { source: '/proposal-letters', destination: '/love-letters/proposal-love-letters', permanent: true },

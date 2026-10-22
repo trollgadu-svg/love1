@@ -328,7 +328,7 @@ export default function CoupleBucketListPage() {
             <span className="w-px h-4 bg-white/10" aria-hidden="true" />
             <span>Written by: LoveVerse Editorial Team</span>
             <span className="w-px h-4 bg-white/10" aria-hidden="true" />
-            <span>Reviewed by: Relationship Experts</span>
+            <span>By the LoveVerse Editorial Team</span>
             <span className="w-px h-4 bg-white/10" aria-hidden="true" />
             <span>500+ ideas curated with care</span>
           </div>

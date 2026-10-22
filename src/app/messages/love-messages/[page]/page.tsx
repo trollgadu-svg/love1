@@ -7,7 +7,7 @@ import { love_messages } from "../love-messagesMessages";
 
 const PAGE_SIZE = 50;
 const pageTitles: Record<number, string> = {"1":"Love Messages | LoveVerse"};
-const pageDescriptions: Record<number, string> = {"1":"Discover 500+ heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings."};
+const pageDescriptions: Record<number, string> = {"1":"Discover 150 heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings."};
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(love_messages.length / PAGE_SIZE);
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function MessagesCategoryPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
   const start = (currentPage - 1) * PAGE_SIZE;
   const end = start + PAGE_SIZE;
   const messages = love_messages.slice(start, end);
@@ -61,13 +61,13 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   return (
     <>
       {/* WebPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Love Messages", description: "Discover 500+ heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Love Messages", description: "Discover 150 heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
       {/* Organization Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png", description: "Premium relationship messages, love quotes and romantic content for couples.", sameAs: [] }) }} />
       {/* Speakable Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Love Messages", speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", ".speakable"] }, url: pageUrl }) }} />
       {/* CollectionPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Love Messages", description: "Discover 500+ heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Love Messages", description: "Discover 500+ heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings." } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Love Messages", description: "Discover 150 heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Love Messages", description: "Discover 150 heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings." } }) }} />
       {/* Breadcrumb Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://www.myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "Love Messages", item: pageUrl } ] }) }} />
       {/* FAQ Schema */}
@@ -77,11 +77,10 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
       {/* DefinedTermSet Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "DefinedTermSet", name: "Love Keywords", description: "Semantic keyword cluster for love messages", hasDefinedTerm: ["love messages","romantic love texts","heartfelt love notes","i love you texts","deep romantic messages","love SMS","love text messages","expressing love","love paragraphs","love letters","true love messages","love wishes","love quotes","love captions","love status","love sayings","romantic love words","sweet love messages","emotional love texts","love notes for partner","love messages for him","love messages for her","love messages for boyfriend","love messages for girlfriend","love messages for husband","love messages for wife","cute love texts","tender love messages","heart touching love messages","love messages for soulmate","love notes for lover","LoveVerse love messages","beautiful love texts"].map((kw) => ({ "@type": "DefinedTerm", name: kw, inDefinedTermSet: "Love Keywords" })) }) }} />
       {/* ImageObject Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/love-messages-og.jpg", width: 1200, height: 630, caption: "Love Messages - LoveVerse", description: "Discover 500+ heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings." }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/love-messages-og.jpg", width: 1200, height: 630, caption: "Love Messages - LoveVerse", description: "Discover 150 heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings." }) }} />
       {/* SearchAction Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", url: "https://www.myloveverse.com", potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" }, "query-input": "required name=search_term_string" } }) }} />
       <div className="relative overflow-hidden bg-[#FAF8F5]">
-        <MessageCollectionPage title="Love Messages" description="Discover 500+ heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings." tag="Love Collection" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/love-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Love" />
+        <MessageCollectionPage title="Love Messages" description="Discover 150 heartfelt love messages, romantic texts and emotional love notes to express your deepest feelings." tag="Love Collection" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/love-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Love" />
       </div>
     </>
   );

@@ -201,7 +201,7 @@ export const funnyAnniversaryQuotes = [
   "Happy anniversary! Let's celebrate by doing absolutely nothing together.",
   "You're my favorite person to share secrets with.",
   "I love you more than I love my comfortable pajamas.",
-  "Another year of you being my favorite person to annoy.",
+
   "Happy anniversary to the person who still makes my heart smile.",
   "You're the frosting to my cake—makes everything sweeter.",
   "Marriage is when you have someone to laugh at your bad jokes.",
@@ -259,7 +259,7 @@ export const funnyAnniversaryQuotes = [
   "I love you more than I love my morning routine.",
   "Another year of you being my favorite adventure.",
   "Happy anniversary to the person who makes my heart happy.",
-  "You're the sprinkles on my donut of life.",
+
   "Marriage is when you have someone to tell your boring jokes to.",
   "Happy anniversary! We're like a good song stuck in my head.",
   "You're still my favorite person to be silly with.",
@@ -298,7 +298,7 @@ export const funnyAnniversaryQuotes = [
   "Marriage: when your favorite person becomes your favorite habit.",
   "Happy anniversary! Let's keep making beautiful memories together.",
   "You're my favorite person to explore life with.",
-  "I love you more than I love my weekend naps.",
+
   "Another year of you being my favorite reason to celebrate.",
   "Happy anniversary to the person who still makes my heart sing.",
   "You're the whipped cream to my hot fudge sundae.",
@@ -319,7 +319,7 @@ export const funnyAnniversaryQuotes = [
   "Marriage is when you have someone to share your secret handshake with.",
   "Happy anniversary! We're like a good joke that gets funnier every time.",
   "You're still my favorite person to laugh with.",
-  "I love you even when you leave your dirty dishes in the sink.",
+
   "Another year of us being perfectly matched weirdos.",
   "Happy anniversary to my favorite partner in all of life's adventures.",
   "You're the reason my heart is always full.",
@@ -355,13 +355,13 @@ export const funnyAnniversaryQuotes = [
   "Happy anniversary! Let's keep being ridiculous together for many more years.",
   "You're my favorite person to share my dreams and my snacks with.",
   "I love you more than I love my comfortable bed on a Sunday morning.",
-  "Another year of you being my favorite reason to smile.",
+
   "Happy anniversary to the person who still makes life exciting and worth living.",
   "You're the chocolate in my peanut butter cup.",
   "Marriage is when you have someone to share your happiest and saddest moments with.",
   "Happy anniversary! We're like a good story that keeps getting better.",
   "You're still my favorite person to navigate life with.",
-  "I love you even when you leave your mess everywhere.",
+
   "Another year of us being beautifully imperfect together.",
   "Happy anniversary to my favorite person to love and be loved by.",
   "You're the reason every day is worth celebrating.",
@@ -384,7 +384,7 @@ export const funnyAnniversaryQuotes = [
   "You're my favorite person to share my mornings with.",
   "I love you more than I love my comfortable slippers.",
   "Another year of you being my favorite person to cuddle with.",
-  "Happy anniversary to the person who makes every moment count.",
+
   "You're the sprinkles on my cupcake of life.",
   "Marriage is when you have someone to share your weirdest thoughts with and not feel judged.",
   "Happy anniversary! We're like a good song that never gets old.",

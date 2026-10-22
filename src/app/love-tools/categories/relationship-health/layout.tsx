@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     "Relationship Health Tests & Quizzes | Free Healthy Relationship Assessments | LoveVerse",
 
   description:
-    "Explore free Relationship Health Tests from LoveVerse. Assess trust, communication, emotional safety, relationship red flags, green flags, love bombing, toxic behaviors, and overall relationship health with expert-designed quizzes and instant personalized insights.",
+    "Explore free Relationship Health Tests from LoveVerse. Assess trust, communication, emotional safety, relationship red flags, green flags, love bombing, toxic behaviors, and overall relationship health with quizzes for reflection and instant personalized insights.",
 
   keywords: [
     "relationship health tests",

@@ -77,7 +77,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -97,7 +97,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Quotes For Husband",
+          name: "383 Quotes For Husband",
           description: "Discover heartfelt quotes for husband, love messages for your husband, romantic wife to husband sayings, appreciation quotes, and beautiful words to celebrate your marriage.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

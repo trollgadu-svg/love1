@@ -18,6 +18,7 @@ import {
 } from "@/lib/sitemap-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  // Omit optional lastModified until reliable per-page editorial dates are available.
   const baseUrl = "https://www.myloveverse.com";
 
   const staticPageOverrides: Record<string, number> = {
@@ -51,7 +52,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = staticPaths.map(
     (path: string) => ({
       url: `${baseUrl}${path}`,
-      lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: staticPageOverrides[path] ?? 0.7,
     })
@@ -59,98 +59,84 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const proposals = proposalPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: url === "/proposal-ideas" ? 0.9 : 0.8,
   }));
 
   const quotes = quoteCollectionPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: url === "/quotes" ? 0.85 : 0.8,
   }));
 
   const games = gamePages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
   const stories = storyPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: url === "/love-stories" ? 0.85 : 0.7,
   }));
 
   const dateIdeas = dateIdeaPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: url === "/date-ideas" ? 0.9 : 0.8,
   }));
 
   const gifts = giftPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: url === "/gifts" ? 0.85 : 0.75,
   }));
 
   const travel = travelPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
   const compares = comparePages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
 
   const attachmentStyle = attachmentStylePages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: url === "/attachment-style-test" ? 0.85 : 0.8,
   }));
 
   const wyr = wyrPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: url === "/would-you-rather-couples" ? 0.85 : 0.8,
   }));
 
   const loveTools = loveToolPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: url === "/love-tools" ? 0.9 : 0.8,
   }));
 
   const relationshipAdvice = relationshipAdvicePages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: url === "/relationship-advice" ? 0.9 : 0.8,
   }));
 
   const loveLetters = loveLetterPages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: url === "/love-letters" ? 0.9 : url === "/love-letter-generator" ? 0.85 : 0.8,
   }));
 
   const messages = messagePages.map((url: string) => ({
     url: `${baseUrl}${url}`,
-    lastModified: new Date(),
     changeFrequency: "weekly" as const,
     priority: url === "/messages" ? 0.9 : 0.8,
   }));

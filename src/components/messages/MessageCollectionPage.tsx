@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import CollectionWritingGuide from "@/components/editorial/CollectionWritingGuide";
 import { useMemo, useState } from "react";
-import { Quote, Share2, CheckCircle2, Sparkles, Brain, Search, Lightbulb, ListChecks, Volume2, Star, ChevronDown } from "lucide-react";
+import { Quote, Share2, CheckCircle2, Sparkles, Search, ChevronDown } from "lucide-react";
 
 type SEOSection = {
   heading: string;
@@ -73,7 +74,6 @@ export function MessageCollectionPage({
   isFirstPage = true,
   internalLinks,
   peopleAlsoSearch,
-  aeoContent,
   geoEntities,
   keywordCluster,
   categoryName,
@@ -215,19 +215,6 @@ export function MessageCollectionPage({
     description: description,
   };
 
-  const searchActionSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    url: "https://www.myloveverse.com",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
-      },
-      "query-input": "required name=search_term_string",
-    },
-  };
 
   const handleNativeShare = async (msg: string) => {
     const text = makeMessageText(msg);
@@ -347,7 +334,6 @@ export function MessageCollectionPage({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(definedTermSetSchema) }} />
       )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(imageObjectSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(searchActionSchema) }} />
 
       <section className="relative px-4 sm:px-6 lg:px-10 pt-6 sm:pt-8 lg:pt-10 pb-24 sm:pb-32">
         <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#D4AF37]/30 to-transparent" />
@@ -438,51 +424,7 @@ export function MessageCollectionPage({
               renderMessageCard(msg, index)
             )}
 
-            {aeoContent && isFirstPage && (
-              <div className="max-w-6xl mx-auto mb-6 sm:mb-8">
-                <div className="rounded-[20px] border border-[#EDE8E2] bg-white p-4 sm:p-6 shadow-sm">
-                  <div className="flex items-center gap-2 mb-3">
-                    <Brain className="w-4 h-4 sm:w-5 sm:h-5 text-[#D4AF37]" strokeWidth={1.5} />
-                    <h2 className="text-[11px] font-medium text-[#1B1B1B] tracking-[0.1em] uppercase">AI Summary</h2>
-                  </div>
-                  <p className="text-[#6B7280] text-xs sm:text-sm leading-6 sm:leading-7 font-light">
-                    {aeoContent.aiSummary}
-                  </p>
-                  <div className="mt-3 pt-3 border-t border-[#EDE8E2]">
-                    <div className="flex items-center gap-2 mb-2">
-                      <Lightbulb className="w-3.5 h-3.5 text-[#D4AF37]" strokeWidth={1.5} />
-                      <h3 className="text-[10px] font-medium text-[#1B1B1B] tracking-[0.1em] uppercase">Key Takeaways</h3>
-                    </div>
-                    <ul className="space-y-1.5">
-                      {aeoContent.keyTakeaways.slice(0, 4).map((takeaway, idx) => (
-                        <li key={idx} className="flex items-start gap-2 text-[#6B7280] text-xs leading-5 font-light">
-                          <Star className="w-3 h-3 text-[#D4AF37] mt-0.5 shrink-0" strokeWidth={1.5} />
-                          <span>{takeaway}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="mt-3 pt-3 border-t border-[#EDE8E2]">
-                    <div className="flex items-center gap-2 mb-2">
-                      <Volume2 className="w-3.5 h-3.5 text-[#D4AF37]" strokeWidth={1.5} />
-                      <h3 className="text-[10px] font-medium text-[#1B1B1B] tracking-[0.1em] uppercase">Voice Search Answer</h3>
-                    </div>
-                    <p className="text-[#6B7280] text-xs leading-6 font-light italic">
-                      &ldquo;{aeoContent.voiceSearchAnswer}&rdquo;
-                    </p>
-                  </div>
-                  <div className="mt-3 pt-3 border-t border-[#EDE8E2]">
-                    <div className="flex items-center gap-2 mb-2">
-                      <ListChecks className="w-3.5 h-3.5 text-[#D4AF37]" strokeWidth={1.5} />
-                      <h3 className="text-[10px] font-medium text-[#1B1B1B] tracking-[0.1em] uppercase">Quick Answer</h3>
-                    </div>
-                    <p className="text-[#6B7280] text-xs leading-6 font-light">
-                      {aeoContent.quickAnswer}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            )}
+            {isFirstPage && <CollectionWritingGuide route={routeBase} kind="message" />}
 
             {remainingMessages.map((msg, index) =>
               renderMessageCard(msg, index + firstMessages.length)
@@ -562,7 +504,7 @@ export function MessageCollectionPage({
                   More Messages, Deeper Feelings
                 </p>
                 <p className="text-center text-[#6B7280] text-sm sm:text-base leading-7 sm:leading-8 font-light">
-                  Page {currentPage} continues your journey through more beautiful messages designed to reach the deepest corners of your heart. Each additional message brings fresh emotion, deeper reflection, and richer romantic expression for couples who want meaningful words that resonate.
+                  Page {currentPage} contains the next set of messages in this collection. Use the copy and share controls to save a line, then adapt it to your own situation.
                 </p>
               </div>
             ) : null}
@@ -578,21 +520,6 @@ export function MessageCollectionPage({
               ))}
             </div>
           </div>
-
-          {/* ===== FEATURED SNIPPET (AEO) ===== */}
-          {aeoContent && isFirstPage && (
-            <div className="max-w-6xl mx-auto mt-14 sm:mt-16">
-              <div className="rounded-[24px] border border-[#EDE8E2] bg-white p-6 sm:p-8 shadow-sm">
-                <div className="flex items-center gap-2 mb-4">
-                  <Star className="w-5 h-5 text-[#D4AF37]" strokeWidth={1.5} />
-                  <h2 className="text-sm font-medium text-[#1B1B1B] tracking-[0.1em] uppercase">Featured Snippet</h2>
-                </div>
-                <p className="text-[#6B7280] text-sm sm:text-base leading-7 sm:leading-8 font-light">
-                  {aeoContent.featuredSnippet}
-                </p>
-              </div>
-            </div>
-          )}
 
           {/* ===== FAQ ===== */}
           <section id="faq" className="max-w-6xl mx-auto mt-14 sm:mt-16">

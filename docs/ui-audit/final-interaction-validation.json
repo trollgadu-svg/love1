@@ -1,0 +1,94 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "closedFocus": [
+        {
+          "name": "LoveVerseCurated Love Experiences",
+          "inMenu": false
+        },
+        {
+          "name": "Open menu",
+          "inMenu": false
+        },
+        {
+          "name": "Google?s Privacy Policy",
+          "inMenu": false
+        },
+        {
+          "name": "how Google uses information from sites that use its services",
+          "inMenu": false
+        },
+        {
+          "name": "Contact Us",
+          "inMenu": false
+        },
+        {
+          "name": "Terms & Conditions",
+          "inMenu": false
+        }
+      ],
+      "menuFocusContainment": true,
+      "escapeRestoresFocus": true,
+      "menuNavigation": true
+    },
+    {
+      "width": 390,
+      "giftsLayout": {
+        "headingTop": 164,
+        "imageTop": 764.1875,
+        "imageHeight": 280,
+        "overflow": 0
+      }
+    },
+    {
+      "width": 390,
+      "calculatorPlaceholder": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)"
+    },
+    {
+      "width": 1280,
+      "closedFocus": [
+        {
+          "name": "LoveVerseCurated Love Experiences",
+          "inMenu": false
+        },
+        {
+          "name": "Open menu",
+          "inMenu": false
+        },
+        {
+          "name": "Google?s Privacy Policy",
+          "inMenu": false
+        },
+        {
+          "name": "how Google uses information from sites that use its services",
+          "inMenu": false
+        },
+        {
+          "name": "Contact Us",
+          "inMenu": false
+        },
+        {
+          "name": "Terms & Conditions",
+          "inMenu": false
+        }
+      ],
+      "menuFocusContainment": true,
+      "escapeRestoresFocus": true,
+      "menuNavigation": true
+    },
+    {
+      "width": 1280,
+      "giftsLayout": {
+        "headingTop": 158.96875,
+        "imageTop": 142,
+        "imageHeight": 520,
+        "overflow": 0
+      }
+    },
+    {
+      "width": 1280,
+      "calculatorPlaceholder": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)"
+    }
+  ]
+}

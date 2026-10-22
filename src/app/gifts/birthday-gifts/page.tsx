@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { Metadata } from 'next'
 import Link from 'next/link'
 import { SmartImage } from '@/components/ui/SmartImage'
@@ -565,6 +567,6 @@ export default function BirthdayGiftsPage() {
     
       {/* ═══ GIFT FINDER ═══ */}
       <GiftFinderBanner heading="Still Not Sure What to Get?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with a birthday gift based on personality, budget, and relationship stage." />
-    </main>
+    <GiftDecisionNotes category="birthday-gifts" /></main>
   );
 }

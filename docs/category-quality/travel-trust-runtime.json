@@ -1,0 +1,93 @@
+{
+  "mode": "development compilation of final testimonial cleanup; preceding production pass is recorded separately",
+  "cases": [
+    {
+      "route": "/travel",
+      "width": 390,
+      "status": 200,
+      "unsupportedTestimonialsAbsent": true,
+      "loadMoreChecked": false,
+      "filterLabel": null,
+      "overflow": 0,
+      "errors": [],
+      "overviewRatingColumnChecked": true
+    },
+    {
+      "route": "/travel/best-honeymoon-destinations",
+      "width": 390,
+      "status": 200,
+      "unsupportedTestimonialsAbsent": true,
+      "loadMoreChecked": true,
+      "filterLabel": "Beach",
+      "overflow": 0,
+      "errors": [],
+      "overviewRatingColumnChecked": false
+    },
+    {
+      "route": "/travel/best-proposal-destinations",
+      "width": 390,
+      "status": 200,
+      "unsupportedTestimonialsAbsent": true,
+      "loadMoreChecked": true,
+      "filterLabel": "Beach",
+      "overflow": 0,
+      "errors": [],
+      "overviewRatingColumnChecked": false
+    },
+    {
+      "route": "/travel/best-romantic-destinations",
+      "width": 390,
+      "status": 200,
+      "unsupportedTestimonialsAbsent": true,
+      "loadMoreChecked": true,
+      "filterLabel": "Beach",
+      "overflow": 0,
+      "errors": [],
+      "overviewRatingColumnChecked": false
+    },
+    {
+      "route": "/travel",
+      "width": 1280,
+      "status": 200,
+      "unsupportedTestimonialsAbsent": true,
+      "loadMoreChecked": false,
+      "filterLabel": null,
+      "overflow": 0,
+      "errors": [],
+      "overviewRatingColumnChecked": true
+    },
+    {
+      "route": "/travel/best-honeymoon-destinations",
+      "width": 1280,
+      "status": 200,
+      "unsupportedTestimonialsAbsent": true,
+      "loadMoreChecked": true,
+      "filterLabel": "Beach",
+      "overflow": 0,
+      "errors": [],
+      "overviewRatingColumnChecked": false
+    },
+    {
+      "route": "/travel/best-proposal-destinations",
+      "width": 1280,
+      "status": 200,
+      "unsupportedTestimonialsAbsent": true,
+      "loadMoreChecked": true,
+      "filterLabel": "Beach",
+      "overflow": 0,
+      "errors": [],
+      "overviewRatingColumnChecked": false
+    },
+    {
+      "route": "/travel/best-romantic-destinations",
+      "width": 1280,
+      "status": 200,
+      "unsupportedTestimonialsAbsent": true,
+      "loadMoreChecked": true,
+      "filterLabel": "Beach",
+      "overflow": 0,
+      "errors": [],
+      "overviewRatingColumnChecked": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "exitCode": 0,
+  "nextVersion": "16.2.6",
+  "generatedStaticPages": 649,
+  "compilation": "passed in 5.2 minutes",
+  "typescript": "passed in 4.8 minutes",
+  "staticGeneration": "passed in 93 seconds",
+  "scope": "Production checks cover the main date/surprise/redirect changes. Two late edits were verified in development compilation: the Gift Finder footer link and removal of redundant low-contrast date photo labels. No second full production build is claimed.",
+  "contentRoutesChecked": 67,
+  "browserCases": 32,
+  "sitemapUrlsChecked": 485,
+  "newRedirectsVerified": 11,
+  "historicalCoverageRows": 486,
+  "uniqueCoverageRequests": 429,
+  "finalDateUiCases": 2,
+  "finalGiftLinkVerified": true
+}

@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
 
     openGraph: {
-      title: "Acceptance of Terms",
+      title: "Terms & Conditions | LoveVerse",
       description: "Read the Terms & Conditions governing the use of LoveVerse, including premium proposal ideas, quotes, stories, games, and romantic experiences.",
       url: "https://www.myloveverse.com/terms-and-conditions",
       type: "website",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
           url: "/og/loveverse-og.jpg",
           width: 1200,
           height: 630,
-          alt: "Acceptance of Terms",
+          alt: "LoveVerse Terms & Conditions",
         },
       ],
     },
@@ -39,69 +39,81 @@ export const metadata: Metadata = {
 const sections = [
   {
     number: "01",
+    icon: BookOpen,
+    title: "Free Content & Optional Services",
+    content: "Editorial content and interactive tools are free to access. Optional custom surprise pages are a separate service. Before ordering, confirm the deliverables, price, preview process, delivery timing, hosting or access arrangements, and any revision, cancellation, or refund terms with support. Do not assume that a general website description is a confirmed order agreement.",
+  },
+  {
+    number: "02",
+    icon: Shield,
+    title: "Submitted Stories & Media",
+    content: "Send only stories, photos, or other materials you have the right to share, with permission from identifiable people where needed. Avoid sensitive information. A story inquiry does not guarantee publication, and sending an inquiry does not automatically authorize public publication. Discuss any proposed publication or custom page use before sending additional materials.",
+  },
+  {
+    number: "03",
     icon: CheckCircle,
     title: "Acceptance of Terms",
     content:
       "By accessing and using LoveVerse, you agree to comply with and be bound by these Terms & Conditions. If you do not agree with any part of these terms, please discontinue use of the website immediately.",
   },
   {
-    number: "02",
+    number: "04",
     icon: BookOpen,
     title: "Use of Content",
     content:
-      "All content available on LoveVerse including premium proposal ideas, romantic stories, love quotes, games, articles, and romantic experiences is provided for informational and inspirational purposes only. Content may not be reproduced without proper attribution.",
+      "Guides, stories, quotes, articles, and tools are provided for information, inspiration, or entertainment. You may share links and adapt example messages for personal use. Republishing articles, stories, photos, or attributed quotations may require permission from the relevant rights holder; attribution alone does not grant permission. This does not restrict uses permitted by applicable law.",
   },
   {
-    number: "03",
+    number: "05",
     icon: Shield,
     title: "Intellectual Property",
     content:
-      "All branding, content, designs, logos, graphics, and materials displayed on LoveVerse are protected by copyright, trademark, and intellectual property laws. Unauthorized use, reproduction, or distribution is strictly prohibited.",
+      "LoveVerse branding and original materials belong to their respective owners. Third-party quotations, images, names, and other materials remain subject to the rights of their owners. Do not assume that appearing on this site makes material available for unrestricted reuse. For a rights concern, contact support with the page URL and details of the material.",
   },
   {
-    number: "04",
+    number: "06",
     icon: AlertTriangle,
     title: "User Responsibilities",
     content:
       "Users agree not to misuse the platform, attempt unauthorized access, distribute harmful content, engage in activities that disrupt website functionality, or violate any applicable laws while using LoveVerse.",
   },
   {
-    number: "05",
+    number: "07",
     icon: ExternalLink,
     title: "Third-Party Links",
     content:
       "LoveVerse may include links to third-party websites for additional information or services. We are not responsible for the content, privacy practices, or availability of any external websites or resources.",
   },
   {
-    number: "06",
+    number: "08",
     icon: Gavel,
     title: "Limitation of Liability",
     content:
       "LoveVerse is provided on an 'as is' and 'as available' basis. We make no guarantees regarding uninterrupted access, accuracy of content, or suitability for specific purposes. We are not liable for damages arising from use of the website.",
   },
   {
-    number: "07",
+    number: "09",
     icon: Scale,
     title: "Disclaimer",
     content:
       "Proposal ideas, relationship tips, romantic stories, and content are intended for inspiration only and should not be considered professional relationship, psychological, or legal advice.",
   },
   {
-    number: "08",
+    number: "10",
     icon: FileText,
     title: "Termination",
     content:
       "We reserve the right to suspend or terminate access to the platform, without prior notice, if users violate these terms, engage in harmful activities, or behave in ways that negatively impact the LoveVerse community.",
   },
   {
-    number: "09",
+    number: "11",
     icon: RefreshCw,
     title: "Changes To Terms",
     content:
       "LoveVerse may update these Terms & Conditions periodically to reflect changes in our services, legal requirements, or business operations. Continued use of the platform after updates indicates acceptance of revised terms.",
   },
   {
-    number: "10",
+    number: "12",
     icon: Heart,
     title: "Contact Information",
     content:
@@ -111,7 +123,7 @@ const sections = [
 
 export default function TermsAndConditionsPage() {
   return (
-    <main className="min-h-screen bg-[#FAF8F7]">
+    <div className="min-h-screen bg-[#FAF8F7]">
 
       {/* ===== HERO ===== */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F7] via-white to-[#FAF8F7] py-16 sm:py-24 lg:py-32">
@@ -136,7 +148,7 @@ export default function TermsAndConditionsPage() {
 
             <p className="mt-6 mx-auto text-[15px] sm:text-lg lg:text-xl leading-relaxed text-[#5F6675] text-center">
               Please read these terms carefully before using LoveVerse. 
-              Last updated: January 1, 2026
+              Last updated: October 23, 2026
             </p>
           </div>
         </div>
@@ -199,7 +211,7 @@ export default function TermsAndConditionsPage() {
               </h2>
 
               <p className="mt-4 text-white/60 text-sm sm:text-base lg:text-lg mx-auto text-center">
-                We're here to help. If you have any questions about our terms or any other aspect of LoveVerse, please don't hesitate to reach out.
+                We&apos;re here to help. If you have any questions about our terms or any other aspect of LoveVerse, please don&apos;t hesitate to reach out.
               </p>
 
               <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -224,6 +236,6 @@ export default function TermsAndConditionsPage() {
         </div>
       </section>
 
-    </main>
+    </div>
   );
 }

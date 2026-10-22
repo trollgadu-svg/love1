@@ -1,0 +1,21 @@
+{
+  "mode": "development compilation of final photo-label cleanup",
+  "cases": [
+    {
+      "width": 390,
+      "status": 200,
+      "birthdayFilter": true,
+      "redundantLowContrastLabelAbsent": true,
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "status": 200,
+      "birthdayFilter": true,
+      "redundantLowContrastLabelAbsent": true,
+      "overflow": 0,
+      "errors": []
+    }
+  ]
+}

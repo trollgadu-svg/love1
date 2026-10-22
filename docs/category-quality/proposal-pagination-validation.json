@@ -1,0 +1,10 @@
+﻿[
+    {
+        "route":  "/proposal-ideas/2.5",
+        "status":  404
+    },
+    {
+        "route":  "/proposal-ideas/2foo",
+        "status":  404
+    }
+]

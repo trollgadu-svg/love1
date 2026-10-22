@@ -1,0 +1,65 @@
+{
+  "tabOrder": [
+    {
+      "tag": "BUTTON",
+      "name": "Allow analytics cookies",
+      "x": 115,
+      "y": 6483,
+      "hiddenAncestor": false
+    },
+    {
+      "tag": "BODY",
+      "name": "Skip to main content{\"@context\":\"https://schema.org\",\"@type\":\"Org",
+      "x": 0,
+      "y": -9,
+      "hiddenAncestor": false
+    },
+    {
+      "tag": "A",
+      "name": "Skip to main content",
+      "x": 16,
+      "y": 16,
+      "hiddenAncestor": false
+    },
+    {
+      "tag": "A",
+      "name": "LoveVerseCurated Love Experiences",
+      "x": 24,
+      "y": 20,
+      "hiddenAncestor": false
+    },
+    {
+      "tag": "BUTTON",
+      "name": "Open menu",
+      "x": 318,
+      "y": 22,
+      "hiddenAncestor": false
+    },
+    {
+      "tag": "BUTTON",
+      "name": "",
+      "x": -61,
+      "y": 28,
+      "hiddenAncestor": true
+    },
+    {
+      "tag": "A",
+      "name": "Home",
+      "x": -308,
+      "y": 99,
+      "hiddenAncestor": true
+    },
+    {
+      "tag": "A",
+      "name": "Relationship Hub",
+      "x": -308,
+      "y": 154,
+      "hiddenAncestor": true
+    }
+  ],
+  "placeholder": {
+    "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.25)",
+    "inputBackground": "oklab(0.999994 0.0000455678 0.0000200868 / 0.04)"
+  },
+  "note": "Focus audit starts after dismissing the banner; hiddenAncestor means an opacity-zero ancestor, not an accessibility-tree assertion."
+}

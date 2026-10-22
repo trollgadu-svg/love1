@@ -92,11 +92,11 @@ export const shortLoveQuotes = [
   "You are my answered prayer.",
   "You are my miracle.",
   "You are my gift.",
-  "You are my joy.",
-  "You are my everything.",
-  "You are my peace.",
-  "You are my calm.",
-  "You are my anchor.",
+
+
+
+
+
   "You are my safe harbor.",
   "You are my sunlight.",
   "You are my heartbeats.",
@@ -134,7 +134,7 @@ export const shortLoveQuotes = [
   "You are my soft spot.",
   "You are my happy place.",
   "You are my comfort zone.",
-  "You are my home.",
+
   "You are my always yes.",
   "You are my nothing less.",
   "You are my everything more.",
@@ -197,7 +197,7 @@ export const shortLoveQuotes = [
   "You are my world complete.",
   "You are my heart full.",
   "You are my soul at peace.",
-  "You are my love realized.",
+
   "You are my dream fulfilled.",
   "You are my wish granted.",
   "You are my prayer answered.",
@@ -225,7 +225,7 @@ export const shortLoveQuotes = [
   "You are my warm embrace.",
   "You are my soft touch.",
   "You are my gentle kiss.",
-  "You are my tender love.",
+
   "You are my soft heart.",
   "You are my warm soul.",
   "You are my loving arms.",
@@ -235,7 +235,7 @@ export const shortLoveQuotes = [
   "You are my steady love.",
   "You are my sure heart.",
   "You are my certain soul.",
-  "You are my true north.",
+
   "You are my compass home.",
   "You are my direction found.",
   "You are my path cleared.",
@@ -257,7 +257,7 @@ export const shortLoveQuotes = [
   "You are my spirit's match.",
   "You are my life's partner.",
   "You are my world's center.",
-  "You are my universe.",
+
   "You are my galaxy of love.",
   "You are my star in the dark.",
   "You are my light in the storm.",
@@ -306,14 +306,14 @@ export const shortLoveQuotes = [
   "You are my ageless soul.",
   "You are my forever young love.",
   "You are my always old soul.",
-  "You are my eternal now.",
+
   "You are my forever ever.",
   "You are my always always.",
   "You are my never never.",
-  "You are my always love.",
+
   "You are my forever heart.",
   "You are my endless soul.",
-  "You are my infinite love.",
+
   "You are my boundless heart.",
   "You are my limitless soul.",
   "You are my eternal love.",
@@ -322,14 +322,13 @@ export const shortLoveQuotes = [
   "You are my love story lived.",
   "You are my heart truth.",
   "You are my soul love.",
-  "You are my everything.",
-  "You are my world.",
-  "You are my universe.",
-  "You are my heaven.",
-  "You are my forever.",
-  "You are my always.",
-  "You are my only one.",
-  "You are my one true love.",
-  "You are my everything and more.",
-  "You are my happily ever after."
+
+
+
+
+
+
+
+
+  "You are my everything and more."
 ];

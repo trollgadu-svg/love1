@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
@@ -312,6 +314,6 @@ export default function ExperienceGiftsPage() {
           </div>
         </div>
       </section>
-    </main>
+    <GiftDecisionNotes category="experience-gifts" /></main>
   );
 }

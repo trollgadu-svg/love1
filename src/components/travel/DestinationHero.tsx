@@ -207,7 +207,7 @@ export default function DestinationHero({
               >
                 <Heart size={18} />
 
-                Romance Score {destination.romanceScore}/10
+                Couples travel guide
 
               </div>
 

@@ -117,7 +117,7 @@ export const miss_you_messages = [
   "I miss you more than words can explain, but my love for you says everything.",
   "Every countdown feels worthwhile because it brings me closer to seeing you again.",
   "I wish I could replace every phone call with a warm hug.",
-  "Being apart has only made my heart appreciate you even more.",
+
   "The thought of seeing you again is enough to brighten my hardest days.",
   "Every mile between us reminds me how lucky I am to have someone worth missing.",
   "I miss the little things, like your laugh, your smile, and simply being together.",

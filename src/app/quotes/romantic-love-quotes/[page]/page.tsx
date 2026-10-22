@@ -83,7 +83,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function RomanticLoveQuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -100,7 +100,7 @@ export default async function RomanticLoveQuotesPage({ params }: { params: Promi
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Romantic Love Quotes",
+          name: "276 Romantic Love Quotes",
           description: "Discover heartfelt romantic love quotes, soulmate messages, deep relationship captions, forever love sayings, and emotional wishes for couples deeply in love.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

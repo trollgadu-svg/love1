@@ -90,7 +90,7 @@ const faqItems = [
   },
   {
     question: "Are these tests accurate?",
-    answer: "LoveVerse relationship health tests are designed using established relationship psychology frameworks and reviewed by our editorial team. They provide valuable self-reflection and awareness, but are not clinical diagnostic tools. Use them as conversation starters and growth guides, not definitive judgments."
+    answer: "LoveVerse relationship health quizzes use editorial questions for reflection. Their scores are not clinical assessments or verified measures of safety. Consider your actual experiences and boundaries, and seek qualified support for persistent distress."
   },
   {
     question: "Can married couples take them?",
@@ -250,7 +250,7 @@ export default function RelationshipHealthPage() {
               { icon: CheckCircle, label: "Free Forever" },
               { icon: Zap, label: "Instant Results" },
               { icon: Lock, label: "No Signup Required" },
-              { icon: Award, label: "Expert Designed" },
+              { icon: Award, label: "Reflection Prompts" },
             ].map((badge) => {
               const Icon = badge.icon;
               return (
@@ -554,7 +554,7 @@ export default function RelationshipHealthPage() {
 
             <p className="text-sm md:text-base font-semibold text-white/80">The Psychology Behind the Questions</p>
             <p>
-              Our assessments draw from established relationship psychology research, including attachment theory, the Gottman method, and conflict resolution frameworks. Each question is designed to surface patterns that research has shown predict relationship satisfaction and longevity. This research-informed approach ensures you're not just answering random questions — you're engaging with validated indicators of relationship health.
+              These quizzes ask you to reflect on communication, boundaries and recent experiences. Their questions and scoring are editorial prompts, not a validated screening instrument. A result describes the answers you entered; it cannot verify what happened, diagnose a condition or predict the future of a relationship.
             </p>
 
             <p className="text-sm md:text-base font-semibold text-white/80">Limitations and Important Caveats</p>
@@ -607,7 +607,7 @@ export default function RelationshipHealthPage() {
                 <span className="bg-gradient-to-r from-white to-emerald-200 bg-clip-text text-transparent">About LoveVerse</span>
               </h2>
               <div className="space-y-3 text-xs md:text-sm text-white/50 leading-relaxed">
-                <p>LoveVerse is a trusted platform helping couples build stronger relationships through research-informed tools and expert guidance.</p>
+                <p>LoveVerse is a trusted platform helping couples build stronger relationships through reflection tools and editorial guides.</p>
                 <p>Our relationship health tests are designed using relationship psychology principles and reviewed by our editorial team to ensure accuracy, relevance, and helpfulness.</p>
                 <p>We believe every couple deserves access to quality relationship resources that empower them to understand each other better and grow together.</p>
               </div>
@@ -623,7 +623,7 @@ export default function RelationshipHealthPage() {
               </div>
               <div className="p-4 md:p-5 rounded-2xl bg-emerald-500/5 border border-emerald-500/10">
                 <h4 className="text-xs md:text-sm font-bold text-white/80 mb-2">Relationship Guidance Disclaimer</h4>
-                <p className="text-[10px] md:text-xs text-white/40">Results and suggestions are based on self-reported information and general relationship research. Individual experiences may vary.</p>
+                <p className="text-[10px] md:text-xs text-white/40">Results reflect your answers to editorial prompts. They do not diagnose a condition, verify another person&apos;s behaviour or predict relationship outcomes.</p>
               </div>
             </div>
           </div>
@@ -640,7 +640,7 @@ export default function RelationshipHealthPage() {
             </span>
           </h2>
           <p className="max-w-xl mx-auto text-xs md:text-sm text-white/40">
-            Deepen your understanding of relationship health with our expert-written guides.
+            Deepen your understanding of relationship health with our relationship guides.
           </p>
         </div>
 
@@ -678,7 +678,7 @@ export default function RelationshipHealthPage() {
               Check Your Relationship Health Today
             </h2>
             <p className="text-white/50 text-xs md:text-sm leading-relaxed font-medium mb-6 md:mb-10 max-w-2xl mx-auto px-2 md:px-0">
-              Free, private, and designed by relationship experts. Discover the true state of your partnership.
+              Free self-reflection tools from LoveVerse. Explore your relationship habits without treating a score as a diagnosis.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 md:gap-5">
               <Link

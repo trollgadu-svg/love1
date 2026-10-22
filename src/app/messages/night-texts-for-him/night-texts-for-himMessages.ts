@@ -72,7 +72,7 @@ export const night_texts_for_him = [
   "If I could choose anywhere to be tonight, it would be beside you.",
   "Sleep peacefully, handsome. You deserve every good thing life has to offer.",
   "Good night. I hope tomorrow brings you exciting opportunities and endless reasons to smile.",
-  "You make even ordinary days unforgettable.",
+
   "I hope tonight gives you the strength and rest you need for tomorrow.",
   "Good night to the man who always believes in me.",
   "Every day with you gives me another reason to be grateful.",
@@ -84,7 +84,7 @@ export const night_texts_for_him = [
   "Every sunset reminds me how lucky I am to have you.",
   "Sleep peacefully because tomorrow deserves your brightest smile.",
   "I hope tonight fills your heart with hope and your mind with calm.",
-  "Good night, handsome. Thank you for simply being yourself.",
+
   "I can't wait to hear your voice again tomorrow.",
   "Rest well. I'll be thinking about you until morning.",
   "Good night! I hope your sleep is deep and your dreams are unforgettable.",

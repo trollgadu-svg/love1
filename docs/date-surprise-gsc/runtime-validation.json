@@ -1,0 +1,4306 @@
+{
+  "coverageScope": "Local path and query behaviour; historical host/protocol is not reproduced by localhost requests.",
+  "coverage": [
+    {
+      "path": "/gifts/valentines-day-gifts/",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/valentines-day-gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/morning-texts-for-her/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/morning-texts-for-her",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com",
+      "noindex": false
+    },
+    {
+      "path": "/messages/night-texts-for-him/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/night-texts-for-him",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/destination-proposals",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/destination-proposals",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/relationship-health",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/relationship-health",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/personalized-romantic-gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/personalized-romantic-gifts",
+      "noindex": false
+    },
+    {
+      "path": "/messages/breakup-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/breakup-messages",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/conflict-resolution",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/conflict-resolution",
+      "noindex": false
+    },
+    {
+      "path": "/messages/proposal-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/proposal-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/deep-love-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/deep-love-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/love-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/love-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/appreciation-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/appreciation-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/miss-you-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/miss-you-messages",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/trust/how-to-build-trust-in-a-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/trust/how-to-build-trust-in-a-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/anniversary-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/anniversary-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/messages/love-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/love-messages",
+      "noindex": false
+    },
+    {
+      "path": "/messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/family-relationships",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/family-relationships",
+      "noindex": false
+    },
+    {
+      "path": "/messages/morning-texts-for-him",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/morning-texts-for-him",
+      "noindex": false
+    },
+    {
+      "path": "/messages/paragraphs-for-husband",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/paragraphs-for-husband",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/gifts-for-boyfriend",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/gifts-for-boyfriend",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/marriage",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/marriage",
+      "noindex": false
+    },
+    {
+      "path": "/would-you-rather-couples-long-distance",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/would-you-rather-couples-long-distance",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/valentine-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/valentine-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/would-you-rather-couples-romantic",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/would-you-rather-couples-romantic",
+      "noindex": false
+    },
+    {
+      "path": "/terms-and-conditions",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/terms-and-conditions",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/soulmate-initial-predictor",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/soulmate-initial-predictor",
+      "noindex": false
+    },
+    {
+      "path": "/messages/romantic-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/romantic-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/birthday-messages-for-wife/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/birthday-messages-for-wife",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/paragraphs-for-girlfriend/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/paragraphs-for-girlfriend",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/morning-texts-for-him/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/morning-texts-for-him",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/emotional-love-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/emotional-love-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/soulmate-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/soulmate-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/dating-tips/how-to-talk-to-your-crush",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/dating-tips/how-to-talk-to-your-crush",
+      "noindex": false
+    },
+    {
+      "path": "/privacy-policy",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/privacy-policy",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/birthday-gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/birthday-gifts",
+      "noindex": false
+    },
+    {
+      "path": "/messages/new-year-love-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/new-year-love-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/deep-love-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/deep-love-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/good-morning-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/good-morning-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/paragraphs-for-husband/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/paragraphs-for-husband",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/gifts/anniversary-gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/anniversary-gifts",
+      "noindex": false
+    },
+    {
+      "path": "/messages/breakup-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/breakup-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/romantic-love-stories",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/romantic-love-stories",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/apology-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/apology-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/soulmate-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/soulmate-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/proposal-destinations/maldives-proposal-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/proposal-destinations/maldives-proposal-guide",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/first-relationships",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/first-relationships",
+      "noindex": false
+    },
+    {
+      "path": "/messages/miss-you-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/miss-you-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/paragraphs-for-wife/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/paragraphs-for-wife",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/quotes-for-husband/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/quotes-for-husband",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/good-morning-love-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/good-morning-love-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/sorry-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/sorry-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/romantic-love-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/romantic-love-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/anniversary-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/anniversary-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-games/love-calculator/",
+      "status": 308,
+      "type": "",
+      "location": "/love-games/love-calculator",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/missing-you-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/missing-you-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/wedding-anniversary-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/wedding-anniversary-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/long-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/long-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/top-romantic-lake-como-getaway-for-couples",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations/top-romantic-lake-como-getaway-for-couples",
+      "noindex": false
+    },
+    {
+      "path": "/messages/birthday-messages-for-girlfriend/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/birthday-messages-for-girlfriend",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/i-love-you-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/i-love-you-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/proposal-destinations/ooty-proposal-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/proposal-destinations/ooty-proposal-guide",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/missing-you-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/missing-you-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/messages/christmas-love-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/christmas-love-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/night-texts-for-her/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/night-texts-for-her",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/cute-text-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/cute-text-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/long-distance-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/long-distance-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/good-night-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/good-night-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/birthday-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/birthday-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/soulmate-calculator",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/soulmate-calculator",
+      "noindex": false
+    },
+    {
+      "path": "/messages/engagement-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/engagement-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/mumbai",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/mumbai",
+      "noindex": false
+    },
+    {
+      "path": "/messages/night-texts-for-him",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/night-texts-for-him",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/date-night-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/date-night-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/honeymoon/maldives-honeymoon-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/honeymoon-destinations/maldives-honeymoon-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/friendship-love-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/friendship-love-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/categories/quizzes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/categories/quizzes",
+      "noindex": false
+    },
+    {
+      "path": "/love-games/love-calculator",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-games/love-calculator",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/emotional-love-stories",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/emotional-love-stories",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/maintenance/how-to-keep-a-relationship-strong",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/love-proposal-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/love-proposal-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/long-distance-gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/long-distance-gifts",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/long-distance-love-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/long-distance-love-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/relationship-compatibility-test",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/relationship-compatibility-test",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/proposal-gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/proposal-gifts",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/good-night-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/good-night-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/heart-touching-love-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/heart-touching-love-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/proposal-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/proposal-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/about",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/trust/how-to-build-trust",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/trust/how-to-build-trust",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/messages/paragraphs-for-girlfriend",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/paragraphs-for-girlfriend",
+      "noindex": false
+    },
+    {
+      "path": "/messages/birthday-messages-for-girlfriend",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/birthday-messages-for-girlfriend",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/outdoor-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/outdoor-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/romantic-surprise-box-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/romantic-surprise-box-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/cute-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/cute-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/romantic-love-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/romantic-love-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-stop-fighting",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/communication/how-to-stop-fighting",
+      "noindex": false
+    },
+    {
+      "path": "/disclaimer",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/disclaimer",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-save-a-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/communication/how-to-save-a-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/messages/anniversary-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/anniversary-messages",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/love-percentage-calculator",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/love-percentage-calculator",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/cute-love-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/cute-love-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/bali",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/bali",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/relationship-communication-tips",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/communication/relationship-communication-tips",
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations/kashmir-honeymoon-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/kashmir-honeymoon-guide",
+      "noindex": false
+    },
+    {
+      "path": "/quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/long-distance-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/long-distance-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/travel/proposal-destinations/goa-proposal-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/proposal-destinations/goa-proposal-guide",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/missing-you-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/missing-you-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/travel-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/travel-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/love-letters-for-girlfriend",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/love-letters-for-girlfriend",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/soulmate-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/soulmate-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/love-letters-for-wife",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/love-letters-for-wife",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/categories/compatibility-tests",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/categories/compatibility-tests",
+      "noindex": false
+    },
+    {
+      "path": "/messages/new-year-love-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/new-year-love-messages",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/gifts-for-girlfriend",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/gifts-for-girlfriend",
+      "noindex": false
+    },
+    {
+      "path": "/messages/flirty-text-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/flirty-text-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/valentine-messages/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/valentine-messages",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/paragraphs-for-boyfriend/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/paragraphs-for-boyfriend",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/anniversary-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/anniversary-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/zodiac-compatibility-calculator",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator",
+      "noindex": false
+    },
+    {
+      "path": "/messages/long-distance-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/long-distance-messages",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-girl-from-the-last-bench",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-girl-from-the-last-bench",
+      "noindex": false
+    },
+    {
+      "path": "/messages/paragraphs-for-wife",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/paragraphs-for-wife",
+      "noindex": false
+    },
+    {
+      "path": "/messages/cute-text-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/cute-text-messages",
+      "noindex": false
+    },
+    {
+      "path": "/messages/christmas-love-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/christmas-love-messages",
+      "noindex": false
+    },
+    {
+      "path": "/messages/proposal-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/proposal-messages",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/good-morning-love-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/good-morning-love-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/compare/goa-vs-maldives",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/compare/goa-vs-maldives",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/dating-tips/first-date-tips",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/dating-tips/first-date-tips",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/luxury-romantic-gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/luxury-romantic-gifts",
+      "noindex": false
+    },
+    {
+      "path": "/messages/sorry-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/sorry-messages",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/bookstore-proposal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/bookstore-proposal",
+      "noindex": false
+    },
+    {
+      "path": "/travel/best-romantic-destinations",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/best-romantic-destinations",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-city-lights-we-watched-through-screens",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-city-lights-we-watched-through-screens",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/sunset-sailboat-anniversary",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/sunset-sailboat-anniversary",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/crush-compatibility-test",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/crush-compatibility-test",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/wedding-gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/wedding-gifts",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/relationship-health/healthy-relationship-checklist",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/relationship-health/healthy-relationship-checklist",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/short-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/short-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts",
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations/maldives-honeymoon-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/maldives-honeymoon-guide",
+      "noindex": false
+    },
+    {
+      "path": "/messages/emotional-love-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/emotional-love-messages",
+      "noindex": false
+    },
+    {
+      "path": "/messages/night-texts-for-her",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/night-texts-for-her",
+      "noindex": false
+    },
+    {
+      "path": "/messages/good-night-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/good-night-messages",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/soulmate-stories",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/soulmate-stories",
+      "noindex": false
+    },
+    {
+      "path": "/messages/soulmate-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/soulmate-messages",
+      "noindex": false
+    },
+    {
+      "path": "/messages/good-morning-messages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/good-morning-messages",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/flirting-style-quiz",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/flirting-style-quiz",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/deep-love-quotes",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/deep-love-quotes",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advisor",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advisor",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/romantic-proposals",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/romantic-proposals",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-voice-note-i-never-deleted",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-voice-note-i-never-deleted",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/breakups",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/breakups",
+      "noindex": false
+    },
+    {
+      "path": "/love-letter-generator",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letter-generator",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/romantic-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/romantic-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/delhi",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/delhi",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/attachment-styles",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/attachment-styles",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-strengthen-a-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/communication/how-to-strengthen-a-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/messages/marriage-wishes/1",
+      "status": 301,
+      "type": "",
+      "location": "/messages/marriage-wishes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/boundaries",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/boundaries",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/maintenance",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/maintenance",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/toxic-relationship-test",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/toxic-relationship-test",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/first-kiss-calculator",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/first-kiss-calculator",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/luxury-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/luxury-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/deep-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/deep-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/valentines-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/valentines-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-last-message-she-never-replied-to",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-last-message-she-never-replied-to",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-project-partner-i-never-forgot",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-project-partner-i-never-forgot",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/gifts-for-girlfriend-Dating",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/gifts-for-girlfriend",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/gifts/proposal-gifts-Engagement",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/proposal-gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/gifts/anniversary-gifts-Anniversary",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/anniversary-gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/gifts/gifts-for-wife-Marriage",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/gifts-for-wife",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/gifts/luxury-romantic-gifts-Luxury",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/luxury-romantic-gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/bangalore",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/bangalore",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/gifts-for-birthday",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/birthday-gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/gifts/gifts-for-proposal",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/proposal-gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-song-i-still-skip",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-song-i-still-skip",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/gifts-for-luxury",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/luxury-romantic-gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/date-night-ideas",
+      "status": 308,
+      "type": "",
+      "location": "/date-ideas/date-night-ideas",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-college-days-that-changed-us",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-college-days-that-changed-us",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/kiss-calculator",
+      "status": 308,
+      "type": "",
+      "location": "/love-tools/first-kiss-calculator",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/marriage-proposal-ideas",
+      "status": 308,
+      "type": "",
+      "location": "/proposal-ideas",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/rooftop-proposals",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/travel/weekend-getaways",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/proposal-ideas/home-proposals",
+      "status": 308,
+      "type": "",
+      "location": "/proposal-ideas/marriage-proposal-ideas-at-home",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/10",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/terms",
+      "status": 308,
+      "type": "",
+      "location": "/terms-and-conditions",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/luxury-proposals",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/100",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/travel/romantic-hotels",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/proposal-ideas/beach-proposal-ideas",
+      "status": 308,
+      "type": "",
+      "location": "/proposal-ideas/beach-proposals",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/budget-friendly-proposals",
+      "status": 308,
+      "type": "",
+      "location": "/proposal-ideas/low-budget-proposal-ideas",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/&",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/proposal-ideas/rooftop-proposal-ideas",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/gifts/care-package-ideas",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/love-proposal-quotes/10",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/romantic-village",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/romantic-village",
+      "noindex": false
+    },
+    {
+      "path": "/honeymoon/munnar-honeymoon-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/honeymoon-destinations/munnar-honeymoon-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/quotes-for-wife/11",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/romantic-love-quotes/5",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/love-proposal-quotes/9",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/anniversary-quotes/7",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/good-morning-love-quotes/11",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/travel/romantic-destinations/munnar-for-couples",
+      "status": 308,
+      "type": "",
+      "location": "/travel/romantic-destinations/munnar-romance-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/twin-flame-quotes/1",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/love-letters/love-letters-for-soulmate",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/travel/bali-honeymoon-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/honeymoon-destinations/bali-honeymoon-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/instagram-captions/7",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/relationship-quotes/3",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/love-quotes",
+      "status": 308,
+      "type": "",
+      "location": "/quotes/romantic-love-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations/stargazing-for-couples",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/travel/venice-for-couples",
+      "status": 308,
+      "type": "",
+      "location": "/travel/romantic-destinations/venice-for-couples",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/goa-romance-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/romantic-destinations",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/honeymoon/paris-honeymoon-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/honeymoon-destinations/paris-honeymoon-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/heart-touching-love-quotes/6",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/proposal-quotes",
+      "status": 308,
+      "type": "",
+      "location": "/quotes/love-proposal-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/friendship-love-quotes/11",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/marriage-quotes",
+      "status": 308,
+      "type": "",
+      "location": "/quotes/marriage-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/compare",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/honeymoon/thailand-honeymoon-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/honeymoon-destinations/thailand-honeymoon-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/goa-romantic-guide",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/marriage-quotes/6",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/heart-touching-love-quotes/9",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/cute-love-quotes/9",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/quotes-for-wife/16",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/love-tools/ldr-advice",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/short-anniversary-captions/12",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/romantic",
+      "status": 308,
+      "type": "",
+      "location": "/quotes/romantic-love-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/quotes-for-husband/6",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/company",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/company",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/i-love-you-quotes/4",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/quotes-for-husband/5",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/about/editorial-team",
+      "status": 308,
+      "type": "",
+      "location": "/authors/loveverse-editorial-team",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/long-distance-love-quotes/14",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/quotes-for-wife/13",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/date-ideas/virtual-date-ideas",
+      "status": 308,
+      "type": "",
+      "location": "/date-ideas",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/instagram-anniversary-captions/8",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/love-tools/relationship-goals",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/gifts/romantic-gifts",
+      "status": 308,
+      "type": "",
+      "location": "/gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/bali-romantic-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/romantic-destinations/bali-for-couples",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/goa-proposal-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/proposal-destinations/goa-proposal-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/quotes-for-wife/17",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/reunion-ideas",
+      "status": 308,
+      "type": "",
+      "location": "/date-ideas",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/gifts/engagement-rings",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/twin-flames",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/faqs",
+      "status": 308,
+      "type": "",
+      "location": "/faq",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/twin-flame-signs",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/new-year-resolutions",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/christmas-quotes/1",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/honeymoon/kashmir-honeymoon-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/honeymoon-destinations/kashmir-honeymoon-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/maldives-honeymoon-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/honeymoon-destinations/maldives-honeymoon-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/paris-for-couples",
+      "status": 308,
+      "type": "",
+      "location": "/travel/romantic-destinations/paris-for-couples",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/deep-love-quotes/6",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/travel/santorini-romance-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/romantic-destinations/santorini-romance-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/bedtime-stories",
+      "status": 308,
+      "type": "",
+      "location": "/love-stories",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/relationship-advice",
+      "status": 308,
+      "type": "",
+      "location": "/relationship-advice",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/engagement-quotes/1",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/travel/santorini-romantic-guide",
+      "status": 308,
+      "type": "",
+      "location": "/travel/romantic-destinations/santorini-romance-guide",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/love-calculator",
+      "status": 308,
+      "type": "",
+      "location": "/love-games/love-calculator",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/communication-style-test",
+      "status": 308,
+      "type": "",
+      "location": "/love-tools",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/pick-up-lines",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/love-tools/relationship-personality-test",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/search?q=%7Bsearch_term_string%7D",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/quotes/missing-you-quotes/4",
+      "status": 404,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": null,
+      "noindex": true
+    },
+    {
+      "path": "/messages/long-distance-messages/2",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/long-distance-messages/2",
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations/kerala-honeymoon-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/kerala-honeymoon-guide",
+      "noindex": false
+    },
+    {
+      "path": "/messages/wedding-anniversary-messages/3",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/wedding-anniversary-messages/3",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/love-and-attraction/how-to-know-if-someone-is-your-soulmate/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/boundaries/healthy-boundaries-in-relationships/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-build-trust-in-a-relationship/opengraph-image?c54c4f57937e6893",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/get-well-soon-love-messages/3",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/get-well-soon-love-messages/3",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/trust/how-to-apologize/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/should-i-text-my-ex/opengraph-image?c54c4f57937e6893",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/dating-tips/how-to-plan-a-first-date/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/campfire-proposal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/campfire-proposal",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/emotional-intimacy/how-to-build-emotional-intimacy/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/goa-proposal-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/goa-proposal-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/kerala-proposal-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/kerala-proposal-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/honeymoon-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/honeymoon-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/surprise-ring-box-proposal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/surprise-ring-box-proposal",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-save-a-relationship/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/relationship-health/signs-of-unhealthy-relationship/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-bookstore-date-we-never-planned",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-bookstore-date-we-never-planned",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/maintenance/how-to-keep-a-relationship-strong/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/trust/how-to-build-trust-in-a-relationship/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/relationship-communication-tips/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/problem-solving/how-to-fix-a-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/problem-solving/how-to-fix-a-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-keep-a-relationship-strong/opengraph-image?c28c6f52a8853da3",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations/santorini-honeymoon-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/santorini-honeymoon-guide",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/private-cooking-class-anniversary",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/private-cooking-class-anniversary",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-stop-fighting/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/world",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/world",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/marriage/marriage-advice-for-lasting-love",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/marriage/marriage-advice-for-lasting-love",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/christmas-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/christmas-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/self-love/self-love-in-relationships/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/munnar-romance-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations/munnar-romance-guide",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/family-relationships/family-relationships-for-couples",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/family-relationships/family-relationships-for-couples",
+      "noindex": false
+    },
+    {
+      "path": "/travel/proposal-destinations/dubai-proposal-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/proposal-destinations/dubai-proposal-guide",
+      "noindex": false
+    },
+    {
+      "path": "/_next/static/media/01e4147cff8141ee-s.p.10ked.7w885.g.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/anniversary-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/anniversary-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/first-love-letter",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/first-love-letter",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/romantic-love-letters",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/romantic-love-letters",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/breakups/how-to-get-over-a-breakup-complete-guide/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/delhi-proposal-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/delhi-proposal-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/chennai-proposal-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/chennai-proposal-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/dating-tips",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/dating-tips",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/ooty",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/ooty",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/india",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/india",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/udaipur",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/udaipur",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/manali",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/manali",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/rome",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/rome",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/shimla",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/shimla",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/tokyo",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/tokyo",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/venice",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/venice",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/instagram-captions/2",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/instagram-captions/2",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/instagram-captions/3",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/instagram-captions/3",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/instagram-captions",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/instagram-captions",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/hot-air-balloon-proposal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/hot-air-balloon-proposal",
+      "noindex": false
+    },
+    {
+      "path": "/travel/proposal-destinations/paris-proposal-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/proposal-destinations/paris-proposal-guide",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/indoor-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/indoor-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/prague-romance-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations/prague-romance-guide",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/santorini-romance-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations/santorini-romance-guide",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/heartbreak-stories",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/heartbreak-stories",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/under-10000",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/under-10000",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/beach-proposals",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/beach-proposals",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/categories/compatibility-calculators",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/categories/compatibility-calculators",
+      "noindex": false
+    },
+    {
+      "path": "/quotes/heart-touching-love-quotes/2",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/quotes/heart-touching-love-quotes/2",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/communication",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/green-flags",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/green-flags",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/healthy-relationships/is-my-relationship-healthy",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/healthy-relationships/is-my-relationship-healthy",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/red-flags",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/red-flags",
+      "noindex": false
+    },
+    {
+      "path": "/would-you-rather-couples-spicy",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/would-you-rather-couples-spicy",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/trust",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/trust",
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/love-bombing-test",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/love-bombing-test",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/long-distance/long-distance-relationship-advice",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/long-distance/long-distance-relationship-advice",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/simple-proposal-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/simple-proposal-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-train-to-college-and-her",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-train-to-college-and-her",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/proposal-ideas-for-girlfriend",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/proposal-ideas-for-girlfriend",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/cappadocia",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/cappadocia",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/swiss-alps",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/swiss-alps",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/birthday-proposal-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/birthday-proposal-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/kyoto",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/kyoto",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/vienna",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/vienna",
+      "noindex": false
+    },
+    {
+      "path": "/_next/static/media/a218039a3287bcfd-s.p.17-1enzs_j91b.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/marriage-proposal-ideas-at-home",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/marriage-proposal-ideas-at-home",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/gifts-for-husband",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/gifts-for-husband",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/low-budget-proposal-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/low-budget-proposal-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/rainy-day-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/rainy-day-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/emotional-intimacy/how-to-make-someone-feel-loved",
+      "noindex": false
+    },
+    {
+      "path": "/travel/best-honeymoon-destinations",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/best-honeymoon-destinations",
+      "noindex": false
+    },
+    {
+      "path": "/would-you-rather-couples-married",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/would-you-rather-couples-married",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/dubai",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/dubai",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/santorini",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/santorini",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/visakhapatnam",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/visakhapatnam",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/kerala",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/kerala",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/kolkata",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/kolkata",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/chennai",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/chennai",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/pune",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/pune",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/india",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/india",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/breakups/how-to-get-over-a-breakup",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/breakups/how-to-get-over-a-breakup",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/dating-tips/how-to-flirt",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/dating-tips/how-to-flirt",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/emotional-intimacy/love-languages",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/emotional-intimacy/love-languages",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/dating-tips/first-date-questions",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/dating-tips/first-date-questions",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-shared-journal-across-oceans",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-shared-journal-across-oceans",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/beach-sunset-proposal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/beach-sunset-proposal",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/venice-for-couples",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations/venice-for-couples",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/problem-solving/how-to-fix-a-relationship/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/messages/paragraphs-for-boyfriend",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/messages/paragraphs-for-boyfriend",
+      "noindex": false
+    },
+    {
+      "path": "/_next/static/media/e2334d715941921e-s.p.12skym0rqknxy.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-map-of-places-we-never-planned",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-map-of-places-we-never-planned",
+      "noindex": false
+    },
+    {
+      "path": "/travel/proposal-destinations/bali-proposal-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/proposal-destinations/bali-proposal-guide",
+      "noindex": false
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "type": "text/plain",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-tools/categories/relationship-health",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-tools/categories/relationship-health",
+      "noindex": false
+    },
+    {
+      "path": "/_next/static/media/4b766aa38fdaaae3-s.p.0cbnlo4n.czwi.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-song-we-kept-finding",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-song-we-kept-finding",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/trust/how-to-deal-with-jealousy-in-a-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/trust/how-to-deal-with-jealousy-in-a-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/green-flags/green-flags-healthy-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/green-flags/green-flags-healthy-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-communicate-better-in-a-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/communication/how-to-communicate-better-in-a-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/emotional-intimacy/love-languages/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/bora-bora-for-couples",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations/bora-bora-for-couples",
+      "noindex": false
+    },
+    {
+      "path": "/love-letters/love-letters-for-husband",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-letters/love-letters-for-husband",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-girl-who-felt-like-home",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-girl-who-felt-like-home",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/amalfi-coast-for-couples",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations/amalfi-coast-for-couples",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/communication/how-to-communicate-better-in-a-relationship/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/cute-love-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/cute-love-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/quotes/funny-anniversary-quotes/1",
+      "status": 301,
+      "type": "",
+      "location": "/quotes/funny-anniversary-quotes",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/_next/static/media/8e6fa89aa22d24ec-s.p.0uvzar8hswo3p.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations/paris-honeymoon-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/paris-honeymoon-guide",
+      "noindex": false
+    },
+    {
+      "path": "/site.webmanifest",
+      "status": 200,
+      "type": "application/manifest+json",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/conflict-resolution/how-to-resolve-conflict",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/conflict-resolution/how-to-resolve-conflict",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/experience-gifts-for-couples",
+      "status": 308,
+      "type": "",
+      "location": "/gifts/experience-gifts",
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations/thailand-honeymoon-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/thailand-honeymoon-guide",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/fairy-light-balcony-proposal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/fairy-light-balcony-proposal",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/trust/how-to-stop-overthinking-in-a-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-seat-27a-love-story",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-seat-27a-love-story",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/trust/relationship-anxiety",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/trust/relationship-anxiety",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/long-distance",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/long-distance",
+      "noindex": false
+    },
+    {
+      "path": "/travel/proposal-destinations/santorini-proposal-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/proposal-destinations/santorini-proposal-guide",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/long-distance-date-ideas",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/long-distance-date-ideas",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/problem-solving",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/problem-solving",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice/red-flags/signs-of-a-toxic-relationship",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice/red-flags/signs-of-a-toxic-relationship",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/photo-gallery-proposal",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/photo-gallery-proposal",
+      "noindex": false
+    },
+    {
+      "path": "/_next/static/media/47fe1b7cd6e6ed85-s.p.0~mcdl10zdfb3.woff2",
+      "status": 200,
+      "type": "font/woff2",
+      "location": null,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "path": "/travel",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel",
+      "noindex": false
+    },
+    {
+      "path": "/proposal-ideas/drone-proposal-idea",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/proposal-ideas/drone-proposal-idea",
+      "noindex": false
+    },
+    {
+      "path": "/love-stories/the-wrong-number-that-became-my-forever",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/love-stories/the-wrong-number-that-became-my-forever",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations/ooty-romance-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations/ooty-romance-guide",
+      "noindex": false
+    },
+    {
+      "path": "/date-ideas/rooftop-stargazing-anniversary",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/date-ideas/rooftop-stargazing-anniversary",
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations?budget=under-2k",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice?q=%7Bsearch_term_string%7D",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice",
+      "noindex": false
+    },
+    {
+      "path": "/relationship-advice?search=%7Bsearch_term_string%7D",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/relationship-advice",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations?budget=overnight-10k",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations?budget=5k-10k",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations?budget=2k-5k",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations",
+      "noindex": false
+    },
+    {
+      "path": "/travel/honeymoon-destinations/munnar-honeymoon-guide",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/honeymoon-destinations/munnar-honeymoon-guide",
+      "noindex": false
+    },
+    {
+      "path": "/travel/romantic-destinations?budget=under-2k",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/travel/romantic-destinations",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/soulmate-gifts",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/soulmate-gifts",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/under-500",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/under-500",
+      "noindex": false
+    },
+    {
+      "path": "/gifts/under-2000",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "location": null,
+      "canonical": "https://www.myloveverse.com/gifts/under-2000",
+      "noindex": false
+    }
+  ],
+  "redirectChecks": [
+    {
+      "from": "/travel/bali-honeymoon-guide",
+      "to": "/travel/honeymoon-destinations/bali-honeymoon-guide",
+      "status": 308,
+      "target": "/travel/honeymoon-destinations/bali-honeymoon-guide",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/travel/venice-for-couples",
+      "to": "/travel/romantic-destinations/venice-for-couples",
+      "status": 308,
+      "target": "/travel/romantic-destinations/venice-for-couples",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/travel/santorini-romance-guide",
+      "to": "/travel/romantic-destinations/santorini-romance-guide",
+      "status": 308,
+      "target": "/travel/romantic-destinations/santorini-romance-guide",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/travel/romantic-destinations/munnar-for-couples",
+      "to": "/travel/romantic-destinations/munnar-romance-guide",
+      "status": 308,
+      "target": "/travel/romantic-destinations/munnar-romance-guide",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/travel/goa-proposal-guide",
+      "to": "/travel/proposal-destinations/goa-proposal-guide",
+      "status": 308,
+      "target": "/travel/proposal-destinations/goa-proposal-guide",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/proposal-ideas/beach-proposal-ideas",
+      "to": "/proposal-ideas/beach-proposals",
+      "status": 308,
+      "target": "/proposal-ideas/beach-proposals",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/proposal-ideas/marriage-proposal-ideas",
+      "to": "/proposal-ideas",
+      "status": 308,
+      "target": "/proposal-ideas",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/proposal-ideas/home-proposals",
+      "to": "/proposal-ideas/marriage-proposal-ideas-at-home",
+      "status": 308,
+      "target": "/proposal-ideas/marriage-proposal-ideas-at-home",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/proposal-ideas/budget-friendly-proposals",
+      "to": "/proposal-ideas/low-budget-proposal-ideas",
+      "status": 308,
+      "target": "/proposal-ideas/low-budget-proposal-ideas",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/quotes/romantic",
+      "to": "/quotes/romantic-love-quotes",
+      "status": 308,
+      "target": "/quotes/romantic-love-quotes",
+      "targetStatus": 200,
+      "pass": true
+    },
+    {
+      "from": "/faqs",
+      "to": "/faq",
+      "status": 308,
+      "target": "/faq",
+      "targetStatus": 200,
+      "pass": true
+    }
+  ],
+  "content": [
+    {
+      "path": "/date-ideas/anniversary-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/anniversary-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/art-gallery-workshop-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/art-gallery-workshop-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/at-home-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/at-home-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/bali",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/bali",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/bangalore",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/bangalore",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/beach-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/beach-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/birthday-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/birthday-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/cappadocia",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/cappadocia",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/cheap-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/cheap-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/chennai",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/chennai",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/christmas-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/christmas-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/city-culture-evening-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/city-culture-evening-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/cozy-home-movie-night-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/cozy-home-movie-night-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/cute-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/cute-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/date-night-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/date-night-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/delhi",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/delhi",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/double-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/double-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/dubai",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/dubai",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/first-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/first-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/goa",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/goa",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/honeymoon-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/honeymoon-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/hyderabad",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/hyderabad",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/india",
+      "dateTemplate": "custom",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/india",
+      "hasPracticalPlan": false,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/indoor-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/indoor-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/jaipur",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/jaipur",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/kerala",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/kerala",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/kolkata",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/kolkata",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/kyoto",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/kyoto",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/long-distance-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/long-distance-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/luxury-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/luxury-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/luxury-spa-wellness-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/luxury-spa-wellness-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/maldives",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/maldives",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/manali",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/manali",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/mountain-picnic-hike-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/mountain-picnic-hike-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/mumbai",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/mumbai",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/ooty",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/ooty",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/outdoor-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/outdoor-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/paris",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/paris",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/pondicherry",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/pondicherry",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/prague",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/prague",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/private-cooking-class-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/private-cooking-class-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/proposal-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/proposal-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/pune",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/pune",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/rainy-day-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/rainy-day-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/riverfront-sunset-cruise-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/riverfront-sunset-cruise-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/romantic-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/romantic-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/rome",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/rome",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/rooftop-stargazing-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/rooftop-stargazing-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/santorini",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/santorini",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/shimla",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/shimla",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/summer-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/summer-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/sunset-sailboat-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/sunset-sailboat-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/swiss-alps",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/swiss-alps",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/tokyo",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/tokyo",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/travel-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/travel-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/udaipur",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/udaipur",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/valentine-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/valentine-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/venice",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/venice",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/vienna",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/vienna",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/vineyard-wine-tasting-anniversary",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/vineyard-wine-tasting-anniversary",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/visakhapatnam",
+      "dateTemplate": "location",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/visakhapatnam",
+      "hasPracticalPlan": false,
+      "hasVenueNote": true,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/winter-date-ideas",
+      "dateTemplate": "dynamic",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/winter-date-ideas",
+      "hasPracticalPlan": true,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/date-ideas/world",
+      "dateTemplate": "custom",
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/date-ideas/world",
+      "hasPracticalPlan": false,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/contact-us-surprise",
+      "dateTemplate": null,
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/contact-us-surprise",
+      "hasPracticalPlan": false,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": false,
+      "hasServiceDirectory": true,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/birthday-surprise",
+      "dateTemplate": null,
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/birthday-surprise",
+      "hasPracticalPlan": false,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": true,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/anniversary-surprise",
+      "dateTemplate": null,
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/anniversary-surprise",
+      "hasPracticalPlan": false,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": true,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    },
+    {
+      "path": "/proposal-surprise",
+      "dateTemplate": null,
+      "status": 200,
+      "canonical": "https://www.myloveverse.com/proposal-surprise",
+      "hasPracticalPlan": false,
+      "hasVenueNote": false,
+      "hasSurpriseBrief": true,
+      "hasServiceDirectory": false,
+      "hasUnsupportedDateScore": false
+    }
+  ],
+  "sitemapServices": [
+    {
+      "path": "/contact-us-surprise",
+      "inSitemap": true
+    },
+    {
+      "path": "/birthday-surprise",
+      "inSitemap": true
+    },
+    {
+      "path": "/anniversary-surprise",
+      "inSitemap": true
+    },
+    {
+      "path": "/proposal-surprise",
+      "inSitemap": true
+    }
+  ],
+  "liveHostChecks": [
+    {
+      "url": "http://myloveverse.com/",
+      "status": 308,
+      "location": "https://myloveverse.com/"
+    },
+    {
+      "url": "https://myloveverse.com/",
+      "status": 308,
+      "location": "https://www.myloveverse.com/"
+    },
+    {
+      "url": "https://www.myloveverse.com/",
+      "status": 200,
+      "location": null
+    }
+  ],
+  "giftLinkCheck": {
+    "status": 200,
+    "oldCompareHrefAbsent": false,
+    "giftFinderHrefPresent": true
+  }
+}

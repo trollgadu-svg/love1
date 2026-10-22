@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { SmartImage } from '@/components/ui/SmartImage'
 import { Metadata } from 'next';
 import Link from 'next/link';
@@ -1080,6 +1082,6 @@ export default function ProposalGiftsPage() {
     
       {/* ═══ GIFT FINDER ═══ */}
       <GiftFinderBanner heading="Still Planning?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect proposal gift based on your relationship stage, personality, and budget." />
-    </main>
+    <GiftDecisionNotes category="proposal-gifts" /></main>
   );
 }

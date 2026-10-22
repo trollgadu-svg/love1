@@ -106,7 +106,7 @@ function RichDateIdeaCard({ item, index }: { item: DateIdeaItem; index: number }
           {item.approximateBudget && <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2.5 py-0.5 text-[10px] font-medium text-emerald-400">💰 {item.approximateBudget}</span>}
           {item.idealTimeOfDay && <span className="inline-flex items-center gap-1 rounded-full bg-sky-500/10 px-2.5 py-0.5 text-[10px] font-medium text-sky-400">🕐 {item.idealTimeOfDay}</span>}
           {item.duration && <span className="inline-flex items-center gap-1 rounded-full bg-violet-500/10 px-2.5 py-0.5 text-[10px] font-medium text-violet-400">⏱ {item.duration}</span>}
-          {item.coupleRating && <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2.5 py-0.5 text-[10px] font-medium text-amber-400">★ {item.coupleRating}</span>}
+
           {item.bestSeason && <span className="inline-flex items-center gap-1 rounded-full bg-rose-500/10 px-2.5 py-0.5 text-[10px] font-medium text-rose-400">🌿 {item.bestSeason}</span>}
           {item.neighborhood && <span className="inline-flex items-center gap-1 rounded-full bg-white/5 px-2.5 py-0.5 text-[10px] font-medium text-white/50">📍 {item.neighborhood}</span>}
         </div>
@@ -271,7 +271,8 @@ export default function DateIdeasLocationPage({ data }: { data: LocationData }) 
           </div>
         </section>
 
-        <section id="top-ideas" className="mx-auto max-w-6xl px-6 pb-16">
+        <p className="relative mx-auto max-w-6xl px-5 py-6 text-sm leading-7 text-white/75">Venue examples and budget ranges are planning starting points, not verified availability or visitor ratings. Check the venue&apos;s current opening hours, full price, booking terms and access before travelling. Keep a nearby alternative for weather or closures.</p>
+      <section id="top-ideas" className="mx-auto max-w-6xl px-6 pb-16">
           <div className="mb-10 md:mb-12 text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
               <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" /><span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Curated Collection</span>

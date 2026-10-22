@@ -106,9 +106,9 @@ export const deepLoveQuotes = [
   "Your love has brought depth and beauty to every part of my life.",
   "I love you with every deep and honest part of who I am.",
   "The depth of our connection is something truly magical.",
-  "You are the deepest desire of my heart and soul.",
+
   "Our love goes beyond the surface; it is a deep spiritual bond.",
-  "You have loved me in the deepest way anyone ever could.",
+
   "The depth of my feelings for you is beyond measure.",
   "You are the deepest meaning behind every smile I wear.",
   "Our love is deep, profound, and absolutely beautiful.",
@@ -135,7 +135,7 @@ export const deepLoveQuotes = [
   "Our love is deep, real, and absolutely unbreakable.",
   "You have touched the deepest parts of me with your beautiful love.",
   "The depth of my feelings for you grows stronger every moment.",
-  "You are the deepest meaning behind every heartbeat of mine.",
+
   "Our love runs deeper than any words could ever describe.",
   "You have given my life a depth I never knew was possible.",
   "I love you with a depth that will last through all eternity.",
@@ -145,7 +145,7 @@ export const deepLoveQuotes = [
   "I love you with a depth that goes beyond any understanding.",
   "The depth of our bond is something truly extraordinary.",
   "You are the deepest part of every beautiful moment I treasure.",
-  "Our love is a deep ocean of endless affection and understanding.",
+
   "You have shown me the deepest meaning of what love truly is.",
   "The depth of my love for you is beyond anything I can express.",
   "You are the deepest truth my heart will ever recognize.",
@@ -185,11 +185,11 @@ export const deepLoveQuotes = [
   "Our love runs deep like the ocean and shines bright like the stars.",
   "You have shown me the deepest meaning of true, unconditional love.",
   "The depth of my love for you is endless and knows no bounds.",
-  "You are the deepest part of every beautiful thought I have.",
+
   "Your love has transformed me in ways that reach my deepest self.",
   "I love you with a depth that will last through all of time.",
   "The depth of our connection is something I cherish beyond words.",
-  "You are the deepest love I have ever experienced in my life.",
+
   "Our love is a deep and beautiful journey of two hearts becoming one.",
   "You have given my life a depth of love I never knew was possible.",
   "The depth of my feelings for you continues to grow every single day.",

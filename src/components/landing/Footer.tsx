@@ -240,13 +240,13 @@ export default function Footer() {
             <div className="text-center lg:text-left">
 
               <h4 className="text-white font-bold text-lg">
-                Stay Inspired
+                Contact the Team
               </h4>
 
               <p className="mt-3 text-white/60 text-sm leading-relaxed">
 
-                Get romantic ideas, proposal inspiration,
-                and beautiful love stories.
+                Questions, feedback, or a correction?
+                Send us an email.
 
               </p>
 

@@ -1,0 +1,540 @@
+{
+  "active_collections": 65,
+  "note": "Exact shared strings are review candidates, not proof of a policy violation or external copying.",
+  "overlaps": [
+    {
+      "a": "/quotes/love-proposal-quotes",
+      "b": "/quotes/marriage-quotes",
+      "shared": 35,
+      "percent_of_smaller_collection": 8.22
+    },
+    {
+      "a": "/messages/night-texts-for-her",
+      "b": "/messages/night-texts-for-him",
+      "shared": 11,
+      "percent_of_smaller_collection": 7.43
+    },
+    {
+      "a": "/messages/i-love-you-messages",
+      "b": "/messages/love-messages",
+      "shared": 9,
+      "percent_of_smaller_collection": 6.04
+    },
+    {
+      "a": "/messages/deep-love-messages",
+      "b": "/messages/emotional-love-messages",
+      "shared": 9,
+      "percent_of_smaller_collection": 6
+    },
+    {
+      "a": "/quotes/short-anniversary-captions",
+      "b": "/quotes/short-love-quotes",
+      "shared": 18,
+      "percent_of_smaller_collection": 5.79
+    },
+    {
+      "a": "/quotes/quotes-for-wife",
+      "b": "/quotes/short-anniversary-captions",
+      "shared": 22,
+      "percent_of_smaller_collection": 5.61
+    },
+    {
+      "a": "/messages/morning-texts-for-her",
+      "b": "/messages/morning-texts-for-him",
+      "shared": 8,
+      "percent_of_smaller_collection": 5.44
+    },
+    {
+      "a": "/messages/emotional-love-messages",
+      "b": "/messages/i-love-you-messages",
+      "shared": 8,
+      "percent_of_smaller_collection": 5.37
+    },
+    {
+      "a": "/quotes/quotes-for-husband",
+      "b": "/quotes/romantic-love-quotes",
+      "shared": 12,
+      "percent_of_smaller_collection": 4.35
+    },
+    {
+      "a": "/messages/i-love-you-messages",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 6,
+      "percent_of_smaller_collection": 4.03
+    },
+    {
+      "a": "/quotes/anniversary-quotes",
+      "b": "/quotes/quotes-for-wife",
+      "shared": 15,
+      "percent_of_smaller_collection": 3.79
+    },
+    {
+      "a": "/messages/good-morning-messages",
+      "b": "/messages/morning-texts-for-her",
+      "shared": 5,
+      "percent_of_smaller_collection": 3.4
+    },
+    {
+      "a": "/quotes/quotes-for-husband",
+      "b": "/quotes/quotes-for-wife",
+      "shared": 13,
+      "percent_of_smaller_collection": 3.39
+    },
+    {
+      "a": "/messages/engagement-messages",
+      "b": "/messages/marriage-wishes",
+      "shared": 5,
+      "percent_of_smaller_collection": 3.36
+    },
+    {
+      "a": "/messages/emotional-love-messages",
+      "b": "/messages/love-messages",
+      "shared": 5,
+      "percent_of_smaller_collection": 3.33
+    },
+    {
+      "a": "/messages/good-night-messages",
+      "b": "/messages/night-texts-for-her",
+      "shared": 5,
+      "percent_of_smaller_collection": 3.33
+    },
+    {
+      "a": "/quotes/cute-love-quotes",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 14,
+      "percent_of_smaller_collection": 3.2
+    },
+    {
+      "a": "/messages/deep-love-messages",
+      "b": "/messages/love-messages",
+      "shared": 4,
+      "percent_of_smaller_collection": 2.67
+    },
+    {
+      "a": "/quotes/anniversary-quotes",
+      "b": "/quotes/short-anniversary-captions",
+      "shared": 9,
+      "percent_of_smaller_collection": 2.3
+    },
+    {
+      "a": "/quotes/love-proposal-quotes",
+      "b": "/quotes/quotes-for-wife",
+      "shared": 10,
+      "percent_of_smaller_collection": 2.29
+    },
+    {
+      "a": "/quotes/love-proposal-quotes",
+      "b": "/quotes/short-anniversary-captions",
+      "shared": 8,
+      "percent_of_smaller_collection": 2.04
+    },
+    {
+      "a": "/quotes/anniversary-quotes",
+      "b": "/quotes/marriage-quotes",
+      "shared": 8,
+      "percent_of_smaller_collection": 2.02
+    },
+    {
+      "a": "/messages/deep-love-messages",
+      "b": "/messages/i-love-you-messages",
+      "shared": 3,
+      "percent_of_smaller_collection": 2.01
+    },
+    {
+      "a": "/quotes/quotes-for-wife",
+      "b": "/quotes/short-love-quotes",
+      "shared": 6,
+      "percent_of_smaller_collection": 1.93
+    },
+    {
+      "a": "/quotes/cute-love-quotes",
+      "b": "/quotes/marriage-quotes",
+      "shared": 8,
+      "percent_of_smaller_collection": 1.88
+    },
+    {
+      "a": "/quotes/marriage-quotes",
+      "b": "/quotes/quotes-for-wife",
+      "shared": 8,
+      "percent_of_smaller_collection": 1.88
+    },
+    {
+      "a": "/quotes/quotes-for-wife",
+      "b": "/quotes/romantic-love-quotes",
+      "shared": 5,
+      "percent_of_smaller_collection": 1.81
+    },
+    {
+      "a": "/quotes/marriage-quotes",
+      "b": "/quotes/short-anniversary-captions",
+      "shared": 6,
+      "percent_of_smaller_collection": 1.53
+    },
+    {
+      "a": "/messages/good-night-messages",
+      "b": "/messages/night-texts-for-him",
+      "shared": 2,
+      "percent_of_smaller_collection": 1.35
+    },
+    {
+      "a": "/messages/morning-texts-for-him",
+      "b": "/messages/night-texts-for-him",
+      "shared": 2,
+      "percent_of_smaller_collection": 1.35
+    },
+    {
+      "a": "/messages/deep-love-messages",
+      "b": "/quotes/cute-love-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 1.33
+    },
+    {
+      "a": "/messages/deep-love-messages",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 1.33
+    },
+    {
+      "a": "/messages/love-messages",
+      "b": "/quotes/marriage-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 1.33
+    },
+    {
+      "a": "/messages/morning-texts-for-him",
+      "b": "/quotes/good-morning-love-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 1.33
+    },
+    {
+      "a": "/quotes/cute-love-quotes",
+      "b": "/quotes/quotes-for-wife",
+      "shared": 6,
+      "percent_of_smaller_collection": 1.33
+    },
+    {
+      "a": "/quotes/love-proposal-quotes",
+      "b": "/quotes/short-love-quotes",
+      "shared": 4,
+      "percent_of_smaller_collection": 1.29
+    },
+    {
+      "a": "/quotes/love-proposal-quotes",
+      "b": "/quotes/romantic-love-quotes",
+      "shared": 3,
+      "percent_of_smaller_collection": 1.09
+    },
+    {
+      "a": "/quotes/love-proposal-quotes",
+      "b": "/quotes/quotes-for-husband",
+      "shared": 4,
+      "percent_of_smaller_collection": 1.04
+    },
+    {
+      "a": "/quotes/i-love-you-quotes",
+      "b": "/quotes/quotes-for-husband",
+      "shared": 2,
+      "percent_of_smaller_collection": 1.02
+    },
+    {
+      "a": "/quotes/anniversary-quotes",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 4,
+      "percent_of_smaller_collection": 1.01
+    },
+    {
+      "a": "/quotes/cute-love-quotes",
+      "b": "/quotes/short-love-quotes",
+      "shared": 3,
+      "percent_of_smaller_collection": 0.96
+    },
+    {
+      "a": "/quotes/heart-touching-love-quotes",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 4,
+      "percent_of_smaller_collection": 0.92
+    },
+    {
+      "a": "/quotes/anniversary-quotes",
+      "b": "/quotes/quotes-for-husband",
+      "shared": 3,
+      "percent_of_smaller_collection": 0.78
+    },
+    {
+      "a": "/quotes/quotes-for-husband",
+      "b": "/quotes/short-anniversary-captions",
+      "shared": 3,
+      "percent_of_smaller_collection": 0.78
+    },
+    {
+      "a": "/messages/love-messages",
+      "b": "/messages/morning-texts-for-her",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.68
+    },
+    {
+      "a": "/messages/love-messages",
+      "b": "/messages/new-year-love-messages",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.68
+    },
+    {
+      "a": "/messages/love-messages",
+      "b": "/messages/night-texts-for-him",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.68
+    },
+    {
+      "a": "/messages/miss-you-messages",
+      "b": "/messages/new-year-love-messages",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.68
+    },
+    {
+      "a": "/messages/morning-texts-for-her",
+      "b": "/messages/new-year-love-messages",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.68
+    },
+    {
+      "a": "/messages/morning-texts-for-her",
+      "b": "/quotes/good-morning-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.68
+    },
+    {
+      "a": "/messages/morning-texts-for-her",
+      "b": "/quotes/marriage-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.68
+    },
+    {
+      "a": "/messages/new-year-love-messages",
+      "b": "/quotes/marriage-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.68
+    },
+    {
+      "a": "/messages/birthday-messages-for-girlfriend",
+      "b": "/messages/birthday-messages-for-husband",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/deep-love-messages",
+      "b": "/quotes/romantic-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/emotional-love-messages",
+      "b": "/messages/morning-texts-for-him",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/emotional-love-messages",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/good-luck-messages",
+      "b": "/messages/morning-texts-for-him",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/good-morning-messages",
+      "b": "/messages/morning-texts-for-him",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/i-love-you-messages",
+      "b": "/messages/night-texts-for-her",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/i-love-you-messages",
+      "b": "/quotes/cute-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/i-love-you-messages",
+      "b": "/quotes/long-distance-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/i-love-you-messages",
+      "b": "/quotes/quotes-for-wife",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/love-messages",
+      "b": "/messages/miss-you-messages",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/love-messages",
+      "b": "/messages/morning-texts-for-him",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/love-messages",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/love-messages",
+      "b": "/quotes/romantic-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/messages/morning-texts-for-him",
+      "b": "/quotes/marriage-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.67
+    },
+    {
+      "a": "/quotes/marriage-quotes",
+      "b": "/quotes/short-love-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 0.64
+    },
+    {
+      "a": "/quotes/quotes-for-husband",
+      "b": "/quotes/short-love-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 0.64
+    },
+    {
+      "a": "/quotes/love-proposal-quotes",
+      "b": "/quotes/soulmate-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.63
+    },
+    {
+      "a": "/quotes/marriage-quotes",
+      "b": "/quotes/quotes-for-husband",
+      "shared": 2,
+      "percent_of_smaller_collection": 0.52
+    },
+    {
+      "a": "/quotes/cute-love-quotes",
+      "b": "/quotes/short-anniversary-captions",
+      "shared": 2,
+      "percent_of_smaller_collection": 0.51
+    },
+    {
+      "a": "/quotes/i-love-you-quotes",
+      "b": "/quotes/quotes-for-wife",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.51
+    },
+    {
+      "a": "/quotes/i-love-you-quotes",
+      "b": "/quotes/romantic-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.51
+    },
+    {
+      "a": "/quotes/heart-touching-love-quotes",
+      "b": "/quotes/marriage-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 0.47
+    },
+    {
+      "a": "/quotes/long-distance-love-quotes",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 0.46
+    },
+    {
+      "a": "/quotes/heart-touching-love-quotes",
+      "b": "/quotes/sad-love-quotes",
+      "shared": 2,
+      "percent_of_smaller_collection": 0.44
+    },
+    {
+      "a": "/quotes/anniversary-quotes",
+      "b": "/quotes/romantic-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.36
+    },
+    {
+      "a": "/quotes/cute-love-quotes",
+      "b": "/quotes/romantic-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.36
+    },
+    {
+      "a": "/quotes/long-distance-love-quotes",
+      "b": "/quotes/short-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.32
+    },
+    {
+      "a": "/quotes/good-morning-love-quotes",
+      "b": "/quotes/short-anniversary-captions",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.26
+    },
+    {
+      "a": "/quotes/long-distance-love-quotes",
+      "b": "/quotes/quotes-for-husband",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.26
+    },
+    {
+      "a": "/quotes/anniversary-quotes",
+      "b": "/quotes/heart-touching-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.25
+    },
+    {
+      "a": "/quotes/cute-love-quotes",
+      "b": "/quotes/good-morning-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.24
+    },
+    {
+      "a": "/quotes/good-morning-love-quotes",
+      "b": "/quotes/love-proposal-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.24
+    },
+    {
+      "a": "/quotes/long-distance-love-quotes",
+      "b": "/quotes/marriage-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.23
+    },
+    {
+      "a": "/quotes/cute-love-quotes",
+      "b": "/quotes/long-distance-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.22
+    },
+    {
+      "a": "/quotes/heart-touching-love-quotes",
+      "b": "/quotes/quotes-for-wife",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.22
+    },
+    {
+      "a": "/quotes/long-distance-love-quotes",
+      "b": "/quotes/sad-love-quotes",
+      "shared": 1,
+      "percent_of_smaller_collection": 0.22
+    }
+  ]
+}

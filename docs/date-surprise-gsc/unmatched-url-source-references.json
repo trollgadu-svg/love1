@@ -1,0 +1,17 @@
+{
+  "scope": "Exact quoted path search across src; generated URLs and ignored deployment state require separate review.",
+  "references_found_before_followup": [
+    {
+      "path": "/compare",
+      "file": "src/app/gifts/valentines-day-gifts/page.tsx"
+    }
+  ],
+  "fixes": [
+    {
+      "file": "src/app/gifts/valentines-day-gifts/page.tsx",
+      "old_href": "/compare",
+      "new_href": "/gift-finder",
+      "new_label": "Gift Finder"
+    }
+  ]
+}

@@ -1,13 +1,11 @@
 import Link from 'next/link'
-import { ArrowRight, Star } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
 
 const budgets = [
   {
     title: 'Under ₹500',
     price: '₹500',
-    rating: 4.2,
     desc: 'Perfect for New Couples',
-    ideas: '12 Ideas',
     href: '/gifts/under-500',
     color: 'from-emerald-900/40 to-emerald-950/40',
     border: 'border-emerald-700/30 hover:border-emerald-500/50',
@@ -15,9 +13,7 @@ const budgets = [
   {
     title: 'Under ₹1,000',
     price: '₹1,000',
-    rating: 4.4,
     desc: 'Thoughtful & Charming',
-    ideas: '18 Ideas',
     href: '/gifts/under-1000',
     color: 'from-teal-900/40 to-teal-950/40',
     border: 'border-teal-700/30 hover:border-teal-500/50',
@@ -25,9 +21,7 @@ const budgets = [
   {
     title: 'Under ₹2,000',
     price: '₹2,000',
-    rating: 4.6,
     desc: 'Premium & Classy',
-    ideas: '24 Ideas',
     href: '/gifts/under-2000',
     color: 'from-amber-900/40 to-amber-950/40',
     border: 'border-amber-700/30 hover:border-amber-500/50',
@@ -35,9 +29,7 @@ const budgets = [
   {
     title: 'Under ₹5,000',
     price: '₹5,000',
-    rating: 4.8,
     desc: 'Luxury & Elegant',
-    ideas: '30 Ideas',
     href: '/gifts/under-5000',
     color: 'from-rose-900/40 to-rose-950/40',
     border: 'border-rose-700/30 hover:border-rose-500/50',
@@ -45,9 +37,7 @@ const budgets = [
   {
     title: 'Under ₹10,000',
     price: '₹10,000',
-    rating: 4.9,
     desc: 'Designer & Exclusive',
-    ideas: '36 Ideas',
     href: '/gifts/under-10000',
     color: 'from-purple-900/40 to-purple-950/40',
     border: 'border-purple-700/30 hover:border-purple-500/50',
@@ -75,29 +65,12 @@ export default function BudgetSection() {
               <p className="text-xs uppercase tracking-[0.2em] text-amber-400 mb-1">Budget</p>
               <h3 className="text-2xl sm:text-3xl font-bold text-white mb-1">{item.title}</h3>
 
-              {/* Rating */}
-              <div className="flex items-center gap-1.5 mt-3">
-                <div className="flex items-center gap-0.5">
-                  {[1, 2, 3, 4, 5].map((s) => (
-                    <Star
-                      key={s}
-                      className={`h-3.5 w-3.5 ${
-                        s <= Math.round(item.rating)
-                          ? 'fill-amber-400 text-amber-400'
-                          : 'text-zinc-600'
-                      }`}
-                    />
-                  ))}
-                </div>
-                <span className="text-xs text-zinc-400">{item.rating}</span>
-              </div>
-
               {/* Description */}
               <p className="text-sm text-zinc-300 mt-3">{item.desc}</p>
 
               {/* Ideas count */}
               <div className="mt-4 inline-block text-xs font-semibold uppercase tracking-wide text-amber-300 bg-amber-900/30 border border-amber-700/30 px-3 py-1.5 rounded-full">
-                {item.ideas}
+                Budget guide
               </div>
 
               {/* CTA */}

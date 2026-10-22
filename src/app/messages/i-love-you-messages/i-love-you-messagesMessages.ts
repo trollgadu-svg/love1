@@ -50,7 +50,7 @@ export const i_love_you_messages = [
   "My heart chose you, and it still chooses you every single day.",
   "I love you today, tomorrow, and every day that follows. ❤️",
   "I fall in love with you a little more every single day. ❤️",
-  "You have a way of making my heart feel completely at peace.",
+
   "No matter where life takes us, my heart will always choose you.",
   "You make love feel effortless, comforting, and real.",
   "Every time I see you, I'm reminded why I fell in love with you.",

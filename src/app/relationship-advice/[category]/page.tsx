@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -14,10 +15,8 @@ import {
   Sidebar,
   FAQAccordion,
   SearchBar,
-  CategoryFilterBar,
   FilterableGuides,
 } from "@/modules/relationship/components";
-import { useCategoryFilter, filterBySearch, sortArticles } from "@/modules/relationship/hooks/useCategoryFilter";
 import {
   loadCategoryContext,
   loadRelatedCategories,
@@ -113,7 +112,21 @@ export default async function CategoryPage({ params }: Props) {
       <KeyConcepts categorySlug={slug} />
 
       {/* SECTION 6 — Filterable Guides (client component) */}
-      <FilterableGuides articles={articles} categorySlug={category.slug} />
+      <Suspense fallback={
+        <section aria-label="Guides" className="mb-16 text-white">
+          <h2 className="text-2xl font-bold mb-4">Guides</h2>
+          <ul className="space-y-3">
+            {articles.map((article) => (
+              <li key={article.id}>
+                <Link className="underline" href={`/relationship-advice/${category.slug}/${article.slug}`}>{article.title}</Link>
+                <p className="text-white/60">{article.excerpt}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      }>
+        <FilterableGuides articles={articles} categorySlug={category.slug} />
+      </Suspense>
 
       {/* SECTION 7 — Checklist */}
       <CategoryChecklist categorySlug={slug} />
@@ -267,15 +280,12 @@ export default async function CategoryPage({ params }: Props) {
       </section>
 
       {/* SECTION 15 — Newsletter */}
-      <section aria-label="Newsletter" className="mb-16 sm:mb-20">
+      <section aria-label="Contact the editorial team" className="mb-16 sm:mb-20">
         <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] p-8 sm:p-10 text-center overflow-hidden backdrop-blur-sm">
           <div className="relative z-10 max-w-lg mx-auto">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Get Weekly {category.name} Insights</h2>
-            <p className="text-white/50 mb-6">Practical advice delivered to your inbox. Free, no spam, unsubscribe anytime.</p>
-            <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" action="#">
-              <input type="email" placeholder="Enter your email" className="flex-1 px-4 py-3 rounded-xl border border-white/10 bg-white/[0.03] text-white placeholder-white/30 focus:outline-none focus:border-rose-500/50 focus:ring-2 focus:ring-rose-500/10 transition-all backdrop-blur-sm" />
-              <button type="submit" className="px-6 py-3 rounded-xl bg-gradient-to-r from-rose-500 to-pink-500 text-white font-semibold hover:from-rose-400 hover:to-pink-400 transition-all duration-300">Subscribe</button>
-            </form>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Have a Question About This Guide?</h2>
+            <p className="text-white/50 mb-6">Send feedback or suggest a correction to the LoveVerse Editorial Team. Please avoid sharing private or identifying details.</p>
+<Link href="/contact" className="inline-flex min-h-11 items-center justify-center px-6 py-3 rounded-xl bg-rose-600 text-white font-semibold hover:bg-rose-500">Contact the Editorial Team</Link>
           </div>
         </div>
       </section>

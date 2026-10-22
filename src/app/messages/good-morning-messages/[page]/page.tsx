@@ -7,7 +7,7 @@ import { good_morning_messages } from "../good-morning-messagesMessages";
 
 const PAGE_SIZE = 50;
 const pageTitles: Record<number, string> = {"1":"Good Morning Messages | LoveVerse"};
-const pageDescriptions: Record<number, string> = {"1":"Discover 500+ good morning messages, romantic morning texts and sweet wishes to brighten your partner's day."};
+const pageDescriptions: Record<number, string> = {"1":"Discover 150 good morning messages, romantic morning texts and sweet wishes to brighten your partner's day."};
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(good_morning_messages.length / PAGE_SIZE);
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function MessagesCategoryPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
   const start = (currentPage - 1) * PAGE_SIZE;
   const end = start + PAGE_SIZE;
   const messages = good_morning_messages.slice(start, end);
@@ -61,13 +61,13 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   return (
     <>
       {/* WebPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Good Morning Messages", description: "Discover 500+ good morning messages, romantic morning texts and sweet wishes to brighten your partner's day.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Good Morning Messages", description: "Discover 150 good morning messages, romantic morning texts and sweet wishes to brighten your partner's day.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
       {/* Organization Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png", description: "Premium relationship messages, love quotes and romantic content for couples.", sameAs: [] }) }} />
       {/* Speakable Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Good Morning Messages", speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", ".speakable"] }, url: pageUrl }) }} />
       {/* CollectionPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Good Morning Messages", description: "Discover 500+ good morning messages, romantic morning texts and sweet wishes to brighten your partner's day.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Good Morning Messages", description: "Discover 500+ good morning messages, romantic morning texts and sweet wishes to brighten your partner's day." } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Good Morning Messages", description: "Discover 150 good morning messages, romantic morning texts and sweet wishes to brighten your partner's day.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Good Morning Messages", description: "Discover 150 good morning messages, romantic morning texts and sweet wishes to brighten your partner's day." } }) }} />
       {/* Breadcrumb Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://www.myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "Good Morning Messages", item: pageUrl } ] }) }} />
       {/* FAQ Schema */}
@@ -77,11 +77,10 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
       {/* DefinedTermSet Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "DefinedTermSet", name: "Good Morning Keywords", description: "Semantic keyword cluster for good morning messages", hasDefinedTerm: ["good morning messages","morning texts","romantic good morning wishes","sweet morning messages","good morning love","morning SMS","wake up messages","good morning quotes","morning love notes","good morning texts for him","good morning texts for her","good morning messages for boyfriend","good morning messages for girlfriend","good morning wishes for husband","good morning wishes for wife","cute good morning texts","romantic morning greetings","morning wishes for lover","good morning love messages","sunrise messages","beautiful morning texts","sweet wake up texts","good morning paragraphs","morning love quotes","good morning captions","morning Instagram captions","morning WhatsApp status","good morning SMS for partner","morning romance texts","LoveVerse good morning messages","wake up love notes","flirty good morning texts","sweet good morning wishes"].map((kw) => ({ "@type": "DefinedTerm", name: kw, inDefinedTermSet: "Good Morning Keywords" })) }) }} />
       {/* ImageObject Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/good-morning-messages-og.jpg", width: 1200, height: 630, caption: "Good Morning Messages - LoveVerse", description: "Discover 500+ good morning messages, romantic morning texts and sweet wishes to brighten your partner's day." }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/good-morning-messages-og.jpg", width: 1200, height: 630, caption: "Good Morning Messages - LoveVerse", description: "Discover 150 good morning messages, romantic morning texts and sweet wishes to brighten your partner's day." }) }} />
       {/* SearchAction Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", url: "https://www.myloveverse.com", potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" }, "query-input": "required name=search_term_string" } }) }} />
       <div className="relative overflow-hidden bg-[#FAF8F5]">
-        <MessageCollectionPage title="Good Morning Messages" description="Discover 500+ good morning messages, romantic morning texts and sweet wishes to brighten your partner's day." tag="Morning Collection" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/good-morning-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Good Morning" />
+        <MessageCollectionPage title="Good Morning Messages" description="Discover 150 good morning messages, romantic morning texts and sweet wishes to brighten your partner's day." tag="Morning Collection" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/good-morning-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Good Morning" />
       </div>
     </>
   );

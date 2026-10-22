@@ -1,0 +1,16 @@
+{
+  "historical_url_rows": 486,
+  "unique_local_requests": 429,
+  "resources": {
+    "html": 459,
+    "social image endpoint": 20,
+    "font asset": 6,
+    "web manifest": 1
+  },
+  "local_statuses_across_historical_rows": {
+    "200": 314,
+    "308": 47,
+    "301": 75,
+    "404": 50
+  }
+}

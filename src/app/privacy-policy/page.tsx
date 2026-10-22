@@ -4,7 +4,7 @@ import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
 export const metadata: Metadata = {
-  title:"Privacy Policy | LoveVerse – Your Privacy Matters | LoveVerse",
+  title: "Privacy Policy | LoveVerse",
   description:
     "Learn how LoveVerse collects, uses, and protects your information while providing premium romantic experiences, proposal ideas, quotes, and love stories.",
   alternates: {
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
 
     openGraph: {
-      title: "Information We Collect",
+      title: "Privacy Policy | LoveVerse",
       description: "Learn how LoveVerse collects, uses, and protects your information while providing premium romantic experiences, proposal ideas, quotes, and love stories.",
       url: "https://www.myloveverse.com/privacy-policy",
       type: "website",
@@ -22,13 +22,13 @@ export const metadata: Metadata = {
           url: "/og/privacy-policy.jpg",
           width: 1200,
           height: 630,
-          alt: "Information We Collect",
+          alt: "LoveVerse Privacy Policy",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Privacy Policy | LoveVerse – Your Privacy Matters | LoveVerse",
+      title: "Privacy Policy | LoveVerse",
       description: "Learn how LoveVerse collects, uses, and protects your information while providing premium romantic experiences, proposal ideas, quotes, and love stories.",
       images: ["/og/privacy-policy.jpg"],
     },
@@ -52,16 +52,16 @@ const sections = [
   {
     number: "03",
     icon: Cookie,
-    title: "Cookies",
+    title: "Cookies and Analytics Preferences",
     content:
-      "LoveVerse does not use advertising networks, ad partners, or third-party tracking cookies. We set only small functional cookies that are needed to remember your preferences or tool settings \u2014 for example, values you enter into a calculator or quiz on this site. Because no optional or tracking cookies are used, there is no cookie consent prompt on the site.",
+      "LoveVerse uses browser storage for functional preferences. Google Analytics is optional: its script loads only after you choose Allow analytics. It can use cookies such as _ga to measure visits, page views, device information, and interactions. Declining analytics keeps the Google Analytics script off. Your choice is stored in this browser; use the analytics control below the footer to change it. Turning analytics off clears accessible Google Analytics cookies and reloads the page. Browser settings can also remove cookies and stored preferences.",
   },
   {
     number: "04",
     icon: Server,
     title: "Third-Party Services",
     content:
-      "We may use trusted third-party providers for hosting, communication services, email delivery, and other operational functions. These providers may process information according to their own privacy policies and security standards.",
+      <>We use third-party services for hosting and image delivery, and Google Analytics when you allow it. These services may process technical information under their own policies. See <a className="underline" href="https://policies.google.com/privacy">Google&apos;s Privacy Policy</a> and <a className="underline" href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>. AdSense advertising is not currently served by this frontend. Before enabling ads, we will update these disclosures to describe advertising partners, cookies, and choices, and configure the applicable advertising consent controls.</>,
   },
   {
     number: "05",
@@ -89,14 +89,14 @@ const sections = [
     icon: Globe,
     title: "International Users",
     content:
-      "Visitors may access LoveVerse from different countries around the world. Information may be processed and stored in jurisdictions with different privacy regulations. By using our services, you consent to such processing.",
+      "Visitors may access LoveVerse from different countries around the world. Information may be processed and stored in jurisdictions with different privacy regulations. Optional analytics remains subject to the preference you select; visiting the site does not enable it.",
   },
   {
     number: "09",
     icon: RefreshCw,
     title: "Changes To This Policy",
     content:
-      "We may update this Privacy Policy periodically to reflect changes in legal requirements, technologies, or business operations. Updated versions will be posted on this page with the effective date. Continued use constitutes acceptance of changes.",
+      "We may update this Privacy Policy periodically to reflect changes in legal requirements, technologies, or business operations. Updated versions will be posted on this page with the effective date. Where a change requires a new choice, we will request it before enabling the relevant optional processing.",
   },
   {
     number: "10",
@@ -141,6 +141,7 @@ export default function PrivacyPolicyPage() {
 
       <SectionDivider/>
 
+      <p className="px-5 pb-8 text-center text-sm text-gray-600">Last updated: October 22, 2026</p>
       {/* ===== SECTIONS ===== */}
       <section className="pb-24">
         <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

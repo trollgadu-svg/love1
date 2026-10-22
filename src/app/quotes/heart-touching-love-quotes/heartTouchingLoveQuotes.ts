@@ -193,7 +193,7 @@ export const heartTouchingLoveQuotes = [
   "Every part of my soul recognizes your love.",
   "You made ordinary days feel extraordinary.",
   "Some hearts are connected beyond explanation.",
-  "Your love became my favorite certainty.",
+
   "You brought meaning to my quietest moments.",
   "My heart still remembers your kindness.",
   "You became the warmth inside my coldest days.",
@@ -256,7 +256,7 @@ export const heartTouchingLoveQuotes = [
 
   "You filled my life with beautiful emotions.",
   "Your love became my daily inspiration.",
-  "Every day with you felt like a gift.",
+
   "You became the comfort hidden inside my heart.",
   "Some hearts recognize each other instantly.",
   "Your love brought balance to my life.",
@@ -272,8 +272,8 @@ export const heartTouchingLoveQuotes = [
   "Some emotions are too deep for words.",
   "Your love made me a better person.",
   "You taught my heart how to trust completely.",
-  "My soul still feels connected to yours.",
-  "You became the most beautiful surprise of my life.",
+
+
   "Some people leave love wherever they go.",
 
   "You filled my heart with unforgettable moments.",
@@ -366,7 +366,7 @@ export const heartTouchingLoveQuotes = [
 
   "You brought light into places that felt dark.",
   "Your love became the melody behind my happiness.",
-  "Every memory of you feels beautifully alive.",
+
   "You became my favorite chapter to revisit.",
   "Some people leave a mark that lasts forever.",
   "Your love taught me the beauty of trust.",
@@ -448,7 +448,7 @@ export const heartTouchingLoveQuotes = [
   "You became the reason I believed in meaningful connections.",
   "Some hearts hold onto love forever.",
   "Your love made life feel richer and deeper.",
-  "My soul still smiles when it remembers you.",
+
   "You became the sunshine behind many happy days.",
   "Some bonds remain precious no matter where life leads.",
 
@@ -463,7 +463,7 @@ export const heartTouchingLoveQuotes = [
   "Some feelings remain timeless and true.",
   "Your love became part of my heart's foundation.",
 
-  "You taught me that real love feels peaceful.",
+
   "Some connections become unforgettable gifts.",
   "Your love brought comfort to my deepest fears.",
   "Every heartbeat carries a reason to appreciate you.",
@@ -490,7 +490,7 @@ export const heartTouchingLoveQuotes = [
   "Every day with you felt like a blessing worth keeping.",
   "You became the reason many memories still shine.",
   "Some emotions stay close to the soul forever.",
-  "Your love gave me strength when I needed it most.",
+
   "My soul still remembers the peace you brought.",
   "You became the happiness hidden in ordinary days.",
   "Some people leave a mark that feels like love itself.",

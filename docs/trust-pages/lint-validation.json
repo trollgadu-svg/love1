@@ -1,0 +1,44 @@
+[
+  {
+    "file": "src\\app\\about\\page.tsx",
+    "beforeErrors": 2,
+    "afterErrors": 0,
+    "warnings": 0,
+    "newDiagnostics": []
+  },
+  {
+    "file": "src\\app\\contact\\page.tsx",
+    "beforeErrors": 0,
+    "afterErrors": 0,
+    "warnings": 0,
+    "newDiagnostics": []
+  },
+  {
+    "file": "src\\app\\disclaimer\\page.tsx",
+    "beforeErrors": 0,
+    "afterErrors": 0,
+    "warnings": 0,
+    "newDiagnostics": []
+  },
+  {
+    "file": "src\\app\\editorial-policy\\page.tsx",
+    "beforeErrors": 0,
+    "afterErrors": 0,
+    "warnings": 0,
+    "newDiagnostics": []
+  },
+  {
+    "file": "src\\app\\faq\\page.tsx",
+    "beforeErrors": 5,
+    "afterErrors": 0,
+    "warnings": 0,
+    "newDiagnostics": []
+  },
+  {
+    "file": "src\\app\\terms-and-conditions\\page.tsx",
+    "beforeErrors": 2,
+    "afterErrors": 0,
+    "warnings": 0,
+    "newDiagnostics": []
+  }
+]

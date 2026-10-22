@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
 
     openGraph: {
-      title: "General Information",
+      title: "Disclaimer | LoveVerse",
       description: "Read the LoveVerse disclaimer regarding proposal ideas, quotes, stories, romantic experiences, and website content.",
       url: "https://www.myloveverse.com/disclaimer",
       type: "website",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
           url: "/og/disclaimer.jpg",
           width: 1200,
           height: 630,
-          alt: "General Information",
+          alt: "LoveVerse Disclaimer",
         },
       ],
     },
@@ -39,68 +39,80 @@ const sections = [
   {
     number: "01",
     icon: Info,
+    title: "Interactive Tools & Scores",
+    content: "Quizzes, compatibility scores, name calculators, attachment questionnaires, and generated messages are for entertainment, inspiration, or self-reflection. They do not diagnose conditions, measure a partner's feelings, or predict relationship outcomes. Use qualified professional support for personal or clinical concerns.",
+  },
+  {
+    number: "02",
+    icon: BookOpen,
+    title: "Travel, Gifts & Custom Surprises",
+    content: "Travel budgets and product prices are estimates, and availability, venue permissions, and booking rules can change. Check them directly with the provider before paying. A listing does not imply a personal visit or product test unless stated. Custom surprise pages cannot guarantee a recipient's reaction or proposal acceptance; confirm the service scope and terms before ordering.",
+  },
+  {
+    number: "03",
+    icon: Info,
     title: "General Information",
     content:
       "The information provided on LoveVerse is for general informational and inspirational purposes only. While we strive to keep content accurate and up to date, we make no guarantees regarding completeness, reliability, or accuracy of any information published on this platform.",
   },
   {
-    number: "02",
+    number: "04",
     icon: BookOpen,
     title: "Proposal Ideas & Romantic Advice",
     content:
       "Proposal ideas, romantic experiences, relationship tips and suggestions published on LoveVerse are intended solely as inspiration. Results may vary depending on individual circumstances, preferences, and personal situations. We encourage users to adapt ideas to their unique relationships.",
   },
   {
-    number: "03",
+    number: "05",
     icon: FileText,
     title: "Quotes & Stories",
     content:
       "Love quotes, messages, stories and romantic content are provided for entertainment and inspirational purposes. Users should exercise their own judgment before applying ideas in real-life situations. Some stories may be edited for clarity and readability.",
   },
   {
-    number: "04",
+    number: "06",
     icon: AlertTriangle,
     title: "Relationship Content Disclaimer",
     content:
       "LoveVerse does not provide professional relationship, psychological, financial or legal advice. All content should be considered informational only and not a substitute for professional guidance from qualified experts or counselors.",
   },
   {
-    number: "05",
+    number: "07",
     icon: ExternalLink,
     title: "External Links",
     content:
       "LoveVerse may contain links to third-party websites and resources for your convenience. We do not control, endorse, or guarantee the accuracy, availability, security, or content of any external websites or services linked from our platform.",
   },
   {
-    number: "06",
+    number: "08",
     icon: Scale,
     title: "Limitation of Liability",
     content:
       "LoveVerse and its operators shall not be held responsible for any losses, damages, disappointments, or consequences arising directly or indirectly from reliance upon information, ideas, or suggestions available on this website.",
   },
   {
-    number: "07",
+    number: "09",
     icon: Shield,
     title: "Content Availability",
     content:
-      "We reserve the right to modify, remove, update, or discontinue any content, feature, or service on LoveVerse without prior notice. We make no commitment to update any content on an ongoing basis.",
+      "Content and features may be updated or removed. Our Editorial Policy explains how we handle updates and reported errors. Details are not monitored continuously; check time-sensitive information directly before relying on it.",
   },
   {
-    number: "08",
+    number: "10",
     icon: AlertTriangle,
     title: "User Responsibility",
     content:
       "Users are responsible for evaluating the suitability of all information and ideas presented on LoveVerse before applying them in their personal lives. Use your best judgment and consider your unique circumstances.",
   },
   {
-    number: "09",
+    number: "11",
     icon: FileText,
     title: "Changes To This Disclaimer",
     content:
       "This Disclaimer may be updated periodically to reflect changes in our practices, legal requirements, or operational needs. Continued use of LoveVerse after updates have been published constitutes acceptance of the revised Disclaimer.",
   },
   {
-    number: "10",
+    number: "12",
     icon: Heart,
     title: "Contact Us",
     content:
@@ -110,7 +122,7 @@ const sections = [
 
 export default function DisclaimerPage() {
   return (
-    <main className="min-h-screen bg-[#FAF8F7]">
+    <div className="min-h-screen bg-[#FAF8F7]">
 
       {/* ===== HERO ===== */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F7] via-white to-[#FAF8F7] py-16 sm:py-24 lg:py-32">
@@ -134,7 +146,7 @@ export default function DisclaimerPage() {
 
             <p className="mt-6 mx-auto text-[15px] sm:text-lg lg:text-xl leading-relaxed text-[#5F6675] text-center">
               Please read this disclaimer carefully before using LoveVerse. 
-              Last updated: January 1, 2026
+              Last updated: October 23, 2026
             </p>
           </div>
         </div>
@@ -213,6 +225,6 @@ export default function DisclaimerPage() {
         </div>
       </section>
 
-    </main>
+    </div>
   );
 }

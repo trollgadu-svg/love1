@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import type { Metadata } from 'next';
 import { getSEOTitle } from '@/lib/seo-utils';
 import { HeroSection } from '@/components/gifts/gifts-for-wife/HeroSection';
@@ -41,5 +43,5 @@ function StructuredData() {
 }
 
 export default function GiftsForWifePage() {
-  return <main className="min-h-screen bg-white text-[#292321]"><StructuredData /><HeroSection /><QuickGiftFinder /><GiftPicksSection /><GiftTypesSection /><OccasionsSection /><BudgetSection /><HasEverythingSection /><HowToChooseSection /><MistakesSection /><FAQSection /><RelatedGuides /></main>;
+  return <main className="min-h-screen bg-white text-[#292321]"><StructuredData /><HeroSection /><QuickGiftFinder /><GiftPicksSection /><GiftTypesSection /><OccasionsSection /><BudgetSection /><HasEverythingSection /><HowToChooseSection /><MistakesSection /><FAQSection /><RelatedGuides /><GiftDecisionNotes category="gifts-for-wife" /></main>;
 }

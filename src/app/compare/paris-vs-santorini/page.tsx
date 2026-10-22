@@ -1,20 +1,18 @@
 import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
 const pageUrl = "https://www.myloveverse.com/compare/paris-vs-santorini";
 
 import {
-  Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
+  Heart, Sparkles, Gift, Plane, Ship, PartyPopper,
   Gem, ArrowRight, Mountain, Building2, Sailboat,
-  BookOpen, MapPin, Compass, Sun, Camera, Globe, Users, Clock,
+  BookOpen, Globe, Users, Clock,
   CheckCircle, Star, Award, TrendingUp
 } from "lucide-react";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+  title: "Paris vs Santorini: Honeymoon Planning Comparison | LoveVerse",
   description: "Detailed Paris vs Santorini comparison for honeymoon 2026 — compare cost, romance, weather, luxury hotels, food scene, and choose the perfect romantic escape for your love story.",
   keywords: [
     "Paris vs Santorini",
@@ -42,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
-    description: "Compare Paris and Santorini for your dream honeymoon — expert analysis on cost, romance, weather, hotels and food.",
+    title: "Paris vs Santorini | LoveVerse",
+    description: "Compare Paris and Santorini for your dream honeymoon — practical comparison on cost, romance, weather, hotels and food.",
     images: ["https://www.myloveverse.com/images/paris-vs-santorini-compare.jpg"],
   },
   robots: { index: true, follow: true },
@@ -65,7 +63,7 @@ const faqEntries = [
   },
   {
     question: "Can we visit both Paris and Santorini in one honeymoon?",
-    answer: "Yes, combining Paris with Santorini creates a perfect honeymoon that blends world-class city culture with breathtaking Greek island romance. A 10-14 day itinerary allows 4-5 days in each destination with a short flight between them."
+    answer: "Yes, combining Paris with Santorini creates a perfect honeymoon that blends world-class city culture with breathtaking Greek island romance. A 10-14 day itinerary allows 4-5 days in each destination after accounting for the available flights and transfers on your dates."
   },
   {
     question: "Which is more expensive — Paris or Santorini honeymoon?",
@@ -74,40 +72,66 @@ const faqEntries = [
 ];
 
 const scoreRows = [
-  { feature: "Romance", paris: "9/10", santorini: "10/10" },
-  { feature: "Food", paris: "10/10", santorini: "8/10" },
-  { feature: "Scenery", paris: "8/10", santorini: "10/10" },
-  { feature: "Luxury", paris: "8/10", santorini: "9/10" },
-  { feature: "Travel", paris: "9/10", santorini: "7/10" },
-  { feature: "Value", paris: "8/10", santorini: "6/10" },
+  {
+    "feature": "Days out",
+    "paris": "Group attractions by neighbourhood",
+    "santorini": "Group outings around your island base"
+  },
+  {
+    "feature": "Room choice",
+    "paris": "Check room size and exact view category",
+    "santorini": "Check terrace privacy and caldera view"
+  },
+  {
+    "feature": "Access",
+    "paris": "Check station-to-hotel luggage route",
+    "santorini": "Ask about steps and drop-off distance"
+  },
+  {
+    "feature": "Backup plan",
+    "paris": "Reserve an indoor attraction or meal",
+    "santorini": "Keep a land option for a cancelled boat trip"
+  }
 ];
 
 const bestForCards = [
   { label: "Best Luxury", value: "Santorini", emoji: "👑" },
   { label: "Best Culture", value: "Paris", emoji: "🎨" },
-  { label: "Best Food", value: "Paris", emoji: "🍽️" },
+  { label: "Best Food", value: "Paris", emoji: "🍽" },
   { label: "Best Views", value: "Santorini", emoji: "🌅" },
   { label: "Best Romance", value: "Santorini", emoji: "💕" },
-  { label: "Best Shopping", value: "Paris", emoji: "🛍️" },
+  { label: "Best Shopping", value: "Paris", emoji: "🛍" },
   { label: "Best Photography", value: "Santorini", emoji: "📸" },
   { label: "Best Nightlife", value: "Paris", emoji: "🌃" },
 ];
 
 const budgetCards = [
-  { budget: "€3k / ₹2.5L", winner: "Paris", detail: "Budget-friendly stays and bistro dining" },
-  { budget: "€5k / ₹4.2L", winner: "Paris", detail: "Luxury hotels and fine dining experiences" },
-  { budget: "€8k+ / ₹6.6L+", winner: "Santorini", detail: "Cliffside villas and caldera views" },
+  {
+    "budget": "Compare the same trip",
+    "winner": "Dates and duration",
+    "detail": "Use the same number of nights, travellers and cancellation terms."
+  },
+  {
+    "budget": "Add the extras",
+    "winner": "Total payable",
+    "detail": "Compare the room category you will receive, not the best photograph on the listing. In Paris, price timed attractions and local transport; in Santorini, check luggage access, transfers, seasonal restaurant operation and private-boat exclusions."
+  },
+  {
+    "budget": "Protect your plans",
+    "winner": "Written terms",
+    "detail": "Confirm deposits, refunds and disruption arrangements before paying."
+  }
 ];
 
 const tableRows = [
   { feature: "Romantic Mood", destA: "Elegant city romance", destB: "Sunset island magic" },
-  { feature: "Budget (USD)", destA: "$3,000 - $5,000", destB: "$3,500 - $6,000" },
-  { feature: "Budget (INR)", destA: "₹2.5L - ₹4.2L", destB: "₹2.9L - ₹5L" },
+
+
   { feature: "Best Season", destA: "Apr-Jun, Sep-Oct", destB: "May-Jun, Sep" },
   { feature: "Top Highlights", destA: "Museums, cafes, river cruises", destB: "Cliffside sunsets, pools, sea views" },
   { feature: "Travel Pace", destA: "Elegant and cultural", destB: "Relaxed and scenic" },
-  { feature: "Food Scene", destA: "⭐⭐⭐⭐⭐ World-class cuisine", destB: "⭐⭐⭐⭐ Greek island dining" },
-  { feature: "Accommodation", destA: "⭐⭐⭐⭐⭐ Boutique luxury hotels", destB: "⭐⭐⭐⭐⭐ Cliffside villas" },
+  { feature: "Food Scene", destA: "World-class cuisine", destB: "Greek island dining" },
+  { feature: "Accommodation", destA: "Boutique luxury hotels", destB: "Cliffside villas" },
   { feature: "Activities", destA: "Museums, shopping, dining", destB: "Sunset sailing, beach clubs, wine tours" },
 ];
 
@@ -117,16 +141,6 @@ const prosConsData = {
   prosB: ["Dramatic caldera views and famous sunsets", "Beautiful cliffside villas with private pools", "Relaxed island pace perfect for romance", "Excellent wine tourism and local cuisine", "Stunning photo opportunities everywhere"],
   consB: ["Very expensive during peak season", "Limited activities beyond relaxation", "Can be crowded in Oia during sunset", "Fewer cultural attractions than Paris"],
 };
-
-const masterclassTopics = [
-  { icon: Compass, title: "How To Choose Between Paris And Santorini", desc: "A step-by-step guide to match your honeymoon style with the perfect destination." },
-  { icon: MapPin, title: "Best Times To Visit Paris vs Santorini", desc: "Seasonal guide for peak romance, avoiding crowds and enjoying perfect weather." },
-  { icon: Sun, title: "How To Plan A Paris-Santorini Combined Honeymoon", desc: "The ultimate itinerary that blends city culture with island romance." },
-  { icon: Camera, title: "Most Romantic Activities In Paris vs Santorini", desc: "Curated experiences that bring couples closer in both destinations." },
-  { icon: Globe, title: "Budget Planning For Your Paris Or Santorini Honeymoon", desc: "Affordable tips and luxury splurges for every budget range." },
-  { icon: Wine, title: "Best Hotels For Romance In Paris And Santorini", desc: "Where to stay for the most romantic honeymoon experience." },
-  { icon: Heart, title: "How To Plan A Surprise Proposal In Paris Or Santorini", desc: "Step-by-step guide to planning an unforgettable proposal in either destination." },
-];
 
 const footerHubLinks = [
   { category: "Destinations", links: [
@@ -174,7 +188,7 @@ export default function Page() {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Compare", item: "https://www.myloveverse.com/compare" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
       { "@type": "ListItem", position: 3, name: "Paris vs Santorini", item: "https://www.myloveverse.com/compare/paris-vs-santorini" },
     ],
   };
@@ -183,7 +197,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Paris vs Santorini Honeymoon Comparison 2026",
-    description: "An expert comparison of Paris and Santorini honeymoon experiences for couples planning their dream romantic escape.",
+    description: "An editorial comparison of Paris and Santorini honeymoon experiences for couples planning their dream romantic escape.",
     author: { "@type": "Organization", name: "LoveVerse" },
     publisher: { "@type": "Organization", name: "LoveVerse" },
     datePublished: "2026-06-05",
@@ -252,7 +266,7 @@ export default function Page() {
             </h1>
 
             <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
-              Compare Paris and Santorini for your dream honeymoon — expert analysis on romance, cost, weather, luxury hotels, food scene, and the unforgettable moments each destination creates.
+              Compare Paris and Santorini for your dream honeymoon — practical comparison on romance, cost, weather, luxury hotels, food scene, and the unforgettable moments each destination creates.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 md:gap-5">
@@ -277,7 +291,7 @@ export default function Page() {
               {[
                 { value: "30+", label: "Factors Compared" },
                 { value: "2", label: "Destinations" },
-                { value: "Expert", label: "Analysis" },
+                { value: "Planning", label: "Analysis" },
                 { value: "2026", label: "Updated Guide" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
@@ -366,9 +380,9 @@ export default function Page() {
         {/* ─────── PREMIUM COMPARISON SCOREBOARD ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-14">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Scoreboard</p>
+            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Planning factors</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Premium Comparison Scoreboard</span>
+              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Practical Planning Comparison</span>
             </h2>
           </div>
           <div className="overflow-x-auto">
@@ -558,7 +572,7 @@ export default function Page() {
             </h2>
             <div className="text-xs md:text-base text-white/60 leading-relaxed space-y-4 md:space-y-5">
               <p>
-                Your honeymoon is the first chapter of your married life together, and choosing the right destination sets the tone for your journey as a couple. At LoveVerse, we believe that every couple deserves a honeymoon that reflects their unique love story — whether that means strolling hand in hand through the cobblestone streets of Paris or watching a fiery sunset from a cliffside villa in Santorini. Our expert comparison helps you understand the nuances of each destination, from budget and weather to romance and luxury.
+                Your honeymoon is the first chapter of your married life together, and choosing the right destination sets the tone for your journey as a couple. At LoveVerse, we believe that every couple deserves a honeymoon that reflects their unique love story — whether that means strolling hand in hand through the cobblestone streets of Paris or watching a fiery sunset from a cliffside villa in Santorini. Our planning comparison helps you understand the nuances of each destination, from budget and weather to romance and luxury.
               </p>
               <p>
                 The science of honeymoon planning shows that couples who align their destination choice with their shared values and travel style report higher satisfaction and stronger memories. Paris offers cultural depth, world-class cuisine, and iconic landmarks that create a sense of timeless elegance. Santorini offers dramatic natural beauty, intimate luxury, and a relaxed pace that allows couples to focus entirely on each other. Both are exceptional <Link href="/travel/romantic-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">romantic destinations</Link> that have inspired countless love stories.
@@ -592,38 +606,9 @@ export default function Page() {
         </section>
 
         {/* ─────── MASTERCLASS ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Masterclass</p>
-            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Honeymoon Planning Masterclass</span>
-            </h2>
-            <p className="mt-3 md:mt-4 max-w-6xl mx-auto text-xs md:text-base text-white/40">
-              Everything you need to know about planning the perfect honeymoon in Paris or Santorini.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 md:gap-4">
-            {masterclassTopics.map((topic) => {
-              const Icon = topic.icon;
-              return (
-                <div
-                  key={topic.title}
-                  className="group rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-4 md:p-6 transition-all duration-300 hover:border-amber-500/10 hover:bg-white/[0.04]"
-                >
-                  <div className="flex items-start gap-3 md:gap-4">
-                    <div className="flex h-9 w-9 md:h-12 md:w-12 shrink-0 items-center justify-center rounded-full bg-amber-500/10 text-amber-400">
-                      <Icon className="w-4 h-4 md:w-5 md:h-5" strokeWidth={1.5} />
-                    </div>
-                    <div>
-                      <h3 className="text-xs md:text-lg font-bold text-white/80 group-hover:text-white transition-colors">{topic.title}</h3>
-                      <p className="mt-1 text-[10px] md:text-sm text-white/40 leading-relaxed">{topic.desc}</p>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
+        <section className="max-w-6xl mx-auto px-5 py-10 md:py-16 border-t border-white/10">
+          <h2 className="text-2xl md:text-4xl font-bold mb-8">Make the decision with your actual itinerary</h2>
+          <div className="grid gap-6 md:grid-cols-3"><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">Which trip fits you?</h3><p className="text-sm leading-7 text-white/75">Choose Paris if museums, neighbourhood walks and varied dining are the trip itself. Choose Santorini if time at a scenic property and a slower island routine matter more. Decide together whether you want a busy itinerary or a stay centred on the view.</p></article><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">A realistic short stay</h3><p className="text-sm leading-7 text-white/75">For four nights, use one base and one main outing per day. A combined trip works only after checking the actual flight schedule and airport transfers; a connection day should not also carry your most important prepaid celebration.</p></article><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">What to request in a quote</h3><p className="text-sm leading-7 text-white/75">Compare the room category you will receive, not the best photograph on the listing. In Paris, price timed attractions and local transport; in Santorini, check luggage access, transfers, seasonal restaurant operation and private-boat exclusions.</p></article></div><p className="mt-6 text-sm leading-7 text-white/70">These are editorial planning suggestions, not a scored survey or a booking quote. Check official entry requirements and each provider&apos;s current terms for your dates.</p></section>
 
         {/* ─────── FAQ ─────── */}
         <section id="faq" className="max-w-6xl mx-auto px-5 py-8 md:py-20 border-t border-white/5">

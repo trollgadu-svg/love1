@@ -390,7 +390,7 @@ export default function LoveCalculatorPage() {
       "@context": "https://schema.org",
       "@graph": [
         { "@type": "Organization", "@id": `${baseUrl}/#organization`, name: "LoveVerse", url: baseUrl, logo: `${baseUrl}/logo.png`, sameAs: ["https://instagram.com/myloveverseofficial", "https://pinterest.com/myloveverseofficial", "https://facebook.com/myloveverse"] },
-        { "@type": "WebSite", "@id": `${baseUrl}/#website`, name: "LoveVerse", url: baseUrl, potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${baseUrl}/search?q={search_term_string}` }, "query-input": "required name=search_term_string" } },
+        { "@type": "WebSite", "@id": `${baseUrl}/#website`, name: "LoveVerse", url: baseUrl,  },
         { "@type": "WebPage", "@id": pageUrl, url: pageUrl, name: "Love Calculator by Name | Free Love Percentage Calculator | LoveVerse", isPartOf: { "@id": `${baseUrl}/#website` }, breadcrumb: { "@id": `${pageUrl}/#breadcrumb` } },
         { "@type": "BreadcrumbList", "@id": `${pageUrl}/#breadcrumb`, itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: baseUrl }, { "@type": "ListItem", position: 2, name: "Love Games", item: `${baseUrl}/love-games` }, { "@type": "ListItem", position: 3, name: "Love Calculator", item: pageUrl }] },
         { "@type": "WebApplication", name: "Love Calculator | Love Percentage & Compatibility Test", applicationCategory: "EntertainmentApplication", operatingSystem: "Web", url: pageUrl, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, author: { "@type": "Organization", name: "LoveVerse", url: baseUrl } },
@@ -453,12 +453,12 @@ export default function LoveCalculatorPage() {
                   <div>
                     <label htmlFor="yourName" className="block mb-1.5 sm:mb-2 text-[11px] sm:text-sm font-bold text-white/50 uppercase tracking-[0.1em]">Your Name <span className="text-fuchsia-400">*</span></label>
                     <input id="yourName" type="text" placeholder="Enter your name" value={yourName} onChange={(e) => setYourName(e.target.value)} onKeyDown={(e) => e.key === "Enter" && calculateLove()}
-                      className="w-full h-12 sm:h-[68px] rounded-xl bg-white/[0.04] border border-white/[0.08] px-4 sm:px-6 text-sm sm:text-lg text-white placeholder:text-white/25 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_20px_rgba(217,70,239,0.1)] transition-all duration-300 font-medium" autoComplete="off" aria-required="true" />
+                      className="w-full h-12 sm:h-[68px] rounded-xl bg-white/[0.04] border border-white/[0.08] px-4 sm:px-6 text-sm sm:text-lg text-white placeholder:text-white/80 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_20px_rgba(217,70,239,0.1)] transition-all duration-300 font-medium" autoComplete="off" aria-required="true" />
                   </div>
                   <div>
                     <label htmlFor="partnerName" className="block mb-1.5 sm:mb-2 text-[11px] sm:text-sm font-bold text-white/50 uppercase tracking-[0.1em]">Partner's Name <span className="text-fuchsia-400">*</span></label>
                     <input id="partnerName" type="text" placeholder="Enter partner's name" value={partnerName} onChange={(e) => setPartnerName(e.target.value)} onKeyDown={(e) => e.key === "Enter" && calculateLove()}
-                      className="w-full h-12 sm:h-[68px] rounded-2xl bg-white/[0.04] border border-white/[0.08] px-4 sm:px-6 text-sm sm:text-lg text-white placeholder:text-white/25 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_20px_rgba(217,70,239,0.1)] transition-all duration-300 font-medium" autoComplete="off" aria-required="true" />
+                      className="w-full h-12 sm:h-[68px] rounded-2xl bg-white/[0.04] border border-white/[0.08] px-4 sm:px-6 text-sm sm:text-lg text-white placeholder:text-white/80 outline-none focus:border-fuchsia-400/50 focus:shadow-[0_0_20px_rgba(217,70,239,0.1)] transition-all duration-300 font-medium" autoComplete="off" aria-required="true" />
                   </div>
                 </div>
                 <button onClick={calculateLove} disabled={!yourName.trim() || !partnerName.trim() || isCalculating}

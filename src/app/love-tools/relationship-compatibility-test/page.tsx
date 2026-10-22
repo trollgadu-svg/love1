@@ -745,7 +745,7 @@ export default function RelationshipCompatibilityTestPage() {
               priceCurrency: "USD",
             },
             featureList: [
-              "23 expert-crafted questions",
+              "23 reflection questions",
               "10 relationship dimensions",
               "Personalized compatibility score",
               "Detailed breakdown analysis",
@@ -1836,13 +1836,13 @@ export default function RelationshipCompatibilityTestPage() {
               <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-6 hover:border-amber-500/30 hover:bg-white/[0.05] transition-all duration-300">
                 <Eye className="w-10 h-10 text-blue-400 mb-3" aria-hidden="true" />
                 <h3 className="text-base font-black text-white mb-2">Editorial Review</h3>
-                <p className="text-white/60 text-sm leading-relaxed">Every insight is crafted by our relationship experts and reviewed for accuracy, quality, and meaningful impact.</p>
+                <p className="text-white/60 text-sm leading-relaxed">These prompts are created by the LoveVerse Editorial Team for reflection and conversation; they are not a professional assessment.</p>
               </div>
 
               <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-6 hover:border-emerald-500/30 hover:bg-white/[0.05] transition-all duration-300">
                 <BookOpen className="w-10 h-10 text-emerald-400 mb-3" aria-hidden="true" />
                 <h3 className="text-base font-black text-white mb-2">Research Inspired</h3>
-                <p className="text-white/60 text-sm leading-relaxed">Content informed by relationship psychology research, attachment theory, and clinical expertise.</p>
+                <p className="text-white/60 text-sm leading-relaxed">Explore communication, expectations, and everyday habits together. Scores do not measure clinical compatibility or predict relationship outcomes.</p>
               </div>
 
               <div className="rounded-2xl bg-white/[0.03] border border-white/[0.06] p-6 hover:border-fuchsia-500/30 hover:bg-white/[0.05] transition-all duration-300">

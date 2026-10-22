@@ -4,12 +4,12 @@ import { motion } from "framer-motion";
 import { Lock, Zap, Link, Smartphone, Sparkles, Globe } from "lucide-react";
 
 const TRUST_ITEMS = [
-  { icon: Lock, label: "SSL Secured", note: "Your proposal stays private between you and them." },
-  { icon: Zap, label: "Instant Delivery", note: "Build it now, share it the moment you choose." },
-  { icon: Link, label: "Private Link", note: "Nothing is public. Only you know the URL." },
+  { icon: Lock, label: "Check Access Settings", note: "Confirm which access controls are available for your page." },
+  { icon: Zap, label: "Agree Delivery", note: "Confirm the preview and delivery date before planning a reveal." },
+  { icon: Link, label: "Share With Care", note: "Anyone receiving an unprotected link may be able to open it." },
   { icon: Smartphone, label: "Mobile First", note: "Designed for the phone they'll open it on." },
   { icon: Sparkles, label: "Premium Design", note: "Designed — not templated — with editorial craft." },
-  { icon: Globe, label: "Global Hosting", note: "Works anywhere, on any device, in any time zone." },
+  { icon: Globe, label: "Confirm Hosting Terms", note: "Ask about hosting duration, renewals and removal options." },
 ];
 
 export default function Trust() {

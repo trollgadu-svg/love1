@@ -7,7 +7,7 @@ import { soulmate_messages } from "../soulmate-messagesMessages";
 
 const PAGE_SIZE = 50;
 const pageTitles: Record<number, string> = {"1":"Soulmate Messages | LoveVerse"};
-const pageDescriptions: Record<number, string> = {"1":"Discover 500+ soulmate messages, twin flame texts and eternal love notes for your one true love."};
+const pageDescriptions: Record<number, string> = {"1":"Discover 150 soulmate messages, twin flame texts and eternal love notes for your one true love."};
 
 export async function generateStaticParams() {
   const totalPages = Math.ceil(soulmate_messages.length / PAGE_SIZE);
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function MessagesCategoryPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
   const start = (currentPage - 1) * PAGE_SIZE;
   const end = start + PAGE_SIZE;
   const messages = soulmate_messages.slice(start, end);
@@ -61,13 +61,13 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   return (
     <>
       {/* WebPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Soulmate Messages", description: "Discover 500+ soulmate messages, twin flame texts and eternal love notes for your one true love.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Soulmate Messages", description: "Discover 150 soulmate messages, twin flame texts and eternal love notes for your one true love.", url: pageUrl, inLanguage: "en-US", isPartOf: { "@type": "WebSite", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
       {/* Organization Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com", logo: "https://www.myloveverse.com/logo.png", description: "Premium relationship messages, love quotes and romantic content for couples.", sameAs: [] }) }} />
       {/* Speakable Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Soulmate Messages", speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "h2", ".speakable"] }, url: pageUrl }) }} />
       {/* CollectionPage Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Soulmate Messages", description: "Discover 500+ soulmate messages, twin flame texts and eternal love notes for your one true love.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Soulmate Messages", description: "Discover 500+ soulmate messages, twin flame texts and eternal love notes for your one true love." } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "Soulmate Messages", description: "Discover 150 soulmate messages, twin flame texts and eternal love notes for your one true love.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" }, about: { "@type": "Thing", name: "Soulmate Messages", description: "Discover 150 soulmate messages, twin flame texts and eternal love notes for your one true love." } }) }} />
       {/* Breadcrumb Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Messages", item: "https://www.myloveverse.com/messages" }, { "@type": "ListItem", position: 3, name: "Soulmate Messages", item: pageUrl } ] }) }} />
       {/* FAQ Schema */}
@@ -77,11 +77,10 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
       {/* DefinedTermSet Schema */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "DefinedTermSet", name: "Soulmate Keywords", description: "Semantic keyword cluster for soulmate messages", hasDefinedTerm: ["soulmate messages","twin flame texts","soul connection messages","eternal love notes","soulmate quotes","twin flame messages","soulmate texts for him","soulmate texts for her","soul connection texts","kindred spirit messages","soulmate love letters","LoveVerse soulmate messages"].map((kw) => ({ "@type": "DefinedTerm", name: kw, inDefinedTermSet: "Soulmate Keywords" })) }) }} />
       {/* ImageObject Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/soulmate-messages-og.jpg", width: 1200, height: 630, caption: "Soulmate Messages - LoveVerse", description: "Discover 500+ soulmate messages, twin flame texts and eternal love notes for your one true love." }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "ImageObject", url: "https://www.myloveverse.com/og/soulmate-messages-og.jpg", width: 1200, height: 630, caption: "Soulmate Messages - LoveVerse", description: "Discover 150 soulmate messages, twin flame texts and eternal love notes for your one true love." }) }} />
       {/* SearchAction Schema */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", url: "https://www.myloveverse.com", potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" }, "query-input": "required name=search_term_string" } }) }} />
       <div className="relative overflow-hidden bg-[#FAF8F5]">
-        <MessageCollectionPage title="Soulmate Messages" description="Discover 500+ soulmate messages, twin flame texts and eternal love notes for your one true love." tag="Soulmates" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/soulmate-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Soulmate" />
+        <MessageCollectionPage title="Soulmate Messages" description="Discover 150 soulmate messages, twin flame texts and eternal love notes for your one true love." tag="Soulmates" messages={messages} currentPage={currentPage} totalPages={totalPages} routeBase="/messages/soulmate-messages" isFirstPage={currentPage === 1} seoSections={seoSections} faqItems={faqItems} internalLinks={internalLinks} peopleAlsoSearch={peopleAlsoSearch} aeoContent={aeoContent} geoEntities={geoEntities} keywordCluster={keywordCluster} categoryName="Soulmate" />
       </div>
     </>
   );

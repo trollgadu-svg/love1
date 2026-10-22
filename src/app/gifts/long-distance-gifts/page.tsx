@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 const pageUrl = "https://www.myloveverse.com/gifts/long-distance-gifts";
 const siteName = "LoveVerse";
 
@@ -785,6 +787,6 @@ export default function LongDistanceGiftsPage() {
       </section>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </main>
+    <GiftDecisionNotes category="long-distance-gifts" /></main>
   );
 }

@@ -127,7 +127,7 @@ export const flirty_text_messages = [
   "You're making it very difficult to keep my feelings a secret.",
   "I hope one day I won't have to imagine holding your hand.",
   "Every little thing about you keeps pulling me closer.",
-  "You make me believe the best connections happen naturally.",
+
   "The thought of seeing you again is enough to make my entire day better.",
   "You're my favorite reason to smile when nobody's watching.",
   "I never run out of reasons to admire you.",

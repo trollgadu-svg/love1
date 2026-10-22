@@ -1,3 +1,5 @@
+
+import TravelPlanningChooser from "@/components/travel/TravelPlanningChooser";
 const pageUrl = "https://www.myloveverse.com/travel";
 
 import { romanticDestinations } from "@/data/travel/romanticDestinations"
@@ -604,34 +606,35 @@ export default function TravelPage() {
           </h2>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs md:text-base border-collapse">
+              <caption className="pb-5 text-left text-sm leading-7 text-white/70">Indicative budget estimates with differing trip assumptions, not live quotes. Compare the same dates, nights, room category, meals, taxes and transfers before paying.</caption>
               <thead>
                 <tr className="border-b border-white/10">
                   <th className="py-3 md:py-4 pr-3 md:pr-6 font-bold text-white/80">Destination</th>
                   <th className="py-3 md:py-4 pr-3 md:pr-6 font-bold text-white/80">Best For</th>
                   <th className="py-3 md:py-4 pr-3 md:pr-6 font-bold text-white/80">Budget (USD)</th>
                   <th className="py-3 md:py-4 pr-3 md:pr-6 font-bold text-white/80">Budget (INR)</th>
-                  <th className="py-3 md:py-4 font-bold text-white/80">Rating</th>
+
                 </tr>
               </thead>
               <tbody className="text-white/60">
                 {[
-                  { dest: "Paris", best: "Proposal / Romance", budgetUSD: "$3,000 - $5,000", budgetINR: "₹2.5L - ₹4.2L", rating: "★★★★★" },
-                  { dest: "Santorini", best: "Honeymoon / Sunsets", budgetUSD: "$3,500 - $6,000", budgetINR: "₹2.9L - ₹5L", rating: "★★★★★" },
-                  { dest: "Maldives", best: "Luxury Honeymoon", budgetUSD: "$5,000 - $10,000", budgetINR: "₹4.2L - ₹8.3L", rating: "★★★★★" },
-                  { dest: "Bali", best: "Honeymoon / Spiritual", budgetUSD: "$1,500 - $3,000", budgetINR: "₹1.2L - ₹2.5L", rating: "★★★★★" },
-                  { dest: "Venice", best: "Proposal / Culture", budgetUSD: "$2,500 - $4,500", budgetINR: "₹2.1L - ₹3.7L", rating: "★★★★☆" },
-                  { dest: "Bora Bora", best: "Ultimate Luxury", budgetUSD: "$6,000 - $12,000", budgetINR: "₹5L - ₹10L", rating: "★★★★★" },
-                  { dest: "Goa", best: "Budget Romance", budgetUSD: "$500 - $1,500", budgetINR: "₹40K - ₹1.2L", rating: "★★★★☆" },
-                  { dest: "Switzerland", best: "Alpine Romance", budgetUSD: "$4,500 - $8,000", budgetINR: "₹3.7L - ₹6.6L", rating: "★★★★★" },
-                  { dest: "Tuscany", best: "Wine / Countryside", budgetUSD: "$3,000 - $5,500", budgetINR: "₹2.5L - ₹4.6L", rating: "★★★★★" },
-                  { dest: "Amalfi Coast", best: "Italian Romance", budgetUSD: "$3,000 - $5,000", budgetINR: "₹2.5L - ₹4.2L", rating: "★★★★★" },
+                  { dest: "Paris", best: "Proposal / Romance", budgetUSD: "$3,000 - $5,000", budgetINR: "₹2.5L - ₹4.2L" },
+                  { dest: "Santorini", best: "Honeymoon / Sunsets", budgetUSD: "$3,500 - $6,000", budgetINR: "₹2.9L - ₹5L" },
+                  { dest: "Maldives", best: "Luxury Honeymoon", budgetUSD: "$5,000 - $10,000", budgetINR: "₹4.2L - ₹8.3L" },
+                  { dest: "Bali", best: "Honeymoon / Spiritual", budgetUSD: "$1,500 - $3,000", budgetINR: "₹1.2L - ₹2.5L" },
+                  { dest: "Venice", best: "Proposal / Culture", budgetUSD: "$2,500 - $4,500", budgetINR: "₹2.1L - ₹3.7L" },
+                  { dest: "Bora Bora", best: "Ultimate Luxury", budgetUSD: "$6,000 - $12,000", budgetINR: "₹5L - ₹10L" },
+                  { dest: "Goa", best: "Budget Romance", budgetUSD: "$500 - $1,500", budgetINR: "₹40K - ₹1.2L" },
+                  { dest: "Switzerland", best: "Alpine Romance", budgetUSD: "$4,500 - $8,000", budgetINR: "₹3.7L - ₹6.6L" },
+                  { dest: "Tuscany", best: "Wine / Countryside", budgetUSD: "$3,000 - $5,500", budgetINR: "₹2.5L - ₹4.6L" },
+                  { dest: "Amalfi Coast", best: "Italian Romance", budgetUSD: "$3,000 - $5,000", budgetINR: "₹2.5L - ₹4.2L" },
                 ].map((row, i) => (
                   <tr key={row.dest} className={`border-b border-white/5 ${i % 2 === 0 ? 'bg-white/[0.01]' : ''}`}>
                     <td className="py-2 md:py-3 pr-3 md:pr-6 font-semibold text-white/80">{row.dest}</td>
                     <td className="py-2 md:py-3 pr-3 md:pr-6">{row.best}</td>
                     <td className="py-2 md:py-3 pr-3 md:pr-6 text-amber-400 whitespace-nowrap">{row.budgetUSD}</td>
                     <td className="py-2 md:py-3 pr-3 md:pr-6 text-amber-400 whitespace-nowrap">{row.budgetINR}</td>
-                    <td className="py-2 md:py-3 text-amber-400">{row.rating}</td>
+
                   </tr>
                 ))}
               </tbody>
@@ -1198,7 +1201,7 @@ export default function TravelPage() {
           </div>
         </section>
 
-      </main>
+      <TravelPlanningChooser intent="overview" /></main>
     </>
   );
 }

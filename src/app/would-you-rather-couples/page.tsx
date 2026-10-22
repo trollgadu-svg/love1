@@ -581,23 +581,21 @@ export default function WouldYouRatherPage() {
                 <h3 className="text-white font-bold text-sm uppercase tracking-wider mb-3">About LoveVerse</h3>
                 <p className="text-white/50 text-sm leading-relaxed">
                   LoveVerse is a relationship wellness platform dedicated to helping couples build stronger, healthier,
-                  and more fulfilling connections. Our team of relationship experts, psychologists, and content strategists
-                  creates research-backed tools, quizzes, and resources designed to support couples at every stage of their journey.
+                  and more fulfilling connections. Our editorial team
+                  creates conversation prompts, quizzes, and resources designed to support couples at every stage of their journey.
                 </p>
               </div>
               <div>
                 <h3 className="text-white font-bold text-sm uppercase tracking-wider mb-3">Editorial Standards</h3>
                 <p className="text-white/50 text-sm leading-relaxed">
-                  All content on LoveVerse is reviewed by relationship experts and fact-checked for accuracy. Our articles draw
-                  on peer-reviewed research from leading institutions including the Gottman Institute, Journal of Marriage and
-                  Family, and attachment theory literature. This page was last reviewed and updated on {lastUpdated}.
+                  These questions are conversation starters created for entertainment and reflection. They do not assess relationship health or replace counseling. For our approach to sourcing and corrections, read our editorial policy. This page was last updated on {lastUpdated}.
                 </p>
                 <div className="mt-4 flex flex-wrap gap-2 text-xs">
                   <span className="px-2 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
                     ✓ editorially reviewed
                   </span>
                   <span className="px-2 py-1 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20">
-                    ✓ Research-Backed
+                    Conversation prompts
                   </span>
                   <span className="px-2 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">
                     ✓ Educational

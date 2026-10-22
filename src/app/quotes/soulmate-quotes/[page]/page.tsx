@@ -9,7 +9,7 @@ import { soulmateQuotes } from "../soulmateQuotes";
 const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
-  1: "200+ Soulmate Quotes for True Love | LoveVerse",
+  1: "159 Soulmate Quotes for True Love | LoveVerse",
   2: "Beautiful Soulmate Quotes About Destiny | LoveVerse",
   3: "Deep Soul Connection Quotes for Twin Flames | LoveVerse",
 };
@@ -62,7 +62,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function SoulmateQuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;

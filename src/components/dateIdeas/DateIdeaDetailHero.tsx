@@ -36,13 +36,13 @@ export default function DateIdeaDetailHero({ idea }: Props) {
           {idea.title}
         </h1>
 
-        <p className="text-white/50 text-xs sm:text-base md:text-xl max-w-3xl leading-relaxed mb-6 md:mb-10">
+        <p className="text-white/80 text-xs sm:text-base md:text-xl max-w-3xl leading-relaxed mb-6 md:mb-10">
           {idea.excerpt}
         </p>
 
         <div className="flex flex-wrap gap-2 sm:gap-4">
           <span className="rounded-full border border-amber-500/10 bg-amber-500/5 px-3 py-1.5 md:px-4 md:py-2 text-white/80 text-[9px] sm:text-sm md:text-base font-semibold">
-            <span className="text-amber-400">❤️</span> {idea.romanceScore}/10
+            <span className="text-amber-400">❤️</span> Couples planning guide
           </span>
           <span className="rounded-full border border-white/5 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 text-white/60 text-[9px] sm:text-sm md:text-base font-semibold">
             {idea.budget}

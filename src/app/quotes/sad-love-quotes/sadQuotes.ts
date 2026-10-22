@@ -344,7 +344,7 @@ export const sadQuotes = [
   "Some heartbreaks are carried quietly for years.",
   "The hardest thing was losing what felt permanent.",
   "I miss who we were before everything changed.",
-  "Some wounds reopen with a single memory.",
+
   "You left, and everything became a little quieter.",
   "The sadness lives in old photographs.",
   "I still think about words I never got to say.",
@@ -365,8 +365,8 @@ export const sadQuotes = [
   "You became the reason some nights feel longer.",
   "Some heartbreaks teach lessons nobody wants to learn.",
   "The hardest thing was accepting that love wasn't enough.",
-  "I miss the comfort of your presence.",
-  "Some memories hurt because they were once happiness.",
+
+
   "You left before my heart was ready.",
   "The sadness hides in places we used to share.",
   "I still remember how everything felt easier with you.",
@@ -400,7 +400,7 @@ export const sadQuotes = [
   "The hardest thing was losing someone who was once my everything.",
   "I miss the days when your presence felt permanent.",
   "Some heartbreaks become part of your identity.",
-  "You left, but the emptiness stayed behind.",
+
   "The sadness hides in the places we once loved.",
   "I still remember how happy we used to be.",
   "Some goodbyes arrive long before people leave.",
@@ -420,9 +420,9 @@ export const sadQuotes = [
   "You became the reason certain places feel empty.",
   "Some heartbreaks stay hidden behind ordinary days.",
   "The hardest thing was watching us drift apart slowly.",
-  "I miss the comfort of your presence.",
+
   "Some memories arrive when I need them least.",
-  "You left before I learned how to let go.",
+
   "The sadness grows stronger in lonely moments.",
   "I still wonder what our future could have been.",
   "Some people leave permanent marks on the heart.",
@@ -479,7 +479,7 @@ export const sadQuotes = [
   "Some tears belong to dreams that never came true.",
   "You left behind a silence I still hear.",
   "The sadness hides behind everyday routines.",
-  "I still remember things I wish I could forget.",
+
   "Some heartbreaks arrive slowly and stay forever.",
   "The heart keeps searching for familiar comfort.",
 
@@ -496,11 +496,11 @@ export const sadQuotes = [
 
   "You became the story I never stopped carrying.",
   "Some heartbreaks change the way you love forever.",
-  "The hardest thing was letting go of hope.",
+
   "I miss the happiness hidden in old memories.",
   "Some tears are simply love with nowhere to go.",
   "You left behind a version of me I can never get back.",
-  "The sadness remains even after acceptance.",
+
   "I still think about the moments we lost.",
   "Some goodbyes last longer than forever.",
   "The heart heals slowly when it loved deeply."

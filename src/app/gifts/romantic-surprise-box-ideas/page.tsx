@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { Metadata } from 'next';
 import { getSEOTitle } from '@/lib/seo-utils';
 import { pageMeta } from '@/data/romantic-surprise-box-ideas/data';
@@ -197,6 +199,6 @@ export default function RomanticSurpriseBoxPage() {
     
       {/* ═══ GIFT FINDER ═══ */}
       <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect surprise box idea based on personality, budget, and occasion." />
-    </main>
+    <GiftDecisionNotes category="romantic-surprise-box-ideas" /></main>
   );
 }

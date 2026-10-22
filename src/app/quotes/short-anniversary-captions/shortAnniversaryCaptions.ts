@@ -111,7 +111,7 @@ export const shortAnniversaryCaptions = [
   "You are my forever and ever.",
   "With you, life is beautiful.",
   "My heart is full because of you.",
-  "You are my happily ever after.",
+
   "Every year with you is special.",
   "You and me, that's it.",
   "My love for you never fades.",
@@ -178,20 +178,20 @@ export const shortAnniversaryCaptions = [
   "My partner in everything forever.",
   "You are my sunshine every day.",
   "Celebrating us, today and always.",
-  "You make my world complete.",
+
   "My forever love is you.",
   "You are my best adventure.",
   "With you, life is magical.",
   "You are my heart's true desire.",
   "A love story written in the stars.",
-  "You are my everything forever.",
+
   "My soulmate, my love, my life.",
   "You are my greatest happiness.",
   "Celebrating another year of love.",
   "You make every season beautiful.",
   "My heart is yours forever.",
   "You are my home and my peace.",
-  "Together, we are unstoppable.",
+
   "You are my blessing every day.",
   "A love that never grows old.",
   "You are my favorite journey.",
@@ -204,7 +204,7 @@ export const shortAnniversaryCaptions = [
   "With you, everything is better.",
   "You are my greatest gift.",
   "A love that withstands all time.",
-  "You are my everything and always.",
+
   "My heart belongs to you always.",
   "You are my perfect match.",
   "Together, we make memories forever.",
@@ -214,17 +214,17 @@ export const shortAnniversaryCaptions = [
   "My forever person, always and always.",
   "You are my sunshine and my joy.",
   "With you, I am home.",
-  "You are my everything forever.",
+
   "A love like ours is timeless.",
   "You are my favorite forever memory.",
   "My heart is full of love for you.",
-  "You are my greatest adventure.",
-  "Celebrating another year of us.",
+
+
   "You make life beautiful always.",
   "My partner in love and life.",
   "You are my forever blessing.",
   "Together, we are meant to be.",
-  "You are my soulmate forever.",
+
   "A love that grows stronger daily.",
   "You are my happy place always.",
   "My love for you is eternal.",
@@ -233,8 +233,8 @@ export const shortAnniversaryCaptions = [
   "You make my world brighter always.",
   "My best decision was loving you.",
   "You are my forever dream.",
-  "With you, every day is special.",
-  "You are my everything and more.",
+
+
   "A love worth waiting for.",
   "You are my forever favorite hello.",
   "My heart sings for you.",
@@ -246,7 +246,7 @@ export const shortAnniversaryCaptions = [
   "Together, we are stronger forever.",
   "You are my blessing and my joy.",
   "A love that knows no bounds.",
-  "You are my forever and always.",
+
   "My soulmate, my lover, my friend.",
   "You are my favorite forever person.",
   "Celebrating love, life, and you.",
@@ -274,11 +274,11 @@ export const shortAnniversaryCaptions = [
   "My partner in crime and love.",
   "You are my greatest blessing always.",
   "With you, life is beautiful always.",
-  "You are my forever home.",
-  "A love like ours is forever.",
+
+
   "You are my favorite love story.",
   "My heart knows you're the one.",
-  "You are my everything forever.",
+
   "Celebrating us, forever and always.",
   "You make my world complete always.",
   "My forever favorite person is you.",
@@ -287,46 +287,46 @@ export const shortAnniversaryCaptions = [
   "You are my sunshine and joy.",
   "A love that grows with time.",
   "You are my forever dream come true.",
-  "My life is better with you.",
-  "You are my reason to smile.",
-  "Celebrating another year of love.",
+
+
+
   "You make every moment count.",
-  "My partner in everything forever.",
+
   "You are my forever favorite chapter.",
   "With you, forever is not enough.",
   "You are my everything, my all.",
   "A love story that never ends.",
-  "You are my greatest blessing always.",
-  "My heart belongs to you forever.",
+
+
   "You are my safe place always.",
   "Celebrating our love that lasts.",
   "You make life an adventure always.",
   "My forever and always is you.",
   "You are my sweetest dream always.",
   "Together, we make life beautiful.",
-  "You are my favorite forever memory.",
+
   "A love that stands the test of time.",
   "You are my soulmate forevermore.",
-  "My heart is full because of you.",
-  "You are my everything and more.",
-  "Celebrating us, today and always.",
+
+
+
   "You make every season special always.",
   "My best friend and my love forever.",
   "You are my greatest treasure always.",
   "With you, life is magical always.",
-  "You are my forever and ever.",
+
   "A love like ours is one in a million.",
   "You are my favorite part of life.",
   "My heart dances with joy for you.",
   "You are my everything always.",
   "Celebrating another chapter with you.",
-  "You make my world brighter always.",
+
   "My forever person is you.",
-  "You are my blessing every day.",
+
   "Together, we are meant to be always.",
   "You are my greatest joy forever.",
   "A love that only grows stronger.",
-  "You are my forever favorite hello.",
+
   "My love for you never ends.",
   "You are my peace and my joy.",
   "Celebrating forever with you always.",
@@ -334,166 +334,166 @@ export const shortAnniversaryCaptions = [
   "My partner in everything, always.",
   "You are my home and my heart.",
   "With you, every moment is precious.",
-  "You are my everything forever.",
+
   "A love worth celebrating every day.",
-  "You are my greatest love story.",
-  "My heart belongs to you always.",
+
+
   "You are my forever blessing always.",
   "Celebrating the journey of us.",
   "You make every day special always.",
-  "My forever favorite person is you.",
+
   "You are my soulmate and my love.",
   "Together, we are unstoppable forever.",
   "You are my sunshine and my peace.",
   "A love like ours is destined always.",
-  "You are my everything forevermore.",
+
   "My life is beautiful with you.",
-  "You are my reason to smile always.",
-  "Celebrating another year of forever.",
-  "You make my world complete always.",
+
+
+
   "My partner in love and life forever.",
-  "You are my greatest happiness always.",
+
   "With you, forever feels like home.",
   "You are my favorite love story always.",
   "A love that grows more beautiful daily.",
   "You are my forever and ever always.",
-  "My heart is full of love for you.",
+
   "You are my everything and more always.",
   "Celebrating the love of my life forever.",
   "You make every moment magical always.",
   "My best friend and my soulmate forever.",
-  "You are my blessing and my joy.",
+
   "Together, we create forever memories.",
-  "You are my greatest treasure always.",
+
   "A love that never fades away.",
-  "You are my forever favorite chapter.",
+
   "My love for you grows stronger daily.",
   "You are my safe place and my home.",
   "Celebrating us, today and forever.",
   "You make life beautiful every day.",
-  "My forever partner in everything.",
+
   "You are my heart's true desire always.",
   "With you, every day is a gift.",
   "You are my everything, my forever.",
-  "A love like ours is heaven sent.",
+
   "You are my greatest adventure always.",
   "My soulmate and my best friend forever.",
   "You are my peace and my passion.",
   "Celebrating another year of us always.",
   "You make my world brighter forever.",
-  "My heart belongs to you always.",
-  "You are my forever dream come true.",
-  "Together, we are stronger forever.",
+
+
+
   "You are my joy and my happiness.",
   "A love that lasts a lifetime always.",
-  "You are my favorite forever memory.",
+
   "My life is better because of you.",
   "You are my everything, always and forever.",
   "Celebrating the beautiful journey with you.",
   "You make every season beautiful always.",
-  "My forever and always is you.",
+
   "You are my greatest blessing forever.",
-  "With you, life is magical always.",
+
   "You are my soulmate, my everything.",
   "A love story that gets better with time.",
   "You are my forever favorite person.",
-  "My heart is full because of you.",
-  "You are my home and my peace.",
+
+
   "Celebrating forever with my love.",
   "You make life worth everything always.",
   "My partner in every adventure forever.",
-  "You are my greatest happiness always.",
-  "Together, we are unstoppable always.",
-  "You are my sunshine every day.",
+
+
+
   "A love like ours is one of a kind.",
-  "You are my everything forevermore.",
+
   "My best decision was loving you always.",
-  "You are my forever favorite dream.",
+
   "Celebrating another year of love always.",
   "You make my world complete forever.",
   "My heart knows it's you always.",
   "You are my greatest treasure forever.",
   "With you, forever is beautiful always.",
   "You are my soulmate and my world.",
-  "A love that grows stronger daily.",
+
   "You are my forever and always, my love.",
   "My life is complete with you.",
   "You are my reason to smile forever.",
   "Celebrating the journey of us always.",
   "You make every moment special forever.",
   "My best friend and my heart always.",
-  "You are my blessing every day.",
-  "Together, we make memories forever.",
-  "You are my greatest adventure always.",
-  "A love worth celebrating every day.",
+
+
+
+
   "You are my forever home always.",
   "My heart sings for you always.",
   "You are my everything and more forever.",
-  "Celebrating another chapter with you.",
-  "You make life beautiful always.",
-  "My forever favorite person is you.",
+
+
+
   "You are my peace and my joy forever.",
   "With you, every day is a blessing.",
   "You are my greatest love story always.",
-  "A love that stands the test of time.",
-  "You are my soulmate forevermore.",
-  "My heart belongs to you always.",
-  "You are my forever and ever always.",
-  "Celebrating the love of my life.",
-  "You make my world brighter always.",
-  "My partner in everything forever.",
-  "You are my sunshine after the rain.",
+
+
+
+
+
+
+
+
   "Together, we are stronger always.",
   "You are my greatest happiness forever.",
   "A love like ours is meant to be.",
   "You are my everything, my love.",
   "My life changed when I met you.",
   "You are my forever favorite memory.",
-  "Celebrating forever with my best friend.",
+
   "You make every day magical always.",
   "My heart is full of you forever.",
   "You are my home and my heart always.",
   "With you, forever is just beginning.",
   "You are my soulmate, my best friend.",
-  "A love that never grows old.",
-  "You are my greatest blessing forever.",
+
+
   "My love for you is endless always.",
-  "You are my everything forevermore.",
+
   "Celebrating another beautiful year with you.",
-  "You make life worth everything always.",
+
   "My forever person is you always.",
-  "You are my peace and my joy.",
+
   "Together, we create beautiful forever memories.",
-  "You are my favorite love story always.",
-  "A love like ours is destined.",
-  "You are my forever dream come true.",
-  "My heart knows it's you always.",
-  "You are my greatest treasure forever.",
-  "Celebrating us, today and forever.",
+
+
+
+
+
+
   "You make every moment special always.",
-  "My best friend and my soulmate.",
+
   "You are my blessing and my joy forever.",
-  "With you, life is beautiful always.",
-  "You are my everything, my forever.",
-  "A love that only grows stronger.",
-  "You are my forever favorite hello.",
+
+
+
+
   "My life is complete with you always.",
-  "You are my reason to smile forever.",
+
   "Celebrating the journey with you always.",
-  "You make my world complete forever.",
-  "My partner in everything, always.",
-  "You are my greatest happiness always.",
-  "Together, we are unstoppable forever.",
-  "You are my sunshine and my peace.",
-  "A love story that never ends.",
-  "You are my forever and ever always.",
-  "My heart is full of love for you.",
-  "You are my everything forevermore.",
-  "Celebrating another year of us.",
-  "You make life beautiful always.",
-  "My forever favorite person is you.",
-  "You are my home and my heart.",
+
+
+
+
+
+
+
+
+
+
+
+
+
   "With you, every day is precious.",
   "You are my soulmate forever always.",
-  "A love like ours is heaven sent.",
+
 ];

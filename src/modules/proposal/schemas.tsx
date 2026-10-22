@@ -35,11 +35,7 @@ const websiteSchema = {
   url: BASE_URL,
   description:
     "LoveVerse creates personalized digital proposal surprise websites, anniversary surprises, and romantic experiences for couples worldwide.",
-  potentialAction: {
-    "@type": "SearchAction",
-    target: `${BASE_URL}/search?q={search_term_string}`,
-    "query-input": "required name=search_term_string",
-  },
+
 };
 
 const serviceSchema = {

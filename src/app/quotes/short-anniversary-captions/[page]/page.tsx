@@ -9,7 +9,7 @@ import { shortAnniversaryCaptions } from "../shortAnniversaryCaptions";
 const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
-  1: "500+ Short Anniversary Captions | LoveVerse",
+  1: "392 Short Anniversary Captions | LoveVerse",
   2: "Sweet Love Sayings for Anniversaries | LoveVerse",
   3: "Brief Romantic Messages for Couples | LoveVerse",
   4: "Small Forever Wishes and Captions | LoveVerse",
@@ -43,18 +43,19 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function ShortAnniversaryCaptionsPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
   const quotes = shortAnniversaryCaptions.slice(start, end);
   const totalPages = Math.ceil(shortAnniversaryCaptions.length / QUOTES_PER_PAGE);
   if (quotes.length === 0) notFound();
+  const pageUrl = buildPaginationCanonicalUrl("/quotes/short-anniversary-captions", currentPage);
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "500+ Short Anniversary Captions", description: "Short anniversary captions, sweet love sayings, brief romantic messages and small forever wishes.", url: `pageUrl`, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" }, { "@type": "ListItem", position: 3, name: "Short Anniversary Captions", item: `pageUrl` }] }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "CollectionPage", name: "392 Short Anniversary Captions", description: "Short anniversary captions, sweet love sayings, brief romantic messages and small forever wishes.", url: pageUrl, publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" }, { "@type": "ListItem", position: 2, name: "Quotes", item: "https://www.myloveverse.com/quotes" }, { "@type": "ListItem", position: 3, name: "Short Anniversary Captions", item: pageUrl }] }) }} />
 
       <div className="relative overflow-hidden bg-[#FAF8F5]">
         <QuoteCollectionPage title="Short Anniversary Captions" description="Explore short anniversary captions, sweet love sayings, brief romantic messages and small forever wishes." tag="Captions Collection" quotes={quotes} currentPage={currentPage} totalPages={totalPages} routeBase="/quotes/short-anniversary-captions" isFirstPage={currentPage === 1} />

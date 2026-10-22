@@ -675,14 +675,7 @@ export default function LovePercentageCalculatorPage() {
             name: "LoveVerse",
             url: "https://www.myloveverse.com",
             description: "LoveVerse helps couples strengthen their relationships with free compatibility tools, love calculators, quizzes, and relationship advice.",
-            potentialAction: {
-              "@type": "SearchAction",
-              target: {
-                "@type": "EntryPoint",
-                urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}"
-              },
-              "query-input": "required name=search_term_string"
-            }
+
           }),
         }}
       />

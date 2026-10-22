@@ -171,7 +171,7 @@ export const quotesForHusband = [
   "Your love is the most precious thing in my life.",
   "I am so lucky to have you by my side.",
   "Thank you for always being my number one fan.",
-  "You are my forever love and my best friend.",
+
   "Your love has made my life complete.",
   "I love you more than anything in this world.",
   "Thank you for being the amazing person that you are.",
@@ -189,7 +189,7 @@ export const quotesForHusband = [
   "Thank you for being you.",
   "You are my everything.",
   "I love you forever and always.",
-  "You are the best thing that ever happened to me.",
+
   "My heart belongs to you and only you.",
   "You are my greatest blessing in life.",
   "I love you more each day.",
@@ -254,7 +254,7 @@ export const quotesForHusband = [
   "I am so grateful for every hug, every kiss, and every moment with you.",
   "Thank you for always being my best friend and my greatest love.",
   "You are my forever and my always, and I love you endlessly.",
-  "Your love has given me the best years of my life.",
+
   "I love the way you still make my heart race after all these years.",
   "Thank you for being the incredible man that you are.",
   "You are my greatest blessing and my most precious gift.",
@@ -265,7 +265,7 @@ export const quotesForHusband = [
   "Your love has brought so much peace and joy into my heart.",
   "I love the way you still make me feel so special and cherished.",
   "Thank you for always being my biggest supporter and my greatest fan.",
-  "You are the most amazing man I have ever known.",
+
   "Your love has made my life so much more beautiful and meaningful.",
   "I am so grateful for every moment we get to share together.",
   "Thank you for always being my safe harbor in every storm.",
@@ -301,9 +301,9 @@ export const quotesForHusband = [
   "Your love has taught me what it truly means to be loved unconditionally.",
   "I am so blessed to be on this journey of life with you by my side.",
   "Thank you for always being my safe place and my happy place.",
-  "You are my forever love and my best friend for life.",
+
   "Your love has filled my heart with so much joy and gratitude.",
-  "I love the way you still make me feel like the luckiest woman alive.",
+
   "Thank you for always being my greatest source of comfort and peace.",
   "You are the most amazing husband a woman could ever dream of.",
   "Your love has made my life richer and more meaningful in every way.",
@@ -312,31 +312,31 @@ export const quotesForHusband = [
   "You are my forever person and my greatest love.",
   "Your love has brought so much light and warmth into my life.",
   "I love the way you make our house feel like the most beautiful home.",
-  "Thank you for always being my greatest source of strength and courage.",
+
   "You are the most incredible man I have ever had the privilege to know.",
   "Your love has taught me so much about patience, kindness, and grace.",
-  "I am so blessed to call you my husband and my best friend.",
+
   "Thank you for always being my rock and my refuge through every storm.",
   "You are my forever love and my greatest adventure.",
   "Your love has made my life so much more beautiful than I ever imagined.",
   "I love the way you still make me feel so special and deeply loved.",
-  "Thank you for always being my biggest supporter and my greatest fan.",
+
   "You are the most wonderful husband anyone could ever ask for.",
-  "Your love has given me the best years of my life.",
+
   "I am so grateful for every moment I get to spend with you.",
   "Thank you for always being my safe harbor in the storms of life.",
   "You are my forever favorite person and my greatest blessing.",
   "Your love has filled my heart with so much happiness and peace.",
   "I love the way you make every day feel like a beautiful gift.",
   "Thank you for always being my greatest source of inspiration and hope.",
-  "You are the most amazing man I have ever known.",
+
   "Your love has taught me what it means to be truly loved.",
-  "I am so blessed to have you as my partner for life.",
-  "Thank you for always being my best friend and my greatest love.",
+
+
   "You are my everything, and I love you more than anything.",
-  "Your love has made my world a more beautiful place.",
+
   "I love the way you still make my heart feel so full of joy.",
-  "Thank you for being the incredible husband that you are.",
+
   "You are my forever and always, and I love you endlessly.",
   "Your love has brought so much meaning and purpose into my life.",
   "I am so grateful for every single day I get to spend with you.",
@@ -347,12 +347,12 @@ export const quotesForHusband = [
   "Thank you for always being my biggest supporter and my greatest cheerleader.",
   "You are the most amazing man I have ever had the honor to love.",
   "Your love has taught me what true commitment and devotion really mean.",
-  "I am so blessed to be walking through life hand in hand with you.",
+
   "Thank you for always being my safe place to fall and my happy place to be.",
-  "You are my forever love, my best friend, and my everything.",
-  "Your love has filled my life with so much joy and happiness.",
+
+
   "I love the way you make even the smallest moments feel so meaningful.",
-  "Thank you for always being my greatest source of inspiration and strength.",
+
   "You are the most incredible husband anyone could ever ask for.",
   "Your love has made my world brighter and more beautiful in every way.",
   "I am so grateful for every beautiful memory we share together.",
@@ -360,31 +360,31 @@ export const quotesForHusband = [
   "You are my forever person and my greatest love story.",
   "Your love has brought so much peace and comfort into my heart.",
   "I love the way you still make me feel like I am the only woman in the world.",
-  "Thank you for always being my greatest source of hope and happiness.",
-  "You are the most wonderful man I have ever known.",
+
+
   "Your love has taught me the true meaning of unconditional love.",
   "I am so blessed to have you as my husband and my best friend.",
-  "Thank you for always being my rock and my refuge through everything.",
+
   "You are my forever love and my greatest adventure in life.",
   "Your love has made my life so much richer and more fulfilling.",
   "I love the way you make our home feel so full of love and warmth.",
-  "Thank you for always being my greatest supporter and my most trusted friend.",
+
   "You are the most amazing husband a woman could ever dream of having.",
   "Your love has given me the courage to become the best version of myself.",
-  "I am so grateful for every moment we get to share together.",
-  "Thank you for always being my safe harbor in the storms of life.",
-  "You are my forever favorite person and my greatest blessing.",
+
+
+
   "Your love has filled my heart with so much gratitude and joy.",
   "I love the way you still make every day feel so special and unique.",
   "Thank you for always being my greatest source of strength and inspiration.",
-  "You are the most incredible man I have ever had the privilege to know.",
+
   "Your love has taught me so much about patience, forgiveness, and grace.",
   "I am so blessed to call you my partner for life.",
   "Thank you for always being my best friend through every season of life.",
   "You are my everything and I love you more than words can say.",
   "Your love has made my world a more beautiful place to live in.",
   "I love the way you still make my heart feel so full of love and happiness.",
-  "Thank you for being the most amazing husband in the world.",
+
   "You are my forever and always, and I will love you for all eternity.",
   "Your love has brought so much meaning and purpose into my everyday life.",
   "I am so grateful for every single moment I get to spend with you.",
@@ -396,11 +396,11 @@ export const quotesForHusband = [
   "You are the most amazing man I have ever had the honor to call my husband.",
   "Your love has taught me the true meaning of commitment, devotion, and unconditional love.",
   "I am so blessed to be sharing this beautiful journey of life with you.",
-  "Thank you for always being my safe place to fall and my happy place to be.",
+
   "You are my forever love, my best friend, and my greatest blessing.",
   "Your love has filled my life with so much joy, laughter, and happiness.",
   "I love the way you make even the most ordinary moments feel extraordinary and special.",
-  "Thank you for always being my greatest source of inspiration and strength.",
+
   "You are the most incredible husband anyone could ever ask for in this lifetime.",
   "Your love has made my world brighter and more beautiful in every possible way.",
   "I am so grateful for every beautiful memory we have created and will create together.",

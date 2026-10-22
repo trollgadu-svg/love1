@@ -1,20 +1,18 @@
 import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
 const pageUrl = "https://www.myloveverse.com/compare/goa-vs-maldives";
 
 import {
-  Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
+  Heart, Sparkles, Gift, Plane, Ship, PartyPopper,
   Gem, ArrowRight, Mountain, Building2, Sailboat,
-  BookOpen, MapPin, Compass, Sun, Camera, Globe, Users, Clock,
+  BookOpen, Globe, Users, Clock,
   CheckCircle, Star, Award, TrendingUp
 } from "lucide-react";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+  title: "Goa vs Maldives: Honeymoon Planning Comparison | LoveVerse",
   description: "Detailed Goa vs Maldives comparison for honeymoon 2026 — compare cost, romance, weather, luxury hotels, food scene, and choose the perfect beach escape for your love story.",
   keywords: [
     "Goa vs Maldives",
@@ -42,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
-    description: "Compare Goa and Maldives for your dream honeymoon — expert analysis on cost, romance, weather, hotels and food.",
+    title: "Goa vs Maldives | LoveVerse",
+    description: "Compare Goa and Maldives for your dream honeymoon — practical comparison on cost, romance, weather, hotels and food.",
     images: ["https://www.myloveverse.com/images/goa-vs-maldives-compare.jpg"],
   },
   robots: { index: true, follow: true },
@@ -57,15 +55,15 @@ const faqEntries = [
   },
   {
     question: "Which destination is more affordable for honeymoon travel?",
-    answer: "Goa generally offers more affordable accommodation and dining options, while Maldives is more expensive due to resort transfers and premium island experiences. A luxury Goa trip costs a fraction of a comparable Maldives experience."
+    answer: "Goa generally offers more affordable accommodation and dining options, while Maldives is more expensive due to resort transfers and premium island experiences. The difference depends on your property, transfers and dates; request comparable totals."
   },
   {
     question: "When is the best time to visit Goa or Maldives for a honeymoon?",
-    answer: "The best time for Goa is November to February when the weather is perfect for beach activities and exploration. For Maldives, November to April gives the best weather for beach and water activities with calm seas and sunny days."
+    answer: "The best time for Goa is November to February when many couples plan beach activities; check conditions for your actual dates. For Maldives, November to April gives the best weather for beach and water activities with calm seas and sunny days."
   },
   {
     question: "How do Goa and Maldives honeymoon costs compare?",
-    answer: "Goa costs significantly less overall on hotels and food, with luxury options available at moderate prices. Maldives costs more because of luxury resorts, seaplane transfers and high-end experiences. A Goa honeymoon can be 60-70% cheaper than a comparable Maldives trip."
+    answer: "Goa costs significantly less overall on hotels and food, with luxury options available at moderate prices. Maldives costs more because of luxury resorts, seaplane transfers and high-end experiences. There is no reliable fixed percentage saving: compare itemised quotes for the same dates and standard of stay."
   },
   {
     question: "Can I combine Goa and Maldives in one honeymoon?",
@@ -74,18 +72,32 @@ const faqEntries = [
 ];
 
 const scoreRows = [
-  { feature: "Budget", goa: "9/10", maldives: "5/10" },
-  { feature: "Luxury", goa: "7/10", maldives: "10/10" },
-  { feature: "Food", goa: "9/10", maldives: "7/10" },
-  { feature: "Privacy", goa: "6/10", maldives: "10/10" },
-  { feature: "Romance", goa: "8/10", maldives: "10/10" },
-  { feature: "Activities", goa: "9/10", maldives: "7/10" },
+  {
+    "feature": "Base choice",
+    "goa": "Choose a specific beach area",
+    "maldives": "Choose resort island or local island"
+  },
+  {
+    "feature": "Arrival",
+    "goa": "Price the exact airport-to-hotel journey",
+    "maldives": "Match island transfer with flight times"
+  },
+  {
+    "feature": "Dining",
+    "goa": "Check restaurants near your chosen beach",
+    "maldives": "Compare included meals and paid extras"
+  },
+  {
+    "feature": "Quiet time",
+    "goa": "Ask about events and nearby nightlife",
+    "maldives": "Ask about room location and shared spaces"
+  }
 ];
 
 const bestForCards = [
   { label: "Best Luxury", value: "Maldives", emoji: "👑" },
   { label: "Best Value", value: "Goa", emoji: "💰" },
-  { label: "Best Food", value: "Goa", emoji: "🍽️" },
+  { label: "Best Food", value: "Goa", emoji: "🍽" },
   { label: "Best Privacy", value: "Maldives", emoji: "🤫" },
   { label: "Best Adventure", value: "Goa", emoji: "🏄" },
   { label: "Best Romance", value: "Maldives", emoji: "💕" },
@@ -94,20 +106,32 @@ const bestForCards = [
 ];
 
 const budgetCards = [
-  { budget: "₹1L / $1.2K", winner: "Goa", detail: "Affordable beach stays and local dining" },
-  { budget: "₹3L / $3.6K", winner: "Goa", detail: "Mid-range luxury with great value" },
-  { budget: "₹5L+ / $6K+", winner: "Maldives", detail: "Premium overwater villa experience" },
+  {
+    "budget": "Compare the same trip",
+    "winner": "Dates and duration",
+    "detail": "Use the same number of nights, travellers and cancellation terms."
+  },
+  {
+    "budget": "Add the extras",
+    "winner": "Total payable",
+    "detail": "Price your exact route to Goa and daily local transport. For Maldives, include the property-arranged return transfer and meal plan. A local-island Maldives stay and an overwater resort villa are different products; compare like with like."
+  },
+  {
+    "budget": "Protect your plans",
+    "winner": "Written terms",
+    "detail": "Confirm deposits, refunds and disruption arrangements before paying."
+  }
 ];
 
 const tableRows = [
-  { feature: "Budget", destA: "⭐⭐⭐⭐⭐ Affordable", destB: "⭐⭐ Premium" },
-  { feature: "Budget (USD)", destA: "$500 - $1,500", destB: "$5,000 - $10,000" },
-  { feature: "Budget (INR)", destA: "₹40K - ₹1.2L", destB: "₹4.2L - ₹8.3L" },
-  { feature: "Luxury", destA: "⭐⭐⭐ Mid-range", destB: "⭐⭐⭐⭐⭐ Ultra-luxury" },
-  { feature: "Privacy", destA: "⭐⭐⭐ Moderate", destB: "⭐⭐⭐⭐⭐ Secluded" },
-  { feature: "Food Scene", destA: "⭐⭐⭐⭐⭐ Vibrant local cuisine", destB: "⭐⭐⭐⭐ Resort dining" },
-  { feature: "Romance", destA: "⭐⭐⭐⭐ Beach charm", destB: "⭐⭐⭐⭐⭐ Ultimate romance" },
-  { feature: "Activities", destA: "⭐⭐⭐⭐⭐ Nightlife & water sports", destB: "⭐⭐⭐⭐ Spa & relaxation" },
+  { feature: "Budget", destA: "Affordable", destB: "Premium" },
+
+
+  { feature: "Luxury", destA: "Mid-range", destB: "Ultra-luxury" },
+  { feature: "Privacy", destA: "Moderate", destB: "Secluded" },
+  { feature: "Food Scene", destA: "Vibrant local cuisine", destB: "Resort dining" },
+  { feature: "Romance", destA: "Beach charm", destB: "Ultimate romance" },
+  { feature: "Activities", destA: "Nightlife & water sports", destB: "Spa & relaxation" },
   { feature: "Best Season", destA: "Nov-Feb", destB: "Nov-Apr" },
   { feature: "Honeymoon Vibe", destA: "Lively & cultural", destB: "Quiet & exclusive" },
 ];
@@ -118,16 +142,6 @@ const prosConsData = {
   prosB: ["World-class overwater villas", "Unmatched privacy and seclusion", "Crystal clear waters and marine life", "Ultimate romantic experience", "Premium all-inclusive resorts"],
   consB: ["Very expensive compared to Goa", "Limited nightlife and local culture", "Requires seaplane or speedboat transfers", "Fewer dining variety outside resorts"],
 };
-
-const masterclassTopics = [
-  { icon: Compass, title: "How To Choose Between Goa And Maldives", desc: "A step-by-step guide to match your honeymoon style with the perfect beach destination." },
-  { icon: MapPin, title: "Best Times To Visit Goa vs Maldives", desc: "Seasonal guide for peak romance, avoiding monsoons and enjoying perfect beach weather." },
-  { icon: Sun, title: "How To Plan A Goa-Maldives Combined Honeymoon", desc: "The ultimate itinerary blending vibrant Indian beach culture with private island luxury." },
-  { icon: Camera, title: "Most Romantic Activities In Goa vs Maldives", desc: "Curated experiences that bring couples closer in both beach paradises." },
-  { icon: Globe, title: "Budget Planning For Goa Or Maldives Honeymoon", desc: "From budget-friendly Goa to ultra-luxury Maldives — plan your perfect trip." },
-  { icon: Wine, title: "Best Resorts For Romance In Goa And Maldives", desc: "Where to stay for the most romantic honeymoon experience in each destination." },
-  { icon: Heart, title: "How To Plan A Surprise Proposal In Goa Or Maldives", desc: "Step-by-step guide to an unforgettable beach proposal in either paradise." },
-];
 
 const footerHubLinks = [
   { category: "Destinations", links: [
@@ -175,7 +189,7 @@ export default function Page() {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Compare", item: "https://www.myloveverse.com/compare" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
       { "@type": "ListItem", position: 3, name: "Goa vs Maldives", item: "https://www.myloveverse.com/compare/goa-vs-maldives" },
     ],
   };
@@ -184,7 +198,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Goa vs Maldives Honeymoon Comparison 2026",
-    description: "An expert comparison of Goa and Maldives honeymoon experiences for couples planning their dream beach escape.",
+    description: "An editorial comparison of Goa and Maldives honeymoon experiences for couples planning their dream beach escape.",
     author: { "@type": "Organization", name: "LoveVerse" },
     publisher: { "@type": "Organization", name: "LoveVerse" },
     datePublished: "2026-06-05",
@@ -253,7 +267,7 @@ export default function Page() {
             </h1>
 
             <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
-              Compare Goa and Maldives for your dream honeymoon — expert analysis on cost, romance, weather, luxury hotels, food scene, and the unforgettable moments each beach paradise creates.
+              Compare Goa and Maldives for your dream honeymoon — practical comparison on cost, romance, weather, luxury hotels, food scene, and the unforgettable moments each beach paradise creates.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 md:gap-5">
@@ -278,7 +292,7 @@ export default function Page() {
               {[
                 { value: "30+", label: "Factors Compared" },
                 { value: "2", label: "Destinations" },
-                { value: "Expert", label: "Analysis" },
+                { value: "Planning", label: "Analysis" },
                 { value: "2026", label: "Updated Guide" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
@@ -366,9 +380,9 @@ export default function Page() {
         {/* ─────── PREMIUM COMPARISON SCOREBOARD ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-14">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Scoreboard</p>
+            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Planning factors</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Premium Comparison Scoreboard</span>
+              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Practical Planning Comparison</span>
             </h2>
           </div>
           <div className="overflow-x-auto">
@@ -450,7 +464,7 @@ export default function Page() {
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Goa vs Maldives Cost Comparison — Which Is More Expensive?</span>
           </h2>
           <p className="text-xs md:text-base text-white/60 leading-relaxed">
-            Goa is significantly more affordable than Maldives for honeymoon travel. Accommodation in Goa ranges from budget guesthouses to luxury beach resorts at a fraction of Maldives prices. Local Goan cuisine is incredibly affordable and delicious, while Maldives resort dining commands premium prices. Flights to Goa are cheaper, especially from Indian cities, while Maldives requires additional seaplane or speedboat transfers. Overall, a Goa honeymoon costs 60-70% less than a comparable Maldives trip, making it ideal for budget-conscious couples.
+            Compare the full cost of your actual trip rather than assuming a fixed saving. For Goa, add your airport transfer, meals and outings to the room rate. For Maldives, request the return island transfer, meal plan, taxes and activity extras. Use identical dates, nights and cancellation terms; a guesthouse and a private resort villa are different products.
           </p>
         </section>
 
@@ -558,7 +572,7 @@ export default function Page() {
             </h2>
             <div className="text-xs md:text-base text-white/60 leading-relaxed space-y-4 md:space-y-5">
               <p>
-                Your honeymoon is a once-in-a-lifetime celebration of your love, and choosing between Goa and Maldives shapes your entire experience as a couple. At LoveVerse, we believe every couple deserves a honeymoon that matches their vision — whether that means dancing at vibrant beach shacks in Goa or enjoying complete privacy in a Maldives overwater villa. Our expert comparison helps you navigate the differences in cost, culture, romance and activities.
+                Your honeymoon is a once-in-a-lifetime celebration of your love, and choosing between Goa and Maldives shapes your entire experience as a couple. At LoveVerse, we believe every couple deserves a honeymoon that matches their vision — whether that means dancing at vibrant beach shacks in Goa or enjoying complete privacy in a Maldives overwater villa. Our planning comparison helps you navigate the differences in cost, culture, romance and activities.
               </p>
               <p>
                 Both destinations offer incredible <Link href="/travel/romantic-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">romantic getaways</Link> that have created countless love stories. Explore our complete <Link href="/travel/honeymoon-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">honeymoon destinations</Link> guide for more beach inspiration, and if you are planning a proposal, browse our <Link href="/proposal-ideas" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">proposal ideas</Link>. Capture your feelings before the trip with our <Link href="/love-letter-generator" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">Love Letter Generator</Link>.
@@ -589,38 +603,9 @@ export default function Page() {
         </section>
 
         {/* ─────── MASTERCLASS ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Masterclass</p>
-            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Beach Honeymoon Planning Masterclass</span>
-            </h2>
-            <p className="mt-3 md:mt-4 max-w-6xl mx-auto text-xs md:text-base text-white/40">
-              Everything you need to know about planning the perfect beach honeymoon in Goa or Maldives.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 md:gap-4">
-            {masterclassTopics.map((topic) => {
-              const Icon = topic.icon;
-              return (
-                <div
-                  key={topic.title}
-                  className="group rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-4 md:p-6 transition-all duration-300 hover:border-amber-500/10 hover:bg-white/[0.04]"
-                >
-                  <div className="flex items-start gap-3 md:gap-4">
-                    <div className="flex h-9 w-9 md:h-12 md:w-12 shrink-0 items-center justify-center rounded-full bg-amber-500/10 text-amber-400">
-                      <Icon className="w-4 h-4 md:w-5 md:h-5" strokeWidth={1.5} />
-                    </div>
-                    <div>
-                      <h3 className="text-xs md:text-lg font-bold text-white/80 group-hover:text-white transition-colors">{topic.title}</h3>
-                      <p className="mt-1 text-[10px] md:text-sm text-white/40 leading-relaxed">{topic.desc}</p>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
+        <section className="max-w-6xl mx-auto px-5 py-10 md:py-16 border-t border-white/10">
+          <h2 className="text-2xl md:text-4xl font-bold mb-8">Make the decision with your actual itinerary</h2>
+          <div className="grid gap-6 md:grid-cols-3"><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">Which trip fits you?</h3><p className="text-sm leading-7 text-white/75">Choose Goa if independent dining and beach-area outings are central to your plans. Choose a Maldives resort stay if you want to spend most of the holiday within one property. Neither destination guarantees privacy merely because the room is expensive.</p></article><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">A realistic short stay</h3><p className="text-sm leading-7 text-white/75">For a short break, choose one Goa beach area or one Maldives property. If combining them, compare the total connection time and an extra buffer night before paying for two separate non-refundable stays.</p></article><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">What to request in a quote</h3><p className="text-sm leading-7 text-white/75">Price your exact route to Goa and daily local transport. For Maldives, include the property-arranged return transfer and meal plan. A local-island Maldives stay and an overwater resort villa are different products; compare like with like.</p></article></div><p className="mt-6 text-sm leading-7 text-white/70">These are editorial planning suggestions, not a scored survey or a booking quote. Check official entry requirements and each provider&apos;s current terms for your dates.</p></section>
 
         {/* ─────── FAQ ─────── */}
         <section id="faq" className="max-w-6xl mx-auto px-5 py-8 md:py-20 border-t border-white/5">

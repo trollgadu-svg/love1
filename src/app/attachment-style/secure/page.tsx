@@ -18,6 +18,7 @@ import {
   Sun,
 } from "lucide-react";
 import Link from "next/link";
+import AttachmentPractice from "@/components/editorial/AttachmentPractice";
 
 export default function SecureAttachmentPage() {
   const strengths = [
@@ -77,7 +78,7 @@ export default function SecureAttachmentPage() {
                 <CheckCircle className="w-3 h-3" /> Healthiest Pattern
               </div>
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/50 text-[10px] sm:text-xs font-black uppercase tracking-[0.08em]">
-                <Users className="w-3 h-3" /> ~50% of Population
+                <Users className="w-3 h-3" /> Reflection guide
               </div>
             </div>
           </motion.div>
@@ -204,6 +205,7 @@ export default function SecureAttachmentPage() {
           </div>
         </div>
       </section>
+      <AttachmentPractice style="secure" />
     </main>
   );
 }

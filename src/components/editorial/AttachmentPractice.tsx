@@ -1,0 +1,19 @@
+const examples = {
+  secure: { trigger: "Your partner cancels a planned evening because work runs late.", response: "I was looking forward to tonight and feel disappointed. Can we choose another evening, and could you let me know earlier if plans change?", practice: "Secure behaviour still includes disappointment and boundaries. Notice the feeling, ask for something concrete, and see whether the other person follows through. Calmness does not mean you must accept repeated broken agreements." },
+  anxious: { trigger: "A reply takes longer than you expected, and you start imagining rejection.", response: "When plans are uncertain I get worried. Could we agree when to check in? I will step away from my phone until then.", practice: "Separate the observable event from your interpretation: a delayed reply is an event; being unwanted is a conclusion. Pause before sending another message, return to an ordinary activity, and discuss a realistic communication rhythm when both of you are available." },
+  avoidant: { trigger: "A conversation becomes emotionally intense and you want to end it immediately.", response: "I am getting overwhelmed and need a break. I do want to finish this conversation. Can we return to it at seven?", practice: "Make space predictable rather than disappearing. Agree a return time you can keep and come back to one specific issue. You can value independence while still telling a partner what is happening and listening to their needs." },
+  "fearful-avoidant": { trigger: "You want reassurance but then feel exposed and pull away when your partner responds.", response: "Part of me wants closeness and part of me feels overwhelmed. Could we slow down and talk about one thing at a time?", practice: "Notice what happened just before the change in feeling without treating it as proof that you or your partner are broken. Try a small, clear request and a mutually agreed pause. Persistent distress is a reason to seek individual support, not to force yourself through uncomfortable intimacy." },
+};
+export default function AttachmentPractice({ style }: { style: keyof typeof examples }) {
+  const example = examples[style];
+  return <section className="relative mx-auto max-w-6xl px-5 pb-16 text-white"><div className="rounded-3xl border border-white/15 bg-white/5 p-6 sm:p-10 space-y-5">
+    <h2 className="text-2xl sm:text-3xl font-bold">A communication example to practise</h2>
+    <p className="leading-8 text-white/80">{example.trigger}</p>
+    <blockquote className="border-l-2 border-teal-300 pl-5 leading-8 text-teal-100">{example.response}</blockquote>
+    <p className="leading-8 text-white/80">{example.practice}</p>
+    <h3 className="text-xl font-semibold pt-3">Use the label carefully</h3>
+    <p className="leading-8 text-white/80">These are illustrative scripts, not a diagnosis or a prediction about your relationship. Attachment research commonly describes anxiety and avoidance as dimensions; a four-style label is a simplified way to discuss patterns. A quiz result cannot establish your childhood history, explain every disagreement, or label another person without their involvement.</p>
+    <p className="leading-8 text-white/80">Compare patterns across situations rather than judging yourself from one difficult day. If the pattern causes ongoing distress, consider discussing it with a qualified mental health professional. A communication exercise should not ask you to tolerate threats, coercion or an unsafe relationship.</p>
+    <p className="text-sm leading-7 text-white/75">Research background: <a href="https://labs.psychology.illinois.edu/~rcfraley/measures/measures.html" className="underline text-teal-200">R. Chris Fraley, University of Illinois: adult attachment measures and dimensional interpretation</a>. The examples above are LoveVerse editorial exercises, not items from a validated assessment.</p>
+  </div></section>;
+}

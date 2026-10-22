@@ -9,7 +9,7 @@ import { instagramCaptions } from "../instagramCaptions";
 const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
-  1: "500+ Romantic Instagram Captions | LoveVerse",
+  1: "306 Romantic Instagram Captions | LoveVerse",
   2: "Instagram Love Quotes for Couples | LoveVerse",
   3: "Hashtag-Ready Couple Captions | LoveVerse",
   4: "Beautiful Instagram Posts About Love | LoveVerse",
@@ -168,7 +168,7 @@ export default async function InstagramCaptionsPage({
   const { page } = await params;
   const currentPage = Number(page);
 
-  if (isNaN(currentPage) || currentPage < 1) {
+  if (!Number.isInteger(currentPage) || currentPage < 1) {
     notFound();
   }
 
@@ -192,7 +192,7 @@ export default async function InstagramCaptionsPage({
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "CollectionPage",
-            name: "500+ Instagram Captions",
+            name: "306 Instagram Captions",
             description:
               "Discover Instagram captions for love, romantic social media quotes, beautiful couple captions, hashtag-ready love messages, and stunning caption ideas for your posts.",
             url: pageUrl,

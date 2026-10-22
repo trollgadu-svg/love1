@@ -8,7 +8,7 @@ import { goodMorningLoveQuotes } from "../goodMorningLoveQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Good Morning Love Quotes for Couples | LoveVerse","2":"Sweet Good Morning Messages for Him and Her | LoveVerse","3":"Romantic Sunrise Quotes to Start Your Day | LoveVerse","4":"Cute Morning Love Notes for Your Partner | LoveVerse"};
+const pageTitles: Record<number, string> = {"1":"414 Good Morning Love Quotes for Couples | LoveVerse","2":"Sweet Good Morning Messages for Him and Her | LoveVerse","3":"Romantic Sunrise Quotes to Start Your Day | LoveVerse","4":"Cute Morning Love Notes for Your Partner | LoveVerse"};
 
 const pageDescriptions: Record<number, string> = {"1":"Discover sweet good morning love quotes, romantic wake-up messages, beautiful sunrise captions, emotional morning wishes, and heartfelt words to start your partner's day with love.","2":"Sweet good morning messages for him and her that make waking up feel magical. These romantic words fill the start of each day with warmth, affection, and the promise of love.","3":"Romantic sunrise quotes to start your day with intention and love. These beautiful messages pair perfectly with morning photos and express the joy of loving someone from the moment you wake.","4":"Cute morning love notes for your partner that surprise them with affection and make their day brighter from the very first moment they read your words."};
 
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -66,7 +66,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Good Morning Love Quotes",
+          name: "414 Good Morning Love Quotes",
           description: "Discover sweet good morning love quotes, romantic wake-up messages, beautiful sunrise captions, emotional morning wishes, and heartfelt words to start your partner's day with love.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

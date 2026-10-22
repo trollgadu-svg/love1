@@ -1,0 +1,9 @@
+{
+  "files": 152,
+  "baselineErrors": 505,
+  "baselineWarnings": 161,
+  "currentErrors": 505,
+  "currentWarnings": 156,
+  "introduced": [],
+  "notes": "Compared changed source files with HEAD by diagnostic rule/message counts; advisor and new analytics component rechecked after fixing the two introduced navigation errors. Legacy errors remain."
+}

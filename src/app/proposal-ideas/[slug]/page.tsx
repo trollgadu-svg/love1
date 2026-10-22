@@ -33,8 +33,8 @@ export async function generateStaticParams() {
 
 // Helper to check if slug is a pagination page
 function isPaginationPage(slug: string): boolean {
-  const pageNum = parseInt(slug, 10);
-  return !isNaN(pageNum) && pageNum >= 2 && pageNum <= 3;
+  const pageNum = Number(slug);
+  return /^\d+$/.test(slug) && Number.isInteger(pageNum) && pageNum >= 2 && pageNum <= 3;
 }
 
 function getProposalDate(proposal: ProposalIdea): { published: string; modified: string } | null {
@@ -1331,7 +1331,7 @@ export default async function ProposalDetailPage({ params }: Props) {
                   <Shield size={24} className="text-[#B76E79]" aria-hidden="true" />
                   <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Editorially Reviewed Content</h3>
                   <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
-                    Every proposal guide is researched and reviewed by relationship experts and wedding planners to ensure accuracy and actionable advice.
+                    Proposal guides offer editorial planning ideas. Confirm venue rules, availability, and costs directly with providers before booking.
                   </p>
                 </div>
                 <div className="rounded-xl border border-[#171717]/10 p-6">
@@ -1352,7 +1352,7 @@ export default async function ProposalDetailPage({ params }: Props) {
               {/* Editorial process paragraph */}
               <div className="mt-8 rounded-xl border border-[#171717]/10 bg-[#FFF9F5] p-6">
                 <p className="text-[13px] leading-[1.8] text-[#4a4a4a]">
-                  <strong>Our editorial process:</strong> Every proposal guide on LoveVerse is researched, written and fact-checked by our editorial team. We consult wedding planners, relationship experts and real couples to ensure our advice is accurate, actionable and up to date. Our content is reviewed regularly and updated as trends, prices and best practices evolve. We do not accept payment for positive coverage — every recommendation is based on genuine research and expertise.
+                  <strong>Our editorial process:</strong> Every proposal guide on LoveVerse is researched, written and fact-checked by our editorial team. Our guides provide planning suggestions; they do not imply that a venue or professional has endorsed or verified a recommendation. Our content is reviewed regularly and updated as trends, prices and best practices evolve. We do not accept payment for positive coverage — every recommendation is based on genuine research and expertise.
                 </p>
               </div>
               {/* Editorial review line */}

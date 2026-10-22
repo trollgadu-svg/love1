@@ -340,7 +340,7 @@ export const friendshipQuotes = [
   "Friendship is built through countless shared moments.",
   "Friends make every journey more memorable.",
   "A real friend celebrates your progress.",
-  "Friendship adds beauty to everyday life.",
+
 
   "Friends make every story more colorful.",
   "A good friend helps you feel understood.",
@@ -391,7 +391,7 @@ export const friendshipQuotes = [
   "Friends make every experience more enjoyable.",
   "A true friend helps you stay grounded and hopeful.",
   "Friendship is a source of endless encouragement.",
-  "Friends make every challenge easier to overcome.",
+
   "A good friend adds happiness to every season.",
   "Friendship turns shared moments into lifelong treasures.",
   "Friends make life richer in every possible way.",
@@ -428,7 +428,7 @@ export const friendshipQuotes = [
   "Friends make every challenge feel manageable.",
   "A loyal friend brings stability during change.",
   "Friendship transforms moments into milestones.",
-  "Friends make every day feel more rewarding.",
+
 
   "A true friend helps you find peace in chaos.",
   "Friendship makes every success more meaningful.",
@@ -455,7 +455,7 @@ export const friendshipQuotes = [
   "Friends make every experience richer.",
   "A loyal friend is a source of endless reassurance.",
   "Friendship fills life with genuine connections.",
-  "Friends make every challenge feel temporary.",
+
   "A true friend helps you keep moving forward.",
   "Friendship creates joy that lasts for years.",
   "Friends make every celebration more memorable.",
@@ -464,7 +464,7 @@ export const friendshipQuotes = [
   "Friends bring warmth to every season.",
 
   "A true friend helps turn worries into hope.",
-  "Friendship creates space for honesty and trust.",
+
   "Friends make every ordinary day feel special.",
   "A loyal friend is always worth cherishing.",
   "Friendship brings people together in meaningful ways.",
@@ -478,7 +478,7 @@ export const friendshipQuotes = [
   "Friends make every challenge an opportunity to grow.",
   "A true friend helps you see the good in life.",
   "Friendship adds depth to every memory.",
-  "Friends make every success worth celebrating.",
+
   "A loyal friend offers support without conditions.",
   "Friendship creates moments you'll cherish forever.",
   "Friends make every day feel a little brighter.",
@@ -504,7 +504,6 @@ export const friendshipQuotes = [
   "Friends make every dream seem possible.",
   "A loyal friend helps you navigate life's twists and turns.",
   "Friendship fills life with purpose and joy.",
-  "Friends make every season brighter in their own way.",
-  "A true friend is one of life's greatest blessings."
+  "Friends make every season brighter in their own way."
 
 ];

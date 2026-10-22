@@ -1,4 +1,6 @@
-﻿import { Metadata } from 'next';
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
+import { Metadata } from 'next';
 import Script from 'next/script';
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
@@ -401,6 +403,6 @@ export default function LuxuryRomanticGiftsPage() {
 
       <Script id="luxury-romantic-gifts-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema) }} />
       <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and LoveVerse will narrow the choices based on budget, personality, occasion and relationship stage." />
-    </main>
+    <GiftDecisionNotes category="luxury-romantic-gifts" /></main>
   );
 }

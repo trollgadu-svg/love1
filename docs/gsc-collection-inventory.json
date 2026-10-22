@@ -1,0 +1,596 @@
+[
+  {
+    "family": "messages",
+    "slug": "anniversary-messages",
+    "name": "anniversary_messages",
+    "file": "src/app/messages/anniversary-messages/anniversary-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "apology-messages",
+    "name": "apology_messages",
+    "file": "src/app/messages/apology-messages/apology-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "appreciation-messages",
+    "name": "appreciation_messages",
+    "file": "src/app/messages/appreciation-messages/appreciation-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "birthday-messages-for-boyfriend",
+    "name": "birthday_messages_for_boyfriend",
+    "file": "src/app/messages/birthday-messages-for-boyfriend/birthday-messages-for-boyfriendMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "birthday-messages-for-girlfriend",
+    "name": "birthday_messages_for_girlfriend",
+    "file": "src/app/messages/birthday-messages-for-girlfriend/birthday-messages-for-girlfriendMessages.ts",
+    "count": 149,
+    "unique": 149,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "birthday-messages-for-husband",
+    "name": "birthday_messages_for_husband",
+    "file": "src/app/messages/birthday-messages-for-husband/birthday-messages-for-husbandMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "birthday-messages-for-wife",
+    "name": "birthday_messages_for_wife",
+    "file": "src/app/messages/birthday-messages-for-wife/birthday-messages-for-wifeMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "breakup-messages",
+    "name": "breakup_messages",
+    "file": "src/app/messages/breakup-messages/breakup-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "christmas-love-messages",
+    "name": "christmas_love_messages",
+    "file": "src/app/messages/christmas-love-messages/christmas-love-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "congratulations-messages",
+    "name": "congratulations_messages",
+    "file": "src/app/messages/congratulations-messages/congratulations-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "cute-text-messages",
+    "name": "cute_text_messages",
+    "file": "src/app/messages/cute-text-messages/cute-text-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "deep-love-messages",
+    "name": "deep_love_messages",
+    "file": "src/app/messages/deep-love-messages/deep-love-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "emotional-love-messages",
+    "name": "emotional_love_messages",
+    "file": "src/app/messages/emotional-love-messages/emotional-love-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "engagement-messages",
+    "name": "engagement_messages",
+    "file": "src/app/messages/engagement-messages/engagement-messagesMessages.ts",
+    "count": 149,
+    "unique": 149,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "flirty-text-messages",
+    "name": "flirty_text_messages",
+    "file": "src/app/messages/flirty-text-messages/flirty-text-messagesMessages.ts",
+    "count": 149,
+    "unique": 149,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "get-well-soon-love-messages",
+    "name": "get_well_soon_love_messages",
+    "file": "src/app/messages/get-well-soon-love-messages/get-well-soon-love-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "good-luck-messages",
+    "name": "good_luck_messages",
+    "file": "src/app/messages/good-luck-messages/good-luck-messagesMessages.ts",
+    "count": 149,
+    "unique": 149,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "good-morning-messages",
+    "name": "good_morning_messages",
+    "file": "src/app/messages/good-morning-messages/good-morning-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "good-night-messages",
+    "name": "good_night_messages",
+    "file": "src/app/messages/good-night-messages/good-night-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "i-love-you-messages",
+    "name": "i_love_you_messages",
+    "file": "src/app/messages/i-love-you-messages/i-love-you-messagesMessages.ts",
+    "count": 149,
+    "unique": 149,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "long-distance-messages",
+    "name": "long_distance_messages",
+    "file": "src/app/messages/long-distance-messages/long-distance-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "love-messages",
+    "name": "love_messages",
+    "file": "src/app/messages/love-messages/love-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "marriage-wishes",
+    "name": "marriage_wishes",
+    "file": "src/app/messages/marriage-wishes/marriage-wishesMessages.ts",
+    "count": 149,
+    "unique": 149,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "miss-you-messages",
+    "name": "miss_you_messages",
+    "file": "src/app/messages/miss-you-messages/miss-you-messagesMessages.ts",
+    "count": 149,
+    "unique": 149,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "morning-texts-for-her",
+    "name": "morning_texts_for_her",
+    "file": "src/app/messages/morning-texts-for-her/morning-texts-for-herMessages.ts",
+    "count": 147,
+    "unique": 147,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "morning-texts-for-him",
+    "name": "morning_texts_for_him",
+    "file": "src/app/messages/morning-texts-for-him/morning-texts-for-himMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "new-year-love-messages",
+    "name": "new_year_love_messages",
+    "file": "src/app/messages/new-year-love-messages/new-year-love-messagesMessages.ts",
+    "count": 148,
+    "unique": 148,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "night-texts-for-her",
+    "name": "night_texts_for_her",
+    "file": "src/app/messages/night-texts-for-her/night-texts-for-herMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "night-texts-for-him",
+    "name": "night_texts_for_him",
+    "file": "src/app/messages/night-texts-for-him/night-texts-for-himMessages.ts",
+    "count": 148,
+    "unique": 148,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "paragraphs-for-boyfriend",
+    "name": "paragraphs_for_boyfriend",
+    "file": "src/app/messages/paragraphs-for-boyfriend/paragraphs-for-boyfriendMessages.ts",
+    "count": 92,
+    "unique": 92,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "paragraphs-for-girlfriend",
+    "name": "paragraphs_for_girlfriend",
+    "file": "src/app/messages/paragraphs-for-girlfriend/paragraphs-for-girlfriendMessages.ts",
+    "count": 75,
+    "unique": 75,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "paragraphs-for-husband",
+    "name": "paragraphs_for_husband",
+    "file": "src/app/messages/paragraphs-for-husband/paragraphs-for-husbandMessages.ts",
+    "count": 84,
+    "unique": 84,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "paragraphs-for-wife",
+    "name": "paragraphs_for_wife",
+    "file": "src/app/messages/paragraphs-for-wife/paragraphs-for-wifeMessages.ts",
+    "count": 80,
+    "unique": 80,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "proposal-messages",
+    "name": "proposal_messages",
+    "file": "src/app/messages/proposal-messages/proposal-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "relationship-messages",
+    "name": "relationship_messages",
+    "file": "src/app/messages/relationship-messages/relationship-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "romantic-messages",
+    "name": "romantic_messages",
+    "file": "src/app/messages/romantic-messages/romantic-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "sorry-messages",
+    "name": "sorry_messages",
+    "file": "src/app/messages/sorry-messages/sorry-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "soulmate-messages",
+    "name": "soulmate_messages",
+    "file": "src/app/messages/soulmate-messages/soulmate-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "thank-you-love-messages",
+    "name": "thank_you_love_messages",
+    "file": "src/app/messages/thank-you-love-messages/thank-you-love-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "thinking-of-you-messages",
+    "name": "thinking_of_you_messages",
+    "file": "src/app/messages/thinking-of-you-messages/thinking-of-you-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "valentine-messages",
+    "name": "valentine_messages",
+    "file": "src/app/messages/valentine-messages/valentine-messagesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "wedding-anniversary-messages",
+    "name": "wedding_anniversary_messages",
+    "file": "src/app/messages/wedding-anniversary-messages/wedding-anniversary-messagesMessages.ts",
+    "count": 149,
+    "unique": 149,
+    "duplicates": []
+  },
+  {
+    "family": "messages",
+    "slug": "wedding-wishes",
+    "name": "wedding_wishes",
+    "file": "src/app/messages/wedding-wishes/wedding-wishesMessages.ts",
+    "count": 150,
+    "unique": 150,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "anniversary-quotes",
+    "name": "anniversaryQuotes",
+    "file": "src/app/quotes/anniversary-quotes/anniversaryQuotes.ts",
+    "count": 396,
+    "unique": 396,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "cute-love-quotes",
+    "name": "cuteLoveQuotes",
+    "file": "src/app/quotes/cute-love-quotes/cuteLoveQuotes.ts",
+    "count": 450,
+    "unique": 450,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "deep-love-quotes",
+    "name": "deepLoveQuotes",
+    "file": "src/app/quotes/deep-love-quotes/deepLoveQuotes.ts",
+    "count": 200,
+    "unique": 200,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "friendship-love-quotes",
+    "name": "friendshipQuotes",
+    "file": "src/app/quotes/friendship-love-quotes/friendshipQuotes.ts",
+    "count": 453,
+    "unique": 453,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "funny-anniversary-quotes",
+    "name": "funnyAnniversaryQuotes",
+    "file": "src/app/quotes/funny-anniversary-quotes/funnyAnniversaryQuotes.ts",
+    "count": 383,
+    "unique": 383,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "good-morning-love-quotes",
+    "name": "goodMorningLoveQuotes",
+    "file": "src/app/quotes/good-morning-love-quotes/goodMorningLoveQuotes.ts",
+    "count": 414,
+    "unique": 414,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "heart-touching-love-quotes",
+    "name": "heartTouchingLoveQuotes",
+    "file": "src/app/quotes/heart-touching-love-quotes/heartTouchingLoveQuotes.ts",
+    "count": 452,
+    "unique": 452,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "i-love-you-quotes",
+    "name": "iLoveYouQuotes",
+    "file": "src/app/quotes/i-love-you-quotes/iLoveYouQuotes.ts",
+    "count": 197,
+    "unique": 197,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "instagram-anniversary-captions",
+    "name": "instagramAnniversaryCaptions",
+    "file": "src/app/quotes/instagram-anniversary-captions/instagramAnniversaryCaptions.ts",
+    "count": 314,
+    "unique": 314,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "instagram-captions",
+    "name": "instagramAnniversaryCaptions",
+    "file": "src/app/quotes/instagram-captions/instagramCaptions.ts",
+    "count": 224,
+    "unique": 224,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "instagram-captions",
+    "name": "instagramCaptions",
+    "file": "src/app/quotes/instagram-captions/instagramCaptions.ts",
+    "count": 306,
+    "unique": 306,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "long-distance-love-quotes",
+    "name": "longDistanceLoveQuotes",
+    "file": "src/app/quotes/long-distance-love-quotes/longDistanceLoveQuotes.ts",
+    "count": 525,
+    "unique": 525,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "love-proposal-quotes",
+    "name": "proposalQuotes",
+    "file": "src/app/quotes/love-proposal-quotes/proposalQuotes.ts",
+    "count": 437,
+    "unique": 437,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "marriage-quotes",
+    "name": "marriageQuotes",
+    "file": "src/app/quotes/marriage-quotes/marriageQuotes.ts",
+    "count": 426,
+    "unique": 426,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "missing-you-quotes",
+    "name": "missingYouQuotes",
+    "file": "src/app/quotes/missing-you-quotes/missingYouQuotes.ts",
+    "count": 159,
+    "unique": 159,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "quotes-for-husband",
+    "name": "quotesForHusband",
+    "file": "src/app/quotes/quotes-for-husband/quotesForHusband.ts",
+    "count": 383,
+    "unique": 383,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "quotes-for-wife",
+    "name": "quotesForWife",
+    "file": "src/app/quotes/quotes-for-wife/quotesForWife.ts",
+    "count": 693,
+    "unique": 693,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "relationship-quotes",
+    "name": "relationshipQuotes",
+    "file": "src/app/quotes/relationship-quotes/relationshipQuotes.ts",
+    "count": 175,
+    "unique": 175,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "romantic-love-quotes",
+    "name": "romanticLoveQuotes",
+    "file": "src/app/quotes/romantic-love-quotes/romanticLoveQuotes.ts",
+    "count": 276,
+    "unique": 276,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "sad-love-quotes",
+    "name": "sadQuotes",
+    "file": "src/app/quotes/sad-love-quotes/sadQuotes.ts",
+    "count": 451,
+    "unique": 451,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "short-anniversary-captions",
+    "name": "shortAnniversaryCaptions",
+    "file": "src/app/quotes/short-anniversary-captions/shortAnniversaryCaptions.ts",
+    "count": 392,
+    "unique": 392,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "short-love-quotes",
+    "name": "shortLoveQuotes",
+    "file": "src/app/quotes/short-love-quotes/shortLoveQuotes.ts",
+    "count": 311,
+    "unique": 311,
+    "duplicates": []
+  },
+  {
+    "family": "quotes",
+    "slug": "soulmate-quotes",
+    "name": "soulmateQuotes",
+    "file": "src/app/quotes/soulmate-quotes/soulmateQuotes.ts",
+    "count": 159,
+    "unique": 159,
+    "duplicates": []
+  }
+]

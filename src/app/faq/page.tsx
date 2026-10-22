@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import { ChevronDown, HelpCircle, Search, MessageCircle, Sparkles, Heart, BookOpen, Mail, ArrowRight } from "lucide-react"
-import { getSEOTitle } from '@/lib/seo-utils';;
+import { ChevronDown, HelpCircle, MessageCircle, Sparkles, Heart, BookOpen, Mail, ArrowRight } from "lucide-react"
 import Link from "next/link";
 import SectionDivider from "@/components/common/SectionDivider";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title:"FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+  title:"LoveVerse FAQ | Content, Tools, Custom Surprises & Support",
   description:
     "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
   alternates: {
@@ -14,7 +12,7 @@ export const metadata: Metadata = {
   },
 
     openGraph: {
-      title: "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+      title: "LoveVerse FAQ | Content, Tools, Custom Surprises & Support",
       description: "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
       url: "https://www.myloveverse.com/faq",
       type: "website",
@@ -24,13 +22,13 @@ export const metadata: Metadata = {
           url: "/og/faq.jpg",
           width: 1200,
           height: 630,
-          alt: "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+          alt: "LoveVerse FAQ | Content, Tools, Custom Surprises & Support",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "FAQ | LoveVerse – Frequently Asked Fun Questions & Help | LoveVerse",
+      title: "LoveVerse FAQ | Content, Tools, Custom Surprises & Support",
       description: "Find answers to frequently asked questions about LoveVerse, proposal ideas, love quotes, romantic experiences, and premium relationship inspiration.",
       images: ["/og/faq.jpg"],
     },
@@ -54,7 +52,8 @@ const faqs: { category: string; items: FaqItem[] }[] = [
       {
         question: "Is LoveVerse free to use?",
         answer:
-          "Yes. Most proposal ideas, romantic experiences, love quotes, stories, and relationship inspiration available on LoveVerse can be accessed completely free of charge. We believe everyone deserves access to beautiful romantic inspiration.",
+          "Editorial guides, messages, quotes, and interactive tools are free to access. Optional custom surprise pages are a separate service. Ask about the scope, price, preview, delivery, and any revision or cancellation terms before ordering.",
+        link: {"label": "Explore custom surprise pages", "href": "/contact-us-surprise"},
       },
       {
         question: "How often is new content published?",
@@ -67,9 +66,14 @@ const faqs: { category: string; items: FaqItem[] }[] = [
     category: "Content & Usage",
     items: [
       {
+        question: "Do quizzes and calculators predict relationship success?",
+        answer: "No. These tools offer entertainment or reflection based on the answers or inputs you provide. Scores are not validated predictions, diagnoses, or a substitute for qualified professional advice.",
+        link: { label: "Read the Disclaimer", href: "/disclaimer" },
+      },
+      {
         question: "How is LoveVerse content created?",
         answer:
-          "LoveVerse content is planned and written by our in-house team and reviewed by the LoveVerse Editorial Team before publication. We are transparent about our research, fact-checking, corrections, and AI usage — you can read the full details in our Editorial Policy.",
+          "Content is published under the LoveVerse Editorial Team byline, with AI assistance in parts of the workflow. Our Editorial Policy explains standards for sources, attribution, corrections, and tool limitations. A team byline does not imply professional or clinical credentials.",
         link: {
           label: "Read our Editorial Policy",
           href: "/editorial-policy",
@@ -83,12 +87,13 @@ const faqs: { category: string; items: FaqItem[] }[] = [
       {
         question: "Can I share LoveVerse content?",
         answer:
-          "You're welcome to share links to LoveVerse content with proper credit and attribution. However, copying or republishing entire articles, quotes, or stories without explicit permission is prohibited.",
+          "Share links to our pages and adapt example messages for personal use. Reusing articles, stories, photos, or attributed quotations may require permission from the relevant rights holder. Credit alone does not grant permission.",
       },
       {
         question: "Are the love quotes original?",
         answer:
-          "Some quotes are originally crafted by our team while others may be attributed to their respective authors where applicable. We always strive to give proper credit for all quoted content.",
+          "Collections include example wording and attributed quotations. Attribution does not mean LoveVerse owns the underlying quotation or can license it for republication. If you find an incorrect attribution or a rights concern, email support with the page URL and source.",
+        link: {"label": "Report an attribution or rights issue", "href": "/contact"},
       },
     ],
   },
@@ -98,7 +103,8 @@ const faqs: { category: string; items: FaqItem[] }[] = [
       {
         question: "Can I submit my own love story?",
         answer:
-          "Yes! We warmly welcome romantic stories and memorable experiences from our amazing community. Selected submissions may be featured on our platform to inspire other couples on their journey.",
+          "Read the submission guidelines, then email a short summary of your story. Get permission from anyone identifiable and avoid sensitive personal details. We may ask for more information; submission does not guarantee publication.",
+        link: {"label": "Read story submission guidelines", "href": "/love-stories/submit"},
       },
       {
         question: "Can I suggest new content ideas?",
@@ -133,12 +139,14 @@ const faqs: { category: string; items: FaqItem[] }[] = [
       {
         question: "Does LoveVerse collect personal information?",
         answer:
-          "Please review our Privacy Policy to learn how information is collected, stored, and used. We take your privacy seriously and implement reasonable safeguards to protect your data.",
+          "Email inquiries and optional services may involve information you choose to share. Google Analytics loads only if you allow it through the analytics preference control. See the Privacy Policy for information about services, storage, and your choices.",
+        link: {"label": "Read our Privacy Policy", "href": "/privacy-policy"},
       },
       {
         question: "How can I contact LoveVerse?",
         answer:
-          "You can reach us through our Contact page for support, feedback, questions, or partnership inquiries. We aim to respond within 1-2 business days.",
+          "Email loveverse.support@gmail.com for support, corrections, and feedback. Include the page URL if reporting an issue. We aim to respond within 1-2 business days, but response times can vary.",
+        link: {"label": "Open contact details", "href": "/contact"},
       },
     ],
   },
@@ -146,7 +154,7 @@ const faqs: { category: string; items: FaqItem[] }[] = [
 
 export default function FAQPage() {
   return (
-    <main className="min-h-screen bg-[#FAF8F7]">
+    <div className="min-h-screen bg-[#FAF8F7]">
 
       {/* ===== HERO SECTION ===== */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F7] via-white to-[#FAF8F7] py-16 sm:py-24 lg:py-32">
@@ -171,7 +179,7 @@ export default function FAQPage() {
             </h1>
 
             <p className="mt-6 mx-auto text-[15px] sm:text-lg lg:text-xl leading-relaxed sm:leading-8 text-[#5F6675] text-center">
-              Everything you need to know about LoveVerse. Can't find what you're looking for? 
+              Everything you need to know about LoveVerse. Can&apos;t find what you&apos;re looking for?
               Feel free to reach out to our team.
             </p>
 
@@ -221,7 +229,7 @@ export default function FAQPage() {
       {/* ===== FAQ ACCORDIONS ===== */}
       <section className="pb-20 sm:pb-28">
         <div className="w-full max-w-6xl mx-auto px-4 sm:px-6">
-          {faqs.map((group, groupIndex) => (
+          {faqs.map((group) => (
             <div
               key={group.category}
               id={group.category.toLowerCase().replace(/\s+/g, "-")}
@@ -243,7 +251,7 @@ export default function FAQPage() {
                     key={index}
                     className="group rounded-[24px] sm:rounded-[32px] bg-white border border-[#F0E6E9] p-5 sm:p-8 shadow-md hover:shadow-xl transition-all duration-300 open:shadow-lg open:border-[#D16D8A]/30"
                   >
-                    <summary className="flex cursor-pointer items-center justify-between list-none gap-4">
+                    <summary className="flex min-h-11 cursor-pointer items-center justify-between list-none gap-4 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8A3C55]">
                       <h2 className="text-[15px] sm:text-lg lg:text-xl font-black text-[#09122C] text-left pr-2">
                         {faq.question}
                       </h2>
@@ -258,7 +266,7 @@ export default function FAQPage() {
                       {faq.link && (
                         <Link
                           href={faq.link.href}
-                          className="mt-3 inline-flex items-center gap-2 text-[#D16D8A] font-bold text-sm hover:text-[#B76E79] transition-colors"
+                          className="mt-3 inline-flex items-center gap-2 text-[#8A3C55] underline underline-offset-4 font-bold text-sm hover:text-[#713047] transition-colors"
                         >
                           {faq.link.label}
                           <ArrowRight className="w-3.5 h-3.5" />
@@ -291,11 +299,11 @@ export default function FAQPage() {
               </div>
 
               <h2 className="mt-6 sm:mt-8 text-white text-[28px] sm:text-[40px] lg:text-[52px] font-black leading-[0.95] tracking-[-0.04em] text-center">
-                We're Here To Help
+                We&apos;re Here To Help
               </h2>
 
               <p className="mt-4 sm:mt-6 text-white/60 text-sm sm:text-base lg:text-lg mx-auto leading-7 sm:leading-8 text-center">
-                Can't find the answer you're looking for? Our team is ready to assist you 
+                Can&apos;t find the answer you&apos;re looking for? Our team is ready to assist you
                 with any questions, concerns, or feedback you may have.
               </p>
 
@@ -320,6 +328,6 @@ export default function FAQPage() {
         </div>
       </section>
 
-    </main>
+    </div>
   );
 }

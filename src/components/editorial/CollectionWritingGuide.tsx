@@ -1,0 +1,27 @@
+type Props = { route: string; kind: "message" | "quote" };
+const contexts = [
+  { test: /apolog|sorry|forgive/, heading: "Make the apology specific", example: "I interrupted you yesterday and dismissed what you were saying. I am sorry. Next time I will let you finish before I respond.", advice: "Name your action and its effect, offer a realistic change, and leave the other person free to respond. A gift or affectionate line does not replace accountability or require forgiveness." },
+  { test: /sympathy|condolence|grief/, heading: "Offer support without explaining the loss", example: "I am thinking of you and your family. I can bring dinner on Thursday if that would help; there is no need to reply now.", advice: "Avoid assumptions about faith, recovery or how someone should feel. Offer one practical form of help you can actually provide, and do not ask them to comfort you." },
+  { test: /long-distance|missing|miss-you/, heading: "Turn missing someone into a small plan", example: "I missed our kitchen conversations today. Could we make tea together on a call this Sunday?", advice: "Mention a shared routine and suggest a realistic time to reconnect. Keep the invitation flexible; a delayed reply does not make a message unsuccessful." },
+  { test: /anniversary|marriage|wedding/, heading: "Anchor the line in a shared memory", example: "Another year together, and I still think about that rainy walk when we missed the bus and laughed all the way home.", advice: "Choose a memory both of you welcome, add one thing you appreciate now, and check names, dates and relationship milestones before putting the words in a card or public caption." },
+  { test: /birthday/, heading: "Celebrate the person beyond the occasion", example: "Happy birthday, Maya. The way you make time for your friends is one of my favourite things about you. I hope today gives you the same care.", advice: "Replace a broad compliment with a trait you have actually seen. Match the tone to your relationship and avoid age jokes or personal details the recipient would not want shared." },
+  { test: /good-morning|good-night/, heading: "Make an everyday greeting sound like you", example: "Good morning. I know your presentation is today, and I am cheering you on. Tell me how it goes when you have time.", advice: "Add a real detail from the recipient's day, keep the message short if they are busy, and do not turn a warm greeting into an expectation of an immediate reply." },
+  { test: /sad|breakup|heartbreak/, heading: "Express the feeling without applying pressure", example: "I am sad about how things ended, and I am taking time to process it. I wish you well and will respect the space we agreed on.", advice: "A private journal may be a better place for a painful draft than a public post. Respect requests for no contact and avoid using an emotional line to demand a response or reconciliation." },
+  { test: /proposal|engagement/, heading: "Use words that leave room for a real response", example: "I love the everyday life we are building, especially how we show up for each other. I would like to keep choosing that life with you.", advice: "Use a proposal line only after discussing your future together. A public speech or surprise should fit the other person's preferences and leave them free to answer honestly." },
+  { test: /funny|caption|instagram/, heading: "Check the audience before posting", example: "Still my favourite person to share the last slice with. Happy anniversary to us.", advice: "Pick a joke you both enjoy. Ask before posting private photographs, avoid embarrassing details, and read the caption with the image so the meaning is clear without extra context." },
+  { test: /thank|appreciation/, heading: "Say what the kindness changed", example: "Thank you for staying on the phone while I waited for the news. Having someone there made a difficult evening feel less lonely.", advice: "Name the act, describe its effect, and keep the thanks separate from a new request. A specific sentence is usually more meaningful than a larger claim about someone being perfect." },
+];
+export default function CollectionWritingGuide({ route, kind }: Props) {
+  const context = contexts.find((item) => item.test.test(route)) ?? {
+    heading: "Add a detail only you could write",
+    example: "I love how you save the window seat for me. Small things like that make our ordinary days feel cared for.",
+    advice: "Choose one true detail about the person, explain why it matters to you, and read the draft aloud. Remove promises you cannot keep and words that feel more intense than the relationship you actually have."
+  };
+  return <section className="mx-auto my-10 w-full max-w-6xl rounded-2xl border border-[#EDE8E2] bg-white p-5 sm:p-8 text-[#1B1B1B]">
+    <h2 className="text-xl sm:text-2xl font-serif mb-4">{context.heading}</h2>
+    <p className="text-sm leading-7 text-slate-600">{context.advice}</p>
+    <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-slate-500">Example to adapt</p>
+    <blockquote className="mt-2 border-l-2 border-[#D4AF37] pl-4 text-sm leading-7">{context.example}</blockquote>
+    {kind === "quote" && <p className="mt-4 text-sm leading-7 text-slate-600">If a line names an author, verify the wording and attribution in a reliable source before reusing it publicly. For an uncredited line, do not invent an author. For commercial reuse, check the relevant rights and permissions.</p>}
+  </section>;
+}

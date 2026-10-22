@@ -149,7 +149,7 @@ export const romanticLoveQuotes = [
   "You are the love that makes my heart complete.",
   "Your love fills my life with endless blessings.",
   "I am so grateful to have you in my life.",
-  "You are the best thing that has ever happened to me.",
+
   "Your love makes every day feel special.",
   "I love you with all my heart and soul.",
   "You are the most romantic dream I have ever had.",
@@ -158,9 +158,9 @@ export const romanticLoveQuotes = [
   "You are the love of my life and my best friend.",
   "Your love makes my world complete.",
   "I will love you until the end of time.",
-  "You are the sweetest love I have ever known.",
+
   "Your love fills my heart with endless joy and peace.",
-  "Every day with you is a beautiful adventure.",
+
   "You are the love that makes my life complete.",
   "Your love is the most precious gift I have ever received.",
   "I want to spend every moment of my life with you.",
@@ -191,43 +191,43 @@ export const romanticLoveQuotes = [
   "You are the love of my life and my everything.",
   "Your love fills my world with endless happiness and peace.",
   "I love you more than words can ever express.",
-  "You are the most romantic person I have ever met.",
+
   "Your love makes everything in my life beautiful and meaningful.",
   "Every moment with you is a treasure I hold close to my heart.",
-  "You are the love that makes my life complete.",
-  "Your love is the most precious gift I have ever received.",
+
+
   "I want to spend every moment of my life loving you.",
-  "You are the most beautiful love story I have ever known.",
+
   "Your love makes every day feel like a beautiful dream.",
   "I am forever grateful for the love we share.",
-  "You are the best thing that has ever happened to me.",
+
   "Your love is the sweetest melody in the song of my life.",
   "Every moment with you is a beautiful gift from heaven.",
-  "You are the love that makes my soul complete.",
-  "Your love fills my life with endless joy and happiness.",
+
+
   "I will love you with all my heart until the end of time.",
-  "You are the most romantic dream I have ever had.",
+
   "Your love makes everything in life feel possible and beautiful.",
   "Every day with you is a blessing I treasure deeply.",
-  "You are the love that makes my world complete.",
+
   "Your love is the greatest gift life has given me.",
   "I want to spend forever making you feel loved.",
   "You are the most beautiful person I have ever known.",
   "Your love makes my heart feel complete and happy.",
   "Every moment with you is a beautiful memory I will always treasure.",
   "You are the love of my life and my forever soulmate.",
-  "Your love fills my world with endless happiness.",
+
   "I love you more than all the stars in the universe.",
   "You are the most romantic gift life has blessed me with.",
   "Your love makes everything in my life meaningful.",
   "Every moment with you is a treasure I hold dear forever.",
   "You are the love that makes my life complete and beautiful.",
-  "Your love is the most precious gift I have ever received.",
+
   "I want to spend every moment of my life with you by my side.",
   "You are the most beautiful love story I have ever experienced.",
   "Your love makes every day feel like a beautiful fairy tale.",
   "I am forever grateful to have you in my life.",
-  "You are the best part of my every day.",
+
   "Your love is the sweetest song my heart has ever heard.",
   "Every moment with you is a beautiful gift I cherish.",
   "You are the love that makes my soul complete and happy.",
@@ -239,26 +239,26 @@ export const romanticLoveQuotes = [
   "You are the love that makes my world beautiful and complete.",
   "Your love is the greatest gift I have ever known.",
   "I want to spend forever proving how much I love you.",
-  "You are the most beautiful person inside and out.",
+
   "Your love makes my heart feel whole again.",
   "Every moment with you is a treasure I will always cherish.",
   "You are the love of my life, my best friend, and my everything.",
-  "Your love fills my world with endless happiness and peace.",
+
   "I love you more than anything in this world and beyond.",
-  "You are the most romantic person I have ever known.",
-  "Your love makes everything in my life beautiful and meaningful.",
+
+
   "Every moment with you is a blessing I treasure deeply in my heart.",
   "You are the love that makes my life complete and joyful.",
-  "Your love is the most precious gift I have ever received.",
+
   "I want to spend every moment of my life making you smile.",
-  "You are the most beautiful love story I have ever known.",
+
   "Your love makes every day feel like a beautiful dream come true.",
   "I am forever grateful for the love we share together.",
   "You are the best thing that has ever happened to my life.",
   "Your love is the sweetest melody that plays in my heart.",
-  "Every moment with you is a beautiful gift from above.",
+
   "You are the love that makes my soul complete and whole.",
-  "Your love fills my life with endless joy and happiness.",
+
   "I will love you with all my heart and soul forever.",
   "You are the most romantic dream I have ever dreamed.",
   "Your love makes everything in life feel possible and magical.",
@@ -266,8 +266,8 @@ export const romanticLoveQuotes = [
   "You are the love that makes my world beautiful and bright.",
   "Your love is the greatest gift I have ever received in life.",
   "I want to spend forever wrapped in your love.",
-  "You are the most beautiful person I have ever known.",
-  "Your love makes my heart feel complete and happy.",
+
+
   "Every moment with you is a beautiful memory I will always hold.",
   "You are the love of my life and my forever best friend.",
   "Your love fills my world with endless happiness and blessings.",
@@ -275,17 +275,17 @@ export const romanticLoveQuotes = [
   "You are the most romantic gift life has ever given me.",
   "Your love makes everything in my life meaningful and beautiful.",
   "Every moment with you is a treasure I will always keep close.",
-  "You are the love that makes my life complete and joyful.",
-  "Your love is the most precious gift I have ever received.",
+
+
   "I want to spend every moment of my life loving you deeply.",
-  "You are the most beautiful love story I have ever experienced.",
+
   "Your love makes every day feel like a beautiful adventure.",
-  "I am forever grateful to have you by my side.",
+
   "You are the best part of my life and my heart.",
   "Your love is the sweetest song my soul has ever heard.",
   "Every moment with you is a beautiful gift I cherish deeply.",
-  "You are the love that makes my soul complete and happy.",
-  "Your love fills my life with endless joy and happiness.",
+
+
   "I will love you with all my heart until the end of forever.",
   "You are the most romantic dream I have ever had come true.",
   "Your love makes everything in life feel beautiful and possible.",
@@ -297,21 +297,21 @@ export const romanticLoveQuotes = [
   "Your love makes my heart feel whole and complete.",
   "Every moment with you is a beautiful memory I will always cherish.",
   "You are the love of my life, my soulmate, and my everything.",
-  "Your love fills my world with endless happiness and peace.",
+
   "I love you more than anything in this universe and beyond.",
   "You are the most romantic person I have ever known in my life.",
-  "Your love makes everything in my life beautiful and meaningful.",
+
   "Every moment with you is a blessing I treasure deeply in my soul.",
-  "You are the love that makes my life complete and joyful.",
-  "Your love is the most precious gift I have ever received.",
-  "I want to spend every moment of my life with you by my side.",
-  "You are the most beautiful love story I have ever experienced.",
+
+
+
+
   "Your love makes every day feel like a beautiful fairy tale come true.",
   "I am forever grateful to have you in my life and my heart.",
   "You are the best thing that has ever happened to my world.",
   "Your love is the sweetest melody that plays in my soul.",
   "Every moment with you is a beautiful gift from heaven above.",
-  "You are the love that makes my soul complete and whole.",
-  "Your love fills my life with endless joy and happiness.",
+
+
   "I will love you with all my heart and soul forever and always."
 ];

@@ -152,7 +152,7 @@ export const anniversaryQuotes = [
   "You make forever feel like home.",
   "Every year together feels more meaningful.",
 
-  "You are my once-in-a-lifetime kind of love.",
+
   "Our love deserves every celebration in the world.",
   "You are still my safest place.",
   "Forever feels beautiful with you beside me.",
@@ -172,14 +172,14 @@ export const anniversaryQuotes = [
   "You are my forever heartbeat.",
   "Your love feels like poetry written for my soul.",
   "I would still choose you in every lifetime.",
-  "You are the forever my heart searched for.",
+
 
   "Our love remains beautiful through every challenge.",
   "You are my greatest adventure and my safest home.",
   "Every year with you feels like a blessing.",
   "You are still the best chapter of my life.",
   "Your love gives meaning to every moment.",
-  "Forever sounds perfect when it includes you.",
+
   "You are my favorite memory and my brightest future.",
   "Every anniversary deepens the love I feel for you.",
   "You are the melody my heart never stops hearing.",
@@ -193,14 +193,14 @@ export const anniversaryQuotes = [
   "The best years of my life are spent loving you.",
   "You are still my favorite person to come home to.",
   "Every year together becomes more precious.",
-  "You are my forever kind of happiness.",
+
   "Love becomes stronger when it’s built with trust.",
 
-  "You are the person my soul feels safest with.",
+
   "Every anniversary is another page of our forever story.",
   "You are still the light of my life.",
   "Your love is the greatest gift I’ve ever known.",
-  "You are my forever dream come true.",
+
   "Our hearts still beat for each other after all this time.",
   "You make love feel effortless and pure.",
   "Every year with you feels more magical.",
@@ -225,8 +225,8 @@ export const anniversaryQuotes = [
   "You are my forever favorite chapter.",
   "Your love fills my heart with endless warmth.",
   "Every year with you feels like destiny fulfilled.",
-  "You are my forever safe harbor.",
-  "Our love continues to bloom beautifully with time.",
+
+
   "You are still the greatest blessing of my life.",
   "You are still the first thought my heart runs to every morning.",
   "Every anniversary feels like a celebration of destiny.",
@@ -257,14 +257,14 @@ export const anniversaryQuotes = [
   "Love became real to me because of you.",
   "You are the dream my soul never wants to wake from.",
   "Every anniversary proves our hearts were meant to meet.",
-  "You are my forever kind of happiness.",
+
   "The beauty of forever finally made sense with you.",
   "You still make my heart race after all these years.",
 
   "You are my forever chapter that never ends.",
   "Every year together becomes more meaningful than the last.",
   "Your love still feels like sunshine to my soul.",
-  "You are the reason my life feels complete.",
+
   "Our love is the kind people write stories about.",
   "You are still my favorite person to hold onto.",
   "Every anniversary feels like reliving our sweetest moments.",
@@ -368,7 +368,7 @@ export const anniversaryQuotes = [
   "You are my forever answer to loneliness.",
   "The years only made our love more extraordinary.",
   "Every year with you feels like another blessing unfolding.",
-  "You are still my sweetest forever dream.",
+
 
   "Your love remains the brightest part of my world.",
   "Every anniversary feels like falling in love once again.",
@@ -383,9 +383,9 @@ export const anniversaryQuotes = [
 
   "You are my forever heartbeat and home.",
   "Every year beside you becomes more precious to me.",
-  "Your love still feels like the sweetest miracle.",
+
   "You are my forever source of light.",
-  "Every anniversary honors the beauty of our connection.",
+
   "You still make my heart race after all this time.",
   "You are my forever safest place.",
   "The love we share feels written among the stars.",
@@ -394,9 +394,9 @@ export const anniversaryQuotes = [
 
   "Your love remains the greatest treasure of my life.",
   "Every anniversary feels like another promise renewed.",
-  "You are my forever reason to believe in love.",
+
   "The years may pass, but my love never weakens.",
-  "Every moment with you feels like home.",
+
   "You are still the person I want every tomorrow with.",
   "Our love story continues to grow more beautiful.",
   "You are my forever blessing and joy.",
@@ -407,22 +407,22 @@ export const anniversaryQuotes = [
   "Every year with you feels worth celebrating endlessly.",
   "Your love still fills my heart with peace.",
   "You are the forever my soul always hoped for.",
-  "Every anniversary deepens the love I feel for you.",
+
   "You are still the miracle I thank life for.",
   "Our love remains steady through every season.",
-  "You are my forever dream come true.",
+
   "Every year together becomes another timeless memory.",
   "You still make my heart believe in forever.",
 
   "You are my forever source of comfort and warmth.",
   "The beauty of our love grows with every year.",
   "Every anniversary reminds me that true love lasts.",
-  "You are still my favorite person to come home to.",
+
   "Our love feels gentle, strong, and eternal.",
   "You are my forever answer to every fear.",
   "Every year with you feels more meaningful than the last.",
   "You still make my soul feel understood.",
-  "You are my forever kind of beautiful.",
+
   "Every anniversary celebrates a bond time cannot break.",
 
   "Your love still feels like sunshine after rain.",
@@ -430,13 +430,13 @@ export const anniversaryQuotes = [
   "Every year together feels like another miracle.",
   "You are still the person my heart chooses first.",
   "Our love continues to bloom through every season.",
-  "You are my forever favorite memory.",
+
   "Every anniversary feels like another page of destiny.",
   "You still make life feel magical to me.",
   "You are my forever greatest blessing.",
   "Every year with you feels softer and sweeter.",
 
-  "Your love remains the calm my heart depends on.",
+
   "You are my forever person in every lifetime.",
   "Every anniversary celebrates the beauty of staying together.",
   "You still make me believe in endless love.",
@@ -445,9 +445,9 @@ export const anniversaryQuotes = [
   "Every year together reminds me how deeply I adore you.",
   "You are still my favorite forever promise.",
   "Our love remains rare, timeless, and true.",
-  "You are my forever reason to feel grateful.",
 
-  "Every anniversary feels like another dream fulfilled.",
+
+
   "You still make my world feel softer and brighter.",
   "You are my forever favorite chapter in life.",
   "Every year with you strengthens my heart.",
@@ -455,7 +455,7 @@ export const anniversaryQuotes = [
   "You are my forever light through every darkness.",
   "Every anniversary reminds me that loving you was destiny.",
   "You still make my heart feel at home.",
-  "You are my forever once-in-a-lifetime love.",
+
   "Every year beside you becomes another beautiful forever."
 ];
 

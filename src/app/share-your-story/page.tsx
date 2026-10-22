@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
-import { getSEOTitle } from '@/lib/seo-utils';
 import LoveVerseIntroPage from "@/components/landing/LoveVerseIntroPage";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Share Your Love Story on LoveVerse | Couple Stories & Memories",
+  title: "Custom Love Story & Surprise Pages | LoveVerse",
 
   description:
-    "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Share your journey with the world.",
+    "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Contact the team to discuss scope, delivery and sharing preferences.",
   
     openGraph: {
-      title: "Share Your Love Story on LoveVerse | Couple Stories & Memories",
-      description: "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Share your journey with the world.",
+      title: "Custom Love Story & Surprise Pages | LoveVerse",
+      description: "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Contact the team to discuss scope, delivery and sharing preferences.",
       url: "https://www.myloveverse.com/share-your-story",
       type: "website",
       siteName: "LoveVerse",
@@ -20,7 +18,7 @@ export const metadata: Metadata = {
           url: "/og/share-your-story.jpg",
           width: 1200,
           height: 630,
-          alt: "Share Your Love Story on LoveVerse | Couple Stories & Memories",
+          alt: "Custom Love Story & Surprise Pages | LoveVerse",
         },
       ],
     },
@@ -30,8 +28,8 @@ export const metadata: Metadata = {
 
     twitter: {
       card: "summary_large_image",
-      title: "Share Your Love Story on LoveVerse | Couple Stories & Memories",
-      description: "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Share your journey with the world.",
+      title: "Custom Love Story & Surprise Pages | LoveVerse",
+      description: "Create beautiful proposal pages, romantic anniversary stories, birthday memories and cinematic love experiences with LoveVerse. Contact the team to discuss scope, delivery and sharing preferences.",
       images: ["/og/share-your-story.jpg"],
     },
 };

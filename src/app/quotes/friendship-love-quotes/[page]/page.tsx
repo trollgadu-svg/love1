@@ -8,7 +8,7 @@ import { friendshipQuotes } from "../friendshipQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Beautiful Friendship Quotes for Friends | LoveVerse","2":"Heart Touching Best Friend Quotes That Make You Cry | LoveVerse","3":"Emotional Friendship Messages for Your Bestie | LoveVerse","4":"Deep Friendship Quotes About True Bonds | LoveVerse"};
+const pageTitles: Record<number, string> = {"1":"453 Beautiful Friendship Quotes for Friends | LoveVerse","2":"Heart Touching Best Friend Quotes That Make You Cry | LoveVerse","3":"Emotional Friendship Messages for Your Bestie | LoveVerse","4":"Deep Friendship Quotes About True Bonds | LoveVerse"};
 
 const pageDescriptions: Record<number, string> = {"1":"Explore beautiful friendship quotes, heart touching best friend messages, emotional friendship captions, deep true friend sayings, and meaningful words for your bestie.","2":"Heart touching best friend quotes that express the depth of your bond, the gratitude for their presence, and the beautiful truth that some friends are truly soulmates.","3":"Emotional friendship messages for your bestie that celebrate the laughs, the tears, and the unwavering support that defines a friendship strong enough to last a lifetime.","4":"Deep friendship quotes about true bonds that honor the rare connection between souls who found each other and became chosen family, standing by each other through everything."};
 
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -66,7 +66,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Beautiful Friendship Quotes",
+          name: "453 Beautiful Friendship Quotes",
           description: "Explore beautiful friendship quotes, heart touching best friend messages, emotional friendship captions, deep true friend sayings, and meaningful words for your bestie.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

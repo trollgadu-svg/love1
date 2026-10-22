@@ -238,13 +238,13 @@ export const instagramCaptions = [
   "You are my favorite part of life. 🌟 #FavoritePartOfLife",
   "My heart dances with joy for you. 💃 #HeartDances",
   "Celebrating another chapter with you. 📖 #AnotherChapter",
-  "You make my world brighter always. ⭐ #WorldBrighter",
+
   "My forever person is you. 💑 #ForeverPersonIsYou",
   "You are my blessing every day. 🙏 #BlessingEveryDay",
   "Together, we are meant to be always. ✨ #MeantToBeAlways",
   "You are my greatest joy forever. 🌺 #GreatestJoy",
   "A love that only grows stronger. 📈 #StrongerLove",
-  "You are my forever favorite hello. 👋 #FavoriteHello",
+
   "My love for you never ends. ♾️ #LoveNeverEnds",
   "You are my peace and my joy. 🕊️🌺 #PeaceAndJoy",
   "Celebrating forever with you always. 💑 #ForeverWithYou",
@@ -253,7 +253,7 @@ export const instagramCaptions = [
   "You are my home and my heart. 🏡❤️ #HomeAndHeart",
   "With you, every moment is precious. 💎 #EveryMomentPrecious",
   "A love worth celebrating every day. 🎉 #CelebrateEveryDay",
-  "You are my greatest love story. 📖 #GreatestLoveStory",
+
   "My heart belongs to you always. 💕 #HeartBelongsToYou",
   "Celebrating the journey of us. 🚀 #JourneyOfUs",
   "You make every day special always. 🌟 #EveryDaySpecial",
@@ -265,9 +265,9 @@ export const instagramCaptions = [
   "You are my everything forevermore. 💕 #EverythingForevermore",
   "My life is beautiful with you. 🌺 #BeautifulLifeWithYou",
   "Celebrating another year of forever. 🥂 #AnotherYearOfForever",
-  "You make my world complete always. 🌍 #WorldComplete",
+
   "My partner in love and life forever. 💑 #LoveAndLifePartner",
-  "You are my greatest happiness always. 🌈 #GreatestHappiness",
+
   "With you, forever feels like home. 🏡 #ForeverFeelsLikeHome",
   "You are my favorite love story always. 📖 #FavoriteLoveStory",
   "A love that grows more beautiful daily. 🌹 #MoreBeautifulDaily",
@@ -279,7 +279,7 @@ export const instagramCaptions = [
   "Together, we create forever memories. 📸 #ForeverMemories",
   "You are my greatest treasure always. 💎 #GreatestTreasureAlways",
   "A love that never fades away. 🌹 #NeverFades",
-  "You are my forever favorite chapter. 📖 #FavoriteChapter",
+
   "My love for you grows stronger daily. 📈 #LoveGrowsStronger",
   "You are my safe place and my home. 🛡️🏡 #SafePlaceAndHome",
   "Celebrating us, today and forever. 💑 #UsTodayAndForever",
@@ -297,7 +297,7 @@ export const instagramCaptions = [
   "Together, we are stronger forever. 💪 #StrongerForever",
   "You are my joy and my happiness. 🌺😊 #JoyAndHappiness",
   "A love that lasts a lifetime always. ⏳ #LastsALifetime",
-  "You are my favorite forever memory. 📸 #FavoriteMemory",
+
   "My life is better because of you. 💕 #LifeBetterBecauseOfYou",
   "Celebrating the beautiful journey with you. 🚀 #BeautifulJourneyWithYou",
   "You make every season beautiful always. 🌸🍂❄️☀️ #AllSeasonsBeautiful",
@@ -307,15 +307,15 @@ export const instagramCaptions = [
   "A love story that gets better with time. ⏳ #LoveStoryGetsBetter",
   "You are my forever favorite person. 👤 #ForeverFavoritePerson",
   "My heart is full because of you. ❤️ #HeartFull",
-  "You are my home and my peace. 🏡🕊️ #HomeAndPeace",
+
   "Celebrating forever with my love. 💑 #ForeverWithMyLove",
   "You make life worth everything always. 🌟 #WorthEverything",
   "My partner in every adventure forever. 🌄 #AdventurePartner",
   "You are my greatest happiness always. 🌈 #GreatestHappinessAlways",
-  "Together, we are unstoppable always. 💪 #UnstoppableAlways",
-  "You are my sunshine every day. ☀️ #DailySunshine",
+
+
   "A love like ours is one of a kind. 💎 #OneOfAKind",
-  "You are my everything forevermore. 💕 #EverythingForevermore",
+
 ];
 
 // Instagram Anniversary Captions - shorter versions for hashtags
@@ -473,7 +473,7 @@ export const instagramAnniversaryCaptions = [
   "You are my forever dream come true. 🌟",
   "My life is better with you. 💕",
   "Celebrating another year of love. 🎉",
-  "My partner in everything forever. 💑",
+
   "You are my forever favorite chapter. 📖",
   "You are my everything, my all. 💗",
   "A love story that never ends. 📖",
@@ -496,9 +496,9 @@ export const instagramAnniversaryCaptions = [
   "You are my favorite part of life. 🌟",
   "My heart dances with joy for you. 💃",
   "Celebrating another chapter with you. 📖",
-  "You make my world brighter always. ⭐",
+
   "My forever person is you. 💑",
-  "You are my blessing every day. 🙏",
+
   "Together, we are meant to be always. ✨",
   "You are my greatest joy forever. 🌺",
   "A love that only grows stronger. 📈",
@@ -520,7 +520,7 @@ export const instagramAnniversaryCaptions = [
   "My partner in love and life forever. 💑",
   "With you, forever feels like home. 🏡",
   "A love that grows more beautiful daily. 🌹",
-  "My heart is full of love for you. 💗",
+
   "You make every moment magical always. ✨",
   "My best friend and my soulmate forever. 👫",
   "You are my blessing and my joy. 🙏🌺",
@@ -529,14 +529,14 @@ export const instagramAnniversaryCaptions = [
   "My love for you grows stronger daily. 📈",
   "You are my safe place and my home. 🛡️🏡",
   "You make life beautiful every day. 🌺",
-  "My forever partner in everything. 👫",
+
   "You are my heart's true desire always. 💗",
   "With you, every day is a gift. 🎁",
   "My soulmate and my best friend forever. 👫",
   "You are my peace and my passion. 🕊️🔥",
   "You make my world brighter forever. ⭐",
   "My heart belongs to you always. 💕",
-  "Together, we are stronger forever. 💪",
+
   "You are my joy and my happiness. 🌺😊",
   "A love that lasts a lifetime always. ⏳",
   "My life is better because of you. 💕",
@@ -546,11 +546,11 @@ export const instagramAnniversaryCaptions = [
   "You are my greatest blessing forever. 🙏",
   "A love story that gets better with time. ⏳",
   "You are my forever favorite person. 👤",
-  "You are my home and my peace. 🏡🕊️",
+
   "Celebrating forever with my love. 💑",
   "My partner in every adventure forever. 🌄",
   "Together, we are unstoppable always. 💪",
-  "You are my sunshine every day. ☀️",
+
   "A love like ours is one of a kind. 💎",
-  "You are my everything forevermore. 💕",
+
 ];

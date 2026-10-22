@@ -20,6 +20,7 @@ export function SearchBar({ placeholder = "Search articles..." }: SearchBarProps
     <form onSubmit={handleSubmit} className="relative mb-8">
       <input
         type="text"
+        aria-label={placeholder}
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         placeholder={placeholder}

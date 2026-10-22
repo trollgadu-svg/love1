@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { SmartImage } from '@/components/ui/SmartImage';
@@ -274,14 +276,7 @@ function getStructuredData() {
         '@id': `${BASE_URL}/#website`,
         name: 'LoveVerse',
         url: BASE_URL,
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: {
-            '@type': 'EntryPoint',
-            urlTemplate: `${BASE_URL}/search?q={search_term_string}`,
-          },
-          'query-input': 'required name=search_term_string',
-        },
+
       },
     ],
   };
@@ -1246,6 +1241,6 @@ export default function AnniversaryGiftsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(getStructuredData()) }}
       />
-    </main>
+    <GiftDecisionNotes category="anniversary-gifts" /></main>
   );
 }

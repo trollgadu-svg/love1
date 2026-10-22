@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { Metadata } from 'next'
 import Link from 'next/link';
 import { Heart, Gift, Sparkles, ArrowRight, Star, Award, TrendingUp, Calendar, Search, Quote } from 'lucide-react';
@@ -441,6 +443,6 @@ export default function Under5000Page() {
 
       {/* ═══ GIFT FINDER ═══ */}
       <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect gift under ₹5,000 based on personality, occasion, and relationship stage." />
-    </main>
+    <GiftDecisionNotes category="under-5000" /></main>
   );
 }

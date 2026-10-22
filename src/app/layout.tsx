@@ -4,7 +4,7 @@ import "./globals.css";
 
 import { Toaster } from "react-hot-toast";
 import { SkipLink } from "./skip-link";
-import Script from "next/script";
+import AnalyticsConsent from "@/components/analytics/AnalyticsConsent";
 
 import {
   Poppins,
@@ -168,7 +168,7 @@ function GlobalSchemas() {
       "@type": "Organization",
       name: "LoveVerse",
       url: "https://www.myloveverse.com",
-      logo: "https://www.myloveverse.com/LoveVerse.png",
+      logo: "https://www.myloveverse.com/logo.png",
       description:
         "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
       sameAs: [
@@ -183,14 +183,6 @@ function GlobalSchemas() {
       name: "LoveVerse",
        alternateName: ["LoveVerse", "MyLoveVerse"],
       url: "https://www.myloveverse.com",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: {
-          "@type": "EntryPoint",
-          urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}",
-        },
-        "query-input": "required name=search_term_string",
-      },
     },
   ];
 
@@ -211,23 +203,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${poppins.variable} ${playfair.variable}`} suppressHydrationWarning>
       <body className="font-sans antialiased">
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-EHG2B1TK40"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){window.dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-EHG2B1TK40');
-          `}
-        </Script>
         <SkipLink />
         <GlobalSchemas />
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
+        <AnalyticsConsent />
         <Toaster position="top-center" />
       </body>
     </html>

@@ -119,8 +119,8 @@ export const morning_texts_for_her = [
   "The happiest future I can imagine is one where every morning begins with you.",
   "Your love has made every part of my life more meaningful.",
   "Good morning! Never doubt how deeply you're loved and appreciated.",
-  "You inspire me to become a better person every single day.",
-  "I hope your heart feels as peaceful as the morning sky.",
+
+
   "Every morning begins with one beautiful thought—you.",
   "Good morning to the woman who makes ordinary days unforgettable.",
   "I hope today rewards your kindness with unexpected happiness.",

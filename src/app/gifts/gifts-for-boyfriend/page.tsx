@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import type { Metadata } from "next";
 import Link from "next/link";
 import ClientInteractive from "./ClientInteractive";
@@ -570,6 +572,6 @@ export default function GiftsForBoyfriendPage() {
           </div>
         </div>
       </section>
-    </main>
+    <GiftDecisionNotes category="gifts-for-boyfriend" /></main>
   );
 }

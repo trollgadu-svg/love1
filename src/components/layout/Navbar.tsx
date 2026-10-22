@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   Sparkles,
   Menu,
@@ -436,6 +436,8 @@ const NAV_SECTIONS: NavSection[] = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const menuPanelRef = useRef<HTMLDivElement>(null);
+  const menuTriggerRef = useRef<HTMLButtonElement>(null);
   const [expandedSections, setExpandedSections] = useState<Set<string>>(new Set());
 
   useEffect(() => {
@@ -454,6 +456,41 @@ export default function Navbar() {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
+    };
+  }, [open]);
+
+  useEffect(() => {
+    if (!open) return;
+    const panel = menuPanelRef.current;
+    const trigger = menuTriggerRef.current;
+    if (!panel) return;
+    const focusable = () => Array.from(panel.querySelectorAll<HTMLElement>(
+      'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])'
+    )).filter((element) => !element.closest("[inert]") && element.getClientRects().length > 0);
+    (focusable()[0] ?? panel).focus({ preventScroll: true });
+    const containFocus = (event: KeyboardEvent) => {
+      if (event.key !== "Tab") return;
+      const elements = focusable();
+      const first = elements[0];
+      const last = elements[elements.length - 1];
+      if (!first || !last) {
+        event.preventDefault();
+        panel.focus({ preventScroll: true });
+      } else if (!panel.contains(document.activeElement)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      } else if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", containFocus);
+    return () => {
+      document.removeEventListener("keydown", containFocus);
+      if (trigger?.isConnected) trigger.focus({ preventScroll: true });
     };
   }, [open]);
 
@@ -516,6 +553,9 @@ export default function Navbar() {
           <div className="ml-0 z-[10002]">
             <button
               type="button"
+              ref={menuTriggerRef}
+              aria-expanded={open}
+              aria-controls="site-navigation-panel"
               aria-label={open ? "Close menu" : "Open menu"}
               onClick={() => setOpen((prev) => !prev)}
               className="relative z-[10001] w-12 h-12 rounded-full border border-[#ff2f7b]/20 bg-white/5 flex items-center justify-center hover:bg-[#ff2f7b]/10 transition-colors duration-200"
@@ -532,6 +572,8 @@ export default function Navbar() {
 
       {/* ── MOBILE SIDEBAR ──────────────────────────────────────────── */}
       <div
+        inert={!open}
+        aria-hidden={!open}
         className={`fixed inset-0 z-[9999] transition-all duration-500 ${
           open
             ? "opacity-100 pointer-events-auto"
@@ -548,6 +590,12 @@ export default function Navbar() {
 
         {/* SIDEBAR */}
         <div
+          id="site-navigation-panel"
+          ref={menuPanelRef}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Site navigation"
+          tabIndex={-1}
           className={`fixed top-0 left-0 z-[10000] h-screen w-[84%] max-w-[340px] md:w-[340px] bg-gradient-to-b from-white via-[#faf7f2] to-[#f7f4ef] backdrop-blur-2xl border-r border-[#ff2f7b]/15 shadow-[0_25px_70px_rgba(0,0,0,0.16)] flex flex-col transform transition-all duration-500 ease-[cubic-bezier(0.32,0.94,0.6,1)] ${
             open
               ? "translate-x-0 opacity-100"
@@ -575,8 +623,10 @@ export default function Navbar() {
                 </div>
               </div>
               <button
+                type="button"
+                aria-label="Close navigation menu"
                 onClick={() => setOpen(false)}
-                className="w-9 h-9 rounded-full border border-[#ff2f7b]/20 flex items-center justify-center hover:bg-[#ff2f7b]/10 transition-colors"
+                className="w-11 h-11 rounded-full border border-[#ff2f7b]/20 flex items-center justify-center hover:bg-[#ff2f7b]/10 transition-colors"
               >
                 <X size={18} className="text-[#ff2f7b]" />
               </button>
@@ -613,6 +663,7 @@ export default function Navbar() {
                             toggleSection(section.label);
                           }}
                           className="flex items-center justify-center w-10 h-10 mr-1 rounded-xl text-[#ff2f7b]/60 hover:text-[#ff2f7b] hover:bg-[#ff2f7b]/8 transition-all duration-200"
+                          aria-expanded={isExpanded}
                           aria-label={isExpanded ? `Collapse ${section.label}` : `Expand ${section.label}`}
                         >
                           <ChevronRight
@@ -627,6 +678,8 @@ export default function Navbar() {
                     {/* Sub-menu */}
                     {hasSubs && (
                       <div
+                        inert={!isExpanded}
+                        aria-hidden={!isExpanded}
                         className={`overflow-hidden transition-all duration-300 ease-in-out ${
                           isExpanded ? "max-h-[1200px] opacity-100" : "max-h-0 opacity-0"
                         }`}
@@ -644,6 +697,7 @@ export default function Navbar() {
                                 items.push(
                                   <div key={`group-${groupName}`}>
                                     <button
+                                      aria-expanded={isGroupOpen}
                                       onClick={() => toggleGroup(groupName)}
                                       className="w-full flex items-center gap-2 px-3 py-1.5 text-[11px] font-bold text-[#ff2f7b]/60 uppercase tracking-[0.08em] hover:text-[#ff2f7b] transition-colors"
                                     >
@@ -652,7 +706,7 @@ export default function Navbar() {
                                       />
                                       <span>{groupName}</span>
                                     </button>
-                                    <div className={`overflow-hidden transition-all duration-200 ${isGroupOpen ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"}`}>
+                                    <div inert={!isGroupOpen} aria-hidden={!isGroupOpen} className={`overflow-hidden transition-all duration-200 ${isGroupOpen ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"}`}>
                                       <div className="space-y-0.5 pl-1">
                                         {groupItems.map(({ sub, index }) => (
                                           <Link

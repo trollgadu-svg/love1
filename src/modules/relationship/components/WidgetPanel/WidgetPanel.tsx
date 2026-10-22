@@ -279,21 +279,9 @@ function NewsletterWidget() {
           <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
         </svg>
       </div>
-      <h4 className="text-white font-semibold mb-2">Weekly Insights</h4>
-      <p className="text-slate-300 text-sm mb-4">Expert relationship advice delivered to your inbox</p>
-      <form className="space-y-2">
-        <input
-          type="email"
-          placeholder="Enter your email"
-          className="w-full px-3 py-2 rounded-lg border border-white/10 bg-white/5 text-white placeholder-white/30 text-sm focus:outline-none focus:border-rose-500/50"
-        />
-        <button
-          type="submit"
-          className="w-full px-4 py-2 rounded-lg bg-rose-500 text-white text-sm hover:bg-rose-600 transition-colors"
-        >
-          Subscribe
-        </button>
-      </form>
+      <h4 className="text-white font-semibold mb-2">Questions or Corrections?</h4>
+      <p className="text-slate-300 text-sm mb-4">Share feedback with the LoveVerse Editorial Team.</p>
+<Link href="/contact" className="inline-flex min-h-11 items-center px-4 py-2 rounded-lg bg-rose-600 text-white text-sm">Contact LoveVerse</Link>
     </div>
   );
 }

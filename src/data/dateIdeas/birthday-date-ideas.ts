@@ -20,10 +20,10 @@ export const birthdayDateIdeas = [
   bestTime: "Birthday Celebrations",
 
   seoTitle:
-    "25+ Birthday Date Ideas for Couples – Budget to Luxury (2026)",
+    "Birthday Date Ideas for Couples: At-Home, Budget & Day Plans",
 
   seoDescription:
-    "25+ birthday date ideas for couples, from budget-friendly picnics to luxury getaways — surprise breakfasts, adventure dates, spa days, and romantic dinner celebrations to make their day unforgettable.",
+    "Plan a birthday date for your partner: compare at-home celebrations, affordable outings and full-day plans, with preparation tips, budget checks and a backup.",
 
   storyIntro: `
 A birthday is more than just a day.

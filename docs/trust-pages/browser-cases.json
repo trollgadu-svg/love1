@@ -1,0 +1,182 @@
+[
+  {
+    "route": "/contact",
+    "width": 320,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/contact",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/about",
+    "width": 320,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/about",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/editorial-policy",
+    "width": 320,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/editorial-policy",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/faq",
+    "width": 320,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/faq",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": true
+  },
+  {
+    "route": "/disclaimer",
+    "width": 320,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/disclaimer",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/terms-and-conditions",
+    "width": 320,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/terms-and-conditions",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/contact",
+    "width": 390,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/contact",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/about",
+    "width": 390,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/about",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/editorial-policy",
+    "width": 390,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/editorial-policy",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/faq",
+    "width": 390,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/faq",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": true
+  },
+  {
+    "route": "/disclaimer",
+    "width": 390,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/disclaimer",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/terms-and-conditions",
+    "width": 390,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/terms-and-conditions",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/contact",
+    "width": 1280,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/contact",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/about",
+    "width": 1280,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/about",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/editorial-policy",
+    "width": 1280,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/editorial-policy",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/faq",
+    "width": 1280,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/faq",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": true
+  },
+  {
+    "route": "/disclaimer",
+    "width": 1280,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/disclaimer",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  },
+  {
+    "route": "/terms-and-conditions",
+    "width": 1280,
+    "status": 200,
+    "canonical": "https://www.myloveverse.com/terms-and-conditions",
+    "h1Count": 1,
+    "overflow": 0,
+    "errors": [],
+    "faqKeyboardChecked": false
+  }
+]

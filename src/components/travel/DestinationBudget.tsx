@@ -66,7 +66,7 @@ export default function DestinationBudget({
 
             <h3 className="text-[#ff2f7b] font-black text-[clamp(28px,6vw,44px)] tracking-tight">{destination.budget}</h3>
 
-            <p className="mt-6 text-[#5d6475] text-[clamp(15px,1.9vw,18px)] leading-relaxed max-w-2xl mx-auto">Budget requirements vary depending on travel season, accommodation, dining preferences and experiences. Couples can choose from affordable romantic escapes to once-in-a-lifetime luxury honeymoon journeys.</p>
+            <p className="mt-6 text-[#5d6475] text-[clamp(15px,1.9vw,18px)] leading-relaxed max-w-2xl mx-auto">The range above is an indicative editorial estimate, not a live quote. Its trip length and inclusions are not standardised. Request an itemised total for two people covering your exact nights, room type, taxes, meals, flights, local transfers and activities; compare refundable terms before paying. Currency conversions can change.</p>
 
           </div>
 

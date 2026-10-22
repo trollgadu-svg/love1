@@ -94,7 +94,7 @@ const values = [
   {
     icon: Award,
     title: "Editorial Quality",
-    description: "Content is planned, written, and reviewed by the LoveVerse Editorial Team for clarity, accuracy, and usefulness — not optimized for search engines at the expense of readers."
+    description: "Our editorial standards prioritize useful examples, clear limitations, source checking for factual claims, and corrections. Readers can report an error with the page URL through Contact."
   },
   {
     icon: Heart,
@@ -108,13 +108,13 @@ const editorialStandards = [
     icon: BookHeart,
     title: "Who Creates Our Content",
     description:
-      "Content is created by the LoveVerse Editorial Team — in-house writers and editors who specialise in relationship, wedding, and romantic-travel topics. Our relationship articles are informational, not a substitute for professional counseling, and we do not present them as therapy or clinical advice.",
+      "LoveVerse publishes under the LoveVerse Editorial Team byline. The site offers relationship, celebration, gift, and romantic travel content, with AI assistance in parts of the workflow as described in our Editorial Policy. The byline does not imply licensed professional credentials. Relationship articles are informational and do not replace counseling.",
   },
   {
     icon: Users,
     title: "What Readers Can Expect",
     description:
-      "Practical, clearly written guides and inspiration that you can adapt to your own relationship. We review and update content on a rolling basis, and we correct confirmed errors when readers report them.",
+      "Guides and examples that you can adapt to your own relationship. Travel costs and availability can change, and tool results are for entertainment or reflection. Confirm practical details directly before booking or buying.",
   },
   {
     icon: Sparkles,
@@ -126,13 +126,13 @@ const editorialStandards = [
     icon: Infinity,
     title: "Tools & Editorial Content",
     description:
-      "LoveVerse combines free interactive tools (quizzes, calculators, letter generators) with editorial articles. Tools are designed for self-reflection and fun, while articles provide the guidance and context that help you use them well. The two work together to support, not replace, real-world connection.",
+      "Our editorial articles and interactive tools are free to access. Quizzes, calculators, and letter generators are for inspiration, reflection, or entertainment, without diagnostic or predictive guarantees. Optional custom surprise pages are a separate service; confirm the scope and price before ordering.",
   },
 ];
 
 export default function AboutPage() {
   return (
-    <main className="bg-[#FAF8F7] overflow-hidden">
+    <div className="bg-[#FAF8F7] overflow-hidden">
 
       <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F7] via-white to-[#FAF8F7] py-16 sm:py-24 lg:py-32">
         <div className="absolute top-20 right-0 w-[500px] h-[500px] bg-pink-200/15 rounded-full blur-[150px]" />
@@ -216,7 +216,7 @@ export default function AboutPage() {
               </h2>
               <p className="mt-5 text-[#5F6675] leading-8 text-[15px] lg:text-[16px] text-center lg:text-left">
                 Our mission is simple yet profound: help people create beautiful, 
-                meaningful memories that last a lifetime. Whether you're planning 
+                meaningful memories that last a lifetime. Whether you&apos;re planning
                 an elaborate proposal, celebrating an anniversary, sending a heartfelt 
                 quote, or seeking romantic inspiration — LoveVerse is here to elevate 
                 every moment into something truly extraordinary.
@@ -245,7 +245,7 @@ export default function AboutPage() {
             </div>
 
             <h2 className="mt-6 text-[32px] sm:text-[44px] lg:text-[56px] font-black text-[#09122C] tracking-[-0.04em] leading-[0.95] text-center">
-              What You'll Find
+              What You&apos;ll Find
             </h2>
             <p className="mt-4 text-[#5F6675] text-base sm:text-lg text-center">
               Everything you need to create unforgettable romantic moments, all in one place.
@@ -458,6 +458,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-    </main>
+    </div>
   );
 }

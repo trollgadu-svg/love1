@@ -16,6 +16,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import Link from "next/link";
+import AttachmentPractice from "@/components/editorial/AttachmentPractice";
 
 export default function FearfulAvoidantPage() {
   const signs = [
@@ -76,7 +77,7 @@ export default function FearfulAvoidantPage() {
             </p>
             <div className="flex flex-wrap justify-center gap-3 sm:gap-5 mt-6 sm:mt-8">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-300 text-[10px] sm:text-xs font-black uppercase tracking-[0.08em]">
-                <Users className="w-3 h-3" /> ~5% of Population
+                <Users className="w-3 h-3" /> Reflection guide
               </div>
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-white/50 text-[10px] sm:text-xs font-black uppercase tracking-[0.08em]">
                 <Brain className="w-3 h-3" /> High Growth Potential
@@ -202,6 +203,7 @@ export default function FearfulAvoidantPage() {
           </div>
         </div>
       </section>
+      <AttachmentPractice style="fearful-avoidant" />
     </main>
   );
 }

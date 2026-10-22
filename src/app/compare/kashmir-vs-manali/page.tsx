@@ -1,20 +1,18 @@
 import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
 const pageUrl = "https://www.myloveverse.com/compare/kashmir-vs-manali";
 
 import {
-  Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
+  Heart, Sparkles, Gift, Plane, Ship, PartyPopper,
   Gem, ArrowRight, Mountain, Building2, Sailboat,
-  BookOpen, MapPin, Compass, Sun, Camera, Globe, Users, Clock,
+  BookOpen, Globe, Users, Clock,
   CheckCircle, Star, Award, TrendingUp
 } from "lucide-react";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+  title: "Kashmir vs Manali: Honeymoon Planning Comparison | LoveVerse",
   description: "Detailed Kashmir vs Manali comparison for honeymoon 2026 — compare cost, romance, weather, luxury hotels, food scene, and choose the perfect mountain escape for your love story.",
   keywords: [
     "Kashmir vs Manali",
@@ -42,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
-    description: "Compare Kashmir and Manali for your dream honeymoon — expert analysis on cost, romance, weather, hotels and food.",
+    title: "Kashmir vs Manali | LoveVerse",
+    description: "Compare Kashmir and Manali for your dream honeymoon — practical comparison on cost, romance, weather, hotels and food.",
     images: ["https://www.myloveverse.com/images/kashmir-vs-manali-compare.jpg"],
   },
   robots: { index: true, follow: true },
@@ -74,40 +72,66 @@ const faqEntries = [
 ];
 
 const scoreRows = [
-  { feature: "Romance", kashmir: "9/10", manali: "8/10" },
-  { feature: "Adventure", kashmir: "7/10", manali: "9/10" },
-  { feature: "Luxury", kashmir: "9/10", manali: "7/10" },
-  { feature: "Budget", kashmir: "6/10", manali: "8/10" },
-  { feature: "Access", kashmir: "7/10", manali: "8/10" },
-  { feature: "Food", kashmir: "8/10", manali: "8/10" },
+  {
+    "feature": "Route",
+    "kashmir": "Compare Srinagar-only with a multi-base trip",
+    "manali": "Compare town base with outlying stays"
+  },
+  {
+    "feature": "Comfort",
+    "kashmir": "Confirm heating and houseboat arrangements",
+    "manali": "Confirm heating and approach-road access"
+  },
+  {
+    "feature": "Excursions",
+    "kashmir": "Check each road journey and activity status",
+    "manali": "Check route and operator conditions"
+  },
+  {
+    "feature": "Flexibility",
+    "kashmir": "Keep alternatives for disrupted outings",
+    "manali": "Avoid promising snow or a specific activity"
+  }
 ];
 
 const bestForCards = [
   { label: "Best Luxury", value: "Kashmir", emoji: "👑" },
-  { label: "Best Adventure", value: "Manali", emoji: "🏔️" },
+  { label: "Best Adventure", value: "Manali", emoji: "🏔" },
   { label: "Best Romance", value: "Kashmir", emoji: "💕" },
   { label: "Best Value", value: "Manali", emoji: "💰" },
-  { label: "Best Lake Views", value: "Kashmir", emoji: "🏞️" },
+  { label: "Best Lake Views", value: "Kashmir", emoji: "🏞" },
   { label: "Best Cafes", value: "Manali", emoji: "☕" },
   { label: "Best Photography", value: "Kashmir", emoji: "📸" },
-  { label: "Best Winter Sports", value: "Manali", emoji: "⛷️" },
+  { label: "Best Winter Sports", value: "Manali", emoji: "⛷" },
 ];
 
 const budgetCards = [
-  { budget: "₹50k / $600", winner: "Manali", detail: "Budget-friendly cottages and local dining" },
-  { budget: "₹1.5L / $1.8K", winner: "Manali", detail: "Great mid-range options available" },
-  { budget: "₹3L+ / $3.6K+", winner: "Kashmir", detail: "Premium houseboat and luxury resort experience" },
+  {
+    "budget": "Compare the same trip",
+    "winner": "Dates and duration",
+    "detail": "Use the same number of nights, travellers and cancellation terms."
+  },
+  {
+    "budget": "Add the extras",
+    "winner": "Total payable",
+    "detail": "Ask providers to itemise the vehicle, transfers, heating, meals and activity charges. Check current official advisories and local access conditions before paying. Keep a nearby alternative and confirm refund or rerouting terms for weather or road disruption."
+  },
+  {
+    "budget": "Protect your plans",
+    "winner": "Written terms",
+    "detail": "Confirm deposits, refunds and disruption arrangements before paying."
+  }
 ];
 
 const tableRows = [
   { feature: "Romantic Mood", destA: "Tranquil lake romance", destB: "Cozy mountain adventure" },
-  { feature: "Budget (USD)", destA: "$500 - $1,200", destB: "$400 - $900" },
-  { feature: "Budget (INR)", destA: "₹40K - ₹1L", destB: "₹30K - ₹75K" },
+
+
   { feature: "Best Season", destA: "Apr-Oct", destB: "May-Jun, Sep-Oct" },
   { feature: "Top Highlights", destA: "Houseboats, gardens, lakes", destB: "Cafes, adventure, snow views" },
   { feature: "Couple Style", destA: "Calm and luxurious", destB: "Active and scenic" },
-  { feature: "Accommodation", destA: "⭐⭐⭐⭐⭐ Premium resorts", destB: "⭐⭐⭐⭐ Cozy lodges" },
-  { feature: "Food Scene", destA: "⭐⭐⭐⭐ Kashmiri cuisine", destB: "⭐⭐⭐⭐⭐ Cafe culture" },
+  { feature: "Accommodation", destA: "Premium resorts", destB: "Cozy lodges" },
+  { feature: "Food Scene", destA: "Kashmiri cuisine", destB: "Cafe culture" },
   { feature: "Activities", destA: "Shikara rides, gardens", destB: "Trekking, rafting, skiing" },
 ];
 
@@ -117,16 +141,6 @@ const prosConsData = {
   prosB: ["Excellent value for money", "Thriving cafe culture and local food", "Wide range of adventure activities", "Cozy wooden cottages and lodges", "Easy to combine with nearby attractions"],
   consB: ["Can be very crowded in peak season", "Less luxury ultra-premium options", "Weather can be unpredictable", "Some areas very touristy"],
 };
-
-const masterclassTopics = [
-  { icon: Compass, title: "How To Choose Between Kashmir And Manali", desc: "A step-by-step guide to match your honeymoon style with the perfect mountain destination." },
-  { icon: MapPin, title: "Best Times To Visit Kashmir vs Manali", desc: "Seasonal guide for peak romance, avoiding crowds and enjoying perfect mountain weather." },
-  { icon: Sun, title: "How To Plan A Kashmir-Manali Combined Honeymoon", desc: "The ultimate itinerary blending serene lake luxury with mountain adventure." },
-  { icon: Camera, title: "Most Romantic Activities In Kashmir vs Manali", desc: "Curated experiences that bring couples closer in both Himalayan paradises." },
-  { icon: Globe, title: "Budget Planning For Kashmir Or Manali Honeymoon", desc: "From budget-friendly Manali to luxury Kashmir houseboats — plan your perfect trip." },
-  { icon: Wine, title: "Best Hotels For Romance In Kashmir And Manali", desc: "Where to stay for the most romantic mountain honeymoon experience." },
-  { icon: Heart, title: "How To Plan A Surprise Proposal In Kashmir Or Manali", desc: "Step-by-step guide to an unforgettable mountain proposal in either destination." },
-];
 
 const footerHubLinks = [
   { category: "Destinations", links: [
@@ -172,7 +186,7 @@ export default function Page() {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Compare", item: "https://www.myloveverse.com/compare" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
       { "@type": "ListItem", position: 3, name: "Kashmir vs Manali", item: "https://www.myloveverse.com/compare/kashmir-vs-manali" },
     ],
   };
@@ -181,7 +195,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Kashmir vs Manali Honeymoon Comparison 2026",
-    description: "An expert comparison of Kashmir and Manali honeymoon experiences for couples planning their dream mountain escape.",
+    description: "An editorial comparison of Kashmir and Manali honeymoon experiences for couples planning their dream mountain escape.",
     author: { "@type": "Organization", name: "LoveVerse" },
     publisher: { "@type": "Organization", name: "LoveVerse" },
     datePublished: "2026-06-05",
@@ -250,7 +264,7 @@ export default function Page() {
             </h1>
 
             <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
-              Compare Kashmir and Manali for your dream mountain honeymoon — expert analysis on cost, romance, weather, luxury hotels, food scene, and the unforgettable moments each Himalayan paradise creates.
+              Compare Kashmir and Manali for your dream mountain honeymoon — practical comparison on cost, romance, weather, luxury hotels, food scene, and the unforgettable moments each Himalayan paradise creates.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 md:gap-5">
@@ -275,7 +289,7 @@ export default function Page() {
               {[
                 { value: "30+", label: "Factors Compared" },
                 { value: "2", label: "Destinations" },
-                { value: "Expert", label: "Analysis" },
+                { value: "Planning", label: "Analysis" },
                 { value: "2026", label: "Updated Guide" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
@@ -363,9 +377,9 @@ export default function Page() {
         {/* ─────── SCOREBOARD ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-14">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Scoreboard</p>
+            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Planning factors</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Premium Comparison Scoreboard</span>
+              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Practical Planning Comparison</span>
             </h2>
           </div>
           <div className="overflow-x-auto">
@@ -555,7 +569,7 @@ export default function Page() {
             </h2>
             <div className="text-xs md:text-base text-white/60 leading-relaxed space-y-4 md:space-y-5">
               <p>
-                Your honeymoon in the mountains is a celebration of your love against the backdrop of nature's most majestic landscapes. At LoveVerse, we believe that every couple deserves a mountain honeymoon that matches their vision — whether that means drifting on a shikara on Dal Lake or trekking through pine forests in Manali. Our expert comparison helps you navigate the differences in cost, romance, adventure and luxury.
+                Your honeymoon in the mountains is a celebration of your love against the backdrop of nature's most majestic landscapes. At LoveVerse, we believe that every couple deserves a mountain honeymoon that matches their vision — whether that means drifting on a shikara on Dal Lake or trekking through pine forests in Manali. Our planning comparison helps you navigate the differences in cost, romance, adventure and luxury.
               </p>
               <p>
                 Both Kashmir and Manali offer incredible <Link href="/travel/romantic-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">romantic getaways</Link> that have inspired countless love stories. Explore our <Link href="/travel/honeymoon-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">honeymoon destinations</Link> guide for more mountain inspiration, and if you are planning a proposal, browse our <Link href="/proposal-ideas" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">proposal ideas</Link>. Capture your feelings before the trip with our <Link href="/love-letter-generator" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">Love Letter Generator</Link>.
@@ -586,38 +600,9 @@ export default function Page() {
         </section>
 
         {/* ─────── MASTERCLASS ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Masterclass</p>
-            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Mountain Honeymoon Planning Masterclass</span>
-            </h2>
-            <p className="mt-3 md:mt-4 max-w-6xl mx-auto text-xs md:text-base text-white/40">
-              Everything you need to know about planning the perfect mountain honeymoon in Kashmir or Manali.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 md:gap-4">
-            {masterclassTopics.map((topic) => {
-              const Icon = topic.icon;
-              return (
-                <div
-                  key={topic.title}
-                  className="group rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-4 md:p-6 transition-all duration-300 hover:border-amber-500/10 hover:bg-white/[0.04]"
-                >
-                  <div className="flex items-start gap-3 md:gap-4">
-                    <div className="flex h-9 w-9 md:h-12 md:w-12 shrink-0 items-center justify-center rounded-full bg-amber-500/10 text-amber-400">
-                      <Icon className="w-4 h-4 md:w-5 md:h-5" strokeWidth={1.5} />
-                    </div>
-                    <div>
-                      <h3 className="text-xs md:text-lg font-bold text-white/80 group-hover:text-white transition-colors">{topic.title}</h3>
-                      <p className="mt-1 text-[10px] md:text-sm text-white/40 leading-relaxed">{topic.desc}</p>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
+        <section className="max-w-6xl mx-auto px-5 py-10 md:py-16 border-t border-white/10">
+          <h2 className="text-2xl md:text-4xl font-bold mb-8">Make the decision with your actual itinerary</h2>
+          <div className="grid gap-6 md:grid-cols-3"><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">Which trip fits you?</h3><p className="text-sm leading-7 text-white/75">Compare the actual routes before choosing between the names. A Srinagar stay and a multi-stop Kashmir itinerary require different amounts of travel; a central Manali stay and a secluded valley property also produce very different days.</p></article><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">A realistic short stay</h3><p className="text-sm leading-7 text-white/75">For a four-night break, limit hotel changes and leave arrival day light. Do not combine both regions just to fill a checklist: calculate the door-to-door connection, overnight stops and time you will actually have together.</p></article><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">What to request in a quote</h3><p className="text-sm leading-7 text-white/75">Ask providers to itemise the vehicle, transfers, heating, meals and activity charges. Check current official advisories and local access conditions before paying. Keep a nearby alternative and confirm refund or rerouting terms for weather or road disruption.</p></article></div><p className="mt-6 text-sm leading-7 text-white/70">These are editorial planning suggestions, not a scored survey or a booking quote. Check official entry requirements and each provider&apos;s current terms for your dates.</p></section>
 
         {/* ─────── FAQ ─────── */}
         <section id="faq" className="max-w-6xl mx-auto px-5 py-8 md:py-20 border-t border-white/5">

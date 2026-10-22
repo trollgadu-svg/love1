@@ -1,32 +1,17 @@
-export { default } from "../about/page";
-
+import Link from "next/link";
 import type { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "About LoveVerse | Our Story, Editorial Standards & Values",
-  description: "Learn about LoveVerse — who we are, why we exist, who creates our content, and the editorial standards behind our guides, tools, and romantic content.",
-  alternates: {
-    canonical: "https://www.myloveverse.com/company",
-  },
-
-    openGraph: {
-      title: "About LoveVerse | Our Story, Editorial Standards & Values",
-      description: "Learn about LoveVerse — who we are, why we exist, who creates our content, and the editorial standards behind our guides, tools, and romantic content.",
-      url: "https://www.myloveverse.com/company",
-      type: "website",
-      siteName: "LoveVerse",
-      images: [
-        {
-          url: "/og/loveverse-og.jpg",
-          width: 1200,
-          height: 630,
-          alt: "About LoveVerse | Our Story, Editorial Standards & Values",
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: "About LoveVerse | Our Story, Editorial Standards & Values",
-      description: "Learn about LoveVerse — who we are, why we exist, who creates our content, and the editorial standards behind our guides, tools, and romantic content.",
-      images: ["/og/loveverse-og.jpg"],
-    },
-  };
+  title: "How LoveVerse Works | Publishing, Tools & Contact",
+  description: "Find the right contact for LoveVerse content corrections, custom page inquiries, privacy questions and attribution concerns. Understand the limits of our guides and tools.",
+  alternates: { canonical: "https://www.myloveverse.com/company" },
+};
+export default function CompanyPage() {
+  return <main className="min-h-screen bg-[#fff8fb] px-5 py-20 text-slate-800"><article className="mx-auto max-w-3xl space-y-8">
+    <header><h1 className="text-4xl font-bold text-slate-950">How LoveVerse works</h1><p className="mt-5 leading-8">LoveVerse brings together relationship reading, messages, gift and travel ideas, and interactive tools. This page explains how to use those different parts of the site and where to send a question about them.</p></header>
+    <section><h2 className="text-2xl font-semibold mb-3">Reading and using our content</h2><p className="leading-8">A message collection is a starting point for your own words. A gift or travel guide is a shortlist to investigate, rather than a stock check or booking service. Confirm prices, availability, permissions and cancellation terms with the provider before paying. Relationship articles offer general information; they cannot assess your circumstances or provide individual treatment.</p></section>
+    <section><h2 className="text-2xl font-semibold mb-3">Interactive results</h2><p className="leading-8">Calculators and quizzes are for entertainment or reflection. A compatibility percentage cannot establish whether a relationship will succeed, and a short quiz cannot diagnose you or your partner. Use a result as a conversation prompt and make decisions from your real experiences, boundaries and needs.</p></section>
+    <section><h2 className="text-2xl font-semibold mb-3">Corrections and attribution concerns</h2><p className="leading-8">Use our contact page to report an inaccurate statement, a broken feature or an attribution concern. Include the exact page URL, the passage or feature involved, and a source or explanation that helps us check it. For an image or quotation concern, identify the material and explain your relationship to the rights holder. Avoid sending private conversations or another person&apos;s sensitive information.</p><Link href="/contact" className="inline-block mt-4 underline text-rose-700">Contact LoveVerse</Link></section>
+    <section><h2 className="text-2xl font-semibold mb-3">Custom pages and story inquiries</h2><p className="leading-8">For a custom surprise page, describe the occasion, deadline and media you have permission to use. Ask for confirmation of scope, price and delivery before committing. An editorial story inquiry is a separate request: publication should be discussed explicitly, including names, photographs and other people&apos;s permission.</p><div className="mt-4 flex flex-wrap gap-5"><Link href="/share-your-story" className="underline text-rose-700">Custom story pages</Link><Link href="/love-stories/submit" className="underline text-rose-700">Editorial story inquiries</Link></div></section>
+    <section><h2 className="text-2xl font-semibold mb-3">Policies and data choices</h2><p className="leading-8">Read the privacy policy for how site data and optional analytics are handled, and the affiliate disclosure for the site&apos;s approach to commercial links. Use the analytics preferences control in the footer to revisit your optional analytics choice.</p><nav aria-label="Company policies" className="mt-4 flex flex-wrap gap-5"><Link href="/editorial-policy" className="underline text-rose-700">Editorial policy</Link><Link href="/privacy-policy" className="underline text-rose-700">Privacy policy</Link><Link href="/affiliate-disclosure" className="underline text-rose-700">Affiliate disclosure</Link><Link href="/about" className="underline text-rose-700">About LoveVerse</Link></nav></section>
+  </article></main>;
+}

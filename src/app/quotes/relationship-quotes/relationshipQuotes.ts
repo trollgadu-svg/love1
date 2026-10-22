@@ -110,7 +110,7 @@ export const relationshipQuotes = [
   "The best relationships are those where you never take each other for granted.",
   "A healthy relationship is where you grow together in love and understanding.",
   "Relationships are built on the foundation of unwavering love and trust.",
-  "The most beautiful relationships are those that withstand the test of time.",
+
   "A great relationship is when you make each other feel valued every day.",
   "Relationships grow stronger when you communicate with love and honesty.",
   "The strongest relationships are those built on respect, trust, and love.",
@@ -164,7 +164,7 @@ export const relationshipQuotes = [
   "The strongest relationships are those built on a foundation of unwavering trust.",
   "A relationship is about creating a beautiful story together with every passing day.",
   "The best relationships are those where you never stop growing together.",
-  "A healthy relationship requires patience, understanding, and endless love.",
+
   "Relationships are built on the moments that make your heart smile.",
   "The most beautiful relationships are those that make life feel complete.",
   "A great relationship is when you feel like you have found your other half.",

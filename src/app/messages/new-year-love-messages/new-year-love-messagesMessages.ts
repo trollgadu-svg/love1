@@ -54,7 +54,7 @@ export const new_year_love_messages = [
   "As the calendar changes, my love for you only grows stronger.",
   "I can't wait to make another year of unforgettable memories with you.",
   "Happy New Year to the person who makes every day worth celebrating.",
-  "No matter what this year brings, I'm grateful we'll face it together.",
+
   "You made last year incredible, and I know this year will be even better.",
   "Every new beginning feels exciting because you're part of my future.",
   "Happy New Year! Thank you for being my greatest source of happiness.",
@@ -63,7 +63,7 @@ export const new_year_love_messages = [
   "You are my favorite reason to look forward to tomorrow.",
   "Happy New Year, sweetheart. Let's fill this year with laughter, love, and unforgettable moments.",
   "The countdown may be over, but my love for you has no finish line.",
-  "Every January reminds me how lucky I am to have you.",
+
   "I hope this year gives us countless reasons to celebrate together.",
   "No resolution could ever be more important than continuing to love you.",
   "Happy New Year! My heart is excited for everything we'll experience together.",

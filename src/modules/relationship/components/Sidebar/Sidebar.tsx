@@ -71,21 +71,9 @@ export function Sidebar({ popularArticles, categorySlug, categoryName, author }:
 
         {/* Newsletter */}
         <div className="rounded-xl border border-white/5 bg-gradient-to-br from-rose-500/[0.03] to-purple-500/[0.03] p-5">
-          <h3 className="text-sm font-semibold text-white mb-2">Get Weekly Tips</h3>
-          <p className="text-xs text-white/40 mb-3">Expert {categoryName.toLowerCase()} advice in your inbox.</p>
-          <form action="#" className="flex flex-col gap-2">
-            <input
-              type="email"
-              placeholder="your@email.com"
-              className="px-3 py-2 rounded-lg border border-white/10 bg-white/[0.03] text-white text-xs placeholder-white/30 focus:outline-none focus:border-rose-500/50 transition-all"
-            />
-            <button
-              type="submit"
-              className="px-3 py-2 rounded-lg bg-gradient-to-r from-rose-500 to-pink-500 text-white text-xs font-semibold hover:from-rose-400 hover:to-pink-400 transition-all"
-            >
-              Subscribe
-            </button>
-          </form>
+          <h3 className="text-sm font-semibold text-white mb-2">Questions or Corrections?</h3>
+          <p className="text-xs text-white/40 mb-3">Contact the editorial team about our {categoryName.toLowerCase()} guides.</p>
+<Link href="/contact" className="inline-flex min-h-11 items-center px-4 py-2 rounded-lg bg-rose-600 text-white text-sm">Contact LoveVerse</Link>
         </div>
 
         {/* AI Advisor */}

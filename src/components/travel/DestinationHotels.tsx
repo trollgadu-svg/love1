@@ -46,7 +46,7 @@ export default function DestinationHotels({
           </span>
 
           <h2 className="mt-4 text-[#09122C] font-black leading-[1.05] tracking-tight text-[clamp(28px,4.5vw,48px)]">
-            Dream Hotels For
+            Stay Ideas For
             <span className="block">Couples & Honeymooners</span>
           </h2>
 
@@ -55,6 +55,8 @@ export default function DestinationHotels({
           </p>
 
         </div>
+
+        <p className="mt-6 text-center text-sm leading-7 text-[#5d6475]">These are accommodation ideas to investigate, not verified availability or reviewed stays. Confirm the exact room, inclusions, access and cancellation terms directly with the property.</p>
 
         {/* Hotels */}
 
@@ -111,7 +113,7 @@ export default function DestinationHotels({
                   <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#fff1f7] text-[#ff2f7b] font-black">
                     <Sparkles size={16} />
 
-                    {hotel.priceRange}
+                    Check current rates with the property
                   </div>
 
                   <div className="mt-4 flex items-center gap-1 justify-center lg:justify-end">

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "src/app/travel/best-honeymoon-destinations/page.tsx",
+    "baselineErrors": 5,
+    "currentErrors": 3,
+    "introduced": []
+  },
+  {
+    "file": "src/app/travel/best-proposal-destinations/page.tsx",
+    "baselineErrors": 5,
+    "currentErrors": 3,
+    "introduced": []
+  },
+  {
+    "file": "src/app/travel/best-romantic-destinations/page.tsx",
+    "baselineErrors": 4,
+    "currentErrors": 2,
+    "introduced": []
+  },
+  {
+    "file": "src/components/travel/StoryBlocksCarousel.tsx",
+    "baselineErrors": 2,
+    "currentErrors": 0,
+    "introduced": []
+  },
+  {
+    "file": "src/app/travel/page.tsx",
+    "baselineErrors": 24,
+    "currentErrors": 24,
+    "introduced": []
+  }
+]

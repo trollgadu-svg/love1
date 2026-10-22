@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { Metadata } from 'next'
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
@@ -594,6 +596,6 @@ export default function Under1000Page() {
 
       {/* ═══ GIFT FINDER (LAZY) ═══ */}
       <GiftFinderLazy />
-    </main>
+    <GiftDecisionNotes category="under-1000" /></main>
   );
 }

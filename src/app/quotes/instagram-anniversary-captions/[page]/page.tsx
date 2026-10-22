@@ -8,7 +8,7 @@ import { instagramAnniversaryCaptions } from "../instagramAnniversaryCaptions";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Instagram Anniversary Captions | LoveVerse","2":"Social Media Love Quotes for Couples | LoveVerse","3":"Hashtag-Ready Anniversary Captions | LoveVerse","4":"Romantic Instagram Posts for Anniversary | LoveVerse"};
+const pageTitles: Record<number, string> = {"1":"314 Instagram Anniversary Captions | LoveVerse","2":"Social Media Love Quotes for Couples | LoveVerse","3":"Hashtag-Ready Anniversary Captions | LoveVerse","4":"Romantic Instagram Posts for Anniversary | LoveVerse"};
 
 const pageDescriptions: Record<number, string> = {"1":"Discover Instagram anniversary captions, social media love quotes, hashtag-ready romantic messages, couple captions for Instagram, and beautiful anniversary posts for your feed.","2":"Social media love quotes for couples that pair perfectly with your anniversary photos and express your joy in a way that resonates with your followers and celebrates your love.","3":"Hashtag-ready anniversary captions designed to increase engagement while sharing your beautiful love story. These captions combine romance with social media savvy for the perfect post.","4":"Romantic Instagram posts for anniversary celebrations that capture your love story in words as beautiful as your photos together."};
 
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -66,7 +66,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Instagram Anniversary Captions",
+          name: "314 Instagram Anniversary Captions",
           description: "Discover Instagram anniversary captions, social media love quotes, hashtag-ready romantic messages, couple captions for Instagram, and beautiful anniversary posts for your feed.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

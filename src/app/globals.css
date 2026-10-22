@@ -32,10 +32,10 @@
   --radius-2xl: 2.5rem;
 }
 
+/* Tailwind Preflight owns the spacing reset in its base layer.
+   An unlayered reset here overrides padding and margin utilities site-wide. */
 * {
   box-sizing: border-box;
-  padding: 0;
-  margin: 0;
 }
 
 html {

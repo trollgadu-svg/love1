@@ -1,20 +1,18 @@
 import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import Script from "next/script";
 import { Metadata } from "next";
 const pageUrl = "https://www.myloveverse.com/compare/maldives-vs-bali";
 
 import {
-  Heart, Sparkles, Gift, Plane, Ship, Wine, PartyPopper,
+  Heart, Sparkles, Gift, Plane, Ship, PartyPopper,
   Gem, ArrowRight, Mountain, Building2, Sailboat,
-  BookOpen, MapPin, Compass, Sun, Camera, Globe, Users, Clock,
+  BookOpen, Globe, Users, Clock,
   CheckCircle, Star, Award, TrendingUp
 } from "lucide-react";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
+  title: "Maldives vs Bali: Honeymoon Planning Comparison | LoveVerse",
   description: "Detailed Maldives vs Bali comparison for honeymoon 2026 — compare cost, romance, weather, luxury resorts, food scene, and choose the perfect tropical escape for your love story.",
   keywords: [
     "Maldives vs Bali",
@@ -41,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Honeymoon Destinations (2026) | Dream Locations | LoveVerse",
-    description: "Compare Maldives and Bali for your dream honeymoon — expert analysis on cost, romance, weather, resorts and food.",
+    title: "Maldives vs Bali | LoveVerse",
+    description: "Compare Maldives and Bali for your dream honeymoon — practical comparison on cost, romance, weather, resorts and food.",
     images: ["https://www.myloveverse.com/images/maldives-vs-bali-compare.jpg"],
   },
   robots: { index: true, follow: true },
@@ -56,15 +54,15 @@ const faqEntries = [
   },
   {
     question: "Which destination offers better value for honeymoon couples?",
-    answer: "Bali offers better overall value with luxury villas at a fraction of Maldives prices. Maldives is more expensive due to resort transfers and premium overwater villa experiences, but delivers unparalleled seclusion and luxury."
+    answer: "Bali offers better overall value with luxury villas at a range of prices. Maldives is more expensive due to resort transfers and premium overwater villa experiences, but delivers unparalleled seclusion and luxury."
   },
   {
     question: "When should we visit Maldives or Bali for a honeymoon?",
-    answer: "Visit Maldives from November to April for the best weather. Bali is best from April to October. The dry seasons in both destinations offer calm seas, sunny days and perfect romantic conditions for couples."
+    answer: "Visit Maldives from November to April for the best weather. Bali is best from April to October. The dry seasons in both destinations offer calm seas, sunny days and generally popular travel conditions; rain and disruption are still possible for couples."
   },
   {
     question: "Can we book both Maldives and Bali in one honeymoon?",
-    answer: "Yes, combining Maldives and Bali creates an incredible honeymoon that blends private island luxury with cultural tropical adventure. A 12-16 day itinerary allows 5-7 days in each destination with a direct flight between them."
+    answer: "Yes, combining Maldives and Bali creates an incredible honeymoon that blends private island luxury with cultural tropical adventure. Check flights on your exact dates, allow for connections and transfers, and compare the travel time with staying longer in one destination."
   },
   {
     question: "Which has better beaches — Maldives or Bali?",
@@ -73,17 +71,31 @@ const faqEntries = [
 ];
 
 const scoreRows = [
-  { feature: "Privacy", maldives: "10/10", bali: "7/10" },
-  { feature: "Culture", maldives: "6/10", bali: "9/10" },
-  { feature: "Value", maldives: "5/10", bali: "8/10" },
-  { feature: "Romance", maldives: "9/10", bali: "8/10" },
-  { feature: "Activities", maldives: "7/10", bali: "9/10" },
-  { feature: "Food", maldives: "7/10", bali: "9/10" },
+  {
+    "feature": "Privacy",
+    "maldives": "Confirm villa screening and shared areas",
+    "bali": "Confirm neighbouring villas and pool privacy"
+  },
+  {
+    "feature": "Travel effort",
+    "maldives": "Check island transfer against arrival flight",
+    "bali": "Compare inland and coastal transfer days"
+  },
+  {
+    "feature": "Meals",
+    "maldives": "Price the resort meal plan and extras",
+    "bali": "Price meals near your actual base"
+  },
+  {
+    "feature": "Flexibility",
+    "maldives": "Check off-island access and excursion options",
+    "bali": "Group outings by area to reduce travel"
+  }
 ];
 
 const bestForCards = [
   { label: "Best Luxury", value: "Maldives", emoji: "👑" },
-  { label: "Best Culture", value: "Bali", emoji: "🏛️" },
+  { label: "Best Culture", value: "Bali", emoji: "🏛" },
   { label: "Best Privacy", value: "Maldives", emoji: "🤫" },
   { label: "Best Value", value: "Bali", emoji: "💰" },
   { label: "Best Romance", value: "Maldives", emoji: "💕" },
@@ -93,21 +105,33 @@ const bestForCards = [
 ];
 
 const budgetCards = [
-  { budget: "$3k / ₹2.5L", winner: "Bali", detail: "Great value with diverse experiences" },
-  { budget: "$5k / ₹4.2L", winner: "Bali", detail: "Luxury villas and premium dining" },
-  { budget: "$8k+ / ₹6.6L+", winner: "Maldives", detail: "Overwater villa and private island experience" },
+  {
+    "budget": "Compare the same trip",
+    "winner": "Dates and duration",
+    "detail": "Use the same number of nights, travellers and cancellation terms."
+  },
+  {
+    "budget": "Add the extras",
+    "winner": "Total payable",
+    "detail": "For Maldives, request return transfers, taxes and meal-plan exclusions. For Bali, add your chosen base transfers, driver days and entrance charges. Compare identical dates, nights and cancellation terms rather than headline room prices."
+  },
+  {
+    "budget": "Protect your plans",
+    "winner": "Written terms",
+    "detail": "Confirm deposits, refunds and disruption arrangements before paying."
+  }
 ];
 
 const tableRows = [
   { feature: "Romantic Mood", destA: "Private island calm", destB: "Beach culture and wellness" },
-  { feature: "Budget (USD)", destA: "$5,000 - $10,000", destB: "$1,500 - $3,000" },
-  { feature: "Budget (INR)", destA: "₹4.2L - ₹8.3L", destB: "₹1.2L - ₹2.5L" },
+
+
   { feature: "Best Season", destA: "Nov-Apr", destB: "Apr-Oct" },
   { feature: "Top Highlights", destA: "Overwater villas, spa rituals", destB: "Temples, rice terraces, beach clubs" },
   { feature: "Couple Style", destA: "Luxury seclusion", destB: "Tropical variety" },
-  { feature: "Food Scene", destA: "⭐⭐⭐⭐ Resort dining", destB: "⭐⭐⭐⭐⭐ Local & international" },
+  { feature: "Food Scene", destA: "Resort dining", destB: "Local & international" },
   { feature: "Activities", destA: "Snorkeling, diving, spa", destB: "Surfing, yoga, temple tours" },
-  { feature: "Nightlife", destA: "⭐⭐ Quiet & refined", destB: "⭐⭐⭐⭐⭐ Beach clubs & bars" },
+  { feature: "Nightlife", destA: "Quiet & refined", destB: "Beach clubs & bars" },
 ];
 
 const prosConsData = {
@@ -116,16 +140,6 @@ const prosConsData = {
   prosB: ["Rich cultural experiences and temple visits", "Excellent value for luxury experiences", "Diverse landscapes from beaches to rice terraces", "Vibrant food scene and beach clubs", "Wellness retreats and yoga culture"],
   consB: ["Can be crowded in popular areas", "Beaches less pristine than Maldives", "Traffic can be challenging", "Less privacy in resort areas"],
 };
-
-const masterclassTopics = [
-  { icon: Compass, title: "How To Choose Between Maldives And Bali", desc: "A step-by-step guide to match your honeymoon style with the perfect tropical destination." },
-  { icon: MapPin, title: "Best Times To Visit Maldives vs Bali", desc: "Seasonal guide for peak romance, avoiding monsoons and enjoying perfect weather." },
-  { icon: Sun, title: "How To Plan A Maldives-Bali Combined Honeymoon", desc: "The ultimate itinerary blending private island luxury with cultural tropical adventure." },
-  { icon: Camera, title: "Most Romantic Activities In Maldives vs Bali", desc: "Curated experiences that bring couples closer in both tropical paradises." },
-  { icon: Globe, title: "Budget Planning For Maldives Or Bali Honeymoon", desc: "From budget-friendly Bali villas to ultra-luxury Maldives overwater suites." },
-  { icon: Wine, title: "Best Resorts For Romance In Maldives And Bali", desc: "Where to stay for the most romantic honeymoon experience in each destination." },
-  { icon: Heart, title: "How To Plan A Surprise Proposal In Maldives Or Bali", desc: "Step-by-step guide to an unforgettable tropical proposal in either paradise." },
-];
 
 const footerHubLinks = [
   { category: "Destinations", links: [
@@ -173,7 +187,7 @@ export default function Page() {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://www.myloveverse.com" },
-      { "@type": "ListItem", position: 2, name: "Compare", item: "https://www.myloveverse.com/compare" },
+      { "@type": "ListItem", position: 2, name: "Travel", item: "https://www.myloveverse.com/travel" },
       { "@type": "ListItem", position: 3, name: "Maldives vs Bali", item: "https://www.myloveverse.com/compare/maldives-vs-bali" },
     ],
   };
@@ -182,7 +196,7 @@ export default function Page() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Maldives vs Bali Honeymoon Comparison 2026",
-    description: "An expert comparison of Maldives and Bali honeymoon experiences for couples planning their dream tropical escape.",
+    description: "An editorial comparison of Maldives and Bali honeymoon experiences for couples planning their dream tropical escape.",
     author: { "@type": "Organization", name: "LoveVerse" },
     publisher: { "@type": "Organization", name: "LoveVerse" },
     datePublished: "2026-06-05",
@@ -251,7 +265,7 @@ export default function Page() {
             </h1>
 
             <p className="max-w-6xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-10">
-              Compare Maldives and Bali for your dream honeymoon — expert analysis on romance, cost, weather, luxury resorts, food scene, and the unforgettable moments each tropical paradise creates.
+              Compare Maldives and Bali for your dream honeymoon — practical comparison on romance, cost, weather, luxury resorts, food scene, and the unforgettable moments each tropical paradise creates.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 md:gap-5">
@@ -276,7 +290,7 @@ export default function Page() {
               {[
                 { value: "30+", label: "Factors Compared" },
                 { value: "2", label: "Destinations" },
-                { value: "Expert", label: "Analysis" },
+                { value: "Planning", label: "Analysis" },
                 { value: "2026", label: "Updated Guide" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
@@ -365,9 +379,9 @@ export default function Page() {
         {/* ─────── PREMIUM COMPARISON SCOREBOARD ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
           <div className="text-center mb-8 md:mb-14">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Scoreboard</p>
+            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Planning factors</p>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Premium Comparison Scoreboard</span>
+              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Practical Planning Comparison</span>
             </h2>
           </div>
           <div className="overflow-x-auto">
@@ -560,7 +574,7 @@ export default function Page() {
                 Your honeymoon is one of the most important trips you will ever take, and choosing between Maldives and Bali is a decision that shapes your entire experience as a newlywed couple. At LoveVerse, we understand that every couple has a unique vision of paradise — whether that means absolute privacy in an overwater villa or a vibrant cultural adventure through temples, rice terraces and beach clubs.
               </p>
               <p>
-                Both Maldives and Bali are world-class <Link href="/travel/romantic-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">romantic destinations</Link> that have inspired countless love stories. Our expert comparison helps you understand the nuances — from budget and weather to romance and activities — so you can choose the destination that truly reflects your love story. Explore our complete <Link href="/travel/honeymoon-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">honeymoon destinations</Link> guide for more tropical inspiration.
+                Both Maldives and Bali are world-class <Link href="/travel/romantic-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">romantic destinations</Link> that have inspired countless love stories. Our planning comparison helps you understand the nuances — from budget and weather to romance and activities — so you can choose the destination that truly reflects your love story. Explore our complete <Link href="/travel/honeymoon-destinations" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">honeymoon destinations</Link> guide for more tropical inspiration.
               </p>
               <p>
                 Whether you choose the overwater luxury of Maldives or the cultural richness of Bali, the most important factor is that your honeymoon feels authentic to you. For proposal planning in either paradise, explore our <Link href="/proposal-ideas" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">proposal ideas</Link>. And capture your feelings before the trip with our <Link href="/love-letter-generator" className="text-amber-400 hover:text-amber-300 underline underline-offset-4 decoration-amber-500/30 transition-colors">Love Letter Generator</Link>.
@@ -591,38 +605,9 @@ export default function Page() {
         </section>
 
         {/* ─────── MASTERCLASS ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Masterclass</p>
-            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Tropical Honeymoon Planning Masterclass</span>
-            </h2>
-            <p className="mt-3 md:mt-4 max-w-6xl mx-auto text-xs md:text-base text-white/40">
-              Everything you need to know about planning the perfect honeymoon in Maldives or Bali.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 md:gap-4">
-            {masterclassTopics.map((topic) => {
-              const Icon = topic.icon;
-              return (
-                <div
-                  key={topic.title}
-                  className="group rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-4 md:p-6 transition-all duration-300 hover:border-amber-500/10 hover:bg-white/[0.04]"
-                >
-                  <div className="flex items-start gap-3 md:gap-4">
-                    <div className="flex h-9 w-9 md:h-12 md:w-12 shrink-0 items-center justify-center rounded-full bg-amber-500/10 text-amber-400">
-                      <Icon className="w-4 h-4 md:w-5 md:h-5" strokeWidth={1.5} />
-                    </div>
-                    <div>
-                      <h3 className="text-xs md:text-lg font-bold text-white/80 group-hover:text-white transition-colors">{topic.title}</h3>
-                      <p className="mt-1 text-[10px] md:text-sm text-white/40 leading-relaxed">{topic.desc}</p>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
+        <section className="max-w-6xl mx-auto px-5 py-10 md:py-16 border-t border-white/10">
+          <h2 className="text-2xl md:text-4xl font-bold mb-8">Make the decision with your actual itinerary</h2>
+          <div className="grid gap-6 md:grid-cols-3"><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">Which trip fits you?</h3><p className="text-sm leading-7 text-white/75">Choose Maldives if staying mostly at one property is part of the appeal. Choose Bali if exploring different areas matters more than having every meal and activity at the same resort.</p></article><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">A realistic short stay</h3><p className="text-sm leading-7 text-white/75">For five nights, compare one Maldives property against either one Bali base or a simple inland/coast split. A two-country trip needs a separate allowance for airports and connections; do not assume a direct flight exists on your dates.</p></article><article className="rounded-2xl border border-white/10 p-5"><h3 className="text-lg font-semibold text-amber-300 mb-3">What to request in a quote</h3><p className="text-sm leading-7 text-white/75">For Maldives, request return transfers, taxes and meal-plan exclusions. For Bali, add your chosen base transfers, driver days and entrance charges. Compare identical dates, nights and cancellation terms rather than headline room prices.</p></article></div><p className="mt-6 text-sm leading-7 text-white/70">These are editorial planning suggestions, not a scored survey or a booking quote. Check official entry requirements and each provider&apos;s current terms for your dates.</p></section>
 
         {/* ─────── FAQ ─────── */}
         <section id="faq" className="max-w-6xl mx-auto px-5 py-8 md:py-20 border-t border-white/5">

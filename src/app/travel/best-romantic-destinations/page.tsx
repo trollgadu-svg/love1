@@ -1,3 +1,5 @@
+
+import TravelPlanningChooser from "@/components/travel/TravelPlanningChooser";
 ﻿import Link from "next/link";
 import Script from "next/script";
 import { SmartImage } from "@/components/ui/SmartImage"
@@ -17,7 +19,7 @@ import StoryBlocksCarousel from "@/components/travel/StoryBlocksCarousel";
 const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   title: optimizedTitle || "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
-  description: "Discover the best romantic destinations for couples, anniversaries and private getaways. Expert guide to Paris, Maldives, Bali, Venice and more — with budget tips, season guides and comparison tools.",
+  description: "Discover the best romantic destinations for couples, anniversaries and private getaways. Planning guide to Paris, Maldives, Bali, Venice and more — with budget tips, season guides and comparison tools.",
   keywords: [
     "Best Romantic Destinations",
     "Romantic Destinations",
@@ -57,13 +59,13 @@ export const metadata: Metadata = {
     url: "https://www.myloveverse.com/travel/best-romantic-destinations",
     siteName: "LoveVerse",
     type: "website",
-    images: [{ url: "https://www.myloveverse.com/images/romantic-destinations-cover.jpg", width: 1200, height: 630, alt: "Best Romantic Destinations for Couples" }],
+    images: [{ url: "https://www.myloveverse.com/og/best-romantic-destinations.jpg", width: 1200, height: 630, alt: "Best Romantic Destinations for Couples" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Best Romantic Destinations (2026) | Couple Travel Guide | LoveVerse",
     description: "Plan your next romantic escape with the top destinations, planning advice and couple travel inspiration.",
-    images: ["https://www.myloveverse.com/images/romantic-destinations-cover.jpg"],
+    images: ["https://www.myloveverse.com/og/best-romantic-destinations.jpg"],
   },
   robots: { index: true, follow: true },
   authors: [{ name: "LoveVerse Travel Team" }],
@@ -126,12 +128,6 @@ const featuredDestinations = [
   { name: "Venice", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1400", href: "/travel/romantic-destinations/venice-for-couples", tagline: "Canal-side elegance" },
 ];
 
-const userStories = [
-  { quote: "Paris in autumn was everything we dreamed of. The lights, the food, the quiet streets — it felt like the city was made just for us.", authors: "Aisha & Sameer", rating: 5 },
-  { quote: "Our Bali trip combined adventure and pure relaxation. The private villa with a pool made it the most romantic getaway we've ever had.", authors: "Priya & Arjun", rating: 5 },
-  { quote: "Venice was magical. Gondola rides at sunset and authentic Italian dinners — we fell in love all over again.", authors: "Neha & Rohan", rating: 5 },
-];
-
 const filterTags = ["All", "Beach", "Luxury", "Budget", "City", "Island", "Mountain", "Europe", "Asia", "India"];
 
 const destinationTagMap: Record<string, string[]> = {
@@ -175,14 +171,14 @@ const prosCons = [
 ];
 
 const storyBlocks = [
-  { id: "paris", label: "01", name: "Paris", headline: "The City Of Love For Every Couple", text: "Paris is the ultimate romantic escape with iconic landmarks, intimate cafés and world-class cultural experiences.", highlights: ["Chic boutique hotels in Le Marais", "Seine river cruises at dusk", "Michelin-starred dining"], budget: "₹2,55,000 ($3,000) - ₹10,20,000+ ($12,000+)", months: "April - June / September - October", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1400", quote: "Paris in autumn feels like the city was designed for lovers.", quoteAuthor: "Aisha & Sameer" },
-  { id: "maldives", label: "02", name: "Maldives", headline: "Overwater Luxury And Secluded Romance", text: "The Maldives defines romantic luxury with crystal lagoons, private deck dinners and villas that float above turquoise water.", highlights: ["Overwater suites with private pools", "Sunset cruises and marine adventures", "Butler service and candlelit dinners"], budget: "₹4,25,000 ($5,000) - ₹21,25,000+ ($25,000+)", months: "November - April", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400", quote: "The sunsets here feel unreal. Every evening was a private show just for us.", quoteAuthor: "Priya & Rahul" },
-  { id: "santorini", label: "03", name: "Santorini", headline: "Sunset Rituals On The Caldera", text: "Santorini blends dramatic cliffside views with boutique hotels and endless golden-hour moments.", highlights: ["Caldera-view suites and pools", "Private catamaran cruises", "Volcanic wine tasting"], budget: "₹2,98,000 ($3,500) - ₹13,60,000+ ($16,000+)", months: "May - June / September", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1400", quote: "Watching the sunset from our cliffside pool was the most romantic moment.", quoteAuthor: "Emma & James" },
-  { id: "bali", label: "04", name: "Bali", headline: "Tropical Wellness And Cultural Discovery", text: "Bali blends affordable luxury with spiritual wellness, private villas and a lively arts scene.", highlights: ["Private pool villas", "Rice-terrace walks and temples", "Wellness rituals and spa days"], budget: "₹1,70,000 ($2,000) - ₹8,50,000+ ($10,000+)", months: "April - October", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg", quote: "Bali gave us the perfect mix of adventure and relaxation.", quoteAuthor: "Ananya & Vikram" },
-  { id: "venice", label: "05", name: "Venice", headline: "Canal-Side Romance And Italian Elegance", text: "Venice offers iconic canals, historic palazzos and intimate restaurants for couples seeking timeless romantic charm.", highlights: ["Private gondola rides", "Historic palace stays", "Authentic Italian dining"], budget: "₹2,55,000 ($3,000) - ₹11,90,000+ ($14,000+)", months: "March - May / September - November", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1400", quote: "Gondola rides at sunset in Venice were straight out of a movie.", quoteAuthor: "Neha & Rohan" },
-  { id: "udaipur", label: "06", name: "Udaipur", headline: "Royal Lakeside Romance In India's Jewel", text: "Udaipur delivers regal romance with palace hotels, heritage dining and sunset boat rides on shimmering lakes.", highlights: ["Lake palace stays", "Heritage dining experiences", "Sunset boat cruises"], budget: "₹2,12,000 ($2,500) - ₹11,90,000+ ($14,000+)", months: "October - February", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg", quote: "Udaipur's lake palace felt like a fairy-tale setting for our anniversary.", quoteAuthor: "Meera & Arjun" },
-  { id: "goa", label: "07", name: "Goa", headline: "Coastal Charm And Laidback Romance", text: "Goa mixes lively beach culture with quiet boutique resorts for couples seeking a relaxed tropical escape.", highlights: ["Beachfront resorts and shacks", "Portuguese history and cuisine", "Sunset cruises"], budget: "₹80,000 ($950) - ₹4,00,000 ($4,750)", months: "November - February", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1400", quote: "Goa's beach shacks and sunset vibes made our trip effortlessly romantic.", quoteAuthor: "Nina & Arjun" },
-  { id: "kyoto", label: "08", name: "Kyoto", headline: "Cultural Romance In Japan's Ancient Capital", text: "Kyoto offers serene temple gardens, traditional tea ceremonies and breathtaking seasonal beauty for culturally minded couples.", highlights: ["Temple garden strolls", "Traditional tea ceremonies", "Cherry blossom or autumn leaves"], budget: "₹2,12,000 ($2,500) - ₹10,20,000+ ($12,000+)", months: "March - May / October - December", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947422/david-edelstein-N4DbvTUDikw-unsplash_vvfckj.jpg", quote: "Walking through the bamboo groves in Kyoto was the most peaceful experience.", quoteAuthor: "Yuki & Kenji" },
+  { id: "paris", label: "01", name: "Paris", headline: "The City Of Love For Every Couple", text: "Paris is the ultimate romantic escape with iconic landmarks, intimate cafés and world-class cultural experiences.", highlights: ["Chic boutique hotels in Le Marais", "Seine river cruises at dusk", "Michelin-starred dining"], budget: "₹2,55,000 ($3,000) - ₹10,20,000+ ($12,000+)", months: "April - June / September - October", image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1400" },
+  { id: "maldives", label: "02", name: "Maldives", headline: "Overwater Luxury And Secluded Romance", text: "The Maldives defines romantic luxury with crystal lagoons, private deck dinners and villas that float above turquoise water.", highlights: ["Overwater suites with private pools", "Sunset cruises and marine adventures", "Butler service and candlelit dinners"], budget: "₹4,25,000 ($5,000) - ₹21,25,000+ ($25,000+)", months: "November - April", image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1400" },
+  { id: "santorini", label: "03", name: "Santorini", headline: "Sunset Rituals On The Caldera", text: "Santorini blends dramatic cliffside views with boutique hotels and endless golden-hour moments.", highlights: ["Caldera-view suites and pools", "Private catamaran cruises", "Volcanic wine tasting"], budget: "₹2,98,000 ($3,500) - ₹13,60,000+ ($16,000+)", months: "May - June / September", image: "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?q=80&w=1400" },
+  { id: "bali", label: "04", name: "Bali", headline: "Tropical Wellness And Cultural Discovery", text: "Bali blends affordable luxury with spiritual wellness, private villas and a lively arts scene.", highlights: ["Private pool villas", "Rice-terrace walks and temples", "Wellness rituals and spa days"], budget: "₹1,70,000 ($2,000) - ₹8,50,000+ ($10,000+)", months: "April - October", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941966/katarzyna-zygnerska-Y0UUhY1V7Po-unsplash_kx5sea.jpg" },
+  { id: "venice", label: "05", name: "Venice", headline: "Canal-Side Romance And Italian Elegance", text: "Venice offers iconic canals, historic palazzos and intimate restaurants for couples seeking timeless romantic charm.", highlights: ["Private gondola rides", "Historic palace stays", "Authentic Italian dining"], budget: "₹2,55,000 ($3,000) - ₹11,90,000+ ($14,000+)", months: "March - May / September - November", image: "https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?q=80&w=1400" },
+  { id: "udaipur", label: "06", name: "Udaipur", headline: "Royal Lakeside Romance In India's Jewel", text: "Udaipur delivers regal romance with palace hotels, heritage dining and sunset boat rides on shimmering lakes.", highlights: ["Lake palace stays", "Heritage dining experiences", "Sunset boat cruises"], budget: "₹2,12,000 ($2,500) - ₹11,90,000+ ($14,000+)", months: "October - February", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780941368/pranav-panchal-IEArgDckRuQ-unsplash_e8w4uv.jpg" },
+  { id: "goa", label: "07", name: "Goa", headline: "Coastal Charm And Laidback Romance", text: "Goa mixes lively beach culture with quiet boutique resorts for couples seeking a relaxed tropical escape.", highlights: ["Beachfront resorts and shacks", "Portuguese history and cuisine", "Sunset cruises"], budget: "₹80,000 ($950) - ₹4,00,000 ($4,750)", months: "November - February", image: "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1400" },
+  { id: "kyoto", label: "08", name: "Kyoto", headline: "Cultural Romance In Japan's Ancient Capital", text: "Kyoto offers serene temple gardens, traditional tea ceremonies and breathtaking seasonal beauty for culturally minded couples.", highlights: ["Temple garden strolls", "Traditional tea ceremonies", "Cherry blossom or autumn leaves"], budget: "₹2,12,000 ($2,500) - ₹10,20,000+ ($12,000+)", months: "March - May / October - December", image: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1780947422/david-edelstein-N4DbvTUDikw-unsplash_vvfckj.jpg" },
 ];
 
 const budgetSections = [
@@ -355,7 +351,7 @@ export default function BestRomanticDestinationsPage() {
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
               <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Premium Romantic Destinations</span>
             </h2>
-            <p className="mt-3 md:mt-4 max-w-3xl mx-auto text-xs md:text-sm text-white/40">Cinematic destination stories edited for couples who want romance, luxury, and unforgettable memories.</p>
+            <p className="mt-3 md:mt-4 max-w-3xl mx-auto text-xs md:text-sm text-white/40">Destination ideas with highlights, indicative budgets and seasonal planning notes.</p>
           </div>
           <StoryBlocksCarousel stories={storyBlocks} />
         </section>
@@ -620,25 +616,7 @@ export default function BestRomanticDestinationsPage() {
         </section>
 
         {/* ─────── USER STORIES ─────── */}
-        <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
-          <div className="text-center mb-8 md:mb-12">
-            <p className="text-[10px] md:text-xs uppercase tracking-[0.35em] text-amber-500/80 font-medium mb-3">Real Couple Stories</p>
-            <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight">
-              <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">Romantic Getaway Stories From Real Couples</span>
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-5">
-            {userStories.map((story) => (
-              <div key={story.authors} className="rounded-xl md:rounded-2xl border border-white/5 bg-white/[0.02] p-5 md:p-6">
-                <p className="text-xs md:text-sm text-white/60 italic leading-relaxed">"{story.quote}"</p>
-                <div className="mt-4 flex items-center justify-between text-[10px] md:text-xs text-white/40">
-                  <span>— {story.authors}</span>
-                  <span className="text-amber-400">{'★'.repeat(story.rating)}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+
 
         {/* ─────── INTERACTIVE FILTER ─────── */}
         <section className="max-w-6xl mx-auto px-5 py-8 md:py-16 border-t border-white/5">
@@ -775,7 +753,7 @@ export default function BestRomanticDestinationsPage() {
           </div>
         </section>
 
-      </main>
+      <TravelPlanningChooser intent="romantic" /></main>
     </>
   );
 }

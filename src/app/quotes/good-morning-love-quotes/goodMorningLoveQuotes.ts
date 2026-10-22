@@ -246,7 +246,7 @@ export const goodMorningLoveQuotes = [
   "Good morning to the one who makes every day worthwhile.",
   "Your love gives my mornings a purpose.",
   "Every sunrise feels warmer because of you.",
-  "Good morning, my favorite piece of happiness.",
+
   "You are the reason every morning feels hopeful.",
   "I hope today brings you peace, joy, and success.",
   "Good morning to the one who fills my world with love.",
@@ -294,7 +294,7 @@ export const goodMorningLoveQuotes = [
   "You are the sweetest part of waking up.",
   "Every sunrise reminds me how lucky I am to know you.",
   "Good morning, my heart is smiling because of you.",
-  "You make every new day feel exciting.",
+
   "The best thing about this morning is you.",
 
   "Good morning to my favorite blessing in disguise.",
@@ -315,20 +315,20 @@ export const goodMorningLoveQuotes = [
   "Good morning, you are my sweetest motivation.",
   "You bring peace to every morning of my life.",
   "Every day feels brighter with you in my heart.",
-  "Good morning to the one who makes life sweeter.",
+
   "You are the smile behind my morning thoughts.",
   "Every sunrise feels like a gift because of you.",
 
   "Good morning, my favorite reason to feel grateful.",
   "You make mornings feel lighter and happier.",
-  "A beautiful day starts with beautiful thoughts of you.",
-  "Good morning to the keeper of my heart.",
+
+
   "You make every new beginning feel meaningful.",
   "Every morning carries the warmth of your love.",
   "Good morning, my world is brighter because of you.",
   "You are the best thing about every fresh start.",
   "Every dawn feels magical when I think of you.",
-  "Good morning to my forever favorite person.",
+
 
   "You make my mornings bloom with happiness.",
   "Good morning, your love makes everything better.",
@@ -336,7 +336,7 @@ export const goodMorningLoveQuotes = [
   "You are the calm in my morning chaos.",
   "Good morning to the sweetest soul I know.",
   "Every day begins with gratitude for your love.",
-  "You make every morning feel like a celebration.",
+
   "Good morning, may your day be filled with joy.",
   "Your love is the melody of my mornings.",
   "Every sunrise shines a little brighter because of you.",
@@ -387,16 +387,16 @@ export const goodMorningLoveQuotes = [
 
   "You are the smile that starts my day right.",
   "Good morning, my favorite hello and sweetest thought.",
-  "Every sunrise reminds me how much you mean to me.",
+
   "You make each morning feel extraordinary.",
   "Good morning to my forever sunshine.",
   "Every day begins beautifully because you exist.",
   "You are the warmth in my morning breeze.",
-  "Good morning, my heart feels lucky to know yours.",
+
   "Every dawn brings another reason to appreciate you.",
   "You make every sunrise more memorable.",
 
-  "Good morning to the love that brightens my soul.",
+
   "You are the best part of every fresh start.",
   "Every morning feels sweeter with thoughts of you.",
   "Good morning, may your day be full of wonderful moments.",
@@ -434,9 +434,9 @@ export const goodMorningLoveQuotes = [
   "Every sunrise feels more colorful because of you.",
   "You are the reason mornings feel so special.",
   "Good morning to my favorite source of joy.",
-  "Every day starts with gratitude for having you.",
+
   "You make every dawn feel unforgettable.",
-  "Good morning, may today bring you endless smiles.",
+
   "Every sunrise feels brighter when you're in my heart.",
   "You are the sweetest beginning to every story.",
 
@@ -448,7 +448,7 @@ export const goodMorningLoveQuotes = [
   "Every dawn feels more beautiful because you exist.",
   "Good morning to the one who makes life feel complete.",
   "You make every sunrise feel magical.",
-  "Every morning is better simply because of you.",
+
   "Good morning, my love grows stronger every day.",
 
   "You are the warmth behind every sunrise.",
@@ -465,11 +465,10 @@ export const goodMorningLoveQuotes = [
   "Good morning, your love is my favorite motivation.",
   "Every sunrise feels like a beautiful reminder of you.",
   "You make every day begin with hope.",
-  "Good morning to the sweetest part of my life.",
+
   "Every dawn feels warmer because of your love.",
-  "You are the light that brightens my mornings.",
+
   "Good morning, may your day be as amazing as you are.",
   "Every sunrise feels perfect when I think of you.",
-  "You make every morning feel like a dream.",
-  "Good morning to my forever happiness."
+  "You make every morning feel like a dream."
 ];

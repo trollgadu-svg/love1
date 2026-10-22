@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, CheckCircle, Gift, Lightbulb, MapPin, Search, ShieldCheck, ShoppingBag, Star, Users } from 'lucide-react'
@@ -102,5 +104,5 @@ export default function Under500Page() {
     <section className="bg-amber-50 px-4 py-16 sm:px-6 lg:px-8"><div className="mx-auto max-w-6xl"><div className="flex items-end justify-between gap-6"><div><p className="text-xs font-bold uppercase tracking-[0.3em] text-amber-700">Related budget gift guides</p><h2 className="mt-3 text-3xl font-black">Keep exploring</h2></div><Search className="hidden h-8 w-8 text-amber-700 sm:block" /></div><div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{relatedGuides.map(([title, href]) => <Link key={href} href={href} className="flex items-center justify-between border border-amber-200 bg-white p-4 font-semibold transition hover:border-amber-500 hover:text-amber-800"><span>{title}</span><ArrowRight className="h-4 w-4" /></Link>)}</div></div></section>
 
     <section className="bg-amber-950 px-4 py-20 text-center text-white sm:px-6 lg:px-8"><Gift className="mx-auto h-8 w-8 text-amber-300" /><h2 className="mx-auto mt-5 max-w-3xl text-3xl font-black sm:text-5xl">A smaller budget can still make room for a very good idea.</h2><p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-amber-100/80">Use the list as a starting point, then choose the item that says something true about the person receiving it.</p><Link href="/gift-finder" className="mt-8 inline-flex items-center gap-2 bg-amber-400 px-6 py-3 font-bold text-amber-950 transition hover:bg-amber-300">Use the Gift Finder <ArrowRight className="h-5 w-5" /></Link></section>
-  </main>
+  <GiftDecisionNotes category="under-500" /></main>
 }

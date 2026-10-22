@@ -1,3 +1,5 @@
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { Metadata } from 'next'
 import { SmartImage } from '@/components/ui/SmartImage';
 import Link from 'next/link';
@@ -598,6 +600,6 @@ export default function Under10000Page() {
     
       {/* ═══ GIFT FINDER ═══ */}
       <GiftFinderBanner heading="Still Not Sure?" description="Answer 5 quick questions and our LoveVerse Gift Finder will match you with the perfect gift under ₹10,000 based on personality, occasion, and relationship stage." />
-    </main>
+    <GiftDecisionNotes category="under-10000" /></main>
   );
 }

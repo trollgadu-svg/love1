@@ -1,0 +1,26 @@
+{
+  "browserCases": 32,
+  "browserFailures": [],
+  "contentRoutes": 67,
+  "contentFailures": [],
+  "redirectFailures": [],
+  "sitemapServices": [
+    {
+      "path": "/contact-us-surprise",
+      "inSitemap": true
+    },
+    {
+      "path": "/birthday-surprise",
+      "inSitemap": true
+    },
+    {
+      "path": "/anniversary-surprise",
+      "inSitemap": true
+    },
+    {
+      "path": "/proposal-surprise",
+      "inSitemap": true
+    }
+  ],
+  "coverageRequestErrors": []
+}

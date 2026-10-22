@@ -51,25 +51,25 @@ const sections = [
     icon: BookHeart,
     title: "How LoveVerse Creates Content",
     content:
-      "LoveVerse publishes proposal ideas, relationship advice, love letters, messages, quotes, date ideas, travel inspiration, and gift guides for couples. Topics are chosen based on questions we hear from readers, gaps in existing coverage, and seasonal moments readers care about (proposals, anniversaries, date nights, and celebrations). Content is planned by our in-house team and written to be useful, clear, and practical — not to rank for keywords at the expense of usefulness.",
+      "LoveVerse publishes proposal ideas, relationship articles, love letters, messages, quotes, date ideas, travel inspiration, and gift guides under the LoveVerse Editorial Team byline. Our editorial standard is to answer a practical reader question with usable examples and context. Collections should help readers choose and adapt wording rather than repeat the same examples to increase page length.",
   },
   {
     icon: ClipboardCheck,
     title: "Editorial Review Process",
     content:
-      "Before anything is published, drafts are reviewed by the LoveVerse Editorial Team for accuracy, clarity, tone, and usefulness. The review is a human editorial review — we do not claim that licensed therapists or certified psychologists review every article, because that is not how we work. Where an article covers a sensitive topic (mental health, abuse, or clinical conditions), we keep it informational, avoid diagnosis, and encourage readers to seek qualified professional support.",
+      "Our review standards cover clarity, usefulness, factual accuracy, attribution, and misleading claims. A team byline or editorial review is not clinical review or proof of professional credentials. Relationship and attachment content is informational, avoids diagnosis, and should direct readers to qualified professional support where appropriate. If a page contains an error, report its URL through Contact.",
   },
   {
     icon: FilePen,
     title: "Research & Fact-Checking Approach",
     content:
-      "Our writers research each topic using reliable published sources, official tourism and industry information, and established frameworks where relevant (for example, the Five Love Languages concept or Gottman research). When we state a specific fact, statistic, price, or location detail, we aim to cross-check it against a published source. Where current details change often — prices, availability, opening hours — we describe them as estimates and encourage readers to verify them directly before making plans.",
+      "Specific facts should be supported by reliable sources, preferably primary research or official information from the relevant organization, venue, or tourism authority. A relationship framework is not a diagnosis or a guarantee of results. Prices, opening hours, permits, and availability can change; estimates are planning aids and readers should confirm details directly before booking. A destination guide does not imply an in-person visit unless the article explicitly says so.",
   },
   {
     icon: RotateCcw,
     title: "AI Usage Transparency",
     content:
-      "Like many modern publishers, LoveVerse uses AI-assisted tools in parts of its production workflow — for example, brainstorming outlines, drafting example love letters or messages, or improving readability. All content that appears on the site goes through human editorial review before publication. We never present AI output as a named human author or as expert analysis, and AI is never credited as a reviewer, therapist, or professional expert. If a page is generated from AI in a way that materially affects how it should be read, we disclose that on the page itself.",
+      "LoveVerse uses AI-assisted tools in parts of its workflow, including outlines, example messages, and readability improvements. AI assistance is not evidence of accuracy, originality, or expertise. Our editorial standards require checking factual claims, attributed quotations, and practical recommendations. Tool outputs and example letters should be adapted to your own circumstances. Report unsupported claims or suspected attribution errors through Contact.",
   },
   {
     icon: CheckCircle,
@@ -81,19 +81,19 @@ const sections = [
     icon: MessageCircle,
     title: "Reader Feedback Process",
     content:
-      "We welcome questions, suggestions, corrections, and story submissions. Reader feedback shapes the content we plan and helps us improve existing articles. You can reach us through the Contact page, submit a love story through Share Your Story, or use the feedback options on individual pages where available.",
+      "For a correction, email loveverse.support@gmail.com with the page URL, the specific issue, and a supporting source where available. For a story inquiry, read /love-stories/submit before sending a short summary and obtain permission from the people involved. Editorial story inquiries are separate from the optional custom surprise page service. Sending a story does not guarantee publication.",
   },
   {
     icon: CalendarCheck,
     title: "Update Policy",
     content:
-      "We review and update content on a rolling basis. High-traffic guides are reviewed more frequently, and all content receives a periodic review to keep details current. Articles that contain time-sensitive information (prices, venues, travel details) show a last-updated note where practical. We also add new content throughout the year to reflect reader interest and seasonal moments.",
+      "We update pages when details change or errors are confirmed. A last-updated date should reflect a meaningful content change rather than a new site build. Not every guide is checked daily, and time-sensitive details may become outdated. Verify prices, venue rules, and travel requirements directly before acting on them.",
   },
 ]
 
 export default function EditorialPolicyPage() {
   return (
-    <main className="min-h-screen bg-[#FAF8F7]">
+    <div className="min-h-screen bg-[#FAF8F7]">
       {/* ===== HERO ===== */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F7] via-white to-[#FAF8F7] py-16 sm:py-24 lg:py-32">
         <div className="absolute top-10 right-0 w-[400px] h-[400px] bg-pink-200/15 rounded-full blur-[120px]" />
@@ -118,8 +118,13 @@ export default function EditorialPolicyPage() {
             <p className="mt-6 text-[15px] sm:text-lg lg:text-xl leading-relaxed text-[#5F6675] text-center">
               This policy explains how LoveVerse plans, writes, reviews, and updates its content,
               and how we handle accuracy, AI tools, corrections, and reader feedback.
-              Last updated: September 2026.
+              Last updated: October 23, 2026.
             </p>
+            <div className="mt-6 flex flex-wrap justify-center gap-4 text-sm font-semibold text-[#8A3C55]">
+              <Link className="underline underline-offset-4" href="/love-stories/submit">Story submission guidelines</Link>
+              <Link className="underline underline-offset-4" href="/affiliate-disclosure">Affiliate disclosure</Link>
+              <Link className="underline underline-offset-4" href="/contact">Report a correction</Link>
+            </div>
           </div>
         </div>
       </section>
@@ -194,6 +199,6 @@ export default function EditorialPolicyPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

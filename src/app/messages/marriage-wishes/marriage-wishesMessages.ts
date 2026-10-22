@@ -108,7 +108,7 @@ export const marriage_wishes =[
   "Congratulations on beginning a lifetime of beautiful tomorrows together.",
   "May every sunrise remind you how fortunate you are to have each other.",
   "A strong marriage isn't built in a day—it's built through countless moments of love, patience, and understanding.",
-  "May your love remain your greatest strength through every season of life.",
+
   "Wishing you a future filled with shared dreams and unforgettable adventures.",
   "May your hearts always find comfort in one another, no matter what life brings.",
   "Congratulations on creating a love story that will inspire everyone around you.",

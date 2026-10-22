@@ -236,7 +236,7 @@ export const longDistanceLoveQuotes = [
   "You are the person I miss most every day.",
   "Love gives strength to every waiting heart.",
   "The journey feels easier because of you.",
-  "Every mile reminds me how special you are.",
+
   "My heart remains committed to us.",
   "You make every sacrifice feel worthwhile.",
   "Distance cannot limit what the heart feels.",
@@ -249,7 +249,7 @@ export const longDistanceLoveQuotes = [
   "Every thought of you brings comfort.",
   "My heart never stops choosing you.",
   "Distance has made me treasure your voice.",
-  "You are my favorite reason to stay hopeful.",
+
   "Love survives because it is built on more than proximity.",
 
   "You are always present in my heart.",
@@ -415,7 +415,7 @@ export const longDistanceLoveQuotes = [
   "Every mile is another reason to value you.",
   "You remain my favorite hello waiting to happen.",
   "Distance cannot reduce what you mean to me.",
-  "My soul feels connected to yours every day.",
+
 
   "Every reunion begins with a thousand missed moments.",
   "You are my comfort even from far away.",
@@ -423,7 +423,7 @@ export const longDistanceLoveQuotes = [
   "Every day apart is another page in our story.",
   "You remain the center of my heart.",
   "Distance teaches us the beauty of loyalty.",
-  "My heart never feels far from yours.",
+
   "You are the person I look forward to most.",
   "Love turns miles into milestones.",
   "Every thought of you feels like coming home.",
@@ -454,9 +454,9 @@ export const longDistanceLoveQuotes = [
   "You are the reason patience feels beautiful.",
   "Love remains steady through every mile.",
   "Every moment apart makes togetherness more valuable.",
-  "You remain my favorite person to dream about.",
+
   "Distance teaches hearts how to stay faithful.",
-  "My heart continues carrying your love proudly.",
+
   "You are the destination behind every wait.",
   "Love keeps our bond stronger than ever.",
   "Every day apart strengthens our foundation.",
@@ -473,10 +473,10 @@ export const longDistanceLoveQuotes = [
   "Every reunion will be worth every goodbye.",
 
   "Distance has shown me the depth of my feelings.",
-  "You are the person I miss most every day.",
+
   "Love gives strength to every lonely moment.",
   "Every mile becomes meaningful because of us.",
-  "You remain my happiest thought.",
+
   "Distance cannot compete with true connection.",
   "My heart keeps finding its way to you.",
   "You are my favorite part of every countdown.",
@@ -490,13 +490,13 @@ export const longDistanceLoveQuotes = [
   "You are my forever, regardless of location.",
   "Distance only deepens my appreciation for you.",
   "My heart remains loyal through every season.",
-  "You are worth every second of waiting.",
+
   "Love continues growing despite the miles.",
   "Every day brings us closer to our next embrace.",
 
   "The stars feel closer because they shine on both of us.",
   "You remain my favorite person across every horizon.",
-  "Distance has made our love more intentional.",
+
   "My heart still finds comfort in your words.",
   "You are the reason I believe in lasting love.",
   "Every mile teaches me something new about devotion.",
@@ -508,18 +508,18 @@ export const longDistanceLoveQuotes = [
   "You are the person my heart waits for patiently.",
   "Love gives meaning to every countdown.",
   "Every mile reminds me of your importance.",
-  "You remain my favorite person to talk to.",
+
   "Distance only makes reunions more memorable.",
   "My heart carries your love through every journey.",
   "You are my reason to stay hopeful.",
   "Love transforms separation into anticipation.",
-  "Every day apart is an investment in our future.",
+
   "You remain my greatest blessing.",
 
   "Distance has taught me to treasure every moment.",
-  "You are always present in my happiest thoughts.",
+
   "Love remains strong through every challenge.",
-  "Every mile reminds me that you're worth it.",
+
   "You remain the person I trust most.",
   "Distance cannot erase meaningful memories.",
   "My heart still chooses you every single day.",
@@ -528,11 +528,11 @@ export const longDistanceLoveQuotes = [
   "Every day apart adds value to togetherness.",
 
   "The distance is easier because I know it's you.",
-  "You remain my favorite destination.",
+
   "Love keeps us close despite geography.",
-  "Every mile carries a promise of reunion.",
+
   "You are the calm inside my distant days.",
-  "Distance teaches the beauty of appreciation.",
+
   "My heart remains connected to yours naturally.",
   "You are the person behind my brightest smiles.",
   "Love continues writing our story.",
@@ -547,7 +547,7 @@ export const longDistanceLoveQuotes = [
   "My heart still feels closest to you.",
   "You are worth every challenge we face.",
   "Love remains patient and strong.",
-  "Every day apart reminds me of your value.",
+
 
   "The miles fade whenever I hear your voice.",
   "You remain the person my heart belongs to.",
@@ -556,37 +556,37 @@ export const longDistanceLoveQuotes = [
   "You are the reason distance feels temporary.",
   "Distance has made our bond more resilient.",
   "My heart continues carrying thoughts of you.",
-  "You are the brightest part of every day.",
+
   "Love remains stronger than circumstance.",
   "Every reunion will tell the story of our patience.",
 
   "Distance only reveals how deeply I care.",
   "You remain my favorite person no matter where I am.",
   "Love survives because it is rooted in trust.",
-  "Every mile carries a little more appreciation.",
+
   "You are always worth the effort.",
   "Distance has strengthened my admiration for you.",
   "My heart never stops missing you.",
   "You are the reason I believe in forever.",
-  "Love continues growing despite the separation.",
+
   "Every day apart becomes part of our success story.",
 
   "The distance between us cannot limit my love.",
   "You remain the highlight of every week.",
   "Love makes every wait meaningful.",
   "Every mile reminds me of what truly matters.",
-  "You are my favorite reason to stay patient.",
+
   "Distance has taught me how much you mean to me.",
   "My heart still feels at home with you.",
   "You are the reward behind every sacrifice.",
-  "Love keeps us moving toward each other.",
+
   "Every day apart strengthens our commitment.",
 
   "Distance may change where we stand, not what we share.",
   "You remain my favorite part of the future.",
   "Love keeps hope alive through every challenge.",
-  "Every mile strengthens my appreciation for you.",
-  "You are always present in my heart.",
+
+
   "Distance has shown me the value of our bond.",
   "My heart remains faithful through every season.",
   "You are the reason waiting feels possible.",

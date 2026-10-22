@@ -1,0 +1,398 @@
+{
+  "files": 65,
+  "baselineErrors": 122,
+  "currentErrors": 120,
+  "introduced": [],
+  "results": [
+    {
+      "file": "src/app/attachment-style/anxious/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/attachment-style/avoidant/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/attachment-style/fearful-avoidant/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/attachment-style/secure/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/company/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/compare/goa-vs-maldives/page.tsx",
+      "baselineErrors": 1,
+      "currentErrors": 1,
+      "introduced": []
+    },
+    {
+      "file": "src/app/compare/kashmir-vs-manali/page.tsx",
+      "baselineErrors": 4,
+      "currentErrors": 4,
+      "introduced": []
+    },
+    {
+      "file": "src/app/compare/maldives-vs-bali/page.tsx",
+      "baselineErrors": 2,
+      "currentErrors": 2,
+      "introduced": []
+    },
+    {
+      "file": "src/app/compare/paris-vs-santorini/page.tsx",
+      "baselineErrors": 1,
+      "currentErrors": 1,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/anniversary-gifts/page.tsx",
+      "baselineErrors": 6,
+      "currentErrors": 6,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/apology-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/birthday-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/christmas-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/experience-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/gifts-for-boyfriend/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/gifts-for-girlfriend/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/gifts-for-husband/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/gifts-for-wife/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/long-distance-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/luxury-romantic-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/personalized-romantic-gifts/page.tsx",
+      "baselineErrors": 2,
+      "currentErrors": 2,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/proposal-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/romantic-surprise-box-ideas/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/soulmate-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/under-1000/page.tsx",
+      "baselineErrors": 3,
+      "currentErrors": 3,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/under-10000/page.tsx",
+      "baselineErrors": 19,
+      "currentErrors": 19,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/under-2000/page.tsx",
+      "baselineErrors": 2,
+      "currentErrors": 2,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/under-500/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/under-5000/page.tsx",
+      "baselineErrors": 15,
+      "currentErrors": 15,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/valentines-day-gifts/page.tsx",
+      "baselineErrors": 17,
+      "currentErrors": 17,
+      "introduced": []
+    },
+    {
+      "file": "src/app/gifts/wedding-gifts/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/love-stories/submit/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/love-tools/categories/compatibility-tests/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/love-tools/categories/relationship-health/layout.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/love-tools/categories/relationship-health/page.tsx",
+      "baselineErrors": 7,
+      "currentErrors": 5,
+      "introduced": []
+    },
+    {
+      "file": "src/app/share-your-story/page.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/best-honeymoon-destinations.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/best-honeymoon-destinations/InteractiveFilterSection.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/best-honeymoon-destinations/page.tsx",
+      "baselineErrors": 5,
+      "currentErrors": 5,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/best-proposal-destination.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/best-proposal-destinations.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/best-proposal-destinations/InteractiveFilterSection.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/best-proposal-destinations/page.tsx",
+      "baselineErrors": 5,
+      "currentErrors": 5,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/best-romantic-destinations/page.tsx",
+      "baselineErrors": 4,
+      "currentErrors": 4,
+      "introduced": []
+    },
+    {
+      "file": "src/app/travel/page.tsx",
+      "baselineErrors": 24,
+      "currentErrors": 24,
+      "introduced": []
+    },
+    {
+      "file": "src/components/editorial/AttachmentPractice.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/editorial/CollectionWritingGuide.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/gifts/experience-gifts/InfoBar.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/gifts/GiftDecisionNotes.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/gifts/redesigned/BudgetSection.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/gifts/redesigned/FeaturedCollections.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/gifts/redesigned/HeroSection.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/messages/MessageCollectionPage.tsx",
+      "baselineErrors": 2,
+      "currentErrors": 2,
+      "introduced": []
+    },
+    {
+      "file": "src/components/proposal/ProposalCategoryTemplate.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/proposal/ProposalReadiness.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/quotes/QuoteCollectionPage.tsx",
+      "baselineErrors": 2,
+      "currentErrors": 2,
+      "introduced": []
+    },
+    {
+      "file": "src/components/travel/DestinationBudget.tsx",
+      "baselineErrors": 1,
+      "currentErrors": 1,
+      "introduced": []
+    },
+    {
+      "file": "src/components/travel/DestinationHero.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/travel/DestinationHotels.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/travel/DestinationRichContent.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/travel/TravelCard.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/travel/TravelCategoryPage.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/travel/TravelPlanningChooser.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/data/travel/planningNotes.ts",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    },
+    {
+      "file": "src/components/travel/DestinationOverview.tsx",
+      "baselineErrors": 0,
+      "currentErrors": 0,
+      "introduced": []
+    }
+  ]
+}

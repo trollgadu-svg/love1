@@ -23,7 +23,7 @@ export default function HeroSection() {
         {/* Desktop: split layout. Mobile: stacked */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center min-h-[600px] lg:min-h-[620px] pt-12 sm:pt-16 lg:pt-0">
           {/* ===== LEFT: TEXT CONTENT ===== */}
-          <div className="z-10 flex flex-col justify-center order-2 lg:order-1 pb-10 lg:pb-0">
+          <div className="z-10 flex flex-col justify-center order-1 pb-10 lg:pb-0">
             {/* Eyebrow */}
             <p className="text-xs sm:text-sm uppercase tracking-[0.4em] text-pink-500 mb-5">
               Luxury Editorial
@@ -42,20 +42,8 @@ export default function HeroSection() {
               Editorial photography, premium presentation, and ideas chosen to feel as polished as the moment they create.
             </p>
 
-            {/* Trust badges — cleaner */}
-            <div className="mt-6 flex flex-wrap items-center gap-4">
-              <div className="flex items-center gap-1.5 text-sm text-[#6b5a5a]">
-                <span className="text-amber-400 text-base">⭐⭐⭐⭐⭐</span>
-                <span className="font-medium text-[#1a0a0a]">4.9</span>
-                <span className="text-[#8a7a7a]">Rating</span>
-              </div>
-              <div className="w-px h-5 bg-pink-200/60" />
-              <span className="text-sm text-[#6b5a5a]">100+ Gift Guides</span>
-              <div className="w-px h-5 bg-pink-200/60" />
-              <span className="text-sm text-[#6b5a5a]">2026 Updated</span>
-            </div>
+            <p className="mt-6 text-sm text-[#6b5a5a]">Gift guides by recipient, occasion, and budget</p>
 
-            {/* Buttons — 52px, rounded-xl, Apple style */}
             <div className="mt-8 flex flex-col sm:flex-row items-start gap-3 sm:gap-4">
               <Link
                 href="/gifts/luxury-romantic-gifts"
@@ -76,14 +64,14 @@ export default function HeroSection() {
             <div className="mt-10 flex flex-wrap items-center gap-2.5">
               <span className="text-xs text-[#8a7a7a] uppercase tracking-wider font-medium mr-1">Popular</span>
               {[
-                { emoji: '❤️', label: 'Girlfriend' },
-                { emoji: '💎', label: 'Luxury' },
-                { emoji: '🎂', label: 'Birthday' },
-                { emoji: '💍', label: 'Proposal' },
+                { emoji: '❤️', label: 'Girlfriend', href: '/gifts/gifts-for-girlfriend' },
+                { emoji: '💎', label: 'Luxury', href: '/gifts/luxury-romantic-gifts' },
+                { emoji: '🎂', label: 'Birthday', href: '/gifts/birthday-gifts' },
+                { emoji: '💍', label: 'Proposal', href: '/gifts/proposal-gifts' },
               ].map((cat) => (
                 <Link
                   key={cat.label}
-                  href={`/gifts/gifts-for-${cat.label.toLowerCase()}`}
+                  href={cat.href}
                   className="inline-flex items-center gap-1.5 text-xs sm:text-sm px-3.5 py-1.5 rounded-full bg-pink-50/80 text-[#4a3a3a] border border-pink-200/50 hover:bg-pink-100 hover:border-pink-300/60 transition-all"
                 >
                   <span>{cat.emoji}</span>
@@ -94,7 +82,7 @@ export default function HeroSection() {
           </div>
 
           {/* ===== RIGHT: LARGE EDITORIAL IMAGE ===== */}
-          <div className="relative z-10 flex items-center justify-center order-1 lg:order-2 lg:py-12">
+          <div className="relative z-10 flex items-center justify-center order-2 lg:py-12">
             {/* Gold border glow behind image */}
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
               <div className="w-[90%] h-[90%] rounded-3xl bg-gradient-to-br from-pink-200/20 via-amber-100/10 to-rose-200/20 blur-2xl" />
@@ -104,10 +92,9 @@ export default function HeroSection() {
               <SmartImage
                 src="https://res.cloudinary.com/dsxxjksi2/image/upload/v1781025832/pexels-jill-wellington-1638660-3309877_wkmbve.jpg"
                 alt="Editorial luxury gift styling"
-                className="object-cover w-full"
+                className="object-cover w-full h-[280px] sm:h-[400px] lg:h-[520px]"
                 priority
                 variant="hero"
-                style={{ height: '520px' }}
               />
               {/* Subtle gradient overlay at bottom */}
               <div className="absolute inset-0 bg-gradient-to-t from-white/5 via-transparent to-transparent pointer-events-none" />

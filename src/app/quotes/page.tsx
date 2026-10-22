@@ -5,14 +5,12 @@ const pageUrl = "https://www.myloveverse.com/quotes";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react"
-import { getSEOTitle } from '@/lib/seo-utils';;
 
-import Navbar from "@/components/layout/Navbar";;
 import Script from "next/script";
 
 const quoteCategories = [
   {
-    title: "5000+ Romantic Love Quotes, Captions & Emotional Messages | LoveVerse",
+    title: "Love Proposal Quotes",
     description:
       "Romantic proposal words, forever promises and magical love confessions.",
     href: "/quotes/love-proposal-quotes",
@@ -248,12 +246,11 @@ const quoteCategories = [
 import { Metadata } from "next";
 import SectionDivider from "@/components/common/SectionDivider";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "Romantic Love Quotes | 5000+ Heartfelt Captions",
+  title: "Love Quotes for Him, Her & Every Relationship Moment | LoveVerse",
 
   description:
-    "Explore romantic love quotes, anniversary wishes, proposal quotes, heartbreak messages, cute relationship captions, soulmate sayings, emotional love words and unforgettable romantic feelings on LoveVerse.",
+    "Find love quotes for him and her, short captions, sad love quotes and anniversary words. Choose a collection and adapt a line to your own relationship.",
 
   keywords: [
     "love quotes",
@@ -296,7 +293,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      "Romantic Love Quotes | 5000+ Heartfelt Captions",
+      "Love Quotes for Him, Her & Every Relationship Moment | LoveVerse",
 
     description:
       "Discover proposal quotes, anniversary wishes, heartbreak feelings, cute relationship captions and unforgettable romantic emotions.",
@@ -328,7 +325,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
 
     title:
-      "Romantic Love Quotes | 5000+ Heartfelt Captions",
+      "Love Quotes for Him, Her & Every Relationship Moment | LoveVerse",
 
     description:
       "Explore emotional love quotes, romantic captions, proposal sayings and unforgettable relationship messages.",
@@ -499,6 +496,17 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
   </p>
 
 </section>
+
+          <section aria-labelledby="choose-love-quote" className="mb-12 rounded-3xl border border-pink-100 bg-white p-6 sm:p-10 text-[#09122C]">
+            <h2 id="choose-love-quote" className="text-2xl font-bold">Choose a love quote that fits the moment</h2>
+            <p className="mt-4 leading-relaxed">Start with what you want the other person to hear. A caption can be playful; a private note can name a memory; an anniversary card can acknowledge something you have worked through together. Choose the collection below that matches that purpose, then edit the wording until it sounds natural in your voice.</p>
+            <div className="mt-6 grid gap-6 md:grid-cols-3">
+              <div><h3 className="font-bold">For an everyday message</h3><p className="mt-2 leading-relaxed">Use a short line and add a detail from today. Instead of sending only ?You make ordinary days special,? add ?especially our walk home in the rain.? A specific memory gives a familiar sentiment a personal meaning.</p><Link className="mt-2 inline-block underline" href="/quotes/short-love-quotes">Browse short love quotes</Link></div>
+              <div><h3 className="font-bold">For an anniversary card</h3><p className="mt-2 leading-relaxed">Pair a line about commitment with one thing you appreciate about the past year and one plan for the next. Keep promises realistic: a weekly evening together says more than a promise that life will always be perfect.</p><Link className="mt-2 inline-block underline" href="/quotes/anniversary-quotes">Browse anniversary quotes</Link></div>
+              <div><h3 className="font-bold">For a difficult goodbye</h3><p className="mt-2 leading-relaxed">Choose words that express your feelings without asking someone to return or reply. A quote can help with private journaling too. If the recipient has asked for space, keep the message in your notebook.</p><Link className="mt-2 inline-block underline" href="/quotes/sad-love-quotes">Browse sad love quotes</Link></div>
+            </div>
+            <p className="mt-6 text-sm leading-relaxed">These collections are writing inspiration. When sharing a quotation with a named author, check its attribution before publishing it; do not add a famous name to an unattributed line.</p>
+          </section>
 
           {/* GRID */}
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10 xl:gap-12">

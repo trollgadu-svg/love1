@@ -1,4 +1,5 @@
-﻿'use client';
+"use client";
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 
 import Image from 'next/image';
 import Link from 'next/link';
@@ -1761,7 +1762,7 @@ export default function ValentinesDayGiftsPage() {
                       { label: 'Romantic Quotes', href: '/quotes' },
                       { label: 'Love Messages', href: '/messages' },
                       { label: 'Love Tools', href: '/love-tools' },
-                      { label: 'Gift Comparison', href: '/compare' },
+                      { label: 'Gift Finder', href: '/gift-finder' },
                       { label: 'Anniversary Gifts', href: '/gifts/anniversary-gifts' },
                     ].map((link) => (
                       <Link
@@ -1858,7 +1859,7 @@ export default function ValentinesDayGiftsPage() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
-      </main>
+      <GiftDecisionNotes category="valentines-day-gifts" /></main>
     </>
   );
 }

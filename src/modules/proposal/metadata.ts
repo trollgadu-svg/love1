@@ -3,7 +3,7 @@ import { PROPOSAL_URL } from "./constants";
 
 const title = "Proposal Surprise Website | Create a Digital Marriage Proposal";
 const description =
-  "Create a personalized online proposal surprise for your partner — three cinematic experiences, your photos, your words, your song, and the question itself. Private and shareable.";
+  "Create a personalized online proposal surprise for your partner — three cinematic experiences, your photos, your words, your song, and the question itself. Discuss delivery and access settings with the team.";
 
 export const proposalMetadata: Metadata = {
   title,

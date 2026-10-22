@@ -8,7 +8,7 @@ import { funnyAnniversaryQuotes } from "../funnyAnniversaryQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Funny Anniversary Quotes for Couples | LoveVerse","2":"Hilarious Marriage Sayings for Him and Her | LoveVerse","3":"Witty Love Messages for Anniversaries | LoveVerse","4":"Playful Couple Captions for Celebration | LoveVerse"};
+const pageTitles: Record<number, string> = {"1":"383 Funny Anniversary Quotes for Couples | LoveVerse","2":"Hilarious Marriage Sayings for Him and Her | LoveVerse","3":"Witty Love Messages for Anniversaries | LoveVerse","4":"Playful Couple Captions for Celebration | LoveVerse"};
 
 const pageDescriptions: Record<number, string> = {"1":"Discover funny anniversary quotes, hilarious marriage sayings, humorous couple captions, witty love messages, and playful anniversary wishes to make your partner smile and laugh.","2":"Hilarious marriage sayings that celebrate the joy of growing old together with humor, laughter, and the beautiful realization that your partner is still your favorite person to annoy.","3":"Witty love messages for anniversaries that prove romance and humor are the perfect couple. These clever words celebrate your bond with laughter and show that love is always better with a smile.","4":"Playful couple captions for celebration that capture the fun side of your relationship. Perfect for social media, these lighthearted words share your joy with the world."};
 
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -66,7 +66,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Funny Anniversary Quotes",
+          name: "383 Funny Anniversary Quotes",
           description: "Discover funny anniversary quotes, hilarious marriage sayings, humorous couple captions, witty love messages, and playful anniversary wishes to make your partner smile and laugh.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

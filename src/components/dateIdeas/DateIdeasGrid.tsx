@@ -1,19 +1,15 @@
 "use client";
 
-import { useState, useMemo, useCallback, useRef, useEffect } from "react";
+import { useState, useMemo, useCallback, useRef } from "react";
 import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import { dateIdeas } from "@/data/dateIdeas";
 
-const CATEGORIES = ["All", "Romantic", "Luxury", "Anniversary", "Beach", "Travel", "Indoor", "Outdoor", "Cheap", "Cute", "Valentine's Day", "Proposal", "Honeymoon", "Summer", "Winter"] as const;
+const CATEGORIES = ["All", ...new Set(dateIdeas.map(idea => idea.category))];
 
 const INITIAL_VISIBLE = 25; // 1 featured + 24 grid items
 const LOAD_MORE_COUNT = 24;
 
-function getRomanceStars(score: number) {
-  const full = Math.floor(score / 2);
-  return "★".repeat(full) + "☆".repeat(5 - full);
-}
 
 function formatSlugForDisplay(category: string) {
   return category;
@@ -48,10 +44,6 @@ export default function DateIdeasGrid() {
   const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE);
   const gridRef = useRef<HTMLDivElement>(null);
 
-  // Reset visible count when category changes
-  useEffect(() => {
-    setVisibleCount(INITIAL_VISIBLE);
-  }, [activeCategory]);
 
   const filteredIdeas = useMemo(() => {
     if (activeCategory === "All") return dateIdeas;
@@ -84,7 +76,8 @@ export default function DateIdeasGrid() {
           {CATEGORIES.map((cat) => (
             <button
               key={cat}
-              onClick={() => setActiveCategory(cat)}
+              aria-pressed={activeCategory === cat}
+              onClick={() => { setActiveCategory(cat); setVisibleCount(INITIAL_VISIBLE); }}
               className={`whitespace-nowrap rounded-full px-4 py-2 md:px-5 md:py-2.5 text-[10px] md:text-xs font-bold uppercase tracking-[0.15em] transition-all duration-300 ${
                 activeCategory === cat
                   ? "bg-gradient-to-r from-amber-500 to-rose-500 text-black shadow-lg shadow-amber-500/25 scale-105"
@@ -147,9 +140,6 @@ export default function DateIdeasGrid() {
                         {featured.budget}
                       </span>
                     )}
-                  </div>
-                  <div className="flex items-center gap-0.5 text-amber-400 text-[10px] md:text-sm tracking-wider">
-                    {getRomanceStars(featured.romanceScore)}
                   </div>
                 </div>
 
@@ -251,9 +241,6 @@ function DateIdeaCardSmall({ idea }: { idea: typeof dateIdeas[0] }) {
           {formatSlugForDisplay(idea.category)}
         </span>
       </div>
-      <div className="absolute top-2 md:top-3 right-2 md:right-3 z-10 text-amber-400 text-[8px] md:text-[10px] tracking-wider">
-        {getRomanceStars(idea.romanceScore)}
-      </div>
       <div className="absolute bottom-0 left-0 right-0 p-2.5 md:p-4 z-10">
         <h4 className="text-[10px] md:text-sm font-bold leading-tight line-clamp-2">{idea.title}</h4>
         <p className="mt-1 md:mt-1.5 text-[7px] md:text-[10px] leading-relaxed text-white/40 line-clamp-1 uppercase tracking-[0.1em]">
@@ -296,7 +283,6 @@ function DateIdeaCardWide({ idea }: { idea: typeof dateIdeas[0] }) {
             </span>
           )}
         </div>
-        <span className="text-amber-400 text-[8px] md:text-[10px] tracking-wider">{getRomanceStars(idea.romanceScore)}</span>
       </div>
       <div className="absolute bottom-0 left-0 right-0 p-3 md:p-5 z-10">
         <h4 className="text-xs md:text-lg font-bold leading-tight">{idea.title}</h4>

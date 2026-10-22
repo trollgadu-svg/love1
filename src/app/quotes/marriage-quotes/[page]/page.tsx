@@ -8,7 +8,7 @@ import { marriageQuotes } from "../marriageQuotes";
 
 const QUOTES_PER_PAGE = 120;
 
-const pageTitles: Record<number, string> = {"1":"500+ Marriage Quotes for Couples | LoveVerse","2":"Forever Love Quotes for Married Couples | LoveVerse","3":"Heartfelt Wedding Anniversary Messages | LoveVerse","4":"Deep Marriage Quotes About Lasting Love | LoveVerse"};
+const pageTitles: Record<number, string> = {"1":"426 Marriage Quotes for Couples | LoveVerse","2":"Forever Love Quotes for Married Couples | LoveVerse","3":"Heartfelt Wedding Anniversary Messages | LoveVerse","4":"Deep Marriage Quotes About Lasting Love | LoveVerse"};
 
 const pageDescriptions: Record<number, string> = {"1":"Discover timeless marriage quotes, forever love sayings, wedding captions, emotional couple messages, and beautiful words that celebrate the sacred bond of marriage.","2":"Forever love quotes for married couples that honor commitment, celebrate partnership, and express the beautiful truth that true love only grows stronger with time.","3":"Heartfelt wedding anniversary messages that celebrate the milestones, the memories, and the deepening love that comes from a lifetime of choosing each other every single day.","4":"Deep marriage quotes about lasting love that explore the beauty of growing old together, the wisdom gained through years of partnership, and the sacred bond that holds two souls as one."};
 
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ page: str
 export default async function QuotesPage({ params }: { params: Promise<{ page: string }> }) {
   const { page } = await params;
   const currentPage = Number(page);
-  if (isNaN(currentPage) || currentPage < 1) notFound();
+  if (!Number.isInteger(currentPage) || currentPage < 1) notFound();
 
   const start = (currentPage - 1) * QUOTES_PER_PAGE;
   const end = start + QUOTES_PER_PAGE;
@@ -66,7 +66,7 @@ export default async function QuotesPage({ params }: { params: Promise<{ page: s
         __html: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "500+ Marriage Quotes",
+          name: "426 Marriage Quotes",
           description: "Discover timeless marriage quotes, forever love sayings, wedding captions, emotional couple messages, and beautiful words that celebrate the sacred bond of marriage.",
           url: pageUrl,
           publisher: { "@type": "Organization", name: "LoveVerse", url: "https://www.myloveverse.com" },

@@ -1,0 +1,309 @@
+{
+  "sourceFiles": 1459,
+  "routeSourceFiles": 354,
+  "parseErrors": [],
+  "travelDestinations": [
+    {
+      "family": "honeymoonDestinations",
+      "slug": "maldives-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "bali-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "switzerland-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "santorini-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "kashmir-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "kerala-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "dubai-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "thailand-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "paris-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "udaipur-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "goa-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "munnar-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "honeymoonDestinations",
+      "slug": "manali-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "paris-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "santorini-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "maldives-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "bali-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "dubai-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "kashmir-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "udaipur-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "goa-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "ooty-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "munnar-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "manali-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "alleppey-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "proposalDestinations",
+      "slug": "coorg-proposal-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "paris-for-couples",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "santorini-romance-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "venice-for-couples",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "kyoto-romance-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "prague-romance-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "mauritius-romance-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "udaipur-romance-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "ooty-romance-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "andaman-islands-for-couples",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "bora-bora-for-couples",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "bali-for-couples",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "maldives-honeymoon-guide",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "top-romantic-lake-como-getaway-for-couples",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "amalfi-coast-for-couples",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "kashmir-for-couples",
+      "planningCovered": true
+    },
+    {
+      "family": "romanticDestinations",
+      "slug": "munnar-romance-guide",
+      "planningCovered": true
+    }
+  ],
+  "giftCategories": [
+    {
+      "category": "anniversary-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "apology-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "birthday-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "christmas-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "experience-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "gifts-for-boyfriend",
+      "decisionGuidance": true
+    },
+    {
+      "category": "gifts-for-girlfriend",
+      "decisionGuidance": true
+    },
+    {
+      "category": "gifts-for-husband",
+      "decisionGuidance": true
+    },
+    {
+      "category": "gifts-for-wife",
+      "decisionGuidance": true
+    },
+    {
+      "category": "long-distance-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "luxury-romantic-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "personalized-romantic-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "proposal-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "romantic-surprise-box-ideas",
+      "decisionGuidance": true
+    },
+    {
+      "category": "soulmate-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "under-1000",
+      "decisionGuidance": true
+    },
+    {
+      "category": "under-10000",
+      "decisionGuidance": true
+    },
+    {
+      "category": "under-2000",
+      "decisionGuidance": true
+    },
+    {
+      "category": "under-500",
+      "decisionGuidance": true
+    },
+    {
+      "category": "under-5000",
+      "decisionGuidance": true
+    },
+    {
+      "category": "valentines-day-gifts",
+      "decisionGuidance": true
+    },
+    {
+      "category": "wedding-gifts",
+      "decisionGuidance": true
+    }
+  ],
+  "flags": [],
+  "note": "Flags require contextual editorial review; a negative finding or a word count is not an AdSense policy verdict. Local ignored feature trees are included in the source scan but are not guaranteed to be deployed."
+}

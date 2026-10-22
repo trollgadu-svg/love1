@@ -42,10 +42,10 @@ export const featuredCelebrations: FeaturedCelebration[] = [
     id: 1,
     type: "Proposal",
     title: "She Said Yes Finally!",
-    couple: "Sai ❤️ Deepu",
+    couple: "raju ❤️ shalini",
     description:
       "A breathtaking rooftop proposal at sunset, surrounded by fairy lights, fresh florals, and an unforgettable symphony of emotions. Featured as LoveVerse's premium celebration of the week. Every detail was curated to create a magical moment that will be remembered forever — from the handwritten letter to the custom melody playing as she walked in.",
-    featured: true,
+    featured: false,
     coverImage: "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781416973/WhatsApp_Image_2026-06-14_at_11.29.47_AM_ajjfzn.jpg",
     gallery: [
       "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781416973/WhatsApp_Image_2026-06-14_at_11.29.47_AM_ajjfzn.jpg",
@@ -56,8 +56,8 @@ export const featuredCelebrations: FeaturedCelebration[] = [
     date: "Featured Today",
 
     // Premium Badges
-    featuredOnLoveVerse: true,
-    liveNow: true,
+    featuredOnLoveVerse: false,
+    liveNow: false,
     premiumPlacement: true,
     verifiedCelebration: true,
 

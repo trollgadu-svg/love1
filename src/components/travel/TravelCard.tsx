@@ -117,7 +117,7 @@ export default function TravelCard({
                 fill="white"
               />
 
-              {destination.romanceScore}/10
+              Couples guide
 
             </div>
 

@@ -10,7 +10,7 @@ export function InfoBar() {
           <div className="hidden h-8 w-px bg-[#111111]/10 sm:block" />
           <div>
             <p className="text-[10px] uppercase tracking-[0.25em] text-[#111111]/40">Reviewed By</p>
-            <p className="mt-1 text-sm font-medium text-[#111111]">Relationship Experts</p>
+            <p className="mt-1 text-sm font-medium text-[#111111]">LoveVerse Editorial Team</p>
           </div>
           <div className="hidden h-8 w-px bg-[#111111]/10 sm:block" />
           <div>

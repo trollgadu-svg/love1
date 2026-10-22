@@ -110,7 +110,7 @@ const faqItems = [
   },
   {
     question: "How accurate are compatibility tests?",
-    answer: "Compatibility tests provide valuable self-reflection and conversation starters, but they are not definitive predictors of relationship success. LoveVerse tests are designed with relationship experts using validated frameworks. Use them as tools for understanding and growth, not as absolute judgments."
+    answer: "Compatibility tests provide valuable self-reflection and conversation starters, but they are not definitive predictors of relationship success. LoveVerse tests are editorial prompts for reflection, not clinically validated assessments. Use them as tools for understanding and growth, not as absolute judgments."
   },
   {
     question: "Are these compatibility tests really free?",
@@ -300,7 +300,7 @@ export default function CompatibilityTestsPage() {
           </h1>
 
           <p className="speakable-content max-w-3xl mx-auto text-sm sm:text-base md:text-lg text-white/60 leading-relaxed mb-6 md:mb-8">
-            Compare <strong className="text-white/80">8 free compatibility tests and quizzes</strong> and find the right one for your relationship — covering communication, emotional connection, values, and future goals. <strong className="text-white/80">Free, instant, and expert-designed.</strong>
+            Compare <strong className="text-white/80">8 free compatibility tests and quizzes</strong> and find the right one for your relationship — covering communication, emotional connection, values, and future goals. <strong className="text-white/80">Free, instant, and designed for reflection.</strong>
           </p>
 
           <div className="flex flex-wrap justify-center gap-3 md:gap-5 mb-6 md:mb-8">
@@ -309,7 +309,7 @@ export default function CompatibilityTestsPage() {
               { icon: Zap, label: "Instant Results" },
               { icon: Smartphone, label: "Mobile Friendly" },
               { icon: Lock, label: "No Signup Required" },
-              { icon: Award, label: "Expert Designed" },
+              { icon: Award, label: "Reflection Prompts" },
             ].map((badge) => {
               const Icon = badge.icon;
               return (
@@ -620,7 +620,7 @@ export default function CompatibilityTestsPage() {
                 <span className="bg-gradient-to-r from-white to-violet-200 bg-clip-text text-transparent">About LoveVerse</span>
               </h2>
               <div className="space-y-3 text-xs md:text-sm text-white/50 leading-relaxed">
-                <p>LoveVerse is a trusted platform dedicated to helping couples build stronger, healthier relationships through research-informed tools, expert guidance, and meaningful insights.</p>
+                <p>LoveVerse is a trusted platform dedicated to helping couples build stronger, healthier relationships through reflection tools, editorial guides, and conversation prompts.</p>
                 <p>Our compatibility tests are designed with relationship psychology principles and reviewed by our editorial team to ensure accuracy, relevance, and helpfulness.</p>
                 <p>We believe every couple deserves access to quality relationship resources that empower them to understand each other better and grow together.</p>
               </div>
@@ -636,7 +636,7 @@ export default function CompatibilityTestsPage() {
               </div>
               <div className="p-4 md:p-5 rounded-2xl bg-violet-500/5 border border-violet-500/10">
                 <h4 className="text-xs md:text-sm font-bold text-white/80 mb-2">Relationship Guidance Disclaimer</h4>
-                <p className="text-[10px] md:text-xs text-white/40">Results and suggestions are based on self-reported information and general relationship research. Individual experiences may vary.</p>
+                <p className="text-[10px] md:text-xs text-white/40">Results reflect your answers to editorial prompts. They do not diagnose a condition, verify another person&apos;s behaviour or predict relationship outcomes.</p>
               </div>
             </div>
           </div>
@@ -658,7 +658,7 @@ export default function CompatibilityTestsPage() {
               Ready to Discover Your Compatibility?
             </h2>
             <p className="text-white/50 text-xs md:text-sm leading-relaxed font-medium mb-6 md:mb-10 max-w-2xl mx-auto px-2 md:px-0">
-              Take our comprehensive compatibility test and discover how aligned you truly are with your partner. Free, private, and designed by relationship experts.
+              Take our comprehensive compatibility test and discover how aligned you truly are with your partner. Free reflection prompts from the LoveVerse Editorial Team.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 md:gap-5">
               <Link

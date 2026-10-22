@@ -11,7 +11,7 @@ import { shortLoveQuotes } from "../shortLoveQuotes";
 const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
-  1: "500+ Short Love Quotes, Cute Romantic Sayings & Captions | LoveVerse",
+  1: "311 Short Love Quotes, Cute Romantic Sayings & Captions | LoveVerse",
   2: "Sweet Short Love Quotes for Your Special Someone | LoveVerse",
   3: "Romantic Short Love Messages for Couples | LoveVerse",
   4: "Cute Short Love Quotes for Every Mood | LoveVerse",
@@ -163,7 +163,7 @@ export default async function ShortLoveQuotesPage({
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "CollectionPage",
-            name: "500+ Short Love Quotes",
+            name: "311 Short Love Quotes",
             description:
               "Short love quotes, cute romantic sayings, sweet couple captions, emotional love messages and heartfelt sayings for couples.",
             url: pageUrl,

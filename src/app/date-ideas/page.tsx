@@ -1,4 +1,4 @@
-﻿import { dateIdeas } from "@/data/dateIdeas"
+import { dateIdeas } from "@/data/dateIdeas"
 import { SmartImage } from "@/components/ui/SmartImage";
 import DateIdeasGrid from "@/components/dateIdeas/DateIdeasGrid";
 import Link from "next/link";
@@ -17,14 +17,14 @@ const SeoContent = dynamic(() => import("./SeoContent"), {
 
 
 export const metadata = {
-  title:"150+ Romantic Date Ideas for Couples (2026) | LoveVerse",
-  description: "Explore 150+ curated date ideas for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
+  title:"Date Ideas for Couples: Romantic, Birthday & At-Home Plans | LoveVerse",
+  description: "Explore practical date guides for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
   keywords: ["date ideas", "romantic date ideas", "date night ideas", "luxury date ideas", "valentine date ideas", "anniversary date ideas", "first date ideas", "proposal date ideas", "beach date ideas", "travel date ideas"],
   alternates: { canonical: "https://www.myloveverse.com/date-ideas" },
   
     openGraph: {
-      title: "150+ Romantic Date Ideas for Couples (2026) | LoveVerse",
-      description: "Explore 150+ curated date ideas for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
+      title: "Date Ideas for Couples: Romantic, Birthday & At-Home Plans | LoveVerse",
+      description: "Explore practical date guides for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
       url: "https://www.myloveverse.com/date-ideas",
       type: "website",
       siteName: "LoveVerse",
@@ -33,15 +33,15 @@ export const metadata = {
           url: "/og/date-ideas.jpg",
           width: 1200,
           height: 630,
-          alt: "150+ Romantic Date Ideas for Couples (2026) | LoveVerse",
+          alt: "Date Ideas for Couples: Romantic, Birthday & At-Home Plans | LoveVerse",
         },
       ],
     },
 
     twitter: {
       card: "summary_large_image",
-      title: "150+ Romantic Date Ideas for Couples (2026) | LoveVerse",
-      description: "Explore 150+ curated date ideas for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
+      title: "Date Ideas for Couples: Romantic, Birthday & At-Home Plans | LoveVerse",
+      description: "Explore practical date guides for couples including luxury experiences, anniversary dates, first dates, indoor & outdoor activities, travel dates, and unforgettable date night ideas.",
       images: ["/og/date-ideas.jpg"],
     },
 };
@@ -160,7 +160,7 @@ export default function DateIdeasPage() {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       name: "150+ Romantic Date Ideas For Every Couple (2026)",
-      description: "Explore 150+ romantic date ideas for couples including anniversary dates, first dates, luxury experiences, indoor activities, outdoor adventures, date night ideas, travel dates, beach dates and unforgettable experiences.",
+      description: "Explore romantic date guides for couples including anniversary dates, first dates, luxury experiences, indoor activities, outdoor adventures, date night ideas, travel dates, beach dates and unforgettable experiences.",
       url: "https://www.myloveverse.com/date-ideas"
     }
   ];

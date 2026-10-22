@@ -2,6 +2,7 @@
 "use client";
 
 import TravelCard from "./TravelCard";
+import TravelPlanningChooser from "./TravelPlanningChooser";
 import { TravelDestination } from "@/types/travel";
 import {
   Heart,
@@ -215,6 +216,7 @@ export default function TravelCategoryPage({
 
       </section>
 
+      <TravelPlanningChooser intent={destinations[0]?.category === "honeymoon-destination" ? "honeymoon" : destinations[0]?.category === "proposal-destination" ? "proposal" : "romantic"} />
     </main>
   );
 }

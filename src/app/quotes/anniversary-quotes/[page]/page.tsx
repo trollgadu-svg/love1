@@ -9,7 +9,7 @@ import { anniversaryQuotes } from "../anniversaryQuotes";
 const QUOTES_PER_PAGE = 120;
 
 const pageTitles: Record<number, string> = {
-  1: "500+ Romantic Anniversary Quotes for Couples | LoveVerse",
+  1: "396 Romantic Anniversary Quotes for Couples | LoveVerse",
   2: "Romantic Anniversary Quotes About Forever Love | LoveVerse",
   3: "Heartfelt Anniversary Messages for Soulmates | LoveVerse",
   4: "Deep Anniversary Quotes for Long-Term Relationships | LoveVerse",
@@ -158,7 +158,7 @@ export default async function AnniversaryQuotesPage({
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "CollectionPage",
-            name: "500+ Romantic Anniversary Quotes",
+            name: "396 Romantic Anniversary Quotes",
             description:
               "Romantic anniversary quotes, soulmate messages, forever love captions, emotional relationship wishes and heartfelt sayings for couples.",
             url: pageUrl,

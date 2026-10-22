@@ -66,7 +66,7 @@ export const instagramAnniversaryCaptions = [
   "Our love story continues. 📖",
   "My one true love. 💗",
   "Forever grateful for you. 🙏",
-  "Our adventure continues. 🚀",
+
   "You are my heart. ❤️",
   "My greatest gift. 🎁",
   "Our beautiful life. 🏡",
@@ -93,7 +93,7 @@ export const instagramAnniversaryCaptions = [
   "Our love is a masterpiece. 🎨",
   "You are my destiny fulfilled. ✨",
   "My favorite adventure is you. 🚀",
-  "Another year, deeper love. 💕",
+
   "Our hearts beat as one. 💓",
   "You are my calm in chaos. ☮️",
   "My forever soulmate. 💑",
@@ -107,7 +107,7 @@ export const instagramAnniversaryCaptions = [
   "We are meant to be. 💑",
   "Our love is the best story. 📖",
   "You are my greatest adventure. 🚀",
-  "My forever dream come true. 🌙",
+
   "Together, we are unstoppable. 💪💕",
   "Our love is written in the stars. ⭐",
   "You are my favorite place. 🏠",
@@ -303,7 +303,7 @@ export const instagramAnniversaryCaptions = [
   "You are my greatest blessing, my deepest love, my forever home. 🙏💑🏠",
   "Celebrating the love that makes my world go round. 🌍💕",
   "Our love is a symphony that grows more beautiful with time. 🎵❤️",
-  "You are my forever and my always, my everything and more. 💑💕",
+
   "Every year with you feels like a beautiful new beginning. ✨💑",
   "Our love is the anchor of my soul and the joy of my heart. ⚓❤️",
   "You are my favorite person, my best friend, my forever love. 💑💕",

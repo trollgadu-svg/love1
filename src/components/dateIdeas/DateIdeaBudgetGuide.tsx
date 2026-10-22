@@ -26,7 +26,7 @@ export default function DateIdeaBudgetGuide({ budgetGuide }: Props) {
           </h2>
 
           <p className="mt-3 md:mt-4 text-xs md:text-base leading-6 md:leading-7 text-white/40 max-w-2xl mx-auto">
-            Choose an experience that fits your comfort zone. Every budget tier can create unforgettable moments.
+            These are indicative estimates, not live quotes. Check the total for two people, including transport, food, entry fees, taxes and any equipment. Prices and currency conversions can change.
           </p>
         </div>
 

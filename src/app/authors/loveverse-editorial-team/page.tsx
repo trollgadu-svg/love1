@@ -682,8 +682,8 @@ export default function AuthorPage() {
             LoveVerse Editorial Team
           </h1>
           <p className="mx-auto mt-4 max-w-[600px] text-[16px] leading-[1.8] text-[#4a4a4a]">
-            Relationship experts, wedding planners, and proposal specialists
-            dedicated to helping you create the perfect engagement moment.
+            The LoveVerse Editorial Team creates proposal ideas, relationship reading,
+            and practical inspiration for meaningful moments together.
           </p>
           <TrustIndicators />
         </header>
@@ -702,7 +702,7 @@ export default function AuthorPage() {
             </h2>
             <p className="mt-4 text-[16px] leading-[1.9] text-[#4a4a4a]">
               The LoveVerse Editorial Team is a dedicated group of relationship
-              enthusiasts, wedding industry professionals, and content
+              enthusiasts and content
               specialists who believe every love story deserves the perfect
               beginning. With backgrounds in event planning, relationship
               counseling, journalism, and digital media, we bring decades of

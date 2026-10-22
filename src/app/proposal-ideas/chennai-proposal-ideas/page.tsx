@@ -914,11 +914,7 @@ const jsonLd = {
       "@id": "https://www.myloveverse.com/#website",
       name: "LoveVerse",
       url: "https://www.myloveverse.com",
-      potentialAction: {
-        "@type": "SearchAction",
-        target: { "@type": "EntryPoint", urlTemplate: "https://www.myloveverse.com/search?q={search_term_string}" },
-        "query-input": "required name=search_term_string",
-      },
+
     },
     {
       "@type": "ImageObject",

@@ -1,4 +1,6 @@
-﻿import { Metadata } from 'next';
+
+import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
+import { Metadata } from 'next';
 import Link from 'next/link';
 import { Heart, Sparkles, Star, DollarSign } from 'lucide-react';
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
@@ -595,6 +597,6 @@ export default function GiftsForHusbandPage() {
       <section id="gift-finder" className="px-4 pb-16 pt-6 sm:px-6 lg:px-8">
         <GiftFinderBanner heading="Find a Gift for Your Husband" description="Answer a few quick questions and get more tailored gift ideas based on his personality, your budget, and the moment you're celebrating." />
       </section>
-    </main>
+    <GiftDecisionNotes category="gifts-for-husband" /></main>
   );
 }

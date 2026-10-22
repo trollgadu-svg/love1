@@ -1,0 +1,15 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "checks": [
+    "GA remains unloaded before consent and after persisted decline",
+    "Opt-in loads GA once; revocation clears accessible cookies and persists decline",
+    "Quotes guide is visible on mobile without horizontal overflow",
+    "/relationship-advice/communication: initial HTML includes heading and guide links",
+    "/relationship-advice/trust: initial HTML includes heading and guide links",
+    "/relationship-advice/dating-tips: initial HTML includes heading and guide links",
+    "14 permanent redirects resolve directly to existing 200 pages",
+    "Fractional pagination and unknown content return 404",
+    "Sitemap has 485 unique canonical URLs and no fabricated modification dates"
+  ],
+  "browserErrors": []
+}
