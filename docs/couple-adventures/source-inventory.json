@@ -1,0 +1,768 @@
+{
+  "framework": "Next.js 16.2.6 / React 19.2.4 / Tailwind 4",
+  "frontendSourceFiles": 1459,
+  "featureFiles": [
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\constants.ts",
+      "lines": 99,
+      "bytes": 4027,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\page.tsx",
+      "lines": 12,
+      "bytes": 376,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\types.ts",
+      "lines": 524,
+      "bytes": 15007,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\page.tsx",
+      "lines": 263,
+      "bytes": 10068,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\home\\AdventureIllustrations.tsx",
+      "lines": 297,
+      "bytes": 9440,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\home\\CoupleAdventurePassport.tsx",
+      "lines": 266,
+      "bytes": 10932,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\home\\CoupleAdventuresHome.tsx",
+      "lines": 1039,
+      "bytes": 49585,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\home\\FloatingElements.tsx",
+      "lines": 192,
+      "bytes": 4073,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\home\\SoundEffects.ts",
+      "lines": 175,
+      "bytes": 4368,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\midnight-questions\\constants.ts",
+      "lines": 12,
+      "bytes": 486,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\midnight-questions\\index.ts",
+      "lines": 8,
+      "bytes": 218,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\midnight-questions\\MidnightQuestionsExperience.tsx",
+      "lines": 1342,
+      "bytes": 77281,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\midnight-questions\\types.ts",
+      "lines": 77,
+      "bytes": 1479,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\placeholders\\ComingSoonPlaceholder.tsx",
+      "lines": 110,
+      "bytes": 4421,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\index.ts",
+      "lines": 1,
+      "bytes": 69,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\SecretMissionExperience.tsx",
+      "lines": 1113,
+      "bytes": 68352,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\AchievementToast.tsx",
+      "lines": 122,
+      "bytes": 4232,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\AdvancedStreakDisplay.tsx",
+      "lines": 89,
+      "bytes": 3381,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\AdventureMap.tsx",
+      "lines": 116,
+      "bytes": 4953,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\AmbientParticles.tsx",
+      "lines": 74,
+      "bytes": 2073,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\CalendarView.tsx",
+      "lines": 168,
+      "bytes": 6826,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\CategoryProgressSection.tsx",
+      "lines": 101,
+      "bytes": 3923,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\ChallengeCard.tsx",
+      "lines": 120,
+      "bytes": 5130,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\CinematicCelebration.tsx",
+      "lines": 161,
+      "bytes": 5969,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\CompleteButton.tsx",
+      "lines": 111,
+      "bytes": 3973,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\DailyMotivation.tsx",
+      "lines": 40,
+      "bytes": 1169,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\DynamicBackground.tsx",
+      "lines": 71,
+      "bytes": 2104,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\EmptyState.tsx",
+      "lines": 94,
+      "bytes": 3081,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\HeroSection.tsx",
+      "lines": 102,
+      "bytes": 3974,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\JourneyTimeline.tsx",
+      "lines": 88,
+      "bytes": 3271,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\OnboardingWalkthrough.tsx",
+      "lines": 126,
+      "bytes": 4511,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\ProgressOverview.tsx",
+      "lines": 84,
+      "bytes": 2243,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\RewardModal.tsx",
+      "lines": 203,
+      "bytes": 7829,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\SkeletonLoader.tsx",
+      "lines": 63,
+      "bytes": 2428,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\StatisticsDashboard.tsx",
+      "lines": 134,
+      "bytes": 4438,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\StreakDisplay.tsx",
+      "lines": 85,
+      "bytes": 2526,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\ThemeSelector.tsx",
+      "lines": 89,
+      "bytes": 3320,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\WeeklyCelebration.tsx",
+      "lines": 121,
+      "bytes": 4855,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\XpProgress.tsx",
+      "lines": 82,
+      "bytes": 2773,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\achievements.ts",
+      "lines": 153,
+      "bytes": 3597,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\backgroundConfigs.ts",
+      "lines": 44,
+      "bytes": 1615,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges.ts",
+      "lines": 12,
+      "bytes": 336,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\chapters.ts",
+      "lines": 209,
+      "bytes": 7682,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\dailyQuotes.ts",
+      "lines": 38,
+      "bytes": 2942,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\journeyMilestones.ts",
+      "lines": 167,
+      "bytes": 5317,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\onboardingSteps.ts",
+      "lines": 45,
+      "bytes": 1373,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\prestigeSeasons.ts",
+      "lines": 73,
+      "bytes": 2039,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\rewards.ts",
+      "lines": 50,
+      "bytes": 1400,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\seasons.ts",
+      "lines": 73,
+      "bytes": 2039,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\themes.ts",
+      "lines": 83,
+      "bytes": 2516,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\timelineEvents.ts",
+      "lines": 64,
+      "bytes": 1541,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\achievementEngine.ts",
+      "lines": 117,
+      "bytes": 3089,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\backgroundEngine.ts",
+      "lines": 36,
+      "bytes": 1119,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\calendarEngine.ts",
+      "lines": 101,
+      "bytes": 3061,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\challengeEngine.ts",
+      "lines": 155,
+      "bytes": 4761,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\journeyEngine.ts",
+      "lines": 48,
+      "bytes": 1587,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\onboardingEngine.ts",
+      "lines": 41,
+      "bytes": 951,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\prestigeEngine.ts",
+      "lines": 35,
+      "bytes": 1158,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\rewardEngine.ts",
+      "lines": 171,
+      "bytes": 4956,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\statisticsEngine.ts",
+      "lines": 110,
+      "bytes": 3279,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\engine\\themeEngine.ts",
+      "lines": 102,
+      "bytes": 2582,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\hooks\\useDailyChallenge.ts",
+      "lines": 177,
+      "bytes": 6055,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\utils\\storage.ts",
+      "lines": 149,
+      "bytes": 4546,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\utils\\xp.ts",
+      "lines": 71,
+      "bytes": 1907,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\AchievementsShowcase.tsx",
+      "lines": 144,
+      "bytes": 5751,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\AdventureMapPremium.tsx",
+      "lines": 152,
+      "bytes": 6419,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\AnimatedBackground.tsx",
+      "lines": 164,
+      "bytes": 6348,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\BottomNav.tsx",
+      "lines": 9,
+      "bytes": 274,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\CinematicHero.tsx",
+      "lines": 377,
+      "bytes": 15319,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\CompactChallengeCard.tsx",
+      "lines": 155,
+      "bytes": 7325,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\CompactCinematicHero.tsx",
+      "lines": 296,
+      "bytes": 12573,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\CompactCompleteButton.tsx",
+      "lines": 118,
+      "bytes": 4373,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\CompactDailyChallengePage.tsx",
+      "lines": 322,
+      "bytes": 12487,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\FloatingHeader.tsx",
+      "lines": 48,
+      "bytes": 1940,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\index.ts",
+      "lines": 17,
+      "bytes": 1045,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\InsightsSheet.tsx",
+      "lines": 187,
+      "bytes": 7187,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\JourneyModules.tsx",
+      "lines": 205,
+      "bytes": 8611,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\JourneyOverview.tsx",
+      "lines": 216,
+      "bytes": 8045,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\luxury.ts",
+      "lines": 188,
+      "bytes": 6671,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\PremiumChallengeCard.tsx",
+      "lines": 181,
+      "bytes": 8807,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\PremiumCompleteButton.tsx",
+      "lines": 125,
+      "bytes": 4600,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\PremiumDailyChallengePage.tsx",
+      "lines": 346,
+      "bytes": 13634,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\PremiumSkeletonLoader.tsx",
+      "lines": 83,
+      "bytes": 3169,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\components\\premium\\RelatedAdventures.tsx",
+      "lines": 192,
+      "bytes": 6503,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-01.ts",
+      "lines": 699,
+      "bytes": 25184,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-02.ts",
+      "lines": 218,
+      "bytes": 24015,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-03.ts",
+      "lines": 38,
+      "bytes": 22458,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-04.ts",
+      "lines": 38,
+      "bytes": 22353,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-05.ts",
+      "lines": 38,
+      "bytes": 22603,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-06.ts",
+      "lines": 38,
+      "bytes": 22668,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-07.ts",
+      "lines": 38,
+      "bytes": 22501,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-08.ts",
+      "lines": 38,
+      "bytes": 22675,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-09.ts",
+      "lines": 38,
+      "bytes": 22489,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-10.ts",
+      "lines": 38,
+      "bytes": 22703,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\chapter-11.ts",
+      "lines": 74,
+      "bytes": 48451,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\daily-challenge\\data\\challenges\\index.ts",
+      "lines": 57,
+      "bytes": 1931,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\constants\\index.ts",
+      "lines": 112,
+      "bytes": 3200,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\data\\dates.ts",
+      "lines": 1495,
+      "bytes": 165016,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\hooks\\useDateRoulette.ts",
+      "lines": 177,
+      "bytes": 5490,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\hooks\\useHaptics.ts",
+      "lines": 30,
+      "bytes": 817,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\hooks\\useSoundSystem.ts",
+      "lines": 185,
+      "bytes": 5770,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\hooks\\useSpinPhysics.ts",
+      "lines": 207,
+      "bytes": 5754,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\types\\index.ts",
+      "lines": 123,
+      "bytes": 2441,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\utils\\filtering.ts",
+      "lines": 55,
+      "bytes": 1741,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\utils\\storage.ts",
+      "lines": 84,
+      "bytes": 2470,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\AnimatedBackground\\index.tsx",
+      "lines": 143,
+      "bytes": 5396,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\Celebration\\index.tsx",
+      "lines": 120,
+      "bytes": 4236,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\DateFilters\\index.tsx",
+      "lines": 154,
+      "bytes": 5655,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\EmptyState\\index.tsx",
+      "lines": 42,
+      "bytes": 1350,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\Hero\\index.tsx",
+      "lines": 95,
+      "bytes": 3926,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\OtherAdventures\\index.tsx",
+      "lines": 57,
+      "bytes": 3134,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\RevealCard\\index.tsx",
+      "lines": 197,
+      "bytes": 7861,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\RouletteMachine\\index.tsx",
+      "lines": 439,
+      "bytes": 17733,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\date-roulette\\components\\SurpriseMode\\index.tsx",
+      "lines": 40,
+      "bytes": 1177,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\midnight-questions\\data\\achievements.ts",
+      "lines": 56,
+      "bytes": 8164,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\midnight-questions\\data\\categories.ts",
+      "lines": 229,
+      "bytes": 8054,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\midnight-questions\\data\\questions.ts",
+      "lines": 4489,
+      "bytes": 186153,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\midnight-questions\\utils\\storage.ts",
+      "lines": 18,
+      "bytes": 532,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\data\\achievements.ts",
+      "lines": 70,
+      "bytes": 7468,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\data\\chapters.ts",
+      "lines": 17,
+      "bytes": 1703,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\data\\collections.ts",
+      "lines": 21,
+      "bytes": 2270,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\data\\mission-categories.ts",
+      "lines": 272,
+      "bytes": 21512,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\data\\mission-generator.ts",
+      "lines": 72,
+      "bytes": 3589,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\data\\reward-system.ts",
+      "lines": 15,
+      "bytes": 464,
+      "apiCalls": false
+    },
+    {
+      "file": "src\\modules\\couple-adventures\\secret-mission\\data\\weekly-story.ts",
+      "lines": 17,
+      "bytes": 1822,
+      "apiCalls": false
+    }
+  ],
+  "publicRoutes": [
+    "/couple-adventures",
+    "/couple-adventures/couple-dice",
+    "/couple-adventures/daily-challenge",
+    "/couple-adventures/date-roulette",
+    "/couple-adventures/future-together",
+    "/couple-adventures/lucky-wheel",
+    "/couple-adventures/memory-quest",
+    "/couple-adventures/midnight-questions",
+    "/couple-adventures/secret-mission"
+  ],
+  "backend": "User confirmed no backend; existing adventure modules have no API integration."
+}

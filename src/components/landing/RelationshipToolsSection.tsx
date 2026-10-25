@@ -115,7 +115,7 @@ const trustReasons = [
 
 export default function RelationshipToolsSection() {
   return (
-    <section className="relative overflow-hidden bg-[#070B14] py-14 md:py-32">
+    <section className="relative overflow-hidden bg-[#070B14] py-10 sm:py-14 lg:py-16">
       {/* BACKGROUND GLOWS */}
       <div className="absolute top-[-200px] left-[-200px] w-[500px] h-[500px] bg-pink-500/20 blur-[150px] rounded-full" />
       <div className="absolute bottom-[-200px] right-[-200px] w-[500px] h-[500px] bg-purple-500/20 blur-[150px] rounded-full" />

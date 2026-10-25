@@ -1,0 +1,302 @@
+{
+  "base": "http://127.0.0.1:3101",
+  "rows": [
+    {
+      "path": "/couple-adventures",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/couple-dice",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/couple-dice",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/daily-challenge",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/daily-challenge",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/date-roulette",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/date-roulette",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/future-together",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/future-together",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/lucky-wheel",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/lucky-wheel",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/memory-quest",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/memory-quest",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/midnight-questions",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/midnight-questions",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/secret-mission",
+      "width": 320,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/secret-mission",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/couple-dice",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/couple-dice",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/daily-challenge",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/daily-challenge",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/date-roulette",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/date-roulette",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/future-together",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/future-together",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/lucky-wheel",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/lucky-wheel",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/memory-quest",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/memory-quest",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/midnight-questions",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/midnight-questions",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/secret-mission",
+      "width": 768,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/secret-mission",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/couple-dice",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/couple-dice",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/daily-challenge",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/daily-challenge",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/date-roulette",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/date-roulette",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/future-together",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/future-together",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/lucky-wheel",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/lucky-wheel",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/memory-quest",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/memory-quest",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/midnight-questions",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/midnight-questions",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    },
+    {
+      "path": "/couple-adventures/secret-mission",
+      "width": 1280,
+      "h1": 1,
+      "main": 1,
+      "canonical": "https://www.myloveverse.com/couple-adventures/secret-mission",
+      "overflow": 0,
+      "noindex": false,
+      "disabledFieldsets": 0,
+      "errors": []
+    }
+  ]
+}

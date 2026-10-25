@@ -1511,7 +1511,7 @@ export default function HomeSurprises() {
     <>
       <section className="relative overflow-hidden bg-white">
         {/* ===== SECTION HEADER ===== */}
-        <div className="relative pt-20 sm:pt-28 pb-8 sm:pb-12">
+        <div className="relative pt-10 sm:pt-14 pb-6 sm:pb-8">
           <div className="max-w-[1600px] mx-auto px-4 sm:px-8 lg:px-12 text-center">
             {/* Section Label */}
             <div className="flex justify-center mb-4">

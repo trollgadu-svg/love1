@@ -34,7 +34,7 @@ const destinations = [
 
 export default function TravelShowcase() {
   return (
-    <section className="py-14 sm:py-28 lg:py-36 bg-[#faf8f7] overflow-hidden">
+    <section className="py-10 sm:py-14 lg:py-16 bg-[#faf8f7] overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         {/* Heading */}

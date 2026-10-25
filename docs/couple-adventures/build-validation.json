@@ -1,0 +1,13 @@
+{
+  "exitCode": 0,
+  "compiled": true,
+  "typecheckPassed": true,
+  "staticGeneration": [
+    "Generating static pages using 7 workers (0/649) ...",
+    "Generating static pages using 7 workers (162/649)",
+    "Generating static pages using 7 workers (324/649)",
+    "Generating static pages using 7 workers (486/649)",
+    "\u2713 Generating static pages using 7 workers (649/649) in 83s"
+  ],
+  "log": "build.log"
+}

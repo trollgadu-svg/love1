@@ -1,0 +1,17 @@
+﻿import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {initializeChallenge,completeChallenge,getNextChallenge,getTodayDateString,getTotalHandcraftedChallenges} from '../src/modules/couple-adventures/daily-challenge/engine/challengeEngine';
+import {challenges} from '../src/modules/couple-adventures/daily-challenge/data/challenges';
+import {DATE_IDEAS} from '../src/modules/couple-adventures/date-roulette/data/dates';
+const values=new Map<string,string>();
+Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(k:string)=>values.get(k)??null,setItem:(k:string,v:string)=>values.set(k,v),removeItem:(k:string)=>values.delete(k)}});
+const checks:string[]=[];
+assert.equal(challenges.length,365);assert.deepEqual(challenges.map(c=>c.id),Array.from({length:365},(_,i)=>i+1));assert.equal(getTotalHandcraftedChallenges(),365);checks.push('All 365 authored challenge IDs are present and ordered');
+const first=initializeChallenge();assert.equal(first.challenge?.id,1);assert.equal(first.isTodayCompleted,false);
+const result=completeChallenge(first.progress);assert.deepEqual(result.updatedProgress.completedIds,[1]);assert.equal(result.updatedProgress.currentDay,2);assert(result.xpEarned>0);
+const restored=initializeChallenge();assert.equal(restored.challenge?.id,1);assert.equal(restored.isTodayCompleted,true);assert.equal(getNextChallenge(restored.progress.currentDay-1)?.id,2);const repeated=completeChallenge(restored.progress);assert.equal(repeated.xpEarned,0);assert.equal(repeated.updatedProgress.xp,result.updatedProgress.xp);checks.push('Complete/reload keeps day 1 visible, previews day 2, prevents repeat XP');
+values.set('loveverse_daily_challenge',JSON.stringify({...result.updatedProgress,lastCompletedDate:'2000-01-01'}));const nextDay=initializeChallenge();assert.equal(nextDay.challenge?.id,2);assert.equal(nextDay.isTodayCompleted,false);checks.push('Next calendar day unlocks the following activity');
+values.set('loveverse_daily_challenge',JSON.stringify({...result.updatedProgress,currentDay:366,completedIds:challenges.map(c=>c.id),lastCompletedDate:getTodayDateString()}));const end=initializeChallenge();assert.equal(end.challenge?.id,365);assert.equal(end.isTodayCompleted,true);assert.equal(getNextChallenge(365),null);checks.push('Completed 365-day journey retains final activity without a placeholder');
+for(const raw of ['null','[]','{"currentDay":-1,"xp":0,"level":1}','{"currentDay":2,"xp":"bad","level":1}']){values.set('loveverse_daily_challenge',raw);assert.equal(initializeChallenge().challenge?.id,1);}checks.push('Malformed and out-of-range daily progress safely resets');
+assert(DATE_IDEAS.length>0);assert.equal(new Set(DATE_IDEAS.map(d=>d.id)).size,DATE_IDEAS.length);checks.push(`${DATE_IDEAS.length} unique roulette ideas available`);
+fs.writeFileSync('docs/couple-adventures/engine-validation.json',JSON.stringify({checks},null,2)+'\n');console.log(JSON.stringify({checks}));

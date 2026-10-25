@@ -17,7 +17,7 @@ export default function WantToSurpriseSection() {
   ];
 
   return (
-    <section className="relative overflow-hidden py-20 sm:py-28 lg:py-36 bg-white">
+    <section className="relative overflow-hidden py-10 sm:py-14 lg:py-16 bg-white">
 
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-[#faf8f7] via-white to-[#faf8f7]" />

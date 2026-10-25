@@ -276,7 +276,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative overflow-hidden min-h-screen pt-20 sm:pt-24 lg:pt-32 pb-0"
+      className="relative overflow-hidden pt-8 sm:pt-10 lg:pt-12 pb-6 sm:pb-8"
       style={{ background: "linear-gradient(180deg, #FFFDFE 0%, #FFF9FB 50%, #FFFFFF 100%)" }}
     >
       {/* Luxury light layer + noise texture */}

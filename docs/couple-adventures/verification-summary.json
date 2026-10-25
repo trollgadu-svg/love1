@@ -1,0 +1,60 @@
+{
+  "publicRoutes": 9,
+  "adventures": 8,
+  "productionBuild": {
+    "exitCode": 0,
+    "compiled": true,
+    "typecheckPassed": true,
+    "staticGeneration": [
+      "Generating static pages using 7 workers (0/649) ...",
+      "Generating static pages using 7 workers (162/649)",
+      "Generating static pages using 7 workers (324/649)",
+      "Generating static pages using 7 workers (486/649)",
+      "\u2713 Generating static pages using 7 workers (649/649) in 83s"
+    ],
+    "log": "build.log"
+  },
+  "finalUiCases": 27,
+  "newGameChecks": [
+    "Home filters and no fabricated progress",
+    "Dice roll, prompt mode and reload persistence",
+    "Wheel choice validation, editing, pointer/result agreement and persistence",
+    "Memory mismatch switches turns, matches score, full round completes and persists, eight-pair restart",
+    "Goals add, edit, complete, filter, export and persistence",
+    "Hub derives actual activity from all four new games",
+    "Goal removal confirmation and empty state",
+    "All nine routes appear in XML sitemap"
+  ],
+  "recoveryChecks": [
+    "Daily challenge completion and same-day reload prevents repeat completion",
+    "Date Roulette filter empty/reset, spin, save and unsave state",
+    "Midnight question completion and history survives reload",
+    "Secret mission reveal, completion and persisted XP without repeat award",
+    "Malformed browser storage recovers on all eight adventures",
+    "Blocked storage does not crash any adventure; dice and memory still play in memory"
+  ],
+  "engineChecks": [
+    "All 365 authored challenge IDs are present and ordered",
+    "Complete/reload keeps day 1 visible, previews day 2, prevents repeat XP",
+    "Next calendar day unlocks the following activity",
+    "Completed 365-day journey retains final activity without a placeholder",
+    "Malformed and out-of-range daily progress safely resets",
+    "180 unique roulette ideas available"
+  ],
+  "productionChecks": [
+    "Nine server-rendered production routes, valid JSON-LD, canonical/indexability and both sitemap surfaces",
+    "Hub category filter and FAQ operate from keyboard",
+    "Dice keyboard roll and visible focus indicator",
+    "Wheel spins from keyboard with reduced motion",
+    "Matching board starts and flips a card from keyboard",
+    "Goals form submits from keyboard",
+    "Reduced-motion roulette completes one spin and records one result",
+    "Mission keyboard completion suppresses confetti with reduced motion"
+  ],
+  "lint": {
+    "beforeErrors": 60,
+    "afterErrors": 53,
+    "newDiagnostics": []
+  },
+  "deployed": false
+}

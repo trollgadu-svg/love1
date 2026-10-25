@@ -1,0 +1,15 @@
+{
+  "base": "http://127.0.0.1:3101",
+  "rows": [],
+  "checks": [
+    "Home filters and no fabricated progress",
+    "Dice roll, prompt mode and reload persistence",
+    "Wheel choice validation, editing, pointer/result agreement and persistence",
+    "Memory mismatch switches turns, matches score, full round completes and persists, eight-pair restart",
+    "Goals add, edit, complete, filter, export and persistence",
+    "Hub derives actual activity from all four new games",
+    "Goal removal confirmation and empty state",
+    "All nine routes appear in XML sitemap"
+  ],
+  "errors": []
+}

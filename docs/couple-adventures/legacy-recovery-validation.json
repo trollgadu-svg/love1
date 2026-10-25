@@ -1,0 +1,11 @@
+{
+  "base": "http://127.0.0.1:3101",
+  "checks": [
+    "Daily challenge completion and same-day reload prevents repeat completion",
+    "Date Roulette filter empty/reset, spin, save and unsave state",
+    "Midnight question completion and history survives reload",
+    "Secret mission reveal, completion and persisted XP without repeat award",
+    "Malformed browser storage recovers on all eight adventures",
+    "Blocked storage does not crash any adventure; dice and memory still play in memory"
+  ]
+}

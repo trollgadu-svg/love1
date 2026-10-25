@@ -24,7 +24,7 @@ export default function FeaturedCelebrationsSection() {
 
   return (
     <>
-      <section className="relative overflow-hidden py-14 sm:py-20 lg:py-28">
+      <section className="relative overflow-hidden py-10 sm:py-14 lg:py-16">
         {/* Luxury Editorial Background - Glass, Rose, Gold tones */}
         <div className="absolute inset-0 bg-[linear-gradient(180deg,#fcf9f7_0%,#ffffff_30%,#fdfbfa_70%,#fcf9f7_100%)]" />
 

@@ -1,8 +1,8 @@
 import { Heart } from "lucide-react";
 
-export default function SectionDivider() {
+export default function SectionDivider({ compact = false }: { compact?: boolean }) {
   return (
-    <div className="flex justify-center py-10">
+    <div className={`flex justify-center ${compact ? "py-2 sm:py-3" : "py-10"}`}>
 
       <div className="flex items-center gap-4">
 

@@ -86,7 +86,7 @@ count: "700+ Quotes",
 
 export default function QuotesPreviewSection() {
   return (
-    <section className="relative overflow-hidden mt-10 sm:mt-24 lg:mt-32 py-12 sm:py-24 lg:py-32 bg-white">
+    <section className="relative overflow-hidden py-10 sm:py-14 lg:py-16 bg-white">
 
       {/* BACKGROUND GLOWS */}
       

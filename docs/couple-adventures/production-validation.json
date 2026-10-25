@@ -1,0 +1,70 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "routes": [
+    {
+      "path": "/couple-adventures",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    },
+    {
+      "path": "/couple-adventures/couple-dice",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    },
+    {
+      "path": "/couple-adventures/daily-challenge",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    },
+    {
+      "path": "/couple-adventures/date-roulette",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    },
+    {
+      "path": "/couple-adventures/future-together",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    },
+    {
+      "path": "/couple-adventures/lucky-wheel",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    },
+    {
+      "path": "/couple-adventures/memory-quest",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    },
+    {
+      "path": "/couple-adventures/midnight-questions",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    },
+    {
+      "path": "/couple-adventures/secret-mission",
+      "status": 200,
+      "serverH1": 1,
+      "jsonLdBlocks": 3
+    }
+  ],
+  "checks": [
+    "Nine server-rendered production routes, valid JSON-LD, canonical/indexability and both sitemap surfaces",
+    "Hub category filter and FAQ operate from keyboard",
+    "Dice keyboard roll and visible focus indicator",
+    "Wheel spins from keyboard with reduced motion",
+    "Matching board starts and flips a card from keyboard",
+    "Goals form submits from keyboard",
+    "Reduced-motion roulette completes one spin and records one result",
+    "Mission keyboard completion suppresses confetti with reduced motion"
+  ],
+  "errors": []
+}

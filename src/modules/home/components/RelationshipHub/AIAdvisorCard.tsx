@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 export function AIAdvisorCard() {
   return (
-    <section className="py-12 md:py-16">
+    <section className="py-8 md:py-12">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-rose-50 to-purple-50 border border-rose-100/50">
           <div className="absolute inset-0 pointer-events-none">

@@ -1,0 +1,22 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "incremental": false,
+    "types": [
+      "node",
+      "react",
+      "react-dom"
+    ]
+  },
+  "include": [
+    "../../src/modules/couple-adventures/**/*.ts",
+    "../../src/modules/couple-adventures/**/*.tsx",
+    "../../src/app/couple-adventures/**/*.tsx",
+    "../../src/lib/sitemap-data.ts",
+    "../../src/app/sitemap/page.tsx"
+  ],
+  "exclude": [
+    "../../node_modules"
+  ]
+}

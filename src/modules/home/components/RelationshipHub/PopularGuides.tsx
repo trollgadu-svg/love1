@@ -8,7 +8,7 @@ export function PopularGuides() {
   const articles = getPopularArticles(6);
 
   return (
-    <section className="py-16 md:py-24 bg-gradient-to-b from-white to-rose-50/30">
+    <section className="py-8 md:py-12 bg-gradient-to-b from-white to-rose-50/30">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="font-['Playfair_Display'] text-3xl md:text-5xl font-bold text-gray-900 mb-4">

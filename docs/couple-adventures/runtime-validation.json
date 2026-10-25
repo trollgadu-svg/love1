@@ -1,0 +1,1292 @@
+{
+  "base": "http://127.0.0.1:3101",
+  "rows": [
+    {
+      "route": "/couple-adventures",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Couple Adventures",
+          "url": "https://www.myloveverse.com/couple-adventures",
+          "description": "Find your next date night game: couple dice, a custom activity wheel, memory matching, daily challenges, deep questions and a shared goals planner.",
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 8,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Dice",
+                "url": "https://www.myloveverse.com/couple-adventures/couple-dice"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Daily Challenge",
+                "url": "https://www.myloveverse.com/couple-adventures/daily-challenge"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Date Roulette",
+                "url": "https://www.myloveverse.com/couple-adventures/date-roulette"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Future Together",
+                "url": "https://www.myloveverse.com/couple-adventures/future-together"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Lucky Wheel",
+                "url": "https://www.myloveverse.com/couple-adventures/lucky-wheel"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Memory Quest",
+                "url": "https://www.myloveverse.com/couple-adventures/memory-quest"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Midnight Questions",
+                "url": "https://www.myloveverse.com/couple-adventures/midnight-questions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Secret Mission",
+                "url": "https://www.myloveverse.com/couple-adventures/secret-mission"
+              }
+            ]
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/couple-dice",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/couple-dice",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Couple Dice Game | Date Night Dice for Couples at Home",
+            "description": "Roll two virtual dice for creative activities, thoughtful conversations and small gestures. Play a free couple dice game together at home.",
+            "url": "https://www.myloveverse.com/couple-adventures/couple-dice",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Couple Dice",
+                "item": "https://www.myloveverse.com/couple-adventures/couple-dice"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/daily-challenge",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/daily-challenge",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Daily Couple Challenges | Small Relationship Activities",
+            "description": "Try a daily couple challenge with clear instructions, activity categories and local progress. Make time for a thoughtful relationship activity.",
+            "url": "https://www.myloveverse.com/couple-adventures/daily-challenge",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Daily Challenge",
+                "item": "https://www.myloveverse.com/couple-adventures/daily-challenge"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/date-roulette",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/date-roulette",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Date Roulette | Random Date Idea Generator for Couples",
+            "description": "Find a date idea with a random date generator. Filter by budget, time and mood, spin for a suggestion, and save a favorite for your next date night.",
+            "url": "https://www.myloveverse.com/couple-adventures/date-roulette",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Date Roulette",
+                "item": "https://www.myloveverse.com/couple-adventures/date-roulette"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/future-together",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/future-together",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Couple Goals Planner | Plan Your Future Together",
+            "description": "Build a couple goals board with categories, next steps and optional target dates. Plan your future together in a simple browser-based planner.",
+            "url": "https://www.myloveverse.com/couple-adventures/future-together",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Future Together",
+                "item": "https://www.myloveverse.com/couple-adventures/future-together"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/lucky-wheel",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/lucky-wheel",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Date Night Wheel | Custom Couple Activity Spinner",
+            "description": "Spin a date night wheel with sweet gestures and playful couple activities. Customize your choices and let a free activity spinner make the decision.",
+            "url": "https://www.myloveverse.com/couple-adventures/lucky-wheel",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Lucky Wheel",
+                "item": "https://www.myloveverse.com/couple-adventures/lucky-wheel"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/memory-quest",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/memory-quest",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Memory Matching Game for Couples | Play Memory Quest",
+            "description": "Play a free memory matching game for two. Take turns finding pairs, choose a board size and use each match as a prompt to recall a shared moment.",
+            "url": "https://www.myloveverse.com/couple-adventures/memory-quest",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Memory Quest",
+                "item": "https://www.myloveverse.com/couple-adventures/memory-quest"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/midnight-questions",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/midnight-questions",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Deep Questions for Couples | Midnight Conversation Game",
+            "description": "Explore deep questions for couples with conversation categories, optional timers and favorites. Take turns talking at home or over a long-distance call.",
+            "url": "https://www.myloveverse.com/couple-adventures/midnight-questions",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Midnight Questions",
+                "item": "https://www.myloveverse.com/couple-adventures/midnight-questions"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/secret-mission",
+      "width": 390,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/secret-mission",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Romantic Couple Challenges | Secret Mission Game",
+            "description": "Reveal a thoughtful secret mission for your partner. Explore romantic couple challenges, follow a practical brief and keep your progress in this browser.",
+            "url": "https://www.myloveverse.com/couple-adventures/secret-mission",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Secret Mission",
+                "item": "https://www.myloveverse.com/couple-adventures/secret-mission"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Couple Adventures",
+          "url": "https://www.myloveverse.com/couple-adventures",
+          "description": "Find your next date night game: couple dice, a custom activity wheel, memory matching, daily challenges, deep questions and a shared goals planner.",
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 8,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Dice",
+                "url": "https://www.myloveverse.com/couple-adventures/couple-dice"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Daily Challenge",
+                "url": "https://www.myloveverse.com/couple-adventures/daily-challenge"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Date Roulette",
+                "url": "https://www.myloveverse.com/couple-adventures/date-roulette"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Future Together",
+                "url": "https://www.myloveverse.com/couple-adventures/future-together"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Lucky Wheel",
+                "url": "https://www.myloveverse.com/couple-adventures/lucky-wheel"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Memory Quest",
+                "url": "https://www.myloveverse.com/couple-adventures/memory-quest"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "Midnight Questions",
+                "url": "https://www.myloveverse.com/couple-adventures/midnight-questions"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "Secret Mission",
+                "url": "https://www.myloveverse.com/couple-adventures/secret-mission"
+              }
+            ]
+          }
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/couple-dice",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/couple-dice",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Couple Dice Game | Date Night Dice for Couples at Home",
+            "description": "Roll two virtual dice for creative activities, thoughtful conversations and small gestures. Play a free couple dice game together at home.",
+            "url": "https://www.myloveverse.com/couple-adventures/couple-dice",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Couple Dice",
+                "item": "https://www.myloveverse.com/couple-adventures/couple-dice"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/daily-challenge",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/daily-challenge",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Daily Couple Challenges | Small Relationship Activities",
+            "description": "Try a daily couple challenge with clear instructions, activity categories and local progress. Make time for a thoughtful relationship activity.",
+            "url": "https://www.myloveverse.com/couple-adventures/daily-challenge",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Daily Challenge",
+                "item": "https://www.myloveverse.com/couple-adventures/daily-challenge"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/date-roulette",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/date-roulette",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Date Roulette | Random Date Idea Generator for Couples",
+            "description": "Find a date idea with a random date generator. Filter by budget, time and mood, spin for a suggestion, and save a favorite for your next date night.",
+            "url": "https://www.myloveverse.com/couple-adventures/date-roulette",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Date Roulette",
+                "item": "https://www.myloveverse.com/couple-adventures/date-roulette"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/future-together",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/future-together",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Couple Goals Planner | Plan Your Future Together",
+            "description": "Build a couple goals board with categories, next steps and optional target dates. Plan your future together in a simple browser-based planner.",
+            "url": "https://www.myloveverse.com/couple-adventures/future-together",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Future Together",
+                "item": "https://www.myloveverse.com/couple-adventures/future-together"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/lucky-wheel",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/lucky-wheel",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Date Night Wheel | Custom Couple Activity Spinner",
+            "description": "Spin a date night wheel with sweet gestures and playful couple activities. Customize your choices and let a free activity spinner make the decision.",
+            "url": "https://www.myloveverse.com/couple-adventures/lucky-wheel",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Lucky Wheel",
+                "item": "https://www.myloveverse.com/couple-adventures/lucky-wheel"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/memory-quest",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/memory-quest",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Memory Matching Game for Couples | Play Memory Quest",
+            "description": "Play a free memory matching game for two. Take turns finding pairs, choose a board size and use each match as a prompt to recall a shared moment.",
+            "url": "https://www.myloveverse.com/couple-adventures/memory-quest",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Memory Quest",
+                "item": "https://www.myloveverse.com/couple-adventures/memory-quest"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/midnight-questions",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/midnight-questions",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Deep Questions for Couples | Midnight Conversation Game",
+            "description": "Explore deep questions for couples with conversation categories, optional timers and favorites. Take turns talking at home or over a long-distance call.",
+            "url": "https://www.myloveverse.com/couple-adventures/midnight-questions",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Midnight Questions",
+                "item": "https://www.myloveverse.com/couple-adventures/midnight-questions"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    },
+    {
+      "route": "/couple-adventures/secret-mission",
+      "width": 1280,
+      "status": 200,
+      "h1": 1,
+      "main": 1,
+      "overflow": 0,
+      "canonical": "https://www.myloveverse.com/couple-adventures/secret-mission",
+      "noindex": false,
+      "json": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "LoveVerse",
+          "url": "https://www.myloveverse.com",
+          "logo": "https://www.myloveverse.com/logo.png",
+          "description": "Create beautiful romantic proposal pages, love messages, anniversary surprises, and magical relationship memories.",
+          "sameAs": [
+            "https://instagram.com/myloveverseofficial",
+            "https://pinterest.com/myloveverseofficial",
+            "https://facebook.com/myloveverse"
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "LoveVerse",
+          "alternateName": [
+            "LoveVerse",
+            "MyLoveVerse"
+          ],
+          "url": "https://www.myloveverse.com"
+        },
+        [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "Romantic Couple Challenges | Secret Mission Game",
+            "description": "Reveal a thoughtful secret mission for your partner. Explore romantic couple challenges, follow a practical brief and keep your progress in this browser.",
+            "url": "https://www.myloveverse.com/couple-adventures/secret-mission",
+            "isPartOf": {
+              "@type": "CollectionPage",
+              "name": "Couple Adventures",
+              "url": "https://www.myloveverse.com/couple-adventures"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Couple Adventures",
+                "item": "https://www.myloveverse.com/couple-adventures"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Secret Mission",
+                "item": "https://www.myloveverse.com/couple-adventures/secret-mission"
+              }
+            ]
+          }
+        ]
+      ],
+      "pageErrors": []
+    }
+  ],
+  "checks": [
+    "Home filters and no fabricated progress",
+    "Dice roll, prompt mode and reload persistence"
+  ],
+  "errors": []
+}

@@ -139,7 +139,7 @@ const faqs: { category: string; items: FaqItem[] }[] = [
       {
         question: "Does LoveVerse collect personal information?",
         answer:
-          "Email inquiries and optional services may involve information you choose to share. Google Analytics loads only if you allow it through the analytics preference control. See the Privacy Policy for information about services, storage, and your choices.",
+          "Email inquiries and optional services may involve information you choose to share. Google Analytics sends limited cookieless usage signals by default. Analytics cookies are used only if you allow them through the cookie preference control. See the Privacy Policy for information about services, storage, and your choices.",
         link: {"label": "Read our Privacy Policy", "href": "/privacy-policy"},
       },
       {

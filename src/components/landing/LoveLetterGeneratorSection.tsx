@@ -511,7 +511,7 @@ export default function LoveLetterGeneratorSection() {
     <section
       ref={sectionRef}
       onMouseMove={handleMouseMove}
-      className="relative overflow-hidden bg-[#0F0F14] py-12 sm:py-24 lg:py-36"
+      className="relative overflow-hidden bg-[#0F0F14] py-10 sm:py-14 lg:py-16"
     >
       {/* ─── JSON-LD STRUCTURED DATA ─── */}
       <script

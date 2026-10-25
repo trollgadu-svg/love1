@@ -8,7 +8,7 @@ const playfair = Playfair_Display({ subsets: ["latin"] });
 
 export default function FinalCTASection() {
   return (
-    <section className="relative overflow-hidden mt-10 sm:mt-16 lg:mt-24 py-16 sm:py-28 lg:py-36">
+    <section className="relative overflow-hidden py-10 sm:py-14 lg:py-16">
       {/* BACKGROUND */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#09122C] via-[#0D1630] to-[#09122C]" />
 

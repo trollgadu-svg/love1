@@ -1,4 +1,3 @@
-import Navbar from "@/components/layout/Navbar";
 import LoveSidebar from "@/components/landing/LoveSidebar";
 import Hero from "@/components/landing/Hero";
 import LoveLetterGeneratorSection from "@/components/landing/LoveLetterGeneratorSection";
@@ -10,14 +9,12 @@ import QuotesPreviewSection from "@/components/landing/QuotesPreviewSection";
 import RelationshipToolsSection from "@/components/landing/RelationshipToolsSection";
 import SurpriseMomentsSection from "@/components/landing/SurpriseMomentsSection";
 import FinalCTASection from "@/components/landing/FinalCTASection";
-import Footer from "@/components/landing/Footer";
 import LoveStoriesSection from "@/components/landing/LoveStoriesSection";
 import SectionDivider from "@/components/common/SectionDivider";
 import DateIdeasShowcase from "@/components/landing/DateIdeasShowcase";
 import GiftIdeasShowcase from "@/components/landing/GiftIdeasShowcase";
 import TravelShowcase from "@/components/landing/TravelShowcase";
 import { RelationshipHubSection } from "@/modules/home/components/RelationshipHub/RelationshipHubSection";
-import LuxurySurpriseSection from "@/components/home/LuxurySurpriseSection";
 
 export const metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
@@ -72,38 +69,34 @@ export const metadata = {
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen relative overflow-hidden">
-      {/* SPACE BELOW FIXED NAVBAR */}
-      <div className="h-[3px]" />
-
+    <div className="min-h-screen relative overflow-hidden">
       <div className="relative">
         <LoveSidebar />
 
         <Hero />
-     {/* <LuxurySurpriseSection /> */}
-      <FeaturedCelebrationsSection />
+        <FeaturedCelebrationsSection />
         <HomeSurprises />
         <SurpriseMomentsSection />
         
         <RelationshipHubSection />
         <LoveLetterGeneratorSection />
-        <SectionDivider />
+        <SectionDivider compact />
         <LoveStoriesSection />
-        <SectionDivider />
+        <SectionDivider compact />
         <DateIdeasShowcase />
-        <SectionDivider />
+        <SectionDivider compact />
         <GiftIdeasShowcase />
-        <SectionDivider />
+        <SectionDivider compact />
         <TravelShowcase />
-        <SectionDivider />
+        <SectionDivider compact />
         <ProposalIdeasHomeSection />
-        <SectionDivider />
+        <SectionDivider compact />
         <RelationshipToolsSection />
-        <SectionDivider />
+        <SectionDivider compact />
         <QuotesPreviewSection />
         <FinalCTASection />
-        <SectionDivider />
+        <SectionDivider compact />
       </div>
-    </main>
+    </div>
   );
 }

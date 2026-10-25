@@ -22,7 +22,7 @@ export function LatestGuides() {
   }, [showSwipeHint]);
 
   return (
-    <section className="py-12 md:py-20">
+    <section className="py-8 md:py-12">
       <div className="max-w-6xl mx-auto">
         {/* Section Header + View All */}
         <div className="flex items-center justify-between px-4 sm:px-6 lg:px-8 mb-8">

@@ -54,14 +54,14 @@ const sections = [
     icon: Cookie,
     title: "Cookies and Analytics Preferences",
     content:
-      "LoveVerse uses browser storage for functional preferences. Google Analytics is optional: its script loads only after you choose Allow analytics. It can use cookies such as _ga to measure visits, page views, device information, and interactions. Declining analytics keeps the Google Analytics script off. Your choice is stored in this browser; use the analytics control below the footer to change it. Turning analytics off clears accessible Google Analytics cookies and reloads the page. Browser settings can also remove cookies and stored preferences.",
+      "LoveVerse uses browser storage for functional preferences and your Analytics cookie choice. Google Analytics loads on all pages using Advanced Consent Mode. Before you choose, or if you decline cookies, Analytics cookie storage is denied and Google receives limited cookieless signals about consent, page visits and usage. Cookieless does not mean no data is sent: these requests may include page URLs, browser/device information and technical request information. Google can use these signals for aggregate measurement and modeling; they do not provide us with a persistent cookie-based visitor history. If you allow Analytics cookies, Google may use cookies such as _ga for more detailed visit and session measurement. Advertising storage, advertising user data and ad personalization remain denied. Use the cookie control below the footer to change your choice. Turning cookies off updates Google consent and clears accessible Analytics cookies; cookieless signals continue. Browser settings can also remove cookies and stored preferences.",
   },
   {
     number: "04",
     icon: Server,
     title: "Third-Party Services",
     content:
-      <>We use third-party services for hosting and image delivery, and Google Analytics when you allow it. These services may process technical information under their own policies. See <a className="underline" href="https://policies.google.com/privacy">Google&apos;s Privacy Policy</a> and <a className="underline" href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>. AdSense advertising is not currently served by this frontend. Before enabling ads, we will update these disclosures to describe advertising partners, cookies, and choices, and configure the applicable advertising consent controls.</>,
+      <>We use third-party services for hosting and image delivery, and Google Analytics in cookieless mode by default or with Analytics cookies when you allow them. These services may process technical information under their own policies. See <a className="underline" href="https://policies.google.com/privacy">Google&apos;s Privacy Policy</a> and <a className="underline" href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>. AdSense advertising is not currently served by this frontend. Before enabling ads, we will update these disclosures to describe advertising partners, cookies, and choices, and configure the applicable advertising consent controls.</>,
   },
   {
     number: "05",
@@ -89,7 +89,7 @@ const sections = [
     icon: Globe,
     title: "International Users",
     content:
-      "Visitors may access LoveVerse from different countries around the world. Information may be processed and stored in jurisdictions with different privacy regulations. Optional analytics remains subject to the preference you select; visiting the site does not enable it.",
+      "Visitors may access LoveVerse from different countries around the world. Information may be processed and stored in jurisdictions with different privacy regulations. Analytics cookie storage follows your preference; limited cookieless measurement runs even if you do not allow Analytics cookies.",
   },
   {
     number: "09",
@@ -141,7 +141,7 @@ export default function PrivacyPolicyPage() {
 
       <SectionDivider/>
 
-      <p className="px-5 pb-8 text-center text-sm text-gray-600">Last updated: October 22, 2026</p>
+      <p className="px-5 pb-8 text-center text-sm text-gray-600">Last updated: October 26, 2026</p>
       {/* ===== SECTIONS ===== */}
       <section className="pb-24">
         <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

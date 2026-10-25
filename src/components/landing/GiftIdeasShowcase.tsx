@@ -56,7 +56,7 @@ const categories = [
 
 export default function GiftIdeasShowcase() {
   return (
-    <section className="py-14 sm:py-28 lg:py-32 bg-white">
+    <section className="py-10 sm:py-14 lg:py-16 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
 
         <div className="text-center max-w-6xl mx-auto mb-10 sm:mb-20">
