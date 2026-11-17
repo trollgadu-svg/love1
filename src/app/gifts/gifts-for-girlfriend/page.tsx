@@ -275,7 +275,7 @@ const RELATED = [
   { label: 'Proposal Gifts', href: '/gifts/proposal-gifts' },
   { label: 'Anniversary Gifts', href: '/gifts/anniversary-gifts' },
   { label: 'Birthday Gifts', href: '/gifts/birthday-gifts' },
-  { label: 'Experience Gifts For Couples', href: '/gifts/experience-gifts-for-couples' },
+  { label: 'Experience Gifts For Couples', href: '/gifts/experience-gifts' },
   { label: 'Romantic Surprise Box Ideas', href: '/gifts/romantic-surprise-box-ideas' },
   { label: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts' },
   { label: 'Gifts Under Rs 500', href: '/gifts/under-500' },

@@ -64,7 +64,7 @@ const TOP_PICKS = [
 const CATEGORIES = [
   { title: 'Care Packages', desc: 'Curated surprise boxes filled with love, snacks, and keepsakes', href: '/gifts/romantic-surprise-box-ideas', tag: 'Surprise', image: IMAGES.care },
   { title: 'Personalized Keepsakes', desc: 'Custom gifts that remind them of your connection every day', href: '/gifts/personalized-romantic-gifts', tag: 'Thoughtful', image: IMAGES.keepsake },
-  { title: 'Experience Gifts', desc: 'Shared activities you can enjoy together even apart', href: '/gifts/experience-gifts-for-couples', tag: 'Together', image: IMAGES.experience },
+  { title: 'Experience Gifts', desc: 'Shared activities you can enjoy together even apart', href: '/gifts/experience-gifts', tag: 'Together', image: IMAGES.experience },
   { title: 'Luxury Distance Gifts', desc: 'Premium gifts that make them feel cherished across the miles', href: '/gifts/luxury-romantic-gifts', tag: 'Luxury', image: IMAGES.luxury },
 ];
 
@@ -92,7 +92,7 @@ const OCCASIONS = [
   { occ: 'Valentine\'s Day', idea: 'Touch lamp + love letters + virtual dinner date', link: '/gifts/valentines-day-gifts' },
   { occ: 'Christmas', idea: 'Smart frame + matching hoodies + gift box', link: '/gifts/christmas-gifts' },
   { occ: 'Just Because', idea: 'Unexpected letter + snack delivery + small keepsake', link: '/gifts' },
-  { occ: 'Reunion', idea: 'Experience voucher + custom map of your next trip', link: '/gifts/experience-gifts-for-couples' },
+  { occ: 'Reunion', idea: 'Experience voucher + custom map of your next trip', link: '/gifts/experience-gifts' },
 ];
 
 const MISTAKES = [
@@ -635,7 +635,7 @@ export default function LongDistanceGiftsPage() {
           <div className="mt-8 space-y-6">
             {[
               { step: 1, title: 'Create a sense of presence', body: 'The most memorable LDR gifts can make your partner feel like you are there with them. A voice-recorded bedtime story, a care package with your hoodie that carries your scent, or a personalized photo frame that updates throughout the day — these can make the distance feel smaller.', link: { href: '/gifts/personalized-romantic-gifts', label: 'personalized photo frame' } },
-              { step: 2, title: 'Focus on shared experiences', body: 'Shared activities can make an LDR feel more connected, even when you live apart. A subscription date night box, a book you read together, or a virtual cooking class you take simultaneously — these create moments of togetherness across the miles. Explore our experience gifts for couples collection.', link: { href: '/gifts/experience-gifts-for-couples', label: 'experience gifts for couples' } },
+              { step: 2, title: 'Focus on shared experiences', body: 'Shared activities can make an LDR feel more connected, even when you live apart. A subscription date night box, a book you read together, or a virtual cooking class you take simultaneously — these create moments of togetherness across the miles. Explore our experience gifts for couples collection.', link: { href: '/gifts/experience-gifts', label: 'experience gifts for couples' } },
               { step: 3, title: 'Send surprise reminders on ordinary days', body: 'Unexpected surprises can make ordinary days feel more personal in an LDR. A letter on an ordinary Tuesday, a food delivery on a stressful day, or a small gift with a note saying “thinking of you” — these can remind your partner that the distance is temporary but your care is present.', link: null },
               { step: 4, title: 'Plan for the next reunion', body: 'The best LDR gifts look forward to your next time together. A countdown calendar, a surprise trip planned, a custom map of places you will explore — these turn the pain of distance into the joy of anticipation. See our romantic gift ideas for inspiration.', link: { href: '/gifts', label: 'romantic gift ideas' } },
             ].map((item, i) => (
@@ -781,7 +781,7 @@ export default function LongDistanceGiftsPage() {
           <p className="mt-3 text-sm text-gray-400">Let LoveVerse help you find gifts that make the miles feel smaller.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link href="/gifts/personalized-romantic-gifts" className="rounded-full px-6 py-3 bg-white text-rose-700 text-sm font-semibold transition hover:bg-rose-50">Personalized Gifts</Link>
-            <Link href="/gifts/experience-gifts-for-couples" className="rounded-full px-6 py-3 border border-white/20 text-white text-sm font-semibold transition hover:bg-white/10">Experience Gifts</Link>
+            <Link href="/gifts/experience-gifts" className="rounded-full px-6 py-3 border border-white/20 text-white text-sm font-semibold transition hover:bg-white/10">Experience Gifts</Link>
           </div>
         </div>
       </section>

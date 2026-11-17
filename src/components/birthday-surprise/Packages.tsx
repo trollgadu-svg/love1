@@ -1,12 +1,14 @@
 "use client";
 
+import { surprisePrices, surpriseEnquiryHref } from "@/lib/surprise-enquiry";
+import SurprisePriceNote, { SurpriseUsdPrice } from "@/components/surprise/SurprisePriceNote";
 import { motion } from "framer-motion";
 import { Check, Crown, Sparkles, Gift, ArrowRight } from "lucide-react";
 
 const packages = [
   {
     name: "Basic",
-    price: "$9.99",
+    price: `₹${surprisePrices.Essential.toLocaleString("en-IN")}`,
     period: "one-time",
     icon: Gift,
     description: "A beautiful start to your surprise journey.",
@@ -17,15 +19,15 @@ const packages = [
       "Music player",
       "Secret link access",
       "Mobile optimized",
-      "Instant delivery",
-      "Lifetime access",
+      "Delivery date confirmed before ordering",
+      "Hosting duration confirmed with your quote",
     ],
     highlighted: false,
     cta: "Start with Basic",
   },
   {
     name: "Premium",
-    price: "$19.99",
+    price: `₹${surprisePrices.Premium.toLocaleString("en-IN")}`,
     period: "one-time",
     icon: Sparkles,
     description: "The most popular choice for unforgettable surprises.",
@@ -46,7 +48,7 @@ const packages = [
   },
   {
     name: "Luxury",
-    price: "$39.99",
+    price: `₹${surprisePrices.Signature.toLocaleString("en-IN")}`,
     period: "one-time",
     icon: Crown,
     description: "The ultimate premium birthday experience.",
@@ -93,11 +95,10 @@ export default function Packages() {
             Choose How Much Magic You Want
           </h2>
           <p className="luxury-serif mt-6 text-lg text-white/70">
-            Every package includes instant delivery, secure hosting, and
-            lifetime access. Pick the one that matches how extraordinary you
-            want their birthday to be.
+            Choose a package for their birthday, then request a preview and confirm delivery and hosting with the team.
           </p>
         </motion.div>
+        <SurprisePriceNote />
 
         <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-3">
           {packages.map((pkg, index) => (
@@ -144,6 +145,7 @@ export default function Packages() {
               <div className="mt-6 flex items-baseline gap-2">
                 <span className="font-playfair text-5xl font-bold text-white">
                   {pkg.price}
+                  <SurpriseUsdPrice plan={pkg.name} />
                 </span>
                 <span className="text-sm text-white/50">{pkg.period}</span>
               </div>
@@ -162,7 +164,7 @@ export default function Packages() {
               </ul>
 
               <a
-                href="#cta"
+                href={surpriseEnquiryHref("birthday", pkg.name, "birthday-surprise")}
                 className={`mt-8 flex items-center justify-center gap-2 rounded-full py-4 text-sm font-semibold transition-all ${
                   pkg.highlighted
                     ? "btn-gold bg-gradient-to-r from-pink-500 to-rose-500 text-white shadow-[0_8px_32px_rgba(236,72,153,0.3)]"
@@ -183,8 +185,7 @@ export default function Packages() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="mt-10 text-center text-sm text-white/50"
         >
-          All packages include a 7-day money-back guarantee. No hidden fees.
-          Cancel anytime.
+          Request a quote before paying. Confirm the features, delivery date, revision scope and cancellation terms for your surprise.
         </motion.p>
       </div>
     </section>

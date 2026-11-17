@@ -10,7 +10,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: optimizedTitle || "Real Love Stories | True Relationship Stories & Romance | LoveVerse",
-  description: "Read real love stories from genuine couples—authentic relationship journeys, true romantic experiences, and emotional moments that celebrate real connection. Explore true stories about love, relationships, and the beauty of authentic romance.",
+  description: "Read original LoveVerse stories inspired by everyday relationship experiences, from chance meetings to lasting connection. Each narrative includes an editorial note about adapted details.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
   publisher: "LoveVerse",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Real Love Stories – True Relationship Stories & Authentic Romance | LoveVerse",
-    description: "Explore authentic love stories from real people—true romance, genuine emotion, and unforgettable relationship moments.",
+    description: "Explore original LoveVerse narratives inspired by everyday relationships, chance meetings, and emotional connection.",
     url: `${BASE_URL}/love-stories/real-love-stories`,
     siteName: "LoveVerse",
     type: "article",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Real Love Stories | True Relationship Stories & Romance | LoveVerse",
-    description: "Explore authentic love stories from real people—true romance, genuine emotion, and unforgettable relationship moments.",
+    description: "Explore original LoveVerse narratives inspired by everyday relationships, chance meetings, and emotional connection.",
     images: [HERO_IMAGE],
   },
 };
@@ -86,12 +86,12 @@ export default function Page() {
   return (
     <EditorialCategoryPage
       title="Real Love Stories"
-      description="Discover genuine love stories from real people—authentic relationships, true romance, and emotional journeys that celebrate real connection."
+      description="Explore original stories inspired by everyday relationships, chance meetings, and emotional connection."
       stories={realLoveStories}
       heroImage={HERO_IMAGE}
       categorySlug="real-love-stories"
       seoContent={{
-        intro: "Real love stories are the heart of LoveVerse. These are not fictional fantasies—they are genuine experiences shared by real people who lived every moment. From quiet mornings to life-changing decisions, each story reflects the beauty, complexity, and authenticity of true romantic connection. Readers return to real love stories because they feel honest. The vulnerability in these narratives creates a powerful emotional bridge between storyteller and reader, reminding us that love—in all its forms—is worth celebrating. Whether you are looking for hope, inspiration, or simply a beautiful story to remind you what love can feel like, these real-life romances deliver something extraordinary: the truth.",
+        intro: "This collection focuses on the everyday side of love: chance meetings, honest conversations, and the choices that bring people closer. These are original LoveVerse narratives inspired by relationship experiences. Characters and events may be adapted for storytelling; each article includes an editorial note with that context. Browse the stories for a setting or feeling that speaks to you, and use the category links to explore a different kind of romance.",
         whyReadersLove: "Real love stories resonate because they are relatable. Readers see themselves in the joy, the struggle, the uncertainty, and the triumph. These stories prove that extraordinary love exists within ordinary lives, and that every relationship has moments worth remembering.",
         sections: [
           {
@@ -116,17 +116,17 @@ export default function Page() {
             ],
           },
           {
-            heading: "Why Real Love Stories Inspire Millions",
+            heading: "Why Everyday Love Stories Resonate",
             paragraphs: [
-              "Real love stories inspire millions because they carry the universal themes of <strong>hope</strong>, <strong>resilience</strong>, and <strong>overcoming obstacles</strong>. Every narrative of <a href=\"/love-stories/soulmate-stories\" class=\"text-[#B76E79] underline hover:no-underline\">soulmate stories</a> or <a href=\"/love-stories/long-distance-love-stories\" class=\"text-[#B76E79] underline hover:no-underline\">long distance love stories</a> reminds us that love endures through the hardest trials. Readers find strength in these accounts of emotional healing and lasting commitment.",
+              "Everyday love stories explore themes of <strong>hope</strong>, <strong>resilience</strong>, and <strong>overcoming obstacles</strong>. Narratives in our <a href=\"/love-stories/soulmate-stories\" class=\"text-[#B76E79] underline hover:no-underline\">soulmate stories</a> and <a href=\"/love-stories/long-distance-love-stories\" class=\"text-[#B76E79] underline hover:no-underline\">long distance love stories</a> collections offer other perspectives on connection, distance, and commitment.",
               "Whether you are exploring <a href=\"/love-stories/proposal-stories\" class=\"text-[#B76E79] underline hover:no-underline\">proposal stories</a> for inspiration, reading <a href=\"/love-stories/heartbreak-stories\" class=\"text-[#B76E79] underline hover:no-underline\">heartbreak stories</a> for comfort, or seeking <a href=\"/love-stories/romantic-love-stories\" class=\"text-[#B76E79] underline hover:no-underline\">romantic love stories</a> to rekindle your own connection, the power of real narratives lies in their authenticity. These stories of <strong>long-lasting relationships</strong> and <strong>emotional healing</strong> build a bridge between reader and storyteller, creating a shared experience that transcends the page.",
-              "For those looking to deepen their own relationships, <a href=\"/love-stories/college-love-stories\" class=\"text-[#B76E79] underline hover:no-underline\">college love stories</a> and <a href=\"/love-stories/emotional-love-stories\" class=\"text-[#B76E79] underline hover:no-underline\">emotional love stories</a> offer unique perspectives on how love grows over time. And if you are planning your own romantic gesture, our <a href=\"/love-letters\" class=\"text-[#B76E79] underline hover:no-underline\">love letters</a> collection and  class=\"text-[#B76E79] underline hover:no-underline\">anniversary wishes</a> provide the perfect words for every occasion. For those ready to take the next step, explore <a href=\"/proposal-ideas\" class=\"text-[#B76E79] underline hover:no-underline\">proposal ideas</a> and <a href=\"/relationship-advice\" class=\"text-[#B76E79] underline hover:no-underline\">relationship advice</a> to strengthen the bond you share.",
+              "For those looking to deepen their own relationships, <a href=\"/love-stories/college-love-stories\" class=\"text-[#B76E79] underline hover:no-underline\">college love stories</a> and <a href=\"/love-stories/emotional-love-stories\" class=\"text-[#B76E79] underline hover:no-underline\">emotional love stories</a> offer unique perspectives on how love grows over time. If you are planning a romantic gesture, explore our <a href=\"/love-letters\" class=\"text-[#B76E79] underline hover:no-underline\">love letters</a>, <a href=\"/proposal-ideas\" class=\"text-[#B76E79] underline hover:no-underline\">proposal ideas</a>, and <a href=\"/relationship-advice\" class=\"text-[#B76E79] underline hover:no-underline\">relationship advice</a>.",
             ],
           },
         ],
       }}
       faqs={[
-        { question: "Are these stories really true?", answer: "Yes. Every real love story on LoveVerse is shared by genuine individuals who experienced these moments. Names and details may be adjusted for privacy, but the emotions and events are authentic." },
+        { question: "Are these stories really true?", answer: "These are original LoveVerse narratives inspired by relationship experiences. Characters and events may be adapted for storytelling; read the editorial note on each story for context." },
         { question: "Can I share my own love story?", answer: "Absolutely! LoveVerse welcomes submissions from readers who want to share their real relationship journey with the world." },
         { question: "What makes a love story 'real'?", answer: "A real love story captures genuine emotion, authentic experiences, and the honest ups and downs of a true relationship. No fairy tales—just beautiful reality." },
         { question: "Why are real love stories so popular?", answer: "Because they offer hope and relatability. Readers connect with real experiences in a way that fictional stories cannot match." },
@@ -134,8 +134,8 @@ export default function Page() {
         { question: "Can I find inspiration for my relationship from these stories?", answer: "Yes. Many readers find ideas, perspective, and renewed appreciation for their own relationships through real love stories." },
         { question: "What makes a relationship story truly authentic?", answer: "Authentic relationship stories capture honest emotions—the good, the bad, and the vulnerable. They don't shy away from challenges but celebrate the beauty of choosing each other through it all." },
         { question: "How do real love stories help readers?", answer: "They provide hope, perspective, and comfort. Readers realize that their own relationship experiences—both joyful and painful—are shared by others, creating a sense of connection and understanding." },
-        { question: "Why read real love stories instead of fiction?", answer: "Real love stories carry the weight of truth. Knowing that the emotions, challenges, and triumphs actually happened makes the narrative more powerful and inspiring." },
-        { question: "How often are new real love stories added?", answer: "LoveVerse publishes new real love stories regularly as genuine submissions are reviewed and approved by our editorial team." },
+        { question: "Why read stories inspired by real relationships?", answer: "Everyday settings and familiar emotions can offer a relatable way to reflect on connection, even when story details are adapted." },
+        { question: "How often are new real love stories added?", answer: "New stories are added when they are ready for publication. You can send an inquiry if you would like us to consider your own experience." },
       ]}
     />
   );

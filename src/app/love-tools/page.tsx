@@ -11,26 +11,16 @@ import {
   BarChart3,
   CheckCircle,
   AlertTriangle,
-  BookHeart,
   Gem,
-  MessageCircle,
-  Flame,
-  Shield,
-  Users,
-  Globe,
   HeartHandshake,
   ShieldCheck,
   MoonStar,
   Flag,
   Brain,
   Gamepad2,
-  Search,
-  Compass,
-  Crown,
   Zap,
   Quote,
   BookOpen,
-  ChevronRight,
 } from "lucide-react";
 import { loveTools, categories, faqData } from "@/data/loveTools";
 
@@ -57,7 +47,7 @@ const catIconMap: Record<string, React.ReactNode> = {
 };
 
 export const metadata: Metadata = {
-  title: "Free Love & Relationship Tools – 15+ Calculators & Quizzes | LoveVerse",
+  title: "Free Love and Relationship Tools: Quizzes and Calculators | LoveVerse",
   description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
   keywords: [
     "love tools", "relationship tests", "compatibility test for couples",
@@ -69,7 +59,7 @@ export const metadata: Metadata = {
   ],
   
     openGraph: {
-      title: "Free Love & Relationship Tools – 15+ Calculators & Quizzes | LoveVerse",
+      title: "Free Love and Relationship Tools: Quizzes and Calculators | LoveVerse",
       description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
       url: "https://www.myloveverse.com/love-tools",
       type: "website",
@@ -79,7 +69,7 @@ export const metadata: Metadata = {
           url: "/og/love-tools.jpg",
           width: 1200,
           height: 630,
-          alt: "Free Love & Relationship Tools – 15+ Calculators & Quizzes | LoveVerse",
+          alt: "Free love and relationship quizzes and calculators on LoveVerse",
         },
       ],
     },
@@ -89,7 +79,7 @@ export const metadata: Metadata = {
 
     twitter: {
       card: "summary_large_image",
-      title: "Free Love & Relationship Tools – 15+ Calculators & Quizzes | LoveVerse",
+      title: "Free Love and Relationship Tools: Quizzes and Calculators | LoveVerse",
       description: "Explore free love tools including the Red Flag Test, Compatibility Test, Love Language Quiz, Zodiac Calculator, Attachment Style Test, Would You Rather & more.",
       images: ["/og/love-tools.jpg"],
     },
@@ -131,7 +121,7 @@ export default function LoveToolsPage() {
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/20 bg-white/5 px-4 py-2 backdrop-blur-xl mb-6 md:mb-8">
             <Sparkles className="w-3 h-3 text-amber-400 md:w-4 md:h-4" />
             <span className="text-[10px] uppercase tracking-[0.4em] text-amber-300/80 md:text-xs font-medium">
-              Premium Relationship Tools
+              Free Relationship Tools
             </span>
           </div>
 
@@ -169,10 +159,8 @@ export default function LoveToolsPage() {
           {/* Stats */}
           <div className="mt-10 md:mt-16 flex flex-wrap justify-center gap-x-8 gap-y-4 md:gap-x-16">
             {[
-              { value: "15+", label: "Love Tools" },
-              { value: "4", label: "Categories" },
-              { value: "20k+", label: "Tests Taken" },
-              { value: "40k+", label: "Couples Helped" },
+              { value: String(loveTools.length), label: "Love Tools" },
+              { value: String(categories.length), label: "Categories" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
                 <p className="text-2xl md:text-4xl font-black bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">{stat.value}</p>
@@ -208,15 +196,15 @@ export default function LoveToolsPage() {
         <div className="text-center mb-8 md:mb-14">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/10 bg-white/[0.02] px-3 py-1.5 md:px-4 md:py-2 mb-4 md:mb-6">
             <div className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
-            <span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Most Popular</span>
+            <span className="text-[9px] md:text-xs uppercase tracking-[0.35em] text-amber-400/70 font-medium">Featured</span>
           </div>
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-black tracking-tight mb-3 md:mb-4">
             <span className="bg-gradient-to-r from-white to-amber-200 bg-clip-text text-transparent">
-              Popular Love Tools
+              Featured Love Tools
             </span>
           </h2>
           <p className="max-w-2xl mx-auto text-xs md:text-sm text-white/40">
-            The most loved relationship tests, quizzes, and calculators our couples can't get enough of
+            Explore selected relationship tests, quizzes, and calculators for different questions and occasions.
           </p>
         </div>
 
@@ -588,7 +576,7 @@ export default function LoveToolsPage() {
           <div className="space-y-4 md:space-y-6 text-xs md:text-sm leading-relaxed text-white/50">
             <p><strong className="text-white/80">LoveVerse</strong> offers the most comprehensive collection of <strong className="text-white/80">free love tools</strong> including <Link href="/love-tools/relationship-compatibility-test" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">compatibility tests</Link>, <Link href="/love-tools/love-language-quiz" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">love language quizzes</Link>, <Link href="/love-tools/red-flag-test" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">red flag assessments</Link>, <Link href="/attachment-style-test" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">attachment style tests</Link>, <Link href="/love-tools/zodiac-compatibility-calculator" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">zodiac compatibility calculators</Link>, and fun couple games like <Link href="/would-you-rather-couples" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Would You Rather</Link>. All designed to help you understand your relationship better.</p>
             <p>Looking for a <strong className="text-white/80">free relationship compatibility test</strong>? Try our comprehensive <Link href="/love-tools/relationship-compatibility-test" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Relationship Compatibility Test</Link>. Take the <Link href="/attachment-style-test" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Attachment Style Test</Link> to discover your relationship patterns, or play <Link href="/would-you-rather-couples" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Would You Rather Couples Edition</Link> for a fun date night activity.</p>
-            <p>Our <strong className="text-white/80">couple quizzes</strong> including the <Link href="/love-tools/love-language-quiz" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Love Language Quiz</Link>, <Link href="/love-tools/flirting-style-quiz" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Flirting Style Quiz</Link>, and <Link href="/attachment-style-test" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Attachment Style Test</Link> help couples deepen their understanding of each other. Use our <Link href="/love-tools/love-percentage-calculator" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Love Calculator</Link> to calculate your love percentage or the <Link href="/love-tools/soulmate-initial-predictor" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Soulmate Initial Predictor</Link> for a fun cosmic experience.</p>
+            <p>Our <strong className="text-white/80">couple quizzes</strong> including the <Link href="/love-tools/love-language-quiz" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Love Language Quiz</Link>, <Link href="/love-tools/flirting-style-quiz" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Flirting Style Quiz</Link>, and <Link href="/attachment-style-test" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Attachment Style Test</Link> help couples deepen their understanding of each other. Use our <Link href="/love-games/love-calculator" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Love Calculator</Link> to calculate your love percentage or the <Link href="/love-tools/soulmate-initial-predictor" className="text-amber-400 hover:text-amber-300 underline underline-offset-2">Soulmate Initial Predictor</Link> for a fun cosmic experience.</p>
           </div>
 
           {/* FAQ */}

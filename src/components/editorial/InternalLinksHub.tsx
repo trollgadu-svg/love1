@@ -12,7 +12,7 @@ const linkSections = [
       { name: "College Love Stories", href: "/love-stories/college-love-stories" },
       { name: "Long Distance Stories", href: "/love-stories/long-distance-love-stories" },
       { name: "Heartbreak Stories", href: "/love-stories/heartbreak-stories" },
-      { name: "Submit Your Story", href: "/share-your-story" },
+      { name: "Story Submission Guidelines", href: "/love-stories/submit" },
     ],
   },
   {

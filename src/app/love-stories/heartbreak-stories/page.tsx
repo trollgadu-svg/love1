@@ -106,7 +106,7 @@ export default function Page() {
       }}
       faqs={[
         { question: "Can heartbreak stories help me heal?", answer: "Yes. Reading about others who have survived similar pain can provide comfort, perspective, and hope for your own healing journey." },
-        { question: "Are these stories real?", answer: "Yes. Heartbreak stories on LoveVerse are shared by real people who experienced real loss and found the courage to write about it." },
+        { question: "Are these stories real?", answer: "These are original LoveVerse narratives inspired by relationship experiences. Characters and events may be adapted for storytelling, as each story's editorial note explains." },
         { question: "Will reading heartbreak stories make me sad?", answer: "They may bring up emotions, but many readers find these stories cathartic and healing rather than simply sad." },
         { question: "How long does it take to heal from heartbreak?", answer: "Healing is different for everyone. These stories show that there is no timeline—only your own unique journey toward peace." },
         { question: "Can heartbreak stories teach me about love?", answer: "Absolutely. Understanding heartbreak helps us understand love more deeply—what we need, what we deserve, and how to build healthier relationships." },

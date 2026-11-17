@@ -46,13 +46,12 @@ export default function ProposalHero() {
             LoveVerse — Proposal Surprise
           </p>
           <h1 className="mt-6 text-5xl font-extrabold leading-[1.05] tracking-tight text-[#f4efe6] sm:text-6xl lg:text-[4.25rem]">
-            One question.
+            Your Proposal Surprise Website
             <span className="block italic text-[#e6cc8a]">Every answer waits for it.</span>
           </h1>
           <p className="mt-7 max-w-md text-lg leading-relaxed text-[#c9bda9]">
             LoveVerse turns your proposal into a private digital experience — your photos, your
-            words, your song, and the moment itself. Built so that when you ask, they&apos;re
-            already ready to say yes.
+            words, your song, and the moment itself. Plan a personal reveal with space for an honest response.
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">

@@ -1,5 +1,6 @@
 "use client";
 
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
 import { motion } from "framer-motion";
 import { ArrowRight, Play } from "lucide-react";
 import { fadeUp, fadeUpDelay } from "../utils/animations";
@@ -45,7 +46,7 @@ export default function AnniversaryHero() {
           </motion.div>
 
           <h1 className="mt-6 font-playfair text-5xl font-extrabold leading-[1.05] tracking-tight text-[#3a1726] sm:text-6xl lg:text-7xl">
-            <span className="block">Another year.</span>
+            <span className="block">Anniversary Surprise Website</span>
             <span className="block italic text-[#8b3a5a]">Still you.</span>
           </h1>
 
@@ -62,7 +63,7 @@ export default function AnniversaryHero() {
             className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row lg:justify-start"
           >
             <a
-              href="#experiences"
+              href={surpriseEnquiryHref("anniversary", "", "anniversary-surprise")}
               className="group inline-flex items-center gap-2 rounded-full bg-[#8b3a5a] px-8 py-4 text-base font-semibold text-[#fff9f5] shadow-[0_12px_32px_rgba(139,58,90,0.3)] transition-all hover:-translate-y-0.5 hover:bg-[#7a2f4d]"
             >
               {PRIMARY_CTA}

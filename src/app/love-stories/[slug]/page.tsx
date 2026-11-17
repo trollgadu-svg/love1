@@ -12,6 +12,7 @@ import { collegeLoveStories } from "../data/collegeLoveStories";
 import { longDistanceStories } from "../data/longDistanceStories";
 
 import EditorialHero from "@/components/editorial/EditorialHero";
+import BreadcrumbNav from "@/components/editorial/BreadcrumbNav";
 import EditorialStoryContent from "@/components/editorial/EditorialStoryContent";
 import LuxuryQuote from "@/components/editorial/LuxuryQuote";
 import EditorialGallery from "@/components/editorial/EditorialGallery";
@@ -105,8 +106,8 @@ export async function generateMetadata({
     ? story.image
     : `${BASE_URL}${story.image}`;
 
-  const datePublished = story.datePublished ?? "2026-06-01";
-  const dateModified = story.dateModified ?? new Date().toISOString().split("T")[0];
+  const datePublished = story.datePublished;
+  const dateModified = story.dateModified ?? datePublished;
 
   const categoryLower = story.category.toLowerCase();
 
@@ -402,6 +403,7 @@ export default async function StoryPage({
       {/* ===== CONTENT SECTIONS ===== */}
 
       {/* 1. HERO */}
+      <BreadcrumbNav items={[{ name: "Love Stories", href: "/love-stories" }, { name: story.title }]} />
       <EditorialHero story={story} />
 
       {/* 2. EDITORIAL NOTE (EEAT) */}

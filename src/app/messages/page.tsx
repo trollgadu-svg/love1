@@ -3,9 +3,8 @@ const pageUrl = "https://www.myloveverse.com/messages";
 // src/app/messages/page.tsx
 
 import Link from "next/link";
-import { ArrowRight, Heart, Sunrise, Moon, Sparkles, Gift, Users, Star } from "lucide-react"
+import { ArrowRight, Heart, Sparkles } from "lucide-react"
 import { getSEOTitle } from '@/lib/seo-utils';
-import Script from "next/script";
 import { Metadata } from "next";
 import SectionDivider from "@/components/common/SectionDivider";
 
@@ -23,7 +22,7 @@ interface MessageCategory {
 const messageCategories: MessageCategory[] = [
   // Daily Messages
   {
-    title: optimizedTitle || "5000+ Romantic Love Messages & Heartfelt Texts | LoveVerse",
+    title: "Good Morning Messages",
     description: "Sweet romantic morning wishes and beautiful wake-up messages",
     href: "/messages/good-morning-messages",
     tag: "Morning Romance",
@@ -52,7 +51,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/miss-you-messages",
     tag: "Missing You",
     accent: "from-violet-500 to-purple-600",
-    count: 150,
+    count: 149,
   },
 
   // Romantic Messages
@@ -94,7 +93,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/i-love-you-messages",
     tag: "Love Expression",
     accent: "from-red-400 to-pink-500",
-    count: 150,
+    count: 149,
   },
   {
     title: "Emotional Love Messages",
@@ -176,7 +175,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/engagement-messages",
     tag: "Engagement",
     accent: "from-rose-400 to-red-500",
-    count: 150,
+    count: 149,
   },
   {
     title: "Wedding Wishes",
@@ -192,7 +191,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/marriage-wishes",
     tag: "Marriage",
     accent: "from-amber-400 to-rose-500",
-    count: 150,
+    count: 149,
   },
 
   // Relationship Support
@@ -234,7 +233,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/good-luck-messages",
     tag: "Encouragement",
     accent: "from-green-400 to-emerald-500",
-    count: 150,
+    count: 149,
   },
   {
     title: "Get Well Soon Love Messages",
@@ -268,7 +267,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/morning-texts-for-her",
     tag: "For Her",
     accent: "from-pink-400 to-rose-500",
-    count: 149,
+    count: 147,
   },
   {
     title: "Morning Texts for Him",
@@ -292,7 +291,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/night-texts-for-him",
     tag: "Night For Him",
     accent: "from-blue-400 to-indigo-500",
-    count: 150,
+    count: 148,
   },
   {
     title: "Paragraphs for Boyfriend",
@@ -342,7 +341,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/new-year-love-messages",
     tag: "New Year",
     accent: "from-purple-400 to-indigo-500",
-    count: 150,
+    count: 148,
   },
   {
     title: "Flirty Text Messages",
@@ -350,7 +349,7 @@ const messageCategories: MessageCategory[] = [
     href: "/messages/flirty-text-messages",
     tag: "Flirty",
     accent: "from-pink-400 to-rose-500",
-    count: 150,
+    count: 149,
   },
   {
     title: "Cute Text Messages",
@@ -379,43 +378,22 @@ const messageCategories: MessageCategory[] = [
 ];
 
 const groupedCategories = {
-  "Daily Messages": messageCategories.filter((cat) =>
-    ["Good Morning", "Good Night", "Thinking of You", "Miss You"].some((keyword) =>
-      cat.title.includes(keyword)
-    )
-  ),
-  "Romantic Messages": messageCategories.filter((cat) =>
-    ["Love Messages", "Romantic Messages", "Deep Love", "Soulmate", "I Love You", "Emotional Love"].some(
-      (keyword) => cat.title.includes(keyword.replace(" Messages", ""))
-    )
-  ),
-  "Special Occasions": messageCategories.filter((cat) =>
-    ["Birthday", "Anniversary", "Valentine", "Proposal", "Engagement", "Wedding", "Marriage"].some(
-      (keyword) => cat.title.includes(keyword)
-    )
-  ),
-  "Relationship Support": messageCategories.filter((cat) =>
-    ["Sorry", "Apology", "Thank You", "Appreciation", "Good Luck", "Get Well", "Congratulations", "Breakup"].some(
-      (keyword) => cat.title.includes(keyword)
-    )
-  ),
-  "For Him & For Her": messageCategories.filter((cat) =>
-    ["Morning Texts", "Night Texts", "Paragraphs"].some((keyword) => cat.title.includes(keyword))
-  ),
-  "Seasonal & Special": messageCategories.filter((cat) =>
-    ["Christmas", "New Year", "Flirty", "Cute Text", "Long Distance", "Relationship Messages"].some(
-      (keyword) => cat.title.includes(keyword)
-    )
-  ),
+  "Daily Messages": messageCategories.slice(0, 4),
+  "Romantic Messages": messageCategories.slice(4, 10),
+  "Special Occasions": messageCategories.slice(10, 21),
+  "Relationship Support": messageCategories.slice(21, 29),
+  "For Him & For Her": messageCategories.slice(29, 37),
+  "Seasonal & Special": messageCategories.slice(37),
 };
 
 const quickJumpLinks = [
-  { name: "Daily", href: "#daily", icon: "☀️" },
-  { name: "Night", href: "#night", icon: "🌙" },
-  { name: "Proposal", href: "#proposal", icon: "💍" },
-  { name: "Birthday", href: "#birthday", icon: "🎂" },
-  { name: "Anniversary", href: "#anniversary", icon: "✨" },
-  { name: "Apology", href: "#apology", icon: "🤍" },
+  { name: "Morning", href: "/messages/good-morning-messages", icon: "☀️" },
+  { name: "Night", href: "/messages/good-night-messages", icon: "🌙" },
+  { name: "Proposal", href: "/messages/proposal-messages", icon: "💍" },
+  { name: "Birthday", href: "/messages/birthday-messages-for-girlfriend", icon: "🎂" },
+  { name: "Anniversary", href: "/messages/anniversary-messages", icon: "✨" },
+  { name: "Apology", href: "/messages/apology-messages", icon: "🤍" },
+  { name: "Paragraphs", href: "/messages/paragraphs-for-girlfriend", icon: "♡" },
 ];
 
 export const metadata: Metadata = {
@@ -627,19 +605,19 @@ export default function MessagesPage() {
             <div className="max-w-[1600px] mx-auto mb-16 sm:mb-24">
               <div className="text-center mb-6 sm:mb-8">
                 <p className="text-[10px] sm:text-[11px] sm:text-[12px] uppercase tracking-[0.35em] text-pink-400 font-black mb-3 sm:mb-4">
-                  Quick Jump
+                  Popular Collections
                 </p>
               </div>
               <div className="flex overflow-x-auto gap-3 pb-2 snap-x snap-mandatory scrollbar-hide justify-start lg:justify-center">
                 {quickJumpLinks.map((link) => (
-                  <a
+                  <Link
                     key={link.name}
                     href={link.href}
                     className="shrink-0 snap-start whitespace-nowrap inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2.5 sm:py-3 rounded-full bg-white border border-pink-100 text-[#09122C] text-xs sm:text-sm font-bold hover:border-pink-300 hover:shadow-lg transition-all duration-300 min-h-[44px]"
                   >
                     <span className="text-sm sm:text-base">{link.icon}</span>
                     <span>{link.name}</span>
-                  </a>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -674,10 +652,10 @@ export default function MessagesPage() {
                     <div className="flex items-center gap-3 mb-4 sm:mb-0">
                         <div className="text-white">
                           <p className="text-[12px] sm:text-[14px] sm:text-[16px] font-black uppercase tracking-wider mb-1">
-                            1,200+ Messages
+                            150 Love Messages
                           </p>
                           <p className="text-white/70 text-[11px] sm:text-[13px] sm:text-[14px]">
-                            Updated Daily · 5 min read
+                            Browse and copy your favorites
                           </p>
                         </div>
                         <div className="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/20 backdrop-blur-xl border border-white/20 text-white text-[10px] font-black tracking-[0.15em] uppercase">
@@ -696,7 +674,7 @@ export default function MessagesPage() {
             </div>
 
             {/* GROUPED CATEGORY SECTIONS - FULLY RESPONSIVE */}
-            {Object.entries(groupedCategories).map(([sectionName, categories], sectionIndex) => (
+            {Object.entries(groupedCategories).map(([sectionName, categories]) => (
               <div key={sectionName} className="max-w-[1700px] mx-auto mb-12 sm:mb-16 lg:mb-24" id={sectionName.toLowerCase().replace(/\s+/g, '-')}>
                 {/* Section Header */}
                 <div className="mb-10 sm:mb-14 lg:mb-16">
@@ -752,7 +730,7 @@ export default function MessagesPage() {
                                   {category.count.toLocaleString()} Messages
                                 </p>
                                 <p className="text-[#5b6275] text-[11px]">
-                                  Updated Weekly · 5 min read
+                                  Browse the collection
                                 </p>
                               </div>
                               <div className="w-12 h-12 rounded-full bg-gradient-to-r from-pink-400 to-rose-400 flex items-center justify-center group-hover:scale-110 transition-transform duration-500">
@@ -792,7 +770,7 @@ export default function MessagesPage() {
                                 {category.count.toLocaleString()} Messages
                               </p>
                               <p className="text-[#5b6275] text-xs">
-                                Updated Weekly · 5 min read
+                                Browse the collection
                               </p>
                             </div>
                           </div>

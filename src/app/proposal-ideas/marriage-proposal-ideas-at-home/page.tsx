@@ -2235,14 +2235,7 @@ export default function MarriageProposalIdeasAtHomePage() {
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="text-center px-6 sm:px-8 max-w-[800px]">
               <div className="mb-3 flex flex-wrap items-center justify-center gap-3 text-[11px] text-white/60">
-                <span className="inline-flex items-center gap-1">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
-                  ))}
-                  <span className="ml-1">Trusted by couples</span>
-                </span>
-                <span className="text-white/30" aria-hidden="true">|</span>
-                <span>200+ Proposal Ideas</span>
+                <span>Proposal Planning Guide</span>
                 <span className="text-white/30" aria-hidden="true">|</span>
                 <span>Updated 2026</span>
               </div>
@@ -2976,9 +2969,9 @@ export default function MarriageProposalIdeasAtHomePage() {
                 </div>
                 <div className="rounded-xl border border-[#171717]/10 p-6">
                   <Star size={24} className="text-[#B76E79]" aria-hidden="true" />
-                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">200+ Curated Ideas</h3>
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">More Proposal Ideas</h3>
                   <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
-                    Our library of 200+ proposal ideas spans every style, budget and setting, each vetted for quality and romantic impact.
+                    Browse more proposal ideas for different styles, budgets and settings, then choose what feels right for you both.
                   </p>
                 </div>
                 <div className="rounded-xl border border-[#171717]/10 p-6">
@@ -3047,7 +3040,7 @@ export default function MarriageProposalIdeasAtHomePage() {
               <span className="block italic text-[#B76E79]">Your Perfect Home Proposal?</span>
             </h2>
             <p className="font-['Poppins'] mt-6 text-[16px] leading-[1.8] text-white/50 max-w-[520px] mx-auto">
-              Explore 200+ curated proposal ideas, read real love stories and find the perfect gifts to make your engagement unforgettable.
+              Explore more proposal ideas, read love stories and find gifts that fit your celebration.
             </p>
             <div className="mt-12 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link

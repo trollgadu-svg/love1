@@ -27,7 +27,7 @@ const article: Article = {
   category: category("emotional-intimacy"),
   author: getAuthor("sophia-laurent"),
   publishedAt: "2026-07-01",
-  updatedAt: "2026-07-04",
+  updatedAt: "2026-11-17",
   readingTime: 28,
   featuredImage:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1783012098/resized_josh-hild-m9aGgc8UW6o-unsplash_ajwkyv.webp",
@@ -58,7 +58,7 @@ const article: Article = {
     quickAnswer: {
       question: "How do I make my partner feel truly loved?",
       answer:
-        "Making someone feel loved requires understanding their love language and expressing love in ways they can receive. Learn their primary language — words of affirmation, acts of service, receiving gifts, quality time, or physical touch — and practice it daily. A 20-second hug, a specific compliment, undivided attention — these micro-actions build emotional security more effectively than occasional grand gestures. Pay attention to what they request and what they complain about lacking — those are direct clues to how they feel loved.",
+        "Ask what helps the person feel cared for, listen to their answer, and follow through on something specific. That might mean undivided attention, practical help, a thoughtful message, or affection they welcome. Preferences can change, so check in rather than assuming a single gesture or love-language label fits every situation.",
       detailedAnswer:
         "The key is not to love your partner the way you want to be loved — it is to love them the way they need to be loved. This requires attunement: noticing what makes them light up, what they ask for when vulnerable, and how they naturally give love to others. Research from Dr. John Gottman shows that couples who 'turn toward' each other's bids for connection 86% of the time report feeling deeply loved and stay together longer. Attachment theory adds that responsive care builds a secure bond where both partners feel safe, seen, and valued. Love is not a single gesture — it is a pattern of micro-moments accumulated daily.",
     },
@@ -71,6 +71,12 @@ const article: Article = {
       "If your partner still doesn't feel loved despite your efforts, the gap is likely a love language mismatch or an unmet emotional need requiring direct conversation.",
     ],
     sections: [
+      {
+        id: "make-someone-feel-special",
+        title: "How to make someone feel special without spending money",
+        content: "Notice a detail and respond to it: remember the presentation they were nervous about, ask how it went, or offer help with a task they mentioned. A specific message such as 'I noticed how patient you were with your friend today' shows what you appreciate. Ask before arranging a public surprise or sharing a private story. These ideas can suit a boyfriend, girlfriend, spouse, or friend; let the person's preferences guide you rather than assuming everyone wants the same kind of attention.",
+        example: "You said this week was busy. Would bringing dinner help, or would you rather have a quiet evening to yourself?",
+      },
       {
         id: "why-people-dont-feel-loved",
         title: "Why People Don't Feel Loved Even in Healthy Relationships",

@@ -30,12 +30,10 @@ export default function TrustSignals() {
               Editorial Process
             </h3>
             <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.9] font-[Poppins] font-light">
-              Every story published on LoveVerse is carefully reviewed by our editorial team before publication. 
-              We evaluate each submission for emotional authenticity, narrative quality, and alignment with our 
-              mission of celebrating real love in all its forms. Our editors work closely with contributors to 
-              ensure that every story maintains its authentic voice while meeting our standards for readability 
-              and emotional impact. We do not publish AI-generated content or stories that feel fabricated — 
-              every narrative you read on LoveVerse comes from a real person's experience.
+              LoveVerse publishes original relationship narratives and labels each story with an editorial note.
+              Some characters or events are adapted for storytelling. We review stories for clarity, consistency,
+              and respectful treatment of the people and themes they portray. Reader inquiries are considered
+              separately and do not become published stories automatically.
             </p>
           </div>
 
@@ -48,13 +46,9 @@ export default function TrustSignals() {
               Fact-Checking & Accuracy
             </h3>
             <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.9] font-[Poppins] font-light">
-              While love stories are personal narratives, we take factual accuracy seriously. Our team verifies 
-              that all stories are original submissions and cross-checks any specific claims, locations, or 
-              references made within each narrative. For our informational content — including relationship 
-              advice, proposal guides, and curated recommendations — we cite reputable published sources, review
-              it with our editorial team, and regularly update our content to reflect the latest insights. Our 
-              fact-checking process ensures that you can trust both the emotional authenticity of our stories 
-              and the accuracy of our practical guidance.
+              These stories are narratives, and their editorial notes explain when details may be adapted.
+              They should not be treated as verified accounts of identifiable couples or as relationship advice.
+              Our practical guides are separate from the story collection and include sources where relevant.
             </p>
           </div>
 
@@ -67,14 +61,9 @@ export default function TrustSignals() {
               Why Readers Trust LoveVerse
             </h3>
             <p className="text-[#5A5552] text-[15px] sm:text-[16px] leading-[1.9] font-[Poppins] font-light">
-              LoveVerse has grown into a destination for readers seeking authentic love stories,
-              practical relationship guidance, and romantic inspiration. Our
-              commitment to editorial integrity, user privacy, and community respect sets us apart. Every
-              story on our platform is published with the explicit consent of its author, and we provide
-              clear attribution and credit for all content. We do not use deceptive advertising practices,
-              sell user data, or compromise the trust our readers place in us. When you read a story on
-              LoveVerse, you are experiencing a genuine human moment — carefully curated, respectfully
-              presented, and shared with love.
+              Each story has its own title, editorial note, and reading time so you can choose what to read.
+              If you would like to suggest a personal experience for editorial consideration, start with an
+              inquiry and review the privacy guidance before sharing names, photographs, or private messages.
             </p>
           </div>
         </div>

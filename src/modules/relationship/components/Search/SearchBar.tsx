@@ -12,7 +12,7 @@ export function SearchBar({ placeholder = "Search articles..." }: SearchBarProps
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (query.trim()) {
-      window.location.href = `/relationship-advice?search=${encodeURIComponent(query)}`;
+      window.location.href = `/relationship-advice?search=${encodeURIComponent(query)}#all-guides`;
     }
   };
 

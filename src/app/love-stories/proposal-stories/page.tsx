@@ -10,7 +10,7 @@ const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: optimizedTitle || "Proposal Stories – Engagement Stories, Forever Moments & Romantic Proposals | LoveVerse",
-  description: "Read emotional proposal stories, romantic engagement journeys, and unforgettable forever moments from real couples who found the courage to ask the question. Explore marriage proposal ideas, engagement experiences, and beautiful love promises.",
+  description: "Read original proposal stories about engagement moments, surprise plans, and personal promises. Explore narratives for inspiration, then browse practical proposal ideas.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
   publisher: "LoveVerse",
@@ -109,7 +109,7 @@ export default function Page() {
       }}
       faqs={[
         { question: "What makes a proposal story unforgettable?", answer: "The most unforgettable proposals come from the heart. When the moment reflects the couple's unique love story, it becomes truly magical." },
-        { question: "Are these real proposal stories?", answer: "Yes. Every proposal story on LoveVerse is from real couples who experienced these beautiful moments." },
+        { question: "Are these real proposal stories?", answer: "These are original LoveVerse narratives inspired by relationship experiences. Characters and events may be adapted for storytelling, as each story's editorial note explains." },
         { question: "Can I get proposal ideas from these stories?", answer: "Absolutely. Many readers find creative inspiration for their own proposals from the beautiful stories shared here." },
         { question: "What is the most romantic proposal story?", answer: "Romance is personal. Explore our collection to find the proposal story that resonates with your heart." },
         { question: "How do I plan a romantic proposal?", answer: "Start with your partner's personality. The best proposals feel authentic and reflect your unique relationship journey." },

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
 import SurpriseCapsule from "./SurpriseCapsule";
@@ -77,7 +78,7 @@ export default function CreateSurpriseHero() {
           </motion.div>
 
           <h1 className="mt-7 font-playfair text-5xl font-extrabold leading-[1.05] tracking-tight text-[#F4EFE6] sm:text-6xl lg:text-7xl">
-            <RevealWords reduce={reduce} delayBase={0.15} words={["What", "do", "you", "want", "them", "to", "feel?"]} />
+            <RevealWords reduce={reduce} delayBase={0.15} words={["Create", "a", "Personalized", "Surprise", "Website"]} />
           </h1>
 
           <motion.p
@@ -96,11 +97,11 @@ export default function CreateSurpriseHero() {
             className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start"
           >
             <a
-              href="#lab"
+              href={surpriseEnquiryHref("other", "", "create-surprise-page")}
               onClick={() => track({ name: "create_surprise_cta_clicked", category: "conversion", label: "start_creating_hero" })}
               className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#C9A84C] to-[#A5792F] px-9 py-4 text-base font-semibold text-[#17120A] shadow-[0_12px_40px_rgba(201,168,76,0.25)] transition-all hover:-translate-y-0.5 hover:shadow-[0_16px_50px_rgba(201,168,76,0.35)] sm:w-auto"
             >
-              Start Creating
+              Request My Surprise
               <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
             </a>
             <a

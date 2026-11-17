@@ -39,7 +39,7 @@ const categories = [
   },
   {
     title: "Experience Gifts",
-    href: "/gifts/experience-gifts-for-couples",
+    href: "/gifts/experience-gifts",
     icon: Plane,
   },
   {

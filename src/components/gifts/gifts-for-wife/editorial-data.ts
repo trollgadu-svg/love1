@@ -40,5 +40,5 @@ export const relatedGuides = [
   { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', description: 'Find elevated ideas for milestone occasions and memorable surprises.' },
   { title: 'Birthday Gifts', href: '/gifts/birthday-gifts', description: 'Choose a birthday gift around her personality, interests, and wishes.' },
   { title: 'Anniversary Gifts', href: '/gifts/anniversary-gifts', description: 'Mark your shared history with meaningful anniversary ideas.' },
-  { title: 'Experience Gifts for Couples', href: '/gifts/experience-gifts-for-couples', description: 'Plan time together instead of adding another object to the shelf.' },
+  { title: 'Experience Gifts for Couples', href: '/gifts/experience-gifts', description: 'Plan time together instead of adding another object to the shelf.' },
 ];

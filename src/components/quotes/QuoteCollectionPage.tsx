@@ -4,7 +4,7 @@ import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import CollectionWritingGuide from "@/components/editorial/CollectionWritingGuide";
 import { useState } from "react";
-import { Quote, Share2, CheckCircle2, Heart, Sparkles, BookMarked, Users, Infinity, AlertCircle } from "lucide-react";
+import { Quote, Share2, CheckCircle2, Heart, Sparkles, BookMarked, Infinity } from "lucide-react";
 
 type SEOSection = {
   heading: string;
@@ -14,6 +14,99 @@ type SEOSection = {
 type FAQItem = {
   question: string;
   answer: string;
+};
+
+const defaultGuidance: Record<string, { sections: SEOSection[]; faqs: FAQItem[] }> = {
+  "/quotes/anniversary-quotes": {
+    sections: [
+      { heading: "Choose an anniversary quote that fits your story", text: "A short line works well in a card or caption, while a longer note can recall a shared moment from the past year. Add one true detail about your partner so the message sounds like you." },
+      { heading: "Anniversary words for different relationships", text: "A first anniversary can celebrate what you have learned together. For a long marriage, mention a habit or kindness that still matters. Keep public captions within the details your partner is happy to share." },
+    ],
+    faqs: [
+      { question: "How do I make an anniversary quote personal?", answer: "Choose a line that matches your relationship, then add a shared memory or one quality you appreciate in your partner." },
+      { question: "Can I use a short anniversary quote in a card?", answer: "Yes. A brief quote can open the card; follow it with your own words about the year you have shared." },
+    ],
+  },
+  "/quotes/deep-love-quotes": {
+    sections: [
+      { heading: "Deep love quotes for a meaningful message", text: "Choose a line about trust, patience, or feeling understood when that reflects your relationship. Follow it with a real example instead of repeating a grand promise you do not mean." },
+      { heading: "When a deep relationship quote fits", text: "These words suit a private letter, a milestone card, or a conversation about what you value together. For a newer relationship, choose a gentler line that matches where you both are." },
+    ],
+    faqs: [
+      { question: "What makes a deep love quote meaningful?", answer: "It names a feeling or part of the relationship you genuinely recognize. Specific words about care and trust often say more than an exaggerated promise." },
+      { question: "How can I use a deep love quote in a letter?", answer: "Use one quote as a starting point, then explain which shared moment made it feel true to you." },
+    ],
+  },
+  "/quotes/soulmate-quotes": {
+    sections: [
+      { heading: "Soulmate quotes for someone who feels like home", text: "A soulmate quote can express comfort, companionship, or the way a person understands you. Pick the meaning that fits your bond and add a small shared detail." },
+      { heading: "Using soulmate words in a card or caption", text: "A card gives room to say why this person matters to you. A public caption works better when it is brief and does not reveal moments your partner would rather keep private." },
+    ],
+    faqs: [
+      { question: "What should I write with a soulmate quote?", answer: "Add one memory or everyday gesture that shows why the words remind you of that person." },
+      { question: "Are soulmate quotes only for romantic partners?", answer: "No. Some people use the word for a close friend as well. Choose a quote whose tone fits your relationship." },
+    ],
+  },
+  "/quotes/romantic-love-quotes": {
+    sections: [
+      { heading: "Romantic love quotes for him or her", text: "Choose a quote that sounds natural for the person receiving it. A playful partner may prefer a light line; someone who values private words may appreciate a note about a moment you shared." },
+      { heading: "Make a romantic quote your own", text: "Use the quote as an opening and add a sentence about the person, not just the feeling. A real detail makes a familiar line more memorable." },
+    ],
+    faqs: [
+      { question: "How do I choose a romantic love quote?", answer: "Match its tone to your relationship and the occasion, then choose words you would be comfortable saying aloud." },
+      { question: "Can I send a romantic quote as a text?", answer: "Yes. One short quote with a personal note is usually enough for a thoughtful text." },
+    ],
+  },
+  "/quotes/short-love-quotes": {
+    sections: [
+      { heading: "Short love quotes for texts and cards", text: "A brief quote works when the message has little space, such as a text, card heading, or photo caption. Choose a line with one clear feeling rather than several ideas squeezed together." },
+      { heading: "Add meaning to a short romantic line", text: "Pair a small phrase with a specific detail: what they did today, what you noticed, or a moment you want to remember. The extra sentence makes the note yours." },
+    ],
+    faqs: [
+      { question: "What can I add to a short love quote?", answer: "Add one true detail about the person or a shared moment. It can be as simple as why you thought of them today." },
+      { question: "Are short love quotes good for captions?", answer: "Yes. Choose a line that fits the photo and check that the person in it is comfortable with the post." },
+    ],
+  },
+  "/quotes/relationship-quotes": {
+    sections: [
+      { heading: "Relationship quotes about love and trust", text: "Words about trust land best when they match how you treat each other. Choose a line about listening, respect, or showing up, then name a real way your partner has done that." },
+      { heading: "Quotes for different stages of a relationship", text: "A new couple may want a light line about getting to know each other. A long-term partner may appreciate words about care through ordinary days. Let the message reflect your actual experience." },
+    ],
+    faqs: [
+      { question: "What makes a good relationship quote?", answer: "A good quote expresses something true about the bond, such as mutual respect, patience, or enjoying life together." },
+      { question: "How can I use a relationship quote in a message?", answer: "Choose one line and add a specific example of what your partner does that makes it meaningful to you." },
+    ],
+  },
+  "/quotes/missing-you-quotes": {
+    sections: [
+      { heading: "Missing you quotes for a thoughtful check-in", text: "A missing-you line can say you are thinking of someone without asking them to reply right away. Mention a shared routine or memory and keep the tone comfortable for your relationship." },
+      { heading: "Words for long-distance love", text: "If you are apart, pair a quote with a realistic plan to reconnect, such as a call or a visit you have discussed. Avoid promises about timing you cannot control." },
+    ],
+    faqs: [
+      { question: "What can I say instead of just 'I miss you'?", answer: "Mention one moment you miss, such as a conversation or a shared habit, and say you are thinking of them." },
+      { question: "Can I send a missing-you quote without expecting a reply?", answer: "Yes. Keep it gentle and make it clear the person can respond when they have time." },
+    ],
+  },
+  "/quotes/i-love-you-quotes": {
+    sections: [
+      { heading: "I love you quotes and captions", text: "For a photo caption, choose a short line that fits the image and your partner's comfort with public posts. In a private note, you can say more about why you love them." },
+      { heading: "Say I love you in your own words", text: "Use a quote as the opening, then add a concrete detail: a kindness you noticed, a habit you share, or something you admire. Keep the promise and intensity true to your relationship." },
+    ],
+    faqs: [
+      { question: "How do I make an I love you caption personal?", answer: "Choose a line that fits the photo and add a small detail only the two of you would recognize, if your partner is happy to share it." },
+      { question: "What should I write after an I love you quote?", answer: "Tell the person one specific thing you appreciate about them or one moment that made you feel close." },
+    ],
+  },
+  "/quotes/short-anniversary-captions": {
+    sections: [
+      { heading: "Short anniversary captions for couples", text: "Pick a brief line that matches the photo and the year you are celebrating. A personal detail often does more than a string of hashtags or an oversized claim." },
+      { heading: "Make a short anniversary caption yours", text: "Mention a favorite memory, an everyday ritual, or a small hope for the next year. Ask before sharing photos or private details about your partner." },
+    ],
+    faqs: [
+      { question: "How long should an anniversary caption be?", answer: "One short line can be enough. Add a personal sentence if you want to explain why the moment matters." },
+      { question: "What should I include in a couple anniversary caption?", answer: "Include a feeling or memory that fits the photo, and only share details your partner is comfortable making public." },
+    ],
+  },
 };
 
 type QuoteCollectionPageProps = {
@@ -36,19 +129,25 @@ const quoteCategories = [
   { name: "Quotes For Wife", href: "/quotes/quotes-for-wife", emoji: "💕" },
   { name: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes", emoji: "😄" },
   { name: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions", emoji: "✨" },
-  { name: "Instagram Captions", href: "/quotes/instagram-anniversary-captions", emoji: "📸" },
-  { name: "Deep Love Messages", href: "/quotes/heart-touching-love-quotes", emoji: "💗" },
+  { name: "Instagram Anniversary Captions", href: "/quotes/instagram-anniversary-captions", emoji: "📸" },
+  { name: "Heart Touching Love Quotes", href: "/quotes/heart-touching-love-quotes", emoji: "💗" },
+  { name: "Relationship Quotes", href: "/quotes/relationship-quotes", emoji: "♡" },
+  { name: "I Love You Quotes", href: "/quotes/i-love-you-quotes", emoji: "♥" },
 ];
 
 const popularSearches = [
-  { name: "Love Quotes", href: "/quotes/cute-love-quotes" },
+  { name: "Cute Love Quotes", href: "/quotes/cute-love-quotes" },
   { name: "Quotes For Husband", href: "/quotes/quotes-for-husband" },
   { name: "Quotes For Wife", href: "/quotes/quotes-for-wife" },
   { name: "Funny Anniversary Quotes", href: "/quotes/funny-anniversary-quotes" },
   { name: "Short Anniversary Captions", href: "/quotes/short-anniversary-captions" },
-  { name: "Instagram Captions", href: "/quotes/instagram-anniversary-captions" },
+  { name: "Instagram Anniversary Captions", href: "/quotes/instagram-anniversary-captions" },
   { name: "Marriage Quotes", href: "/quotes/marriage-quotes" },
   { name: "Anniversary Quotes", href: "/quotes/anniversary-quotes" },
+  { name: "Relationship Quotes", href: "/quotes/relationship-quotes" },
+  { name: "Deep Love Quotes", href: "/quotes/deep-love-quotes" },
+  { name: "Sad Love Quotes", href: "/quotes/sad-love-quotes" },
+  { name: "I Love You Quotes", href: "/quotes/i-love-you-quotes" },
 ];
 
 export function QuoteCollectionPage({
@@ -62,13 +161,12 @@ export function QuoteCollectionPage({
   seoSections,
   faqItems,
   isFirstPage = true,
-  pageKeywords = [],
   heroImage,
 }: QuoteCollectionPageProps) {
   const [copySuccess, setCopySuccess] = useState<string | null>(null);
 
   const getShareUrl = () =>
-    typeof window !== "undefined" ? window.location.href : "https://loveverse.in";
+    typeof window !== "undefined" ? window.location.href : `https://www.myloveverse.com${pageUrl}`;
 
   const makeQuoteText = (quote: string) =>
     `${quote}\n\nShare this beautiful LoveVerse quote with someone special!\n${getShareUrl()}`;
@@ -78,75 +176,14 @@ export function QuoteCollectionPage({
   const previousPageUrl =
     currentPage > 2 ? `${routeBase}/${currentPage - 1}` : routeBase;
 
-  // Reduced to 5 SEO sections
-  const mainSeoSections: SEOSection[] = [
-    {
-      heading: "Romantic Anniversary Quotes",
-      text: `Find anniversary quotes that capture romance, togetherness, and the joy of another year shared with your soulmate. This collection is built to help you express the deep love that grows stronger with time.`,
-    },
-    {
-      heading: "Anniversary Wishes For Husband and Wife",
-      text: `Show your partner how much they mean to you with a heartfelt quote that honors the life you have built together. Use these words to share gratitude, passion, and loving support.`,
-    },
-    {
-      heading: "Short Anniversary Captions for Instagram",
-      text: `When you need a simple, polished caption for social media, these short anniversary quotes deliver meaningful emotion in a few beautiful words. Perfect for Instagram, stories, and quick love notes.`,
-    },
-    {
-      heading: "How Romantic Words Strengthen Relationships",
-      text: `Romantic expressions are more than flattering phrases—they are tools for deepening trust, appreciation and closeness. When couples choose thoughtful words, they reinforce the belief that their love story is noticed, valued and growing stronger every day.`,
-    },
-    {
-      heading: "Using Quotes In Messages, Letters And Captions",
-      text: `Love quotes shine in handwritten letters, surprise notes, social captions and private messages alike. Each quote here is designed to make your words feel elegant, memorable and perfectly suited to the way you want to share your love.`,
-    },
-  ];
-
-  // Reduced to 8 high-quality FAQs
-  const mainFaqItems: FAQItem[] = [
-    {
-      question: "What are the best anniversary quotes for couples?",
-      answer: "The best anniversary quotes are heartfelt, sincere, and reflect the unique bond you share with your partner. Choose quotes that honor your journey, celebrate your love, and express gratitude for the memories you have created together.",
-    },
-    {
-      question: "What are romantic anniversary wishes for husband?",
-      answer: "Romantic anniversary wishes for husband include expressing gratitude for his love, honoring the life you have built, celebrating his role as your partner, and looking forward to a future filled with more beautiful memories together.",
-    },
-    {
-      question: "What are heartfelt anniversary wishes for wife?",
-      answer: "Heartfelt anniversary wishes for wife celebrate her love, her heart, and the beautiful moments you treasure together. They express deep appreciation, admiration, and the joy of sharing life with your soulmate.",
-    },
-    {
-      question: "What are the best Instagram captions for anniversary?",
-      answer: "The best Instagram captions for anniversary are short, emotional, and pair beautifully with your photos. Use quotes that capture your love story, celebrate your bond, and resonate with your followers in a sincere and elegant way.",
-    },
-    {
-      question: "How do I choose the right anniversary quote?",
-      answer: "Choose a quote that matches your partner's personality, your shared story, and the emotion you want to express. If it feels true to your relationship, it is likely the right one for your anniversary message.",
-    },
-    {
-      question: "Can anniversary quotes be used in cards?",
-      answer: "Absolutely. A well-chosen quote can make an anniversary card more meaningful by capturing key feelings, memories, and the depth of your connection in just a few beautiful words.",
-    },
-    {
-      question: "What makes an anniversary quote memorable?",
-      answer: "The most memorable anniversary quotes combine emotional honesty, relatable experiences and simple language that resonates deeply with readers and reflects their unique love story.",
-    },
-    {
-      question: "How many quotes should I include in an anniversary message?",
-      answer: "Usually one or two well-chosen quotes are enough. Too many can dilute the message, so focus on the ones that best express what you want to say to your partner.",
-    },
-  ];
-
-  const allSeoSections = seoSections ?? mainSeoSections;
-
-  const faqList = faqItems ?? mainFaqItems;
+  const allSeoSections = seoSections ?? defaultGuidance[routeBase]?.sections ?? [];
+  const faqList = faqItems ?? defaultGuidance[routeBase]?.faqs ?? [];
 
   // Structured data
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    url: pageUrl,
+    url: `https://www.myloveverse.com${pageUrl}`,
     itemListElement: quotes.map((quote, index) => ({
       "@type": "ListItem",
       position: index + 1,
@@ -167,33 +204,12 @@ export function QuoteCollectionPage({
     })),
   };
 
-  // Author EEAT Schema
-  const authorSchema = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: "LoveVerse Editorial Team",
-    url: "https://www.myloveverse.com/about",
-    description: "Expert relationship writers curating the finest romantic quotes, love stories, and relationship inspiration for couples worldwide.",
-  };
-
-  // Quote Category Schema (DefinedTermSet)
-  const definedTermSetSchema = {
-    "@context": "https://schema.org",
-    "@type": "DefinedTermSet",
-    name: `${title.replace(/ Quotes?$/, "")} Quotes`,
-    description: description,
-    hasDefinedTerm: quotes.slice(0, 10).map((quote, i) => ({
-      "@type": "DefinedTerm",
-      name: quote,
-      position: i + 1,
-    })),
-  };
 
   const handleNativeShare = async (quote: string) => {
     const text = makeQuoteText(quote);
-    if (typeof navigator !== "undefined" && (navigator as any).share) {
+    if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
       try {
-        await (navigator as any).share({
+        await navigator.share({
           title: title,
           text,
           url: getShareUrl(),
@@ -223,17 +239,6 @@ export function QuoteCollectionPage({
     window.open(pinUrl, "_blank", "noopener,noreferrer,width=800,height=600");
   };
 
-  // Mood filter state
-  const moods = [
-    { label: "All", emoji: "💗" },
-    { label: "Romantic", emoji: "❤️" },
-    { label: "Marriage", emoji: "💍" },
-    { label: "Celebration", emoji: "🥂" },
-    { label: "Soulmate", emoji: "✨" },
-    { label: "Deep Love", emoji: "🌹" },
-  ];
-  const [activeMood, setActiveMood] = useState("All");
-
   return (
     <main className="relative min-h-screen overflow-hidden bg-[#FAF8F5]">
       {/* JSON-LD Schemas */}
@@ -244,14 +249,6 @@ export function QuoteCollectionPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(authorSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(definedTermSetSchema) }}
       />
 
       <section className="relative px-4 sm:px-6 lg:px-10 pt-6 sm:pt-8 lg:pt-10 pb-24 sm:pb-32">
@@ -282,11 +279,11 @@ export function QuoteCollectionPage({
                     <div className="flex flex-wrap gap-4 sm:gap-8 text-white/90 text-xs sm:text-sm font-medium">
                       <span className="flex items-center gap-1.5">
                         <Heart className="w-3.5 h-3.5 fill-white/80" strokeWidth={0} />
-                        <span>500+ Handpicked Quotes</span>
+                        <span>{quotes.length} quotes on this page</span>
                       </span>
                       <span className="flex items-center gap-1.5">
-                        <Users className="w-3.5 h-3.5" strokeWidth={1.5} />
-                        <span>100K+ Couples Inspired</span>
+                        <BookMarked className="w-3.5 h-3.5" strokeWidth={1.5} />
+                        <span>{totalPages} collection pages</span>
                       </span>
                       <span className="flex items-center gap-1.5">
                         <Infinity className="w-3.5 h-3.5" strokeWidth={1.5} />
@@ -308,7 +305,7 @@ export function QuoteCollectionPage({
 
             {/* Luxury headline */}
             <h1 className="text-[32px] sm:text-[52px] lg:text-[64px] font-serif font-light tracking-[-0.04em] text-[#18181B] leading-[1.05] max-w-5xl mx-auto mb-4 sm:mb-5">
-              {title}
+              {title}{isSecondOrLaterPage ? ` — Page ${currentPage}` : ""}
             </h1>
 
             {/* Gold divider */}
@@ -331,26 +328,8 @@ export function QuoteCollectionPage({
             ) : null}
           </div>
 
-          {/* ===== QUOTE MOOD FILTER ===== */}
-          <div className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10 sm:mb-12">
-            {moods.map((mood) => (
-              <button
-                key={mood.label}
-                onClick={() => setActiveMood(mood.label)}
-                className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 ${
-                  activeMood === mood.label
-                    ? "bg-[#1B1B1B] text-white shadow-lg"
-                    : "bg-white border border-[#E5E0DB] text-[#6B7280] hover:border-[#D4AF37]/40 hover:text-[#1B1B1B]"
-                }`}
-              >
-                <span>{mood.emoji}</span>
-                {mood.label}
-              </button>
-            ))}
-          </div>
-
           {/* ===== QUOTE CATEGORIES GRID ===== */}
-          <section className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 mb-14 sm:mb-16">
+          <section aria-label="Explore quote collections" className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-3 sm:gap-4 mb-14 sm:mb-16">
             {quoteCategories.map((cat, i) => (
               <Link
                 key={i}
@@ -457,9 +436,9 @@ export function QuoteCollectionPage({
           <section className="max-w-4xl mx-auto mt-16 sm:mt-20">
             <div className="text-center mb-8">
               <h2 className="text-xl sm:text-2xl font-serif font-medium text-[#1B1B1B] tracking-[-0.02em]">
-                People Also Search For
+                Explore Related Quote Collections
               </h2>
-              <p className="mt-2 text-sm text-[#6B7280] font-light">Popular relationship content our readers love</p>
+              <p className="mt-2 text-sm text-[#6B7280] font-light">Find words for a different relationship moment</p>
             </div>
             <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
               {popularSearches.map((item) => (

@@ -115,7 +115,7 @@ const relatedGuides = [
   { label: 'Gifts for Husband', href: '/gifts/gifts-for-husband' },
   { label: 'Anniversary Gifts', href: '/gifts/anniversary-gifts' },
   { label: 'Personalized Romantic Gifts', href: '/gifts/personalized-romantic-gifts' },
-  { label: 'Experience Gifts for Couples', href: '/gifts/experience-gifts-for-couples' },
+  { label: 'Experience Gifts for Couples', href: '/gifts/experience-gifts' },
   { label: 'Wedding Gifts', href: '/gifts/wedding-gifts' },
   { label: 'Romantic Destinations', href: '/travel/romantic-destinations' },
   { label: 'Gift Finder', href: '/gift-finder' },

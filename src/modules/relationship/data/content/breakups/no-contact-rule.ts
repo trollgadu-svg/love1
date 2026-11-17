@@ -716,9 +716,9 @@ const article: Article = {
           },
           {
             id: "link-nc-2",
-            title: "Should I Text My Ex?",
-            href: "/relationship-advice/communication/should-i-text-my-ex",
-            description: "A thoughtful guide to deciding whether reaching out is the right choice.",
+            title: "Coping After a Breakup",
+            href: "/relationship-advice/breakups/how-to-get-over-a-breakup",
+            description: "Practical guidance for handling reminders and rebuilding your everyday routine.",
           },
           {
             id: "link-nc-3",

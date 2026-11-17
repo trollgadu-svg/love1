@@ -4,9 +4,6 @@ const pageUrl = "https://www.myloveverse.com/quotes";
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react"
-
-import Script from "next/script";
 
 const quoteCategories = [
   {
@@ -22,7 +19,7 @@ const quoteCategories = [
   },
 
   {
-    title: "Sad Quotes",
+    title: "Sad Love Quotes",
     description:
       "Heart-touching emotional quotes about heartbreak, pain and memories.",
     href: "/quotes/sad-love-quotes",
@@ -47,7 +44,7 @@ const quoteCategories = [
   },
 
   {
-    title: "Friendship Quotes",
+    title: "Friendship Love Quotes",
     description:
       "Beautiful friendship bonds, loyal memories and emotional connections.",
     href: "/quotes/friendship-love-quotes",
@@ -61,7 +58,7 @@ const quoteCategories = [
   },
 
   {
-    title: "Cute Quotes",
+    title: "Cute Love Quotes",
     description:
       "Adorable romantic lines, sweet relationship moments and lovable words.",
     href: "/quotes/cute-love-quotes",
@@ -98,7 +95,7 @@ const quoteCategories = [
   accent: "from-rose-500 to-pink-500",
 },
 {
-  title: "Good Morning Quotes",
+  title: "Good Morning Love Quotes",
   description:
     "Sweet romantic morning wishes and beautiful wake-up messages for your loved one.",
   href: "/quotes/good-morning-love-quotes",
@@ -110,7 +107,7 @@ const quoteCategories = [
   accent: "from-orange-400 to-pink-500",
 },
 {
-  title: "Long Distance Quotes",
+  title: "Long Distance Love Quotes",
   description:
     "Heartfelt long distance relationship quotes about missing someone and forever love.",
   href: "/quotes/long-distance-love-quotes",
@@ -240,6 +237,15 @@ const quoteCategories = [
   preview: "Distance means so little when someone means so much.",
   tag: "Missing You",
   accent: "from-violet-500 to-purple-600",
+},
+{
+  title: "Romantic Instagram Captions",
+  description: "Love captions for photos, couple posts and everyday moments worth sharing.",
+  href: "/quotes/instagram-captions",
+  image: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1400&auto=format&fit=crop",
+  preview: "You make ordinary moments feel like my favorite memories.",
+  tag: "Love Captions",
+  accent: "from-violet-400 to-purple-500",
 },
 ];
 
@@ -378,34 +384,6 @@ const itemListSchema = {
   })),
 };
 
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{
-    __html: JSON.stringify(itemListSchema),
-  }}
-/>
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What are the best romantic love quotes?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Romantic love quotes express deep feelings, affection and emotional connection between couples.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Where can I find proposal quotes?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "LoveVerse offers proposal quotes, engagement messages and romantic proposal sayings.",
-      },
-    },
-  ],
-};
   return (
       <>
 {/* JSON-LD SEO */}
@@ -446,6 +424,12 @@ const faqSchema = {
   type="application/ld+json"
   dangerouslySetInnerHTML={{
     __html: JSON.stringify(breadcrumbSchema),
+  }}
+/>
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(itemListSchema),
   }}
 />
 
@@ -800,12 +784,12 @@ lg:text-[82px] sm:text-[72px] lg:text-[82px] leading-[0.9] tracking-[-2px] font-
   </h2>
 
   <p className="text-lg leading-relaxed text-gray-700">
-    LoveVerse features one of the largest collections of
+    LoveVerse brings together collections of
     romantic quotes, proposal messages, anniversary wishes,
     relationship captions, soulmate sayings, emotional love
     messages and heartbreak quotes. Whether you are looking
     for Instagram captions, wedding wishes, romantic texts or
-    heartfelt relationship quotes, you'll find inspiration
+    heartfelt relationship quotes, you&apos;ll find inspiration
     for every emotion and every love story.
   </p>
 

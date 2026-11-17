@@ -881,7 +881,7 @@ export default function PersonalizedRomanticGiftsPage() {
               { title: 'Proposal Gifts', href: '/gifts/proposal-gifts', desc: 'Gifts for the most important question.' },
               { title: 'Gifts For Wife', href: '/gifts/gifts-for-wife', desc: 'Thoughtful presents for the woman you love.' },
               { title: 'Gifts For Husband', href: '/gifts/gifts-for-husband', desc: 'Meaningful gifts for the man who has everything.' },
-              { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples', desc: 'Memories that last a lifetime.' },
+              { title: 'Experience Gifts', href: '/gifts/experience-gifts', desc: 'Memories that last a lifetime.' },
             ].map((guide) => (
               <Link key={guide.title} href={guide.href} className="group rounded-2xl border border-[#111111]/5 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#C9A96E]/30 hover:shadow-sm">
                 <h3 className="text-base font-light text-[#111111]">{guide.title}</h3>

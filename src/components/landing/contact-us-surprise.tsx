@@ -546,7 +546,7 @@ export default function ContactSurprisePage() {
                   className="mt-10 flex flex-col sm:flex-row items-center lg:items-start gap-4"
                 >
                   <Link
-                    href="/contact"
+                    href="/contact?occasion=other&source=contact-us-surprise#surprise-enquiry"
                     className="group inline-flex h-[56px] sm:h-[64px] items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-rose-500 to-pink-500 px-10 text-base font-semibold text-white shadow-xl shadow-pink-500/20 transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-pink-500/30"
                   >
                     <span>Begin Your Story</span>
@@ -1338,7 +1338,7 @@ export default function ContactSurprisePage() {
                 className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
               >
                 <Link
-                  href="/contact"
+                  href="/contact?occasion=other&source=contact-us-surprise#surprise-enquiry"
                   className="group inline-flex h-[56px] sm:h-[64px] items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-rose-500 to-pink-500 px-10 text-base font-semibold text-white shadow-xl shadow-pink-500/20 transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-pink-500/30"
                 >
                   <Mail className="w-4 h-4 mr-2.5" />
@@ -1394,7 +1394,7 @@ export default function ContactSurprisePage() {
             <div>
               <h4 className="text-white font-bold text-sm uppercase tracking-[0.15em] mb-5">Quick Links</h4>
               <ul className="space-y-3">
-                <li><Link href="/contact" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Contact Us</Link></li>
+                <li><Link href="/contact?occasion=other&source=contact-us-surprise#surprise-enquiry" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Contact Us</Link></li>
                 <li><a href="https://www.instagram.com/myloveverseofficial/" target="_blank" rel="noreferrer" className="text-gray-500 text-sm hover:text-pink-400 transition-colors flex items-center gap-2"><FaInstagram className="w-3.5 h-3.5" /> Instagram</a></li>
                 <li><a href="mailto:loveverse.support@gmail.com" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Email Us</a></li>
               </ul>
@@ -1404,10 +1404,10 @@ export default function ContactSurprisePage() {
             <div>
               <h4 className="text-white font-bold text-sm uppercase tracking-[0.15em] mb-5">What We Create</h4>
               <ul className="space-y-3">
-                <li><Link href="/contact" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Proposal Pages</Link></li>
-                <li><Link href="/contact" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Anniversary Stories</Link></li>
-                <li><Link href="/contact" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Birthday Wishes</Link></li>
-                <li><Link href="/contact" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Secret Messages</Link></li>
+                <li><Link href="/proposal-surprise" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Proposal Pages</Link></li>
+                <li><Link href="/anniversary-surprise" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Anniversary Stories</Link></li>
+                <li><Link href="/birthday-surprise" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Birthday Wishes</Link></li>
+                <li><Link href="/create-surprise-page" className="text-gray-500 text-sm hover:text-pink-400 transition-colors">Secret Messages</Link></li>
               </ul>
             </div>
 
@@ -1445,7 +1445,7 @@ export default function ContactSurprisePage() {
             className="fixed bottom-0 left-0 right-0 z-50 p-4 bg-gradient-to-t from-[#0a0a1a] via-[#0a0a1a]/95 to-transparent lg:hidden"
           >
             <Link
-              href="/contact"
+              href="/contact?occasion=other&source=contact-us-surprise#surprise-enquiry"
               className="flex items-center justify-center gap-3 w-full h-[56px] rounded-full bg-gradient-to-r from-pink-500 via-rose-500 to-pink-500 text-white font-bold text-sm shadow-xl shadow-pink-500/20"
             >
               <Pen className="w-4 h-4" />

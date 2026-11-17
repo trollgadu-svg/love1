@@ -1,3 +1,4 @@
+import SurpriseLeadCTA from "@/components/surprise/SurpriseLeadCTA";
 import type { Metadata } from "next";
 import { proposalCategories } from "@/data/proposalCategories";
 import ProposalCategoryTemplate from "@/components/proposal/ProposalCategoryTemplate";
@@ -45,5 +46,5 @@ export const metadata: Metadata = {
 };
 
 export default function SurpriseProposalsPage() {
-  return <ProposalCategoryTemplate category={category} />;
+  return <><ProposalCategoryTemplate category={category} /><SurpriseLeadCTA proposal /></>;
 }

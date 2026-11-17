@@ -26,7 +26,7 @@ const article: Article = {
   category: category("maintenance"),
   author: getAuthor("elena-rodriguez"),
   publishedAt: "2026-05-01",
-  updatedAt: "2026-07-03",
+  updatedAt: "2026-11-17",
   readingTime: 0,
   featuredImage:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1782841110/resized_pexels-sahinsezerdincer-5751708_xv0hlk.webp",
@@ -87,6 +87,12 @@ const article: Article = {
       "A strong relationship is not one without problems — it is one where both partners handle problems well together.",
     ],
     sections: [
+      {
+        id: "keep-love-strong-this-week",
+        title: "How to keep love strong in a relationship this week",
+        content: "Choose one habit that fits your lives rather than trying to do everything at once. Ask what would make the coming week easier, agree on a responsibility each person can own, and set aside time you both want to spend together. Revisit the plan afterward: did it feel supportive and was the effort shared? A routine can be small, flexible, and affordable. The aim is a pattern you both value, not a schedule one person has to enforce.",
+        relatedLinks: [{ id: "maintenance-weekly-check-in", title: "Try a short relationship check-in", href: "/relationship-advice/communication/relationship-communication-tips#weekly-check-in" }],
+      },
       // ===== EXISTING SECTIONS (PRESERVED AND EXPANDED) =====
       {
         id: "the-maintenance-myth",

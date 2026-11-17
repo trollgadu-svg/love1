@@ -117,33 +117,28 @@ const features = [
   },
   {
     icon: Zap,
-    title: "Instant Delivery",
-    description:
-      "Your surprise is ready the moment you finish. No waiting, no delays — just love, delivered instantly.",
+    title: "Planned Delivery",
+    description: "Include your deadline and time zone, and confirm the delivery date before ordering.",
   },
   {
     icon: Server,
-    title: "Fast Hosting",
-    description:
-      "Lightning-fast global hosting ensures your surprise loads instantly, anywhere in the world.",
+    title: "Mobile Delivery",
+    description: "Test the finished link on the recipient's device and connection before the reveal.",
   },
   {
     icon: Cloud,
-    title: "Cloud Backup",
-    description:
-      "Your photos and messages are safely backed up in the cloud. Your memories are protected forever.",
+    title: "Keep Your Originals",
+    description: "Keep a copy of your original photos and messages. Confirm storage and backup options with the team.",
   },
   {
     icon: Shield,
-    title: "Secure & Private",
-    description:
-      "Bank-grade encryption keeps your personal moments safe and completely private.",
+    title: "Access Settings",
+    description: "A shareable link can be forwarded. Ask which password or access options are included in your package.",
   },
   {
     icon: InfinityIcon,
-    title: "Lifetime Access",
-    description:
-      "Your surprise stays live forever. They can revisit the magic any time they need a reminder of your love.",
+    title: "Hosting Duration",
+    description: "Confirm how long your page will stay live, any renewal terms and how to request removal.",
   },
 ];
 

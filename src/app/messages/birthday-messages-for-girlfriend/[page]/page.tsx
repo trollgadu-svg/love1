@@ -6,10 +6,10 @@ import { MessageCollectionPage } from "@/components/messages/MessageCollectionPa
 import { birthday_messages_for_girlfriend } from "../birthday-messages-for-girlfriendMessages";
 const PAGE_SIZE = 50;
 const pageTitles: Record<number, string> = {
-  "1": "Happy Birthday Message to My Girlfriend | Romantic Birthday Wishes | LoveVerse",
+  "1": "Birthday Messages for Girlfriend: Romantic Wishes | LoveVerse",
 };
 const pageDescriptions: Record<number, string> = {
-  "1": "Find the best happy birthday message to my girlfriend, romantic birthday wishes, sweet birthday text ideas, and heartfelt birthday messages for her special day.",
+  "1": "Find 149 birthday messages for your girlfriend, from sweet texts to romantic wishes, plus ideas for making your note feel like yours.",
 };
 export async function generateStaticParams() {
   const totalPages = Math.ceil(birthday_messages_for_girlfriend.length / PAGE_SIZE);
@@ -60,6 +60,8 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
   const totalPages = Math.ceil(birthday_messages_for_girlfriend.length / PAGE_SIZE);
   if (messages.length === 0) notFound();
   const seoSections = [{"heading":"Romantic Birthday Messages for Your Girlfriend","text":"Make your girlfriend's birthday magical with romantic messages that celebrate her and your love. These texts show her how deeply you care."},{"heading":"Sweet Birthday Wishes for Her","text":"Send sweet birthday wishes that make your girlfriend feel adored and cherished. Each message is designed to bring a smile to her face."},{"heading":"Girlfriend Birthday Texts from the Heart","text":"Express your love on her special day with heartfelt birthday texts. These messages combine celebration with genuine emotion."},{"heading":"Why Birthday Messages Strengthen Your Bond","text":"Thoughtful birthday messages show your girlfriend she is valued and loved. They create beautiful memories and deepen your emotional connection."},{"heading":"LoveVerse Birthday Girlfriend Collection Guide","text":"Our girlfriend birthday collection features messages for every relationship stage. Find the perfect words to celebrate her special day."}];
+  const introHeading = "Choose a Birthday Message That Feels Personal";
+  const introText = ["Pick the format first: a short birthday text for the morning, a longer note for a card, or a message you can read aloud. Choose a wish that sounds like your relationship, whether it is playful, romantic, or quietly thankful.","Add one memory from the past year and one thing you genuinely admire about her. If you are posting publicly, check that she enjoys public attention; a private message may mean more. Edit any borrowed wording until it sounds like something you would say."];
   const faqItems = [{"question":"What do I write in a birthday message for my girlfriend?","answer":"Express your love, compliment her, wish her happiness, and let her know how special she is to you."},{"question":"How do I make my girlfriend feel special on her birthday?","answer":"Combine a heartfelt message with thoughtful gestures. Make the entire day about celebrating her."},{"question":"What are romantic birthday texts for her?","answer":"Romantic birthday texts express love and admiration while celebrating her special day."},{"question":"Can birthday messages improve your relationship?","answer":"Absolutely. Thoughtful messages show you care and create cherished memories."},{"question":"What if I am not good with romantic words?","answer":"Keep it simple and sincere. Your genuine feelings are what matter most."},{"question":"Should I post a birthday tribute on social media?","answer":"If she appreciates public displays of affection, a sweet social media post can be wonderful."},{"question":"What are cute birthday texts for girlfriend?","answer":"Cute birthday texts are playful and sweet, mixing birthday wishes with affectionate words."},{"question":"How do I surprise my girlfriend on her birthday?","answer":"Combine a heartfelt message with a surprise party, gift, or romantic date."}];
   const internalLinks = [{"name":"Birthday Messages for Boyfriend","href":"/messages/birthday-messages-for-boyfriend"},{"name":"Birthday Messages for Wife","href":"/messages/birthday-messages-for-wife"},{"name":"Love Messages","href":"/messages/love-messages"},{"name":"Romantic Messages","href":"/messages/romantic-messages"},{"name":"Birthday Quotes","href":"/quotes/anniversary-quotes"},{"name":"Paragraphs for Girlfriend","href":"/messages/paragraphs-for-girlfriend"}];
   const peopleAlsoSearch = [{"name":"Birthday Messages for Boyfriend","href":"/messages/birthday-messages-for-boyfriend"},{"name":"Birthday Messages for Wife","href":"/messages/birthday-messages-for-wife"},{"name":"Love Messages","href":"/messages/love-messages"},{"name":"Birthday Quotes","href":"/quotes/anniversary-quotes"},{"name":"Romantic Messages","href":"/messages/romantic-messages"},{"name":"Gifts for Girlfriend","href":"/gifts/gifts-for-girlfriend"},{"name":"Date Ideas","href":"/date-ideas"},{"name":"Romantic Texts","href":"/messages/romantic-messages"}];
@@ -96,7 +98,7 @@ export default async function MessagesCategoryPage({ params }: { params: Promise
           aeoContent={aeoContent}
           geoEntities={geoEntities}
           keywordCluster={keywordCluster}
-          categoryName="Birthday Girlfriend"
+          categoryName="Birthday Girlfriend" introHeading={introHeading} introText={introText}
         />
       </div>
     </>

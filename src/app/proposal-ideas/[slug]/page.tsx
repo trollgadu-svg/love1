@@ -1,3 +1,4 @@
+import SurpriseLeadCTA from "@/components/surprise/SurpriseLeadCTA";
 import { notFound } from "next/navigation";
 import { proposalIdeas } from "@/data/proposalIdeas";
 import type { ProposalIdea } from "@/data/proposalIdeas";
@@ -38,10 +39,11 @@ function isPaginationPage(slug: string): boolean {
 }
 
 function getProposalDate(proposal: ProposalIdea): { published: string; modified: string } | null {
-  if ((proposal as any).datePublished || (proposal as any).dateModified) {
+  const datedProposal = proposal as ProposalIdea & { datePublished?: string; dateModified?: string };
+  if (datedProposal.datePublished || datedProposal.dateModified) {
     return {
-      published: (proposal as any).datePublished ?? "2026-01-15",
-      modified: (proposal as any).dateModified ?? "2026-07-11",
+      published: datedProposal.datePublished ?? "2026-01-15",
+      modified: datedProposal.dateModified ?? "2026-07-11",
     };
   }
   return null;
@@ -50,6 +52,21 @@ function getProposalDate(proposal: ProposalIdea): { published: string; modified:
 // ── Build-time constants ──────────────────────────────────────────
 const BUILD_DATE = "July 17, 2026";
 const SITE_URL = "https://www.myloveverse.com";
+
+// Search Console shows these two guides for specific US planning queries.
+// Keep other proposal pages' existing copy and ranking signals intact.
+const focusedProposalCopy: Record<string, { heading: string; title: string; description: string }> = {
+  "luxury-hotel-room-proposal": {
+    heading: "Hotel Room Proposal Ideas",
+    title: "Hotel Room Proposal Ideas and Setup Guide | LoveVerse",
+    description: "Plan a private hotel room proposal with suite setup ideas, decoration tips, timing and a personal speech.",
+  },
+  "yacht-proposal": {
+    heading: "Yacht Proposal Ideas",
+    title: "Yacht Proposal Ideas and Planning Guide | LoveVerse",
+    description: "Explore yacht proposal ideas for a private moment on the water, with setup tips, timing, budget guidance and speech ideas.",
+  },
+};
 
 const PAGINATION_TITLES: Record<number, string> = {
   2: "Romantic Proposal Ideas – Page 2 | LoveVerse",
@@ -289,8 +306,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const url = `${SITE_URL}/proposal-ideas/${proposal.slug}`;
   // Improved CTR title format
-  const seoTitle = `${proposal.title} Proposal Ideas (2026): Planning Guide, Budget & Tips | LoveVerse`;
-  const seoDescription = `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`;
+  const seoTitle = focusedProposalCopy[slug]?.title ?? `${proposal.title} Proposal Ideas (2026): Planning Guide, Budget & Tips | LoveVerse`;
+  const seoDescription = focusedProposalCopy[slug]?.description ?? `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`;
   const proposalDate = getProposalDate(proposal);
   const ogImageUrl = absoluteUrl(proposal.image);
 
@@ -390,8 +407,8 @@ export default async function ProposalDetailPage({ params }: Props) {
   // ── Schema.org Markup (combined into single @graph) ────────────
   const articleSchema: Record<string, unknown> = {
     "@type": "Article",
-    headline: `${proposal.title} Proposal Ideas (2026): Planning Guide, Budget & Tips`,
-    description: `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`,
+    headline: focusedProposalCopy[slug]?.heading ?? `${proposal.title} Proposal Ideas (2026): Planning Guide, Budget & Tips`,
+    description: focusedProposalCopy[slug]?.description ?? `${proposal.description} Discover planning tips, proposal speeches, budgets, timelines, photography ideas and luxury upgrades for an unforgettable engagement moment.`,
     image: absoluteUrl(proposal.image),
     author: {
       "@type": "Person",
@@ -406,11 +423,8 @@ export default async function ProposalDetailPage({ params }: Props) {
       logo: `${SITE_URL}/logo.png`,
     },
     mainEntityOfPage: canonicalUrl,
+    ...(proposalDate && { datePublished: proposalDate.published, dateModified: proposalDate.modified }),
   };
-  if (proposalDate) {
-    (articleSchema as any).datePublished = proposalDate.published;
-    (articleSchema as any).dateModified = proposalDate.modified;
-  }
 
   const breadcrumbSchema = {
     "@type": "BreadcrumbList",
@@ -508,7 +522,7 @@ export default async function ProposalDetailPage({ params }: Props) {
     : null;
 
   // Build the @graph array
-  const graphItems: any[] = [
+  const graphItems: Record<string, unknown>[] = [
     articleSchema,
     breadcrumbSchema,
     itemListSchema,
@@ -653,16 +667,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             <div className="text-center px-6 sm:px-8 max-w-[800px]">
               {/* Authority badge above H1 */}
               <div className="mb-3 flex flex-wrap items-center justify-center gap-3 text-[11px] text-white/60">
-                <span className="inline-flex items-center gap-1">
-                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
-                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
-                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
-                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
-                  <Star size={12} className="text-yellow-400 fill-yellow-400" aria-hidden="true" />
-                  <span className="ml-1">Trusted by couples</span>
-                </span>
-                <span className="text-white/30" aria-hidden="true">|</span>
-                <span>200+ Proposal Ideas</span>
+                <span>{proposalIdeas.length} Proposal Guides</span>
                 <span className="text-white/30" aria-hidden="true">|</span>
                 <span>Updated 2026</span>
               </div>
@@ -671,7 +676,7 @@ export default async function ProposalDetailPage({ params }: Props) {
                 LoveVerse Editorial Premium
               </div>
               <h1 id="hero-heading" className="font-['Playfair_Display'] mt-5 text-[30px] sm:text-[42px] lg:text-[52px] font-bold leading-[1.05] tracking-[-0.02em] text-white">
-                {proposal.title} Proposal Ideas
+                {focusedProposalCopy[slug]?.heading ?? `${proposal.title} Proposal Ideas`}
               </h1>
               <p className="font-['Poppins'] mt-3 max-w-[600px] mx-auto text-[14px] leading-[1.7] text-white/50">
                 {proposal.content}
@@ -1336,9 +1341,9 @@ export default async function ProposalDetailPage({ params }: Props) {
                 </div>
                 <div className="rounded-xl border border-[#171717]/10 p-6">
                   <Star size={24} className="text-[#B76E79]" aria-hidden="true" />
-                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">200+ Curated Ideas</h3>
+                  <h3 className="font-['Playfair_Display'] mt-4 text-[18px] font-bold text-[#171717]">Proposal Guides</h3>
                   <p className="mt-2 text-[13px] leading-[1.7] text-[#4a4a4a]">
-                    Our library of 200+ proposal ideas spans every style, budget and destination, each vetted for quality and romantic impact.
+                    Browse proposal guides across different styles, budgets and settings. Check the details that fit your partner and your plans.
                   </p>
                 </div>
                 <div className="rounded-xl border border-[#171717]/10 p-6">
@@ -1592,6 +1597,7 @@ export default async function ProposalDetailPage({ params }: Props) {
         </div>
 
         {/* ===== LUXURY CTA (FOOTER) ===== */}
+        {["airport-surprise-proposal", "cafe-surprise-proposal", "surprise-ring-box-proposal"].includes(proposal.slug) && <SurpriseLeadCTA proposal />}
         <section className="mt-32 relative overflow-hidden bg-[#171717] -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8" aria-labelledby="footer-cta-heading">
           <div className="absolute inset-0 bg-gradient-to-br from-[#B76E79]/10 via-transparent to-[#5D2333]/20" />
           <div className="absolute top-[-200px] right-[-200px] w-[500px] h-[500px] rounded-full bg-[#B76E79]/5 blur-[120px]" />
@@ -1606,7 +1612,7 @@ export default async function ProposalDetailPage({ params }: Props) {
               <span className="block italic text-[#B76E79]">Your Perfect Proposal?</span>
             </h2>
             <p className="font-['Poppins'] mt-6 text-[16px] leading-[1.8] text-white/50 max-w-[520px] mx-auto">
-              Explore 200+ luxury proposal experiences, curated for modern couples who believe in extraordinary love stories.
+              Explore proposal guides for different styles and budgets, then make the plan your own.
             </p>
             <div className="mt-12 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
               <Link

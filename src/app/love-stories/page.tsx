@@ -3,7 +3,6 @@ import Link from "next/link";
 import type { LoveStory, FAQItem } from "@/types/loveStories";
 
 import { realLoveStories } from "./data/realLoveStories"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import { heartbreakStories } from "./data/heartbreakStories";
 import { emotionalStories } from "./data/emotionalStories";
 import { romanticLoveStories } from "./data/romanticLoveStories";
@@ -30,7 +29,6 @@ import InternalLinksHub from "@/components/editorial/InternalLinksHub";
 import {
   getFeaturedStory,
   getEditorsPicks,
-  getPopularStories,
   buildCanonicalUrl,
 } from "@/lib/story-utils";
 
@@ -38,12 +36,11 @@ import {
 /*  TYPED METADATA                                                     */
 /* ------------------------------------------------------------------ */
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
-  title: optimizedTitle || "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+  title: "Love Stories | Romantic, Emotional & College Stories | LoveVerse",
   description:
-    "Discover 50+ emotional love stories that will touch your heart. Read heartbreaking real love stories, sad love stories, touching romantic stories and deep soulmate connections. Experience love, loss, and healing through authentic narratives.",
+    "Browse LoveVerse's original romantic, emotional, college, soulmate and heartbreak stories. Find a story by theme, read a complete narrative, or share your own experience.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
   publisher: "LoveVerse",
@@ -100,7 +97,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://www.myloveverse.com/love-stories",
+        url: "https://www.myloveverse.com/og/love-stories.jpg",
         width: 1200,
         height: 630,
         alt: "LoveVerse Love Stories Collection - Real Romantic Journeys",
@@ -109,7 +106,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+    title: "Love Stories | Romantic, Emotional & College Stories | LoveVerse",
     description:
       "Discover emotional and romantic stories from around the world on LoveVerse.",
     images: ["/og/loveverse-og.jpg"],
@@ -140,8 +137,8 @@ const editorsPicks: LoveStory[] = getEditorsPicks(
   soulmateStories
 );
 
-// Popular stories: top 4 by view count
-const popularStories: LoveStory[] = getPopularStories(allStories, 4);
+// Feature stories marked by the editorial data; no live view-count claim.
+const popularStories: LoveStory[] = allStories.filter((story) => story.featured).slice(0, 3);
 
 /* ------------------------------------------------------------------ */
 /*  FAQ DATA                                                           */
@@ -154,24 +151,24 @@ const faqItems: FAQItem[] = [
       "LoveVerse features eight categories of love stories: Real Love Stories, Romantic Love Stories, Emotional Love Stories, Soulmate Stories, Proposal Stories, College Love Stories, Long Distance Love Stories, and Heartbreak Stories. Each category offers unique perspectives on love, relationships, and human connection.",
   },
   {
-    question: "Are the love stories on LoveVerse real?",
+    question: "Are LoveVerse stories reader submissions?",
     answer:
-      "Yes. Every story published on LoveVerse is a genuine submission from a real person. Our editorial team reviews each story for authenticity and emotional truth. We do not publish AI-generated content or fabricated narratives.",
+      "The stories in this collection are original LoveVerse narratives inspired by relationship experiences. Characters or events may be adapted for storytelling, as each story's editorial note explains. Readers can also send an inquiry about sharing their own experience.",
   },
   {
     question: "Can I submit my own love story to LoveVerse?",
     answer:
-      "Absolutely! We welcome love story submissions from readers around the world. You can share your story through our Share Your Story page. Our editorial team will review your submission and work with you to publish it if it meets our guidelines.",
+      "Yes. Read the story submission guidelines, then start with a short inquiry through the contact page. Review the privacy and permission guidance before sending personal details. An inquiry does not guarantee publication.",
   },
   {
     question: "How are stories selected for Editor's Picks?",
     answer:
-      "Editor's Picks are selected based on a combination of factors including emotional impact, narrative quality, reader engagement, and editorial review. We aim to highlight stories that represent the best of what LoveVerse offers — authentic, moving, and universally relatable love narratives.",
+      "Editor's Picks highlight selected romantic and soulmate stories from this collection. Browse the categories to find a different theme.",
   },
   {
     question: "How often are new stories added?",
     answer:
-      "We add new stories regularly as submissions are reviewed and approved by our editorial team. The Most Read This Month section is updated dynamically based on reader engagement, ensuring you always have access to fresh, popular content.",
+      "New stories appear when they are ready for publication. The featured stories on this page are editorial selections; they are not a live popularity chart.",
   },
 ];
 
@@ -185,7 +182,7 @@ const jsonLd = {
     "@type": "CollectionPage",
     name: "Love Stories Collection",
     description:
-      "Collection of real love stories, romantic stories, soulmate journeys and emotional memories from around the world.",
+      "Original romantic, emotional, soulmate, college and heartbreak stories from LoveVerse.",
     url: buildCanonicalUrl("/love-stories"),
     isPartOf: {
       "@type": "WebSite",
@@ -231,8 +228,8 @@ const jsonLd = {
   itemList: {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Popular Love Stories",
-    description: "Most read love stories this month on LoveVerse",
+    name: "Featured Love Stories",
+    description: "Editorial selections from the LoveVerse stories collection",
     url: buildCanonicalUrl("/love-stories"),
     numberOfItems: popularStories.length,
     itemListElement: popularStories.map((story, index) => ({
@@ -343,10 +340,10 @@ export default function LoveStoriesPage() {
         {/* 7. LOVEVERSE COLLECTIONS - Editorial list layout */}
         <LoveVerseCollections />
 
-        {/* 8. POPULAR STORIES - 4 most read this month */}
+        {/* 8. FEATURED STORIES */}
         <MinimalRelatedArticles
           articles={popularStories}
-          title="Most Read This Month"
+          title="Featured Stories"
         />
 
         {/* 9. TRUST SIGNALS - Editorial Process, Fact Checking, Why Trust */}
@@ -374,6 +371,27 @@ export default function LoveStoriesPage() {
           <div className="flex justify-center mt-6">
             <Link href="/love-stories/submit" className="inline-flex items-center gap-2 px-6 py-3 bg-[#1A1A2E] text-white rounded-xl text-sm hover:bg-[#2A2A4E] transition-all">Share Your Love Story</Link>
           </div>
+        </section>
+
+        <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8" aria-labelledby="all-stories-title">
+          <h2 id="all-stories-title" className="font-playfair mb-3 text-2xl text-[#1A1A2E] sm:text-3xl">
+            Browse Every Love Story
+          </h2>
+          <p className="mb-6 text-sm leading-6 text-[#5A5552]">
+            Find a story by title, or use the categories above to browse by theme.
+          </p>
+          <ul className="grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+            {allStories.map((story) => (
+              <li key={story.slug}>
+                <Link
+                  href={`/love-stories/${story.slug}`}
+                  className="block rounded-lg px-3 py-2 text-sm leading-6 text-[#1A1A2E] hover:bg-[#FAFAF8] hover:text-[#B76E79]"
+                >
+                  {story.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
 
         {/* 12. LOVEVERSE PHILOSOPHY - Manifesto section */}

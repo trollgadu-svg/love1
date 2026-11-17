@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, MessageCircle } from "lucide-react";
 import { INSTAGRAM_URL } from "../data/config";
@@ -76,11 +77,11 @@ export default function FinalCTA() {
             className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap"
           >
             <a
-              href="#lab"
+              href={surpriseEnquiryHref("other", "", "create-surprise-page")}
               onClick={() => track({ name: "create_surprise_cta_clicked", category: "conversion", label: "start_creating_final" })}
               className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#C9A84C] to-[#A5792F] px-9 py-4 text-base font-semibold text-[#17120A] shadow-[0_12px_40px_rgba(201,168,76,0.25)] transition-all hover:-translate-y-0.5 sm:w-auto"
             >
-              Start Creating
+              Request My Surprise
               <ArrowRight className="h-5 w-5" />
             </a>
             <div className="flex flex-wrap items-center justify-center gap-3">

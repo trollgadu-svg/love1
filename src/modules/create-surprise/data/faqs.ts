@@ -1,6 +1,11 @@
+import { surprisePrices } from "@/lib/surprise-enquiry";
 import type { FAQItem } from "../types";
 
 export const faqItems: FAQItem[] = [
+  {
+    question: "How much does a personalized surprise website cost?",
+    answer: `Essential is INR ${surprisePrices.Essential}, Premium is INR ${surprisePrices.Premium}, and Signature is INR ${surprisePrices.Signature}. Custom work is quoted separately. US dollar figures beside the packages are approximate. Request an enquiry and confirm scope, delivery, hosting, revisions and payment details before ordering.`,
+  },
   {
     question: "What is LoveVerse?",
     answer:
@@ -14,7 +19,7 @@ export const faqItems: FAQItem[] = [
   {
     question: "How does a LoveVerse surprise work?",
     answer:
-      "You choose a surprise experience, add your photos and write your message, personalize the design, and preview it exactly as they'll see it. We deliver a private link that you share at the moment you choose. When they open it, the surprise plays through a cinematic sequence on any phone, tablet, or computer.",
+      "Explore the sample experiences, then choose a package and prepare an enquiry with your occasion, requested date and time zone. Email the brief to LoveVerse and confirm the scope, quote, delivery and preview process before ordering. The interactive demos let you try ideas; they do not save or publish a finished website.",
   },
   {
     question: "Can I create a birthday surprise?",
@@ -64,7 +69,7 @@ export const faqItems: FAQItem[] = [
   {
     question: "How is the surprise shared?",
     answer:
-      "Every surprise has a private link known only to you. You decide the exact moment it's sent — a birthday morning, an anniversary evening, a quiet night — and nothing about it is listed publicly.",
+      "After reviewing and approving your page with the team, share the link through a message or email. Test it on the recipient's likely device and confirm the reveal time zone. Ask about access controls and hosting duration before sharing.",
   },
   {
     question: "Does it work on mobile?",
@@ -74,7 +79,7 @@ export const faqItems: FAQItem[] = [
   {
     question: "Can I create a private surprise?",
     answer:
-      "Yes. Every surprise is private by default — a personal link only you share, with optional passcode protection on higher plans. Your photos, letters, and memories are never listed or indexed publicly.",
+      "A personal shareable link is not a password: anyone receiving or forwarding it may be able to open the page. Ask about the access settings available for your package, the hosting period and removal process before sharing sensitive media.",
   },
   {
     question: "Can I request a custom experience?",

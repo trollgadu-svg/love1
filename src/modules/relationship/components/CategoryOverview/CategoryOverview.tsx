@@ -1,4 +1,5 @@
 interface CategoryOverviewProps {
+  categorySlug?: string;
   title: string;
   description: string;
   topics?: string[];
@@ -112,11 +113,15 @@ const CATEGORY_OVERVIEWS: Record<string, { definition: string; whyMatters: strin
   },
 };
 
-export function CategoryOverview({ title, description, topics }: CategoryOverviewProps) {
-  const slug = title.toLowerCase().replace(/\s+/g, "-").replace(/&/g, "and");
+export function CategoryOverview({ categorySlug, title, description, topics }: CategoryOverviewProps) {
+  const slug = categorySlug ?? title.toLowerCase().replace(/\s+/g, "-").replace(/&/g, "and");
   const data = CATEGORY_OVERVIEWS[slug];
 
-  if (!data) return null;
+  if (!data) return <section className="mb-12 rounded-xl border border-white/10 p-6">
+    <h2 className="mb-3 text-2xl font-bold text-white">About {title}</h2>
+    <p className="leading-7 text-slate-300">{description}</p>
+    <p className="mt-3 leading-7 text-slate-300">Choose a guide below that matches your situation. Start with one practical step, then revisit what worked for both of you.</p>
+  </section>;
 
   const displayTopics = topics || data.topics;
 
@@ -148,7 +153,7 @@ export function CategoryOverview({ title, description, topics }: CategoryOvervie
 
         {/* What You'll Learn */}
         <div className="rounded-xl border border-white/5 bg-white/[0.02] p-6">
-          <h3 className="text-lg font-semibold text-white mb-2">What You'll Learn</h3>
+          <h3 className="text-lg font-semibold text-white mb-2">What You Will Learn</h3>
           <p className="text-white/50 leading-relaxed">{data.whatLearn}</p>
         </div>
       </div>

@@ -12,7 +12,7 @@ export default function RelationshipAdviceNotFound() {
         </div>
         <h1 className="text-3xl sm:text-4xl font-bold text-white mb-3">Category Not Found</h1>
         <p className="text-slate-400 mb-8 max-w-md">
-          The relationship advice category you're looking for doesn't exist or has been moved.
+          The relationship advice category you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
           <Link

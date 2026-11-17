@@ -7,26 +7,21 @@ import {
   ArrowRight,
   BookOpen,
   Cake,
-  CheckCircle,
   ChevronLeft,
   ChevronRight,
   ClipboardList,
-  Clock,
   Crown,
   DollarSign,
   Flower2,
   Gem,
-  Gift,
   Heart,
   HeartHandshake,
   Home,
   MapPin,
-  Menu,
   MessageCircle,
   Mountain,
   PartyPopper,
   Plane,
-  Quote,
   Search,
   Shield,
   Sparkles,
@@ -56,63 +51,54 @@ const CATEGORY_CARDS = [
     title: "Birthday Proposal Ideas",
     description: "Surprise them on their special day with a memorable birthday proposal.",
     icon: Cake,
-    guideCount: "12 guides",
   },
   {
     slug: "low-budget-proposal-ideas",
     title: "Low Budget Proposal Ideas",
     description: "Romantic and thoughtful proposals on any budget.",
     icon: Wallet,
-    guideCount: "15 guides",
   },
   {
     slug: "marriage-proposal-ideas-at-home",
     title: "Marriage Proposal Ideas",
     description: "Classic and creative ways to ask the big question.",
     icon: Gem,
-    guideCount: "18 guides",
   },
   {
     slug: "proposal-ideas-for-girlfriend",
     title: "Proposal Ideas for Girlfriend",
     description: "Sweep her off her feet with these romantic proposals.",
     icon: Flower2,
-    guideCount: "20 guides",
   },
   {
     slug: "simple-proposal-ideas",
     title: "Simple Proposal Ideas",
     description: "Sometimes the most meaningful proposals are the simplest.",
     icon: Sparkles,
-    guideCount: "10 guides",
   },
   {
     slug: "beach-proposals",
     title: "Beach Proposals",
     description: "Sun, sand and a lifetime of love — perfect beachside moments.",
     icon: Umbrella,
-    guideCount: "14 guides",
   },
   {
     slug: "destination-proposals",
     title: "Destination Proposals",
     description: "Propose in paradise with breathtaking travel backdrops.",
     icon: Plane,
-    guideCount: "16 guides",
   },
   {
     slug: "romantic-proposals",
-    title: "Luxury Proposals",
-    description: "Ultra-premium experiences for an unforgettable engagement.",
+    title: "Romantic Proposals",
+    description: "Thoughtful, heartfelt ways to make the moment your own.",
     icon: Crown,
-    guideCount: "11 guides",
   },
   {
     slug: "surprise-proposals",
     title: "Surprise Proposals",
     description: "Unexpected, creative and heart-stopping proposal moments.",
     icon: PartyPopper,
-    guideCount: "13 guides",
   },
 ];
 
@@ -536,7 +522,6 @@ export default function ProposalIdeasPage({
   const paginatedIdeas = proposalIdeas.slice(startIndex, startIndex + ITEMS_PER_PAGE);
   const featuredProposal = proposalIdeas[0];
   const trendingIdeas = proposalIdeas.slice(1, 4);
-  const featuredIdeas = proposalIdeas.slice(0, 6);
 
   const filteredIdeas = useMemo(() => {
     if (!searchQuery.trim()) return paginatedIdeas;
@@ -599,7 +584,7 @@ export default function ProposalIdeasPage({
 
           {/* Description */}
           <p className="mt-6 text-[16px] sm:text-[18px] leading-[1.8] text-[#4a4a4a] max-w-[1100px] mx-auto text-center">
-            Discover 200+ handpicked romantic proposal ideas — from luxury beach engagements
+            Discover {proposalIdeas.length} romantic proposal ideas — from beach engagements
             and rooftop surprises to intimate at-home moments and destination adventures. Every
             love story deserves an unforgettable beginning.
           </p>
@@ -620,26 +605,31 @@ export default function ProposalIdeasPage({
 
           {/* Featured Categories Chips */}
           <div className="mt-8 flex flex-wrap justify-center gap-2">
-            {["Beach", "Rooftop", "Romantic", "Destination", "Surprise", "Home", "Adventure", "Budget-Friendly"].map(
-              (cat) => (
+            {[
+              { label: "Beach", href: "/proposal-ideas/beach-proposals" },
+              { label: "Rooftop", href: "/proposal-ideas/rooftop-candlelight-proposal" },
+              { label: "Romantic", href: "/proposal-ideas/romantic-proposals" },
+              { label: "Destination", href: "/proposal-ideas/destination-proposals" },
+              { label: "Surprise", href: "/proposal-ideas/surprise-proposals" },
+              { label: "Home", href: "/proposal-ideas/marriage-proposal-ideas-at-home" },
+              { label: "Adventure", href: "/proposal-ideas/adventure-proposals" },
+              { label: "Budget-Friendly", href: "/proposal-ideas/low-budget-proposal-ideas" },
+            ].map((cat) => (
                 <Link
-                  key={cat}
-                  href={`/proposal-ideas/${cat.toLowerCase().replace(/\s+/g, "-")}-proposals`}
+                  key={cat.href}
+                  href={cat.href}
                   className="px-4 py-2 bg-white/80 border border-gray-200 rounded-full text-[11px] font-semibold text-gray-600 hover:border-[#B76E79]/40 hover:text-[#B76E79] hover:bg-[#B76E79]/5 transition-all"
                 >
-                  {cat}
+                  {cat.label}
                 </Link>
-              )
-            )}
+            ))}
           </div>
 
           {/* Quick Stats */}
           <div className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-[700px] mx-auto">
             {[
-              { number: "200+", label: "Proposal Ideas" },
-              { number: "50+", label: "Planning Guides" },
-              { number: "25+", label: "Destinations" },
-              { number: "12K+", label: "Couples Inspired" },
+              { number: String(proposalIdeas.length), label: "Proposal Guides" },
+              { number: String(CATEGORY_CARDS.length), label: "Browse Categories" },
             ].map((stat) => (
               <div key={stat.label} className="text-center p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-gray-100">
                 <p className="font-['Playfair_Display'] text-[28px] font-bold text-[#B76E79]">{stat.number}</p>
@@ -656,7 +646,7 @@ export default function ProposalIdeasPage({
       <section className="mt-20 max-w-[1400px] mx-auto px-4 sm:px-6">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between mb-10">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">Editor's Pick</p>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">Editor&apos;s Pick</p>
             <h2 className="font-['Playfair_Display'] mt-3 text-[32px] sm:text-[42px] font-bold leading-[1.1] tracking-[-0.03em] text-[#171717]">
               Featured Proposal Ideas
             </h2>
@@ -751,7 +741,7 @@ export default function ProposalIdeasPage({
               </h3>
               <p className="mt-2 text-[12px] leading-[1.6] text-gray-500">{cat.description}</p>
               <div className="mt-4 flex items-center justify-between">
-                <span className="text-[11px] font-medium text-gray-400">{cat.guideCount}</span>
+                <span className="text-[11px] font-medium text-gray-400">View ideas</span>
                 <span className="text-[11px] font-semibold text-[#B76E79] group-hover:gap-2 inline-flex items-center gap-1 transition-all">
                   Explore <ArrowRight size={11} />
                 </span>
@@ -1090,7 +1080,7 @@ export default function ProposalIdeasPage({
             { label: "Couple Bucket List", href: "/love-tools/couple-bucket-list-generator" },
             { label: "Love Letters", href: "/love-letters" },
             { label: "Wedding Gifts", href: "/gifts/wedding-gifts" },
-            { label: "Experience Gifts", href: "/gifts/experience-gifts-for-couples" },
+            { label: "Experience Gifts", href: "/gifts/experience-gifts" },
           ].map((link) => (
             <Link
               key={link.href}
@@ -1254,7 +1244,7 @@ export default function ProposalIdeasPage({
             "@context": "https://schema.org",
             "@type": "CollectionPage",
             name: "Proposal Ideas | LoveVerse",
-            description: "Discover 200+ romantic proposal ideas for every couple.",
+            description: `Explore ${proposalIdeas.length} proposal guides, from beach and rooftop plans to at-home ideas.`,
             url: "https://www.myloveverse.com/proposal-ideas",
             isPartOf: {
               "@type": "WebSite",
@@ -1295,9 +1285,9 @@ export default function ProposalIdeasPage({
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Article",
-            headline: "150+ Romantic Proposal Ideas (2026) | LoveVerse",
+            headline: "Proposal Ideas for Every Style | LoveVerse",
             description:
-              "Discover 150+ romantic proposal ideas for every couple. Explore beach proposals, rooftop proposals, luxury engagement ideas, surprise proposals, and more.",
+              `Explore ${proposalIdeas.length} proposal guides, including beach, rooftop, destination, surprise and home ideas.`,
             author: {
               "@type": "Organization",
               name: "LoveVerse Editorial Team",

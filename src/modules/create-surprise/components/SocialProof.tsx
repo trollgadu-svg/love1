@@ -22,7 +22,7 @@ const POINTS = [
   },
   {
     icon: InfinityIcon,
-    title: "Lifetime access",
+    title: "Confirm your hosting period",
     text: "The link stays theirs to reopen — birthdays, anniversaries and quiet revisits.",
   },
   {

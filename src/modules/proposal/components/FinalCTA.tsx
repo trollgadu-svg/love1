@@ -1,5 +1,6 @@
 "use client";
 
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Play, Instagram } from "lucide-react";
 import { INSTAGRAM_URL } from "../constants";
@@ -45,10 +46,10 @@ export default function FinalCTA() {
 
         <div className="mt-10 flex flex-col items-center gap-3 sm:flex-row">
           <a
-            href="#pricing"
+            href={surpriseEnquiryHref("proposal", "", "proposal-surprise")}
             className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#c9a84c] to-[#a5792f] px-8 py-4 text-base font-semibold text-[#17120a]"
           >
-            Create My Proposal
+            Request My Proposal Website
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
           </a>
           <a

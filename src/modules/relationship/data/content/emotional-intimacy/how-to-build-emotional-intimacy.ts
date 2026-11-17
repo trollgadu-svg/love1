@@ -29,7 +29,7 @@ const article: Article = {
   category: category("emotional-intimacy"),
   author: getAuthor("dr-elena-rivera"),
   publishedAt: "2026-06-28",
-  updatedAt: "2026-07-03",
+  updatedAt: "2026-11-17",
   readingTime: 28,
   featuredImage:
     "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781809767/resized_kalegin-0ERqZwmR68k-unsplash_d5gdzy.webp",
@@ -111,6 +111,13 @@ const article: Article = {
       "It's never too late to start building deeper intimacy, regardless of relationship history",
     ],
     sections: [
+      {
+        id: "a-small-intimacy-exercise",
+        title: "Start here: one emotional intimacy exercise to try together",
+        content: "Choose a quiet moment and ask, 'What has been taking up space in your mind today?' Let one person answer without interruption, then reflect back what you heard before taking your turn. Ask whether they want comfort, ideas, or simply company. Either person can pass on a question or stop the exercise. You do not need to disclose your deepest experience to make a conversation meaningful.",
+        example: "I have been worried about tomorrow's meeting. I do not need a solution tonight; could you listen while I explain what feels difficult?",
+        relatedLinks: [{ id: "intimacy-communication-example", title: "Communication tips with conversation examples", href: "/relationship-advice/communication/relationship-communication-tips" }],
+      },
       {
         id: "who-this-guide-is-for",
         title: "Who This Guide Is For",

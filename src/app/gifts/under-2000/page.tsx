@@ -203,7 +203,7 @@ export default function Under2000Page() {
             <div className="flex flex-wrap gap-3 mb-8">
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90"><Sparkles className="h-4 w-4 text-purple-300" /> 35 Gift Ideas</span>
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90"><Gift className="h-4 w-4 text-purple-300" /> ₹500–₹2,000</span>
-              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90"><Heart className="h-4 w-4 text-purple-300" /> India & USA</span>
+              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm px-5 py-2.5 text-sm text-white/90"><Heart className="h-4 w-4 text-purple-300" /> India budget guide</span>
             </div>
             <div className="flex flex-wrap gap-4 mb-8">
               <Link href="#top-gifts" className="inline-flex items-center gap-2 rounded-full bg-purple-600 px-7 py-3.5 text-base font-semibold text-white shadow-lg shadow-purple-500/30 transition hover:bg-purple-500">
@@ -222,6 +222,25 @@ export default function Under2000Page() {
             <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-5 text-center"><div className="text-2xl sm:text-3xl font-bold text-purple-200">₹2K</div><p className="text-xs text-white/60 mt-1 uppercase tracking-wider">Budget cap</p></div>
             <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-5 text-center"><div className="text-2xl sm:text-3xl font-bold text-purple-200">Useful</div><p className="text-xs text-white/60 mt-1 uppercase tracking-wider">Everyday value</p></div>
             <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-5 text-center"><div className="text-2xl sm:text-3xl font-bold text-purple-200">2026</div><p className="text-xs text-white/60 mt-1 uppercase tracking-wider">Guide</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="px-4 py-12 sm:px-6 sm:py-16" aria-labelledby="gift-under-2000-recipients">
+        <div className="mx-auto max-w-6xl">
+          <h2 id="gift-under-2000-recipients" className="text-2xl font-bold text-gray-900 sm:text-4xl">Useful gifts under ₹2,000 for men and women</h2>
+          <p className="mt-3 max-w-3xl leading-7 text-gray-700">Choose by the person&apos;s interests before choosing by gender. These are practical starting points for an Indian rupee budget; prices vary by seller and delivery location.</p>
+          <div className="mt-8 grid gap-5 md:grid-cols-2">
+            <div className="rounded-2xl border border-purple-100 bg-white p-6">
+              <h3 className="text-xl font-semibold text-gray-900">For him</h3>
+              <p className="mt-2 leading-7 text-gray-700">A compact tech organizer suits someone who travels with chargers. A reading light is useful for a regular reader, while a coffee sampler works only if you know the flavors he enjoys.</p>
+              <Link href="/gifts/gifts-for-boyfriend" className="mt-3 inline-block font-semibold text-purple-700 underline underline-offset-4">More gifts for boyfriend</Link>
+            </div>
+            <div className="rounded-2xl border border-purple-100 bg-white p-6">
+              <h3 className="text-xl font-semibold text-gray-900">For her</h3>
+              <p className="mt-2 leading-7 text-gray-700">A structured everyday tote, a small art kit or a photo book can feel thoughtful when it fits her routines. Check size, materials and return terms before buying.</p>
+              <Link href="/gifts/gifts-for-girlfriend" className="mt-3 inline-block font-semibold text-purple-700 underline underline-offset-4">More gifts for girlfriend</Link>
+            </div>
           </div>
         </div>
       </section>
@@ -260,8 +279,8 @@ export default function Under2000Page() {
           <p className="text-xs uppercase tracking-[0.35em] text-purple-600 mb-3 font-medium">Short Answer</p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-8">What can you get for ₹2,000?</h2>
           <div className="space-y-6 text-gray-700 leading-relaxed max-w-4xl mx-auto">
-            <p className="text-xl text-gray-800 font-light leading-relaxed">A ₹2,000 budget gives you plenty of flexibility. You can choose something practical for everyday use, a hobby-related gift, a creative item, a food or drink selection, or a small product that makes someone's routine easier.</p>
-            <p>The best choice depends less on the price and more on the recipient's interests, habits and needs. This budget works especially well for useful gifts, desk accessories, travel essentials, creative kits and small lifestyle upgrades.</p>
+            <p className="text-xl text-gray-800 font-light leading-relaxed">A ₹2,000 budget gives you plenty of flexibility. You can choose something practical for everyday use, a hobby-related gift, a creative item, a food or drink selection, or a small product that makes someone&apos;s routine easier.</p>
+            <p>The best choice depends less on the price and more on the recipient&apos;s interests, habits and needs. This budget works especially well for useful gifts, desk accessories, travel essentials, creative kits and small lifestyle upgrades.</p>
           </div>
         </div>
       </section>

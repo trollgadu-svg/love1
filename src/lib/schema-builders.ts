@@ -63,8 +63,8 @@ export function buildWebSiteSchema() {
 export function buildArticleSchema(story: LoveStory) {
   const storyUrl = buildStoryUrl(story.slug);
   const imageUrl = buildStoryImage(story.image);
-  const datePublished = story.datePublished ?? "2026-06-01";
-  const dateModified = story.dateModified ?? new Date().toISOString().split("T")[0];
+  const datePublished = story.datePublished;
+  const dateModified = story.dateModified ?? datePublished;
   const wordCount = story.wordCount ?? estimateWordCount(story);
 
   return {
@@ -86,8 +86,8 @@ export function buildArticleSchema(story: LoveStory) {
         url: LOGO_URL,
       },
     },
-    datePublished,
-    dateModified,
+    ...(datePublished ? { datePublished } : {}),
+    ...(dateModified ? { dateModified } : {}),
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": storyUrl,

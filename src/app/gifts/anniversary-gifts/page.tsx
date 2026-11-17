@@ -96,7 +96,7 @@ const allGiftGuideLinks = [
   { label: 'Gifts for Husband', href: '/gifts/gifts-for-husband' },
   { label: 'Personalized Romantic Gifts', href: '/gifts/personalized-romantic-gifts' },
   { label: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts' },
-  { label: 'Experience Gifts for Couples', href: '/gifts/experience-gifts-for-couples' },
+  { label: 'Experience Gifts for Couples', href: '/gifts/experience-gifts' },
   { label: 'Gifts Under ₹1,000', href: '/gifts/under-1000' },
   { label: 'Gifts Under ₹5,000', href: '/gifts/under-5000' },
   { label: 'Wedding Gifts', href: '/gifts/wedding-gifts' },
@@ -974,7 +974,7 @@ export default function AnniversaryGiftsPage() {
               </div>
             </Link>
 
-            <Link href="/gifts/experience-gifts-for-couples" className="group">
+            <Link href="/gifts/experience-gifts" className="group">
               <div className="rounded-[32px] bg-gradient-to-br from-emerald-50 to-teal-50 p-8 border border-emerald-200 h-full hover:shadow-xl transition-shadow">
                 <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center mb-6">
                   <svg className="w-6 h-6 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true" focusable="false">

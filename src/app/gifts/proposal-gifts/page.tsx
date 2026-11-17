@@ -182,7 +182,7 @@ const relatedGuides = [
   { title: 'Romantic Destinations', href: '/travel/romantic-destinations', description: 'Places built for unforgettable proposals.' },
   { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', description: 'Premium choices for a carefully planned proposal.' },
   { title: 'Proposal Stories', href: '/love-stories/proposal-stories', description: 'Real proposal stories that inspire.' },
-  { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples', description: 'Memories that last a lifetime.' },
+  { title: 'Experience Gifts', href: '/gifts/experience-gifts', description: 'Memories that last a lifetime.' },
 ];
 
 const faqList = [
@@ -400,7 +400,7 @@ export default function ProposalGiftsPage() {
             <span className="text-sm font-light uppercase tracking-[0.3em] text-[#C9A96E]">The Complete List</span>
             <h2 className="mt-4 text-3xl font-light text-[#111111] sm:text-4xl lg:text-5xl">25 Best Proposal Gifts for 2026</h2>
             <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-[#111111]/70">
-              The best proposal gifts are personal rather than expensive. Popular choices include <Link href="/gifts/personalized-romantic-gifts" className="text-[#111111] underline decoration-[#C9A96E] underline-offset-4">personalized jewelry and keepsakes</Link>, love story books, engraved watches, memory boxes, handwritten letters, and <Link href="/gifts/experience-gifts-for-couples" className="text-[#111111] underline decoration-[#C9A96E] underline-offset-4">shared experiences</Link>. Choose something that reflects your relationship and complements the engagement ring rather than competing with it.
+              The best proposal gifts are personal rather than expensive. Popular choices include <Link href="/gifts/personalized-romantic-gifts" className="text-[#111111] underline decoration-[#C9A96E] underline-offset-4">personalized jewelry and keepsakes</Link>, love story books, engraved watches, memory boxes, handwritten letters, and <Link href="/gifts/experience-gifts" className="text-[#111111] underline decoration-[#C9A96E] underline-offset-4">shared experiences</Link>. Choose something that reflects your relationship and complements the engagement ring rather than competing with it.
             </p>
           </div>
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -467,7 +467,7 @@ export default function ProposalGiftsPage() {
           <div className="mt-8 border-t border-[#111111]/10 pt-8">
             <h3 className="text-2xl font-light text-[#111111]">Proposal Gifts vs. Engagement Gifts</h3>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#111111]/65">
-              A proposal gift is given around the moment you ask the question and should support the reveal. An engagement gift is given after the couple is engaged, often to mark the new chapter with a larger celebration. For post-proposal inspiration, browse our <Link href="/gifts/experience-gifts-for-couples" className="underline decoration-[#C9A96E] underline-offset-4">experience gifts for couples</Link> guide.
+              A proposal gift is given around the moment you ask the question and should support the reveal. An engagement gift is given after the couple is engaged, often to mark the new chapter with a larger celebration. For post-proposal inspiration, browse our <Link href="/gifts/experience-gifts" className="underline decoration-[#C9A96E] underline-offset-4">experience gifts for couples</Link> guide.
             </p>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import SurpriseLeadCTA from "@/components/surprise/SurpriseLeadCTA";
 
 import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import { Metadata } from 'next';
@@ -185,6 +186,7 @@ export default function RomanticSurpriseBoxPage() {
 
       {/* ─── Related Guides ─── */}
       <RelatedGuidesSection />
+      <SurpriseLeadCTA />
 
       {/* ─── Final CTA ─── */}
       <CTASection />

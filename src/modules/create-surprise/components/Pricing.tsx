@@ -1,9 +1,10 @@
 "use client";
 
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
+import SurprisePriceNote, { SurpriseUsdPrice } from "@/components/surprise/SurprisePriceNote";
 import { motion, useReducedMotion } from "framer-motion";
 import { Check, Crown, Sparkles, Gift, Compass } from "lucide-react";
 import { packages } from "../data/pricing";
-import { useAnalytics } from "@/modules/relationship/hooks/useAnalytics";
 import { INSTAGRAM_URL } from "../data/config";
 
 const ICONS: Record<string, React.ReactNode> = {
@@ -15,7 +16,6 @@ const ICONS: Record<string, React.ReactNode> = {
 
 export default function PricingSection() {
   const reduce = useReducedMotion();
-  const { track } = useAnalytics();
 
   return (
     <section id="pricing" className="relative overflow-hidden bg-[#0B0710] px-4 py-20 sm:px-6 sm:py-28" aria-label="Plans and pricing">
@@ -29,6 +29,8 @@ export default function PricingSection() {
             Start small and grow the experience. Nothing is rushed, and nothing expires while you decide.
           </p>
         </div>
+
+        <SurprisePriceNote />
 
         <motion.div
           initial={reduce ? { opacity: 0 } : { opacity: 0, y: 40 }}
@@ -62,7 +64,7 @@ export default function PricingSection() {
               </div>
 
               <p className="mt-4 font-playfair text-4xl font-bold text-[#F4EFE6]">
-                {pkg.price}
+                {pkg.price}<SurpriseUsdPrice plan={pkg.name} />
                 <span className="text-sm font-normal text-[#8F8271]"> {pkg.period}</span>
               </p>
               <p className="mt-1 text-sm italic text-[#C9A84C]">{pkg.description}</p>
@@ -76,9 +78,8 @@ export default function PricingSection() {
                 ))}
               </ul>
 
-              <button
-                type="button"
-                onClick={() => track({ name: "pricing_clicked", category: "conversion", label: pkg.name })}
+              <a
+                href={surpriseEnquiryHref("other", pkg.name, "create-surprise-page")}
                 className={`mt-8 inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all ${
                   pkg.highlighted
                     ? "bg-gradient-to-r from-[#C9A84C] to-[#A5792F] text-[#17120A] hover:shadow-[0_8px_30px_rgba(201,168,76,0.25)]"
@@ -86,13 +87,13 @@ export default function PricingSection() {
                 }`}
               >
                 {pkg.name === "Custom" ? "Talk to us" : pkg.cta}
-              </button>
+              </a>
             </div>
           ))}
         </motion.div>
 
         <div className="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-center text-sm text-[#8F8271]">
-          <p>Every plan includes a private link, secure hosting, and lifetime access.</p>
+          <p>Confirm the hosting period, access controls and delivery date with your quote.</p>
           <a
             href={INSTAGRAM_URL}
             target="_blank"

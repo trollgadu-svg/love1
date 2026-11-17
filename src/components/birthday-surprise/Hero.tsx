@@ -242,7 +242,7 @@ export default function Hero() {
             transition={{ duration: 0.78, delay: 0.12 }}
             className="mt-7 font-playfair text-4xl font-bold leading-[1.04] text-white sm:text-6xl lg:text-7xl"
           >
-            Make Their Birthday Feel Like a Private Celebration
+            A Birthday Surprise Website
             <span className="gold-shimmer mt-2 block">Built Just for Them.</span>
           </motion.h1>
 

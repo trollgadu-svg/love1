@@ -5,17 +5,14 @@ import Link from "next/link";
 const collections = [
   {
     name: "Proposal Stories",
-    count: "45 Stories",
     slug: "/love-stories/proposal-stories",
   },
   {
     name: "Soulmate Stories",
-    count: "62 Stories",
     slug: "/love-stories/soulmate-stories",
   },
   {
     name: "Heartbreak Stories",
-    count: "38 Stories",
     slug: "/love-stories/heartbreak-stories",
   },
 ];
@@ -52,9 +49,6 @@ export default function LoveVerseCollections() {
                 </span>
               </div>
               <div className="flex items-center gap-4 sm:gap-6">
-                <span className="text-[#5A5552] text-[13px] sm:text-[14px] font-[Poppins] font-light">
-                  {col.count}
-                </span>
                 <span className="text-[#B76E79] text-[16px] sm:text-[18px] group-hover:translate-x-2 transition-transform duration-500">
                   →
                 </span>

@@ -274,7 +274,7 @@ export const OCCASION_LINKS: OccasionLink[] = [
   { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts', description: 'Custom gifts with deep meaning' },
   { title: 'Gifts For Wife', href: '/gifts/gifts-for-wife', description: 'Celebrate your life partner' },
   { title: 'Gifts For Husband', href: '/gifts/gifts-for-husband', description: 'Show him he\'s appreciated' },
-  { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples', description: 'Create memories together' },
+  { title: 'Experience Gifts', href: '/gifts/experience-gifts', description: 'Create memories together' },
   { title: 'Romantic Surprise Boxes', href: '/gifts/romantic-surprise-box-ideas', description: 'Curated surprise experiences' },
   { title: 'Under ₹500 Gifts', href: '/gifts/under-500', description: 'Thoughtful gifts on a tight budget' },
   { title: 'Under ₹1000 Gifts', href: '/gifts/under-1000', description: 'Affordable yet meaningful presents' },

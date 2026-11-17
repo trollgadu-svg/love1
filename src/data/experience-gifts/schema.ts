@@ -1,7 +1,7 @@
 import { faqData } from './faq';
 import { giftList } from './giftData';
 
-const pageUrl = 'https://www.myloveverse.com/gifts/experience-gifts-for-couples';
+const pageUrl = 'https://www.myloveverse.com/gifts/experience-gifts';
 
 export const breadcrumbSchema = {
   '@context': 'https://schema.org',

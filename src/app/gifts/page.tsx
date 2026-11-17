@@ -1,30 +1,26 @@
 import { Metadata } from 'next';
-import { getSEOTitle } from '@/lib/seo-utils';
+import Link from 'next/link';
 import { GiftFinderBanner } from '@/components/gifts/GiftFinderBanner';
 
 import HeroSection from '@/components/gifts/redesigned/HeroSection';
 import FeaturedCollections from '@/components/gifts/redesigned/FeaturedCollections';
-import TrendingSection from '@/components/gifts/redesigned/TrendingSection';
 import BudgetSection from '@/components/gifts/redesigned/BudgetSection';
 import SEOGrid from '@/components/gifts/redesigned/SEOGrid';
-import OccasionSection from '@/components/gifts/redesigned/OccasionSection';
-import EditorialSection from '@/components/gifts/redesigned/EditorialSection';
 import FAQSection from '@/components/gifts/redesigned/FAQSection';
 import InternalLinkingHub from '@/components/gifts/redesigned/InternalLinkingHub';
 import { LightweightCTA, FinalCTA } from '@/components/gifts/redesigned/CTASections';
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
-  title: optimizedTitle || "101 Romantic Gift Ideas for Couples (2026) | LoveVerse",
-  description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, birthday, Valentine\'s Day, Christmas, apology, long distance, luxury and personalized gifts. Explore premium gift guides and budget-friendly ideas under ₹500, ₹1,000, ₹2,000, ₹5,000, and ₹10,000.',
+  title: 'Romantic Gift Ideas for Couples, Girlfriend & Boyfriend (2026) | LoveVerse',
+  description: 'Find romantic gift ideas for your girlfriend, boyfriend or partner, with thoughtful picks for birthdays, anniversaries and Christmas. Browse by recipient, occasion and budget.',
   keywords: 'romantic gifts, gifts for girlfriend, gifts for boyfriend, luxury romantic gifts, personalized romantic gifts, anniversary gifts, birthday gifts, christmas gifts, apology gifts, long distance gifts, valentines day gifts, wedding gifts, proposal gifts, under 500 gifts, under 1000 gifts, under 2000 gifts, under 5000 gifts, under 10000 gifts, soulmate gifts, experience gifts',
   alternates: {
     canonical: "https://www.myloveverse.com/gifts",
   },
 
     openGraph: {
-      title: "Gifts For Girlfriend",
-      description: "Discover romantic gifts for girlfriend, boyfriend, anniversary, birthday, Valentine\\",
+      title: 'Romantic Gift Ideas for Couples, Girlfriend & Boyfriend | LoveVerse',
+      description: 'Browse thoughtful romantic gifts by recipient, occasion and budget.',
       url: "https://www.myloveverse.com/gifts",
       type: "website",
       siteName: "LoveVerse",
@@ -33,14 +29,14 @@ export const metadata: Metadata = {
           url: "/og/gifts.jpg",
           width: 1200,
           height: 630,
-          alt: "Gifts For Girlfriend",
+          alt: 'Romantic gift ideas from LoveVerse',
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: "101 Romantic Gift Ideas for Couples (2026) | LoveVerse",
-      description: "Discover romantic gifts for girlfriend, boyfriend, anniversary, birthday, Valentine\\",
+      title: 'Romantic Gift Ideas for Couples, Girlfriend & Boyfriend | LoveVerse',
+      description: 'Browse thoughtful romantic gifts by recipient, occasion and budget.',
       images: ["/og/gifts.jpg"],
     },
   };
@@ -78,7 +74,7 @@ const faqs = [
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'WebPage', '@id': 'https://www.myloveverse.com/gifts', url: 'https://www.myloveverse.com/gifts', name: 'Luxury Romantic Gifts & Gift Ideas | LoveVerse', description: 'Discover romantic gifts for girlfriend, boyfriend, anniversary, Valentine\'s Day, luxury and personalized gifts.', inLanguage: 'en-US' },
+    { '@type': 'WebPage', '@id': 'https://www.myloveverse.com/gifts', url: 'https://www.myloveverse.com/gifts', name: 'Romantic Gift Ideas for Couples, Girlfriend & Boyfriend | LoveVerse', description: 'Browse romantic gift ideas by recipient, occasion and budget.', inLanguage: 'en-US' },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.myloveverse.com/' }, { '@type': 'ListItem', position: 2, name: 'Gifts', item: 'https://www.myloveverse.com/gifts' }] },
     { '@type': 'Organization', name: 'LoveVerse', url: 'https://www.myloveverse.com' },
     { '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
@@ -94,6 +90,27 @@ export default function GiftsPage() {
       {/* ===== 2. FEATURED COLLECTIONS ===== */}
       <FeaturedCollections />
 
+      <section className="px-4 py-12 sm:px-6 sm:py-16" aria-labelledby="romantic-gift-start">
+        <div className="mx-auto max-w-6xl">
+          <h2 id="romantic-gift-start" className="text-2xl font-bold text-gray-900 sm:text-4xl">Where to start with a romantic gift</h2>
+          <p className="mt-3 max-w-3xl text-gray-700">Choose one detail your partner cares about, then match the gift to the occasion. These ideas are starting points you can make your own.</p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { title: 'For a girlfriend', idea: 'Make a small photo book of ordinary moments and write why each one matters.', href: '/gifts/gifts-for-girlfriend', label: 'Gifts for girlfriend' },
+              { title: 'For a boyfriend', idea: 'Plan an activity around a hobby he already enjoys, with the booking details handled.', href: '/gifts/gifts-for-boyfriend', label: 'Gifts for boyfriend' },
+              { title: 'For an anniversary', idea: 'Pair a keepsake from a shared memory with an experience you can enjoy together.', href: '/gifts/anniversary-gifts', label: 'Anniversary gifts' },
+              { title: 'For Christmas', idea: 'Build a cozy holiday box around their favorite drink, snack or winter activity.', href: '/gifts/christmas-gifts', label: 'Christmas gifts' },
+            ].map((pick) => (
+              <div key={pick.title} className="rounded-2xl border border-rose-100 bg-white p-5 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900">{pick.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-gray-700">{pick.idea}</p>
+                <Link href={pick.href} className="mt-4 inline-block text-sm font-semibold text-rose-700 underline underline-offset-4">{pick.label}</Link>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ===== 3. WHY LOVERVERSE ===== */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#f8f3ee]">
         <div className="max-w-6xl mx-auto">
@@ -103,8 +120,8 @@ export default function GiftsPage() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {[
-              { heading: 'Curated By Romance Experts', text: 'Every gift in our collection is handpicked by relationship specialists who understand the emotional weight of a thoughtful present.' },
-              { heading: 'Luxury Editorial Standards', text: 'Each gift is presented with the polish of a luxury lifestyle feature. We photograph, describe, and recommend with the same editorial rigor as the world\'s finest magazines.' },
+              { heading: 'Choose by the person', text: 'Start with the recipient\'s interests, routines and the details they have mentioned. Our guides offer ideas for partners and couples at different stages.' },
+              { heading: 'Compare practical details', text: 'Look beyond the presentation: check sizing, delivery, returns and whether the gift fits the recipient before you buy.' },
               { heading: 'Personalized Gift Inspiration', text: 'Generic recommendations don\'t work for love. We help you match gifts to personality, relationship stage, and the unique story you share.' },
               { heading: 'Experience First Philosophy', text: 'We believe the best gifts create memories, not clutter. Our focus is on experiences, presentation, and the emotional journey.' },
             ].map((item, i) => (
@@ -131,9 +148,9 @@ export default function GiftsPage() {
       <section className="py-10 sm:py-14 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
         <div className="max-w-6xl mx-auto prose prose-pink prose-lg">
           <h2>How To Choose Romantic Gifts That Feel Luxurious</h2>
-          <p>Luxury is a feeling, not just a price tag. The most meaningful romantic gifts are the ones crafted for your partner's tastes, presented beautifully, and given at the right moment.</p>
+          <p>Luxury is a feeling, not just a price tag. The most meaningful romantic gifts are the ones crafted for your partner&apos;s tastes, presented beautifully, and given at the right moment.</p>
           <h3>Build trust with every gift</h3>
-          <p>When you choose a romantic gift, think beyond the object. Consider how it will be used, remembered, and displayed. A high-quality gift that fits your partner's lifestyle becomes a symbol of your care.</p>
+          <p>When you choose a romantic gift, think beyond the object. Consider how it will be used, remembered, and displayed. A high-quality gift that fits your partner&apos;s lifestyle becomes a symbol of your care.</p>
           <h3>Match the gift to the relationship season</h3>
           <p>Early relationship gifts are about discovery. Anniversary and milestone gifts are about celebration. Proposal and wedding gifts are about commitment. Align your choice with the stage of your love story.</p>
           <h3>Personalize without overthinking</h3>

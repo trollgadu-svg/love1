@@ -1,10 +1,11 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { Bot, Check, Mail, Sparkles } from "lucide-react";
+import { Bot } from "lucide-react";
 import { SmartImage } from "@/components/ui/SmartImage";
 import { PremiumArticleLayout } from "@/modules/relationship/layouts";
 import {
   ShareBar,
+  NewsletterCard,
   AuthorCard,
   ArticleContent,
   NextPrevious,
@@ -23,7 +24,6 @@ import {
   jsonLdString,
   breadcrumbs,
 } from "@/modules/relationship/data/seo";
-import { hubPath } from "@/modules/relationship/constants";
 import { buildTableOfContents, estimateReadingTime } from "@/modules/relationship/utils";
 import type { Metadata } from "next";
 
@@ -64,7 +64,6 @@ export default async function ArticlePage({ params }: Props) {
   const related = getRelatedArticles(article, 3);
   const breadcrumbItems = breadcrumbs.article(article);
   const hasFAQs = article.content.faqs && article.content.faqs.length > 0;
-  const keyTakeaways = article.content.keyTakeaways || [];
 
   return (
     <PremiumArticleLayout toc={toc} article={article}>
@@ -81,33 +80,6 @@ export default async function ArticlePage({ params }: Props) {
       />
 
       <LuxuryHero article={article} />
-
-      {keyTakeaways.length > 0 && (
-        <section className="mb-10 rounded-[1.35rem] border border-emerald-200/18 bg-emerald-200/[0.045] p-5 shadow-[0_24px_70px_rgba(16,185,129,0.08)] sm:p-7">
-          <div className="mb-5 flex items-center justify-between gap-4">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-100/75">Quick Summary</p>
-              <h2 className="mt-1 text-2xl font-bold text-white sm:text-3xl">What to remember</h2>
-            </div>
-            <div className="hidden h-12 w-12 items-center justify-center rounded-2xl border border-emerald-200/18 bg-emerald-200/[0.08] text-emerald-100 sm:flex">
-              <Sparkles className="h-5 w-5" />
-            </div>
-          </div>
-          <ul className="grid gap-3 sm:grid-cols-2">
-            {keyTakeaways.map((takeaway, index) => (
-              <li
-                key={`${takeaway}-${index}`}
-                className="flex items-start gap-3 rounded-2xl border border-white/8 bg-slate-950/32 p-4 text-slate-200"
-              >
-                <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-200/12 text-emerald-100">
-                  <Check className="h-3.5 w-3.5" />
-                </span>
-                <span className="text-sm leading-7">{takeaway}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
 
       <ArticleContent content={article.content} references={article.references} />
 
@@ -213,30 +185,7 @@ export default async function ArticlePage({ params }: Props) {
         </div>
       )}
 
-      <div className="mt-12 rounded-[1.35rem] border border-rose-200/18 bg-gradient-to-br from-rose-300/[0.12] to-amber-200/[0.06] p-6 sm:p-8">
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-          <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-rose-200/18 bg-rose-200/[0.08] text-rose-100">
-            <Mail className="h-7 w-7" />
-          </div>
-          <div className="flex-1">
-            <h3 className="mb-2 text-xl font-bold text-white">Get Weekly Love Tips</h3>
-            <p className="text-sm leading-relaxed text-slate-300">
-              Expert relationship advice delivered to your inbox every week. Join 50,000+ subscribers.
-            </p>
-          </div>
-          <div className="flex w-full gap-2 sm:w-auto">
-            <input
-              type="email"
-              placeholder="Your email"
-              aria-label="Email for weekly love tips"
-              className="min-w-0 flex-1 rounded-xl border border-white/10 bg-slate-950/45 px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:border-rose-200/50 focus:outline-none sm:w-48"
-            />
-            <button className="whitespace-nowrap rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-slate-950 transition-all hover:bg-rose-100">
-              Subscribe
-            </button>
-          </div>
-        </div>
-      </div>
+      <div className="mt-12"><NewsletterCard /></div>
 
       <div className="mb-8 mt-8">
         <RelationshipCTA

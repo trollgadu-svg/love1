@@ -42,6 +42,11 @@ const RELATED_MAP: Record<string, string[]> = {
   "boundaries": ["self-love", "family-relationships", "communication"],
   "conflict-resolution": ["communication", "trust", "marriage"],
   "family-relationships": ["boundaries", "communication", "marriage"],
+  "healthy-relationships": ["relationship-health", "green-flags", "communication"],
+  "relationship-health": ["healthy-relationships", "red-flags", "boundaries"],
+  "maintenance": ["communication", "emotional-intimacy", "marriage"],
+  "problem-solving": ["conflict-resolution", "trust", "communication"],
+  "love-and-attraction": ["dating-tips", "emotional-intimacy", "healthy-relationships"],
 };
 
 /**
@@ -57,6 +62,9 @@ export function loadCategoryContext(params: CategoryLoaderParams): CategoryConte
 
   const articles = getArticlesByCategory(slug);
   const relatedSlugs = RELATED_MAP[slug] ?? [];
+  const categoryFaqs = articles.flatMap((article) => article.content.faqs ?? []).filter(
+    (faq, index, list) => list.findIndex((item) => item.question === faq.question) === index
+  ).slice(0, 4);
 
   return {
     category,
@@ -64,7 +72,7 @@ export function loadCategoryContext(params: CategoryLoaderParams): CategoryConte
     popular: getPopularArticles(6),
     latest: getLatestArticles(4),
     trending: getTrendingArticles(6),
-    faqs: hubFaqs,
+    faqs: categoryFaqs.length ? categoryFaqs : hubFaqs,
     breadcrumbs: breadcrumbBuilder.category(category),
     relatedCategorySlugs: relatedSlugs,
   };

@@ -1,5 +1,6 @@
 "use client";
 
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
 import { motion } from "framer-motion";
 import { Gift, ArrowRight, Heart, Sparkles } from "lucide-react";
 
@@ -63,13 +64,13 @@ export default function CTA() {
           className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row"
         >
           <motion.a
-            href="#packages"
+            href={surpriseEnquiryHref("birthday", "", "birthday-surprise")}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="btn-gold group flex items-center gap-3 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 px-10 py-5 text-lg font-semibold text-white shadow-[0_8px_40px_rgba(236,72,153,0.4)]"
           >
             <Sparkles className="h-5 w-5" />
-            Create Their Surprise Now
+            Request Their Birthday Surprise
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
           </motion.a>
         </motion.div>

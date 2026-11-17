@@ -26,12 +26,12 @@ export default function HeroSection() {
           <div className="z-10 flex flex-col justify-center order-1 pb-10 lg:pb-0">
             {/* Eyebrow */}
             <p className="text-xs sm:text-sm uppercase tracking-[0.4em] text-pink-500 mb-5">
-              Luxury Editorial
+              Romantic Gift Guides
             </p>
 
             {/* Headings — different sizes for premium feel */}
             <h1 className="text-[40px] sm:text-5xl md:text-6xl lg:text-[64px] font-black tracking-tight text-[#1a0a0a] leading-[1.05]">
-              Luxury Romantic Gifts
+              Romantic Gift Ideas
             </h1>
             <p className="text-[28px] sm:text-[34px] md:text-[40px] lg:text-[48px] font-semibold tracking-tight text-[#4a3a3a] leading-[1.15] mt-2">
               for Every Love Story
@@ -39,7 +39,7 @@ export default function HeroSection() {
 
             {/* Description */}
             <p className="mt-6 text-base sm:text-lg text-[#6b5a5a] max-w-lg leading-relaxed">
-              Editorial photography, premium presentation, and ideas chosen to feel as polished as the moment they create.
+              Find a thoughtful gift for your girlfriend, boyfriend or partner. Browse ideas for birthdays, anniversaries, Christmas and everyday surprises, then choose one that fits their interests.
             </p>
 
             <p className="mt-6 text-sm text-[#6b5a5a]">Gift guides by recipient, occasion, and budget</p>
@@ -67,6 +67,7 @@ export default function HeroSection() {
                 { emoji: '❤️', label: 'Girlfriend', href: '/gifts/gifts-for-girlfriend' },
                 { emoji: '💎', label: 'Luxury', href: '/gifts/luxury-romantic-gifts' },
                 { emoji: '🎂', label: 'Birthday', href: '/gifts/birthday-gifts' },
+                { emoji: '🎄', label: 'Christmas', href: '/gifts/christmas-gifts' },
                 { emoji: '💍', label: 'Proposal', href: '/gifts/proposal-gifts' },
               ].map((cat) => (
                 <Link

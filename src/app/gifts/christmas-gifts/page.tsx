@@ -6,8 +6,8 @@ import { SmartImage } from '@/components/ui/SmartImage';
 import { ArrowRight, Gift } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Best Christmas Gifts (2026): Unique & Thoughtful Gift Ideas | LoveVerse',
-  description: 'Discover the best Christmas gifts for 2026, from unique and thoughtful presents to affordable holiday gift ideas for couples, partners, family and friends. Find Christmas gifts for every budget.',
+  title: 'Best Christmas Gifts (2026): Romantic & Thoughtful Ideas | LoveVerse',
+  description: 'Explore romantic Christmas gifts for your partner and thoughtful holiday ideas for family and friends, with practical picks by recipient, budget and delivery time.',
   keywords: [
     'christmas gifts',
     'best christmas gifts',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     'christmas gifts for loved ones',
   ],
   openGraph: {
-    title: 'Best Christmas Gifts (2026): Unique & Thoughtful Gift Ideas | LoveVerse',
+    title: 'Best Christmas Gifts (2026): Romantic & Thoughtful Ideas | LoveVerse',
     description: 'Unique and thoughtful Christmas gift ideas for couples, partners, family and friends across every budget.',
     url: 'https://www.myloveverse.com/gifts/christmas-gifts',
     siteName: 'LoveVerse',
@@ -97,6 +97,13 @@ const christmasGiftIdeas = [
   'Christmas Memory Jar',
 ];
 
+const romanticChristmasPicks = [
+  { name: 'A year of shared dates', bestFor: 'Couples who value time together', detail: 'Write 12 simple date plans on cards, one for each month. Include a realistic budget and a backup for busy weeks.' },
+  { name: 'A holiday memory book', bestFor: 'Sentimental partners', detail: 'Choose a few photos from the year and add short captions about what you remember, including ordinary moments.' },
+  { name: 'A winter night in box', bestFor: 'Homebodies', detail: 'Pair their favorite drink or snack with a film, game or book you can enjoy together. Check food preferences first.' },
+  { name: 'An experience you book together', bestFor: 'Partners who prefer activities', detail: 'Offer two dates for a class, concert or local outing. Check voucher expiry and accessibility before purchasing.' },
+];
+
 const SectionDivider = () => (
   <div className="mx-auto my-16 flex items-center justify-center gap-4 text-red-300 text-sm uppercase tracking-[0.45em]">
     <span className="inline-block h-px w-16 bg-red-200" />
@@ -111,6 +118,7 @@ export default function ChristmasGiftsPage() {
     { question: 'What are unique Christmas gift ideas?', answer: 'Unique Christmas gift ideas include a personalized ornament, Christmas memory jar, holiday breakfast basket, winter reading set, Christmas movie night box, or a themed gift box built around the recipient’s favorite interests.' },
     { question: 'What are thoughtful Christmas gifts?', answer: 'Thoughtful Christmas gifts reflect the recipient’s routines, interests or shared memories. A handwritten Christmas letter, photo album, useful winter accessory or carefully assembled treat box can feel personal without being extravagant.' },
     { question: 'What are good Christmas gifts for couples?', answer: 'Good Christmas gifts for couples include a Christmas date night box, matching pajamas, a shared breakfast basket, a movie night set, festive home decor or a keepsake they can bring out every holiday season.' },
+    { question: 'What is a romantic Christmas gift for a partner?', answer: 'A romantic Christmas gift reflects a memory or an activity you both enjoy. Try a holiday photo book, a box for a favorite night in, or a planned date with a handwritten note explaining why you chose it.' },
     { question: 'What are good Christmas gifts for her?', answer: 'Good Christmas gifts for her can include a winter self-care set, scented candles, a personalized mug, a cozy reading bundle, festive accessories or a Christmas keepsake chosen around her favorite colors and interests.' },
     { question: 'What are good Christmas gifts for him?', answer: 'Good Christmas gifts for him include a holiday coffee box, useful winter accessories, a Christmas snack set, a book connected to his interests, a cozy pajama set or a practical gift paired with a handwritten note.' },
     { question: 'What are affordable Christmas gifts?', answer: 'Affordable Christmas gifts can be warm and memorable: try a hot chocolate set, Christmas mug, homemade treat box, small candle set, festive ornament, photo print or handwritten Christmas letter.' },
@@ -342,6 +350,21 @@ export default function ChristmasGiftsPage() {
       <SectionDivider />
 
       {/* 25 BEST CHRISTMAS GIFT IDEAS LIST */}
+      <section className="px-4 py-12 sm:px-6 sm:py-16" aria-labelledby="romantic-christmas-gifts">
+        <div className="mx-auto max-w-6xl">
+          <h2 id="romantic-christmas-gifts" className="text-2xl font-bold text-gray-900 sm:text-4xl">Romantic Christmas Gifts for Couples</h2>
+          <p className="mt-3 max-w-3xl leading-7 text-gray-700">For a partner, pick a gift that feels specific to your relationship. If you are ordering in the US, check the retailer&apos;s holiday shipping cutoff and return window before relying on a delivery estimate.</p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {romanticChristmasPicks.map((pick) => (
+              <div key={pick.name} className="rounded-2xl border border-red-100 bg-white p-6 shadow-sm">
+                <h3 className="text-lg font-semibold text-gray-900">{pick.name}</h3>
+                <p className="mt-1 text-sm font-medium text-red-700">Best for: {pick.bestFor}</p>
+                <p className="mt-3 leading-7 text-gray-700">{pick.detail}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <section className="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-[#fffdf9]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">

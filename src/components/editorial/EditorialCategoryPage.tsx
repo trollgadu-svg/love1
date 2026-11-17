@@ -2,13 +2,15 @@
 
 import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
+import BreadcrumbNav from "@/components/editorial/BreadcrumbNav";
+import type { LoveStory } from "@/types/loveStories";
 import { Clock3, Heart, BookOpen } from "lucide-react";
 import { useState, useMemo } from "react";
 
 interface EditorialCategoryPageProps {
   title: string;
   description: string;
-  stories: any[];
+  stories: LoveStory[];
   heroImage?: string;
   categorySlug: string;
   seoContent: {
@@ -17,8 +19,8 @@ interface EditorialCategoryPageProps {
     sections: { heading: string; paragraphs: string[] }[];
   };
   faqs: { question: string; answer: string }[];
-  featuredStory?: any;
-  popularStories?: any[];
+  featuredStory?: LoveStory;
+  popularStories?: LoveStory[];
 }
 
 const allCategories = [
@@ -51,16 +53,17 @@ export default function EditorialCategoryPage({
 
   const canonicalUrl = `${BASE_URL}/love-stories/${categorySlug}`;
   const dateModified = useMemo(() => {
-    const dates = stories
-      .filter((s: any) => s.dateModified || s.datePublished)
-      .map((s: any) => new Date(s.dateModified || s.datePublished));
-    if (dates.length === 0) return "2026-07-01";
+    const dates = stories.flatMap((story) => {
+      const date = story.dateModified ?? story.datePublished;
+      return date ? [new Date(date)] : [];
+    });
+    if (dates.length === 0) return null;
     return dates.sort((a, b) => b.getTime() - a.getTime())[0].toISOString().split("T")[0];
   }, [stories]);
 
   const avgReadingTime = useMemo(() => {
     const times = stories
-      .map((s: any) => s.readingTime)
+      .map((s) => s.readingTime)
       .filter(Boolean)
       .map((t: string) => parseInt(t.replace(/[^0-9]/g, ""), 10))
       .filter((n: number) => !isNaN(n));
@@ -69,23 +72,14 @@ export default function EditorialCategoryPage({
     return avg;
   }, [stories]);
 
-  const categoryCounts = useMemo(() => {
-    return allCategories.map(cat => {
-      if (cat.name === "Soulmate Stories") return { ...cat, count: stories.filter((s: any) => s.category?.toLowerCase().includes("soulmate")).length || 62 };
-      const matchCount = stories.filter((s: any) => s.category?.toLowerCase().includes(cat.name.toLowerCase().replace(" stories", "").replace(" love", ""))).length;
-      if (matchCount > 0) return { ...cat, count: matchCount };
-      return { ...cat, count: null };
-    }).filter(c => c.count !== null && !c.slug.includes(categorySlug));
-  }, [stories, categorySlug]);
-
   const travelSection = useMemo(() => {
     const sections: Record<string, { heading: string; items: { name: string; tagline: string; image: string; slug: string }[] }> = {
       "heartbreak-stories": {
         heading: "Healing & Moving Forward",
         items: [
-          { name: "Healing After Heartbreak", tagline: "Guides For Emotional Recovery", image: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&q=80", slug: "/relationship-advice/healing-after-heartbreak" },
-          { name: "Breakup Advice", tagline: "Finding Closure & Peace", image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&q=80", slug: "/relationship-advice/breakup-advice" },
-          { name: "Moving On", tagline: "Rebuilding Your Life With Strength", image: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=1200&q=80", slug: "/relationship-advice/moving-on" },
+          { name: "Healing After Heartbreak", tagline: "Guides For Emotional Recovery", image: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&q=80", slug: "/relationship-advice/breakups/how-to-get-over-a-breakup" },
+          { name: "Breakup Advice", tagline: "Finding Closure & Peace", image: "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=1200&q=80", slug: "/relationship-advice/breakups" },
+          { name: "Moving On", tagline: "Rebuilding Your Life With Strength", image: "https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=1200&q=80", slug: "/relationship-advice/breakups/no-contact-rule" },
         ],
       },
       "proposal-stories": {
@@ -99,9 +93,9 @@ export default function EditorialCategoryPage({
       "long-distance-love-stories": {
         heading: "Date Ideas & Communication",
         items: [
-          { name: "Virtual Date Ideas", tagline: "Creative Connections Across Miles", image: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&q=80", slug: "/relationship-advice/long-distance-date-ideas" },
-          { name: "Communication Guides", tagline: "Strengthening Your Bond Remotely", image: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=1200&q=80", slug: "/relationship-advice/communication-guides" },
-          { name: "Surprise Ideas", tagline: "Thoughtful Gestures From Afar", image: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=1200&q=80", slug: "/relationship-advice/long-distance-surprises" },
+          { name: "Virtual Date Ideas", tagline: "Creative Connections Across Miles", image: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=1200&q=80", slug: "/date-ideas/long-distance-date-ideas" },
+          { name: "Communication Guides", tagline: "Strengthening Your Bond Remotely", image: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=1200&q=80", slug: "/relationship-advice/communication" },
+          { name: "Long Distance Advice", tagline: "Thoughtful Ways To Stay Close", image: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=1200&q=80", slug: "/relationship-advice/long-distance" },
         ],
       },
     };
@@ -118,6 +112,7 @@ export default function EditorialCategoryPage({
 
   return (
     <main className="bg-[#FFFDF9]">
+      <BreadcrumbNav items={[{ name: "Love Stories", href: "/love-stories" }, { name: title }]} />
       {/* SCHEMA: CollectionPage - enriched */}
       <script
         type="application/ld+json"
@@ -142,7 +137,7 @@ export default function EditorialCategoryPage({
             inLanguage: "en-US",
             mainEntity: {
               "@type": "ItemList",
-              itemListElement: stories.slice(0, 50).map((story: any, idx: number) => ({
+              itemListElement: stories.slice(0, 50).map((story, idx) => ({
                 "@type": "ListItem",
                 position: idx + 1,
                 url: `${BASE_URL}/love-stories/${story.slug}`,
@@ -162,8 +157,6 @@ export default function EditorialCategoryPage({
                 { "@type": "ListItem", position: 3, name: title, item: canonicalUrl },
               ],
             },
-            datePublished: "2026-01-01",
-            dateModified,
           }),
         }}
       />
@@ -179,7 +172,7 @@ export default function EditorialCategoryPage({
             description: description,
             url: canonicalUrl,
             itemListOrder: "https://schema.org/ItemListOrderAscending",
-            itemListElement: stories.map((story: any, idx: number) => ({
+            itemListElement: stories.map((story, idx) => ({
               "@type": "ListItem",
               position: idx + 1,
               url: `${BASE_URL}/love-stories/${story.slug}`,
@@ -287,22 +280,27 @@ export default function EditorialCategoryPage({
                   Readers Inspired
                 </span>
               </div>
-              <div className="flex items-center gap-2 text-white/70">
-                <span className="text-[12px] sm:text-[13px] font-bold tracking-[0.08em] uppercase font-[Poppins]">
-                  Updated {new Date(dateModified).toLocaleDateString("en-US", { month: "long", year: "numeric" })}
-                </span>
-              </div>
+              {dateModified && (
+                <div className="flex items-center gap-2 text-white/70">
+                  <span className="text-[12px] sm:text-[13px] font-bold tracking-[0.08em] uppercase font-[Poppins]">
+                    Latest story {new Date(dateModified).toLocaleDateString("en-US", { month: "long", year: "numeric" })}
+                  </span>
+                </div>
+              )}
             </div>
           </div>
         </div>
       </section>
 
       {/* 2. FEATURED STORY */}
+      <p className="bg-[#FFFDF9] px-6 py-5 text-center text-sm leading-6 text-[#5A5552] sm:px-12">
+        These are original LoveVerse narratives inspired by relationship experiences. Characters and events may be adapted; each story includes an editorial note.
+      </p>
       {firstStory && (
         <section className="bg-[#FFFDF9] py-20 sm:py-28 lg:py-32 px-6 sm:px-12 lg:px-20">
           <div className="max-w-[1400px] mx-auto">
             <span className="text-[#B76E79] text-[11px] sm:text-[13px] font-bold tracking-[0.2em] uppercase font-[Poppins]">
-              Editor's Pick
+              Editor&apos;s Pick
             </span>
             <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-10 sm:gap-12 lg:gap-16 mt-8 items-center">
               <div className="relative h-[300px] sm:h-[400px] lg:h-[480px] overflow-hidden">
@@ -361,7 +359,7 @@ export default function EditorialCategoryPage({
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 lg:gap-12">
-            {stories.map((story: any, index: number) => (
+            {stories.map((story, index) => (
               <Link
                 key={index}
                 href={`/love-stories/${story.slug}`}
@@ -389,6 +387,9 @@ export default function EditorialCategoryPage({
                 >
                   {story.title}
                 </h3>
+                <p className="text-[#5A5552] text-[14px] leading-[1.7] font-[Poppins] font-light mb-3">
+                  {story.excerpt}
+                </p>
                 <span className="text-[#B76E79] text-[11px] font-bold tracking-[0.15em] uppercase font-[Poppins] group-hover:translate-x-2 transition-transform duration-500 inline-block">
                   Read Story →
                 </span>
@@ -402,16 +403,16 @@ export default function EditorialCategoryPage({
       <section className="bg-[#F6EEE7] py-20 sm:py-28 lg:py-32 px-6 sm:px-12 lg:px-20">
         <div className="max-w-[1400px] mx-auto">
           <span className="text-[#B76E79] text-[11px] sm:text-[13px] font-bold tracking-[0.2em] uppercase font-[Poppins]">
-            Most Read
+            Featured Stories
           </span>
           <h2
             className="text-[#171717] text-[32px] sm:text-[42px] lg:text-[52px] leading-[0.95] tracking-[-0.03em] font-black mt-3"
             style={{ fontFamily: "'Playfair Display', serif" }}
           >
-            Popular {title}
+            Explore More {title}
           </h2>
           <div className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-            {popular.map((story: any, index: number) => (
+            {popular.map((story, index) => (
               <Link
                 key={index}
                 href={`/love-stories/${story.slug}`}
@@ -554,9 +555,6 @@ export default function EditorialCategoryPage({
               <Link key={i} href={cat.slug} className="group flex items-center justify-between border-b border-[rgba(23,23,23,0.08)] pb-4 sm:pb-5">
                 <span className="text-[#171717] text-[20px] sm:text-[28px] lg:text-[36px] leading-[1.1] font-black tracking-[-0.02em] group-hover:text-[#B76E79] transition-colors duration-500" style={{ fontFamily: "'Playfair Display', serif" }}>{cat.name}</span>
                 <div className="flex items-center gap-4 sm:gap-6">
-                  {categoryCounts.find(c => c.slug === cat.slug)?.count && (
-                    <span className="text-[#B76E79] text-[14px] font-bold font-[Poppins] opacity-60">{categoryCounts.find(c => c.slug === cat.slug)!.count}</span>
-                  )}
                   <span className="text-[#B76E79] text-[16px] sm:text-[18px] group-hover:translate-x-2 transition-transform duration-500">→</span>
                 </div>
               </Link>

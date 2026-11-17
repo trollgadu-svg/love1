@@ -57,7 +57,7 @@ export default function HowItWorks() {
 
         <div className="mx-auto mt-16 max-w-2xl text-center">
           <p className="luxury-serif text-lg italic text-[#A0927E]">
-            From first click to finished link — most people build the whole surprise in under half an hour.
+            Include your occasion, reveal date and time zone in an enquiry. Confirm the preview and delivery schedule with the team before ordering.
           </p>
         </div>
       </div>

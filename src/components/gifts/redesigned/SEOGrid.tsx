@@ -1,9 +1,9 @@
 import Link from 'next/link'
-import { Gift, Heart, Sparkles, Star, Compass, BookOpen, Music, Camera, Coffee, Globe, Palette, Zap } from 'lucide-react'
+import { Heart, Sparkles, Star, Compass, BookOpen, Music, Camera, Coffee, Globe, Palette, Zap } from 'lucide-react'
 
 const categories = [
   { title: 'For Romantic Souls', href: '/gifts/personalized-romantic-gifts', icon: Heart, color: 'bg-rose-100 text-rose-600' },
-  { title: 'For Adventurers', href: '/gifts/experience-gifts-for-couples', icon: Compass, color: 'bg-amber-100 text-amber-600' },
+  { title: 'For Adventurers', href: '/gifts/experience-gifts', icon: Compass, color: 'bg-amber-100 text-amber-600' },
   { title: 'For Luxury Lovers', href: '/gifts/luxury-romantic-gifts', icon: Sparkles, color: 'bg-purple-100 text-purple-600' },
   { title: 'For Minimalists', href: '/gifts/soulmate-gifts', icon: Star, color: 'bg-sky-100 text-sky-600' },
   { title: 'For Sentimental', href: '/gifts/personalized-romantic-gifts', icon: BookOpen, color: 'bg-teal-100 text-teal-600' },

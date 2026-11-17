@@ -238,7 +238,7 @@ export default function GiftsForHusbandPage() {
     { title: 'Anniversary Gifts', href: '/gifts/anniversary-gifts', description: 'Milestone ideas with meaning and emotional weight.' },
     { title: 'Personalized Romantic Gifts', href: '/gifts/personalized-romantic-gifts', description: 'Small personal details that feel extra special.' },
     { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', description: 'Premium gift ideas with a refined finish.' },
-    { title: 'Experience Gifts for Couples', href: '/gifts/experience-gifts-for-couples', description: 'Shared moments that create lasting memories.' },
+    { title: 'Experience Gifts for Couples', href: '/gifts/experience-gifts', description: 'Shared moments that create lasting memories.' },
   ];
 
   const pageSections = [

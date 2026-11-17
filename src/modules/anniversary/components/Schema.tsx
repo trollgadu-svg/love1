@@ -1,3 +1,4 @@
+import { surprisePrices } from "@/lib/surprise-enquiry";
 import { faqItems } from "../data/faqs";
 import { BASE_URL, ANNI_URL } from "../data/config";
 
@@ -24,6 +25,15 @@ const serviceSchema = {
     "@type": "Organization",
     name: "LoveVerse",
     url: BASE_URL,
+  },
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Digital surprise website packages",
+    itemListElement: Object.entries(surprisePrices).map(([name, price]) => ({
+      "@type": "Offer", priceCurrency: "INR", price,
+      url: `${ANNI_URL}#pricing`,
+      itemOffered: { "@type": "Service", name: `${name} digital surprise website` },
+    })),
   },
   areaServed: "Worldwide",
   audience: {

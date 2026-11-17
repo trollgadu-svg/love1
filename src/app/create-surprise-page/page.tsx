@@ -1,3 +1,4 @@
+import SurpriseDirectory from "@/components/surprise/SurpriseDirectory";
 import type { Metadata } from "next";
 import Schema from "@/modules/create-surprise/schemas";
 import CreateSurpriseHero from "@/modules/create-surprise/components/CreateSurpriseHero";
@@ -22,7 +23,7 @@ const PAGE_URL = `${BASE_URL}/create-surprise-page`;
 export const metadata: Metadata = {
   title: "Create a Personalized Digital Surprise | LoveVerse",
   description:
-    "Create a personalized digital surprise for someone you love — birthday, anniversary or proposal. Add your photos and words, preview it, then share the private link.",
+    "Explore personalized birthday, anniversary and proposal surprise websites from INR 399. Try the demos and request a quote for your occasion and reveal date.",
   alternates: {
     canonical: PAGE_URL,
   },
@@ -43,7 +44,7 @@ export const metadata: Metadata = {
     siteName: "LoveVerse",
     title: "Create a Personalized Digital Surprise | LoveVerse",
     description:
-      "Create a personalized digital surprise for someone you love — birthday, anniversary or proposal. Add your photos and words, preview it, then share the private link.",
+      "Explore personalized birthday, anniversary and proposal surprise websites from INR 399. Try the demos and request a quote for your occasion and reveal date.",
     images: [
       {
         url: "/og/loveverse-og.jpg",
@@ -57,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Create a Personalized Digital Surprise | LoveVerse",
     description:
-      "Create a personalized digital surprise for someone you love — add your photos and words, preview it, then share the private link.",
+      "Explore personalized birthday, anniversary and proposal surprise websites from INR 399. Try the demos and request a quote for your occasion and reveal date.",
     images: ["/og/loveverse-og.jpg"],
   },
 };
@@ -68,6 +69,7 @@ export default function CreateSurprisePage() {
       <Schema />
       <main className="overflow-x-clip bg-[#0B0710] text-[#F4EFE6]">
         <CreateSurpriseHero />
+        <SurpriseDirectory />
         <ExperienceCards />
         <ExperienceSelector />
         <SurpriseLab />

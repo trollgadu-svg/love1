@@ -231,7 +231,7 @@ const budgetTiers = [
 const relatedLinks = [
   { title: 'Personalized Romantic Gifts', href: '/gifts/personalized-romantic-gifts' },
   { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts' },
-  { title: 'Experience Gifts for Couples', href: '/gifts/experience-gifts-for-couples' },
+  { title: 'Experience Gifts for Couples', href: '/gifts/experience-gifts' },
 ];
 
 const faqs = [

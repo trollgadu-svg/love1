@@ -74,7 +74,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "150+ Romantic Proposal Ideas (2026) | LoveVerse",
+    title: "Proposal Ideas for Her and Him | LoveVerse",
 
     description:
       "Explore romantic proposal ideas, luxury engagement setups, beach proposals, rooftop proposals, surprise proposal plans, speeches, decorations, and creative ways to pop the question.",
@@ -92,7 +92,7 @@ export const metadata: Metadata = {
         url: "/og/proposal-ideas.jpg",
         width: 1200,
         height: 630,
-        alt: "150+ Romantic Proposal Ideas | LoveVerse",
+        alt: "Romantic proposal ideas for couples | LoveVerse",
       },
     ],
   },
@@ -100,7 +100,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "150+ Romantic Proposal Ideas (2026) | LoveVerse",
+    title: "Proposal Ideas for Her and Him | LoveVerse",
 
     description:
       "Discover unforgettable proposal ideas, luxury engagement setups, speeches, decorations, and creative ways to propose.",

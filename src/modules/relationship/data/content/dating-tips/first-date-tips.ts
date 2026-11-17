@@ -972,8 +972,8 @@ const article: Article = {
         title: "Continue Your Dating Journey",
         links: [
           { id: "rl-1", title: "How to Flirt Naturally", href: "/relationship-advice/dating-tips/how-to-flirt", description: "Master the art of authentic flirting" },
-          { id: "rl-2", title: "Signs She Likes You", href: "/relationship-advice/love-and-attraction/signs-she-likes-you", description: "Learn to read her interest signals" },
-          { id: "rl-3", title: "Signs He Likes You", href: "/relationship-advice/love-and-attraction/signs-he-likes-you", description: "Learn to read his interest signals" },
+          { id: "rl-2", title: "Signs She Likes You", href: "/relationship-advice/dating-tips/signs-she-likes-you", description: "Learn to read her interest signals" },
+          { id: "rl-3", title: "Signs He Likes You", href: "/relationship-advice/dating-tips/signs-he-likes-you", description: "Learn to read his interest signals" },
           { id: "rl-4", title: "Relationship Communication Tips", href: "/relationship-advice/communication/relationship-communication-tips", description: "Build stronger communication skills" },
           { id: "rl-5", title: "Relationship Green Flags", href: "/relationship-advice/green-flags/green-flags-healthy-relationship", description: "Recognise signs of a healthy relationship" },
           { id: "rl-6", title: "Relationship Red Flags", href: "/relationship-advice/red-flags/relationship-red-flags", description: "Spot warning signs early" },

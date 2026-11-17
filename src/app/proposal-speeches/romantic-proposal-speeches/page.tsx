@@ -70,9 +70,9 @@ const faqItems = [
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "75 Romantic Proposal Speeches (2026) That Will Melt Their Heart | LoveVerse",
+  title: "Proposal Speech Examples: 75 Romantic Ideas | LoveVerse",
   description:
-    "Discover 75 romantic proposal speeches for every relationship. From short and sweet to emotional, luxury, beach, rooftop, anniversary and surprise proposals, find the perfect words to make your proposal unforgettable.",
+    "Read 75 romantic proposal speech examples, from short and sweet to emotional and beach proposals. Get tips to write words that fit your own story.",
   keywords: [
     "romantic proposal speeches",
     "romantic proposal speech",
@@ -108,9 +108,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "75 Romantic Proposal Speeches (2026) That Will Melt Their Heart | LoveVerse",
+    title: "Proposal Speech Examples: 75 Romantic Ideas | LoveVerse",
     description:
-      "Discover 75 romantic proposal speeches for every relationship. From short and sweet to emotional, luxury, beach, rooftop, anniversary and surprise proposals, find the perfect words to make your proposal unforgettable.",
+      "Read 75 romantic proposal speech examples, from short and sweet to emotional and beach proposals. Get tips to write words that fit your own story.",
     url: PAGE_URL,
     siteName: "LoveVerse",
     locale: "en_US",
@@ -126,9 +126,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "75 Romantic Proposal Speeches (2026) That Will Melt Their Heart | LoveVerse",
+    title: "Proposal Speech Examples: 75 Romantic Ideas | LoveVerse",
     description:
-      "Discover 75 romantic proposal speeches for every relationship. Find the perfect words to make your proposal unforgettable.",
+      "Read 75 romantic proposal speech examples and get tips to write words that fit your own story.",
     images: [`${SITE_URL}/og/proposal-speeches.jpg`],
   },
   other: {

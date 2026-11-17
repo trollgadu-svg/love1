@@ -272,7 +272,7 @@ const relatedGuides = [
   { label: "Long-Distance Gifts", href: "/gifts/long-distance-gifts" },
   { label: "Anniversary Gifts", href: "/gifts/anniversary-gifts" },
   { label: "Birthday Gifts", href: "/gifts/birthday-gifts" },
-  { label: "Experience Gifts for Couples", href: "/gifts/experience-gifts-for-couples" },
+  { label: "Experience Gifts for Couples", href: "/gifts/experience-gifts" },
   { label: "Luxury Romantic Gifts", href: "/gifts/luxury-romantic-gifts" },
   { label: "Gifts Under 500", href: "/gifts/under-500" },
   { label: "Gifts Under 2000", href: "/gifts/under-2000" },

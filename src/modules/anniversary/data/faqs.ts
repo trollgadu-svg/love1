@@ -1,6 +1,11 @@
+import { surprisePrices } from "@/lib/surprise-enquiry";
 import type { FaqItem } from "../types";
 
 export const faqItems: FaqItem[] = [
+  {
+    question: "How much does a personalized surprise website cost?",
+    answer: `Essential is INR ${surprisePrices.Essential}, Premium is INR ${surprisePrices.Premium}, and Signature is INR ${surprisePrices.Signature}. Custom work is quoted separately. US dollar figures beside the packages are approximate. Request an enquiry and confirm scope, delivery, hosting, revisions and payment details before ordering.`,
+  },
   {
     question: "What is a digital anniversary surprise?",
     answer:
@@ -29,7 +34,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "Can I create a private anniversary website?",
     answer:
-      "Yes. Every LoveVerse surprise lives behind a private, unlisted link. On Premium and above you can also add a password so only your partner can ever open it.",
+      "A personal shareable link is not a password: anyone receiving or forwarding it may be able to open the page. Ask about the access settings available for your package, the hosting period and removal process before sharing sensitive media.",
   },
   {
     question: "Can I share it with my partner?",
@@ -49,7 +54,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "How quickly will I receive my surprise?",
     answer:
-      "Most surprises are ready to be reviewed within the same day once you've shared your memories and details. Complex, fully custom experiences take a little longer, depending on the scope you choose.",
+      "Delivery depends on the selected package, custom work and when your details are ready. Include your reveal date and the recipient's time zone in the enquiry, and ask the team to confirm availability and a preview date before ordering. The demos are examples, rather than an instant published page.",
   },
   {
     question: "Can I create an anniversary surprise for a long distance relationship?",

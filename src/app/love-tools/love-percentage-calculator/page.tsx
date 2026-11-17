@@ -33,6 +33,7 @@ import {
   Quote,
 } from "lucide-react";
 import SectionDivider from "@/components/common/SectionDivider";
+import NextLink from "next/link";
 
 /* ---------- COMPATIBILITY ALGORITHM ---------- */
 function calculateLoveScore(name1: string, name2: string): number {
@@ -80,7 +81,7 @@ function calculateLoveScore(name1: string, name2: string): number {
   // Factor 5: Name energy (based on first letter)
   const firstLetterScore = n1[0] === n2[0] ? 90 : 60 + Math.abs(n1.charCodeAt(0) - n2.charCodeAt(0)) % 30;
 
-  // Weighted calculation with some randomness for fun
+  // Weighted calculation from name patterns
   const baseScore = Math.round(
     overlapScore * 0.25 +
     lengthScore * 0.15 +
@@ -98,11 +99,11 @@ function calculateLoveScore(name1: string, name2: string): number {
 
 /* ---------- COMPATIBILITY LEVELS ---------- */
 const COMPATIBILITY_LEVELS = [
-  { min: 90, max: 100, label: "Soulmate Match", emoji: "💖", color: "#f472b6", description: "You and your partner share exceptional emotional compatibility and strong relationship potential. Your personalities complement each other naturally." },
-  { min: 75, max: 89, label: "Excellent Compatibility", emoji: "💕", color: "#60a5fa", description: "A healthy and promising relationship with strong communication and affection. You have a solid foundation for a lasting connection." },
-  { min: 60, max: 74, label: "Strong Connection", emoji: "💗", color: "#34d399", description: "There is potential for a lasting relationship with mutual effort and understanding. Your bond can grow stronger over time." },
-  { min: 40, max: 59, label: "Growing Relationship", emoji: "💛", color: "#fbbf24", description: "Focus on communication and emotional support to strengthen your bond. With effort, your connection can deepen significantly." },
-  { min: 0, max: 39, label: "Opposites Attract", emoji: "💜", color: "#a78bfa", description: "Differences may create challenges but can also lead to exciting growth and learning. Your unique dynamic keeps things interesting." },
+  { min: 90, max: 100, label: "Soulmate Match", emoji: "💖", color: "#f472b6", description: "A high score from this name-pattern game. It cannot tell you how compatible you are in real life." },
+  { min: 75, max: 89, label: "Excellent Compatibility", emoji: "💕", color: "#60a5fa", description: "Your names produced a high playful score. Use it to start a conversation, not to judge your relationship." },
+  { min: 60, max: 74, label: "Strong Connection", emoji: "💗", color: "#34d399", description: "A mid-range name score. Trust and connection depend on what you do together, not the letters in your names." },
+  { min: 40, max: 59, label: "Growing Relationship", emoji: "💛", color: "#fbbf24", description: "A lower name score that says nothing about the quality or future of your relationship." },
+  { min: 0, max: 39, label: "Opposites Attract", emoji: "💜", color: "#a78bfa", description: "The names scored lower in this game. Real compatibility cannot be measured by this result." },
 ];
 
 function getCompatibilityLevel(score: number) {
@@ -426,7 +427,7 @@ function GlassCard({
 }
 
 /* ---------- ANIMATED BAR ---------- */
-function AnimatedBar({ label, value, color, icon }: { label: string; value: number; color: string; icon: string }) {
+function AnimatedBar({ label, value, icon }: { label: string; value: number; color: string; icon: string }) {
   const [width, setWidth] = useState(0);
   useEffect(() => {
     const timer = setTimeout(() => setWidth(value), 500);
@@ -591,7 +592,7 @@ export default function LovePercentageCalculatorPage() {
             applicationCategory: "EntertainmentApplication",
             operatingSystem: "Web",
             description:
-              "Calculate your love compatibility score instantly with LoveVerse's free Love Percentage Calculator. Discover relationship insights, romantic match percentages and fun compatibility results.",
+              "Enter two names for a free, playful love percentage and a name-pattern breakdown. Results are for entertainment only.",
             url: "https://www.myloveverse.com/love-tools/love-percentage-calculator",
             offers: {
               "@type": "Offer",
@@ -725,7 +726,7 @@ export default function LovePercentageCalculatorPage() {
 
                 {/* DESCRIPTION */}
                 <p className="text-white/50 text-[13px] sm:text-[18px] leading-relaxed max-w-xl font-medium mb-6 sm:mb-8">
-                  Discover your love compatibility score instantly. Enter your name and your partner's name to reveal your romantic match percentage and relationship insights.
+                  Enter your name and your partner&apos;s name to get a playful love percentage and see how the name-pattern score is calculated.
                 </p>
 
                 {/* TRUST BADGES */}
@@ -798,7 +799,7 @@ export default function LovePercentageCalculatorPage() {
                       </div>
                       <div>
                         <label htmlFor="name2-input" className="block text-left text-white/40 text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1 sm:mb-2">
-                          Partner's Name
+                          Partner&apos;s Name
                         </label>
                         <input
                           id="name2-input"
@@ -882,6 +883,9 @@ export default function LovePercentageCalculatorPage() {
                   {/* Description */}
                   <p className="text-white/60 text-[12px] sm:text-sm leading-relaxed max-w-6xl mx-auto font-medium mt-2 sm:mt-3 px-2 sm:px-0">
                     {level?.description}
+                  </p>
+                  <p className="text-white/50 text-[11px] sm:text-xs leading-relaxed max-w-2xl mx-auto mt-3 px-2 sm:px-0">
+                    For entertainment only. This score and the breakdown below come from name patterns, not an assessment of your relationship.
                   </p>
                 </div>
 
@@ -1226,12 +1230,12 @@ export default function LovePercentageCalculatorPage() {
               </div>
               {/* Internal Link */}
               <div className="text-center mt-6 sm:mt-8">
-                <a
+                <NextLink
                   href="/relationship-advice"
                   className="inline-flex items-center gap-2 text-rose-300 hover:text-rose-200 text-xs sm:text-sm font-bold transition-all duration-300 hover:gap-3"
                 >
                   Explore more relationship advice guides <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
-                </a>
+                </NextLink>
               </div>
             </GlassCard>
           </div>
@@ -1252,7 +1256,7 @@ export default function LovePercentageCalculatorPage() {
                   </span>
                 </h2>
                 <p className="text-white/50 text-[13px] sm:text-[16px] max-w-6xl mx-auto font-medium px-2 sm:px-0">
-                  Let's separate fact from fiction when it comes to love percentage calculators and relationship compatibility.
+                  Let&apos;s separate fact from fiction when it comes to love percentage calculators and relationship compatibility.
                 </p>
               </div>
               <div className="space-y-3 sm:space-y-4">
@@ -1311,24 +1315,24 @@ export default function LovePercentageCalculatorPage() {
               </div>
               {/* Internal Links */}
               <div className="text-center mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
-                <a
+                <NextLink
                   href="/relationship-advice"
                   className="inline-flex items-center gap-2 text-rose-300 hover:text-rose-200 text-xs sm:text-sm font-bold transition-all duration-300 hover:gap-3"
                 >
                   Relationship Advice <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
-                </a>
-                <a
+                </NextLink>
+                <NextLink
                   href="/love-tools/relationship-compatibility-test"
                   className="inline-flex items-center gap-2 text-amber-300 hover:text-amber-200 text-xs sm:text-sm font-bold transition-all duration-300 hover:gap-3"
                 >
                   Take Our Compatibility Quiz <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
-                </a>
-                <a
+                </NextLink>
+                <NextLink
                   href="/love-tools/red-flag-test"
                   className="inline-flex items-center gap-2 text-emerald-300 hover:text-emerald-200 text-xs sm:text-sm font-bold transition-all duration-300 hover:gap-3"
                 >
                   Red Flag Test <ArrowRight className="w-3 h-3 sm:w-4 sm:h-4" />
-                </a>
+                </NextLink>
               </div>
             </GlassCard>
           </div>
@@ -1357,7 +1361,7 @@ export default function LovePercentageCalculatorPage() {
                   <strong className="text-white/80">Entertainment Disclaimer:</strong> This calculator is intended for entertainment purposes only. The compatibility results generated are based on a creative pattern-matching algorithm and should not be considered scientifically valid or used as a basis for real relationship decisions.
                 </p>
                 <p>
-                  <strong className="text-white/80">How Scores Are Calculated:</strong> The algorithm analyzes five factors: character overlap between names (25%), name length harmony (15%), vowel-consonant balance (15%), letter position matching (25%), and first-letter energy patterns (20%). A small deterministic "magic" factor adds uniqueness to each result.
+                  <strong className="text-white/80">How Scores Are Calculated:</strong> The algorithm analyzes five factors: character overlap between names (25%), name length harmony (15%), vowel-consonant balance (15%), letter position matching (25%), and first-letter energy patterns (20%). A small deterministic &quot;magic&quot; factor adds uniqueness to each result.
                 </p>
                 <p>
                   <strong className="text-white/80">Relationship Advice Disclaimer:</strong> The content on this page, including the tips and relationship factors discussed, is for informational and educational purposes. It does not constitute professional relationship advice. For serious relationship concerns, we recommend consulting a licensed relationship counselor or therapist.
@@ -1499,7 +1503,7 @@ export default function LovePercentageCalculatorPage() {
                   </span>
                 </h2>
                 <p className="text-white/50 text-[13px] sm:text-[17px] max-w-6xl mx-auto mb-5 sm:mb-8 font-medium px-2 sm:px-0">
-                  Explore LoveVerse's collection of quizzes, compatibility tests and relationship tools to deepen your understanding of love and connection.
+                  Explore LoveVerse&apos;s collection of quizzes, compatibility tests and relationship tools to deepen your understanding of love and connection.
                 </p>
                 <a
                   href="/love-tools"

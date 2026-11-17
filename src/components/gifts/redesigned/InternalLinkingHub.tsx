@@ -11,7 +11,7 @@ const seoLinks = [
   { title: 'Apology Gifts', href: '/gifts/apology-gifts' },
   { title: 'Long Distance Gifts', href: '/gifts/long-distance-gifts' },
   { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts' },
-  { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples' },
+  { title: 'Experience Gifts', href: '/gifts/experience-gifts' },
   { title: 'Valentine Gifts', href: '/gifts/valentines-day-gifts' },
   { title: 'Proposal Gifts', href: '/gifts/proposal-gifts' },
   { title: 'Wedding Gifts', href: '/gifts/wedding-gifts' },

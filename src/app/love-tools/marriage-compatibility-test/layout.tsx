@@ -3,11 +3,10 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:
-    "Free Marriage Compatibility Test | Check Marriage Compatibility & Relationship Readiness | LoveVerse",
+  title: "Marriage Compatibility Test: 30 Questions | LoveVerse",
 
   description:
-    "Take our free marriage compatibility test to check relationship readiness, marriage compatibility, and compatibility test for marriage. Explore communication, trust, finances, values, and long-term compatibility in minutes.",
+    "Take a free 30-question marriage compatibility test about communication, trust, finances, family values and future plans. Compare results and discuss them together.",
 
   keywords: [
     "marriage compatibility test",
@@ -66,11 +65,10 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title:
-      "Free Marriage Compatibility Test | LoveVerse",
+    title: "Marriage Compatibility Test: 30 Questions | LoveVerse",
 
     description:
-      "Check your marriage compatibility, relationship readiness, and compatibility test for marriage with instant insights into trust, values, money, and future goals.",
+      "Explore communication, trust, money, family values and future plans with a free 30-question couples quiz.",
 
     url:
       "https://www.myloveverse.com/love-tools/marriage-compatibility-test",
@@ -94,10 +92,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Free Marriage Compatibility Test | Check Marriage Compatibility & Relationship Readiness | LoveVerse",
+    title: "Marriage Compatibility Test: 30 Questions | LoveVerse",
 
     description:
-      "Try the free marriage compatibility test to evaluate marriage compatibility, relationship readiness, and long-term compatibility with your partner.",
+      "Discuss trust, finances, values and future goals with a free 30-question marriage compatibility quiz.",
 
     images: ["/og/marriage-compatibility-test.jpg"],
   },

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Zodiac Compatibility Calculator | Free Love Match by Birth Date | LoveVerse",
+  title: "Birthday Compatibility Calculator by Zodiac Sign | LoveVerse",
 
   description:
-    "Check zodiac compatibility by birth date with the free LoveVerse zodiac compatibility calculator. Compare love match, romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
+    "Enter two birthdays to compare zodiac signs and explore an entertainment-only birthday compatibility reading, including romance and communication themes.",
 
   keywords: [
     "zodiac compatibility",
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
   category: "Relationships",
 
   openGraph: {
-    title: "Zodiac Compatibility Calculator | Free Love Match by Birth Date | LoveVerse",
+    title: "Birthday Compatibility Calculator by Zodiac Sign | LoveVerse",
     description:
-      "Check zodiac compatibility by birth date with the free LoveVerse zodiac compatibility calculator. Compare love match, romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
+      "Compare two birthdays and zodiac signs with an entertainment-only compatibility reading.",
     url:
       "https://www.myloveverse.com/love-tools/zodiac-compatibility-calculator",
     siteName: "LoveVerse",
@@ -65,9 +65,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Zodiac Compatibility Calculator | Free Love Match by Birth Date | LoveVerse",
+    title: "Birthday Compatibility Calculator by Zodiac Sign | LoveVerse",
     description:
-      "Check zodiac compatibility by birth date with the free LoveVerse zodiac compatibility calculator. Compare love match, romance, trust, communication, passion, and marriage compatibility for any birthday compatibility test.",
+      "Compare two birthdays and zodiac signs with an entertainment-only compatibility reading.",
     images: ["/og/love-tools.jpg"],
   },
 };

@@ -24,7 +24,9 @@
  */
 
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Link from "next/link";
+import { GuideDirectory, GuideDirectoryContent } from "@/modules/relationship/components/GuideDirectory/GuideDirectory";
 import {
   AdviceLayout
 } from "@/modules/relationship/layouts";
@@ -299,6 +301,10 @@ export default function RelationshipAdviceHomePage() {
   const latest = getLatestArticles(4);
   const categories = getAllCategories();
   const allArticles = getAllArticles();
+  const guideDirectory = {
+    categories: categories.map(({ slug, name, description }) => ({ slug, name, description })),
+    articles: allArticles.map(({ slug, title, excerpt, category }) => ({ slug, title, excerpt, categorySlug: category.slug })),
+  };
 
   const totalArticles = allArticles.length;
   const totalCategories = categories.length;
@@ -681,6 +687,10 @@ export default function RelationshipAdviceHomePage() {
       {/* ================================================================ */}
       {/* SECTION 8 — Browse by Situation (pill buttons)                    */}
       {/* ================================================================ */}
+      <Suspense fallback={<GuideDirectoryContent {...guideDirectory} />}>
+        <GuideDirectory {...guideDirectory} />
+      </Suspense>
+
       <section aria-label="Browse by situation" className="mb-16 sm:mb-20">
         <div className="flex items-center gap-3 mb-8">
           <div className="w-1 h-6 bg-gradient-to-b from-rose-400 to-purple-400 rounded-full" />
@@ -745,8 +755,8 @@ export default function RelationshipAdviceHomePage() {
             </svg>
             <blockquote>
               <p className="text-2xl sm:text-3xl lg:text-4xl text-white font-light leading-relaxed mb-6 max-w-3xl mx-auto">
-                "The quality of your relationships determines the quality of your life. Healthy love doesn't
-                happen by accident — it is built, nurtured, and protected with intention."
+                &ldquo;The quality of your relationships shapes the quality of your life. Healthy love grows
+                through care, respect, and the choices you make together.&rdquo;
               </p>
             </blockquote>
             <div className="flex items-center justify-center gap-2 text-sm text-white/30">
@@ -892,39 +902,7 @@ export default function RelationshipAdviceHomePage() {
       {/* ================================================================ */}
       {/* SECTION 16 — Luxury Newsletter                                   */}
       {/* ================================================================ */}
-      <section aria-label="Newsletter signup" className="mb-16 sm:mb-20">
-        <div className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-white/[0.01] p-8 sm:p-10 lg:p-12 overflow-hidden backdrop-blur-sm">
-          <div className="absolute inset-0 opacity-10">
-            <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-rose-500/20 blur-[80px]" />
-          </div>
-          <div className="relative z-10 max-w-lg mx-auto text-center">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-rose-500/20 to-purple-500/20 flex items-center justify-center mx-auto mb-4">
-              <svg className="w-6 h-6 text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
-              </svg>
-            </div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
-              Get Weekly Relationship Insights
-            </h2>
-            <p className="text-white/50 mb-6">
-              Practical advice delivered to your inbox every week. Free, no spam, unsubscribe anytime.
-            </p>
-            <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" action="#">
-              <input
-                type="email"
-                placeholder="Enter your email"
-                className="flex-1 px-4 py-3 rounded-xl border border-white/10 bg-white/[0.03] text-white placeholder-white/30 focus:outline-none focus:border-rose-500/50 focus:ring-2 focus:ring-rose-500/10 transition-all backdrop-blur-sm"
-              />
-              <button
-                type="submit"
-                className="px-6 py-3 rounded-xl bg-gradient-to-r from-rose-500 to-pink-500 text-white font-semibold hover:from-rose-400 hover:to-pink-400 transition-all duration-300 shadow-lg shadow-rose-500/20"
-              >
-                Subscribe
-              </button>
-            </form>
-          </div>
-        </div>
-      </section>
+      <NewsletterCard />
 
       {/* ================================================================ */}
       {/* SECTION 17 — Final CTA                                           */}

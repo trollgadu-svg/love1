@@ -322,7 +322,7 @@ const article: Article = {
             id: "situations-first-date",
             title: "On a First Date",
             content:
-              "A first date is a flirting context both people have agreed to. Focus on establishing rapport, chemistry, and intention. Balanced self-disclosure, light teasing, genuine compliments, and calibrated physical escalation are your tools. End the date before it becomes a marathon — two hours is ideal for a first meeting. Leave them wanting more. For more, see our guides on <a href=\"/relationship-advice/first-date/first-date-questions\">first date questions</a> and <a href=\"/relationship-advice/first-date/how-to-plan-a-first-date\">how to plan a first date</a>."
+              "A first date gives you a chance to discover whether you enjoy each other's company. Ask questions, share a little about yourself, and notice whether interest is mutual. Agreeing to a date does not imply consent to touch or further intimacy; ask and respect the answer. Choose a length and setting that feel comfortable for both of you. For more, see our guides on <a href=\"/relationship-advice/dating-tips/first-date-questions\">first date questions</a> and <a href=\"/relationship-advice/dating-tips/how-to-plan-a-first-date\">how to plan a first date</a>."
           },
           {
             id: "situations-long-distance",

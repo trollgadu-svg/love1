@@ -73,7 +73,8 @@ function buildMetadata(input: BaseMetaInput): Metadata {
 
   const normalizedTitle = normalizeTitleForMetadata(input.title, {
     appendBrand: true,
-    maxLength: 60,
+    // Keep the complete editorial title; display truncation belongs to the search engine.
+    maxLength: Number.MAX_SAFE_INTEGER,
   });
 
   return {
@@ -132,7 +133,7 @@ export function buildHubMetadata(): Metadata {
   return buildMetadata({
     title: "Relationship Advice & Communication Tips | LoveVerse",
     description:
-      "Get expert relationship advice on communication, trust, dating, breakups, attachment styles, boundaries, and healthy love for couples.",
+      "Find practical relationship guides on communication, trust, dating, boundaries and breakups. Browse by topic and choose a step to try together.",
     canonical: HUB_URL,
     ogImageAlt: "LoveVerse Relationship Advice Hub",
     keywords: [
@@ -367,7 +368,7 @@ export function buildWebsiteSchema(url?: string, description?: string): JsonLd {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: `${url ?? HUB_URL}?q={search_term_string}`,
+        urlTemplate: `${HUB_URL}?search={search_term_string}`,
       },
       "query-input": "required name=search_term_string",
     },

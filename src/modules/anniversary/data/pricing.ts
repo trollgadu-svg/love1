@@ -1,12 +1,13 @@
+import { surprisePrices } from "@/lib/surprise-enquiry";
 import type { PackagePlan } from "../types";
 
-// NOTE: Prices are shown as one-time payments. No conflicting pricing exists.
+// One-time INR prices shared across public surprise packages.
 // No fake aggregateRating or offers data is created.
 
 export const packages: PackagePlan[] = [
   {
     name: "Essential",
-    price: "\u20B9999",
+    price: `₹${surprisePrices.Essential.toLocaleString("en-IN")}`,
     tagline: "For a beautiful simple surprise.",
     highlight: false,
     popular: false,
@@ -18,13 +19,13 @@ export const packages: PackagePlan[] = [
       "Countdown timer",
       "Mobile responsive design",
       "Private secure link",
-      "Lifetime access",
+      "Hosting duration confirmed with your quote",
     ],
     cta: "Get Started",
   },
   {
     name: "Premium",
-    price: "\u20B92,499",
+    price: `₹${surprisePrices.Premium.toLocaleString("en-IN")}`,
     tagline: "For a complete anniversary story.",
     highlight: true,
     popular: true,
@@ -44,7 +45,7 @@ export const packages: PackagePlan[] = [
   },
   {
     name: "Signature",
-    price: "\u20B94,999",
+    price: `₹${surprisePrices.Signature.toLocaleString("en-IN")}`,
     tagline: "For an unforgettable cinematic experience.",
     highlight: false,
     popular: false,
@@ -57,7 +58,7 @@ export const packages: PackagePlan[] = [
       "Animated timeline",
       "Gift reveal animation",
       "Confetti celebration",
-      "Lifetime updates",
+      "Updates agreed with your quote",
       "VIP support",
     ],
     cta: "Go Signature",

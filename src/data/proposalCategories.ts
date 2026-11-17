@@ -565,13 +565,13 @@ export const proposalCategories: Record<ProposalCategoryId, ProposalCategoryConf
     subheading:
       "From creative setups to unexpected moments, explore unique ways to pop the question with a memorable surprise that will leave them speechless.",
     introText:
-      "Surprise proposals are all about the thrill of the unexpected — transforming an ordinary day into an extraordinary memory. Whether it is a hidden ring box reveal during a casual dinner, a flash mob in a public square, or a cinematic cinema hall surprise, these proposals rely on the element of shock and delight to create an unforgettable emotional moment. The best surprise proposals are carefully choreographed to feel completely natural, with every detail planned to maximize the 'wow' factor while keeping your partner blissfully unaware. From the moment of confusion to the dawning realization and the flood of tears and joy, a surprise proposal is a masterclass in emotional storytelling.",
+      "A surprise proposal works best when the timing is unexpected and the commitment has already been discussed. Choose a private ring-box reveal, a familiar cafe date, a welcome-home moment or a digital memory page to match your partner's preferences. Start with one meaningful memory, keep the ring secure until you are ready to ask, and prepare a simple backup if travel, weather or a venue changes your plans. The guides below compare settings and help you plan the reveal, message and celebration.",
     planningTips: [
       "The key to a great surprise is normalcy — keep the lead-up to the proposal as routine as possible to avoid suspicion.",
       "Enlist a trusted network of helpers — friends, family, venue staff, and photographers must all be coordinated without your partner knowing.",
       "Choose a cover story that feels natural — a regular date night, a casual walk, or a routine outing works better than an elaborate excuse.",
       "Prepare for any reaction — surprise can trigger overwhelming emotions, from tears and laughter to speechlessness. Be ready to hold space for whatever comes.",
-      "Hidden photography is essential — the moment of realization is priceless and can only be captured if the photographer remains undetected.",
+      "Photography is optional — agree on your partner's privacy preferences and ask the venue about photography rules before arranging a photographer.",
       "Have a post-surprise plan — after the emotional high, your partner may need a quiet moment to process. Plan for a calm celebration afterward.",
       "Practice your timing — the surprise reveal should have a clear, dramatic moment where confusion turns into understanding. Rehearse this transition.",
     ],
@@ -610,7 +610,7 @@ export const proposalCategories: Record<ProposalCategoryId, ProposalCategoryConf
       { label: "Key Element", value: "Authentic normalcy before the reveal" },
       { label: "Backup Essential", value: "Flexible timing and alternative plans" },
       { label: "Average Planning Time", value: "3–5 weeks" },
-      { label: "Photography", value: "Undetected hidden photographer is critical" },
+      { label: "Photography", value: "Agree on privacy and photo preferences" },
     ],
     faqs: [
       {

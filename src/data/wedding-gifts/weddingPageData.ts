@@ -441,5 +441,5 @@ export const budgetGuidance = [
 export const relatedGuides: WeddingGuide[] = [
   { label: 'Personalized Gift Ideas', href: '/gifts/personalized-romantic-gifts', description: 'Custom keepsakes with more personal meaning.' },
   { label: 'Luxury Gift Ideas', href: '/gifts/luxury-romantic-gifts', description: 'Refined choices for meaningful milestones.' },
-  { label: 'Experience Gifts for Couples', href: '/gifts/experience-gifts-for-couples', description: 'Shared activities that create lasting memories.' },
+  { label: 'Experience Gifts for Couples', href: '/gifts/experience-gifts', description: 'Shared activities that create lasting memories.' },
 ];

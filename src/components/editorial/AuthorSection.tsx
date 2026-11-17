@@ -12,7 +12,7 @@ export default function AuthorSection({ story }: AuthorSectionProps) {
         month: "long",
         day: "numeric",
       })
-    : "June 1, 2026";
+    : null;
 
   const dateModified = story.dateModified
     ? new Date(story.dateModified).toLocaleDateString("en-US", {
@@ -84,7 +84,7 @@ export default function AuthorSection({ story }: AuthorSectionProps) {
                 Last Updated
               </p>
               <p className="text-[#171717] text-[15px] sm:text-[16px] font-semibold font-[Poppins]">
-                {dateModified ?? datePublished}
+                {dateModified ?? datePublished ?? "Date not listed"}
               </p>
             </div>
             <div>

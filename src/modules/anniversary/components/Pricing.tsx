@@ -1,5 +1,7 @@
 "use client";
 
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
+import SurprisePriceNote, { SurpriseUsdPrice } from "@/components/surprise/SurprisePriceNote";
 import { motion } from "framer-motion";
 import { Check, Crown, Sparkles } from "lucide-react";
 import { packages } from "../data/pricing";
@@ -29,6 +31,8 @@ export default function Pricing() {
           </p>
         </div>
 
+        <SurprisePriceNote />
+
         <motion.div
           variants={staggerContainer}
           initial="hidden"
@@ -57,7 +61,7 @@ export default function Pricing() {
               <p className="mt-1 text-sm text-[#6d6455]">{pkg.tagline}</p>
 
               <p className="mt-6 font-playfair text-4xl font-extrabold text-[#3a1726]">
-                {pkg.price}
+                {pkg.price}<SurpriseUsdPrice plan={pkg.name} />
                 {pkg.price !== "Custom" && <span className="text-base font-normal text-[#6d6455]"> / one-time</span>}
               </p>
 
@@ -71,7 +75,7 @@ export default function Pricing() {
               </ul>
 
               <a
-                href="#instagram"
+                href={surpriseEnquiryHref("anniversary", pkg.name, "anniversary-surprise")}
                 className={`mt-7 inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-colors ${
                   pkg.popular
                     ? "bg-[#8b3a5a] text-[#fff9f5] hover:bg-[#7a2f4d]"

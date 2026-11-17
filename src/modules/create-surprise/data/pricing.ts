@@ -1,3 +1,4 @@
+import { surprisePrices } from "@/lib/surprise-enquiry";
 import type { PackageTier } from "../types";
 
 // Pricing is sourced from the existing LoveVerse configuration
@@ -6,7 +7,7 @@ import type { PackageTier } from "../types";
 export const packages: PackageTier[] = [
   {
     name: "Essential",
-    price: "₹999",
+    price: `₹${surprisePrices.Essential.toLocaleString("en-IN")}`,
     period: "one-time",
     description: "A beautiful, private surprise page with the essentials done properly.",
     features: [
@@ -23,7 +24,7 @@ export const packages: PackageTier[] = [
   },
   {
     name: "Premium",
-    price: "₹2,499",
+    price: `₹${surprisePrices.Premium.toLocaleString("en-IN")}`,
     period: "one-time",
     description: "The full experience. Music, a timeline, and pacing that makes it feel inevitable.",
     features: [
@@ -40,7 +41,7 @@ export const packages: PackageTier[] = [
   },
   {
     name: "Signature",
-    price: "₹4,999",
+    price: `₹${surprisePrices.Signature.toLocaleString("en-IN")}`,
     period: "one-time",
     description: "Designed like a film. Video, custom styling, and the cinematic reveal.",
     features: [

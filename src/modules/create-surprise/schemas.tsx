@@ -1,3 +1,4 @@
+import { surprisePrices } from "@/lib/surprise-enquiry";
 import { BASE_URL, CREATE_SURPRISE_URL, INSTAGRAM_URL } from "./data/config";
 import { faqItems } from "./data/faqs";
 
@@ -49,25 +50,12 @@ const serviceSchema = {
   },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "LoveVerse Surprise Plans",
-    itemListElement: [
-      {
-        "@type": "Offer",
-        itemOffered: { "@type": "Service", name: "Essential Surprise" },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: { "@type": "Service", name: "Premium Surprise" },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: { "@type": "Service", name: "Signature Surprise" },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: { "@type": "Service", name: "Custom Surprise" },
-      },
-    ],
+    name: "Digital surprise website packages",
+    itemListElement: Object.entries(surprisePrices).map(([name, price]) => ({
+      "@type": "Offer", priceCurrency: "INR", price,
+      url: `${CREATE_SURPRISE_URL}#pricing`,
+      itemOffered: { "@type": "Service", name: `${name} digital surprise website` },
+    })),
   },
 };
 

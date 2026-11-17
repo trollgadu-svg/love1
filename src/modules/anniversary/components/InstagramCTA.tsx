@@ -53,7 +53,7 @@ export default function InstagramCTA() {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
             <p className="mt-4 text-sm text-[#6d6455]">
-              Usually replies within a few minutes.
+              We aim to reply within 1?2 business days.
             </p>
           </div>
         </motion.div>

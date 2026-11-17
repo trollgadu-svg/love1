@@ -3,11 +3,10 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
 
-  title:
-    "Compatibility Test for Couples | Free Relationship Compatibility Test & Partner Quiz | LoveVerse",
+  title: "Compatibility Test for Couples: 23-Question Quiz | LoveVerse",
 
   description:
-    "Take our free compatibility test for couples and relationship compatibility test to check your connection, trust, communication, emotional compatibility, and long-term relationship potential.",
+    "Take a free 23-question compatibility test for couples. Reflect on communication, trust, values and shared goals, then see your results and conversation prompts.",
 
   keywords: [
     "compatibility test",
@@ -69,11 +68,10 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title:
-      "Compatibility Test for Couples | Free Relationship Compatibility Test | LoveVerse",
+    title: "Compatibility Test for Couples: 23-Question Quiz | LoveVerse",
 
     description:
-      "Discover your compatibility score with our free compatibility test for couples and relationship compatibility test. Explore trust, communication, emotional connection, and long-term potential.",
+      "Answer 23 questions about communication, trust, values and shared goals. See your results and use them to start a conversation together.",
 
     url:
       "https://www.myloveverse.com/love-tools/relationship-compatibility-test",
@@ -97,10 +95,10 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
 
-    title: "Compatibility Test for Couples | Free Relationship Compatibility Test | LoveVerse",
+    title: "Compatibility Test for Couples: 23-Question Quiz | LoveVerse",
 
     description:
-      "Take our free compatibility test for couples and relationship compatibility test to get instant insight into your trust, communication, and long-term compatibility.",
+      "Try a free 23-question couples quiz about trust, communication, values and goals.",
 
     images: ["/og/relationship-compatibility-test.jpg"],
   },

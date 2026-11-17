@@ -1,3 +1,4 @@
+import SurpriseEnquiryForm from "@/components/surprise/SurpriseEnquiryForm";
 import type { Metadata } from "next";
 import { Mail, MessageCircle, Heart, Sparkles, Clock, HelpCircle, BookOpen, Share2, Star, Shield, CheckCircle, Users, Award, Globe, ExternalLink, ArrowRight } from "lucide-react"
 import Link from "next/link";
@@ -155,6 +156,7 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+      <SurpriseEnquiryForm />
       <SectionDivider/>
 
       {/* ===== TRUST INDICATORS BAR ===== */}

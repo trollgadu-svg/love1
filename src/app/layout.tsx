@@ -48,6 +48,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
   other: {
     "Impact-Site-Verification":"7fecbfb3-7d85-4061-9a99-dd1e34d6dddb",
+    "google-adsense-account": "ca-pub-1455186152565324",
   },
 
   title: {

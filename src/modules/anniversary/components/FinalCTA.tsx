@@ -1,5 +1,6 @@
 "use client";
 
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
 import { motion } from "framer-motion";
 import { ArrowRight, Play, Instagram, Sparkles } from "lucide-react";
 import { fadeUp, viewportOnce } from "../utils/animations";
@@ -49,10 +50,10 @@ export default function FinalCTA() {
 
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
-            href="#experiences"
+            href={surpriseEnquiryHref("anniversary", "", "anniversary-surprise")}
             className="group inline-flex items-center gap-2 rounded-full bg-[#8b3a5a] px-9 py-4 text-base font-semibold text-[#fff9f5] shadow-[0_12px_32px_rgba(139,58,90,0.3)] transition-all hover:-translate-y-0.5 hover:bg-[#7a2f4d]"
           >
-            Create Your Anniversary Surprise
+            Request Your Anniversary Surprise
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a

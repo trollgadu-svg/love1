@@ -636,7 +636,7 @@ export const relatedGuides: RelatedGuide[] = [
   { title: 'Gifts For Girlfriend', href: '/gifts/gifts-for-girlfriend', description: 'Romantic ideas for early relationships' },
   { title: 'Anniversary Gifts', href: '/gifts/anniversary-gifts', description: 'Celebrate your marriage milestones' },
   { title: 'Luxury Romantic Gifts', href: '/gifts/luxury-romantic-gifts', description: 'Premium gifts for special moments' },
-  { title: 'Experience Gifts', href: '/gifts/experience-gifts-for-couples', description: 'Create unforgettable memories' },
+  { title: 'Experience Gifts', href: '/gifts/experience-gifts', description: 'Create unforgettable memories' },
   { title: 'Personalized Gifts', href: '/gifts/personalized-romantic-gifts', description: 'Custom gifts with meaning' },
   { title: 'All Gifts', href: '/gifts', description: 'Browse all categories' },
 ];

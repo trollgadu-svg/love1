@@ -106,7 +106,7 @@ export default async function CategoryPage({ params }: Props) {
       </div>
 
       {/* SECTION 4 — Category Overview (GEO) */}
-      <CategoryOverview title={category.name} description={category.description} />
+      <CategoryOverview categorySlug={category.slug} title={category.name} description={category.description} />
 
       {/* SECTION 5 — Key Concepts */}
       <KeyConcepts categorySlug={slug} />
@@ -251,13 +251,7 @@ export default async function CategoryPage({ params }: Props) {
       <section aria-label="Frequently asked questions" className="mb-16 sm:mb-20">
         <FAQAccordion
           title={`Frequently Asked Questions About ${category.name}`}
-          items={[
-            { id: "cat-faq-1", question: `What is ${category.name.toLowerCase()} in relationships?`, answer: `${category.name} is a crucial aspect of healthy relationships. Our Editorial Guides cover the fundamentals, common challenges, and proven strategies.` },
-            { id: "cat-faq-2", question: `Why is ${category.name.toLowerCase()} important?`, answer: `${category.name} directly impacts the quality of your relationships. Understanding it well helps you make better decisions and build stronger connections.` },
-            { id: "cat-faq-3", question: `How can I learn more about ${category.name.toLowerCase()}?`, answer: `Browse our curated collection of ${category.name.toLowerCase()} guides above. Each article is written by relationship professionals.` },
-            { id: "cat-faq-4", question: `What are common ${category.name.toLowerCase()} mistakes?`, answer: `Common mistakes include overlooking patterns and avoiding difficult conversations. Our guides cover best practices.` },
-            { id: "cat-faq-5", question: `When should I seek help for ${category.name.toLowerCase()}?`, answer: `If challenges are affecting your daily life or relationship satisfaction, consider speaking with a professional.` },
-          ]}
+          items={faqs}
         />
       </section>
 

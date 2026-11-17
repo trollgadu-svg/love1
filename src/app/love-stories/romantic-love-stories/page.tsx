@@ -1,15 +1,13 @@
 import EditorialCategoryPage from "@/components/editorial/EditorialCategoryPage";
 import { romanticLoveStories } from "../data/romanticLoveStories"
-import { getSEOTitle } from '@/lib/seo-utils';;
 import type { Metadata, Viewport } from "next";
 
 const BASE_URL = "https://www.myloveverse.com";
 const HERO_IMAGE = "https://res.cloudinary.com/dsxxjksi2/image/upload/v1781889690/resized_pexels-2997777-6272270_rpcmqk.webp";
 
-const optimizedTitle = getSEOTitle(__filename);
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
-  title: optimizedTitle || "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+  title: "Romantic Love Stories | Heartfelt Romance | LoveVerse",
   description: "Read emotional romantic love stories filled with unforgettable memories, passionate moments, and heartfelt relationship journeys that celebrate true romance. Explore passionate love stories, romantic moments, and beautiful relationship experiences.",
   applicationName: "LoveVerse",
   creator: "LoveVerse Editorial Team",
@@ -72,7 +70,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Emotional Love Stories | 50+ Heart Touching Stories (2026) | LoveVerse",
+    title: "Romantic Love Stories | Heartfelt Romance | LoveVerse",
     description: "Explore romantic love stories, emotional connections, and unforgettable relationship moments.",
     images: [HERO_IMAGE],
   },

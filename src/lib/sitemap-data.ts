@@ -121,6 +121,7 @@ const proposalSpeechPages = [
 
 export const proposalPages = [
   "/proposal-ideas",
+  "/proposal-speeches",
   ...proposalCategoryPages,
   ...proposalCityPages,
   ...proposalThemePages,

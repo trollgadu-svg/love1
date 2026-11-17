@@ -1,3 +1,4 @@
+import { surprisePrices } from "@/lib/surprise-enquiry";
 import type {
   DemoExperience,
   MomentStage,
@@ -236,7 +237,7 @@ export const proposalStyles: ProposalStyle[] = [
 export const packages: PackagePlan[] = [
   {
     name: "Essential",
-    price: "₹999",
+    price: `₹${surprisePrices.Essential.toLocaleString("en-IN")}`,
     tagline: "A beautiful, private proposal page",
     description: "For a first digital proposal that still lands like a moment.",
     features: [
@@ -251,7 +252,7 @@ export const packages: PackagePlan[] = [
   },
   {
     name: "Premium",
-    price: "₹2,499",
+    price: `₹${surprisePrices.Premium.toLocaleString("en-IN")}`,
     tagline: "The full experience",
     description: "Music, a timeline, and the pacing that makes it feel inevitable.",
     features: [
@@ -267,7 +268,7 @@ export const packages: PackagePlan[] = [
   },
   {
     name: "Signature",
-    price: "₹4,999",
+    price: `₹${surprisePrices.Signature.toLocaleString("en-IN")}`,
     tagline: "Designed like a film",
     description: "Video message, custom styling, and the cinematic reveal.",
     features: [
@@ -297,6 +298,10 @@ export const packages: PackagePlan[] = [
   },
 ];
 export const faqItems: FaqItem[] = [
+  {
+    question: "How much does a personalized surprise website cost?",
+    answer: `Essential is INR ${surprisePrices.Essential}, Premium is INR ${surprisePrices.Premium}, and Signature is INR ${surprisePrices.Signature}. Custom work is quoted separately. US dollar figures beside the packages are approximate. Request an enquiry and confirm scope, delivery, hosting, revisions and payment details before ordering.`,
+  },
   {
     question: "What is a digital proposal website?",
     answer:
@@ -330,7 +335,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "Can I create a private proposal link?",
     answer:
-      "Yes. Every proposal has a personal link known only to you until you share it. You decide the moment it's sent, and nothing about your proposal is listed publicly.",
+      "A personal shareable link is not a password: anyone receiving or forwarding it may be able to open the page. Ask about the access settings available for your package, the hosting period and removal process before sharing sensitive media.",
   },
   {
     question: "Can my partner open it on mobile?",
@@ -365,7 +370,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "How quickly is it available?",
     answer:
-      "Most proposals are built and ready within minutes to a short session once you've added your photos and message. It's designed so you can move from idea to preview without waiting.",
+      "Delivery depends on the selected package, custom work and when your details are ready. Include your reveal date and the recipient's time zone in the enquiry, and ask the team to confirm availability and a preview date before ordering. The demos are examples, rather than an instant published page.",
   },
   {
     question: "Can I contact LoveVerse for a custom proposal?",

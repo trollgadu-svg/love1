@@ -1,5 +1,7 @@
 "use client";
 
+import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
+import SurprisePriceNote, { SurpriseUsdPrice } from "@/components/surprise/SurprisePriceNote";
 import { motion } from "framer-motion";
 import type { Variants } from "framer-motion";
 import { Check, Crown, Sparkles } from "lucide-react";
@@ -18,6 +20,8 @@ export default function Pricing() {
             One moment, four ways to build it. Start small and grow the experience — nothing here is rushed, and nothing expires while you decide.
           </p>
         </div>
+
+        <SurprisePriceNote />
 
         <motion.div
           initial="hidden"
@@ -45,7 +49,7 @@ export default function Pricing() {
               )}
               <h3 className="text-2xl font-bold text-[#f4efe6]">{pkg.name}</h3>
               <p className="mt-1 text-sm italic text-[#c9a84c]">{pkg.tagline}</p>
-              <p className="mt-4 font-playfair text-4xl font-bold text-[#f4efe6]">{pkg.price}</p>
+              <p className="mt-4 font-playfair text-4xl font-bold text-[#f4efe6]">{pkg.price}<SurpriseUsdPrice plan={pkg.name} /></p>
               <p className="mt-2 text-sm text-[#8f8271]">{pkg.description}</p>
               <ul className="mt-6 flex-1 space-y-3">
                 {pkg.features.map((f) => (
@@ -56,7 +60,7 @@ export default function Pricing() {
                 ))}
               </ul>
               <a
-                href="#instagram"
+                href={surpriseEnquiryHref("proposal", pkg.name, "proposal-surprise")}
                 className={`mt-8 inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all ${
                   pkg.highlight
                     ? "bg-gradient-to-r from-[#c9a84c] to-[#a5792f] text-[#17120a] hover:shadow-[0_8px_30px_rgba(201,168,76,0.25)]"

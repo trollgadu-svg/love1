@@ -19,10 +19,9 @@ export default function EditorialIntroduction() {
         {/* CONTENT */}
         <div className="prose prose-lg max-w-none text-[#5A5552] text-[16px] sm:text-[18px] leading-[1.9] font-[Poppins] font-light space-y-6">
           <p>
-            Welcome to the LoveVerse Love Stories collection — a carefully curated archive of real romantic journeys, 
-            emotional experiences, and unforgettable moments shared by people from every corner of the world. 
-            Every story published on LoveVerse is a testament to the power of human connection, the resilience of 
-            the heart, and the beauty of love in all its forms.
+            Welcome to the LoveVerse Love Stories collection. These original narratives explore romantic journeys,
+            emotional experiences, and memorable moments. Each story has an editorial note explaining when
+            characters or events may be adapted for storytelling.
           </p>
 
           <p>
@@ -30,7 +29,7 @@ export default function EditorialIntroduction() {
             of love. From the exhilarating rush of <strong>college love stories</strong> to the quiet strength of 
             <strong> long-distance relationships</strong>, from the heart-wrenching vulnerability of 
             <strong> heartbreak stories</strong> to the triumphant joy of <strong>proposal stories</strong> — 
-            every narrative has been selected for its authenticity, emotional depth, and ability to inspire.
+            every narrative offers a different setting, feeling, or perspective.
           </p>
 
           <h3 className="text-[#171717] text-[22px] sm:text-[26px] font-black mt-10 mb-4" style={{ fontFamily: "'Playfair Display', serif" }}>
@@ -38,16 +37,15 @@ export default function EditorialIntroduction() {
           </h3>
 
           <p>
-            Every story featured on LoveVerse undergoes a rigorous editorial review process. Our team evaluates 
-            each submission for emotional authenticity, narrative coherence, and universal relatability. We believe 
-            that the most powerful love stories are those that feel real — not polished or performative, but raw, 
-            honest, and deeply human. This commitment to authenticity is what sets LoveVerse apart from other 
-            story collections.
+            Our editorial team selects and presents these stories for readability and emotional range. The
+            collection includes original narratives inspired by relationship experiences; it should not be
+            read as a record of verified reader submissions. If you have a personal story to suggest, start
+            with an inquiry and review the privacy guidelines before sharing sensitive details.
           </p>
 
           <p>
             Whether you are here to find inspiration for your own romantic journey, to heal from a past 
-            heartbreak, or simply to lose yourself in the beauty of someone else's love story, you have come 
+            heartbreak, or simply to lose yourself in the beauty of someone else&apos;s love story, you have come
             to the right place. Our <strong>soulmate stories</strong> explore the mysterious connections that 
             defy logic, while our <strong>emotional love stories</strong> remind us that vulnerability is not 
             weakness — it is the foundation of every meaningful relationship.
@@ -69,9 +67,8 @@ export default function EditorialIntroduction() {
           </ul>
 
           <p className="mt-8">
-            Each story includes estimated reading times, so you can choose the perfect narrative for your mood 
-            and schedule. Our most popular stories are updated regularly based on reader engagement, ensuring 
-            that you always have access to the content that resonates most with our community.
+            Each story includes an estimated reading time, so you can choose a narrative for your mood
+            and schedule. Featured selections offer another way to browse the collection.
           </p>
 
           <p>
