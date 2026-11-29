@@ -4,11 +4,12 @@ import Link from "next/link";
 import { Suspense, useState, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
 import { surpriseOccasions, surprisePlans, surprisePlanPrice } from "@/lib/surprise-enquiry";
+import { exampleHref, surpriseExamples } from "@/modules/surprise-examples/data";
 
 const supportEmail = "loveverse.support@gmail.com";
 const fieldClass = "mt-2 w-full rounded-xl border border-rose-200 bg-white p-3 text-slate-900 focus:outline-2 focus:outline-rose-700";
 
-function EnquiryFields({ occasion = "", plan = "", source = "direct", disabled = false }: { occasion?: string; plan?: string; source?: string; disabled?: boolean }) {
+function EnquiryFields({ occasion = "", plan = "", source = "direct", template = "", disabled = false }: { occasion?: string; plan?: string; source?: string; template?: string; disabled?: boolean }) {
   const [draft, setDraft] = useState<{ text: string; href: string } | null>(null);
   const [copyStatus, setCopyStatus] = useState("");
 
@@ -21,12 +22,13 @@ function EnquiryFields({ occasion = "", plan = "", source = "direct", disabled =
     const text = [
       "Hello LoveVerse, I'd like to discuss a digital surprise website.",
       `Occasion: ${selectedOccasion}`,
+      ...(template ? [`Example style: ${surpriseExamples.find(example => example.slug === template)?.name}`] : []),
       `Package: ${selectedPlan || "Please help me choose"}${price ? ` (INR ${price})` : ""}`,
       `Requested reveal date: ${values.get("date")}`,
       `Recipient's time zone: ${values.get("timezone")}`,
       `Brief: ${values.get("message") || "I'd like help planning the details."}`,
       "Please confirm availability, the final quote, preview/revision process, hosting duration and privacy options before I order.",
-      `Page: https://www.myloveverse.com/${source === "direct" ? "contact" : source}`,
+      `Page: https://www.myloveverse.com/${source === "home" ? "" : source === "direct" ? "contact" : source}`,
     ].join("\n\n");
     setDraft({ text, href: `mailto:${supportEmail}?subject=${encodeURIComponent(`Digital ${selectedOccasion} surprise enquiry`)}&body=${encodeURIComponent(text)}` });
     setCopyStatus("");
@@ -44,6 +46,7 @@ function EnquiryFields({ occasion = "", plan = "", source = "direct", disabled =
   const availablePlans = occasion === "birthday" ? surprisePlans.filter(value => value !== "Essential" && value !== "Signature") : surprisePlans.filter(value => value !== "Basic" && value !== "Luxury");
 
   return <>
+    {template && <p className="mt-5 rounded-xl border border-rose-200 bg-rose-50 p-4 text-sm text-slate-800">Example style: <strong>{surpriseExamples.find(example => example.slug === template)?.name}</strong>. We’ll include this starting point in your enquiry.</p>}
     <form onSubmit={prepareEnquiry} onChange={() => setDraft(null)} className="mt-7 grid gap-5 sm:grid-cols-2">
       <label className="font-medium">Occasion <span aria-hidden="true">*</span>
         <select name="occasion" defaultValue={occasion} required className={fieldClass}>
@@ -82,9 +85,10 @@ function PrefilledEnquiry() {
   const params = useSearchParams();
   const occasion = surpriseOccasions.find(value => value === params.get("occasion")) || "";
   const plan = surprisePlans.find(value => value === params.get("plan")) || "";
-  const allowedSources = ["create-surprise-page", "birthday-surprise", "anniversary-surprise", "proposal-surprise", "contact-us-surprise"];
+  const allowedSources = ["home", "create-surprise-page", "birthday-surprise", "anniversary-surprise", "proposal-surprise", "contact-us-surprise", ...surpriseExamples.map(example => exampleHref(example.slug).slice(1))];
   const source = allowedSources.find(value => value === params.get("source")) || "direct";
-  return <EnquiryFields key={`${occasion}-${plan}-${source}`} occasion={occasion} plan={plan} source={source} />;
+  const template = surpriseExamples.find(example => example.slug === params.get("template"))?.slug || "";
+  return <EnquiryFields key={`${occasion}-${plan}-${source}-${template}`} occasion={occasion} plan={plan} source={source} template={template} />;
 }
 
 export default function SurpriseEnquiryForm() {

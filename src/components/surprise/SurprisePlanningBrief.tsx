@@ -1,5 +1,6 @@
 import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
 import Link from "next/link";
+import { exampleHref, surpriseExamples } from "@/modules/surprise-examples/data";
 const briefs = {
  birthday: { heading: "Plan a birthday reveal that feels personal", example: "A simple outline: a short greeting, three favourite moments, a birthday wish in your own voice, then a message inviting them to celebrate together.", prepare: "Check the recipient's name, birthday date and time zone. Choose photos they would be comfortable sharing and provide captions that explain why each memory matters. For a group greeting, collect permission from the people whose photos or messages appear.", check: "Ask when the preview will be ready, whether edits are included and how to schedule or share the reveal. A countdown must use the right time zone; test the link on the phone your recipient is likely to use." },
  anniversary: { heading: "Turn shared memories into an anniversary story", example: "A simple outline: how you met, one ordinary memory you both treasure, a challenge you handled together and a letter about what you appreciate now.", prepare: "Confirm the anniversary date and how you want names displayed. Select a few meaningful moments rather than an exhaustive photo archive. Check that your partner welcomes the memories you include, especially if the link may be shared with family or friends.", check: "Ask how timeline dates, photo ordering and corrections will be handled. Confirm the hosting period, access settings and how you can request removal. Keep a copy of your original photos and letter." },
@@ -7,8 +8,10 @@ const briefs = {
 };
 export default function SurprisePlanningBrief({ occasion }: { occasion: keyof typeof briefs }) {
  const brief=briefs[occasion];
+ const completeExample = surpriseExamples.find(example => example.occasion === occasion)!;
  return <section className="relative bg-[#fff8fb] px-5 py-12 sm:py-16 text-slate-800"><div className="mx-auto max-w-5xl">
   <h2 className="text-2xl sm:text-4xl font-bold text-slate-950">{brief.heading}</h2><p className="mt-5 leading-8">{brief.example}</p>
+  <Link href={exampleHref(completeExample.slug)} className="mt-5 inline-flex min-h-12 items-center rounded-full bg-rose-800 px-6 py-3 text-sm font-medium text-white">Open the complete {occasion} example →</Link>
   <div className="mt-7 grid gap-5 md:grid-cols-2"><article className="rounded-2xl border border-rose-100 bg-white p-6"><h3 className="text-xl font-semibold mb-3">What to prepare</h3><p className="text-sm leading-7">{brief.prepare}</p></article><article className="rounded-2xl border border-rose-100 bg-white p-6"><h3 className="text-xl font-semibold mb-3">What to confirm</h3><p className="text-sm leading-7">{brief.check}</p></article></div>
   <p className="mt-6 text-sm leading-7">A shareable link is not the same as password protection: anyone who receives or forwards it may be able to open it. Confirm the actual privacy controls before uploading sensitive media. Delivery, prices and hosting terms need confirmation for your request.</p>
   <nav aria-label="Plan your surprise" className="mt-6 flex flex-wrap gap-3"><Link href="/contact-us-surprise#surprise-options" className="inline-flex min-h-11 items-center rounded-full border border-rose-200 bg-white px-5 py-2 text-rose-800">Compare surprise options</Link><Link href={surpriseEnquiryHref(occasion, "", `${occasion}-surprise`)} className="inline-flex min-h-11 items-center rounded-full bg-rose-700 px-5 py-2 text-white">Discuss your surprise</Link></nav>

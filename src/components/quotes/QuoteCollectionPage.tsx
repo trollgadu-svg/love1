@@ -4,6 +4,7 @@ import { SmartImage } from "@/components/ui/SmartImage";
 import Link from "next/link";
 import CollectionWritingGuide from "@/components/editorial/CollectionWritingGuide";
 import { useState } from "react";
+import RevBidAd from "@/components/ads/RevBidAd";
 import { Quote, Share2, CheckCircle2, Heart, Sparkles, BookMarked, Infinity } from "lucide-react";
 
 type SEOSection = {
@@ -433,6 +434,7 @@ export function QuoteCollectionPage({
           </div>
 
           {/* ===== POPULAR SEARCHES ===== */}
+          <RevBidAd placement="square1" />
           <section className="max-w-4xl mx-auto mt-16 sm:mt-20">
             <div className="text-center mb-8">
               <h2 className="text-xl sm:text-2xl font-serif font-medium text-[#1B1B1B] tracking-[-0.02em]">
@@ -482,6 +484,7 @@ export function QuoteCollectionPage({
           </div>
 
           {/* ===== FAQ (Reduced to 8) ===== */}
+          <RevBidAd placement="square2" />
           <section id="faq" className="max-w-4xl mx-auto mt-14 sm:mt-16">
             <div className="rounded-[24px] border border-[#EDE8E2] bg-white p-6 sm:p-8 shadow-sm">
               <div className="text-center mb-8">

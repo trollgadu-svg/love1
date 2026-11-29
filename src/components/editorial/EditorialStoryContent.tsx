@@ -2,6 +2,7 @@
 
 import { SmartImage } from "@/components/ui/SmartImage";
 import type { LoveStory, StorySection } from "@/types/loveStories";
+import RevBidAd from "@/components/ads/RevBidAd";
 
 interface EditorialStoryContentProps {
   story: LoveStory;
@@ -61,7 +62,9 @@ export default function EditorialStoryContent({ story }: EditorialStoryContentPr
             .filter((p: string) => p.trim() !== "");
 
           return (
-            <article key={index} className="mb-20 sm:mb-28 lg:mb-32">
+            <div key={index}>
+            {(index === 1 || index === 3) && <RevBidAd placement={index === 1 ? "square1" : "square2"} />}
+            <article className="mb-20 sm:mb-28 lg:mb-32">
               {/* SECTION TITLE */}
               <h2
                 className="text-[#171717] text-[28px] sm:text-[36px] lg:text-[44px] leading-[1.05] tracking-[-0.02em] font-black mb-8 sm:mb-10"
@@ -131,6 +134,7 @@ export default function EditorialStoryContent({ story }: EditorialStoryContentPr
                 })}
               </div>
             </article>
+            </div>
           );
         })}
       </div>

@@ -9,6 +9,7 @@ import Link from "next/link";
 import { SmartImage } from "@/components/ui/SmartImage";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
 import { BackToTop } from "@/components/ui/BackToTop";
+import RevBidAd from "@/components/ads/RevBidAd";
 
 import { ArrowRight, Heart, Clock, CheckCircle, Star, Shield, User, Calendar, ChevronLeft, ChevronRight, Facebook, MessageCircle, Gift, Quote, BookOpen } from "lucide-react";
 import dynamic from "next/dynamic";
@@ -1010,6 +1011,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== PLANNING GUIDE ===== */}
+            <RevBidAd placement="square1" />
             <section id="planning-guide" className="mt-20" aria-labelledby="planning-guide-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Expert Planning Guide
@@ -1223,6 +1225,7 @@ export default async function ProposalDetailPage({ params }: Props) {
             </section>
 
             {/* ===== SPEECH ===== */}
+            <RevBidAd placement="square2" />
             <section id="speech" className="mt-20" aria-labelledby="speech-heading">
               <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-[#B76E79]/60">
                 Proposal Speech

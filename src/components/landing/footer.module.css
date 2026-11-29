@@ -1,0 +1,78 @@
+.footer {
+  color: #c2cada;
+  background: radial-gradient(ellipse at 0 0, #ff2f7b0d, transparent 45%), #09122c;
+  border-top: 1px solid #ffffff12;
+}
+.inner { max-width: 1440px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 64px); }
+.invitation { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding-block: 35px; border-bottom: 1px solid #ffffff18; }
+.eyebrow { margin: 0 0 10px; color: #fda3c2; font-size: 9px; font-weight: 500; line-height: 1.7; letter-spacing: 1.7px; }
+.invitationTitle { margin: 0; color: #fff; font-family: var(--font-playfair), Georgia, serif; font-size: clamp(24px, 2.4vw, 33px); line-height: 1.3; letter-spacing: -.5px; }
+.invitationTitle em { color: #ffb9d1; font-weight: 400; }
+.createButton { display: inline-flex; align-items: center; justify-content: center; gap: 16px; flex-shrink: 0; min-height: 46px; padding: 13px 23px; border-radius: 100px; background: #c71555; color: #fff; font-size: 12px; font-weight: 600; line-height: 1.5; text-decoration: none; transition: background .2s; }
+.createButton:hover { background: #a91046; }
+.main { display: grid; grid-template-columns: minmax(260px, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 35px; padding-block: 40px; }
+.brand { min-width: 0; padding-right: 16px; }
+.brandLink { display: flex; align-items: center; gap: 11px; width: fit-content; text-decoration: none; }
+.logo { width: 50px; height: 50px; object-fit: contain; flex-shrink: 0; }
+.brandLink > span { display: flex; flex-direction: column; gap: 5px; }
+.brandLink strong { color: #fff; font-family: "Poppins", sans-serif; font-weight: 800; font-size: 26px; line-height: 1; letter-spacing: -1px; }
+.brandLink small { color: #fda3c2; font-size: 9px; line-height: 1.5; }
+.brand > p { max-width: 300px; margin: 19px 0 14px; color: #c2cada; font-size: 12px; line-height: 1.9; }
+.email { display: flex; align-items: center; gap: 8px; min-height: 40px; width: fit-content; max-width: 100%; color: #e2e7f0; font-size: 11px; text-decoration: none; }
+.email svg { flex-shrink: 0; color: #fda3c2; }
+.email span { overflow-wrap: anywhere; }
+.email:hover { color: #ffb9d1; }
+.socials { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; margin-top: 17px; }
+.socials > a { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid #ffffff26; border-radius: 50%; color: #d5dce9; transition: background .2s, color .2s; }
+.socials > a:hover { color: #ffb9d1; background: #ffffff09; }
+.socials > span { max-width: 125px; padding-left: 3px; color: #a8b3c9; font-size: 9px; line-height: 1.7; }
+.linkGroup { min-width: 0; }
+.linkGroup h2 { margin: 6px 0 15px; color: #fff; font-family: "Poppins", sans-serif; font-size: 12px; font-weight: 600; line-height: 1.5; letter-spacing: .1px; }
+.linkGroup ul, .bottom ul { list-style: none; padding: 0; margin: 0; }
+.linkGroup li { margin: 0; }
+.linkGroup a { display: flex; align-items: center; min-height: 39px; width: fit-content; max-width: 100%; padding-block: 8px; color: #bdc7da; font-size: 12px; line-height: 1.6; text-decoration: none; overflow-wrap: break-word; transition: color .2s; }
+.linkGroup a:hover, .bottom a:hover { color: #ffb9d1; }
+.bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 28px; padding-block: 16px; border-top: 1px solid #ffffff18; }
+.bottom > p { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px; margin: 0; color: #a8b3c9; font-size: 10px; line-height: 1.8; }
+.bottom > p svg { color: #fda3c2; }
+.bottom ul { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 19px; }
+.bottom a { display: inline-flex; align-items: center; min-height: 36px; padding-block: 8px; color: #a8b3c9; font-size: 10px; line-height: 1.5; text-decoration: none; }
+.footer a:focus-visible { outline: 2px solid #ffb9d1; outline-offset: 4px; border-radius: 4px; }
+@media (max-width: 1150px) {
+  .main { grid-template-columns: minmax(220px, 1.35fr) repeat(3, minmax(0, 1fr)); gap: 23px; }
+  .brand { padding-right: 0; }
+  .linkGroup a { font-size: 11px; }
+  .invitationTitle { max-width: 600px; }
+}
+@media (max-width: 850px) {
+  .main { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; padding-block: 30px; }
+  .brand { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(230px, 1fr) minmax(0, 1fr); column-gap: 32px; align-items: start; padding-bottom: 24px; border-bottom: 1px solid #ffffff18; }
+  .brand > p { grid-column: 2; grid-row: 1 / 3; margin-block: 0; max-width: none; }
+  .email { grid-column: 1; margin-top: 10px; }
+  .socials { grid-column: 2; grid-row: 3; margin-top: 0; }
+  .invitation { padding-block: 28px; }
+  .invitationTitle { max-width: 440px; font-size: 27px; }
+  .bottom { align-items: flex-start; flex-direction: column; }
+  .linkGroup a { font-size: 12px; }
+}
+@media (max-width: 540px) {
+  .inner { padding-inline: 22px; }
+  .invitation { flex-direction: column; align-items: flex-start; gap: 18px; padding-block: 28px; }
+  .eyebrow { font-size: 8px; letter-spacing: 1.2px; }
+  .invitationTitle { max-width: 350px; font-size: 28px; }
+  .createButton { min-height: 44px; font-size: 11px; padding-inline: 19px; }
+  .main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 22px; }
+  .brand { display: block; padding-bottom: 25px; }
+  .brand > p { max-width: 350px; margin: 16px 0 8px; }
+  .socials { margin-top: 14px; }
+  .socials > span { max-width: none; }
+  .brandLink strong { font-size: 25px; }
+  .linkGroup h2 { font-size: 11px; margin-bottom: 10px; }
+  .linkGroup a { min-height: 40px; font-size: 11px; }
+  .linkGroup:last-child { grid-column: 1 / -1; padding-top: 21px; border-top: 1px solid #ffffff18; }
+  .linkGroup:last-child ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; }
+  .bottom { padding-block: 19px; gap: 10px; }
+  .bottom ul { gap: 3px 17px; }
+  .bottom a { min-height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .footer a { transition: none; } }

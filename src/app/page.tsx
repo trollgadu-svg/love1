@@ -1,102 +1,30 @@
-import LoveSidebar from "@/components/landing/LoveSidebar";
-import Hero from "@/components/landing/Hero";
-import LoveLetterGeneratorSection from "@/components/landing/LoveLetterGeneratorSection";
+import type { Metadata } from "next";
+import DigitalSurpriseHome from "@/modules/home/surprise/DigitalSurpriseHome";
+import { homepageFaqs, occasions } from "@/modules/home/surprise/data";
+import { surprisePrices } from "@/lib/surprise-enquiry";
 
-import FeaturedCelebrationsSection from "@/components/featuredCelebrations/FeaturedCelebrationsSection";
-import HomeSurprises from "@/components/landing/HomeSurprises";
-import ProposalIdeasHomeSection from "@/components/landing/ProposalIdeasHomeSection";
-import QuotesPreviewSection from "@/components/landing/QuotesPreviewSection";
-import RelationshipToolsSection from "@/components/landing/RelationshipToolsSection";
-import SurpriseMomentsSection from "@/components/landing/SurpriseMomentsSection";
-import FinalCTASection from "@/components/landing/FinalCTASection";
-import LoveStoriesSection from "@/components/landing/LoveStoriesSection";
-import SectionDivider from "@/components/common/SectionDivider";
-import DateIdeasShowcase from "@/components/landing/DateIdeasShowcase";
-import GiftIdeasShowcase from "@/components/landing/GiftIdeasShowcase";
-import TravelShowcase from "@/components/landing/TravelShowcase";
-import { RelationshipHubSection } from "@/modules/home/components/RelationshipHub/RelationshipHubSection";
+const siteUrl = "https://www.myloveverse.com";
+const title = "Digital Surprises | Birthday & Proposal Websites | LoveVerse";
+const description = "Create personalized digital surprises for birthdays, anniversaries and love proposals. Explore surprise websites from INR 399, with approximate USD prices.";
 
-export const metadata = {
-  metadataBase: new URL("https://www.myloveverse.com"),
-  title:
-    "LoveVerse | Proposal Ideas, Date Ideas, Love Letters & Relationship Advice",
-  description:
-    "Discover romantic proposal ideas, relationship advice, love letters, date ideas, gift inspiration, and heartfelt messages for every stage of love.",
-  keywords: [
-    "proposal ideas",
-    "romantic proposal ideas",
-    "relationship advice",
-    "love letters",
-    "romantic date ideas",
-    "date ideas for couples",
-    "gift ideas for couples",
-    "romantic quotes",
-    "love messages",
-    "anniversary ideas",
-    "love stories",
-    "surprise ideas for girlfriend",
-    "surprise ideas for boyfriend",
-  ],
-  alternates: {
-    canonical: "https://www.myloveverse.com",
-  },
-  openGraph: {
-    title:
-      "LoveVerse | Proposal Ideas, Date Ideas, Love Letters & Relationship Advice",
-    description:
-      "Explore romantic proposal ideas, relationship advice, love letters, date ideas, and memorable surprise inspiration for couples.",
-    url: "https://www.myloveverse.com",
-    siteName: "LoveVerse",
-    type: "website",
-    images: [
-      {
-        url: "/og/loveverse-og.jpg",
-        width: 1200,
-        height: 630,
-        alt: "LoveVerse — proposal ideas, love letters, and relationship advice",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title:
-      "LoveVerse | Proposal Ideas, Date Ideas, Love Letters & Relationship Advice",
-    description:
-      "Explore romantic proposal ideas, date ideas, love letters, and relationship advice for couples.",
-    images: ["/og/loveverse-og.jpg"],
-  },
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl), title, description,
+  alternates: { canonical: siteUrl },
+  keywords: ["digital surprises", "personalized digital surprises", "birthday surprise website", "anniversary surprise website", "love proposal surprise", "digital surprise gift", "online birthday surprise", "personalized surprise website"],
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
+  openGraph: { title, description, url: siteUrl, siteName: "LoveVerse", type: "website", locale: "en_US", images: [{ url: "/images/surprise-home/birthday-art.png", width: 1536, height: 1024, alt: "LoveVerse personalized digital surprises for birthdays, anniversaries and proposals" }] },
+  twitter: { card: "summary_large_image", title, description, images: ["/images/surprise-home/birthday-art.png"] },
 };
 
 export default function HomePage() {
-  return (
-    <div className="min-h-screen relative overflow-hidden">
-      <div className="relative">
-        <LoveSidebar />
-
-        <Hero />
-        <FeaturedCelebrationsSection />
-        <HomeSurprises />
-        <SurpriseMomentsSection />
-        
-        <RelationshipHubSection />
-        <LoveLetterGeneratorSection />
-        <SectionDivider compact />
-        <LoveStoriesSection />
-        <SectionDivider compact />
-        <DateIdeasShowcase />
-        <SectionDivider compact />
-        <GiftIdeasShowcase />
-        <SectionDivider compact />
-        <TravelShowcase />
-        <SectionDivider compact />
-        <ProposalIdeasHomeSection />
-        <SectionDivider compact />
-        <RelationshipToolsSection />
-        <SectionDivider compact />
-        <QuotesPreviewSection />
-        <FinalCTASection />
-        <SectionDivider compact />
-      </div>
-    </div>
-  );
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebPage", "@id": `${siteUrl}/#webpage`, url: siteUrl, name: title, description, inLanguage: "en", mainEntity: { "@id": `${siteUrl}/#digital-surprises` }, isPartOf: { "@type": "WebSite", name: "LoveVerse", url: siteUrl } },
+      { "@type": "Service", "@id": `${siteUrl}/#digital-surprises`, name: "Personalized Digital Surprise Websites", serviceType: "Birthday, anniversary and proposal surprise websites", description, url: siteUrl, provider: { "@type": "Organization", name: "LoveVerse", url: siteUrl }, areaServed: "Worldwide", hasOfferCatalog: { "@type": "OfferCatalog", name: "Digital surprise packages", itemListElement: Object.entries(surprisePrices).map(([name, price]) => ({ "@type": "Offer", priceCurrency: "INR", price, url: `${siteUrl}/#pricing`, itemOffered: { "@type": "Service", name: `${name} digital surprise website` } })) } },
+      { "@type": "ItemList", name: "Choose your digital surprise", itemListElement: occasions.map((occasion, index) => ({ "@type": "ListItem", position: index + 1, name: occasion.title, url: siteUrl + occasion.href })) },
+      { "@type": "FAQPage", mainEntity: homepageFaqs.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) },
+    ],
+  };
+  return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} /><DigitalSurpriseHome /></>;
 }

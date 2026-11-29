@@ -1,6 +1,7 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 import { Flower2, MessageCircle, Image, ArrowRight } from "lucide-react";
 import { fadeUp, staggerContainer, viewportOnce } from "../utils/animations";
 
@@ -23,7 +24,7 @@ const scatteredItems = [
 ];
 
 export default function StorySection() {
-  const reduced = useReducedMotion();
+  const reduced = useHydratedReducedMotion();
   return (
     <section
       aria-label="Your love story deserves a home"

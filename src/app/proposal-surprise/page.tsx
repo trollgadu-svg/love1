@@ -1,8 +1,7 @@
 import SurprisePlanningBrief from "@/components/surprise/SurprisePlanningBrief";
 import type { Metadata } from "next";
-import ProposalHero from "@/modules/proposal/components/ProposalHero";
+import OccasionExperience from "@/modules/surprise-examples/OccasionExperience";
 import MomentStages from "@/modules/proposal/components/MomentStages";
-import ExperienceSelector from "@/modules/proposal/components/ExperienceSelector";
 import ProposalTypeSelector from "@/modules/proposal/components/ProposalTypeSelector";
 import DiscoveryTimeline from "@/modules/proposal/components/DiscoveryTimeline";
 import ProposalKit from "@/modules/proposal/components/ProposalKit";
@@ -25,11 +24,10 @@ export default function ProposalSurprisePage() {
   return (
     <>
       <Schema />
-      <main className="overflow-x-clip bg-[#0B0710] text-[#f4efe6]">
-        <ProposalHero />
+      <div className="overflow-x-clip bg-[#0B0710] text-[#f4efe6]">
+        <OccasionExperience occasion="proposal" />
         <SurprisePlanningBrief occasion="proposal" />
         <MomentStages />
-        <ExperienceSelector />
         <ProposalTypeSelector />
         <DiscoveryTimeline />
         <ProposalKit />
@@ -43,7 +41,7 @@ export default function ProposalSurprisePage() {
         <FAQ />
         <RelatedSurprises />
         <FinalCTA />
-      </main>
+      </div>
     </>
   );
 }

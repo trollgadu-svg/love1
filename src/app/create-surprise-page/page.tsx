@@ -1,4 +1,5 @@
 import SurpriseDirectory from "@/components/surprise/SurpriseDirectory";
+import ExampleGallery from "@/modules/surprise-examples/ExampleGallery";
 import type { Metadata } from "next";
 import Schema from "@/modules/create-surprise/schemas";
 import CreateSurpriseHero from "@/modules/create-surprise/components/CreateSurpriseHero";
@@ -70,6 +71,7 @@ export default function CreateSurprisePage() {
       <main className="overflow-x-clip bg-[#0B0710] text-[#F4EFE6]">
         <CreateSurpriseHero />
         <SurpriseDirectory />
+        <ExampleGallery />
         <ExperienceCards />
         <ExperienceSelector />
         <SurpriseLab />

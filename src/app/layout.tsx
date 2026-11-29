@@ -12,6 +12,8 @@ import {
 } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/landing/Footer";
+import RevBidAd from "@/components/ads/RevBidAd";
+import RevBidScript from "@/components/ads/RevBidScript";
 
 /* PREMIUM FONTS */
 export const viewport: Viewport = {
@@ -202,12 +204,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${poppins.variable} ${playfair.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${poppins.variable} ${playfair.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body className="font-sans antialiased">
         <SkipLink />
         <GlobalSchemas />
         <Navbar />
-        <main id="main-content">{children}</main>
+        <main id="main-content">
+          <RevBidAd placement="mobile" />
+          <RevBidAd placement="leaderboard" />
+          {children}
+        </main>
+        <RevBidScript />
         <Footer />
         <AnalyticsConsent />
         <Toaster position="top-center" />

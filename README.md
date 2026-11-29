@@ -16,6 +16,18 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+The development command uses Webpack to avoid the Turbopack allocation crashes
+observed on this Windows setup. It caps the Node.js heap at 1536 MB, reduces
+compilation concurrency and disables Webpack caching during development.
+Compilations may take longer. These settings apply only to the development server;
+the production build configuration is unchanged. Stop the previous server before
+restarting with `npm run dev`. For another port, use `npm run dev -- --port 3100`.
+
+Development assets use `Cache-Control: no-store` so reused JavaScript chunk
+URLs cannot retain an older component bundle after an edit or restart. If a
+browser visited the site before this fix, hard refresh once (`Ctrl+Shift+R`) to
+discard previously cached development scripts.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.

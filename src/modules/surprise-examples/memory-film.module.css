@@ -1,0 +1,12 @@
+.section { padding: 55px 24px; background: #f5ede1; color: #503a2b; text-align: center; }
+.anniversary { background: #e9e9dc; color: #454c3d; }
+.proposal { background: #152837; color: #eed9b8; }
+.section .eyebrow { font-size: 9px; letter-spacing: 2px; }
+.section h2 { max-width: 700px; margin: 17px auto 28px; color: inherit; }
+.section video { display: block; width: min(100%, 850px); aspect-ratio: 3 / 2; margin-inline: auto; background: #09122c; border-radius: 8px; }
+.section .note { margin: 16px auto 0; font-size: 11px; }
+.section details { max-width: 650px; margin: auto; font-size: 12px; }
+.section summary { width: fit-content; min-height: 44px; margin: auto; padding: 14px; cursor: pointer; }
+.section details p { line-height: 1.8; }
+.section summary:focus-visible, .section video:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+@media (max-width: 600px) { .section { padding: 36px 22px; } .section h2 { font-size: 34px; } .section .note { font-size: 10px; } }

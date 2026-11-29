@@ -1,12 +1,13 @@
 "use client";
 
 import { surpriseEnquiryHref } from "@/lib/surprise-enquiry";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion } from "framer-motion";
+import { useHydratedReducedMotion } from "@/lib/use-hydrated-reduced-motion";
 import { ArrowRight, Play, Instagram } from "lucide-react";
 import { INSTAGRAM_URL } from "../constants";
 
 export default function FinalCTA() {
-  const reduce = useReducedMotion();
+  const reduce = useHydratedReducedMotion();
 
   return (
     <section className="relative overflow-hidden px-4 py-32 sm:px-6" aria-label="Final call to action">

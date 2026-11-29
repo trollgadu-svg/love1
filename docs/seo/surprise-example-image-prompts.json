@@ -1,0 +1,31 @@
+{
+  "tool": "Built-in image_gen",
+  "date": "2026-11-18",
+  "purpose": "Fictional surprise examples. AI-generated, not customer photographs.",
+  "prompts": [
+    {
+      "asset": "public/images/surprise-examples/birthday-celebration.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: original photograph for a fictional personalized birthday surprise website demo, landscape 3:2. A candid intimate birthday at home, South Asian woman aged 26 with wavy shoulder-length dark hair in a cream linen dress laughing as her partner in a rust shirt brings a small handmade buttercream cake with candles. Real lived-in apartment, warm evening window light, flowers and a few paper streamers, natural skin texture, imperfect joyous moment, photographed like a friend's 35mm film photo, editorial quality, warm apricot and cherry palette. Mid shot with subjects away from edges for mobile cropping. No text, watermarks, logos, glossy stock-photo staging, influencer poses or exaggerated decorations. Fictional adults, not a customer endorsement."
+    },
+    {
+      "asset": "public/images/surprise-examples/birthday-picnic.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: original memory photo for a fictional birthday demo, landscape 3:2. A spontaneous outdoor picnic seen from above: two adults' hands reaching toward strawberries beside a handwritten but illegible small note, a little slice of birthday cake on ceramic plates, wildflowers, cream picnic cloth and a paperback on sunlit grass. South Asian medium warm skin, rust and cream clothing at edges. Natural late afternoon light, real crumbs and soft film grain, personal-camera memory, rich warm apricot and cherry tones. No legible writing, logos, watermarks, artificial stock-photo styling or faces."
+    },
+    {
+      "asset": "public/images/surprise-examples/anniversary-dance.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: original memory photo for a fictional anniversary journal website, landscape 3:2. An intimate candid photograph of a South Asian couple in their early thirties slow dancing barefoot in their small sunlit apartment kitchen, woman with long dark hair in a pale blue cotton shirt, man with short dark hair in an olive knit shirt. Their faces gently turned toward one another, laughing quietly, a kettle and houseplants in background, lived-in not showroom. Shot as an unposed personal memory on 35mm film, natural skin texture, soft window light, subtle grain, calm sage green, cream and warm brown palette. Subjects centered with breathing space for cropping. No text, logos, watermarks, luxury staging or commercial stock-photo posing. Fictional adult couple."
+    },
+    {
+      "asset": "public/images/surprise-examples/anniversary-coffee.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: original intimate memory photo for a fictional anniversary journal website, landscape 3:2. Close-up of two hands with medium South Asian skin resting together on a small dark oak cafe table beside two cappuccinos, rain droplets on window behind them, a tiny bunch of daisies wrapped in kraft paper. One pale blue cotton sleeve, one olive knit sleeve. Quiet afternoon cafe, personal-camera 35mm film aesthetic, muted sage, warm brown, creamy whites, delicate grain, tactile natural detail, a small imperfect lived moment. No legible text, brands, watermarks, extra fingers or polished stock-photo staging."
+    },
+    {
+      "asset": "public/images/surprise-examples/proposal-coast.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: original cinematic photograph for a fictional digital proposal website, landscape 3:2. Two adults standing side by side holding hands on a quiet coastal overlook at blue hour, viewed from behind at a respectful middle distance, woman long dark hair and cream sweater, man dark short hair and charcoal jacket, looking across the ocean toward the last thin warm sunset. Deep midnight blue sky, indigo sea, subtle atmospheric haze, a few real early stars only, intimate and serene, high-end cinematic editorial photograph that still feels like a personal travel memory. Couple centered in lower half with breathing space, not silhouettes lost in black. No text, logos, watermarks, heart-shaped scenery, fake moon, dramatic kneeling or stock-photo posing. Fictional adults."
+    },
+    {
+      "asset": "public/images/surprise-examples/proposal-ring.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: original detail photograph for a fictional proposal website, landscape 3:2. A modest elegant open burgundy velvet ring box with a single delicate gold engagement ring resting on an ivory handwritten but unreadable personal letter on a coastal stone ledge, deep blue ocean softly out of focus behind it at blue hour, warm tiny lantern light illuminating real velvet and gold textures. Intimate understated moment, cinematic close photograph, midnight navy, burgundy and champagne palette. Credible scale and ring geometry. No legible text, brands, watermarks, CGI shine, elaborate staged decorations or stock-photo appearance."
+    }
+  ]
+}

@@ -3,9 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ANNI_URL } from "@/modules/anniversary/data/config";
 import Schema from "@/modules/anniversary/components/Schema";
-import AnniversaryHero from "@/modules/anniversary/components/AnniversaryHero";
-import ExperienceSelector from "@/modules/anniversary/components/ExperienceSelector";
-import LiveExperience from "@/modules/anniversary/components/LiveExperience";
+import OccasionExperience from "@/modules/surprise-examples/OccasionExperience";
 import StorySection from "@/modules/anniversary/components/StorySection";
 import ExperienceFeatures from "@/modules/anniversary/components/ExperienceFeatures";
 import CustomizationPreview from "@/modules/anniversary/components/CustomizationPreview";
@@ -72,11 +70,9 @@ export default function AnniversarySurprisePage() {
   return (
     <>
       <Schema />
-      <main className="overflow-x-clip bg-[#FBF7F0] text-[#171717]">
-        <AnniversaryHero />
+      <div className="overflow-x-clip bg-[#FBF7F0] text-[#171717]">
+        <OccasionExperience occasion="anniversary" />
         <SurprisePlanningBrief occasion="anniversary" />
-        <ExperienceSelector />
-        <LiveExperience />
         <StorySection />
         <ExperienceFeatures />
 
@@ -110,7 +106,7 @@ export default function AnniversarySurprisePage() {
         <InstagramCTA />
         <FAQ />
         <FinalCTA />
-      </main>
+      </div>
     </>
   );
 }

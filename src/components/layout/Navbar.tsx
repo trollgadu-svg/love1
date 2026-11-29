@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import {
   Sparkles,
@@ -435,6 +436,7 @@ const NAV_SECTIONS: NavSection[] = [
 ];
 
 export default function Navbar() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const menuPanelRef = useRef<HTMLDivElement>(null);
   const menuTriggerRef = useRef<HTMLButtonElement>(null);
@@ -520,9 +522,11 @@ export default function Navbar() {
     });
   };
 
+  if (pathname.startsWith("/create-surprise-page/examples/")) return null;
+
   return (
     <>
-      <header className="sticky top-0 z-50 w-full px-3 sm:px-5 lg:px-8 pt-3 sm:pt-5">
+      <header className="relative z-50 w-full px-3 sm:px-5 lg:px-8 pt-3 sm:pt-5">
         <div className="w-full h-[68px] sm:h-[86px] lg:h-[72px] bg-white/90 backdrop-blur-3xl border-[#ff2f7b]/15 rounded-[26px] lg:rounded-[36px] px-3 sm:px-6 lg:px-6 xl:px-9 flex items-center justify-between shadow-[0_20px_60px_rgba(15,23,42,0.08)] supports-[backdrop-filter]:bg-white/85">
           {/* LEFT SIDE */}
           <div className="flex items-center gap-2 sm:gap-3">

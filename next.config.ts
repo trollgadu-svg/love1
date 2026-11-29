@@ -1,5 +1,10 @@
 import type { NextConfig } from "next";
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 import paginationRedirects from "./pagination-redirects.json";
+
+const revBidScriptOrigin = process.env.NEXT_PUBLIC_REVBID_SCRIPT_URL
+  ? new URL(process.env.NEXT_PUBLIC_REVBID_SCRIPT_URL, "https://www.myloveverse.com").origin
+  : "";
 
 const securityHeaders = [
   {
@@ -31,7 +36,7 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       "img-src 'self' https: data: blob:",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://www.googletagmanager.com",
+      `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://www.googletagmanager.com ${revBidScriptOrigin}`.trim(),
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com http://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com http://fonts.gstatic.com",
       "connect-src 'self' https:",
@@ -305,4 +310,23 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default function configureNext(phase: string): NextConfig {
+  if (phase !== PHASE_DEVELOPMENT_SERVER) return nextConfig;
+
+  return {
+    ...nextConfig,
+    // Development chunk URLs are reused across edits and server restarts.
+    // Immutable caching here can mix an old client bundle with new server output.
+    headers: async () => [{
+      source: "/(.*)",
+      headers: [...securityHeaders, { key: "Cache-Control", value: "no-store, max-age=0" }],
+    }],
+    experimental: { ...nextConfig.experimental, webpackMemoryOptimizations: true },
+    webpack: (config) => {
+      // Avoid large cache allocations on memory-constrained development machines.
+      config.cache = false;
+      config.parallelism = 1;
+      return config;
+    },
+  };
+}

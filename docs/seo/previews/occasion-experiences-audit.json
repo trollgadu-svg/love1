@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "occasion": "birthday",
+      "filmDuration": 11.873233,
+      "widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "chapters": 5,
+      "enquiry": "/contact?occasion=birthday&template=golden-birthday&source=birthday-surprise"
+    },
+    {
+      "occasion": "anniversary",
+      "filmDuration": 11.903333,
+      "widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "chapters": 5,
+      "enquiry": "/contact?occasion=anniversary&template=sunday-kind-of-love&source=anniversary-surprise"
+    },
+    {
+      "occasion": "proposal",
+      "filmDuration": 11.913033,
+      "widths": [
+        1440,
+        1024,
+        768,
+        390,
+        320
+      ],
+      "chapters": 5,
+      "enquiry": "/contact?occasion=proposal&template=under-the-same-sky&source=proposal-surprise"
+    }
+  ],
+  "runtimeErrors": []
+}

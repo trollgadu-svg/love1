@@ -2,12 +2,10 @@ import { birthdaySurpriseFaqs } from "@/components/birthday-surprise/faqs";
 import { surprisePrices } from "@/lib/surprise-enquiry";
 import SurprisePlanningBrief from "@/components/surprise/SurprisePlanningBrief";
 import type { Metadata } from "next";
-import Hero from "@/components/birthday-surprise/Hero";
+import OccasionExperience from "@/modules/surprise-examples/OccasionExperience";
 import Story from "@/components/birthday-surprise/Story";
-import Demo from "@/components/birthday-surprise/Demo";
 import Features from "@/components/birthday-surprise/Features";
 import Packages from "@/components/birthday-surprise/Packages";
-import Preview from "@/components/birthday-surprise/Preview";
 import HowItWorks from "@/components/birthday-surprise/HowItWorks";
 import Showcase from "@/components/birthday-surprise/Showcase";
 import Trust from "@/components/birthday-surprise/Trust";
@@ -168,20 +166,18 @@ export default function BirthdaySurprisePage() {
       <JsonLdScript data={breadcrumbSchema} />
       <JsonLdScript data={serviceSchema} />
       <JsonLdScript data={webPageSchema} />
-      <main className="overflow-x-clip bg-[#0B0710] text-white">
-        <Hero />
+      <div className="overflow-x-clip bg-[#0B0710] text-white">
+        <OccasionExperience occasion="birthday" />
         <SurprisePlanningBrief occasion="birthday" />
         <Story />
-        <Demo />
         <Features />
         <Packages />
-        <Preview />
         <HowItWorks />
         <Showcase />
         <Trust />
         <FAQ />
         <CTA />
-      </main>
+      </div>
     </>
   );
 }
