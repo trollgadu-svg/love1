@@ -32,7 +32,7 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       "img-src 'self' https: data: blob:",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://www.googletagmanager.com https://prebid.revbid.net https://cmp.inmobi.com https://admd.ink https://scanner.openivt.io https://clicktrust.cc https://cdn.revbid.io",
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://www.googletagmanager.com https://prebid.revbid.net https://cmp.inmobi.com https://admd.ink https://scanner.openivt.io https://clicktrust.cc https://cdn.revbid.io https://securepubads.g.doubleclick.net https://play.revplay.io",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com http://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com http://fonts.gstatic.com",
       "connect-src 'self' https:",
