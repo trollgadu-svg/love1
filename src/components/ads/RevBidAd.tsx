@@ -15,7 +15,7 @@ const placements = {
 
 export default function RevBidAd({ placement }: { placement: Placement }) {
   const pathname = usePathname();
-  if (!process.env.NEXT_PUBLIC_REVBID_SCRIPT_URL || !pathname || isRevBidExcluded(pathname)) return null;
+  if (!pathname || isRevBidExcluded(pathname)) return null;
 
   const ad = placements[placement];
   return (

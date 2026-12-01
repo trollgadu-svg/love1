@@ -2,10 +2,6 @@ import type { NextConfig } from "next";
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants";
 import paginationRedirects from "./pagination-redirects.json";
 
-const revBidScriptOrigin = process.env.NEXT_PUBLIC_REVBID_SCRIPT_URL
-  ? new URL(process.env.NEXT_PUBLIC_REVBID_SCRIPT_URL, "https://www.myloveverse.com").origin
-  : "";
-
 const securityHeaders = [
   {
     key: "X-Frame-Options",
@@ -36,11 +32,11 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       "img-src 'self' https: data: blob:",
-      `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://www.googletagmanager.com ${revBidScriptOrigin}`.trim(),
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://res.cloudinary.com https://www.googletagmanager.com https://prebid.revbid.net https://cmp.inmobi.com https://admd.ink https://scanner.openivt.io https://clicktrust.cc https://cdn.revbid.io",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com http://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com http://fonts.gstatic.com",
       "connect-src 'self' https:",
-      "frame-src 'self'",
+      "frame-src 'self' https:",
       "media-src 'self' https:",
       "object-src 'none'",
       "base-uri 'self'",

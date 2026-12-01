@@ -13,7 +13,7 @@ import {
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/landing/Footer";
 import RevBidAd from "@/components/ads/RevBidAd";
-import RevBidScript from "@/components/ads/RevBidScript";
+import Script from "next/script";
 
 /* PREMIUM FONTS */
 export const viewport: Viewport = {
@@ -214,7 +214,12 @@ export default function RootLayout({
           <RevBidAd placement="leaderboard" />
           {children}
         </main>
-        <RevBidScript />
+        <Script
+          id="revbid-publisher-script"
+          src="//prebid.revbid.net/25006/revbid.js"
+          type="text/javascript"
+          strategy="beforeInteractive"
+        />
         <Footer />
         <AnalyticsConsent />
         <Toaster position="top-center" />
