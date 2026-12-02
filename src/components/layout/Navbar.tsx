@@ -81,6 +81,7 @@ const NAV_SECTIONS: NavSection[] = [
     href: "/relationship-advice",
     icon: <HeartHandshake className="w-[18px] h-[18px]" />,
     subs: [
+      { label: "Questions for Couples", href: "/questions-for-couples", icon: <MessageSquare className="w-[15px] h-[15px]" /> },
       { label: "— Communication —", href: "#", icon: <MessageSquare className="w-[15px] h-[15px]" />, isGroupHeader: true },
       { label: "How to Save a Relationship", href: "/relationship-advice/communication/how-to-save-a-relationship", icon: <Heart className="w-[15px] h-[15px]" /> },
       { label: "How to Stop Fighting", href: "/relationship-advice/communication/how-to-stop-fighting", icon: <HeartHandshake className="w-[15px] h-[15px]" /> },

@@ -34,6 +34,7 @@ import { soulmateStories } from "@/app/love-stories/data/soulmateStories";
 import { collegeLoveStories } from "@/app/love-stories/data/collegeLoveStories";
 import { longDistanceStories } from "@/app/love-stories/data/longDistanceStories";
 import { getAllArticles, getAllCategories } from "@/modules/relationship/data";
+import { questionGuides } from "@/data/coupleQuestions";
 
 const QUOTES_PER_PAGE = 40;
 
@@ -313,6 +314,12 @@ export const wyrPages = [
   "/would-you-rather-couples-long-distance",
   "/would-you-rather-couples-married",
   "/would-you-rather-new-couples",
+];
+
+// ---------- COUPLE CONVERSATION GUIDES ----------
+export const coupleQuestionPages = [
+  "/questions-for-couples",
+  ...questionGuides.map(({ slug }) => `/questions-for-couples/${slug}`),
 ];
 
 // ---------- LOVE LETTER PAGES ----------

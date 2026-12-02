@@ -78,6 +78,7 @@ const moreLinks = [
 ];
 
 const internalLinks = [
+  { name: "Questions for Couples", path: "/questions-for-couples" },
   { name: "Communication Tips for Couples", path: "/relationship-advice/communication" },
   { name: "Building Trust in Relationships", path: "/relationship-advice/trust" },
   { name: "Emotional Intimacy Guide", path: "/relationship-advice/emotional-intimacy" },

@@ -40,6 +40,7 @@ const sections = [
       { name: "Love Letters", href: "/love-letters" },
       { name: "Love Stories", href: "/love-stories" },
       { name: "Date Ideas", href: "/date-ideas" },
+      { name: "Questions for Couples", href: "/questions-for-couples" },
       { name: "Gifts", href: "/gifts" },
       { name: "Travel", href: "/travel" },
     ],

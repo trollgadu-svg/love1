@@ -1,0 +1,347 @@
+import { additionalQuestionGuides } from "./additionalCoupleQuestions";
+
+export type QuestionGuide = {
+  slug: string;
+  title: string;
+  description: string;
+  audience: string;
+  intro: string;
+  approach: string;
+  sections: { heading: string; lead: string; questions: string[] }[];
+  tips: string[];
+  faq: { question: string; answer: string }[];
+  related: { label: string; href: string }[];
+};
+
+const baseQuestionGuides: QuestionGuide[] = [
+  {
+    slug: "deep-questions",
+    title: "Deep Questions for Couples",
+    description: "Thoughtful questions for couples about values, memories, change and the future, with a gentle way to make deeper conversations feel natural.",
+    audience: "For an unhurried conversation when you both feel ready to listen.",
+    intro: "Deep conversation works best when curiosity feels safer than judgment. These prompts move from personal memories to the ways you want to grow together. Pick one or two, answer the same question yourselves, and leave room for a surprising answer.",
+    approach: "Begin with a memory before moving to a hope or a worry. If a question touches a sensitive subject, either person can pass and choose another.",
+    sections: [
+      { heading: "Past and perspective", lead: "Learn where your partner's view of love came from.", questions: [
+        "What did affection look like in your home when you were growing up?",
+        "Which childhood memory still shapes the way you show care?",
+        "What belief about relationships have you changed your mind about?",
+        "When have you felt most understood by someone? What did they do?",
+        "What is a difficult lesson you are proud to have learned?",
+        "Which part of your younger self do you want to keep as we grow older?",
+        "What is something people often misunderstand about you?",
+        "What experience made you feel braver than you expected?",
+      ] },
+      { heading: "The life you are building", lead: "Explore what matters now and what might matter later.", questions: [
+        "When do you feel most free to be yourself with me?",
+        "What does emotional safety look like to you on an ordinary day?",
+        "Which shared habit would you like us to protect during busy seasons?",
+        "What is one dream you rarely say out loud?",
+        "How would you like us to handle a year when our goals pull in different directions?",
+        "What kind of home atmosphere do you hope we create together?",
+        "What do you hope we will thank each other for ten years from now?",
+        "What question do you wish I would ask you more often?",
+      ] },
+    ],
+    tips: ["Choose a time without a deadline or an audience.", "Answer first if your partner needs a moment to think.", "Ask a follow-up about the story behind an answer instead of rushing to the next prompt."],
+    faq: [
+      { question: "How many deep questions should we ask at once?", answer: "One or two can fill a whole evening. Stop when the conversation is still enjoyable rather than trying to finish a list." },
+      { question: "What if an answer makes us uncomfortable?", answer: "Pause, thank your partner for sharing, and ask whether they want to continue. A prompt is an invitation, not a demand for disclosure." },
+    ],
+    related: [{ label: "Emotional intimacy advice", href: "/relationship-advice/emotional-intimacy" }, { label: "Deep Would You Rather", href: "/would-you-rather-couples-deep" }],
+  },
+  {
+    slug: "fun-questions",
+    title: "Fun Questions for Couples",
+    description: "Playful questions for couples that spark laughter, reveal odd preferences and turn a quiet evening into an easy conversation.",
+    audience: "For a relaxed night, road trip or call when you want to laugh together.",
+    intro: "A good silly question invites a story, not a right answer. These prompts are light enough for a quick game but specific enough to reveal how each of you thinks. Take turns guessing each other's answers before sharing your own.",
+    approach: "Set a timer for five minutes, choose a question at random and let the conversation wander. The funniest answer usually needs a follow-up: why?",
+    sections: [
+      { heading: "Imaginary adventures", lead: "Make up a world together for a few minutes.", questions: [
+        "If we had to open a tiny shop together, what would we sell?",
+        "What would our couple mascot be and what would we name it?",
+        "If our last date were a movie, what would its title be?",
+        "Which completely impractical skill should we learn as a duo?",
+        "If we swapped jobs for a day, which task would surprise us most?",
+        "What theme would you give a party celebrating our most ordinary Tuesday?",
+        "If we could invite one fictional couple to dinner, who would it be?",
+        "What would our shared entrance song be if life had background music?",
+      ] },
+      { heading: "Little things about us", lead: "Turn everyday habits into a playful conversation.", questions: [
+        "Which of my harmless habits would make the best comedy sketch?",
+        "What food would you defend even if everyone else disliked it?",
+        "Who would be better at surviving a week without a phone, and why?",
+        "What is the funniest misunderstanding we have ever had?",
+        "If our home had one ridiculous rule, what should it be?",
+        "Which shared memory always makes you laugh before you finish telling it?",
+        "What would you put in a time capsule of this year together?",
+        "What silly award would you give me today?",
+      ] },
+    ],
+    tips: ["Guess each other's answers before revealing them.", "Let a funny memory become its own story.", "Save a favorite question for a future date."],
+    faq: [
+      { question: "Can these questions work over text?", answer: "Yes. Send one prompt and reply with a voice note or a short story instead of a single word." },
+      { question: "How do we turn this into a game?", answer: "Each person guesses the other's answer first. Give a point for a close guess, then explain the real answer." },
+    ],
+    related: [{ label: "Funny Would You Rather", href: "/would-you-rather-couples-funny" }, { label: "Couple quiz", href: "/love-games/couple-quiz" }],
+  },
+  {
+    slug: "romantic-questions",
+    title: "Romantic Questions for Couples",
+    description: "Sweet and meaningful romantic questions for couples about memories, affection and the small gestures that help love feel personal.",
+    audience: "For a date, anniversary or quiet moment together.",
+    intro: "Romance often lives in details: a look across a room, a thoughtful message, or the memory of a day that still makes you smile. Use these questions to discover which moments matter most to each other and what you would like more of.",
+    approach: "Start with a shared memory, then ask about present-day affection. Listen for a gesture you can actually repeat this week.",
+    sections: [
+      { heading: "Our favorite moments", lead: "Revisit the details that made you feel close.", questions: [
+        "What was the first small thing about me that made you smile?",
+        "Which of our dates would you happily relive for one hour?",
+        "What moment together felt like the beginning of a new chapter?",
+        "Which photo of us holds a story the picture cannot show?",
+        "What is your favorite ordinary memory of us?",
+        "When did I make you feel especially seen?",
+        "What song, place or smell brings me to mind?",
+        "What compliment from me have you remembered the longest?",
+      ] },
+      { heading: "Love in everyday life", lead: "Find out which gestures feel meaningful today.", questions: [
+        "What tiny gesture makes you feel chosen on a busy day?",
+        "When do you feel closest to me without us saying anything?",
+        "What would your ideal slow morning together look like?",
+        "What is one new tradition you would like us to start?",
+        "How can I make our next reunion feel special?",
+        "What kind of note would you love to find unexpectedly?",
+        "Which part of our story would you tell a friend with the biggest smile?",
+        "What is a simple way we could make next week feel more romantic?",
+      ] },
+    ],
+    tips: ["Answer with a specific moment instead of a general compliment.", "Notice what your partner names as meaningful.", "Turn one answer into a small plan for the coming week."],
+    faq: [
+      { question: "What makes a romantic question feel natural?", answer: "Ask it during a calm moment and answer it yourself too. A genuine memory usually starts a better conversation than a rehearsed line." },
+      { question: "Are these questions only for new couples?", answer: "No. Long-term partners can use them to rediscover details they have not discussed in years." },
+    ],
+    related: [{ label: "Romantic date ideas", href: "/date-ideas" }, { label: "Love letters", href: "/love-letters" }],
+  },
+  {
+    slug: "date-night-questions",
+    title: "Date Night Questions for Couples",
+    description: "Date night questions for couples, from easy dinner conversation to thoughtful plans for your next adventure together.",
+    audience: "For dinner, a walk, a coffee date or a cozy evening at home.",
+    intro: "A date does not need a packed itinerary to feel memorable. A few well-timed questions can help you step out of the usual logistics and enjoy each other's company. This list starts light and finishes with ideas you can act on together.",
+    approach: "Try three rounds: one question over drinks, one during the meal, and one on the way home. Let each answer lead wherever it naturally goes.",
+    sections: [
+      { heading: "Ease into the evening", lead: "Open with easy, specific moments from the week.", questions: [
+        "What was the nicest unexpected part of your week?",
+        "If tonight had a soundtrack, which song would open it?",
+        "What meal would you love us to try cooking together?",
+        "Which place in our city have we overlooked for too long?",
+        "What recent moment made you laugh when I was not around?",
+        "If we had a free afternoon tomorrow, where would we go?",
+        "What is something new you would like to teach me?",
+        "Which small adventure should become our next date?",
+      ] },
+      { heading: "Leave with a new idea", lead: "Use the date to make space for shared plans.", questions: [
+        "When did our time together feel easiest this month?",
+        "What do you wish we made more room for in our week?",
+        "Which old date tradition should we bring back?",
+        "What is one place we would both enjoy visiting twice?",
+        "What kind of celebration would make an ordinary milestone fun?",
+        "How can we protect time together when work gets busy?",
+        "What are we both curious to try for the first time?",
+        "What should we put on the calendar before this date ends?",
+      ] },
+    ],
+    tips: ["Put phones away for the first question.", "Use natural pauses instead of reading through the list.", "End by choosing one real plan together."],
+    faq: [
+      { question: "How do we avoid making date night feel like an interview?", answer: "Ask one question, share your own answer, and stay with the topic. You do not need to complete the list." },
+      { question: "Can we use these on an at-home date?", answer: "Absolutely. Pick a few over dinner, during a walk, or while cooking together." },
+    ],
+    related: [{ label: "Date ideas", href: "/date-ideas" }, { label: "Couple quiz", href: "/love-games/couple-quiz" }],
+  },
+  {
+    slug: "new-couples",
+    title: "Questions for New Couples",
+    description: "Getting-to-know-you questions for new couples that reveal everyday preferences, values and hopes without rushing intimacy.",
+    audience: "For the early months of a relationship, at a pace that suits you both.",
+    intro: "Early dating is full of discovery. Good questions help you learn how someone lives, what they enjoy and what matters to them, without turning a date into a compatibility exam. Begin with easy topics and make room for honest differences.",
+    approach: "Choose questions that fit the moment. Share your answer too, and leave sensitive topics for a time when both of you want a longer conversation.",
+    sections: [
+      { heading: "The everyday person", lead: "Discover how your partner likes to spend ordinary time.", questions: [
+        "What does a genuinely restful weekend look like for you?",
+        "Which part of your daily routine do you actually enjoy?",
+        "What kind of plans make you feel excited rather than drained?",
+        "What is a hobby you would try if nobody expected you to be good at it?",
+        "How do you usually celebrate a small win?",
+        "Which friendship has shaped who you are today?",
+        "What place feels most like home to you?",
+        "What small courtesy do you always notice in someone?",
+      ] },
+      { heading: "How we connect", lead: "Talk about preferences without assuming you should be the same.", questions: [
+        "How much alone time helps you feel recharged?",
+        "What makes you feel listened to in a conversation?",
+        "How do you prefer to make plans with someone you are dating?",
+        "What does a thoughtful first surprise look like to you?",
+        "What pace of texting feels comfortable to you?",
+        "When plans change, what helps you stay flexible?",
+        "What value do you hope a partner will understand about you?",
+        "What would you like us to learn about each other next?",
+      ] },
+    ],
+    tips: ["Start with preferences before big life decisions.", "Treat a different answer as useful information, not a test result.", "Leave room for answers to change as you get to know each other."],
+    faq: [
+      { question: "When should new couples ask deeper questions?", answer: "When both people feel comfortable and have time to talk. A light question can naturally lead into a deeper one." },
+      { question: "What if we disagree on an answer?", answer: "Ask what experiences shaped each preference. Understanding the difference is more useful than trying to win the discussion." },
+    ],
+    related: [{ label: "First date questions", href: "/relationship-advice/dating-tips/first-date-questions" }, { label: "Would You Rather for new couples", href: "/would-you-rather-new-couples" }],
+  },
+  {
+    slug: "married-couples",
+    title: "Questions for Married Couples",
+    description: "Conversation questions for married couples about shared routines, appreciation and the next chapter of life together.",
+    audience: "For spouses who want fresh conversation amid familiar routines.",
+    intro: "Knowing someone for years does not mean you know every version of them. Work, family and changing priorities can reshape what each partner needs. These questions make room for appreciation and practical conversations about the life you share now.",
+    approach: "Try one question on a walk or during a weekly check-in. When a practical concern comes up, listen fully before jumping into solutions.",
+    sections: [
+      { heading: "Notice what is working", lead: "Name the strengths that can disappear into routine.", questions: [
+        "What part of our life together feels especially good right now?",
+        "Which shared tradition would you never want us to lose?",
+        "When did we work well as a team recently?",
+        "What do you admire about the person I am becoming?",
+        "What ordinary moment from our marriage would you save in a photo album?",
+        "Which challenge taught us something useful about each other?",
+        "What is one way I make your day easier that I may not notice?",
+        "What do you miss, in a good way, about our earliest days?",
+      ] },
+      { heading: "Make space for what is next", lead: "Talk about support, time and changing hopes.", questions: [
+        "Where do you need more support from me this season?",
+        "What household routine would you change if we redesigned it together?",
+        "What kind of time together has felt scarce lately?",
+        "What are we postponing that could make daily life happier?",
+        "How would you like us to celebrate our next anniversary?",
+        "What dream of yours deserves more room in our plans?",
+        "How can we stay connected when responsibilities multiply?",
+        "What would make the next year feel like a good chapter for us?",
+      ] },
+    ],
+    tips: ["Ask about appreciation as well as problems.", "Choose one practical change you can make together.", "Revisit answers as your lives change."],
+    faq: [
+      { question: "Do married couples need conversation prompts?", answer: "They can help partners notice changes that everyday routines hide. Use them as a starting point, not a script." },
+      { question: "Should we discuss hard topics during date night?", answer: "Only if you both want to. A separate check-in may be a better setting for decisions or recurring concerns." },
+    ],
+    related: [{ label: "Marriage advice", href: "/relationship-advice/marriage" }, { label: "Would You Rather for married couples", href: "/would-you-rather-couples-married" }],
+  },
+  {
+    slug: "long-distance",
+    title: "Long-Distance Relationship Questions",
+    description: "Questions for long-distance couples that make calls more personal and help you plan connection between visits.",
+    audience: "For video calls, voice notes and the time between reunions.",
+    intro: "When you cannot share the same room, small details can make you feel present in each other's lives. These questions go beyond a daily status update and invite stories, reassurance and realistic plans for staying connected across the distance.",
+    approach: "Ask one question on a call and let each person tell the whole story. If schedules are tight, trade voice notes instead.",
+    sections: [
+      { heading: "Bring each other into the day", lead: "Share the details a quick check-in misses.", questions: [
+        "What did you see today that you wished I had seen too?",
+        "Which part of your day would have been more fun with me there?",
+        "What place near you would you show me first this week?",
+        "What conversation stayed on your mind after it ended today?",
+        "When did you feel most connected to me this week?",
+        "What do you wish I knew about your current routine?",
+        "What small comfort helped you through a hard moment recently?",
+        "What can we do together from two different places this weekend?",
+      ] },
+      { heading: "Plan the space between visits", lead: "Make closeness and expectations more concrete.", questions: [
+        "Which ritual would make our calls feel more like shared time?",
+        "What kind of message feels supportive on a very busy day?",
+        "What are you most looking forward to doing when we meet again?",
+        "How can we tell each other when we need more space or more contact?",
+        "What would make the next goodbye a little easier?",
+        "Which future plan gives you the most hope right now?",
+        "What is one thing we can decide before our next visit?",
+        "What does feeling included in each other's lives look like from afar?",
+      ] },
+    ],
+    tips: ["Trade an everyday detail before planning the next visit.", "Agree on a call rhythm that fits both schedules.", "Keep one shared activity that does not depend on travel."],
+    faq: [
+      { question: "How can we keep long-distance calls interesting?", answer: "Tell one specific story from the day, ask a follow-up, and share an activity such as cooking the same meal or watching something together." },
+      { question: "Can these questions help when time zones make calls hard?", answer: "Yes. Send one prompt as a voice note and give each other time to answer when available." },
+    ],
+    related: [{ label: "Long-distance advice", href: "/relationship-advice/long-distance" }, { label: "Long-distance date ideas", href: "/date-ideas" }],
+  },
+  {
+    slug: "relationship-check-in",
+    title: "Relationship Check-In Questions",
+    description: "A gentle set of relationship check-in questions to discuss appreciation, needs and one manageable change together.",
+    audience: "For a calm weekly or monthly conversation, outside an argument.",
+    intro: "A check-in is a chance to notice how you are doing as a team before small frustrations build up. Start with what felt good, make space for what felt difficult, and finish with one specific request. Both partners should have time to answer.",
+    approach: "Set aside 20 minutes with no phones. Take turns answering, reflect back what you heard, then agree on one next step you can both remember.",
+    sections: [
+      { heading: "Start with appreciation", lead: "Begin with evidence of care and connection.", questions: [
+        "What did I do this week that made you feel supported?",
+        "When did we feel most like a team recently?",
+        "Which shared moment would you like more of?",
+        "What has felt easier between us lately?",
+        "What is one effort of mine you want me to know you noticed?",
+        "When did you feel comfortable being completely yourself with me?",
+        "What are you proud of us for handling together?",
+        "What would you like us to keep doing next week?",
+      ] },
+      { heading: "Name a need and a next step", lead: "Keep requests specific and manageable.", questions: [
+        "Was there a moment this week when you needed something different from me?",
+        "What has been taking most of your energy lately?",
+        "Is there a task or plan we should share more fairly?",
+        "What helps you feel heard when we disagree?",
+        "Is there an unfinished conversation we should make time for?",
+        "What is one small change that would make next week smoother?",
+        "How would you like me to check in when you seem stressed?",
+        "When should we revisit the change we agree on today?",
+      ] },
+    ],
+    tips: ["Use examples from this week instead of broad labels.", "Make requests you can both observe and revisit.", "Take a break if the conversation becomes too heated to listen."],
+    faq: [
+      { question: "How often should couples do a check-in?", answer: "Weekly or monthly can both work. Choose a rhythm you can sustain and make it flexible during busy periods." },
+      { question: "What if our check-in turns into an argument?", answer: "Pause and agree on a time to return. If the same issue repeatedly feels impossible to discuss safely, a qualified professional may help you work through it." },
+    ],
+    related: [{ label: "Communication advice", href: "/relationship-advice/communication" }, { label: "Relationship health guides", href: "/relationship-advice/healthy-relationships" }],
+  },
+  {
+    slug: "before-marriage",
+    title: "Questions to Ask Before Marriage",
+    description: "Practical questions to discuss before marriage about money, family, daily life, conflict and shared expectations.",
+    audience: "For engaged couples or partners thinking seriously about marriage.",
+    intro: "Before marriage, it helps to discuss the decisions that shape ordinary life as carefully as the celebration itself. The goal is to understand one another's expectations, not to find identical answers. Make space for more than one conversation, especially around money, family and future plans.",
+    approach: "Choose one topic per sitting. Write down decisions that need follow-up and return to them after you have both had time to think.",
+    sections: [
+      { heading: "Daily life and decisions", lead: "Talk through the practical choices you will share.", questions: [
+        "What does a fair split of household work look like to each of us?",
+        "How much personal time and shared time do we each need?",
+        "How would we make a major financial decision together?",
+        "What debts, savings goals or obligations should we understand clearly?",
+        "How do we want to handle spending that affects both of us?",
+        "Where would we like to live, and what could change that plan?",
+        "How should we decide which family traditions to keep or create?",
+        "What expectations do we have about visits from relatives?",
+      ] },
+      { heading: "Change, care and conflict", lead: "Prepare for seasons that will ask more of you both.", questions: [
+        "How do we each behave when we are stressed or overwhelmed?",
+        "What helps us repair after a disagreement?",
+        "Which career goal might require a sacrifice from the other person?",
+        "How do we feel about having children, and what if our views change?",
+        "What would support look like if one of us became ill or unemployed?",
+        "Which beliefs or values should guide our biggest choices?",
+        "What boundaries do we want around privacy and outside advice?",
+        "When would we seek help if a recurring problem stayed unresolved?",
+      ] },
+    ],
+    tips: ["Discuss one area at a time, not all of them in one evening.", "Be honest about uncertainty and revisit answers that may change.", "Use premarital counseling if you want structured help with difficult topics."],
+    faq: [
+      { question: "Do we need to agree on every answer before marriage?", answer: "No. You do need to understand important differences and how you will make decisions together when they matter." },
+      { question: "Which topics should we discuss first?", answer: "Start with the areas that will affect daily life soonest, such as finances, living arrangements, family expectations and conflict habits." },
+    ],
+    related: [{ label: "Marriage advice", href: "/relationship-advice/marriage" }, { label: "Marriage compatibility test", href: "/love-tools/marriage-compatibility-test" }],
+  },
+];
+
+export const questionGuides: QuestionGuide[] = [...baseQuestionGuides, ...additionalQuestionGuides];
+
+export function getQuestionGuide(slug: string) {
+  return questionGuides.find((guide) => guide.slug === slug);
+}
