@@ -47,12 +47,8 @@ import {
   MessageCircle,
   User,
 } from "lucide-react";
-import { Playfair_Display, Cormorant_Garamond } from "next/font/google";
 import { FaInstagram } from "react-icons/fa";
 import { SmartImage } from "@/components/ui/SmartImage";
-
-const playfair = Playfair_Display({ subsets: ["latin"] });
-const cormorant = Cormorant_Garamond({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"] });
 
 // ─── Floating Hearts Component ──────────────────────────────────────────────
 
@@ -523,7 +519,7 @@ export default function ContactSurprisePage() {
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 0.2 }}
-                  className={`${playfair.className} text-[clamp(2.5rem,9vw,6.5rem)] leading-[0.9] tracking-[-0.04em] text-white`}
+                  className={`font-playfair-display text-[clamp(2.5rem,9vw,6.5rem)] leading-[0.9] tracking-[-0.04em] text-white`}
                 >
                   Personalized
                   <span className="block bg-gradient-to-r from-pink-400 via-rose-400 to-purple-400 bg-clip-text text-transparent">Surprise Websites</span>
@@ -534,7 +530,7 @@ export default function ContactSurprisePage() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, delay: 0.4 }}
-                  className={`${cormorant.className} max-w-[1200px] text-[18px] sm:text-[24px] lg:text-[28px] leading-[1.6] text-gray-400 italic font-light`}
+                  className={`font-cormorant-garamond max-w-[1200px] text-[18px] sm:text-[24px] lg:text-[28px] leading-[1.6] text-gray-400 italic font-light`}
                 >
                   Explore birthday, anniversary and proposal pages built around your photos, memories and words. Confirm design, delivery and hosting details with the team.
                 </motion.p>
@@ -613,7 +609,7 @@ export default function ContactSurprisePage() {
                   <div className="w-14 h-14 rounded-2xl bg-pink-500/20 flex items-center justify-center">
                     <BookHeart className="w-7 h-7 text-pink-400" />
                   </div>
-                  <blockquote className={`${playfair.className} text-white text-[22px] sm:text-[28px] lg:text-[32px] leading-[1.3] tracking-[-0.02em] italic`}>
+                  <blockquote className={`font-playfair-display text-white text-[22px] sm:text-[28px] lg:text-[32px] leading-[1.3] tracking-[-0.02em] italic`}>
                     "Every great love story deserves to be preserved — not just in memory, but in a form that can be revisited, felt, and shared across time."
                   </blockquote>
                   <div className="pt-2">
@@ -628,7 +624,7 @@ export default function ContactSurprisePage() {
                 <BookHeart className="w-3.5 h-3.5" />
                 Why LoveVerse Exists
               </div>
-              <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white`}>
+              <h2 className={`font-playfair-display text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white`}>
                 Because Some Moments
                 <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Deserve More Than a Photo</span>
               </h2>
@@ -670,11 +666,11 @@ export default function ContactSurprisePage() {
               <Heart className="w-3.5 h-3.5" />
               What We Create
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               Every Kind of Love
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Deserves a Page</span>
             </h2>
-            <p className={`${cormorant.className} mt-4 text-white/50 text-[18px] sm:text-[22px] leading-[1.6] max-w-[1200px] mx-auto italic font-light`}>
+            <p className={`font-cormorant-garamond mt-4 text-white/50 text-[18px] sm:text-[22px] leading-[1.6] max-w-[1200px] mx-auto italic font-light`}>
               From grand gestures to quiet moments — we honor them all with the same dedication.
             </p>
           </motion.div>
@@ -707,7 +703,7 @@ export default function ContactSurprisePage() {
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-pink-500/20 to-pink-500/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-500">
                   <Heart className="w-6 h-6 text-pink-400" />
                 </div>
-                <h3 className={`${playfair.className} text-white text-[24px] sm:text-[28px] leading-[1.1] tracking-[-0.02em] mb-3`}>Love</h3>
+                <h3 className={`font-playfair-display text-white text-[24px] sm:text-[28px] leading-[1.1] tracking-[-0.02em] mb-3`}>Love</h3>
                 <p className="text-white/50 text-sm leading-relaxed mb-4">
                   Proposals, love letters, anniversary tributes, romantic surprises. The moments that make your partner's heart skip a beat.
                 </p>
@@ -745,7 +741,7 @@ export default function ContactSurprisePage() {
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400/20 to-amber-400/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-500">
                   <Star className="w-6 h-6 text-amber-400" />
                 </div>
-                <h3 className={`${playfair.className} text-white text-[24px] sm:text-[28px] leading-[1.1] tracking-[-0.02em] mb-3`}>Celebrations</h3>
+                <h3 className={`font-playfair-display text-white text-[24px] sm:text-[28px] leading-[1.1] tracking-[-0.02em] mb-3`}>Celebrations</h3>
                 <p className="text-white/50 text-sm leading-relaxed mb-4">
                   Birthdays, milestone achievements, wedding celebrations, and every joyful milestone. Because the people you love deserve to feel celebrated in style.
                 </p>
@@ -783,7 +779,7 @@ export default function ContactSurprisePage() {
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-400/20 to-emerald-400/10 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-500">
                   <Camera className="w-6 h-6 text-emerald-400" />
                 </div>
-                <h3 className={`${playfair.className} text-white text-[24px] sm:text-[28px] leading-[1.1] tracking-[-0.02em] mb-3`}>Memories</h3>
+                <h3 className={`font-playfair-display text-white text-[24px] sm:text-[28px] leading-[1.1] tracking-[-0.02em] mb-3`}>Memories</h3>
                 <p className="text-white/50 text-sm leading-relaxed mb-4">
                   Tributes to loved ones, family archives, travel diaries, memory lanes. Preserve what matters most and keep it alive for generations to come.
                 </p>
@@ -814,7 +810,7 @@ export default function ContactSurprisePage() {
               <Eye className="w-3.5 h-3.5" />
               Real Published Pages
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               See LoveVerse
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">In Action</span>
             </h2>
@@ -847,7 +843,7 @@ export default function ContactSurprisePage() {
               <Sparkles className="w-3.5 h-3.5" />
               How We Transform Your Story
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white`}>
               From Words to
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Work of Art</span>
             </h2>
@@ -896,7 +892,7 @@ export default function ContactSurprisePage() {
                       </motion.div>
                     )}
                   </motion.div>
-                  <p className={`mt-4 ${playfair.className} text-white text-lg font-semibold`}>{step.label}</p>
+                  <p className={`mt-4 font-playfair-display text-white text-lg font-semibold`}>{step.label}</p>
                   <p className="text-gray-500 text-xs mt-1 max-w-[140px] mx-auto">{step.desc}</p>
                 </motion.div>
               ))}
@@ -927,7 +923,7 @@ export default function ContactSurprisePage() {
                     {step.icon}
                   </motion.div>
                   <div className="flex-1">
-                    <p className={`${playfair.className} text-white font-semibold text-base`}>{step.label}</p>
+                    <p className={`font-playfair-display text-white font-semibold text-base`}>{step.label}</p>
                     <p className="text-gray-500 text-xs">{step.desc}</p>
                   </div>
                 </motion.div>
@@ -976,7 +972,7 @@ export default function ContactSurprisePage() {
               <Gift className="w-3.5 h-3.5" />
               What's Included
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               Everything You Need
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">In One Beautiful Page</span>
             </h2>
@@ -1022,7 +1018,7 @@ export default function ContactSurprisePage() {
               <Shield className="w-3.5 h-3.5" />
               Your Choice
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white`}>
               Public or Private —
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">You Decide</span>
             </h2>
@@ -1068,7 +1064,7 @@ export default function ContactSurprisePage() {
 
                 <div className="relative p-6 sm:p-8 pt-4">
                   <div className="text-white mb-4">{option.icon}</div>
-                  <h3 className={`${playfair.className} text-white text-[28px] sm:text-[34px] leading-[1.1] tracking-[-0.02em] mb-1`}>{option.title}</h3>
+                  <h3 className={`font-playfair-display text-white text-[28px] sm:text-[34px] leading-[1.1] tracking-[-0.02em] mb-1`}>{option.title}</h3>
                   <p className="text-white/60 text-sm sm:text-base leading-relaxed mt-4">{option.desc}</p>
                   <div className="mt-6 sm:mt-8 space-y-3">
                     {option.features.map((feature) => (
@@ -1092,7 +1088,7 @@ export default function ContactSurprisePage() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="mt-10 sm:mt-14 text-center"
           >
-            <p className={`${cormorant.className} text-gray-500 text-[17px] sm:text-[20px] italic font-light`}>
+            <p className={`font-cormorant-garamond text-gray-500 text-[17px] sm:text-[20px] italic font-light`}>
               "The most intimate stories can stay between you two. The most inspiring ones can change the world."
             </p>
           </motion.div>
@@ -1115,7 +1111,7 @@ export default function ContactSurprisePage() {
               <Heart className="w-3.5 h-3.5" />
               Why Thousands Choose LoveVerse
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white max-w-[1100px] mx-auto`}>
               Crafted With Love.
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Built to Last.</span>
             </h2>
@@ -1207,7 +1203,7 @@ export default function ContactSurprisePage() {
               <Compass className="w-3.5 h-3.5" />
               How It Works
             </div>
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,5vw,3.8rem)] leading-[0.95] tracking-[-0.03em] text-white`}>
               From Idea to
               <span className="block bg-gradient-to-r from-pink-400 to-rose-400 bg-clip-text text-transparent">Unforgettable Moment</span>
             </h2>
@@ -1251,7 +1247,7 @@ export default function ContactSurprisePage() {
                 <div className="flex-1 pt-2 sm:pt-3">
                   <div className="flex items-center gap-3 mb-1">
                     <span className="sm:hidden text-pink-400 font-black text-sm">{step.step}</span>
-                    <h3 className={`${playfair.className} text-white text-[20px] sm:text-[26px] leading-[1.1] tracking-[-0.01em]`}>{step.title}</h3>
+                    <h3 className={`font-playfair-display text-white text-[20px] sm:text-[26px] leading-[1.1] tracking-[-0.01em]`}>{step.title}</h3>
                   </div>
                   <p className="text-gray-400 text-sm sm:text-base leading-relaxed max-w-[500px]">{step.desc}</p>
                 </div>
@@ -1300,7 +1296,7 @@ export default function ContactSurprisePage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.3 }}
-                className={`${playfair.className} text-[clamp(2rem,6vw,4.5rem)] leading-[0.92] tracking-[-0.04em] text-white`}
+                className={`font-playfair-display text-[clamp(2rem,6vw,4.5rem)] leading-[0.92] tracking-[-0.04em] text-white`}
               >
                 Your Story Deserves
                 <span className="block bg-gradient-to-r from-pink-400 via-rose-400 to-purple-400 bg-clip-text text-transparent">To Be Told</span>
@@ -1311,7 +1307,7 @@ export default function ContactSurprisePage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.4 }}
-                className={`${cormorant.className} max-w-[650px] mx-auto mt-6 sm:mt-8 text-white/50 text-[18px] sm:text-[24px] leading-[1.6] italic font-light`}
+                className={`font-cormorant-garamond max-w-[650px] mx-auto mt-6 sm:mt-8 text-white/50 text-[18px] sm:text-[24px] leading-[1.6] italic font-light`}
               >
                 Not every love story makes it to the movies. But yours can make it to a page — a personal page built around the memories you choose.
               </motion.p>
@@ -1383,7 +1379,7 @@ export default function ContactSurprisePage() {
                 <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center">
                   <Heart className="w-5 h-5 text-white" />
                 </div>
-                <span className={`${playfair.className} text-white text-xl font-bold`}>LoveVerse</span>
+                <span className={`font-playfair-display text-white text-xl font-bold`}>LoveVerse</span>
               </div>
               <p className="text-gray-500 text-sm leading-relaxed max-w-xs">
                 Explore birthday, anniversary and proposal pages built around your photos, memories and words. Confirm design, delivery and hosting details with the team.

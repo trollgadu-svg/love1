@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import { ArrowRight, Sparkles, Heart } from "lucide-react";
-import { Playfair_Display } from "next/font/google";
-
-const playfair = Playfair_Display({ subsets: ["latin"] });
 
 export default function WantToSurpriseSection() {
   const features = [
@@ -44,7 +41,7 @@ export default function WantToSurpriseSection() {
         {/* Heading */}
         <div className="max-w-6xl mx-auto text-center">
 
-          <h2 className={`${playfair.className} leading-[0.95] tracking-[-0.03em]`}>
+          <h2 className={`font-playfair-display leading-[0.95] tracking-[-0.03em]`}>
 
             <span
               className="block text-[#09122C] text-[clamp(2.2rem,8vw,3.2rem)] sm:text-[50px] md:text-[78px] lg:text-[92px] xl:text-[80px]"

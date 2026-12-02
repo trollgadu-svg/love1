@@ -2,9 +2,6 @@
 
 import Link from "next/link";
 import { ArrowRight, Heart } from "lucide-react";
-import { Playfair_Display } from "next/font/google";
-
-const playfair = Playfair_Display({ subsets: ["latin"] });
 
 export default function FinalCTASection() {
   return (
@@ -31,7 +28,7 @@ export default function FinalCTASection() {
         {/* HEADING */}
 
         <h2
-          className={`${playfair.className} mt-8 sm:mt-10 text-center leading-[0.92] tracking-[-0.04em] text-white text-[clamp(2rem,7vw,4.5rem)]`}
+          className={`font-playfair-display mt-8 sm:mt-10 text-center leading-[0.92] tracking-[-0.04em] text-white text-[clamp(2rem,7vw,4.5rem)]`}
         >
           Ready To Create
           <span className="block bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">

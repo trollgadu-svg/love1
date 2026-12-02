@@ -6,45 +6,18 @@ import { Toaster } from "react-hot-toast";
 import { SkipLink } from "./skip-link";
 import AnalyticsConsent from "@/components/analytics/AnalyticsConsent";
 
-import {
-  Poppins,
-  Playfair_Display,
-} from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/landing/Footer";
 import RevBidAd from "@/components/ads/RevBidAd";
 import Script from "next/script";
 
-/* PREMIUM FONTS */
+const googleFontsHref = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800&family=Poppins:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap";
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: "#8B1538",
 };
-
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: [
-    "400",
-    "500",
-    "600",
-    "700",
-    "800",
-    "900",
-  ],
-  variable: "--font-poppins",
-});
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  weight: [
-    "600",
-    "700",
-    "800",
-    "900",
-  ],
-  variable: "--font-playfair",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.myloveverse.com"),
@@ -204,7 +177,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${poppins.variable} ${playfair.variable}`} data-scroll-behavior="smooth" suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="stylesheet" href={googleFontsHref} />
+      </head>
       <body className="font-sans antialiased">
         <SkipLink />
         <GlobalSchemas />

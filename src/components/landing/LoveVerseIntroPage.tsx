@@ -19,9 +19,6 @@ import {
   Globe,
   Instagram,
 } from "lucide-react";
-import { Playfair_Display } from "next/font/google";
-
-const playfair = Playfair_Display({ subsets: ["latin"] });
 
 export default function LoveVerseIntroPage() {
   const features = [
@@ -65,7 +62,7 @@ export default function LoveVerseIntroPage() {
             LoveVerse Experiences
           </div>
 
-          <h1 className={`${playfair.className} mt-8 sm:mt-10 text-[clamp(2.2rem,8vw,6rem)] leading-[0.92] tracking-[-0.04em] text-[#09122C]`}>
+          <h1 className={`font-playfair-display mt-8 sm:mt-10 text-[clamp(2.2rem,8vw,6rem)] leading-[0.92] tracking-[-0.04em] text-[#09122C]`}>
             Craft Extraordinary
             <span className="block bg-gradient-to-r from-[#D16D8A] via-[#B76E79] to-[#E8A0BF] bg-clip-text text-transparent">
               Love Experiences
@@ -120,7 +117,7 @@ export default function LoveVerseIntroPage() {
               Share Your Story
             </div>
 
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,6vw,4.5rem)] leading-[0.92] tracking-[-0.04em] text-[#09122C]`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,6vw,4.5rem)] leading-[0.92] tracking-[-0.04em] text-[#09122C]`}>
               Every Love Story
               <span className="block text-[#D16D8A]">
                 Deserves To Be Seen
@@ -202,7 +199,7 @@ export default function LoveVerseIntroPage() {
               Featured Moments
             </div>
 
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,6vw,3.5rem)] leading-[0.92] tracking-[-0.04em] text-white`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,6vw,3.5rem)] leading-[0.92] tracking-[-0.04em] text-white`}>
               Showcase Your
               <span className="block text-[#D16D8A]">
                 Special Moments
@@ -247,7 +244,7 @@ export default function LoveVerseIntroPage() {
               Personalized Surprise
             </div>
 
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,6vw,3.5rem)] leading-[0.92] tracking-[-0.04em] text-[#09122C]`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,6vw,3.5rem)] leading-[0.92] tracking-[-0.04em] text-[#09122C]`}>
               A Beautiful Page
               <span className="block text-[#D16D8A]">
                 Designed For Your Loved One
@@ -300,7 +297,7 @@ export default function LoveVerseIntroPage() {
               How It Works
             </div>
 
-            <h2 className={`${playfair.className} text-[clamp(1.8rem,6vw,3.5rem)] leading-[0.92] tracking-[-0.04em] text-[#09122C]`}>
+            <h2 className={`font-playfair-display text-[clamp(1.8rem,6vw,3.5rem)] leading-[0.92] tracking-[-0.04em] text-[#09122C]`}>
               Three Simple Steps
               <span className="block text-[#D16D8A]">
                 To A Beautiful Surprise
@@ -386,7 +383,7 @@ export default function LoveVerseIntroPage() {
       {/* ========== 6. LUXURY CTA ========== */}
       <section className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-32">
         <div className="max-w-6xl mx-auto rounded-[32px] sm:rounded-[48px] bg-[#09122C] text-white p-8 sm:p-16 lg:p-24 text-center">
-          <h2 className={`${playfair.className} text-[clamp(1.8rem,6vw,4rem)] leading-[0.92] tracking-[-0.04em]`}>
+          <h2 className={`font-playfair-display text-[clamp(1.8rem,6vw,4rem)] leading-[0.92] tracking-[-0.04em]`}>
             Let's Create Something
             <span className="block text-[#D16D8A]">
               Unforgettable
