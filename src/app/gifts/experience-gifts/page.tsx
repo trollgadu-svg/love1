@@ -1,6 +1,7 @@
 
 import GiftDecisionNotes from "@/components/gifts/GiftDecisionNotes";
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 
 const pageUrl = 'https://www.myloveverse.com/gifts/experience-gifts';
@@ -59,6 +60,14 @@ const gifts = [
   { number: '18', title: 'Wellness Retreat Day', description: 'A wellness retreat day offers a fuller reset than a single treatment, often combining movement, quiet spaces, nourishing food or guided relaxation. Read the schedule carefully and choose a pace the recipient will actually enjoy. Confirm what is included, what to bring and whether the program allows enough unstructured time.', bestFor: 'People who enjoy restorative routines', planning: 'Medium', budget: '$$$' },
   { number: '19', title: 'Horseback Riding Experience', description: 'A guided horseback riding experience can make an ordinary day feel distinct, especially on a scenic route or at sunset. Choose a stable with qualified guides and honest information about rider ability. Ask about helmets, footwear, weather policies and the length of the ride so the recipient feels prepared.', bestFor: 'Animal lovers and outdoor explorers', planning: 'Medium', budget: '$$–$$$' },
   { number: '20', title: 'Memory-Making Day', description: 'A memory-making day is a flexible itinerary built around several things the recipient already loves: a favorite breakfast, a new activity, a meaningful place and time to talk. It works when a single booking does not fit. Keep the schedule spacious, include their preferences and handle the practical details so the day feels generous.', bestFor: 'People who value personal time together', planning: 'High', budget: '$$–$$$' },
+];
+
+const irisGalerieUrl = 'https://irisgalerie.com/en/concept?utm_source=myloveverse&utm_medium=referral&utm_campaign=sponsorise-2026&utm_content=experience-gifts';
+const irisGalerieImages = [
+  { src: '/images/iris-galerie/solo-or-together.webp', alt: 'Two irises combined into one Iris Galerie artwork', width: 1600, height: 1600 },
+  { src: '/images/iris-galerie/at-home.webp', alt: 'Iris artwork displayed above a sofa at home', width: 1600, height: 679 },
+  { src: '/images/iris-galerie/jewelry.webp', alt: 'Personalized iris jewelry worn close to the eye', width: 1600, height: 837 },
+  { src: '/images/iris-galerie/gallery-experience.webp', alt: 'A visitor having an iris photographed at Iris Galerie', width: 1247, height: 820 },
 ];
 
 const comparisons = [
@@ -214,8 +223,26 @@ export default function ExperienceGiftsPage() {
             <p className="mt-5 text-base leading-8 text-[#111111]/65">These are important, distinct experience gift ideas chosen for their usefulness, variety and ability to create time worth remembering.</p>
           </div>
           <div className="grid gap-5 md:grid-cols-2">
+            <article className="min-w-0 rounded-2xl border border-[#111111]/10 bg-[#F8F5EF] p-6 sm:p-7" aria-label="Sponsored recommendation from Iris Galerie">
+              <div className="flex items-center justify-between gap-4 border-b border-[#111111]/10 pb-5">
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#9b7740]">Sponsored</p>
+                <Image src="/images/iris-galerie/logo.webp" alt="Iris Galerie logo" width={890} height={358} unoptimized className="h-10 w-auto rounded-sm" />
+              </div>
+              <h3 className="mt-5 font-serif text-2xl font-semibold">
+                <a href={irisGalerieUrl} target="_blank" rel="sponsored noopener noreferrer" className="underline decoration-[#C9A96E] underline-offset-4 transition-colors hover:text-[#9b7740]">Iris Galerie</a>
+              </h3>
+              <p className="mt-4 text-sm leading-7 text-[#111111]/70">Iris Galerie reveals the unique beauty of your iris and turns it into a piece of art: an art print, an acrylic block or a piece of jewelry. You can choose your iris alone, or combine it with your partner&apos;s (up to six irises on a single creation). Discovering your iris in one of our galleries is free, and every creation is made in Europe and delivered within 21 days.</p>
+              <figure className="mt-6 border-t border-[#111111]/10 pt-5">
+                <div className="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#9b7740]" role="region" aria-label="Iris Galerie artwork and gallery photographs" tabIndex={0}>
+                  {irisGalerieImages.map((photo) => (
+                    <Image key={photo.src} src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} unoptimized className="h-44 w-auto max-w-none flex-none snap-start rounded-xl sm:h-48" />
+                  ))}
+                </div>
+                <figcaption className="mt-2 text-xs text-[#111111]/50">© Iris Galerie</figcaption>
+              </figure>
+            </article>
             {gifts.map((gift) => (
-              <article id={`gift-${gift.number}`} key={gift.number} className="rounded-2xl border border-[#111111]/10 bg-[#F8F5EF] p-6 sm:p-7">
+              <article key={gift.number} id={`gift-${gift.number}`} className="rounded-2xl border border-[#111111]/10 bg-[#F8F5EF] p-6 sm:p-7">
                 <div className="flex items-start justify-between gap-5 border-b border-[#111111]/10 pb-5">
                   <p className="text-xs font-semibold tracking-[0.22em] text-[#9b7740]">{gift.number}</p>
                   <p className="text-sm font-medium text-[#111111]/55">{getBudgetLabel(gift.budget)}</p>
