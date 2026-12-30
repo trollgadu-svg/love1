@@ -8,6 +8,7 @@ import AnalyticsConsent from "@/components/analytics/AnalyticsConsent";
 
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/landing/Footer";
+import RevBidAd from "@/components/ads/RevBidAd";
 import Script from "next/script";
 
 const googleFontsHref = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800&family=Poppins:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap";
@@ -182,11 +183,13 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="stylesheet" href={googleFontsHref} />
       </head>
-      <body className="font-sans antialiased" suppressHydrationWarning>
+      <body className="font-sans antialiased">
         <SkipLink />
         <GlobalSchemas />
         <Navbar />
         <main id="main-content">
+          <RevBidAd placement="mobile" />
+          <RevBidAd placement="leaderboard" />
           {children}
         </main>
         <Script
